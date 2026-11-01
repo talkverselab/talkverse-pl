@@ -1,0 +1,131 @@
+rank,word,pos,gender,ko,freq,cum_pct,region,cefr
+1,nie,part,,아니요 / 부정(~않다),,,Top500,A1
+2,to,pron,,이것 / ~이다(연결),,,Top500,A1
+3,i,conj,,그리고,,,Top500,A1
+4,w,prep,,~에·~안에(+처격/대격),,,Top500,A1
+5,na,prep,,~위에·~로(+처격/대격),,,Top500,A1
+6,z,prep,,~와·~에서(+조격/소유격),,,Top500,A1
+7,się,part,,재귀 조사,,,Top500,A1
+8,jest,v,,~이다(3인칭 단수),,,Top500,A1
+9,tak,part,,네 / 그렇게,,,Top500,A1
+10,co,pron,,무엇,,,Top500,A1
+11,ja,pron,,나,,,Top500,A1
+12,ty,pron,,너,,,Top500,A1
+13,on,pron,,그,,,Top500,A1
+14,ona,pron,,그녀,,,Top500,A1
+15,my,pron,,우리,,,Top500,A1
+16,wy,pron,,너희,,,Top500,A1
+17,oni,pron,,그들,,,Top500,A1
+18,ten,det,,이(남성),,,Top500,A1
+19,ta,det,,이(여성),,,Top500,A1
+20,te,det,,이(복수),,,Top500,A1
+21,a,conj,,그런데·그리고(대조),,,Top500,A1
+22,ale,conj,,하지만,,,Top500,A1
+23,czy,part,,~입니까?(의문) / 또는,,,Top500,A1
+24,że,conj,,~라고(종속),,,Top500,A1
+25,bo,conj,,왜냐하면,,,Top500,A1
+26,do,prep,,~로·~까지(+소유격),,,Top500,A1
+27,o,prep,,~에 대해 / ~시에,,,Top500,A1
+28,u,prep,,~네 집에서(+소유격),,,Top500,A1
+29,dla,prep,,~를 위해(+소유격),,,Top500,A1
+30,za,prep,,~당·~뒤에,,,Top500,A1
+31,gdzie,adv,,어디,,,Top500,A1
+32,kiedy,adv,,언제,,,Top500,A1
+33,jak,adv,,어떻게 / ~처럼,,,Top500,A1
+34,ile,pron,,얼마나,,,Top500,A1
+35,kto,pron,,누구,,,Top500,A1
+36,dlaczego,adv,,왜,,,Top500,A1
+37,jestem,v,,나는 ~이다,,,Top500,A1
+38,jesteś,v,,너는 ~이다,,,Top500,A1
+39,są,v,,~이다(3인칭 복수),,,Top500,A1
+40,mam,v,,나는 가지고 있다,,,Top500,A1
+41,masz,v,,너는 가지고 있다,,,Top500,A1
+42,ma,v,,가지고 있다(3인칭),,,Top500,A1
+43,być,v,,~이다·있다,,,Top500,A1
+44,mieć,v,,가지다,,,Top500,A1
+45,chcieć,v,,원하다,,,Top500,A1
+46,móc,v,,~할 수 있다,,,Top500,A1
+47,musieć,v,,~해야 하다,,,Top500,A1
+48,wiedzieć,v,,알다(사실),,,Top500,A1
+49,znać,v,,알다(사람·장소),,,Top500,A1
+50,mówić,v,,말하다,,,Top500,A1
+51,iść,v,,가다(걸어서),,,Top500,A1
+52,jechać,v,,가다(타고),,,Top500,A1
+53,robić,v,,하다·만들다,,,Top500,A1
+54,jeść,v,,먹다,,,Top500,A1
+55,pić,v,,마시다,,,Top500,A1
+56,kupić,v,,사다,,,Top500,A1
+57,płacić,v,,지불하다,,,Top500,A1
+58,lubić,v,,좋아하다,,,Top500,A1
+59,kochać,v,,사랑하다,,,Top500,A1
+60,mieszkać,v,,살다(거주),,,Top500,A1
+61,pracować,v,,일하다,,,Top500,A1
+62,uczyć się,v,,배우다,,,Top500,A1
+63,rozumieć,v,,이해하다,,,Top500,A1
+64,widzieć,v,,보다,,,Top500,A1
+65,czekać,v,,기다리다,,,Top500,A1
+66,pamiętać,v,,기억하다,,,Top500,A1
+67,proszę,v,,주세요 / 여기요,,,Top500,A1
+68,dziękuję,v,,감사합니다,,,Top500,A1
+69,przepraszam,v,,죄송합니다 / 실례합니다,,,Top500,A1
+70,poproszę,v,,~주세요(주문),,,Top500,A1
+71,dobry,adj,,좋은,,,Top500,A1
+72,zły,adj,,나쁜,,,Top500,A1
+73,duży,adj,,큰,,,Top500,A1
+74,mały,adj,,작은,,,Top500,A1
+75,nowy,adj,,새로운,,,Top500,A1
+76,stary,adj,,오래된·늙은,,,Top500,A1
+77,piękny,adj,,아름다운,,,Top500,A1
+78,drogi,adj,,비싼·소중한,,,Top500,A1
+79,tani,adj,,싼,,,Top500,A1
+80,polski,adj,,폴란드의,,,Top500,A1
+81,koreański,adj,,한국의,,,Top500,A1
+82,ulubiony,adj,,가장 좋아하는,,,Top500,A1
+83,bardzo,adv,,매우,,,Top500,A1
+84,dobrze,adv,,잘·좋아요,,,Top500,A1
+85,też,adv,,~도,,,Top500,A1
+86,tylko,adv,,~만,,,Top500,A1
+87,już,adv,,이미·벌써,,,Top500,A1
+88,jeszcze,adv,,아직·더,,,Top500,A1
+89,teraz,adv,,지금,,,Top500,A1
+90,dzisiaj,adv,,오늘,,,Top500,A1
+91,jutro,adv,,내일,,,Top500,A1
+92,może,adv,,아마 / ~어때?,,,Top500,A1
+93,naprawdę,adv,,정말,,,Top500,A1
+94,na pewno,adv,,꼭·분명히,,,Top500,A1
+95,tutaj,adv,,여기,,,Top500,A1
+96,tam,adv,,저기,,,Top500,A1
+97,prosto,adv,,곧장,,,Top500,A1
+98,blisko,adv,,가까이,,,Top500,A1
+99,daleko,adv,,멀리,,,Top500,A1
+100,razem,adv,,함께·합계,,,Top500,A1
+101,czas,n,,시간,,,Top500,A1
+102,dzień,n,,날·낮,,,Top500,A1
+103,godzina,n,,시,,,Top500,A1
+104,dom,n,,집,,,Top500,A1
+105,praca,n,,일,,,Top500,A1
+106,szkoła,n,,학교,,,Top500,A1
+107,człowiek,n,,사람,,,Top500,A1
+108,przyjaciel,n,,친구,,,Top500,A1
+109,rodzina,n,,가족,,,Top500,A1
+110,mama,n,,엄마,,,Top500,A1
+111,woda,n,,물,,,Top500,A1
+112,kawa,n,,커피,,,Top500,A1
+113,jedzenie,n,,음식,,,Top500,A1
+114,pieniądze,n,,돈,,,Top500,A1
+115,miasto,n,,도시,,,Top500,A1
+116,ulica,n,,거리,,,Top500,A1
+117,sklep,n,,가게,,,Top500,A1
+118,film,n,,영화,,,Top500,A1
+119,jeden,num,,1,,,Top500,A1
+120,dwa,num,,2,,,Top500,A1
+121,trzy,num,,3,,,Top500,A1
+122,cztery,num,,4,,,Top500,A1
+123,pięć,num,,5,,,Top500,A1
+124,dziesięć,num,,10,,,Top500,A1
+125,sto,num,,100,,,Top500,A1
+126,cześć,intj,,안녕(반말),,,Top500,A1
+127,dzień dobry,intj,,안녕하세요,,,Top500,A1
+128,do widzenia,intj,,안녕히 가세요,,,Top500,A1
+129,ojej,intj,,앗·어머,,,Top500,A1
+130,super,intj,,멋지다,,,Top500,A1

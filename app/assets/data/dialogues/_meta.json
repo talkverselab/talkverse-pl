@@ -1,0 +1,50 @@
+{
+ "lang": "pl",
+ "variety": "pl_PL",
+ "label": "표준 폴란드어 (크라쿠프 배경)",
+ "version": "v1-2026-11-02",
+ "schema": "v1",
+ "rules": "https://talkverse.uk/talkverse/dialogue-rules/",
+ "levels": {
+  "L1": {
+   "file": "L1.json",
+   "cliff_level": "R1",
+   "schema": "v3-R1-dialogue-rules",
+   "target_turns": 56,
+   "current_turns": 56,
+   "status": "draft(원어민 검수 전)"
+  },
+  "L2": {
+   "file": null,
+   "cliff_level": "R2",
+   "schema": "TBD",
+   "target_turns": 300,
+   "status": "미착수"
+  },
+  "L3": {
+   "file": null,
+   "cliff_level": "R3",
+   "schema": "TBD",
+   "target_turns": 300,
+   "status": "미착수"
+  }
+ },
+ "characters_canonical": {
+  "A": {
+   "name": "민수",
+   "role": "한국인 학습자(남)",
+   "gender": "male"
+  },
+  "B": {
+   "name": "카시아",
+   "role": "폴란드 현지인(여) · 언어교환 친구",
+   "gender": "female"
+  },
+  "C": {
+   "name": "현지인",
+   "role": "가게·카페·식당 직원, 행인(장면마다 다름)",
+   "gender": "any"
+  }
+ },
+ "gender_variant": "학습자 성별판은 tags `gender_m` 턴만 규칙 치환(과거형 -łem/-łam, -łeś/-łaś, pan/pani) — docs/DIALOGUE_PL.md"
+}

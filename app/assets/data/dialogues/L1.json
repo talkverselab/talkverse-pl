@@ -1,0 +1,821 @@
+{
+ "level": "L1",
+ "variety": "pl_PL",
+ "version": "v1-2026-11-02",
+ "schema": "v3-R1-dialogue-rules",
+ "cliff_level": "R1",
+ "title": "R1 — 폴란드어 회화",
+ "description": "표준 폴란드어 생활 회화(크라쿠프) — 첫 만남·시장·카페·길 묻기·식당·약속·집 방문. 폴란드어 · 한글 독음 · 뜻.",
+ "rules": "https://talkverse.uk/talkverse/dialogue-rules/",
+ "kpi": {
+  "episodes_target": 7,
+  "turns_per_episode": "6~8 (R1)",
+  "turns_total_target": 56,
+  "turns_total_current": 56,
+  "progress_pct": 100.0
+ },
+ "characters": {
+  "A": {
+   "name": "민수",
+   "role": "한국인 학습자(남)",
+   "gender": "male"
+  },
+  "B": {
+   "name": "카시아",
+   "role": "폴란드 현지인(여) · 언어교환 친구",
+   "gender": "female"
+  },
+  "C": {
+   "name": "현지인",
+   "role": "가게·카페·식당 직원, 행인(장면마다 다름)",
+   "gender": "any"
+  }
+ },
+ "function_words": [],
+ "episodes": [
+  {
+   "id": "ep1",
+   "title": "첫 만남",
+   "emoji": "👋",
+   "scenario": "회화 · 첫 만남 — 언어교환 카페 · 처음 만나는 자리",
+   "level": "R1",
+   "purpose": [
+    "making_friends",
+    "travel"
+   ],
+   "domain": [
+    "friends"
+   ],
+   "region": "Kraków",
+   "scene": "언어교환 카페 · 처음 만나는 자리",
+   "variant": "pl_PL",
+   "register": "반말(친구)",
+   "status": "draft",
+   "turns": [
+    {
+     "num": 1,
+     "speaker": "B",
+     "es": "Cześć! Ty jesteś Minsu, prawda?",
+     "rd": "체시치! 티 예스테시 민수, 프라브다?",
+     "ko": "안녕! 네가 민수지, 맞지?",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 2,
+     "speaker": "A",
+     "es": "Tak, to ja. Miło mi, Kasia.",
+     "rd": "탁, 토 야. 미워 미, 카샤.",
+     "ko": "응, 나야. 반가워, 카시아.",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 3,
+     "speaker": "B",
+     "es": "Mnie też. Skąd jesteś?",
+     "rd": "므니에 테시. 스콘트 예스테시?",
+     "ko": "나도. 어디서 왔어?",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 4,
+     "speaker": "A",
+     "es": "Jestem z Korei, z Seulu.",
+     "rd": "예스템 스 코레이, 스 세울루.",
+     "ko": "한국, 서울에서 왔어.",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 5,
+     "speaker": "B",
+     "es": "Super! Mówisz dobrze po polsku.",
+     "rd": "수페르! 무비시 도브제 포 폴스쿠.",
+     "ko": "멋지다! 폴란드어 잘하네.",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 6,
+     "speaker": "A",
+     "es": "Dziękuję, ale uczę się dopiero trzy miesiące.",
+     "rd": "지엥쿠예, 알레 우체 시엥 도피에로 치 미에숑체.",
+     "ko": "고마워, 근데 배운 지 겨우 석 달이야.",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 7,
+     "speaker": "B",
+     "es": "Trzy miesiące? Myślałam, że trzy lata!",
+     "rd": "치 미에숑체? 미실라완, 제 치 라타!",
+     "ko": "석 달? 3년인 줄 알았어!",
+     "note": null,
+     "tags": [
+      "twist"
+     ],
+     "twist": true,
+     "flags": []
+    },
+    {
+     "num": 8,
+     "speaker": "A",
+     "es": "No co ty! Ale dziękuję bardzo.",
+     "rd": "노 초 티! 알레 지엥쿠예 바르조.",
+     "ko": "에이, 뭘! 그래도 정말 고마워.",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    }
+   ]
+  },
+  {
+   "id": "ep2",
+   "title": "시장",
+   "emoji": "🍎",
+   "scenario": "회화 · 시장 — 노천 시장 과일 가게 · 값 묻기",
+   "level": "R1",
+   "purpose": [
+    "travel"
+   ],
+   "domain": [
+    "life",
+    "travel"
+   ],
+   "region": "Kraków",
+   "scene": "노천 시장 과일 가게 · 값 묻기",
+   "variant": "pl_PL",
+   "register": "존댓말(거래)",
+   "status": "draft",
+   "turns": [
+    {
+     "num": 1,
+     "speaker": "A",
+     "es": "Dzień dobry. Ile kosztują te jabłka?",
+     "rd": "지엔 도브리. 일레 코슈투용 테 야프카?",
+     "ko": "안녕하세요. 이 사과 얼마예요?",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 2,
+     "speaker": "C",
+     "es": "Cztery złote za kilo.",
+     "rd": "치테리 즈워테 자 킬로.",
+     "ko": "킬로에 4즈워티요.",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 3,
+     "speaker": "A",
+     "es": "Poproszę dwa kilo.",
+     "rd": "포프로셰 드바 킬로.",
+     "ko": "2킬로 주세요.",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 4,
+     "speaker": "C",
+     "es": "Proszę bardzo. Coś jeszcze?",
+     "rd": "프로셰 바르조. 초시 예슈체?",
+     "ko": "여기요. 더 필요하세요?",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 5,
+     "speaker": "A",
+     "es": "Tak, jeszcze gruszki, pół kilo.",
+     "rd": "탁, 예슈체 그루슈키, 푸우 킬로.",
+     "ko": "네, 배도요, 반 킬로.",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 6,
+     "speaker": "C",
+     "es": "Niestety, gruszki się skończyły.",
+     "rd": "니에스테티, 그루슈키 시엥 스콘치위.",
+     "ko": "아쉽게도 배는 다 팔렸어요.",
+     "note": null,
+     "tags": [
+      "twist"
+     ],
+     "twist": true,
+     "flags": []
+    },
+    {
+     "num": 7,
+     "speaker": "A",
+     "es": "Szkoda. To tylko jabłka. Ile płacę?",
+     "rd": "슈코다. 토 틸코 야프카. 일레 프와체?",
+     "ko": "아쉽네요. 그럼 사과만요. 얼마 드려요?",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 8,
+     "speaker": "C",
+     "es": "Osiem złotych. Dziękuję i do widzenia!",
+     "rd": "오시엠 즈워티흐. 지엥쿠예 이 도 비제니아!",
+     "ko": "8즈워티요. 감사합니다, 안녕히 가세요!",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    }
+   ]
+  },
+  {
+   "id": "ep3",
+   "title": "카페",
+   "emoji": "☕",
+   "scenario": "회화 · 카페 — 카페 카운터 · 주문·계산",
+   "level": "R1",
+   "purpose": [
+    "travel",
+    "making_friends"
+   ],
+   "domain": [
+    "life"
+   ],
+   "region": "Kraków",
+   "scene": "카페 카운터 · 주문·계산",
+   "variant": "pl_PL",
+   "register": "존댓말(거래)",
+   "status": "draft",
+   "turns": [
+    {
+     "num": 1,
+     "speaker": "C",
+     "es": "Dzień dobry, co podać?",
+     "rd": "지엔 도브리, 초 포다치?",
+     "ko": "안녕하세요, 뭐 드릴까요?",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 2,
+     "speaker": "A",
+     "es": "Poproszę kawę z mlekiem.",
+     "rd": "포프로셰 카베 즈 믈레키엠.",
+     "ko": "우유 넣은 커피 주세요.",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 3,
+     "speaker": "C",
+     "es": "Dużą czy małą?",
+     "rd": "두종 치 마워?",
+     "ko": "큰 거요, 작은 거요?",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 4,
+     "speaker": "A",
+     "es": "Małą. I jeden sernik, proszę.",
+     "rd": "마워. 이 예덴 세르닉, 프로셰.",
+     "ko": "작은 거요. 그리고 세르닉 하나 주세요.",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 5,
+     "speaker": "C",
+     "es": "Przepraszam, sernika już nie ma. Jest szarlotka.",
+     "rd": "프셰프라샴, 세르니카 유시 니에 마. 예스트 샤를로트카.",
+     "ko": "죄송해요, 세르닉은 다 떨어졌어요. 샤를로트카는 있어요.",
+     "note": null,
+     "tags": [
+      "twist"
+     ],
+     "twist": true,
+     "flags": []
+    },
+    {
+     "num": 6,
+     "speaker": "A",
+     "es": "Dobrze, to szarlotkę. Na miejscu.",
+     "rd": "도브제, 토 샤를로트케. 나 미에이스추.",
+     "ko": "좋아요, 그럼 샤를로트카요. 여기서 먹을게요.",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 7,
+     "speaker": "C",
+     "es": "Razem osiemnaście złotych. Kartą czy gotówką?",
+     "rd": "라젬 오시엠나시치에 즈워티흐. 카르통 치 고투프콩?",
+     "ko": "모두 18즈워티예요. 카드요, 현금이요?",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 8,
+     "speaker": "A",
+     "es": "Kartą, proszę. Dziękuję bardzo.",
+     "rd": "카르통, 프로셰. 지엥쿠예 바르조.",
+     "ko": "카드요. 정말 감사합니다.",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    }
+   ]
+  },
+  {
+   "id": "ep4",
+   "title": "길 묻기",
+   "emoji": "🗺️",
+   "scenario": "회화 · 길 묻기 — 구시가 거리 · 행인에게 길 묻기",
+   "level": "R1",
+   "purpose": [
+    "travel"
+   ],
+   "domain": [
+    "travel",
+    "life"
+   ],
+   "region": "Kraków",
+   "scene": "구시가 거리 · 행인에게 길 묻기",
+   "variant": "pl_PL",
+   "register": "존댓말(낯선 사이, pan/pani)",
+   "status": "draft",
+   "turns": [
+    {
+     "num": 1,
+     "speaker": "A",
+     "es": "Przepraszam, gdzie jest Rynek Główny?",
+     "rd": "프셰프라샴, 그제 예스트 리넥 그우브니?",
+     "ko": "실례합니다, 중앙 광장이 어디예요?",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 2,
+     "speaker": "C",
+     "es": "Prosto, a potem w lewo. To blisko.",
+     "rd": "프로스토, 아 포템 브 레보. 토 블리스코.",
+     "ko": "직진하다가 왼쪽이요. 가까워요.",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 3,
+     "speaker": "A",
+     "es": "Ile minut pieszo?",
+     "rd": "일레 미누트 피에쇼?",
+     "ko": "걸어서 몇 분이에요?",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 4,
+     "speaker": "C",
+     "es": "Jakieś dziesięć minut.",
+     "rd": "야키에시 지에시엥치 미누트.",
+     "ko": "한 10분쯤요.",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 5,
+     "speaker": "A",
+     "es": "A tramwaj tam jedzie?",
+     "rd": "아 트람바이 탐 예지에?",
+     "ko": "트램도 거기 가요?",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 6,
+     "speaker": "C",
+     "es": "Jedzie, ale... pan już jest na Rynku. To tutaj!",
+     "rd": "예지에, 알레... 판 유시 예스트 나 린쿠. 토 투타이!",
+     "ko": "가긴 가는데... 이미 중앙 광장에 계세요. 여기예요!",
+     "note": null,
+     "tags": [
+      "twist",
+      "gender_m"
+     ],
+     "twist": true,
+     "flags": []
+    },
+    {
+     "num": 7,
+     "speaker": "A",
+     "es": "Naprawdę? Bardzo dziękuję!",
+     "rd": "나프라브데? 바르조 지엥쿠예!",
+     "ko": "정말요? 정말 감사합니다!",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 8,
+     "speaker": "C",
+     "es": "Nie ma za co. Miłego dnia!",
+     "rd": "니에 마 자 초. 미웨고 드니아!",
+     "ko": "별말씀을요. 좋은 하루 보내세요!",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    }
+   ]
+  },
+  {
+   "id": "ep5",
+   "title": "식당",
+   "emoji": "🥟",
+   "scenario": "회화 · 식당 — 전통 식당 · 자리·주문",
+   "level": "R1",
+   "purpose": [
+    "travel"
+   ],
+   "domain": [
+    "life",
+    "travel"
+   ],
+   "region": "Kraków",
+   "scene": "전통 식당 · 자리·주문",
+   "variant": "pl_PL",
+   "register": "존댓말(거래)",
+   "status": "draft",
+   "turns": [
+    {
+     "num": 1,
+     "speaker": "C",
+     "es": "Dobry wieczór. Stolik dla dwóch osób?",
+     "rd": "도브리 비에추르. 스톨릭 들라 드부흐 오숩?",
+     "ko": "안녕하세요. 두 분 자리요?",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 2,
+     "speaker": "A",
+     "es": "Nie, dla jednej osoby.",
+     "rd": "니에, 들라 예드네이 오소비.",
+     "ko": "아니요, 한 명이요.",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 3,
+     "speaker": "C",
+     "es": "Proszę tutaj. Oto menu.",
+     "rd": "프로셰 투타이. 오토 메뉴.",
+     "ko": "이쪽으로요. 메뉴입니다.",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 4,
+     "speaker": "A",
+     "es": "Poproszę pierogi z mięsem i wodę.",
+     "rd": "포프로셰 피에로기 즈 미엥셈 이 보데.",
+     "ko": "고기 피에로기랑 물 주세요.",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 5,
+     "speaker": "C",
+     "es": "Gazowaną czy niegazowaną?",
+     "rd": "가조바농 치 니에가조바농?",
+     "ko": "탄산이요, 무탄산이요?",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 6,
+     "speaker": "A",
+     "es": "Niegazowaną, proszę.",
+     "rd": "니에가조바농, 프로셰.",
+     "ko": "무탄산으로 주세요.",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 7,
+     "speaker": "C",
+     "es": "Pierogi są bardzo dobre... bo robi je moja mama!",
+     "rd": "피에로기 송 바르조 도브레... 보 로비 예 모야 마마!",
+     "ko": "피에로기 아주 맛있어요... 저희 엄마가 만들거든요!",
+     "note": null,
+     "tags": [
+      "twist"
+     ],
+     "twist": true,
+     "flags": []
+    },
+    {
+     "num": 8,
+     "speaker": "A",
+     "es": "Ha! To na pewno zamawiam.",
+     "rd": "하! 토 나 페브노 자마비암.",
+     "ko": "하! 그럼 무조건 주문할게요.",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    }
+   ]
+  },
+  {
+   "id": "ep6",
+   "title": "전화·약속",
+   "emoji": "📱",
+   "scenario": "회화 · 전화·약속 — 전화 · 주말 영화 약속",
+   "level": "R1",
+   "purpose": [
+    "making_friends",
+    "media"
+   ],
+   "domain": [
+    "friends",
+    "culture"
+   ],
+   "region": "Kraków",
+   "scene": "전화 · 주말 영화 약속",
+   "variant": "pl_PL",
+   "register": "반말(친구)",
+   "status": "draft",
+   "turns": [
+    {
+     "num": 1,
+     "speaker": "A",
+     "es": "Cześć Kasia, masz czas w sobotę?",
+     "rd": "체시치 카샤, 마슈 차스 프 소보테?",
+     "ko": "카시아 안녕, 토요일에 시간 있어?",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 2,
+     "speaker": "B",
+     "es": "Hej! W sobotę? Chyba tak. Co planujesz?",
+     "rd": "헤이! 프 소보테? 히바 탁. 초 플라누예슈?",
+     "ko": "안녕! 토요일? 아마 돼. 뭐 할 계획이야?",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 3,
+     "speaker": "A",
+     "es": "Może kino? Jest nowy polski film.",
+     "rd": "모제 키노? 예스트 노비 폴스키 필름.",
+     "ko": "영화 어때? 새 폴란드 영화가 있어.",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 4,
+     "speaker": "B",
+     "es": "Chętnie! O której?",
+     "rd": "헹트니에! 오 크투레이?",
+     "ko": "좋아! 몇 시에?",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 5,
+     "speaker": "A",
+     "es": "O szóstej wieczorem.",
+     "rd": "오 슈스테이 비에초렘.",
+     "ko": "저녁 6시에.",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 6,
+     "speaker": "B",
+     "es": "O szóstej... Ojej, o szóstej mam urodziny u babci!",
+     "rd": "오 슈스테이... 오예이, 오 슈스테이 맘 우로지니 우 밥치!",
+     "ko": "6시... 앗, 6시엔 할머니 생신 모임이 있어!",
+     "note": null,
+     "tags": [
+      "twist"
+     ],
+     "twist": true,
+     "flags": []
+    },
+    {
+     "num": 7,
+     "speaker": "A",
+     "es": "Nie ma problemu. To może w niedzielę?",
+     "rd": "니에 마 프로블레무. 토 모제 브 니에지엘레?",
+     "ko": "문제없어. 그럼 일요일은 어때?",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 8,
+     "speaker": "B",
+     "es": "W niedzielę jest idealnie. Do zobaczenia!",
+     "rd": "브 니에지엘레 예스트 이데알니에. 도 조바체니아!",
+     "ko": "일요일이면 딱 좋아. 그때 봐!",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    }
+   ]
+  },
+  {
+   "id": "ep7",
+   "title": "집 방문",
+   "emoji": "🏠",
+   "scenario": "회화 · 집 방문 — 카시아 집 · 차와 케이크",
+   "level": "R1",
+   "purpose": [
+    "making_friends",
+    "love"
+   ],
+   "domain": [
+    "friends",
+    "life"
+   ],
+   "region": "Kraków",
+   "scene": "카시아 집 · 차와 케이크",
+   "variant": "pl_PL",
+   "register": "반말(친구)",
+   "status": "draft",
+   "turns": [
+    {
+     "num": 1,
+     "speaker": "B",
+     "es": "Wejdź, wejdź! Zdejmij buty, proszę.",
+     "rd": "베이치, 베이치! 즈데이미 부티, 프로셰.",
+     "ko": "들어와, 들어와! 신발은 벗어 줘.",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 2,
+     "speaker": "A",
+     "es": "Jasne. Masz piękne mieszkanie.",
+     "rd": "야스네. 마슈 피엥크네 미에슈카니에.",
+     "ko": "그럼. 집 정말 예쁘다.",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 3,
+     "speaker": "B",
+     "es": "Dziękuję. Chcesz herbatę czy kawę?",
+     "rd": "지엥쿠예. 흐체슈 헤르바테 치 카베?",
+     "ko": "고마워. 차 마실래, 커피 마실래?",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 4,
+     "speaker": "A",
+     "es": "Herbatę poproszę. Przyniosłem ciasto.",
+     "rd": "헤르바테 포프로셰. 프시니오스웸 치아스토.",
+     "ko": "차 마실게. 케이크 가져왔어.",
+     "note": null,
+     "tags": [
+      "gender_m"
+     ],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 5,
+     "speaker": "B",
+     "es": "O, jak miło! Jakie?",
+     "rd": "오, 약 미워! 야키에?",
+     "ko": "오, 고마워라! 무슨 케이크야?",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 6,
+     "speaker": "A",
+     "es": "Sernik... z twojej ulubionej kawiarni.",
+     "rd": "세르닉... 스 트보예이 울루비오네이 카비아르니.",
+     "ko": "세르닉... 네가 제일 좋아하는 카페 거야.",
+     "note": null,
+     "tags": [
+      "twist"
+     ],
+     "twist": true,
+     "flags": []
+    },
+    {
+     "num": 7,
+     "speaker": "B",
+     "es": "Pamiętałeś? Naprawdę pamiętałeś!",
+     "rd": "파미엔타웨시? 나프라브데 파미엔타웨시!",
+     "ko": "기억했어? 진짜 기억했구나!",
+     "note": null,
+     "tags": [
+      "gender_m"
+     ],
+     "twist": false,
+     "flags": []
+    },
+    {
+     "num": 8,
+     "speaker": "A",
+     "es": "Oczywiście. Smacznego!",
+     "rd": "오치비시치에. 스마츠네고!",
+     "ko": "당연하지. 맛있게 먹어!",
+     "note": null,
+     "tags": [],
+     "twist": false,
+     "flags": []
+    }
+   ]
+  }
+ ]
+}

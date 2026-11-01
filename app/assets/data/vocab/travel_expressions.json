@@ -1,0 +1,425 @@
+{
+ "_meta": "폴란드어 회화 표현",
+ "themes": [
+  {
+   "id": "회화_첫 만남",
+   "title": "회화 · 첫 만남",
+   "emoji": "👋",
+   "sections": [
+    {
+     "title": "첫 만남",
+     "words": [
+      {
+       "ko": "안녕! 네가 민수지, 맞지?",
+       "tx": "Cześć! Ty jesteś Minsu, prawda?",
+       "rd": "체시치! 티 예스테시 민수, 프라브다?",
+       "ic": ""
+      },
+      {
+       "ko": "응, 나야. 반가워, 카시아.",
+       "tx": "Tak, to ja. Miło mi, Kasia.",
+       "rd": "탁, 토 야. 미워 미, 카샤.",
+       "ic": ""
+      },
+      {
+       "ko": "나도. 어디서 왔어?",
+       "tx": "Mnie też. Skąd jesteś?",
+       "rd": "므니에 테시. 스콘트 예스테시?",
+       "ic": ""
+      },
+      {
+       "ko": "한국, 서울에서 왔어.",
+       "tx": "Jestem z Korei, z Seulu.",
+       "rd": "예스템 스 코레이, 스 세울루.",
+       "ic": ""
+      },
+      {
+       "ko": "멋지다! 폴란드어 잘하네.",
+       "tx": "Super! Mówisz dobrze po polsku.",
+       "rd": "수페르! 무비시 도브제 포 폴스쿠.",
+       "ic": ""
+      },
+      {
+       "ko": "고마워, 근데 배운 지 겨우 석 달이야.",
+       "tx": "Dziękuję, ale uczę się dopiero trzy miesiące.",
+       "rd": "지엥쿠예, 알레 우체 시엥 도피에로 치 미에숑체.",
+       "ic": ""
+      },
+      {
+       "ko": "석 달? 3년인 줄 알았어!",
+       "tx": "Trzy miesiące? Myślałam, że trzy lata!",
+       "rd": "치 미에숑체? 미실라완, 제 치 라타!",
+       "ic": ""
+      },
+      {
+       "ko": "에이, 뭘! 그래도 정말 고마워.",
+       "tx": "No co ty! Ale dziękuję bardzo.",
+       "rd": "노 초 티! 알레 지엥쿠예 바르조.",
+       "ic": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "회화_시장",
+   "title": "회화 · 시장",
+   "emoji": "🍎",
+   "sections": [
+    {
+     "title": "시장",
+     "words": [
+      {
+       "ko": "안녕하세요. 이 사과 얼마예요?",
+       "tx": "Dzień dobry. Ile kosztują te jabłka?",
+       "rd": "지엔 도브리. 일레 코슈투용 테 야프카?",
+       "ic": ""
+      },
+      {
+       "ko": "킬로에 4즈워티요.",
+       "tx": "Cztery złote za kilo.",
+       "rd": "치테리 즈워테 자 킬로.",
+       "ic": ""
+      },
+      {
+       "ko": "2킬로 주세요.",
+       "tx": "Poproszę dwa kilo.",
+       "rd": "포프로셰 드바 킬로.",
+       "ic": ""
+      },
+      {
+       "ko": "여기요. 더 필요하세요?",
+       "tx": "Proszę bardzo. Coś jeszcze?",
+       "rd": "프로셰 바르조. 초시 예슈체?",
+       "ic": ""
+      },
+      {
+       "ko": "네, 배도요, 반 킬로.",
+       "tx": "Tak, jeszcze gruszki, pół kilo.",
+       "rd": "탁, 예슈체 그루슈키, 푸우 킬로.",
+       "ic": ""
+      },
+      {
+       "ko": "아쉽게도 배는 다 팔렸어요.",
+       "tx": "Niestety, gruszki się skończyły.",
+       "rd": "니에스테티, 그루슈키 시엥 스콘치위.",
+       "ic": ""
+      },
+      {
+       "ko": "아쉽네요. 그럼 사과만요. 얼마 드려요?",
+       "tx": "Szkoda. To tylko jabłka. Ile płacę?",
+       "rd": "슈코다. 토 틸코 야프카. 일레 프와체?",
+       "ic": ""
+      },
+      {
+       "ko": "8즈워티요. 감사합니다, 안녕히 가세요!",
+       "tx": "Osiem złotych. Dziękuję i do widzenia!",
+       "rd": "오시엠 즈워티흐. 지엥쿠예 이 도 비제니아!",
+       "ic": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "회화_카페",
+   "title": "회화 · 카페",
+   "emoji": "☕",
+   "sections": [
+    {
+     "title": "카페",
+     "words": [
+      {
+       "ko": "안녕하세요, 뭐 드릴까요?",
+       "tx": "Dzień dobry, co podać?",
+       "rd": "지엔 도브리, 초 포다치?",
+       "ic": ""
+      },
+      {
+       "ko": "우유 넣은 커피 주세요.",
+       "tx": "Poproszę kawę z mlekiem.",
+       "rd": "포프로셰 카베 즈 믈레키엠.",
+       "ic": ""
+      },
+      {
+       "ko": "큰 거요, 작은 거요?",
+       "tx": "Dużą czy małą?",
+       "rd": "두종 치 마워?",
+       "ic": ""
+      },
+      {
+       "ko": "작은 거요. 그리고 세르닉 하나 주세요.",
+       "tx": "Małą. I jeden sernik, proszę.",
+       "rd": "마워. 이 예덴 세르닉, 프로셰.",
+       "ic": ""
+      },
+      {
+       "ko": "죄송해요, 세르닉은 다 떨어졌어요. 샤를로트카는 있어요.",
+       "tx": "Przepraszam, sernika już nie ma. Jest szarlotka.",
+       "rd": "프셰프라샴, 세르니카 유시 니에 마. 예스트 샤를로트카.",
+       "ic": ""
+      },
+      {
+       "ko": "좋아요, 그럼 샤를로트카요. 여기서 먹을게요.",
+       "tx": "Dobrze, to szarlotkę. Na miejscu.",
+       "rd": "도브제, 토 샤를로트케. 나 미에이스추.",
+       "ic": ""
+      },
+      {
+       "ko": "모두 18즈워티예요. 카드요, 현금이요?",
+       "tx": "Razem osiemnaście złotych. Kartą czy gotówką?",
+       "rd": "라젬 오시엠나시치에 즈워티흐. 카르통 치 고투프콩?",
+       "ic": ""
+      },
+      {
+       "ko": "카드요. 정말 감사합니다.",
+       "tx": "Kartą, proszę. Dziękuję bardzo.",
+       "rd": "카르통, 프로셰. 지엥쿠예 바르조.",
+       "ic": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "회화_길 묻기",
+   "title": "회화 · 길 묻기",
+   "emoji": "🗺️",
+   "sections": [
+    {
+     "title": "길 묻기",
+     "words": [
+      {
+       "ko": "실례합니다, 중앙 광장이 어디예요?",
+       "tx": "Przepraszam, gdzie jest Rynek Główny?",
+       "rd": "프셰프라샴, 그제 예스트 리넥 그우브니?",
+       "ic": ""
+      },
+      {
+       "ko": "직진하다가 왼쪽이요. 가까워요.",
+       "tx": "Prosto, a potem w lewo. To blisko.",
+       "rd": "프로스토, 아 포템 브 레보. 토 블리스코.",
+       "ic": ""
+      },
+      {
+       "ko": "걸어서 몇 분이에요?",
+       "tx": "Ile minut pieszo?",
+       "rd": "일레 미누트 피에쇼?",
+       "ic": ""
+      },
+      {
+       "ko": "한 10분쯤요.",
+       "tx": "Jakieś dziesięć minut.",
+       "rd": "야키에시 지에시엥치 미누트.",
+       "ic": ""
+      },
+      {
+       "ko": "트램도 거기 가요?",
+       "tx": "A tramwaj tam jedzie?",
+       "rd": "아 트람바이 탐 예지에?",
+       "ic": ""
+      },
+      {
+       "ko": "가긴 가는데... 이미 중앙 광장에 계세요. 여기예요!",
+       "tx": "Jedzie, ale... pan już jest na Rynku. To tutaj!",
+       "rd": "예지에, 알레... 판 유시 예스트 나 린쿠. 토 투타이!",
+       "ic": ""
+      },
+      {
+       "ko": "정말요? 정말 감사합니다!",
+       "tx": "Naprawdę? Bardzo dziękuję!",
+       "rd": "나프라브데? 바르조 지엥쿠예!",
+       "ic": ""
+      },
+      {
+       "ko": "별말씀을요. 좋은 하루 보내세요!",
+       "tx": "Nie ma za co. Miłego dnia!",
+       "rd": "니에 마 자 초. 미웨고 드니아!",
+       "ic": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "회화_식당",
+   "title": "회화 · 식당",
+   "emoji": "🥟",
+   "sections": [
+    {
+     "title": "식당",
+     "words": [
+      {
+       "ko": "안녕하세요. 두 분 자리요?",
+       "tx": "Dobry wieczór. Stolik dla dwóch osób?",
+       "rd": "도브리 비에추르. 스톨릭 들라 드부흐 오숩?",
+       "ic": ""
+      },
+      {
+       "ko": "아니요, 한 명이요.",
+       "tx": "Nie, dla jednej osoby.",
+       "rd": "니에, 들라 예드네이 오소비.",
+       "ic": ""
+      },
+      {
+       "ko": "이쪽으로요. 메뉴입니다.",
+       "tx": "Proszę tutaj. Oto menu.",
+       "rd": "프로셰 투타이. 오토 메뉴.",
+       "ic": ""
+      },
+      {
+       "ko": "고기 피에로기랑 물 주세요.",
+       "tx": "Poproszę pierogi z mięsem i wodę.",
+       "rd": "포프로셰 피에로기 즈 미엥셈 이 보데.",
+       "ic": ""
+      },
+      {
+       "ko": "탄산이요, 무탄산이요?",
+       "tx": "Gazowaną czy niegazowaną?",
+       "rd": "가조바농 치 니에가조바농?",
+       "ic": ""
+      },
+      {
+       "ko": "무탄산으로 주세요.",
+       "tx": "Niegazowaną, proszę.",
+       "rd": "니에가조바농, 프로셰.",
+       "ic": ""
+      },
+      {
+       "ko": "피에로기 아주 맛있어요... 저희 엄마가 만들거든요!",
+       "tx": "Pierogi są bardzo dobre... bo robi je moja mama!",
+       "rd": "피에로기 송 바르조 도브레... 보 로비 예 모야 마마!",
+       "ic": ""
+      },
+      {
+       "ko": "하! 그럼 무조건 주문할게요.",
+       "tx": "Ha! To na pewno zamawiam.",
+       "rd": "하! 토 나 페브노 자마비암.",
+       "ic": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "회화_전화·약속",
+   "title": "회화 · 전화·약속",
+   "emoji": "📱",
+   "sections": [
+    {
+     "title": "전화·약속",
+     "words": [
+      {
+       "ko": "카시아 안녕, 토요일에 시간 있어?",
+       "tx": "Cześć Kasia, masz czas w sobotę?",
+       "rd": "체시치 카샤, 마슈 차스 프 소보테?",
+       "ic": ""
+      },
+      {
+       "ko": "안녕! 토요일? 아마 돼. 뭐 할 계획이야?",
+       "tx": "Hej! W sobotę? Chyba tak. Co planujesz?",
+       "rd": "헤이! 프 소보테? 히바 탁. 초 플라누예슈?",
+       "ic": ""
+      },
+      {
+       "ko": "영화 어때? 새 폴란드 영화가 있어.",
+       "tx": "Może kino? Jest nowy polski film.",
+       "rd": "모제 키노? 예스트 노비 폴스키 필름.",
+       "ic": ""
+      },
+      {
+       "ko": "좋아! 몇 시에?",
+       "tx": "Chętnie! O której?",
+       "rd": "헹트니에! 오 크투레이?",
+       "ic": ""
+      },
+      {
+       "ko": "저녁 6시에.",
+       "tx": "O szóstej wieczorem.",
+       "rd": "오 슈스테이 비에초렘.",
+       "ic": ""
+      },
+      {
+       "ko": "6시... 앗, 6시엔 할머니 생신 모임이 있어!",
+       "tx": "O szóstej... Ojej, o szóstej mam urodziny u babci!",
+       "rd": "오 슈스테이... 오예이, 오 슈스테이 맘 우로지니 우 밥치!",
+       "ic": ""
+      },
+      {
+       "ko": "문제없어. 그럼 일요일은 어때?",
+       "tx": "Nie ma problemu. To może w niedzielę?",
+       "rd": "니에 마 프로블레무. 토 모제 브 니에지엘레?",
+       "ic": ""
+      },
+      {
+       "ko": "일요일이면 딱 좋아. 그때 봐!",
+       "tx": "W niedzielę jest idealnie. Do zobaczenia!",
+       "rd": "브 니에지엘레 예스트 이데알니에. 도 조바체니아!",
+       "ic": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "회화_집 방문",
+   "title": "회화 · 집 방문",
+   "emoji": "🏠",
+   "sections": [
+    {
+     "title": "집 방문",
+     "words": [
+      {
+       "ko": "들어와, 들어와! 신발은 벗어 줘.",
+       "tx": "Wejdź, wejdź! Zdejmij buty, proszę.",
+       "rd": "베이치, 베이치! 즈데이미 부티, 프로셰.",
+       "ic": ""
+      },
+      {
+       "ko": "그럼. 집 정말 예쁘다.",
+       "tx": "Jasne. Masz piękne mieszkanie.",
+       "rd": "야스네. 마슈 피엥크네 미에슈카니에.",
+       "ic": ""
+      },
+      {
+       "ko": "고마워. 차 마실래, 커피 마실래?",
+       "tx": "Dziękuję. Chcesz herbatę czy kawę?",
+       "rd": "지엥쿠예. 흐체슈 헤르바테 치 카베?",
+       "ic": ""
+      },
+      {
+       "ko": "차 마실게. 케이크 가져왔어.",
+       "tx": "Herbatę poproszę. Przyniosłem ciasto.",
+       "rd": "헤르바테 포프로셰. 프시니오스웸 치아스토.",
+       "ic": ""
+      },
+      {
+       "ko": "오, 고마워라! 무슨 케이크야?",
+       "tx": "O, jak miło! Jakie?",
+       "rd": "오, 약 미워! 야키에?",
+       "ic": ""
+      },
+      {
+       "ko": "세르닉... 네가 제일 좋아하는 카페 거야.",
+       "tx": "Sernik... z twojej ulubionej kawiarni.",
+       "rd": "세르닉... 스 트보예이 울루비오네이 카비아르니.",
+       "ic": ""
+      },
+      {
+       "ko": "기억했어? 진짜 기억했구나!",
+       "tx": "Pamiętałeś? Naprawdę pamiętałeś!",
+       "rd": "파미엔타웨시? 나프라브데 파미엔타웨시!",
+       "ic": ""
+      },
+      {
+       "ko": "당연하지. 맛있게 먹어!",
+       "tx": "Oczywiście. Smacznego!",
+       "rd": "오치비시치에. 스마츠네고!",
+       "ic": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

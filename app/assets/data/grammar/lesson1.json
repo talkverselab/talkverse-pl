@@ -1,0 +1,241 @@
+{
+ "lesson": 1,
+ "title": "회화 속 표현 포인트",
+ "subtitle": "폴란드어 회화 문장에서 뽑은 표현·문법 노트",
+ "tts_lang": "pl-PL",
+ "stages": [
+  {
+   "stage": 1,
+   "title": "장면별 표현"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "p01",
+   "key": "인사·소개",
+   "label": "회화1 · 첫 만남",
+   "explanation": "Cześć = 안녕(반말) · Dzień dobry = 안녕하세요(낮) · Dobry wieczór = 안녕하세요(저녁) / Jestem z + 소유격(z Korei) = ~에서 왔어요 / Miło mi = 반가워요 / Mówisz po polsku = 폴란드어를 해",
+   "stage": 1,
+   "examples": [
+    {
+     "tl": "Cześć! Miło mi.",
+     "rd": "체시치! 미워 미.",
+     "ko": "안녕! 반가워."
+    },
+    {
+     "tl": "Jestem z Korei, z Seulu.",
+     "rd": "예스템 스 코레이, 스 세울루.",
+     "ko": "한국, 서울에서 왔어."
+    },
+    {
+     "tl": "Skąd jesteś?",
+     "rd": "스콘트 예스테시?",
+     "ko": "어디서 왔어?"
+    },
+    {
+     "tl": "Mówisz dobrze po polsku.",
+     "rd": "무비시 도브제 포 폴스쿠.",
+     "ko": "폴란드어 잘하네."
+    }
+   ]
+  },
+  {
+   "id": "p02",
+   "key": "동사 być·시간 표현",
+   "label": "회화1 · 배운 기간",
+   "explanation": "być(이다·있다) 현재: jestem 나 · jesteś 너 · jest 그/그녀 / uczę się = 나는 배운다(재귀 się) / dopiero = 겨우·이제 막 / 기간: miesiąc 달 → trzy miesiące(2~4 는 복수형) / Myślałam(여)·Myślałem(남) = ~인 줄 알았어 — 과거형은 화자 성별에 따라 바뀐다",
+   "stage": 1,
+   "examples": [
+    {
+     "tl": "Uczę się dopiero trzy miesiące.",
+     "rd": "우체 시엥 도피에로 치 미에숑체.",
+     "ko": "배운 지 겨우 석 달이야."
+    },
+    {
+     "tl": "Myślałam, że trzy lata!",
+     "rd": "미실라완, 제 치 라타!",
+     "ko": "3년인 줄 알았어!(여성 화자)"
+    },
+    {
+     "tl": "No co ty!",
+     "rd": "노 초 티!",
+     "ko": "에이, 뭘!"
+    }
+   ]
+  },
+  {
+   "id": "p03",
+   "key": "값 묻기·수량",
+   "label": "회화2 · 시장",
+   "explanation": "Ile kosztuje(단수)/kosztują(복수) = 얼마예요? / Poproszę + 대격 = ~주세요 / za kilo = 킬로당 / pół kilo = 반 킬로 / 숫자+złote(2~4)·złotych(5~) / Coś jeszcze? = 더 필요하세요? / Niestety = 아쉽게도 / Szkoda = 아쉽네요",
+   "stage": 1,
+   "examples": [
+    {
+     "tl": "Ile kosztują te jabłka?",
+     "rd": "일레 코슈투용 테 야프카?",
+     "ko": "이 사과 얼마예요?"
+    },
+    {
+     "tl": "Poproszę dwa kilo.",
+     "rd": "포프로셰 드바 킬로.",
+     "ko": "2킬로 주세요."
+    },
+    {
+     "tl": "Niestety, gruszki się skończyły.",
+     "rd": "니에스테티, 그루슈키 시엥 스콘치위.",
+     "ko": "아쉽게도 배는 다 팔렸어요."
+    },
+    {
+     "tl": "Ile płacę?",
+     "rd": "일레 프와체?",
+     "ko": "얼마 드려요?"
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "key": "주문·계산",
+   "label": "회화3 · 카페",
+   "explanation": "Co podać? = 뭐 드릴까요? / Poproszę kawę z mlekiem — 주문은 명사 대격(kawa→kawę, herbata→herbatę) / Dużą czy małą? = 큰 거, 작은 거?(czy = 또는) / już nie ma = 이제 없다 / Na miejscu = 매장에서 · Na wynos = 포장 / Kartą czy gotówką? = 카드, 현금?(조격)",
+   "stage": 1,
+   "examples": [
+    {
+     "tl": "Poproszę kawę z mlekiem.",
+     "rd": "포프로셰 카베 즈 믈레키엠.",
+     "ko": "우유 넣은 커피 주세요."
+    },
+    {
+     "tl": "Sernika już nie ma.",
+     "rd": "세르니카 유시 니에 마.",
+     "ko": "세르닉은 다 떨어졌어요."
+    },
+    {
+     "tl": "Na miejscu.",
+     "rd": "나 미에이스추.",
+     "ko": "여기서 먹을게요."
+    },
+    {
+     "tl": "Kartą, proszę.",
+     "rd": "카르통, 프로셰.",
+     "ko": "카드로요."
+    }
+   ]
+  },
+  {
+   "id": "p05",
+   "key": "길 묻기·방향",
+   "label": "회화4 · 길 묻기",
+   "explanation": "Przepraszam, gdzie jest ~? = 실례합니다, ~가 어디예요? / prosto 직진 · w lewo 왼쪽 · w prawo 오른쪽 / blisko 가깝다 · daleko 멀다 / pieszo = 걸어서 / Jakieś dziesięć minut = 한 10분쯤 / pan(남)·pani(여) = 낯선 어른에게 '당신' 대신 쓰는 존칭 / Nie ma za co = 별말씀을요",
+   "stage": 1,
+   "examples": [
+    {
+     "tl": "Gdzie jest Rynek Główny?",
+     "rd": "그제 예스트 리넥 그우브니?",
+     "ko": "중앙 광장이 어디예요?"
+    },
+    {
+     "tl": "Prosto, a potem w lewo.",
+     "rd": "프로스토, 아 포템 브 레보.",
+     "ko": "직진하다가 왼쪽이요."
+    },
+    {
+     "tl": "Ile minut pieszo?",
+     "rd": "일레 미누트 피에쇼?",
+     "ko": "걸어서 몇 분이에요?"
+    },
+    {
+     "tl": "Nie ma za co.",
+     "rd": "니에 마 자 초.",
+     "ko": "별말씀을요."
+    }
+   ]
+  },
+  {
+   "id": "p06",
+   "key": "식당·수 일치",
+   "label": "회화5 · 식당",
+   "explanation": "Stolik dla + 소유격 = ~명 자리(dla dwóch osób / dla jednej osoby) / pierogi z mięsem = 고기 피에로기(z + 조격) / woda gazowana 탄산수 · niegazowana 무탄산 — 주문할 땐 대격 -ą / są = (복수) ~이다 / na pewno = 꼭·분명히",
+   "stage": 1,
+   "examples": [
+    {
+     "tl": "Stolik dla dwóch osób?",
+     "rd": "스톨릭 들라 드부흐 오숩?",
+     "ko": "두 분 자리요?"
+    },
+    {
+     "tl": "Poproszę pierogi z mięsem.",
+     "rd": "포프로셰 피에로기 즈 미엥셈.",
+     "ko": "고기 피에로기 주세요."
+    },
+    {
+     "tl": "Niegazowaną, proszę.",
+     "rd": "니에가조바농, 프로셰.",
+     "ko": "무탄산으로 주세요."
+    },
+    {
+     "tl": "To na pewno zamawiam.",
+     "rd": "토 나 페브노 자마비암.",
+     "ko": "그럼 꼭 주문할게요."
+    }
+   ]
+  },
+  {
+   "id": "p07",
+   "key": "약속·요일·시간",
+   "label": "회화6 · 전화·약속",
+   "explanation": "Masz czas w sobotę? = 토요일에 시간 있어?(w + 대격: w sobotę · w niedzielę) / O której? = 몇 시에? → o szóstej(6시에, 서수 처격) / Może ~? = ~어때? / Chętnie = 기꺼이·좋아 / mam urodziny = 생일이야 / u babci = 할머니 댁에서 / Do zobaczenia = 또 봐",
+   "stage": 1,
+   "examples": [
+    {
+     "tl": "Masz czas w sobotę?",
+     "rd": "마슈 차스 프 소보테?",
+     "ko": "토요일에 시간 있어?"
+    },
+    {
+     "tl": "O której? — O szóstej wieczorem.",
+     "rd": "오 크투레이? — 오 슈스테이 비에초렘.",
+     "ko": "몇 시에? — 저녁 6시에."
+    },
+    {
+     "tl": "To może w niedzielę?",
+     "rd": "토 모제 브 니에지엘레?",
+     "ko": "그럼 일요일은 어때?"
+    },
+    {
+     "tl": "Do zobaczenia!",
+     "rd": "도 조바체니아!",
+     "ko": "또 봐!"
+    }
+   ]
+  },
+  {
+   "id": "p08",
+   "key": "방문·과거형 성별",
+   "label": "회화7 · 집 방문",
+   "explanation": "Wejdź = 들어와(명령) · Zdejmij buty = 신발 벗어 / Chcesz A czy B? = A 할래, B 할래? / 과거형 어미는 화자 성별: Przyniosłem(남)·Przyniosłam(여) 가져왔어, Pamiętałeś(남에게)·Pamiętałaś(여에게) 기억했어? / twój·twoja ulubiony = 네가 제일 좋아하는 / Smacznego! = 맛있게 먹어",
+   "stage": 1,
+   "examples": [
+    {
+     "tl": "Wejdź! Zdejmij buty, proszę.",
+     "rd": "베이치! 즈데이미 부티, 프로셰.",
+     "ko": "들어와! 신발은 벗어 줘."
+    },
+    {
+     "tl": "Przyniosłem ciasto.",
+     "rd": "프시니오스웸 치아스토.",
+     "ko": "케이크 가져왔어.(남성 화자)"
+    },
+    {
+     "tl": "Pamiętałeś?",
+     "rd": "파미엔타웨시?",
+     "ko": "기억했어?(남성에게)"
+    },
+    {
+     "tl": "Smacznego!",
+     "rd": "스마츠네고!",
+     "ko": "맛있게 먹어!"
+    }
+   ]
+  }
+ ]
+}
