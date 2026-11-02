@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../data/entitlement.dart';
 import '../core/theme.dart';
 import '../main.dart';
 import '../widgets/spanish_decor.dart';
@@ -80,7 +81,13 @@ class _ConversationScreenState extends State<ConversationScreen> {
                       _EpisodeTile(
                         meta: meta,
                         progress: _progress['${meta.level}/${meta.id}'] ?? (0, 0),
+                        locked: Entitlement.episodeLocked(catalog.all.indexOf(meta) + 1),
                         onTap: () async {
+                          if (Entitlement.episodeLocked(catalog.all.indexOf(meta) + 1)) {
+                            await Entitlement.showPaywall(context);
+                            if (mounted) setState(() {});
+                            return;
+                          }
                           await Navigator.push(
                             context,
                             MaterialPageRoute(builder: (_) => EpisodeScreen(meta: meta)),
@@ -99,8 +106,9 @@ class _ConversationScreenState extends State<ConversationScreen> {
 class _EpisodeTile extends StatelessWidget {
   final EpisodeMeta meta;
   final (int, int) progress;
+  final bool locked;
   final VoidCallback onTap;
-  const _EpisodeTile({required this.meta, required this.progress, required this.onTap});
+  const _EpisodeTile({required this.meta, required this.progress, required this.onTap, this.locked = false});
 
   @override
   Widget build(BuildContext context) {
@@ -132,7 +140,7 @@ class _EpisodeTile extends StatelessWidget {
             Text('$learned / $total turn', style: const TextStyle(fontSize: 11)),
           ],
         ),
-        trailing: const Icon(Icons.chevron_right),
+        trailing: Icon(locked ? Icons.lock_outline : Icons.chevron_right, color: locked ? AppColors.tintaLight : null),
       ),
     );
   }

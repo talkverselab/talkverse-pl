@@ -64,3 +64,6 @@ String trf(String template, List<Object?> args) {
   }
   return s;
 }
+
+/// 계정·결제 화면 문구(한자앱에서 옮긴 ko/en 쌍) — 한국어면 ko, 그 밖(English·日本語·中文)은 en.
+String tk(String ko, String en) => AppLangPrefs.isKo ? ko : en;

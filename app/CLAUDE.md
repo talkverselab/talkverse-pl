@@ -29,9 +29,13 @@
 - **저작권(사용자 지시 2026-11-02)**: 교재·자막 등 출판물 문장을 앱·저장소에 넣지 않는다. 책 이름·출처도 파일·커밋에 쓰지 않는다. 코퍼스는 빈도·순위 통계만. 참고 자료는 저장소 밖에 둔다.
 - `grammar/verbs_core.json` 은 없다(템플릿의 동사 활용 화면은 비어 있음 — 폴란드어 활용표를 넣을 때 추가).
 
-## 4. 계정·데이터 — Supabase 금지
+## 4. 계정·결제 — Talkverse ID + 평생 이용권 (2026-11-02, 한자앱 구성 그대로) · Supabase 금지
 
-- Supabase 는 쓰지 않는다(2026-10-26 사용자 결정). 계정·로그인·구독 = **Talkverse ID**(`https://auth.talkverse.uk`, client_id `pl`, 딥링크 `talkverse.pl://auth` 등록됨 2026-11-02 — 구현은 한자앱 `~/Hanja/hanja-app/lib/data/account.dart`·`purchase.dart` 를 복사), 학습 동기화 = `https://auth.talkverse.uk/v1/pl/…`(문서 `~/talkverse-uk/docs/talkverse-id/README.md`), 파일 = R2. 아직 앱에 로그인 화면은 없다(템플릿에 없음) — 넣을 때 위 구성으로.
+- 가이드 `~/talkverse/TALKVERSE_ID_APP_GUIDE.md`(서버·공용 클라이언트 = talkverse.uk 세션 담당). 값: client_id `pl` · 딥링크 `talkverse.pl://auth` · 이용권 lang `pl`(서버 플랜 `lang_pl_life`) · 상품 iOS `com.talkverse.pl.lifetime` / Play `lang_pl` · 번들 iOS·Android `com.talkverse.pl`.
+- 코드: `lib/data/account.dart`·`purchase.dart`(한자앱에서 복사, 상수만 바꿈 — 고칠 일은 talkverse.uk 세션에 요청), `lib/data/entitlement.dart`(무료 = 회화 앞 `freeEpisodes`=3편 + 단어·표현·빈도·문법·카드 전부, 유료 = 회화 4편부터 — **경계는 임시값, 사용자 확인 필요**), `lib/screens/login_screen.dart`·`paywall_screen.dart`, 프로필의 `_AccountSection`(로그인·로그아웃·계정 삭제·평생 이용권·구매 복원), `main.dart` 의 `Account.load()`·`Purchase.configure`. 계정·결제 문구는 `tk(ko, en)`(한국어 외 표시 언어는 영어).
+- 로그인은 **선택**(안 해도 모든 기능), 결제도 로그인 없이 됨 — 유지. Android `CallbackActivity`(scheme `talkverse.pl`), iOS `Runner/Runner.entitlements`(applesignin) + pbxproj SystemCapabilities(SignInWithApple·InAppPurchase).
+- **사용자 몫**: 개발자 포털 App ID `com.talkverse.pl` 에 Sign in with Apple capability 켜기(명령줄 자동 서명으로는 안 켜짐), App Store Connect 인앱 구입 비소모성 `com.talkverse.pl.lifetime` · Play 일회성 `lang_pl` 등록, 데모 계정 review@talkverse.uk 에 lang pl 부여(talkverse.uk 세션). 심사 문안 `docs/store/review_notes.md`·`data_safety.md`.
+- 학습 동기화(선택, 1.1) = `https://auth.talkverse.uk/v1/pl/…`. Supabase 는 쓰지 않는다(2026-10-26 사용자 결정).
 
 ## 5. 아이콘·톤
 
