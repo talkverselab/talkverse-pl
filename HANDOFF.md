@@ -29,4 +29,4 @@ _전체 다시 씀 2026-11-03. 공통 절차 = `~/talkverse/LANG_APP_REPLICATE_P
 - 회화 파이프라인(④): Grok 재작성 뒤 Gemini 검수도(`~/talkverse/ja/tools/prompts/review_gemini.md`, 결과 `data/review/<편id>_gemini.md`), 몇 편 해 보고 품질이 별로면 중단하고 한 줄 보고.
 - 결정이 필요하면 PushNotification(한 줄 + 보기), 기다리는 동안 무관한 일은 계속.
 - Grok 은 한자 세션 경유, **그림 요청만**(글 시안은 직접 씀), 결과 그림 이름은 직접 쓴 글과 겹치지 않게(`*_img.md`).
-- M6 자원: 시뮬레이터는 자기 것 1대만, 과부하 공지 오면 즉시 멈춤.
+- M6 자원(사용자 지시 2026-11-03): 시뮬레이터는 자기 것 1대만, 쓴 뒤 바로 `xcrun simctl shutdown <UDID>`. 빌드(flutter·gradle·xcodebuild)는 M6 전체 동시 2~3개까지 — 시작 전 `pgrep -f flutter_tools.snapshot | wc -l` 이 3 이상이면 1분 간격으로 기다림. 과부하 공지 오면 즉시 멈춤.
