@@ -21,5 +21,5 @@
 1. **GitHub 저장소 `talkverselab/talkverse-pl`(공개) 생성 — 사용자 결정 대기.** 만들면 `git remote add origin … && git push -u origin main`, 리포 시크릿 4개 등록(값은 Doppler), 앱 안 「앱 업데이트」가 동작하기 시작.
 2. App Store Connect 앱 레코드(번들 ID `com.talkverse.pl`, 이름 폴란드어유니버스, 한국어, SKU) — 없으면 업로드 `missingApp`. 레코드 뒤 `bash tools/ios_release.sh --no-build`.
 3. **콘텐츠 생성 금지(사용자 지시 2026-11-02, talkverse.uk 세션 전달, 일본어앱만 예외)** — 해제 전까지 회화·단어·예문·문법 설명·음성·그림을 새로 만들지 않는다. 해제되면: Grok·Gemini 교차 검수 결과 반영, L2(R2)·단어 확장, 성별판(여성 학습자) 치환, 절벽 R 열 연결(`DIALOGUE_PL.md`).
-4. Talkverse ID 로그인·동기화 붙이기(`app/CLAUDE.md` §4) — 뼈대 작업이라 금지와 무관.
+4. **Talkverse ID 로그인 + 스토어 평생 이용권 — 착수 보류**(2026-11-02 talkverse.uk 세션 전달: 사용자가 한자 앱 TestFlight 50 에서 먼저 검증한 뒤 재공지). 가이드 `~/talkverse/TALKVERSE_ID_APP_GUIDE.md`. 값 4개는 talkverse.uk 세션에 보냄: client_id `pl` · 딥링크 `talkverse.pl://auth` · 이용권 lang `pl`(iOS `com.talkverse.pl.lifetime` / Android `lang_pl`, 플랜 `lang_pl_life`) · 번들 iOS·Android `com.talkverse.pl`. 재개 시 한자앱 account/purchase/login/paywall/entitlement 복사(문구는 `tr()` 체계로), 무료·유료 경계는 사용자에게 확인(지금 앱엔 유료 구분이 없음), App ID Sign in with Apple capability 는 사용자가 포털에서.
 5. 폰에서 폴란드어 TTS 음성 유무 확인(없으면 소리 없음).
