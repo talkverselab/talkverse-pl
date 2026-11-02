@@ -29,3 +29,6 @@
 - **Android 빌드 2 실패**: `flutter_secure_storage ^11.2` 가 win32 6 을 요구해 `package_info_plus` 를 ^8 → ^10.2.2 로 올렸더니 `GeneratedPluginRegistrant.java` 가 옛 클래스(`dev.fluttercommunity.plus.packageinfo.PackageInfoPlugin`)를 가리킴 → 재개 시 `flutter clean && flutter pub get` 후 다시 빌드, 그래도 같으면 package_info_plus 10 의 Android 클래스명 확인(`lib/services/update_service.dart` API 도 확인).
 - M6 메모리 부족(talkverse.uk 세션 긴급 연락)으로 빌드·iOS 를 멈추고 대기 중. Zealot 빌드 2·iOS 업로드는 아직 안 함.
 
+### 회화 파이프라인 메모(④ — 회화 작성 지시가 있을 때)
+- 2026-11-02 사용자 지시(일본어앱 세션 전달): 폴란드어 회화는 **Grok 재작성 뒤 Gemini 검수도** 받는다 — 틀 `~/talkverse/ja/tools/prompts/review_gemini.md`, 결과 `data/review/<편id>_gemini.md`. 몇 편 해 보고 품질이 별로면 중단해도 되며, 그때 사용자에게 "몇 편 해 봤고 이래서 중단" 한 줄 보고. 나머지는 `~/talkverse/LANG_APP_REPLICATE_PROMPT.md` §12 그대로.
+
