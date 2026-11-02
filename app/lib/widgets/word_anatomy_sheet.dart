@@ -1,0 +1,84 @@
+import 'package:flutter/material.dart';
+
+import '../core/l10n.dart';
+import '../core/platform.dart';
+import '../core/theme.dart';
+import '../services/art_service.dart';
+import '../services/tts_service.dart';
+
+/// 「낱말 해부」 시트(UX 시안 pl-01 §2-A) — 캡션의 낱말을 누르면 아래에서 올라온다.
+/// 폴란드어 7격 칩 + 한국어 조사 대응. 낱말별 사전형·격 데이터는 콘텐츠 작업(사용자 지시 뒤)에서 채우므로,
+/// 지금은 낱말·듣기·단어 그림·격 체계 안내만 보이고 「사전형·지금 격」 칸은 '준비 중'.
+class WordAnatomySheet extends StatelessWidget {
+  final String word;
+  const WordAnatomySheet({super.key, required this.word});
+
+  static Future<void> show(BuildContext context, String word) => showModalBottomSheet(
+        context: context,
+        showDragHandle: true,
+        backgroundColor: AppColors.washi,
+        isScrollControlled: true,
+        builder: (_) => WordAnatomySheet(word: word),
+      );
+
+  /// 7격 — 폴란드어 이름 · 한국어 · 대응 조사.
+  static const cases = <(String, String, String)>[
+    ('Mianownik', '주격', '~이/가'),
+    ('Dopełniacz', '소유격', '~의 · ~이 없다'),
+    ('Celownik', '여격', '~에게'),
+    ('Biernik', '대격', '~을/를'),
+    ('Narzędnik', '조격', '~로 · ~와 함께'),
+    ('Miejscownik', '처격', '~에서(전치사와)'),
+    ('Wołacz', '호격', '~야! (부를 때)'),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    return SafeArea(
+      top: false,
+      child: SingleChildScrollView(
+        padding: EdgeInsets.fromLTRB(20, 0, 20, 20 + bottomInset(context)),
+        child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+          Row(children: [
+            Expanded(child: Text(word, style: const TextStyle(fontSize: 26, fontWeight: FontWeight.w800, color: AppColors.sumi))),
+            IconButton(onPressed: () => TtsService.instance.speak(word), icon: const Icon(Icons.volume_up, color: AppColors.beni)),
+          ]),
+          const SizedBox(height: 6),
+          _row(tr('사전형'), tr('준비 중 — 단어 데이터가 들어오면 여기에')),
+          _row(tr('지금 격'), tr('준비 중')),
+          const SizedBox(height: 12),
+          Text(tr('폴란드어 7격 — 한국어 조사로'), style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.muted)),
+          const SizedBox(height: 8),
+          Wrap(spacing: 6, runSpacing: 6, children: [
+            for (final (pl, ko, josa) in cases)
+              Container(
+                padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
+                decoration: BoxDecoration(color: AppColors.washi, border: Border.all(color: AppColors.line), borderRadius: BorderRadius.circular(18)),
+                child: Text('$pl · $ko $josa', style: const TextStyle(fontSize: 12, color: AppColors.sumi)),
+              ),
+          ]),
+          const SizedBox(height: 14),
+          FutureBuilder<MapEntry<String, String>?>(
+            future: ArtService.instance.urlInText(word),
+            builder: (context, s) {
+              final url = s.data?.value;
+              if (url == null) return const SizedBox.shrink();
+              return ClipRRect(
+                borderRadius: BorderRadius.circular(14),
+                child: AspectRatio(aspectRatio: 1.6, child: Image.network(url, fit: BoxFit.cover, errorBuilder: (_, _, _) => const SizedBox.shrink())),
+              );
+            },
+          ),
+        ]),
+      ),
+    );
+  }
+
+  Widget _row(String k, String v) => Padding(
+        padding: const EdgeInsets.symmetric(vertical: 3),
+        child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+          SizedBox(width: 64, child: Text(k, style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.muted))),
+          Expanded(child: Text(v, style: const TextStyle(fontSize: 13.5, color: AppColors.sumiLight))),
+        ]),
+      );
+}

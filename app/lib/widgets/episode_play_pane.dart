@@ -11,7 +11,9 @@ import '../services/achievement_service.dart';
 import '../services/art_service.dart';
 import '../services/dialogue_service.dart';
 import '../services/learner_prefs.dart';
+import '../services/gender_form.dart';
 import '../services/tts_service.dart';
+import 'word_anatomy_sheet.dart';
 import 'achievement_desk.dart';
 
 /// 「모든 문장 듣기」 재생 패널 — 일본어앱 Grok UXUI 시안 02 「만화책 읽기형」을 옮김(2026-11-02, 일본어앱 `data/review/uxui/sian_02.md`).
@@ -36,6 +38,10 @@ class _EpisodePlayPaneState extends State<EpisodePlayPane> {
   double _rate = 1.0; // 0.75 / 1.0 / 1.25
   bool _showGloss = false;
   bool _showRd = true;
+  final Map<int, bool> _flip = {}; // 「나라면?」 성별 칩 — 턴 번호별로 프로필 성별과 반대 판 보기
+
+  /// 이 턴을 여성판으로 보일지(성별로 어미가 바뀌는 턴만).
+  bool _female(DialogueTurn t) => GenderForm.applies(t.tags) && (LearnerPrefs.isFemale != (_flip[t.num] ?? false));
   bool _showKo = true;
   int _session = 0; // 재생 루프 세대(중단 판별)
   bool _done = false; // 완주 연출 표시
@@ -106,7 +112,7 @@ class _EpisodePlayPaneState extends State<EpisodePlayPane> {
   }
 
   String _ttsText(DialogueTurn t) {
-    return t.tl.replaceAll(RegExp(r'\([^)]*\)'), '').replaceAll(RegExp(r'\{[a-z_]+\}'), '').trim();
+    return GenderForm.pl(t.tl, female: _female(t)).replaceAll(RegExp(r'\([^)]*\)'), '').replaceAll(RegExp(r'\{[a-z_]+\}'), '').trim();
   }
 
   String _gender(String sp) => d.voiceGender(sp); // 지금 회화는 화자 성별이 데이터에 정해져 있다(A Mark 남 · B Sari 여)
@@ -123,8 +129,10 @@ class _EpisodePlayPaneState extends State<EpisodePlayPane> {
       showKo: _showKo,
       onTap: (i) => _goto(i, play: true),
       onSpeak: _speakOne,
+      female: _female,
+      onFlip: (t) => setState(() => _flip[t.num] = !(_flip[t.num] ?? false)),
     );
-    final cut = _CutPanel(d: d, turn: turn, showGloss: _showGloss, showRd: _showRd, showKo: _showKo, onSpeak: () => _speakOne(turn));
+    final cut = _CutPanel(d: d, turn: turn, showGloss: _showGloss, showRd: _showRd, showKo: _showKo, female: _female(turn), onSpeak: () => _speakOne(turn));
     final controls = _ControlBar(
       playing: _playing,
       index: _i,
@@ -134,6 +142,7 @@ class _EpisodePlayPaneState extends State<EpisodePlayPane> {
       showRd: _showRd,
       showKo: _showKo,
       hasRd: d.turns.any((t) => t.rd.isNotEmpty),
+      hasGloss: d.turns.any((t) => t.gloss.isNotEmpty),
       onPlay: _playing ? _pause : _play,
       onSeek: (v) => _goto(v),
       onRate: () => setState(() => _rate = _rate >= 1.25 ? 0.75 : (_rate + 0.25)),
@@ -185,7 +194,9 @@ class _Script extends StatelessWidget {
   final bool showGloss, showRd, showKo;
   final void Function(int) onTap;
   final void Function(DialogueTurn) onSpeak;
-  const _Script({required this.d, required this.current, required this.keys, required this.showGloss, required this.showRd, required this.showKo, required this.onTap, required this.onSpeak});
+  final bool Function(DialogueTurn) female;
+  final void Function(DialogueTurn) onFlip;
+  const _Script({required this.d, required this.current, required this.keys, required this.showGloss, required this.showRd, required this.showKo, required this.onTap, required this.onSpeak, required this.female, required this.onFlip});
 
   @override
   Widget build(BuildContext context) {
@@ -235,13 +246,14 @@ class _Script extends StatelessWidget {
                     const SizedBox(width: 8),
                     Expanded(
                       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                        Text(LearnerPrefs.fill(t.tl), style: TextStyle(fontSize: on ? 16.5 : 15, fontWeight: FontWeight.w800, color: AppColors.sumi, height: 1.35)),
+                        _GenderText(LearnerPrefs.fill(GenderForm.pl(t.tl, female: female(t))), style: TextStyle(fontSize: on ? 16.5 : 15, fontWeight: FontWeight.w800, color: AppColors.sumi, height: 1.35)),
                         if (showGloss && t.gloss.isNotEmpty && t.gloss != t.tl) Text(t.gloss, style: const TextStyle(fontSize: 11, color: AppColors.ai, fontWeight: FontWeight.w600)),
-                        if (showRd && t.rd.isNotEmpty) Text(LearnerPrefs.fill(t.rd, ko: true), style: const TextStyle(fontSize: 11.5, color: AppColors.muted)),
+                        if (showRd && t.rd.isNotEmpty) Text(LearnerPrefs.fill(GenderForm.rd(t.rd, female: female(t)), ko: true), style: const TextStyle(fontSize: 11.5, color: AppColors.muted)),
                         if (showKo) Text(LearnerPrefs.fill(t.ko, ko: true), style: const TextStyle(fontSize: 12.5, color: AppColors.sumiLight, height: 1.35)),
                         if (on && t.note.isNotEmpty) Padding(padding: const EdgeInsets.only(top: 4), child: Text('💡 ${t.note}', style: const TextStyle(fontSize: 11, color: AppColors.beniDeep, height: 1.35))),
                       ]),
                     ),
+                    if (GenderForm.applies(t.tags)) _GenderChip(female: female(t), onTap: () => onFlip(t)),
                     IconButton(
                       visualDensity: VisualDensity.compact,
                       onPressed: () => onSpeak(t),
@@ -278,7 +290,8 @@ class _CutPanel extends StatelessWidget {
   final DialogueTurn turn;
   final bool showGloss, showRd, showKo;
   final VoidCallback onSpeak;
-  const _CutPanel({required this.d, required this.turn, required this.showGloss, required this.showRd, required this.showKo, required this.onSpeak});
+  final bool female;
+  const _CutPanel({required this.d, required this.turn, required this.showGloss, required this.showRd, required this.showKo, required this.female, required this.onSpeak});
 
   @override
   Widget build(BuildContext context) {
@@ -299,7 +312,7 @@ class _CutPanel extends StatelessWidget {
           ),
         Expanded(child: SceneCut(dialogue: d, turn: turn, bubble: true)),
         const SizedBox(height: 10),
-        _Caption(d: d, turn: turn, showGloss: showGloss, showRd: showRd, showKo: showKo, onSpeak: onSpeak),
+        _Caption(d: d, turn: turn, showGloss: showGloss, showRd: showRd, showKo: showKo, female: female, onSpeak: onSpeak),
       ]),
     );
   }
@@ -311,7 +324,8 @@ class _Caption extends StatelessWidget {
   final DialogueTurn turn;
   final bool showGloss, showRd, showKo;
   final VoidCallback onSpeak;
-  const _Caption({required this.d, required this.turn, required this.showGloss, required this.showRd, required this.showKo, required this.onSpeak});
+  final bool female;
+  const _Caption({required this.d, required this.turn, required this.showGloss, required this.showRd, required this.showKo, required this.female, required this.onSpeak});
 
   @override
   Widget build(BuildContext context) {
@@ -326,9 +340,10 @@ class _Caption extends StatelessWidget {
         child: Row(crossAxisAlignment: CrossAxisAlignment.center, children: [
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Text(LearnerPrefs.fill(turn.tl), style: TextStyle(fontSize: wide ? 20 : 17, fontWeight: FontWeight.w800, color: AppColors.sumi, height: 1.35)),
+              // 낱말을 누르면 「낱말 해부」 시트(UX 시안 pl-01 §2-A)
+              _TappableWords(LearnerPrefs.fill(GenderForm.pl(turn.tl, female: female)), style: TextStyle(fontSize: wide ? 20 : 17, fontWeight: FontWeight.w800, color: AppColors.sumi, height: 1.35)),
               if (showGloss && turn.gloss.isNotEmpty && turn.gloss != turn.tl) Text(turn.gloss, style: const TextStyle(fontSize: 12, color: AppColors.ai, fontWeight: FontWeight.w600)),
-              if (showRd && turn.rd.isNotEmpty) Text(LearnerPrefs.fill(turn.rd, ko: true), style: const TextStyle(fontSize: 12.5, color: AppColors.muted)),
+              if (showRd && turn.rd.isNotEmpty) Text(LearnerPrefs.fill(GenderForm.rd(turn.rd, female: female), ko: true), style: const TextStyle(fontSize: 12.5, color: AppColors.muted)),
               if (showKo) Padding(padding: const EdgeInsets.only(top: 2), child: Text(LearnerPrefs.fill(turn.ko, ko: true), style: const TextStyle(fontSize: 13.5, color: AppColors.sumiLight, height: 1.35))),
             ]),
           ),
@@ -341,7 +356,7 @@ class _Caption extends StatelessWidget {
 
 /// 하단 고정 컨트롤: ▶ 재생 · 진행 슬라이더 · 속도 · 자막 단계.
 class _ControlBar extends StatelessWidget {
-  final bool playing, showGloss, showRd, showKo, hasRd;
+  final bool playing, showGloss, showRd, showKo, hasRd, hasGloss;
   final int index, total;
   final double rate;
   final VoidCallback onPlay, onRate, onGloss, onRd, onKo;
@@ -353,6 +368,7 @@ class _ControlBar extends StatelessWidget {
     required this.rate,
     required this.showGloss,
     required this.showRd,
+    required this.hasGloss,
     required this.showKo,
     required this.hasRd,
     required this.onPlay,
@@ -406,7 +422,7 @@ class _ControlBar extends StatelessWidget {
       Text(tr('자막'), style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w800, color: AppColors.sumi)),
       const SizedBox(width: 4),
       chip('Polski', true, null, fixed: true),
-      chip('단어 뜻', showGloss, onGloss),
+      if (hasGloss) chip('단어 뜻', showGloss, onGloss),
       if (hasRd) chip('독음', showRd, onRd),
       chip('한국어', showKo, onKo),
     ]);
@@ -558,5 +574,66 @@ class _SceneCard extends StatelessWidget {
         ]),
       );
     });
+  }
+}
+
+
+/// 성별로 바뀐 어미(łam·łaś·pani)를 장밋빛으로.
+class _GenderText extends StatelessWidget {
+  final String text;
+  final TextStyle style;
+  const _GenderText(this.text, {required this.style});
+  @override
+  Widget build(BuildContext context) {
+    final spans = <TextSpan>[];
+    var last = 0;
+    for (final m in GenderForm.changed.allMatches(text)) {
+      if (m.start > last) spans.add(TextSpan(text: text.substring(last, m.start)));
+      spans.add(TextSpan(text: m.group(0), style: const TextStyle(color: AppColors.beni)));
+      last = m.end;
+    }
+    if (last < text.length) spans.add(TextSpan(text: text.substring(last)));
+    return Text.rich(TextSpan(style: style, children: spans));
+  }
+}
+
+/// 「나라면?」 ♂/♀ 칩 — 누르면 다른 성별 문장으로.
+class _GenderChip extends StatelessWidget {
+  final bool female;
+  final VoidCallback onTap;
+  const _GenderChip({required this.female, required this.onTap});
+  @override
+  Widget build(BuildContext context) => Tooltip(
+        message: tr('성별에 따라 어미가 바뀌는 문장'),
+        child: InkWell(
+          onTap: onTap,
+          borderRadius: BorderRadius.circular(12),
+          child: Container(
+            margin: const EdgeInsets.only(top: 6),
+            padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 3),
+            decoration: BoxDecoration(color: AppColors.beni.withValues(alpha: 0.08), border: Border.all(color: AppColors.beni.withValues(alpha: 0.5)), borderRadius: BorderRadius.circular(12)),
+            child: Text(female ? '♂ ·♀●' : '♂● · ♀', style: const TextStyle(fontSize: 11.5, fontWeight: FontWeight.w800, color: AppColors.beniDeep)),
+          ),
+        ),
+      );
+}
+
+/// 낱말마다 누를 수 있는 문장(캡션).
+class _TappableWords extends StatelessWidget {
+  final String text;
+  final TextStyle style;
+  const _TappableWords(this.text, {required this.style});
+  @override
+  Widget build(BuildContext context) {
+    final parts = RegExp(r"[\p{L}'-]+|[^\p{L}'-]+", unicode: true).allMatches(text).map((m) => m.group(0)!).toList();
+    return Wrap(children: [
+      for (final p in parts)
+        RegExp(r"\p{L}", unicode: true).hasMatch(p)
+            ? InkWell(
+                onTap: () => WordAnatomySheet.show(context, p.toLowerCase()),
+                child: Text(p, style: style.copyWith(decoration: TextDecoration.underline, decorationColor: AppColors.line, decorationStyle: TextDecorationStyle.dotted)),
+              )
+            : Text(p, style: style),
+    ]);
   }
 }
