@@ -155,7 +155,7 @@ class HomeScreen extends StatelessWidget {
                           Row(
                             children: const [
                               Text(
-                                '¡Hola!',
+                                'Cześć!',
                                 style: TextStyle(
                                   fontSize: 28,
                                   fontWeight: FontWeight.w700,
@@ -318,7 +318,7 @@ class _TodayMissionState extends State<_TodayMission> {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Text(
-              meta.level == 'L1' ? 'PRINCIPIANTE 1' : meta.level,
+              meta.level == 'L1' ? 'R1 · POCZĄTEK' : meta.level,
               style: const TextStyle(
                 color: AppColors.gualdaBright,
                 fontSize: 11,
@@ -337,7 +337,7 @@ class _TodayMissionState extends State<_TodayMission> {
             ),
             const SizedBox(height: 2),
             Text(
-              trf('Minjun & Lucía 스토리 {0}', [meta.emoji]),
+              trf('민수 & 카시아 이야기 {0}', [meta.emoji]),
               style: TextStyle(color: AppColors.cal.withValues(alpha: 0.85), fontSize: 12),
             ),
             const SizedBox(height: 12),
@@ -352,7 +352,7 @@ class _TodayMissionState extends State<_TodayMission> {
             ),
             const SizedBox(height: 6),
             Text(
-              '$_learned / $_total turn',
+              trf('{0} / {1}턴', [_learned, _total]),
               style: const TextStyle(color: AppColors.cal, fontSize: 11, fontWeight: FontWeight.w600),
             ),
           ],

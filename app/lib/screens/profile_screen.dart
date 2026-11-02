@@ -53,7 +53,7 @@ class ProfileScreen extends StatelessWidget {
                       ),
                       SizedBox(height: 4),
                       Text(
-                        tr('Día 1 · 입문 (A1)'),
+                        tr('R1 · 입문'),
                         style: TextStyle(
                           color: AppColors.gualdaBright,
                           fontSize: 13,
@@ -141,7 +141,7 @@ class ProfileScreen extends StatelessWidget {
           const SizedBox(height: 6),
           Center(
             child: Text(
-              'Übung macht den Meister',
+              'Ćwiczenie czyni mistrza',
               style: TextStyle(
                 color: AppColors.tintaLight,
                 fontSize: 11,
@@ -186,48 +186,51 @@ class _SettingsGroup extends StatelessWidget {
         borderRadius: BorderRadius.circular(8),
         border: Border.all(color: AppColors.gualda.withValues(alpha: 0.5)),
       ),
-      child: Column(
-        children: [
-          for (var i = 0; i < items.length; i++) ...[
-            ListTile(
-              onTap: items[i].onTap,
-              leading: Container(
-                width: 32,
-                height: 32,
-                decoration: BoxDecoration(
-                  color: AppColors.rojo.withValues(alpha: 0.1),
-                  borderRadius: BorderRadius.circular(6),
-                  border: Border.all(color: AppColors.rojo, width: 0.8),
+      child: Material(
+        type: MaterialType.transparency, // ListTile 잉크가 Container 배경 위에 보이게
+        child: Column(
+          children: [
+            for (var i = 0; i < items.length; i++) ...[
+              ListTile(
+                onTap: items[i].onTap,
+                leading: Container(
+                  width: 32,
+                  height: 32,
+                  decoration: BoxDecoration(
+                    color: AppColors.rojo.withValues(alpha: 0.1),
+                    borderRadius: BorderRadius.circular(6),
+                    border: Border.all(color: AppColors.rojo, width: 0.8),
+                  ),
+                  child: Icon(items[i].icon, color: AppColors.rojo, size: 18),
                 ),
-                child: Icon(items[i].icon, color: AppColors.rojo, size: 18),
-              ),
-              title: Text(
-                items[i].title,
-                style: const TextStyle(
-                  fontWeight: FontWeight.w700,
-                  color: AppColors.tinta,
+                title: Text(
+                  items[i].title,
+                  style: const TextStyle(
+                    fontWeight: FontWeight.w700,
+                    color: AppColors.tinta,
+                  ),
+                ),
+                subtitle: Text(
+                  items[i].subtitle,
+                  style: const TextStyle(
+                    color: AppColors.tintaLight,
+                    fontSize: 11,
+                  ),
+                ),
+                trailing: const Icon(
+                  Icons.chevron_right,
+                  color: AppColors.rojo,
+                  size: 18,
                 ),
               ),
-              subtitle: Text(
-                items[i].subtitle,
-                style: const TextStyle(
-                  color: AppColors.tintaLight,
-                  fontSize: 11,
+              if (i < items.length - 1)
+                Container(
+                  height: 0.5,
+                  color: AppColors.gualda.withValues(alpha: 0.3),
                 ),
-              ),
-              trailing: const Icon(
-                Icons.chevron_right,
-                color: AppColors.rojo,
-                size: 18,
-              ),
-            ),
-            if (i < items.length - 1)
-              Container(
-                height: 0.5,
-                color: AppColors.gualda.withValues(alpha: 0.3),
-              ),
+            ],
           ],
-        ],
+        ),
       ),
     );
   }
@@ -379,23 +382,32 @@ class _LearnerSection extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => ValueListenableBuilder<String>(
-        valueListenable: LearnerPrefs.name,
-        builder: (context, name, _) => ValueListenableBuilder<String>(
-          valueListenable: LearnerPrefs.gender,
-          builder: (context, gender, _) => _SettingsGroup(items: [
-            _SettingItem(
-                icon: Icons.badge_outlined,
-                title: tr('이름'),
-                subtitle: name.isNotEmpty ? trf('{0} — 회화 속 「나」로 나와요', [name]) : tr('없음 — 회화에서 「나」로 보여요'),
-                onTap: () => _editName(context)),
-            _SettingItem(
-                icon: gender == 'female' ? Icons.face_3 : Icons.face,
-                title: tr('성별'),
-                subtitle: gender == 'female' ? tr('여성 — 탭하면 남성') : tr('남성 — 탭하면 여성'),
-                onTap: () => LearnerPrefs.setGender(gender == 'female' ? 'male' : 'female')),
-          ]),
-        ),
-      );
+    valueListenable: LearnerPrefs.name,
+    builder: (context, name, _) => ValueListenableBuilder<String>(
+      valueListenable: LearnerPrefs.gender,
+      builder: (context, gender, _) => _SettingsGroup(
+        items: [
+          _SettingItem(
+            icon: Icons.badge_outlined,
+            title: tr('이름'),
+            subtitle: name.isNotEmpty
+                ? trf('{0} — 회화 속 「나」로 나와요', [name])
+                : tr('없음 — 회화에서 「나」로 보여요'),
+            onTap: () => _editName(context),
+          ),
+          _SettingItem(
+            icon: gender == 'female' ? Icons.face_3 : Icons.face,
+            title: tr('성별'),
+            subtitle: gender == 'female'
+                ? tr('여성 — 탭하면 남성')
+                : tr('남성 — 탭하면 여성'),
+            onTap: () =>
+                LearnerPrefs.setGender(gender == 'female' ? 'male' : 'female'),
+          ),
+        ],
+      ),
+    ),
+  );
 
   Future<void> _editName(BuildContext context) async {
     final c = TextEditingController(text: LearnerPrefs.name.value);
@@ -403,10 +415,20 @@ class _LearnerSection extends StatelessWidget {
       context: context,
       builder: (ctx) => AlertDialog(
         title: Text(tr('이름')),
-        content: TextField(controller: c, autofocus: true, decoration: InputDecoration(hintText: tr('회화에서 불릴 이름'))),
+        content: TextField(
+          controller: c,
+          autofocus: true,
+          decoration: InputDecoration(hintText: tr('회화에서 불릴 이름')),
+        ),
         actions: [
-          TextButton(onPressed: () => Navigator.pop(ctx), child: Text(tr('취소'))),
-          TextButton(onPressed: () => Navigator.pop(ctx, c.text), child: Text(tr('저장'))),
+          TextButton(
+            onPressed: () => Navigator.pop(ctx),
+            child: Text(tr('취소')),
+          ),
+          TextButton(
+            onPressed: () => Navigator.pop(ctx, c.text),
+            child: Text(tr('저장')),
+          ),
         ],
       ),
     );

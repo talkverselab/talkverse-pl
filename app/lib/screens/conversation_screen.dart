@@ -137,7 +137,7 @@ class _EpisodeTile extends StatelessWidget {
               ),
             ),
             const SizedBox(height: 4),
-            Text('$learned / $total turn', style: const TextStyle(fontSize: 11)),
+            Text(trf('{0} / {1}턴', [learned, total]), style: const TextStyle(fontSize: 11)),
           ],
         ),
         trailing: Icon(locked ? Icons.lock_outline : Icons.chevron_right, color: locked ? AppColors.tintaLight : null),

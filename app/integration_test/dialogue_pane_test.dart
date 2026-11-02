@@ -49,7 +49,7 @@ void main() {
     await wait(t, 1200);
     await shot(t, '03_topic_list');
 
-    await t.tap(find.textContaining('첫 만남').first);
+    await t.tap(find.text('첫 만남').last); // 홈 「오늘의 학습」 카드 말고 오른쪽 칸 편 목록
     await wait(t, 1500);
     await shot(t, '04_reader');
 
