@@ -23,3 +23,9 @@
 3. **콘텐츠 생성 금지(사용자 지시 2026-11-02, talkverse.uk 세션 전달, 일본어앱만 예외)** — 해제 전까지 회화·단어·예문·문법 설명·음성·그림을 새로 만들지 않는다. 해제되면: Grok·Gemini 교차 검수 결과 반영, L2(R2)·단어 확장, 성별판(여성 학습자) 치환, 절벽 R 열 연결(`DIALOGUE_PL.md`).
 4. **Talkverse ID 로그인 + 평생 이용권 — 붙임(2026-11-02, 보류 해제 뒤 착수)**: `app/CLAUDE.md` §4. 남은 것 = 사용자: App ID Sign in with Apple capability, ASC 인앱 구입 `com.talkverse.pl.lifetime`·Play `lang_pl` 등록, **무료·유료 경계 확인**(임시 = 회화 3편 무료) / talkverse.uk 세션: client_id·딥링크·번들 등록(값 보냄), 데모 계정 lang pl 부여, 폴란드어앱 개인정보처리방침 페이지(`/pl/privacy/` 404) / 서버 영수증 검증은 `/providers` `purchases` 가 false 인 동안 기기 안에서만 잠금 해제.
 5. 폰에서 폴란드어 TTS 음성 유무 확인(없으면 소리 없음).
+
+### 2026-11-02 늦게 — 로그인·결제 붙인 뒤 빌드 중단(사용자 지시 대기)
+- 코드·설정 커밋 `78182fe`(+ 생성 파일 커밋). `dart analyze` 0 · `flutter test` 통과.
+- **Android 빌드 2 실패**: `flutter_secure_storage ^11.2` 가 win32 6 을 요구해 `package_info_plus` 를 ^8 → ^10.2.2 로 올렸더니 `GeneratedPluginRegistrant.java` 가 옛 클래스(`dev.fluttercommunity.plus.packageinfo.PackageInfoPlugin`)를 가리킴 → 재개 시 `flutter clean && flutter pub get` 후 다시 빌드, 그래도 같으면 package_info_plus 10 의 Android 클래스명 확인(`lib/services/update_service.dart` API 도 확인).
+- M6 메모리 부족(talkverse.uk 세션 긴급 연락)으로 빌드·iOS 를 멈추고 대기 중. Zealot 빌드 2·iOS 업로드는 아직 안 함.
+
