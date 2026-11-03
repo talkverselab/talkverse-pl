@@ -30,3 +30,6 @@ _전체 다시 씀 2026-11-03. 공통 절차 = `~/talkverse/LANG_APP_REPLICATE_P
 - 결정이 필요하면 PushNotification(한 줄 + 보기), 기다리는 동안 무관한 일은 계속.
 - Grok 은 한자 세션 경유, **그림 요청만**(글 시안은 직접 씀), 결과 그림 이름은 직접 쓴 글과 겹치지 않게(`*_img.md`).
 - M6 자원(사용자 지시 2026-11-03): 시뮬레이터는 자기 것 1대만, 쓴 뒤 바로 `xcrun simctl shutdown <UDID>`. 빌드(flutter·gradle·xcodebuild)는 M6 전체 동시 2~3개까지 — 시작 전 `pgrep -f flutter_tools.snapshot | wc -l` 이 3 이상이면 1분 간격으로 기다림. 과부하 공지 오면 즉시 멈춤.
+- Grok·Gemini 직접 쓸 때(사용자 지시 2026-11-03): 로그인 원본 M4 `~/chrome-grok`, 쿠키 복사는 **M4 안에서만**(`~/chrome-grok-pl/Default/`), M4 에서 자기 포트(`GROK_CHROME_PORTS.md`)로 띄우고 M6 에선 `ssh -fN -L <로컬>:127.0.0.1:<포트> macmini4` 터널, 첨부는 M4 `/tmp/grok_att/pl/` 로 scp. 상세 `~/talkverse/GROK_M4_LOGIN.md`, 예 `~/talkverse/ko/tools/grok_base.py`. **미리 켜 두지 말 것**(사용자 지시 때만), 한 번에 한 작업·연 탭은 닫고·끝나면 Chrome 끄기. (그림 요청은 지금처럼 한자 세션 경유.)
+- 회화 반전 비율(공통 원칙 §9, 2026-11-03): 카오스 30% 이상 · 심쿵 많이(연애·플러팅 편마다 한 줄, 여성 주도 편 더 많이) · 편마다 `twist_type`(chaos·slip·reveal·emotion·ignore) · 새 편은 왕초보·초급 위주 · 그림 = A·B 쌍 1컷(말풍선·글자 없음, `CHARACTERS.md` 시트 첨부). 지금 R1 7편은 twist 만 있고 twist_type 없음 — 회화 작업 때 붙인다.
+
