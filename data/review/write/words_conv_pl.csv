@@ -1,0 +1,66 @@
+rank,word,pos,gender,ko,freq,cum_pct,region,cefr
+3001,złoty,noun,m,즈워티(폴란드 화폐),,,Conv,A1
+3002,kilo,noun,n,킬로(그램),,,Conv,A1
+360,miło,adv,,반갑게 · 기쁘게(miło mi 반갑습니다),,,Conv,A1
+1238,miesiąc,noun,m,달 · 월,,,Conv,A1
+3003,jabłko,noun,n,사과,,,Conv,A1
+3004,gruszka,noun,f,배(과일),,,Conv,A1
+3005,sernik,noun,m,세르니크(폴란드 치즈케이크),,,Conv,A1
+3006,szarlotka,noun,f,샤를로트카(사과 케이크),,,Conv,A1
+3007,karta,noun,f,카드,,,Conv,A1
+3008,rynek,noun,m,시장 · (중앙) 광장,,,Conv,A1
+3009,minuta,noun,f,분(시간),,,Conv,A1
+672,wieczór,noun,m,저녁,,,Conv,A1
+1075,osoba,noun,f,사람 · ~명,,,Conv,A1
+3010,pieróg,noun,m,피에로기(만두),,,Conv,A1
+3011,sobota,noun,f,토요일,,,Conv,A1
+3012,szósty,num,,여섯 번째,,,Conv,A1
+3013,niedziela,noun,f,일요일,,,Conv,A1
+100,prawda,noun,f,사실 · (문미) 그렇지?,,,Conv,A1
+226,skąd,adv,,어디서(부터),,,Conv,A1
+2157,uczyć,verb,,가르치다 · (się) 배우다,,,Conv,A1
+782,myśleć,verb,,생각하다,,,Conv,A1
+697,rok,noun,m,해 · 년,,,Conv,A1
+3014,kosztować,verb,,값이 ~이다,,,Conv,A1
+691,pół,num,,반 · 절반,,,Conv,A1
+1234,skończyć,verb,,끝내다 · (się) 다 떨어지다,,,Conv,A1
+872,szkoda,noun,f,아쉽다 · 유감,,,Conv,A1
+3015,widzenie,noun,n,봄(do widzenia 안녕히 가세요),,,Conv,A1
+1718,podać,verb,,건네다 · (음식을) 내다,,,Conv,A1
+3016,mleko,noun,n,우유,,,Conv,A1
+215,miejsce,noun,n,자리 · 장소,,,Conv,A1
+3017,osiemnaście,num,,열여덟,,,Conv,A1
+3018,gotówka,noun,f,현금,,,Conv,A1
+3019,główny,adj,,주요한 · 중앙의,,,Conv,A1
+201,potem,adv,,그다음에,,,Conv,A1
+1859,lewo,noun,n,왼쪽(w lewo 왼쪽으로),,,Conv,A1
+3020,pieszo,adv,,걸어서,,,Conv,A1
+3021,tramwaj,noun,m,트램(전차),,,Conv,A1
+45,pan,noun,m,~씨(남성) · 선생님,,,Conv,A1
+1284,miły,adj,,친절한 · 즐거운,,,Conv,A1
+3022,stolik,noun,m,(식당) 테이블,,,Conv,A1
+3023,menu,noun,n,메뉴,,,Conv,A1
+3024,mięso,noun,n,고기,,,Conv,A1
+3025,gazowany,adj,,탄산이 든,,,Conv,A1
+3026,niegazowany,adj,,탄산 없는,,,Conv,A1
+258,pewno,adv,,(na pewno) 분명히,,,Conv,A1
+3027,zamawiać,verb,,주문하다,,,Conv,A1
+3028,planować,verb,,계획하다,,,Conv,A1
+3029,kino,noun,n,영화관,,,Conv,A1
+1631,chętnie,adv,,기꺼이,,,Conv,A1
+1470,urodziny,noun,pl,생일,,,Conv,A1
+2115,babcia,noun,f,할머니,,,Conv,A1
+293,problem,noun,m,문제,,,Conv,A1
+2210,idealnie,adv,,완벽하게,,,Conv,A1
+3030,zobaczenie,noun,n,봄(do zobaczenia 또 봐요),,,Conv,A1
+730,wejść,verb,,들어가다,,,Conv,A1
+3031,zdjąć,verb,,벗다 · 떼다,,,Conv,A1
+3032,but,noun,m,신발,,,Conv,A1
+221,jasne,adv,,물론 · 알겠어,,,Conv,A1
+1396,mieszkanie,noun,n,아파트 · 집,,,Conv,A1
+3033,herbata,noun,f,차(음료),,,Conv,A1
+2313,przynieść,verb,,가져오다,,,Conv,A1
+3034,ciasto,noun,n,케이크 · 반죽,,,Conv,A1
+3035,kawiarnia,noun,f,카페,,,Conv,A1
+171,oczywiście,adv,,물론,,,Conv,A1
+3036,smaczny,adj,,맛있는(smacznego 맛있게 드세요),,,Conv,A1
