@@ -48,3 +48,4 @@
 
 ## 현황
 - 2026-11-02 L1(R1) 7편 56턴 자체 제작, 자동 검사 오류 0(경고 = 단어 목록 밖 어형, 임시 기준), 교차 검수 대기(`docs/review/2026-11-02_prompt.md`). 칸 이름 `es` 는 공용 DB 내보내기 변환기에서 `tl` 로 바꾼다(공통 §12). 편 메타 `level`(R1)·`purpose[]`·`domain[]`·`region`·`scene`·`variant`·`register`, 턴 `twist`·`flags[]`·`tags[]` 포함.
+- 2026-11-04 턴마다 `lemmas: [[표면형, 기본형, ""]]`(내용어 157개, 단어장 있음 46%) — 저장소 밖 `.local_tools/add_lemmas.py`, 없는 레마 → `data/review/write/missing_lemmas.csv`(uk 세션).
