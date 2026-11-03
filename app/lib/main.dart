@@ -5,6 +5,8 @@ import 'core/theme.dart';
 import 'data/db/app_database.dart';
 import 'data/db/seed_loader.dart';
 import 'screens/main_screen.dart';
+import 'screens/sync_screen.dart';
+import 'services/content_sync.dart';
 import 'services/ko_reading.dart';
 import 'core/l10n.dart';
 import 'data/account.dart';
@@ -26,7 +28,9 @@ void main() async {
   Account.load(); // 저장된 로그인 표시 + 뒤에서 토큰 갱신(기다리지 않음) — Talkverse ID, 로그인은 선택
   Purchase.configure({Entitlement.lang: (Entitlement.iosProduct, Entitlement.androidProduct)});
   await _setOrientations(); // 폰은 세로 고정, 태블릿·폴드 펼침(짧은 변 600 이상)은 회전 허용
-  runApp(const PolishUniverseApp());
+  // 그림(단어 그림·장면 컷) 기기 내려받기: 버전이 다르면 로딩 화면에서 받고 시작(사용자 지시 2026-11-04 공통)
+  final needSync = await ContentSync.instance.init(large: _wide ?? false);
+  runApp(PolishUniverseApp(syncFirst: needSync));
 }
 
 bool? _wide;
@@ -44,7 +48,8 @@ Future<void> _setOrientations([double? shortest]) async {
 }
 
 class PolishUniverseApp extends StatelessWidget {
-  const PolishUniverseApp({super.key});
+  final bool syncFirst;
+  const PolishUniverseApp({super.key, this.syncFirst = false});
 
   @override
   Widget build(BuildContext context) {
@@ -69,7 +74,7 @@ class PolishUniverseApp extends StatelessWidget {
             child: child ?? const SizedBox.shrink(),
           );
         },
-        home: const MainScreen(),
+        home: syncFirst ? const SyncScreen(next: MainScreen()) : const MainScreen(),
       ),
     );
   }

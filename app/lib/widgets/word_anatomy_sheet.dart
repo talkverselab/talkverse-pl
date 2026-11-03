@@ -4,6 +4,7 @@ import '../core/l10n.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
 import '../services/art_service.dart';
+import '../services/content_sync.dart';
 import '../services/tts_service.dart';
 
 /// 「낱말 해부」 시트(UX 시안 pl-01 §2-A) — 캡션의 낱말을 누르면 아래에서 올라온다.
@@ -11,14 +12,16 @@ import '../services/tts_service.dart';
 /// 지금은 낱말·듣기·단어 그림·격 체계 안내만 보이고 「사전형·지금 격」 칸은 '준비 중'.
 class WordAnatomySheet extends StatelessWidget {
   final String word;
-  const WordAnatomySheet({super.key, required this.word});
+  final String? lemma; // 사전형(문장 레마) — 있으면 「사전형」 칸에
+  final String? meaning; // 단어장 뜻(있으면)
+  const WordAnatomySheet({super.key, required this.word, this.lemma, this.meaning});
 
-  static Future<void> show(BuildContext context, String word) => showModalBottomSheet(
+  static Future<void> show(BuildContext context, String word, {String? lemma, String? meaning}) => showModalBottomSheet(
         context: context,
         showDragHandle: true,
         backgroundColor: AppColors.washi,
         isScrollControlled: true,
-        builder: (_) => WordAnatomySheet(word: word),
+        builder: (_) => WordAnatomySheet(word: word, lemma: lemma, meaning: meaning),
       );
 
   /// 7격 — 폴란드어 이름 · 한국어 · 대응 조사.
@@ -44,7 +47,7 @@ class WordAnatomySheet extends StatelessWidget {
             IconButton(onPressed: () => TtsService.instance.speak(word), icon: const Icon(Icons.volume_up, color: AppColors.beni)),
           ]),
           const SizedBox(height: 6),
-          _row(tr('사전형'), tr('준비 중 — 단어 데이터가 들어오면 여기에')),
+          _row(tr('사전형'), lemma == null ? tr('준비 중 — 단어 데이터가 들어오면 여기에') : (meaning == null || meaning!.isEmpty ? '$lemma' : '$lemma · $meaning')),
           _row(tr('지금 격'), tr('준비 중')),
           const SizedBox(height: 12),
           Text(tr('폴란드어 7격 — 한국어 조사로'), style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.muted)),
@@ -59,13 +62,20 @@ class WordAnatomySheet extends StatelessWidget {
           ]),
           const SizedBox(height: 14),
           FutureBuilder<MapEntry<String, String>?>(
-            future: ArtService.instance.urlInText(word),
+            future: () async {
+              // 그림 단어는 사전형으로 등록돼 있어 레마로 먼저 찾는다
+              if (lemma != null) {
+                final u = await ArtService.instance.urlFor(lemma!);
+                if (u != null) return MapEntry(lemma!, u);
+              }
+              return ArtService.instance.urlInText(word);
+            }(),
             builder: (context, s) {
               final url = s.data?.value;
               if (url == null) return const SizedBox.shrink();
               return ClipRRect(
                 borderRadius: BorderRadius.circular(14),
-                child: AspectRatio(aspectRatio: 1.6, child: Image.network(url, fit: BoxFit.cover, errorBuilder: (_, _, _) => const SizedBox.shrink())),
+                child: AspectRatio(aspectRatio: 1.6, child: Image(image: artProvider(url), fit: BoxFit.cover, errorBuilder: (_, _, _) => const SizedBox.shrink())),
               );
             },
           ),

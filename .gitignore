@@ -32,3 +32,4 @@ Thumbs.db
 *.jks
 *.keystore
 **/android/app/signing-key.jks
+.local_tools/

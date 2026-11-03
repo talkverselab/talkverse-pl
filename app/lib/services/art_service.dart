@@ -5,6 +5,9 @@ import 'dart:io';
 import 'package:flutter/foundation.dart' show debugPrint;
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'content_sync.dart';
+import 'learner_prefs.dart';
+
 /// 단어 그림(talkverse.uk 공용 그림 저장소) — 2026-11-03.
 ///
 /// talkverse.uk 세션이 Cloudflare 에 올린 공개 API(인증 없음) — 일본어앱에서 옮김(2026-11-02). 폴란드어 세트는 아직 0장:
@@ -49,6 +52,23 @@ class ArtService {
     if (best == null) return null;
     final key = _byWord[best]!;
     return MapEntry(best, _base.endsWith('/') ? '$_base$key' : '$_base/$key');
+  }
+
+  /// 편의 장면 컷 URL(턴 번호 1부터 → 컷 (num+1)~/2). 시작 때 받은 장면 매니페스트 색인(ContentSync)에서 찾는다 — 없으면 null.
+  /// 학습자가 여자면 `<편id>_f` 컷을 먼저(없으면 기본 컷) — 일본어앱과 같음(2026-11-04 공통).
+  String? sceneCut(String episodeId, int turnNum) {
+    final n = (turnNum + 1) ~/ 2;
+    final sync = ContentSync.instance;
+    String? at(Map<int, String>? cuts) {
+      if (cuts == null || cuts.isEmpty) return null;
+      final k = cuts[n] ?? cuts[cuts.keys.reduce((a, b) => (a - n).abs() <= (b - n).abs() ? a : b)];
+      return k == null ? null : '${sync.base}/$k';
+    }
+    if (LearnerPrefs.isFemale) {
+      final f = sync.sceneIndex['${episodeId}_f'];
+      if (f != null && f[n] != null) return '${sync.base}/${f[n]}';
+    }
+    return at(sync.sceneIndex[episodeId]);
   }
 
   /// 로드 없이 즉시 조회(이미 받아 둔 경우만).

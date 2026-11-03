@@ -10,6 +10,12 @@ import 'learner_prefs.dart';
 /// 폴란드어앱 복제(2026-11-02) — 지금 데이터는 `assets/data/dialogues/L1.json`(R1 7편, 편 메타 domain[]·scene) 하나뿐이라
 /// 그것을 그대로 읽어 이 모양으로 바꾼다. 회화 콘텐츠는 바꾸지 않는다(사용자 지시 2026-11-02 "회화는 아직 하지마").
 /// 칸: tl = 폴란드어(템플릿 칸 이름 `es`), gloss = 단어별 뜻(없음), rd = 한글 독음, ko = 한국어.
+/// 문장 내용어 한 개: 표면형(문장 속)·기본형(사전형)·읽기(아직 비움) — 단어장 연결(사용자 지시 2026-11-04).
+class Lemma {
+  final String surface, base, reading;
+  const Lemma(this.surface, this.base, this.reading);
+}
+
 class DialogueTurn {
   final int num;
   final String speaker; // A·B
@@ -20,6 +26,7 @@ class DialogueTurn {
   final String note;
   final List<String> tags;
   final String? art; // 장면 그림 URL(나중에 채움)
+  final List<Lemma> lemmas; // 문장 내용어(저장소 밖 .local_tools/add_lemmas.py 가 채움)
   const DialogueTurn({
     required this.num,
     required this.speaker,
@@ -30,6 +37,7 @@ class DialogueTurn {
     required this.note,
     required this.tags,
     this.art,
+    this.lemmas = const [],
   });
 
   factory DialogueTurn.fromL1(Map<String, dynamic> j) => DialogueTurn(
@@ -42,7 +50,17 @@ class DialogueTurn {
         note: j['note'] as String? ?? '',
         tags: (j['tags'] as List?)?.cast<String>() ?? const [],
         art: j['art'] as String?,
+        lemmas: [for (final l in (j['lemmas'] as List? ?? const [])) if (l is List && l.length >= 2) Lemma('${l[0]}', '${l[1]}', l.length > 2 ? '${l[2]}' : '')],
       );
+
+  /// 표면형 → 레마(캡션 낱말을 눌렀을 때 사전형 찾기).
+  Lemma? lemmaOf(String surface) {
+    final s = surface.toLowerCase();
+    for (final l in lemmas) {
+      if (l.surface.toLowerCase() == s) return l;
+    }
+    return null;
+  }
 
   /// 그림 조회용 핵심 단어 후보: 폴란드어 문장의 낱말(긴 것부터).
   List<String> get pictureWords {

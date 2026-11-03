@@ -98,6 +98,20 @@ const Map<String, String> kDictEn = {
   '새 빌드가 있습니다': 'New build available', '설치': 'Install', '내려받아 설치': 'Download & install', '다시 확인': 'Check again',
   '릴리스를 읽지 못했습니다 — {0}': 'Could not read the release — {0}', '버전 {0}': 'Version {0}', '버전 {0} · 빌드 {1}': 'Version {0} · build {1}',
   '{0} MB 받는 중…': 'Downloading {0} MB…', '{0} · 빌드 {1}': '{0} · build {1}', '서버 응답 {0}': 'Server responded {0}', '내려받기 실패 ({0})': 'Download failed ({0})',
+  '이 말을 폴란드어로 해 보세요': 'Say this in Polish',
+  '단어장에 없는 말': 'not in the word list',
+  '그림 준비 중': 'Preparing pictures',
+  '처음 한 번만 그림을 내려받습니다. 다음부터는 바로 열립니다.': 'Pictures are downloaded once. Next time the app opens right away.',
+  '그림 {0}장 · 약 {1}MB': '{0} pictures · about {1}MB',
+  '나중에 — 앱 먼저 열기(뒤에서 계속 받음)': 'Later — open the app now (keeps downloading)',
+  '회화 속 「나」 이름': 'Your name in the dialogues',
+  '대사의 ○○ 자리에 들어갑니다. 「나」 탭에서 언제든 바꿀 수 있어요.': 'It fills the ○○ in the lines. You can change it any time in the Me tab.',
+  '이름 (예: 민수, Mina)': 'Name (e.g. Mina)',
+  '남': 'Male',
+  '여': 'Female',
+  '성별 = 「나」의 목소리와 그림': 'Gender sets the voice and picture of “me”',
+  '나중에': 'Later',
+  '저장': 'Save',
 };
 
 const Map<String, String> kDictJa = {
