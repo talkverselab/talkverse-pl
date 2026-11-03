@@ -34,4 +34,5 @@ _전체 다시 씀 2026-11-03. 공통 절차 = `~/talkverse/LANG_APP_REPLICATE_P
 - 회화 반전 비율(공통 원칙 §9, 2026-11-03): 카오스 30% 이상 · 심쿵 많이(연애·플러팅 편마다 한 줄, 여성 주도 편 더 많이) · 편마다 `twist_type`(chaos·slip·reveal·emotion·ignore) · 새 편은 왕초보·초급 위주 · 그림 = A·B 쌍 1컷(말풍선·글자 없음, `CHARACTERS.md` 시트 첨부). 지금 R1 7편은 twist 만 있고 twist_type 없음 — 회화 작업 때 붙인다.
 - **소수언어 앱 범위(사용자 지시 2026-11-03)**: 폴란드어는 회화 **150편**, 레벨 **R1~R3 까지만**(R4 없음). 검수에 **Gemini 단계 포함**(Grok 재작성 → Gemini 검수, 사용자 지시 때만 Chrome 켜고 끝나면 닫기). 반전 비율은 150편 기준 — **카오스 45편 이상**, 심쿵·여성 주도 편 많이.
 - **절벽(레마) 2026-11-03**: R1 ≤136 · R2 ≤218 · R3 ≤594 · R4 ≤1,939 (러시아어앱 방식, `app/docs/DIALOGUE_PL.md` §어휘 상한, `data/cliff/pl_lemma_top5000.csv`). talkverse.uk 세션에 숫자 보냄.
+- **Grok 대기(사용자 지시 2026-11-03)**: 사용자가 따로 지시할 때까지 Grok 작업을 시작하지 않는다. M4 Grok 은 새 계정(원본 `~/chrome-grok`, 9222; 옛 계정은 11/9 까지 한도) — 새 계정엔 프로젝트·챗·GitHub 커넥터 없음(예전 방 「talkverse UXUI pl」 6be2a374 는 옛 계정). 시작할 때: ① 쿠키를 M4 안에서 `~/chrome-grok` 에서 다시 복사 ② 샘플 1~2개 먼저 시험 ③ 결과를 PushNotification 으로 사용자 통과 요청 ④ 통과 뒤 본작업.
 
