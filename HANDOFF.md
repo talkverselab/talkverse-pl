@@ -33,4 +33,5 @@ _전체 다시 씀 2026-11-03. 공통 절차 = `~/talkverse/LANG_APP_REPLICATE_P
 - Grok·Gemini 직접 쓸 때(사용자 지시 2026-11-03): 로그인 원본 M4 `~/chrome-grok`, 쿠키 복사는 **M4 안에서만**(`~/chrome-grok-pl/Default/`), M4 에서 자기 포트(`GROK_CHROME_PORTS.md`)로 띄우고 M6 에선 `ssh -fN -L <로컬>:127.0.0.1:<포트> macmini4` 터널, 첨부는 M4 `/tmp/grok_att/pl/` 로 scp. 상세 `~/talkverse/GROK_M4_LOGIN.md`, 예 `~/talkverse/ko/tools/grok_base.py`. **미리 켜 두지 말 것**(사용자 지시 때만), 한 번에 한 작업·연 탭은 닫고·끝나면 Chrome 끄기. (그림 요청은 지금처럼 한자 세션 경유.)
 - 회화 반전 비율(공통 원칙 §9, 2026-11-03): 카오스 30% 이상 · 심쿵 많이(연애·플러팅 편마다 한 줄, 여성 주도 편 더 많이) · 편마다 `twist_type`(chaos·slip·reveal·emotion·ignore) · 새 편은 왕초보·초급 위주 · 그림 = A·B 쌍 1컷(말풍선·글자 없음, `CHARACTERS.md` 시트 첨부). 지금 R1 7편은 twist 만 있고 twist_type 없음 — 회화 작업 때 붙인다.
 - **소수언어 앱 범위(사용자 지시 2026-11-03)**: 폴란드어는 회화 **150편**, 레벨 **R1~R3 까지만**(R4 없음). 검수에 **Gemini 단계 포함**(Grok 재작성 → Gemini 검수, 사용자 지시 때만 Chrome 켜고 끝나면 닫기). 반전 비율은 150편 기준 — **카오스 45편 이상**, 심쿵·여성 주도 편 많이.
+- **절벽(레마) 2026-11-03**: R1 ≤136 · R2 ≤218 · R3 ≤594 · R4 ≤1,939 (러시아어앱 방식, `app/docs/DIALOGUE_PL.md` §어휘 상한, `data/cliff/pl_lemma_top5000.csv`). talkverse.uk 세션에 숫자 보냄.
 
