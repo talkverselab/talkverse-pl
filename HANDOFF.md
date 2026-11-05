@@ -1,6 +1,6 @@
 # HANDOFF — talkverse-pl (폴란드어유니버스)
 
-_전체 다시 씀 2026-11-03. 공통 절차 = `~/talkverse/LANG_APP_REPLICATE_PROMPT.md`(①캐릭터 → ②UX/UI → ③아이패드 빌드 → ④회화는 사용자 지시 뒤). 앱 규칙 = `app/CLAUDE.md`._
+_전체 다시 씀 2026-11-03, 상태 표 2026-11-06 갱신. 공통 절차 = `~/talkverse/LANG_APP_REPLICATE_PROMPT.md`(①캐릭터 → ②UX/UI → ③아이패드 빌드 → ④회화는 사용자 지시 뒤). 앱 규칙 = `app/CLAUDE.md`._
 
 ## 상태 표 (2026-11-03 01:45)
 | 항목 | 상태 |
@@ -9,8 +9,8 @@ _전체 다시 씀 2026-11-03. 공통 절차 = `~/talkverse/LANG_APP_REPLICATE_P
 | ① 캐릭터 시트 | ✅ v4 사용자 통과 — `CHARACTERS.md`, `data/review/art/chars_pl_v4.jpg`, 그림 저장소 `chars/pl_sheet.jpg`(talkversehanja `8082287`) |
 | ② UX/UI 시안 | ✅ pl-01 사용자 통과 — `data/review/uxui/sian_pl_01.md|.jpg`(시안 02 + 낱말 해부 시트 + 「나라면?」 성별 칩), 적용 전 태그 `pre-grok-uxui` |
 | ③ 아이패드 빌드 | ✅ 코드 `817a10b`·`b23703d` — 두 화면·시안 02 리더·낱말 해부(7격 칩, 사전형 데이터는 준비 중)·성별 칩(-łem→-łam 규칙 치환)·그림 카드·성과·학습자 프로필. 아이패드 스크린샷 9장 넘침 0·예외 0(`integration_test/dialogue_pane_test.dart`, 시뮬레이터 `pl-shots iPad Air 11` 912018B3…, 끔) |
-| Zealot | **빌드 3** https://apps.talkverse.uk/PIaqQ/216 (PC 백업 `polish_universe-latest.apk`·`.txt`) |
-| TestFlight | **업로드 성공 빌드 2611030137**(IPA PC 백업 `…_2611030137_…_b23703d_appstore.ipa`). ⚠ IPA 엔타이틀먼트에 `applesignin` 없음 → App ID 에 Sign in with Apple capability 를 켜야 Apple 로그인 동작(사용자, 포털) |
+| Zealot | **빌드 4** https://apps.talkverse.uk/PIaqQ/281 (커밋 `6787cee`). ⚠ PC 백업 안 됨 — 2026-11-05 밤 PC 에 D: 가 안 보임, APK 는 `app/build/app/outputs/flutter-apk/`, 복구되면 백업 |
+| TestFlight | **업로드 성공 빌드 2611052356**(IPA `app/build/ios/ipa_appstore/`, PC 백업 안 됨 — 위와 같음). ⚠ App ID 에 Sign in with Apple capability 를 켜야 Apple 로그인 동작(사용자, 포털) |
 | Talkverse ID 로그인·평생 이용권 | ✅ 코드 — 유료 범위 미정이라 잠금 끔(`Entitlement.lockEnabled=false`) |
 | 단어 그림 | ✅ `/art/pl/manifest` 1,040단어 공유 그림, 새 그림 117+음식 50 은 uk 대기열 |
 | 회화 | R1 7편 56턴(자체 제작, draft) — **작성 금지 중** |
@@ -21,12 +21,13 @@ _전체 다시 씀 2026-11-03. 공통 절차 = `~/talkverse/LANG_APP_REPLICATE_P
 1. (사용자 지시 뒤) 회화 ④ — `~/talkverse/LANG_APP_REPLICATE_PROMPT.md` §12 + Gemini 검수(아래 메모). 낱말 해부의 사전형·격 데이터도 이때.
 2. 사용자가 유료 범위를 정하면 `Entitlement.lockEnabled=true`·`freeEpisodes`.
 3. GitHub 저장소가 생기면 push + 리포 시크릿 4개, 그 뒤 Zealot 은 `tools/zealot_push.sh --ci`.
-4. 다음 빌드 번호 Android 4 이상(Zealot 3 까지 사용), iOS 는 시각 기반 자동.
+4. 다음 빌드 번호 Android 5 이상(Zealot 4 까지 사용), iOS 는 시각 기반 자동.
 
 ## 사용자 결정·작업 대기
 - GitHub 저장소 생성 여부 · 유료 범위·가격 · App ID `com.talkverse.pl` Sign in with Apple capability(빌드 2611030137 에 applesignin 없음) · 인앱 상품 등록(`com.talkverse.pl.lifetime`, Play `lang_pl`). (App Store Connect 앱 레코드는 생겨서 업로드 성공.)
 
 ## 메모
+- **빌드 수 세기**: `pgrep -f flutter_tools.snapshot` 은 다른 세션의 대기 명령까지 세어 서로 영원히 기다린다(2026-11-05 약 1시간). 실제 수 = `ps -axo args= | grep -c '^[^ ]*dartvm .*flutter_tools'`.
 - **레마 도구는 저장소 밖** `.local_tools/add_lemmas.py`·`lemma_cliff.py`(.gitignore — 분석기 이름이 들어 있음; 실행 venv 는 스크래치에 있었는데 사라졌으니 다시 만들어야 함). `content_pl.py` 로 L1.json 을 다시 만들면 `add_lemmas.py` 도 다시 돌린다. DB 데이터를 바꾸면 `version.json` 의 db 번호를 올린다(올리면 진행 기록이 초기화됨 — `_seedTurns`).
 - 회화 파이프라인(④): Grok 재작성 뒤 Gemini 검수도(`~/talkverse/ja/tools/prompts/review_gemini.md`, 결과 `data/review/<편id>_gemini.md`), 몇 편 해 보고 품질이 별로면 중단하고 한 줄 보고.
 - 결정이 필요하면 PushNotification(한 줄 + 보기), 기다리는 동안 무관한 일은 계속.
