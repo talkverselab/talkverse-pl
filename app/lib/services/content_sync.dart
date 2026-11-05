@@ -163,6 +163,9 @@ class ContentSync {
 
   void cancel() => _cancel = true;
 
+  /// 기기에 받아 둔 파일 키 목록(확인용).
+  List<String> localFiles() => _index.keys.toList();
+
   Future<bool> _fetchFile(String key, String v) async {
     try {
       final f = File('${_dir!.path}/$key');

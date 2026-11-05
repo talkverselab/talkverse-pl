@@ -14,7 +14,7 @@ _전체 다시 씀 2026-11-03. 공통 절차 = `~/talkverse/LANG_APP_REPLICATE_P
 | Talkverse ID 로그인·평생 이용권 | ✅ 코드 — 유료 범위 미정이라 잠금 끔(`Entitlement.lockEnabled=false`) |
 | 단어 그림 | ✅ `/art/pl/manifest` 1,040단어 공유 그림, 새 그림 117+음식 50 은 uk 대기열 |
 | 회화 | R1 7편 56턴(자체 제작, draft) — **작성 금지 중** |
-| 일본어앱 공통 변경 8건(2026-11-04, `LANG_APP_REPLICATE_PROMPT.md` §5-1) | ✅ 코드 `aa2ed77` — ① 말풍선 대신 그림 아래 대사 띠(재생 컷엔 없음) ② 카드 앞면 한국어 뜻 ③ 턴 `lemmas` + 레마 칩(단어장 있으면 뜻, 누르면 낱말 해부에 사전형) — 없는 65개 `data/review/write/missing_lemmas.csv` uk 세션에 보냄 ④ `ContentSync`·`SyncScreen`(단어 그림 1,516 + 장면 컷 0장, 장면 매니페스트 실패해도 진행) ⑤ `assets/data/version.json` db=3 ⑥ 이름 없으면 묻기(지금 데이터엔 `{name}` 없음 — 민수 고정) ⑦ `_f` 장면 컷 우선(코드만) / ⑧ 조연 시트·⑦ 여자판 컷 그림은 **Grok 대기라 안 함** |
+| 일본어앱 공통 변경 8건(2026-11-04, `LANG_APP_REPLICATE_PROMPT.md` §5-1) | ✅ 코드 `aa2ed77` — ① 말풍선 대신 그림 아래 대사 띠(재생 컷엔 없음) ② 카드 앞면 한국어 뜻 ③ 턴 `lemmas` + 레마 칩(단어장 있으면 뜻, 누르면 낱말 해부에 사전형) — 없는 65개 `data/review/write/missing_lemmas.csv` uk 세션에 보냄 ④ `ContentSync`·`SyncScreen`(단어 그림 562장(단어 항목 1,554개가 공유) + 장면 컷 0장, 장면 매니페스트 실패해도 진행) ⑤ `assets/data/version.json` db=3 ⑥ 이름 없으면 묻기(지금 데이터엔 `{name}` 없음 — 민수 고정) ⑦ `_f` 장면 컷 우선(코드만) / ⑧ 조연 시트·⑦ 여자판 컷 그림은 **Grok 대기라 안 함** |
 | GitHub `talkverselab/talkverse-pl` | 없음 — 사용자 결정 대기 |
 
 ## 다음 할 일(순서)
@@ -27,7 +27,7 @@ _전체 다시 씀 2026-11-03. 공통 절차 = `~/talkverse/LANG_APP_REPLICATE_P
 - GitHub 저장소 생성 여부 · 유료 범위·가격 · App ID `com.talkverse.pl` Sign in with Apple capability(빌드 2611030137 에 applesignin 없음) · 인앱 상품 등록(`com.talkverse.pl.lifetime`, Play `lang_pl`). (App Store Connect 앱 레코드는 생겨서 업로드 성공.)
 
 ## 메모
-- **레마 도구는 저장소 밖** `.local_tools/add_lemmas.py`·`lemma_cliff.py`(.gitignore — 분석기 이름이 들어 있음, 스크래치 venv 로 실행). `content_pl.py` 로 L1.json 을 다시 만들면 `add_lemmas.py` 도 다시 돌린다. DB 데이터를 바꾸면 `version.json` 의 db 번호를 올린다(올리면 진행 기록이 초기화됨 — `_seedTurns`).
+- **레마 도구는 저장소 밖** `.local_tools/add_lemmas.py`·`lemma_cliff.py`(.gitignore — 분석기 이름이 들어 있음; 실행 venv 는 스크래치에 있었는데 사라졌으니 다시 만들어야 함). `content_pl.py` 로 L1.json 을 다시 만들면 `add_lemmas.py` 도 다시 돌린다. DB 데이터를 바꾸면 `version.json` 의 db 번호를 올린다(올리면 진행 기록이 초기화됨 — `_seedTurns`).
 - 회화 파이프라인(④): Grok 재작성 뒤 Gemini 검수도(`~/talkverse/ja/tools/prompts/review_gemini.md`, 결과 `data/review/<편id>_gemini.md`), 몇 편 해 보고 품질이 별로면 중단하고 한 줄 보고.
 - 결정이 필요하면 PushNotification(한 줄 + 보기), 기다리는 동안 무관한 일은 계속.
 - Grok 은 한자 세션 경유, **그림 요청만**(글 시안은 직접 씀), 결과 그림 이름은 직접 쓴 글과 겹치지 않게(`*_img.md`).
