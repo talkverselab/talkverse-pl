@@ -1,30 +1,54 @@
 import 'package:flutter/material.dart';
 
+import 'about_screen.dart';
 import 'login_screen.dart';
-import 'update_screen.dart';
 
 import '../data/account.dart';
 import '../data/entitlement.dart';
 import '../data/purchase.dart';
+import '../main.dart';
+import '../services/ko_reading.dart';
 import '../services/learner_prefs.dart';
 
 import '../core/theme.dart';
 import '../widgets/spanish_decor.dart';
 import '../core/l10n.dart';
-import '../core/platform.dart';
+import '../core/pane.dart';
 
 class ProfileScreen extends StatelessWidget {
   const ProfileScreen({super.key});
+
+  Future<void> _resetProgress(BuildContext context) async {
+    final ok = await showDialog<bool>(
+      context: context,
+      builder: (c) => AlertDialog(
+        title: Text(tr('학습 기록 초기화')),
+        content: Text(tr('회화 진행·동사 기록을 모두 지웁니다. 메모는 유지돼요.')),
+        actions: [
+          TextButton(onPressed: () => Navigator.pop(c, false), child: Text(tr('취소'))),
+          TextButton(
+            onPressed: () => Navigator.pop(c, true),
+            child: Text(tr('초기화'), style: const TextStyle(color: AppColors.rojo)),
+          ),
+        ],
+      ),
+    );
+    if (ok != true) return;
+    await appDb.delete(appDb.userProgress).go();
+    await appDb.delete(appDb.verbProgress).go();
+    if (context.mounted) {
+      ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(tr('초기화 완료'))));
+    }
+  }
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: AppColors.cal,
-      appBar: AppBar(title: Text(tr('프로필 · 설정'))),
+      appBar: AppBar(title: Text(tr('프로필'))),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
-          if (!isIOS) const UpdateEntryTile(),
           Container(
             padding: const EdgeInsets.all(18),
             decoration: BoxDecoration(
@@ -69,18 +93,29 @@ class ProfileScreen extends StatelessWidget {
           ),
           const SizedBox(height: 18),
           // Talkverse 계정(선택) — 로그인 전: 로그인 / 후: 이름·이메일·로그아웃·계정 삭제(스토어 심사 요구) + 이용권·구매 복원
+          _SectionTitle(tk('계정', 'Account')),
+          const SizedBox(height: 8),
+          const _AccountSection(),
+          const SizedBox(height: 18),
+          _SectionTitle(tr('기록')),
+          const SizedBox(height: 8),
+          _SettingsGroup(items: [
+            _SettingItem(
+              icon: Icons.restart_alt,
+              title: tr('학습 기록 초기화'),
+              subtitle: tr('회화·동사 기록 삭제'),
+              onTap: () => _resetProgress(context),
+            ),
+          ]),
+          const SizedBox(height: 18),
           // 학습자 프로필(일본어앱 learner_prefs) — 이름 → 회화의 {name} 자리, 성별 → 학습자(A) 목소리·장면 그림
           _SectionTitle(tr('학습자 프로필')),
           const SizedBox(height: 8),
           const _LearnerSection(),
           const SizedBox(height: 18),
-          _SectionTitle(tk('계정', 'Account')),
-          const SizedBox(height: 8),
-          const _AccountSection(),
-          const SizedBox(height: 18),
           _SectionTitle(tr('설정')),
           const SizedBox(height: 8),
-          _SettingsGroup(
+          ValueListenableBuilder<bool>(valueListenable: KoReadingPrefs.show, builder: (context, on, _) => _SettingsGroup(
             items: [
               _SettingItem(
                 icon: Icons.language,
@@ -89,43 +124,29 @@ class ProfileScreen extends StatelessWidget {
                     '${AppLangPrefs.lang.value.label}  →  ${AppLangPrefs.peekNext().label}',
                 onTap: AppLangPrefs.next,
               ),
-              if (isIOS)
-                _SettingItem(
-                  icon: Icons.flight_takeoff,
-                  title: tr('앱 업데이트'),
-                  subtitle: tr('아이폰은 TestFlight 앱에서 새 빌드를 받습니다'),
-                ),
               _SettingItem(
-                icon: Icons.volume_up,
-                title: tr('TTS 음성'),
-                subtitle: tr('pl-PL (시스템 보이스)'),
-              ),
-              _SettingItem(
-                icon: Icons.public,
-                title: tr('변종'),
-                subtitle: tr('표준 폴란드어 (Warszawa) · polszczyzna'),
-              ),
-              _SettingItem(
-                icon: Icons.palette,
-                title: tr('테마'),
-                subtitle: tr('낮 · talkverse.uk 톤'),
+                icon: Icons.translate,
+                title: tr('한글 독음'),
+                subtitle: on ? tr('표시 — 탭하면 숨김') : tr('미표시 — 탭하면 표시'),
+                onTap: () => KoReadingPrefs.toggleWithHint(context),
               ),
             ],
-          ),
+          )),
           const SizedBox(height: 16),
           _SectionTitle(tr('정보')),
           const SizedBox(height: 8),
           _SettingsGroup(
             items: [
               _SettingItem(
+                icon: Icons.menu_book_outlined,
+                title: tr('앱 소개'),
+                subtitle: tr('절벽구간 — 단어를 나누는 기준'),
+                onTap: () => openPane(context, (_) => const AboutScreen()),
+              ),
+              _SettingItem(
                 icon: Icons.info_outline,
                 title: tr('앱 버전'),
                 subtitle: '0.1.0 · alpha',
-              ),
-              _SettingItem(
-                icon: Icons.code,
-                title: 'Stack',
-                subtitle: 'Flutter 3.41 · Material 3 · Drift',
               ),
               _SettingItem(
                 icon: Icons.copyright,

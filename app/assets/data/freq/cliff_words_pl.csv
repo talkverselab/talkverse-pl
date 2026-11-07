@@ -1,0 +1,1778 @@
+rank,word,ko,region
+1,nie,아니요 / 부정(~않다),R1
+2,to,이것 / ~이다(연결),R1
+3,być,~이다·있다,R1
+4,się,재귀 조사,R1
+5,on,그,R1
+6,w,~에·~안에(+처격/대격),R1
+7,ja,나,R1
+8,z,~와·~에서(+조격/소유격),R1
+9,na,~위에·~로(+처격/대격),R1
+10,co,무엇,R1
+11,i,그리고,R1
+12,że,~라고(종속),R1
+13,mieć,가지다,R1
+14,ten,이(남성),R1
+15,do,~로·~까지(+소유격),R1
+16,ty,너,R1
+17,tak,네 / 그렇게,R1
+18,móc,~할 수 있다,R1
+19,o,~에 대해 / ~시에,R1
+20,jak,어떻게 / ~처럼,R1
+21,ale,하지만,R1
+22,wiedzieć,알다(사실),R1
+23,a,그런데·그리고(대조),R1
+24,mój,나의,R1
+25,chcieć,원하다,R1
+26,za,~당·~뒤에,R1
+27,musieć,~해야 하다,R1
+28,twój,너의,R1
+29,pan,~씨(남성) · 선생님,R1
+30,który,~인(관계사)/어느,R1
+31,my,우리,R1
+32,po,~후에/~뒤에,R1
+33,tylko,~만,R1
+34,czy,~입니까?(의문) / 또는,R1
+35,tu,여기,R1
+36,dobry,좋은,R1
+37,dobrze,잘·좋아요,R1
+38,coś,무언가,R1
+39,powiedzieć,말하다,R1
+40,już,이미·벌써,R1
+41,jeśli,만약 ~라면,R1
+42,dla,~를 위해(+소유격),R1
+43,siebie,자신을,R1
+44,mówić,말하다,R1
+45,pani,(여자분) 부인,R1
+46,zrobić,하다/만들다,R1
+47,od,~부터,R1
+48,taki,그런,R1
+49,więc,그래서,R1
+50,teraz,지금,R1
+51,wszystko,모든 것,R1
+52,nic,아무것도,R1
+53,bardzo,매우,R1
+54,robić,하다·만들다,R1
+55,człowiek,사람,R1
+56,kto,누구,R1
+57,raz,한 번,R1
+58,prosić,부탁하다,R1
+59,swój,자신의,R1
+60,myśleć,생각하다,R1
+61,czas,시간,R1
+62,tam,저기,R1
+63,sam,혼자/스스로,R1
+64,gdzie,어디,R1
+65,kiedy,언제,R1
+66,by,~일 텐데(조건),R1
+67,wszystek,모든 / 모두,R1
+68,nasz,우리의,R1
+69,jeden,1,R1
+70,przez,~을 통해/~때문에,R1
+71,dać,주다,R1
+72,iść,가다(걸어서),R1
+73,dlaczego,왜,R1
+74,rok,해 · 년,R1
+75,chodzić,걷다,R1
+76,jeszcze,아직·더,R1
+77,ktoś,누군가,R1
+78,wy,너희,R1
+79,żeby,~하기 위해,R1
+80,no,음/그래,R1
+81,dom,집,R1
+82,bo,왜냐하면,R1
+83,zostać,남다/되다,R1
+84,dzień,날·낮,R1
+85,też,~도,R1
+87,tutaj,여기,R1
+88,prawda,사실 · (문미) 그렇지?,R1
+89,naprawdę,정말,R1
+90,jakiś,어떤,R1
+91,nigdy,결코 ~않다,R1
+92,dużo,많이,R1
+93,cały,전체의,R1
+94,jaki,어떤,R1
+95,życie,삶/생명,R1
+96,inny,다른,R1
+97,widzieć,보다,R1
+98,przepraszać,사과하다 / 미안해하다,R1
+99,dziękować,감사하다,R1
+100,stać,서다,R1
+101,porządek,질서 / 정돈,R1
+102,gdy,~할 때,R1
+103,zobaczyć,보다,R1
+104,dwa,2,R1
+105,dziecko,아이,R1
+106,nawet,심지어,R1
+107,chyba,아마도,R1
+108,sprawa,일/사건,R1
+109,potrzebować,필요로 하다,R1
+110,powinien,(그는) ~해야 한다,R1
+111,wyglądać,~처럼 보이다,R1
+112,miejsce,자리 · 장소,R1
+113,właśnie,바로/방금,R1
+114,znać,알다(사람·장소),R1
+115,każdy,각각의/모든 사람,R1
+117,zawsze,항상,R1
+118,rzecz,것/물건,R1
+119,hej,안녕/야,R1
+120,prosty,간단한 / 곧은,R1
+121,nowy,새로운,R1
+122,dzięki,고마워/덕분에,R1
+123,bez,~없이,R1
+124,trochę,조금,R1
+125,nikt,아무도 ~않다,R1
+126,pierwszy,첫 번째,R1
+127,znaleźć,찾다,R1
+128,praca,일,R1
+129,daleko,멀리,R1
+130,pomóc,돕다,R1
+131,kochać,사랑하다,R1
+132,zabić,죽이다,R1
+133,mama,엄마,R1
+134,rozumieć,이해하다,R1
+135,ojciec,아버지,R1
+136,albo,또는,R1
+137,czuć,느끼다,R2
+138,wrócić,돌아오다,R2
+139,żaden,아무~도 없는,R2
+140,przed,~앞에/~전에,R2
+141,cześć,안녕(반말),R2
+142,koniec,끝,R2
+143,stary,오래된·늙은,R2
+144,czekać,기다리다,R2
+145,boży,신의 / 하느님의,R2
+146,mały,작은,R2
+148,około,약/~쯤,R2
+149,wiele,많은,R2
+151,niż,~보다,R2
+152,chwila,순간,R2
+154,kobieta,여자,R2
+155,żyć,살다,R2
+156,dziewczyna,소녀/여자친구,R2
+157,lubić,좋아하다,R2
+158,przy,~옆에/~곁에,R2
+159,problem,문제,R2
+160,przyjaciel,친구,R2
+161,noc,밤,R2
+164,tata,아빠,R2
+165,zły,나쁜,R2
+167,pójść,가다,R2
+168,droga,길/비싼,R2
+169,wielki,큰,R2
+170,świat,세계,R2
+171,kilka,몇몇,R2
+172,niech,~하게 하라,R2
+173,pamiętać,기억하다,R2
+174,wziąć,가지다/받다,R2
+175,słuchać,듣다,R2
+176,ostatni,마지막의,R2
+177,oczywiście,물론,R2
+178,cóż,글쎄/무엇,R2
+180,u,~네 집에서(+소유격),R2
+181,znaczyć,의미하다,R2
+183,szybko,빨리,R2
+184,pod,~아래에,R2
+185,dlatego,그래서/그 때문에,R2
+186,pewnie,아마/확실히,R2
+187,racja,옳음/이유,R2
+188,rodzina,가족,R2
+189,aby,~하기 위해,R2
+190,dziać się,일어나다 / 벌어지다,R2
+191,pieniądz,돈,R2
+192,jasny,밝은 / 분명한,R2
+193,wtedy,그때,R2
+194,przestać,그만두다,R2
+195,godzina,시,R2
+196,cholera,젠장,R2
+197,pracować,일하다,R2
+198,drugi,두 번째의/다른,R2
+199,dziś,오늘,R2
+200,ręka,손 / 팔,R2
+201,ile,얼마나,R2
+202,uważać,조심하다 / 여기다,R2
+203,jako,~로서,R2
+204,wyjść,나가다,R2
+205,potem,그다음에,R2
+206,syn,아들,R2
+207,matka,어머니,R2
+208,sposób,방법,R2
+209,późno,늦게,R2
+210,facet,남자/녀석,R2
+211,stan,상태,R2
+212,trzy,3,R2
+213,głowa,머리,R2
+215,trzymać,잡다/들고 있다,R2
+216,stąd,여기서부터,R2
+217,duży,큰,R2
+218,gotowy,준비된,R2
+219,pozwolić,허락하다,R3
+220,przyjść,오다,R3
+221,żona,아내,R3
+222,nazywać się,이름이 ~이다,R3
+223,wracać,돌아가다,R3
+224,brat,형제,R3
+225,zacząć,시작하다,R3
+226,oko,눈,R3
+227,strona,쪽 / 페이지,R3
+228,jechać,가다(타고),R3
+229,samochód,자동차,R3
+230,zabrać,가져가다,R3
+231,długo,오래,R3
+232,skąd,어디서(부터),R3
+233,pewien,어떤/확신하는,R3
+234,wasz,너희의,R3
+235,sądzić,생각하다 / 재판하다,R3
+236,grać,놀다/연주하다,R3
+237,dostać,받다,R3
+238,pomoc,도움,R3
+240,doktor,의사,R3
+241,tyle,그만큼,R3
+242,śmierć,죽음,R3
+243,osoba,사람 · ~명,R3
+244,szukać,찾다,R3
+245,nadzieja,희망,R3
+246,powód,이유,R3
+247,tydzień,주 (일주일),R3
+248,przykro,유감인/미안한,R3
+249,można,~할 수 있다,R3
+250,nad,~위에(떠서),R3
+251,trzeba,~해야 한다,R3
+252,wierzyć,믿다,R3
+253,ważny,중요한,R3
+254,prawdziwy,진짜의,R3
+255,zanim,~하기 전에,R3
+256,miasto,도시,R3
+257,minuta,분(시간),R3
+258,chłopak,소년/남자친구,R3
+259,witać,맞이하다 / 환영하다,R3
+260,zbyt,너무,R3
+261,porozmawiać,이야기하다,R3
+262,dzisiaj,오늘,R3
+263,pokój,방/평화,R3
+264,martwić,걱정하다,R3
+265,słowo,단어,R3
+266,udać się,성공하다 / 잘되다,R3
+267,świetnie,훌륭하게,R3
+268,zaraz,곧,R3
+269,skończyć,끝내다 · (się) 다 떨어지다,R3
+270,pewno,(na pewno) 분명히,R3
+271,jutro,내일,R3
+272,spokój,평화/고요,R3
+273,jedyny,유일한,R3
+274,nadal,여전히,R3
+275,bóg,신,R3
+276,dawać,주다,R3
+277,kochanie,자기야/사랑,R3
+278,pytanie,질문,R3
+279,imię,이름,R3
+280,ani,~도 아니다,R3
+281,zadzwonić,전화하다,R3
+282,serce,심장/마음,R3
+283,wcześnie,일찍,R3
+284,telefon,전화/휴대폰,R3
+285,broń,무기,R3
+286,wydawać,내주다 / 쓰다,R3
+287,ponieważ,왜냐하면,R3
+288,policja,경찰,R3
+289,własny,자기 소유의,R3
+290,prawo,법/권리,R3
+292,ciało,몸,R3
+293,kurwa,젠장(욕설),R3
+294,szkoła,학교,R3
+295,kiedyś,언젠가,R3
+296,wciąż,여전히,R3
+297,aż,~까지,R3
+298,próbować,시도하다 / 맛보다,R3
+299,posłuchać,들어보다,R3
+300,zmienić,바꾸다,R3
+301,podobać się,마음에 들다,R3
+302,miesiąc,달 · 월,R3
+303,wieczór,저녁,R3
+304,zająć,차지하다/돌보다,R3
+305,pewny,확실한,R3
+306,robota,일/작업,R3
+307,piękny,아름다운,R3
+308,szansa,기회,R3
+309,zostawić,남겨두다,R3
+310,znowu,다시,R3
+311,rozmawiać,대화하다,R3
+312,góra,산 / 위,R3
+313,następny,다음의,R3
+314,drzwi,문,R3
+315,dokładnie,정확히,R3
+316,mężczyzna,남자,R3
+317,oh,오,R3
+318,mieszkać,살다(거주),R3
+319,zaczynać,시작하다,R3
+320,ziemia,땅/지구,R3
+321,krew,피,R3
+322,miłość,사랑,R3
+323,gdyby,만약 ~라면,R3
+324,mąż,남편,R3
+325,źle,나쁘게,R3
+326,plan,계획,R3
+327,pomysł,아이디어,R3
+328,rada,조언 / 의회,R3
+329,gość,손님,R3
+330,działać,작동하다/행동하다,R3
+332,woda,물,R3
+333,numer,번호,R3
+334,część,부분,R3
+335,wszyscy,모두,R3
+336,córka,딸,R3
+337,dziwny,이상한,R3
+338,spotkać,만나다,R3
+339,historia,이야기/역사,R3
+340,sprawdzić,확인하다,R3
+341,kolejny,또 다른/다음의,R3
+342,zdjęcie,사진,R3
+343,młody,젊은,R3
+344,otworzyć,열다,R3
+345,wybaczyć,용서하다,R3
+346,spójrz,봐라,R3
+347,wiadomość,메시지/소식,R3
+348,słyszeć,듣다,R3
+349,poza,~밖에/~외에,R3
+350,miły,친절한 · 즐거운,R3
+351,lub,또는,R3
+352,chłopiec,소년,R3
+353,och,오,R3
+354,zatrzymać,멈추다/보관하다,R3
+355,mało,조금/적게,R3
+357,środek,가운데 / 수단,R3
+358,miło,반갑게 · 기쁘게(miło mi 반갑습니다),R3
+359,potrafić,~할 수 있다,R3
+360,sir,선생님,R3
+361,jakby,마치 ~처럼,R3
+362,prawie,거의,R3
+363,dowiedzieć,알게 되다,R3
+364,twarz,얼굴,R3
+365,patrzeć,보다 / 바라보다,R3
+366,jesteście,(너희는) ~이다,R3
+367,oba,둘 다,R3
+368,gdzieś,어딘가,R3
+369,uwierzyć,믿다,R3
+370,świetny,훌륭한,R3
+372,jednak,그러나,R3
+373,dzwonić,전화하다 / 울리다,R3
+374,ruszać,움직이다,R3
+375,kapitan,선장/대위,R3
+376,dość,충분히,R3
+377,cieszyć się,기뻐하다,R3
+378,poznać,알게 되다,R3
+379,przecież,어쨌든/그야,R3
+380,brać,가지다/받다,R3
+381,ciągle,계속,R3
+382,c,(알파벳) c,R3
+383,zgadzać się,동의하다,R3
+384,wystarczyć,충분하다,R3
+385,prowadzić,운전하다/이끌다,R3
+386,uwaga,주의,R3
+387,wejść,들어가다,R3
+388,film,영화,R3
+389,pokazać,보여주다,R3
+390,wspaniały,훌륭한,R3
+391,jeżeli,만약 ~라면,R3
+392,skoro,~이니까,R3
+393,ego,자아,R3
+394,wino,와인,R3
+395,poczekać,기다리다,R3
+396,powrót,귀환,R3
+397,odejść,떠나다,R3
+398,wychodzić,나가다,R3
+399,umrzeć,죽다,R3
+400,właściwie,사실/원래,R3
+401,siostra,누나/자매,R3
+402,wojna,전쟁,R3
+403,zamierzać,~할 작정이다,R3
+404,rodzic,부모,R3
+405,cel,목표,R3
+406,również,또한,R3
+407,spotkanie,만남/회의,R3
+408,bądź,~이어라/혹은,R3
+409,należeć,속하다,R3
+410,szczęście,행복/행운,R3
+411,rano,아침에,R3
+412,chodźmy,가자,R3
+413,dzieciak,꼬마,R3
+414,wczoraj,어제,R3
+415,ofiara,희생자,R3
+417,poważnie,진지하게,R3
+418,dowód,증거,R3
+419,pytać,묻다,R3
+420,brzmieć,들리다 / 소리 나다,R3
+421,oddać,돌려주다,R3
+422,podczas,~동안,R3
+423,kupić,사다,R3
+424,pięć,5,R3
+425,spokojnie,조용히/침착하게,R3
+426,wypadek,사고,R3
+428,noga,다리 / 발,R3
+429,lekarz,의사,R3
+431,pies,개,R3
+432,pański,당신의(경칭),R3
+433,spać,자다,R3
+434,biuro,사무실,R3
+435,szpital,병원,R3
+436,szczęśliwy,행복한,R3
+437,zamknij,닫아라/닥쳐라,R3
+438,the,(영어) 그,R3
+439,siła,힘,R3
+440,bać się,무서워하다,R3
+441,możliwy,가능한,R3
+442,parę,몇 개/한 쌍,R3
+443,zaczekać,기다리다,R3
+444,między,~사이에,R3
+445,spróbować,시도하다,R3
+447,oto,여기 ~이 있다,R3
+448,walczyć,싸우다,R3
+449,nazwisko,성/이름,R3
+450,dopóki,~하는 동안,R3
+451,wolny,자유로운/느린,R3
+452,blisko,가까이,R3
+453,używać,사용하다,R3
+454,cokolwiek,무엇이든,R3
+455,pojęcie,개념 / 이해,R3
+456,najpierw,먼저,R3
+457,inaczej,다르게,R3
+458,znów,다시,R3
+459,przynajmniej,적어도,R3
+460,cztery,4,R3
+461,przyjąć,받아들이다,R3
+462,milion,백만,R3
+463,halo,여보세요,R3
+464,gdybym,내가 ~라면,R3
+465,książka,책,R3
+466,ogół,전체 / 일반,R3
+467,kłopot,문제 / 곤란,R3
+468,przejść,지나가다,R3
+469,oznaczać,의미하다,R3
+470,lecieć,날다/비행하다,R3
+471,moment,순간,R3
+472,super,멋지다,R3
+473,informacja,정보,R3
+474,pełny,가득 찬,R3
+475,użyć,사용하다,R3
+476,zamknąć,닫다,R3
+477,dokąd,어디로,R3
+478,sytuacja,상황,R3
+479,związek,관계,R3
+480,kraj,나라,R3
+481,stracić,잃다,R3
+482,całkiem,꽤,R3
+483,zasada,원칙 / 규칙,R3
+484,załatwić,처리하다,R3
+486,reszta,나머지,R3
+487,rozmowa,대화,R3
+488,gra,게임/놀이,R3
+489,szef,사장,R3
+490,pogadać,수다 떨다,R3
+491,walka,싸움,R3
+492,tysiąc,천(1000),R3
+493,firma,회사,R3
+494,łóżko,침대,R3
+495,więzienie,감옥,R3
+496,siedzieć,앉아 있다,R3
+497,uciekać,도망치다,R3
+498,statek,배,R3
+500,także,또한,R3
+501,głos,목소리,R3
+502,istnieć,존재하다,R3
+504,zapytać,묻다,R3
+505,pomyśleć,생각해 보다,R3
+506,czarny,검은,R3
+507,dopiero,이제 막/겨우,R3
+508,wysoki,키 큰,R3
+509,diabeł,악마,R3
+510,dół,아래/구덩이,R3
+511,jeść,먹다,R3
+512,temat,주제,R3
+513,początek,시작,R3
+514,przeciwko,~에 반대하여,R3
+515,obchodzić,상관있다 / 기념하다,R3
+516,podać,건네다 · (음식을) 내다,R3
+517,dolar,달러,R3
+518,raczej,오히려,R3
+519,wygrać,이기다,R3
+520,s,(약어) s,R3
+521,wcale,전혀,R3
+522,błąd,실수/오류,R3
+523,napisać,쓰다,R3
+524,wspólny,공동의,R3
+526,okazja,기회 / 계기,R3
+527,król,왕,R3
+528,uciec,도망치다,R3
+529,niektóry,어떤 / 일부의,R3
+530,agent,요원,R3
+531,zniszczyć,파괴하다,R3
+532,światło,빛,R3
+533,zapłacić,지불하다,R3
+534,gadać,수다 떨다,R3
+535,wiek,나이 / 세기,R3
+536,czyli,즉,R3
+537,wybór,선택,R3
+538,decyzja,결정,R3
+539,zostaw,놔둬라,R3
+540,sens,의미/뜻,R3
+541,ulica,거리,R3
+542,ostatnio,최근에,R3
+543,ciężko,힘들게/무겁게,R3
+545,pora,때/시간,R3
+546,zależeć,달려 있다,R3
+547,zginąć,죽다 / 사라지다,R3
+548,zrozumieć,이해하다,R3
+549,interes,사업/이익,R3
+553,zabawny,재미있는 / 웃긴,R3
+554,przypadek,우연/경우,R3
+555,odpowiedź,대답,R3
+556,punkt,점/지점,R3
+557,sen,잠/꿈,R3
+558,zmiana,변화,R3
+559,bezpieczny,안전한,R3
+562,list,편지,R3
+563,panna,아가씨,R3
+564,nieźle,나쁘지 않게,R3
+565,biały,흰,R3
+566,moc,힘,R3
+568,grupa,그룹,R3
+569,natychmiast,즉시,R3
+570,przychodzić,오다,R3
+571,przynieść,가져오다,R3
+572,kolacja,저녁 식사,R3
+573,pewność,확신,R3
+574,poradzić,조언하다/대처하다,R3
+575,serio,진지하게,R3
+576,martwy,죽은,R3
+577,ruch,움직임/교통,R3
+578,idziesz,(너는) 간다,R3
+579,wchodzić,들어가다,R3
+580,włos,머리카락,R3
+581,klient,고객 / 의뢰인,R3
+582,metr,미터,R3
+583,pić,마시다,R3
+584,morderstwo,살인,R3
+585,ślad,흔적 / 자국,R3
+586,chory,아픈,R3
+587,kawa,커피,R3
+588,pomagać,돕다,R3
+589,ładny,예쁜,R3
+590,niezły,꽤 괜찮은,R3
+591,gówno,똥,R3
+592,ogień,불,R3
+593,seks,성관계,R3
+594,skarbie,자기야/보물아,R3
+595,przyszłość,미래,R4
+596,system,시스템,R4
+597,starać się,노력하다,R4
+598,potrzebny,필요한,R4
+599,głupi,바보 같은,R4
+600,chcecie,(너희는) 원한다,R4
+601,nienawidzić,미워하다,R4
+603,duch,유령/영혼,R4
+604,uratować,구하다,R4
+605,pół,반 · 절반,R4
+606,trudny,어려운,R4
+607,zniknąć,사라지다,R4
+608,przygotować,준비하다,R4
+609,chociaż,비록 ~이지만,R4
+610,nauczyć,가르치다,R4
+611,kiedykolwiek,언제든지,R4
+612,oglądać,보다/시청하다,R4
+613,impreza,파티,R4
+614,uczucie,감정,R4
+615,lecz,그러나,R4
+616,d,(약어) d,R4
+617,karta,카드,R4
+618,pasować,어울리다 / 맞다,R4
+619,sklep,가게,R4
+621,dobranoc,잘 자요,R4
+622,umieć,~할 줄 알다,R4
+623,brak,부족,R4
+624,prezydent,대통령,R4
+625,zamiar,의도,R4
+626,umierać,죽어가다,R4
+627,wysłać,보내다,R4
+629,usiąść,앉다,R4
+631,klucz,열쇠,R4
+633,zabawa,놀이/파티,R4
+634,ból,통증,R4
+637,często,자주,R4
+638,gdybyś,네가 ~라면,R4
+639,silny,강한,R4
+640,zabierać,가져가다 / 데려가다,R4
+641,znaczenie,의미/중요성,R4
+642,wybrać,고르다,R4
+643,ciekawy,흥미로운,R4
+644,atak,공격,R4
+645,uczyć,가르치다 · (się) 배우다,R4
+646,zajmować,차지하다 / 맡다,R4
+647,niesamowity,놀라운 / 굉장한,R4
+648,nieważny,중요하지 않은,R4
+649,zewnątrz,바깥,R4
+650,zespół,팀,R4
+651,samolot,비행기,R4
+652,potrzeba,필요,R4
+653,wspaniale,훌륭하게,R4
+654,przyjechać,도착하다 / 오다,R4
+655,szalony,미친,R4
+656,zabijać,죽이다,R4
+657,większość,대부분,R4
+658,liczyć,세다,R4
+659,założyć,입다/설립하다,R4
+660,znalazłem,(나는) 찾았다,R4
+661,uwielbiać,아주 좋아하다,R4
+662,zdanie,문장,R4
+663,powstrzymać,막다,R4
+664,program,프로그램,R4
+665,pojechać,(타고) 가다,R4
+666,prawdopodobnie,아마도,R4
+667,według,~에 따르면,R4
+668,złapać,잡다,R4
+669,gwiazda,별 / 스타,R4
+670,trzeci,세 번째,R4
+672,auto,자동차,R4
+673,dziewczynka,여자아이,R4
+674,boleć,아프다,R4
+676,nosić,입다/나르다,R4
+677,aresztować,체포하다,R4
+678,sekunda,초,R4
+681,rodzaj,종류,R4
+682,mózg,뇌,R4
+683,poważny,진지한 / 심각한,R4
+684,świadek,증인 / 목격자,R4
+685,muzyka,음악,R4
+686,różny,여러 / 다른,R4
+687,jezu,맙소사 / 세상에,R4
+688,sześć,여섯,R4
+689,pojawić się,나타나다,R4
+690,pisać,쓰다,R4
+691,płacić,지불하다,R4
+692,but,신발,R4
+693,jakoś,어떻게든,R4
+694,czytać,읽다,R4
+695,niemożliwy,불가능한,R4
+696,kasa,계산대 / 돈(구어),R4
+697,kontrola,통제 / 검사,R4
+698,operacja,수술 / 작전,R4
+699,zupełnie,완전히,R4
+700,straszny,무서운 / 끔찍한,R4
+701,bawić,즐겁게 하다/놀다,R4
+702,budynek,건물,R4
+703,czerwony,빨간,R4
+704,szkoda,아쉽다 · 유감,R4
+705,wyjaśnić,설명하다,R4
+706,główny,주요한 · 중앙의,R4
+707,kazać,시키다 / 명령하다,R4
+708,you,(영어) 너,R4
+709,kończyć,끝내다,R4
+710,okej,좋아,R4
+711,umowa,계약,R4
+712,stworzyć,창조하다 / 만들다,R4
+713,twierdzić,주장하다,R4
+714,ufać,믿다,R4
+715,czysty,깨끗한,R4
+716,ochrona,보호 / 경비,R4
+717,palec,손가락,R4
+718,trudno,어렵게/힘들게,R4
+720,hotel,호텔,R4
+721,głupia,멍청한,R4
+722,t,(약어) t,R4
+723,okay,좋아,R4
+724,mowa,말 / 연설,R4
+725,zmieniać,바꾸다,R4
+726,klub,클럽,R4
+727,kawałek,조각,R4
+728,klasa,학급 / 등급,R4
+729,rana,상처,R4
+730,dawno,오래전에,R4
+732,przyjaciółka,여자 친구/여사친,R4
+733,prezent,선물,R4
+735,fakt,사실,R4
+736,ponad,~이상/위에,R4
+737,rząd,정부/줄,R4
+738,linia,선 / 노선,R4
+739,koleś,녀석/친구,R4
+740,niebo,하늘,R4
+741,wkrótce,곧,R4
+742,niebezpieczny,위험한,R4
+743,bar,술집 / 바,R4
+744,przyznać,인정하다,R4
+745,przekonać,설득하다,R4
+746,przykład,예,R4
+747,zapomnieć,잊다,R4
+748,ślub,결혼식,R4
+749,pa,안녕 (헤어질 때),R4
+750,długi,긴/빚,R4
+751,wystarczająco,충분히,R4
+752,pacjent,환자,R4
+753,zeszły,지난,R4
+754,przeszkadzać,방해하다,R4
+756,słońce,해/태양,R4
+758,wszędzie,어디에나,R4
+759,spadać,떨어지다 / 꺼지다,R4
+760,prosto,곧장,R4
+761,nagle,갑자기,R4
+762,połowa,절반,R4
+763,usłyszeć,듣다/들리다,R4
+764,choć,비록 ~이지만,R4
+765,kamera,카메라,R4
+766,koń,말(동물),R4
+767,chronić,보호하다,R4
+768,pomóż,도와줘,R4
+769,wynik,결과,R4
+770,mocno,세게,R4
+772,tamten,저 / 그,R4
+773,myśl,생각,R4
+774,specjalny,특별한,R4
+775,sprzedać,팔다,R4
+776,małżeństwo,결혼/부부,R4
+777,pokaż,보여줘,R4
+778,dane,데이터,R4
+779,dojść,도착하다 / 이르다,R4
+780,zadanie,과제/임무,R4
+782,rozkaz,명령,R4
+783,dusza,영혼,R4
+784,obawiać się,두려워하다 / 염려하다,R4
+785,jedynie,오직,R4
+786,glina,경찰(구어) / 점토,R4
+788,zapomnij,잊어버려,R4
+789,odebrać,받다/데려오다,R4
+790,słyszysz,(너는) 듣는다,R4
+791,ponownie,다시,R4
+792,całkowicie,완전히,R4
+793,tył,뒤 / 뒤쪽,R4
+794,piosenka,노래,R4
+795,widzenie,봄(do widzenia 안녕히 가세요),R4
+796,brakować,부족하다,R4
+797,zdobyć,얻다,R4
+799,tajemnica,비밀,R4
+800,zamiast,~대신에,R4
+801,okno,창문,R4
+802,zakończyć,끝내다 / 마치다,R4
+803,badanie,연구 / 검사,R4
+804,spotykać,만나다,R4
+805,wybierać,고르다,R4
+806,obiecywać,약속하다,R4
+807,niestety,안타깝게도,R4
+808,test,시험,R4
+809,ciąg,연속 / 흐름,R4
+810,przeżyć,살아남다 / 겪다,R4
+811,zatem,그러므로,R4
+812,udawać,~인 척하다,R4
+813,sztuka,예술 / 연극,R4
+814,trafić,맞히다 / 다다르다,R4
+815,oraz,그리고,R4
+816,łatwo,쉽게,R4
+819,mimo,~에도 불구하고,R4
+820,żołnierz,군인,R4
+821,obok,옆에,R4
+822,wieść,소식 / 이끌다,R4
+823,przypominać,떠올리게 하다,R4
+824,obraz,그림/이미지,R4
+825,odkąd,~한 이후로,R4
+826,dumny,자랑스러운,R4
+827,opuścić,떠나다/버리다,R4
+829,stopa,발 / 비율,R4
+830,państwo,국가/여러분,R4
+832,niczym,아무것도 아닌/~처럼,R4
+833,sporo,꽤 많이,R4
+834,popatrz,봐봐,R4
+835,fajny,멋진 / 좋은,R4
+836,krok,걸음,R4
+837,szefie,사장님,R4
+838,leżeć,누워 있다 / 놓여 있다,R4
+839,normalny,정상적인,R4
+841,prawnik,변호사,R4
+843,przyjemność,즐거움,R4
+844,styl,스타일 / 문체,R4
+845,możliwość,가능성,R4
+846,odzyskać,되찾다,R4
+847,raport,보고서,R4
+848,bank,은행,R4
+849,powodzenie,성공 / 행운,R4
+850,powietrze,공기,R4
+851,idealny,완벽한,R4
+852,spróbuj,시도해봐,R4
+854,babcia,할머니,R4
+855,los,운명,R4
+856,zbrodnia,범죄,R4
+857,piwo,맥주,R4
+858,tyłek,엉덩이,R4
+859,obiad,점심/정찬,R4
+860,misja,임무,R4
+862,zgodzić się,동의하다,R4
+863,niby,~인 척/마치,R4
+864,podróż,여행,R4
+865,znak,표지/신호,R4
+866,póki,~하는 동안,R4
+867,cicho,조용히,R4
+868,uh,어(감탄사),R4
+869,zastanawiać się,곰곰이 생각하다,R4
+870,jajo,알 / 달걀,R4
+871,pochodzić,출신이다,R4
+872,narkotyk,마약,R4
+873,podobny,비슷한,R4
+874,bezpieczeństwo,안전 / 보안,R4
+875,kontakt,연락/접촉,R4
+877,niedługo,곧,R4
+878,winny,유죄의 / 잘못한,R4
+879,randka,데이트,R4
+880,kolega,동료 / 친구,R4
+881,przeszłość,과거,R4
+882,wydać,쓰다 / 출판하다,R4
+883,odpowiadać,대답하다 / 맞다,R4
+884,minąć,지나가다,R4
+885,pozostać,남다,R4
+886,radzić,조언하다,R4
+887,śmieszny,웃긴,R4
+888,trwać,지속되다,R4
+889,poprosić,부탁하다,R4
+890,dziadek,할아버지,R4
+893,drużyna,팀,R4
+894,tędy,이쪽으로,R4
+895,władza,권력 / 당국,R4
+896,komputer,컴퓨터,R4
+898,strasznie,무섭게/몹시,R4
+899,tona,톤(무게),R4
+900,wróg,적,R4
+901,partner,파트너,R4
+902,las,숲,R4
+903,granica,국경 / 경계,R4
+904,morderca,살인자,R4
+905,sprawić,일으키다 / 만들다,R4
+906,strzelać,쏘다,R4
+907,spędzić,보내다,R4
+908,ktokolwiek,누구든지,R4
+909,zwykle,보통,R4
+910,ciężki,무거운 / 힘든,R4
+911,okropny,끔찍한,R4
+912,bomba,폭탄,R4
+913,bronić,지키다 / 방어하다,R4
+914,poziom,수준/층,R4
+915,widać,보인다,R4
+916,zabójca,살인자,R4
+917,naprawić,고치다,R4
+918,ukryć,숨기다,R4
+919,porucznik,중위,R4
+920,wykonać,수행하다 / 실행하다,R4
+921,próba,시도 / 시험,R4
+922,przysięgać,맹세하다,R4
+923,szczerze,솔직히,R4
+924,dama,숙녀 / 부인,R4
+925,żart,농담,R4
+926,łódź,배,R4
+927,zgoda,동의,R4
+928,połączyć,연결하다,R4
+929,cena,가격,R4
+930,wpaść,빠지다 / 들르다,R4
+932,święty,거룩한 / 성인,R4
+933,ubranie,옷,R4
+934,okazać się,드러나다 / 판명되다,R4
+935,sąd,법원 / 재판,R4
+936,czynić,하다 / 행하다,R4
+937,akcja,행동 / 작전,R4
+938,ciąża,임신,R4
+939,cudowny,멋진 / 기적의,R4
+940,ludzki,인간의,R4
+941,ukrywać,숨기다,R4
+942,wstawać,일어나다,R4
+943,członek,회원 / 구성원,R4
+945,zwolnić,해고하다 / 늦추다,R4
+946,czyż,~가 아닌가,R4
+947,odpowiedni,적절한,R4
+948,nigdzie,어디에도,R4
+949,dawny,옛날의 / 이전의,R4
+950,ojcze,아버지,R4
+951,drink,칵테일 / 술 한잔,R4
+952,zemrzeć,죽다 / 별세하다,R4
+953,umysł,정신/마음,R4
+954,uderzyć,때리다 / 치다,R4
+955,bliski,가까운,R4
+957,mieszkanie,아파트 · 집,R4
+958,niespodzianka,깜짝 선물/놀람,R4
+959,zdrowie,건강,R4
+960,sprawiać,일으키다 / 만들다,R4
+961,udział,참여,R4
+962,biedny,가난한 / 불쌍한,R4
+963,różnica,차이,R4
+964,wyjechać,떠나다,R4
+965,zwierzę,동물,R4
+966,posiadać,소유하다,R4
+967,zjeść,먹다,R4
+968,jazda,운전/주행,R4
+969,kłamać,거짓말하다,R4
+970,niewinny,무죄의 / 순진한,R4
+971,dotrzeć,도달하다,R4
+973,żartować,농담하다,R4
+974,ruszyć,움직이다 / 출발하다,R4
+975,pole,들판/분야,R4
+976,wykorzystać,이용하다,R4
+978,choroba,병,R4
+979,język,언어/혀,R4
+980,wysokość,높이,R4
+981,adres,주소,R4
+983,wzgląd,고려 / 관점,R4
+984,ryba,물고기 / 생선,R4
+985,rzucić,던지다 / 그만두다,R4
+986,mylić,혼동하다,R4
+987,żywy,살아 있는,R4
+988,policjant,경찰관,R4
+989,wiara,믿음 / 신앙,R4
+990,pozycja,위치 / 지위,R4
+991,zostawać,남다 / 되다,R4
+992,y,어(감탄사),R4
+993,szacunek,존경,R4
+994,fajnie,멋지게,R4
+995,bohater,영웅 / 주인공,R4
+996,powtarzać,반복하다,R4
+997,kościół,교회 / 성당,R4
+998,daleki,먼,R4
+999,przekazać,전달하다,R4
+1000,armia,군대,R4
+1001,mnóstwo,아주 많이,R4
+1003,komórka,휴대폰 / 세포,R4
+1004,wolno,천천히/허용되어,R4
+1005,baza,기지 / 기반,R4
+1006,ściana,벽,R4
+1007,podejrzany,의심스러운 / 용의자,R4
+1008,lek,약,R4
+1009,lista,목록,R4
+1010,zwykły,평범한 / 보통의,R4
+1011,scena,무대 / 장면,R4
+1012,zagrać,연주하다 / 경기하다,R4
+1013,dotykać,만지다,R4
+1015,tracić,잃다,R4
+1016,and,그리고(영어),R4
+1017,nos,코,R4
+1018,spytać,묻다,R4
+1019,hey,이봐,R4
+1020,zdawać,시험 보다 / 넘기다,R4
+1021,traktować,대하다 / 다루다,R4
+1022,para,쌍 / 커플,R4
+1023,kłamstwo,거짓말,R4
+1024,planeta,행성,R4
+1025,park,공원,R4
+1026,pozbyć,없애다,R4
+1027,dzisiejszy,오늘의,R4
+1028,koło,바퀴/근처,R4
+1029,centrum,중심,R4
+1030,nagroda,상 / 보상,R4
+1031,pamięć,기억,R4
+1033,dziesięć,10,R4
+1035,teren,지역/땅,R4
+1036,proces,과정/재판,R4
+1038,pozwalać,허락하다,R4
+1039,piekło,지옥,R4
+1040,poczuć,느끼다,R4
+1041,chwileczka,잠깐,R4
+1042,południe,정오/남쪽,R4
+1043,wolność,자유,R4
+1044,ramię,어깨 / 팔,R4
+1045,zachować,보존하다/유지하다,R4
+1046,ukraść,훔치다,R4
+1047,wreszcie,마침내,R4
+1049,zechcieć,~해 주다 / 원하다,R4
+1050,poszło,갔다,R4
+1051,siadać,앉다,R4
+1052,skrzywdzić,해치다,R4
+1053,nóż,칼,R4
+1054,boski,신의 / 멋진,R4
+1055,siedem,일곱,R4
+1060,interesować,흥미를 끌다,R4
+1061,papier,종이 / 서류,R4
+1062,wóz,수레/차,R4
+1063,wola,의지,R4
+1064,stój,멈춰/서,R4
+1065,sala,홀 / 강당,R4
+1066,nieprawda,거짓,R4
+1067,puść,놔줘,R4
+1068,uspokój,진정해,R4
+1069,przerwa,휴식 / 중단,R4
+1070,znajomy,아는 사람 / 친숙한,R4
+1071,samotny,외로운,R4
+1072,zauważyć,알아차리다,R4
+1073,strach,두려움,R4
+1074,głodny,배고픈,R4
+1075,ogromny,거대한,R4
+1076,zaatakować,공격하다,R4
+1077,gorący,뜨거운 / 더운,R4
+1078,dokument,문서 / 서류,R4
+1080,ząb,이 / 치아,R4
+1081,przechodzić,건너다 / 겪다,R4
+1082,cud,기적,R4
+1084,zabójstwo,살인,R4
+1085,nazwać,이름 짓다 / 부르다,R4
+1086,kość,뼈,R4
+1087,dług,빚,R4
+1089,obcy,낯선 / 외계인,R4
+1090,skóra,피부 / 가죽,R4
+1092,plecy,등,R4
+1093,pociąg,기차,R4
+1094,okolica,근처 / 주변,R4
+1095,właściwy,올바른 / 적절한,R4
+1096,kuchnia,부엌 / 요리,R4
+1098,oddychać,숨 쉬다,R4
+1099,wyspa,섬,R4
+1100,rozwiązać,풀다 / 해결하다,R4
+1101,torba,가방,R4
+1102,stół,탁자,R4
+1103,mecz,경기,R4
+1104,cierpieć,고통받다,R4
+1105,śpiewać,노래하다,R4
+1106,prywatny,개인의 / 사적인,R4
+1107,dłoń,손바닥 / 손,R4
+1108,lunch,점심,R4
+1109,lewy,왼쪽의,R4
+1110,święto,명절 / 축일,R4
+1111,energia,에너지,R4
+1112,obowiązek,의무,R4
+1113,stacja,역 / 방송국,R4
+1114,ach,아,R4
+1115,cie,너를(줄임),R4
+1116,piłka,공,R4
+1117,stawać,서다 / 되다,R4
+1118,lód,얼음,R4
+1119,mądry,현명한 / 똑똑한,R4
+1120,postawić,세우다 / 놓다,R4
+1123,złożyć,접다 / 제출하다,R4
+1124,spodobać się,마음에 들다,R4
+1126,sprawdzać,확인하다,R4
+1127,dostaniesz,(너는) 받을 것이다,R4
+1128,wszelki,모든 / 온갖,R4
+1129,profesor,교수,R4
+1130,mistrz,대가 / 챔피언,R4
+1131,dostawać,받다,R4
+1132,sygnał,신호,R4
+1133,wyciągnąć,꺼내다/끌어내다,R4
+1134,przedstawić,소개하다 / 제시하다,R4
+1135,pracownik,직원,R4
+1136,odpowiedzieć,대답하다,R4
+1137,drzewo,나무,R4
+1138,znajdować,찾다 / 위치하다,R4
+1139,kot,고양이,R4
+1140,doceniać,높이 평가하다,R4
+1141,kolej,철도/차례,R4
+1142,bilet,표 / 티켓,R4
+1143,pomiędzy,~사이에,R4
+1144,pułkownik,대령,R4
+1145,północ,북쪽 / 자정,R4
+1146,osobisty,개인의,R4
+1148,pójdziesz,(너는) 갈 것이다,R4
+1149,palić,태우다 / 담배 피우다,R4
+1150,dotyczyć,관련되다,R4
+1151,dno,바닥,R4
+1153,kwestia,문제/사안,R4
+1154,amerykański,미국의,R4
+1155,błagać,애원하다,R4
+1156,smutny,슬픈,R4
+1157,strzał,발사/총성,R4
+1158,weekend,주말,R4
+1159,opieka,돌봄 / 보호,R4
+1160,typ,유형 / 녀석,R4
+1161,coraz,점점,R4
+1162,bić,때리다,R4
+1163,nieco,약간,R4
+1164,zachowywać się,행동하다 / 처신하다,R4
+1165,przetrwać,살아남다 / 견디다,R4
+1166,jedzenie,음식,R4
+1167,nadejść,다가오다,R4
+1168,złamać,부러뜨리다,R4
+1169,rola,역할,R4
+1170,wokół,주위에,R4
+1171,obiecać,약속하다,R4
+1173,pokonać,물리치다,R4
+1174,właściciel,주인 / 소유자,R4
+1175,kwiat,꽃,R4
+1176,pragnąć,갈망하다,R4
+1177,spoko,괜찮은/좋아,R4
+1178,wyjątkowy,특별한,R4
+1180,sędzia,판사 / 심판,R4
+1183,widok,경치/광경,R4
+1184,maszyna,기계,R4
+1186,kolor,색,R4
+1187,zaprosić,초대하다,R4
+1188,wow,와우,R4
+1189,przenieść,옮기다,R4
+1190,wezwać,부르다 / 소환하다,R4
+1191,pusty,빈,R4
+1192,słodki,달콤한/귀여운,R4
+1193,dyrektor,국장 / 교장,R4
+1194,kosztować,값이 ~이다,R4
+1195,projekt,프로젝트,R4
+1196,restauracja,식당,R4
+1197,ranny,부상당한,R4
+1198,owszem,그래 / 물론,R4
+1199,upewnić,확인하다,R4
+1200,jednostka,단위 / 부대,R4
+1201,udowodnić,증명하다,R4
+1202,utrzymać,유지하다,R4
+1203,opowiedzieć,이야기하다,R4
+1205,powtórzyć,되풀이하다,R4
+1207,spojrzeć,바라보다,R4
+1208,lekcja,수업,R4
+1209,słaby,약한,R4
+1210,gazeta,신문,R4
+1211,najwyraźniej,분명히,R4
+1212,odkryć,발견하다,R4
+1213,przód,앞,R4
+1214,obudzić,깨우다,R4
+1215,stopień,계단 / 등급,R4
+1216,śledztwo,수사,R4
+1217,dbać,돌보다 / 신경 쓰다,R4
+1218,szybki,빠른,R4
+1219,kilometr,킬로미터,R4
+1220,ależ,하지만/아니,R4
+1222,yeah,응/그래,R4
+1223,forsa,돈(구어),R4
+1224,śmieć,감히 ~하다 / 쓰레기,R4
+1225,zbliżać się,다가가다,R4
+1226,zmusić,강요하다,R4
+1228,wydarzyć się,일어나다,R4
+1229,zakładać,입다 / 가정하다,R4
+1230,pracujesz,(너는) 일한다,R4
+1231,wejdź,들어와,R4
+1232,żałować,후회하다,R4
+1234,strażnik,경비원,R4
+1235,zadowolony,만족한,R4
+1236,służba,근무 / 복무,R4
+1237,znajdziesz,(너는) 찾을 것이다,R4
+1239,telewizja,텔레비전,R4
+1240,wizyta,방문,R4
+1241,pozostały,나머지의,R4
+1242,usta,입/입술,R4
+1243,kontrolować,통제하다,R4
+1245,doświadczenie,경험,R4
+1246,niebieski,파란,R4
+1247,wyjście,출구/나가기,R4
+1248,dorosły,어른 / 성인의,R4
+1249,wart,가치 있는,R4
+1250,angielski,영어 / 영국의,R4
+1251,wsparcie,지원,R4
+1252,stamtąd,거기서,R4
+1253,sprowadzić,데려오다,R4
+1254,wrażenie,인상,R4
+1255,dostęp,접근,R4
+1256,przysługa,호의 / 부탁,R4
+1257,potwierdzić,확인하다,R4
+1258,szaleństwo,광기/미친 짓,R4
+1259,dołączyć,합류하다,R4
+1260,dosyć,충분히,R4
+1261,kręcić,돌리다 / 촬영하다,R4
+1262,służyć,봉사하다 / 쓰이다,R4
+1263,rachunek,계산서 / 계좌,R4
+1264,zainteresować,관심을 끌다,R4
+1265,osobiście,직접,R4
+1266,laboratorium,실험실,R4
+1267,zdecydować,결정하다,R4
+1268,źródło,원천 / 샘,R4
+1269,studia,학업/대학 공부,R4
+1270,pobliże,근처,R4
+1271,akt,행위/증서/누드,R4
+1272,układ,배치/협정,R4
+1273,jeździć,타고 다니다,R4
+1276,zdarzyć się,일어나다,R4
+1277,zaufać,믿다,R4
+1278,wyjeżdżać,떠나다,R4
+1279,boisz,(너는) 무서워한다,R4
+1280,odnaleźć,찾아내다,R4
+1281,związać,묶다 / 관련시키다,R4
+1282,lot,비행,R4
+1283,gratulacje,축하,R4
+1284,pokład,갑판 / 기내,R4
+1286,odpowiedzialny,책임 있는,R4
+1287,życzyć,바라다 / 기원하다,R4
+1290,ładnie,예쁘게,R4
+1291,osiem,여덟,R4
+1292,zadziałać,작동하다 / 효과 있다,R4
+1294,nadchodzić,다가오다,R4
+1295,niewiele,별로 없는/조금,R4
+1296,codziennie,매일,R4
+1298,zastrzelić,쏴 죽이다,R4
+1299,it,(영어) 그것,R4
+1300,znany,유명한,R4
+1301,zgłosić,신고하다,R4
+1302,napić się,마시다 / 한잔하다,R4
+1303,morze,바다,R4
+1304,wiadomo,알려져 있다,R4
+1305,detektyw,탐정,R4
+1306,butelka,병,R4
+1307,stawiać,세우다 / 놓다,R4
+1308,zdrowy,건강한,R4
+1309,zaskoczyć,놀라게 하다,R4
+1310,rodzinny,가족의,R4
+1311,nauczyciel,교사,R4
+1312,zasługiwać,받을 만하다,R4
+1313,zdecydowanie,단호히/확실히,R4
+1314,zimny,차가운,R4
+1316,odcisk,자국 / 지문,R4
+1317,zostawiać,남기다 / 두고 가다,R4
+1318,wyprawiać,벌이다 / 꾸미다,R4
+1319,bogaty,부유한,R4
+1320,rzeka,강,R4
+1321,kamień,돌,R4
+1323,zamordować,살해하다,R4
+1324,tworzyć,만들다 / 창조하다,R4
+1325,materiał,재료 / 자료,R4
+1326,zwrócić,돌려주다,R4
+1327,tuż,바로,R4
+1328,wina,잘못/죄,R4
+1332,szczery,솔직한,R4
+1333,podobno,~라고 한다,R4
+1335,me,나의,R4
+1336,obserwować,관찰하다,R4
+1338,tańczyć,춤추다,R4
+1339,znajdź,찾아,R4
+1340,powoli,천천히,R4
+1341,wymagać,요구하다,R4
+1342,ucho,귀,R4
+1344,wprowadzić,도입하다 / 들여보내다,R4
+1345,sprzedawać,팔다,R4
+1346,zostaniesz,(너는) 남을 것이다,R4
+1347,dala,멀리,R4
+1348,urodziny,생일,R4
+1349,położyć,놓다 / 눕히다,R4
+1350,przeczytać,읽다,R4
+1351,śledzić,미행하다 / 추적하다,R4
+1353,porwać,납치하다 / 찢다,R4
+1355,kierunek,방향,R4
+1356,postarać się,노력하다,R4
+1358,wobec,~에 대해,R4
+1359,woleć,더 좋아하다,R4
+1360,wersja,버전 / 판,R4
+1361,pijany,취한,R4
+1362,zbierać,모으다 / 줍다,R4
+1363,poszukać,찾아보다,R4
+1364,ostrożnie,조심스럽게,R4
+1366,złoto,금,R4
+1367,odchodzić,떠나다,R4
+1368,pięknie,아름답게,R4
+1369,kara,벌 / 처벌,R4
+1371,śniadanie,아침 식사,R4
+1372,podziękować,감사하다,R4
+1373,dziura,구멍,R4
+1374,doskonale,완벽하게,R4
+1375,nauka,과학 / 공부,R4
+1376,podpisać,서명하다,R4
+1377,niezła,꽤 괜찮은,R4
+1378,kupować,사다,R4
+1379,chłopcze,소년아,R4
+1380,marzenie,꿈 / 소망,R4
+1381,Jezus,예수,R4
+1384,tajny,비밀의,R4
+1386,zróbmy,하자,R4
+1387,zwłaszcza,특히,R4
+1388,księżyc,달,R4
+1389,przybyć,도착하다,R4
+1390,zdarzać się,일어나다 / 생기다,R4
+1391,ciężarówka,트럭,R4
+1392,domowy,집의 / 가정의,R4
+1393,dziwnie,이상하게,R4
+1394,słychać,들린다,R4
+1395,kupa,더미 / 똥,R4
+1396,pistolet,권총,R4
+1397,sukces,성공,R4
+1398,wśród,~사이에,R4
+1399,odbierać,받다 / 되찾다,R4
+1400,zachowanie,행동,R4
+1402,łączyć,잇다 / 연결하다,R4
+1403,krótki,짧은,R4
+1404,liść,잎,R4
+1405,szczegół,세부 사항,R4
+1407,liczba,수 / 숫자,R4
+1409,wydostać,빠져나오다,R4
+1410,medyczny,의학의 / 의료의,R4
+1411,em,음,R4
+1412,poddać się,항복하다 / 포기하다,R4
+1413,dokonać,해내다 / 이루다,R4
+1414,oprócz,~외에,R4
+1415,of,(영어) ~의,R4
+1416,królowa,여왕,R4
+1417,wspomnienie,추억 / 기억,R4
+1418,biznes,사업,R4
+1419,towarzystwo,동행 / 협회,R4
+1420,przeprosić,사과하다,R4
+1421,bok,옆 / 옆구리,R4
+1422,wyrzucić,버리다 / 내쫓다,R4
+1423,magia,마법,R4
+1424,wyłączyć,끄다,R4
+1425,zadać,(질문 등을) 하다,R4
+1426,grozić,위협하다,R4
+1427,opowiadać,이야기하다,R4
+1428,kod,코드,R4
+1429,sekret,비밀,R4
+1430,dach,지붕,R4
+1431,towar,상품,R4
+1432,wdzięczny,고마워하는,R4
+1433,zagrożenie,위협 / 위험,R4
+1436,przejąć,넘겨받다 / 장악하다,R4
+1437,herbata,차(음료),R4
+1439,tatuś,아빠,R4
+1440,spowodować,일으키다 / 초래하다,R4
+1441,rozpocząć,시작하다,R4
+1442,major,소령,R4
+1443,bzdura,헛소리,R4
+1444,autobus,버스,R4
+1445,generał,장군,R4
+1447,otwierać,열다,R4
+1448,ostrożny,조심스러운,R4
+1449,urodzić,낳다,R4
+1450,suma,합계 / 금액,R4
+1451,kula,공 / 총알,R4
+1452,klatka,우리 / 새장,R4
+1453,cisza,침묵,R4
+1454,sieć,그물 / 네트워크,R4
+1455,sto,100,R4
+1456,chwilka,잠깐,R4
+1457,sprawiedliwość,정의 / 공정,R4
+1458,wymyślić,생각해 내다,R4
+1459,chciałbyś,(너는) 원하겠니,R4
+1460,zgodnie,~에 따라,R4
+1461,chętnie,기꺼이,R4
+1462,sąsiad,이웃,R4
+1463,przeciw,~에 반대하여,R4
+1464,forma,형태 / 양식,R4
+1466,zakochać się,사랑에 빠지다,R4
+1467,doprowadzić,이끌다 / 초래하다,R4
+1468,dźwięk,소리,R4
+1469,piętro,층,R4
+1470,la,(외래어) 라,R4
+1471,niebezpieczeństwo,위험,R4
+1473,ucieczka,도망 / 탈출,R4
+1474,potwór,괴물,R4
+1475,spodziewać się,예상하다 / 기대하다,R4
+1476,zbudować,짓다 / 건설하다,R4
+1477,gej,게이,R4
+1479,oferta,제안 / 오퍼,R4
+1480,wpływ,영향,R4
+1482,łatwy,쉬운,R4
+1483,prawy,오른쪽의 / 올바른,R4
+1484,adwokat,변호사,R4
+1485,ilość,양 / 수량,R4
+1486,rzeczywistość,현실,R4
+1487,nazwa,이름 / 명칭,R4
+1488,ocalić,구하다,R4
+1489,płakać,울다,R4
+1490,konto,계좌 / 계정,R4
+1491,przeprowadzić,실시하다 / 데려가다,R4
+1492,iż,~라는 것,R4
+1493,Chrystus,그리스도,R4
+1494,zielony,초록색의,R4
+1497,wojsko,군대,R4
+1500,odwiedzić,방문하다,R4
+1501,przydać się,쓸모 있다,R4
+1502,e,(글자) 에,R4
+1503,wysoko,높이,R4
+1504,przyszły,미래의 / 다음의,R4
+1505,odejdź,떠나,R4
+1506,obrona,방어 / 변호,R4
+1507,stanowisko,직위 / 입장,R4
+1511,in,(영어) ~안에,R4
+1512,tłumaczyć,번역하다 / 설명하다,R4
+1513,cudownie,멋지게,R4
+1515,data,날짜,R4
+1516,przejmować się,걱정하다,R4
+1517,zmierzać,향하다,R4
+1518,idźcie,가라,R4
+1520,popełnić,저지르다,R4
+1521,obóz,캠프 / 수용소,R4
+1524,teoria,이론,R4
+1525,dodatkowy,추가의,R4
+1526,rzucać,던지다 / 그만두다,R4
+1527,podstawa,기초 / 근거,R4
+1528,poczucie,감각/느낌,R4
+1529,spójrzcie,(너희) 보라,R4
+1530,lotnisko,공항,R4
+1531,wywiad,인터뷰 / 정보기관,R4
+1532,przegrać,지다 / 패배하다,R4
+1533,kariera,경력 / 출세,R4
+1535,wytrzymać,견디다,R4
+1537,radio,라디오,R4
+1538,oficer,장교,R4
+1539,książę,왕자 / 공작,R4
+1540,najlepsza,최고의(여성형),R4
+1541,włączyć,켜다 / 포함시키다,R4
+1543,rzeczywiście,정말로/실제로,R4
+1544,oczekiwać,기대하다 / 기다리다,R4
+1545,spodnie,바지,R4
+1546,sukienka,원피스,R4
+1548,ptak,새,R4
+1549,podłoga,바닥,R4
+1552,ryzyko,위험,R4
+1554,zazwyczaj,보통/대개,R4
+1555,silnik,엔진 / 모터,R4
+1556,pokazywać,보여 주다,R4
+1557,czwarty,넷째의,R4
+1559,rządzić,다스리다,R4
+1560,zapraszać,초대하다,R4
+1561,przyczyna,원인 / 이유,R4
+1562,okoliczność,상황 / 사정,R4
+1563,brudny,더러운,R4
+1564,wyjdź,나가라,R4
+1565,gaz,가스,R4
+1566,sprzęt,장비,R4
+1567,zapach,냄새,R4
+1568,ustalić,정하다 / 밝혀내다,R4
+1569,publiczny,공공의,R4
+1570,wynoś,꺼져라,R4
+1571,otrzymać,받다,R4
+1573,wiatr,바람,R4
+1574,warto,~할 만하다,R4
+1575,wydarzenie,사건 / 행사,R4
+1577,wiec,집회/그러므로,R4
+1578,wojskowy,군의 / 군인,R4
+1579,zamek,성 / 자물쇠,R4
+1580,zarzut,혐의 / 비난,R4
+1581,laska,지팡이 / 여자(속어),R4
+1582,wątpić,의심하다,R4
+1583,ratować,구하다,R4
+1584,zimno,춥다/차갑게,R4
+1585,interesujący,흥미로운,R4
+1586,cień,그림자 / 그늘,R4
+1587,narzędzie,도구,R4
+1588,miecz,검 / 칼,R4
+1590,spędzać,(시간을) 보내다,R4
+1591,samobójstwo,자살,R4
+1592,wakacje,방학 / 휴가,R4
+1594,doczekać,기다려 맞이하다,R4
+1596,zaufaj,믿어라,R4
+1597,zamykać,닫다,R4
+1598,lata,해들/여름,R4
+1599,artykuł,기사 / 조항,R4
+1600,uznać,인정하다 / 여기다,R4
+1601,przestańcie,(너희) 그만해라,R4
+1603,okres,기간 / 시기,R4
+1604,wiedza,지식,R4
+1605,dolec,달러(구어),R4
+1606,przyszedłeś,(너는) 왔다,R4
+1607,dzieło,작품,R4
+1608,wspominać,회상하다 / 언급하다,R4
+1609,działanie,행동 / 작용,R4
+1610,róg,모퉁이 / 뿔,R4
+1611,planować,계획하다,R4
+1612,tęsknić,그리워하다,R4
+1614,głęboko,깊게,R4
+1617,dowodzić,지휘하다 / 증명하다,R4
+1619,kurczak,닭 / 닭고기,R4
+1620,akurat,마침/바로,R4
+1621,przeznaczenie,운명,R4
+1622,radość,기쁨,R4
+1623,śmiało,용감하게/어서,R4
+1624,załoga,승무원 / 대원,R4
+1625,odrobina,약간 / 조금,R4
+1626,zdenerwować,화나게 하다,R4
+1627,obecność,존재 / 출석,R4
+1628,podjąć,(결정) 내리다 / 착수,R4
+1629,uwolnić,풀어 주다,R4
+1630,myślicie,(너희는) 생각한다,R4
+1631,wewnątrz,안에,R4
+1632,zgubić,잃어버리다,R4
+1633,poprzedni,이전의,R4
+1634,zachód,서쪽 / 일몰,R4
+1635,faceta,녀석을/남자를,R4
+1637,sprzedaż,판매,R4
+1639,owi,(접미) 그,R4
+1640,zapewne,아마도,R4
+1641,ej,어이,R4
+1642,zeznanie,진술 / 증언,R4
+1643,most,다리,R4
+1644,rak,암 / 가재,R4
+1645,nagranie,녹음/녹화,R4
+1646,otwarty,열린,R4
+1648,kierować,이끌다 / 운전하다,R4
+1650,przesłuchać,심문하다,R4
+1651,absolutnie,절대적으로,R4
+1652,indziej,다른 곳에,R4
+1656,skontaktować się,연락하다,R4
+1657,odłóż,내려놓아라,R4
+1658,denerwować,짜증나게 하다,R4
+1660,umieścić,두다 / 배치하다,R4
+1662,kradzież,절도,R4
+1663,mocny,강한 / 튼튼한,R4
+1664,prokurator,검사,R4
+1665,przypomnieć,상기시키다,R4
+1666,ha,하! / 허(감탄사),R4
+1667,odcinek,구간 / (드라마) 회,R4
+1668,uprawiać,경작하다 / (운동) 하다,R4
+1669,nakaz,명령/영장,R4
+1670,urządzenie,장치 / 기기,R4
+1671,dostarczyć,배달하다 / 공급하다,R4
+1673,lekarstwo,약,R4
+1674,wsadzić,넣다 / 가두다,R4
+1675,pozwolenie,허가,R4
+1676,lewo,왼쪽(w lewo 왼쪽으로),R4
+1677,alkohol,술 / 알코올,R4
+1678,przestępstwo,범죄,R4
+1679,zakład,공장 / 내기,R4
+1680,spaść,떨어지다,R4
+1682,wypić,마시다,R4
+1683,oczywisty,명백한,R4
+1684,polegać,의지하다 / ~에 있다,R4
+1685,istota,존재 / 본질,R4
+1686,szczególnie,특히,R4
+1687,krzyczeć,소리치다,R4
+1688,ulubiony,가장 좋아하는,R4
+1689,zabity,살해된 / 죽은,R4
+1690,natura,자연 / 본성,R4
+1691,dzielić,나누다,R4
+1692,spokojny,평온한 / 차분한,R4
+1693,hmm,흠,R4
+1694,wskazywać,가리키다,R4
+1695,setka,백 / 100,R4
+1696,postać,인물 / 형상,R4
+1697,talent,재능,R4
+1698,zdradzić,배신하다 / 누설하다,R4
+1699,obecny,현재의 / 출석한,R4
+1700,łapa,동물의 발 / 손(속어),R4
+1701,francuski,프랑스의 / 프랑스어,R4
+1702,wprost,곧바로/직접,R4
+1704,zaufanie,신뢰,R4
+1705,um,음,R4
+1706,szeryf,보안관,R4
+1707,wujek,삼촌,R4
+1708,powiedzmy,이를테면,R4
+1709,lada,계산대 / 카운터,R4
+1710,żegnać,작별하다,R4
+1711,bój,전투,R4
+1712,b,비(알파벳 B),R4
+1713,przysłać,보내오다,R4
+1714,wraz,함께,R4
+1715,liceum,고등학교,R4
+1716,usunąć,없애다 / 삭제하다,R4
+1717,taniec,춤,R4
+1718,rzuć,던져라,R4
+1719,gliniarz,경찰(속어),R4
+1720,koszmar,악몽,R4
+1721,musze,(나는) 해야 한다,R4
+1722,osiągnąć,달성하다,R4
+1723,kierowca,운전사,R4
+1724,mapa,지도,R4
+1725,potrwać,(시간이) 걸리다,R4
+1726,mleko,우유,R4
+1727,zakup,구입 / 쇼핑,R4
+1728,fan,팬,R4
+1729,f,에프(알파벳 F),R4
+1730,dwójka,둘 / 2,R4
+1731,jakikolwiek,어떤 ~든,R4
+1732,wydział,부서 / 학부,R4
+1733,naprzód,앞으로,R4
+1735,podnieść,들어 올리다,R4
+1737,zwycięstwo,승리,R4
+1738,przyjaźń,우정,R4
+1739,zmęczony,피곤한,R4
+1741,stop,정지/멈춰,R4
+1743,akta,서류/기록,R4
+1744,składać,접다 / 제출하다,R4
+1745,odmówić,거절하다,R4
+1746,wygrywać,이기다,R4
+1748,warunek,조건,R4
+1749,ubrać,옷을 입히다,R4
+1750,gotówka,현금,R4
+1751,oddech,숨 / 호흡,R4
+1752,równie,똑같이,R4
+1753,kurs,강좌 / 환율,R4
+1754,fala,파도 / 물결,R4
+1755,złoty,즈워티(폴란드 화폐),R4
+1756,wschód,동쪽 / 일출,R4
+1758,słuch,청각 / 소문,R4
+1759,potężny,강력한,R4
+1760,krzywda,해 / 피해,R4
+1761,przestrzeń,공간,R4
+1762,uśmiech,미소,R4
+1764,wyobrażać sobie,상상하다,R4
+1765,biurko,책상,R4
+1767,schować,숨기다 / 치우다,R4
+1768,niezwykły,특별한 / 놀라운,R4
+1769,litość,자비 / 동정,R4
+1770,królewski,왕의,R4
+1771,deszcz,비,R4
+1773,alarm,경보,R4
+1774,propozycja,제안,R4
+1775,odwaga,용기,R4
+1776,szkodzić,해를 끼치다,R4
+1778,nocny,밤의,R4
+1779,zapewnić,보장하다 / 장담하다,R4
+1780,wyjątek,예외,R4
+1781,wniosek,결론 / 신청,R4
+1782,próbka,샘플 / 견본,R4
+1783,zajść,일어나다 / 들르다,R4
+1784,odpowiedzialność,책임,R4
+1785,toaleta,화장실,R4
+1786,taksówka,택시,R4
+1787,wymiar,차원 / 치수,R4
+1789,zemsta,복수,R4
+1790,lać,붓다 / 쏟아지다,R4
+1791,ostry,날카로운 / 매운,R4
+1792,badać,조사하다 / 검사하다,R4
+1793,kiepski,형편없는,R4
+1794,głęboki,깊은,R4
+1795,zarobić,(돈을) 벌다,R4
+1796,świeży,신선한,R4
+1797,pomyłka,실수 / 착오,R4
+1799,wspomnieć,언급하다,R4
+1800,strefa,구역,R4
+1801,latać,날다,R4
+1802,szczyt,정상 / 꼭대기,R4
+1803,seksualny,성적인,R4
+1804,sierżant,병장 / 경사,R4
+1805,wesoły,명랑한 / 즐거운,R4
+1806,ciasto,케이크 · 반죽,R4
+1807,proch,가루 / 화약,R4
+1809,kumpel,친구(구어),R4
+1810,przyjmować,받아들이다,R4
+1811,mina,표정 / 지뢰,R4
+1812,siostrę,자매를,R4
+1814,przypuszczać,추측하다,R4
+1815,mięso,고기,R4
+1816,świnia,돼지,R4
+1817,znacznie,훨씬,R4
+1818,zadawać,(질문) 하다 / 내주다,R4
+1819,schody,계단,R4
+1820,ledwo,간신히,R4
+1821,wirus,바이러스,R4
+1822,podejrzewać,의심하다,R4
+1823,wstyd,부끄러움 / 수치,R4
+1824,piątek,금요일,R4
+1825,znosić,견디다 / 참다,R4
+1826,ah,아,R4
+1827,romans,연애 / 불륜,R4
+1829,ciepły,따뜻한,R4
+1831,wątpliwość,의심 / 의문,R4
+1832,odbić,되찾다 / 튕겨 내다,R4
+1833,pogrzeb,장례식,R4
+1834,odwołać,취소하다,R4
+1835,piąty,다섯째의,R4
+1836,wartość,가치,R4
+1837,grzech,죄,R4
+1838,ciemność,어둠,R4
+1840,pielęgniarka,간호사,R4
+1841,nagrać,녹음하다 / 녹화하다,R4
+1843,zaginąć,실종되다,R4
+1844,koszula,셔츠,R4
+1845,wycofać,철수시키다 / 철회,R4
+1846,wysyłać,보내다,R4
+1847,zwać,부르다,R4
+1848,naturalny,자연스러운,R4
+1849,śmiać się,웃다,R4
+1850,zapamiętać,기억하다 / 외우다,R4
+1851,ku,~를 향해,R4
+1853,żyję,(나는) 산다,R4
+1854,przemoc,폭력,R4
+1855,obawa,두려움 / 우려,R4
+1856,gardło,목구멍,R4
+1857,mil,마일의,R4
+1858,południowy,남쪽의,R4
+1859,wynocha,꺼져 / 나가,R4
+1860,żałosny,한심한 / 애처로운,R4
+1861,dowódca,지휘관,R4
+1863,zejść,내려가다,R4
+1864,wizja,환상 / 비전,R4
+1865,smakować,맛이 나다 / 맛있다,R4
+1866,nastrój,기분 / 분위기,R4
+1867,kotek,새끼 고양이,R4
+1869,brzuch,배,R4
+1870,zamian,교환(대신),R4
+1871,wytłumaczyć,설명하다,R4
+1872,idiota,바보 / 멍청이,R4
+1873,matko,어머니(호칭),R4
+1874,pożar,화재,R4
+1875,wewnętrzny,내부의,R4
+1878,ciśnienie,압력/혈압,R4
+1879,konieczny,필수적인,R4
+1880,czyżby,설마 ~인가,R4
+1881,podwójny,이중의 / 두 배의,R4
+1884,przejmuj,넘겨받아라,R4
+1885,ciemny,어두운,R4
+1886,uspokoić,진정시키다,R4
+1887,internet,인터넷,R4
+1888,występ,공연 / 출연,R4
+1889,sztuczka,속임수 / 묘기,R4
+1891,zdolny,재능 있는,R4
+1892,koszt,비용,R4
+1893,szyja,목,R4
+1894,zero,영(0),R4
+1895,posiłek,식사,R4
+1896,kontynuować,계속하다,R4
+1897,dar,선물 / 재능,R4
+1898,prysznic,샤워,R4
+1899,zranić,다치게 하다,R4
+1900,jedziesz,(너는) 간다/타고 가다,R4
+1901,magiczny,마법의,R4
+1903,krzesło,의자,R4
+1904,burza,폭풍,R4
+1905,bezpiecznie,안전하게,R4
+1906,północny,북쪽의,R4
+1907,szanować,존중하다,R4
+1909,zdjąć,벗다 · 떼다,R4
+1910,zabij,죽여라,R4
+1912,opowiedz,이야기해 줘,R4
+1913,wysłuchać,끝까지 듣다,R4
+1915,następnie,그 다음에,R4
+1917,poprzez,~을 통해,R4
+1918,padać,(비가) 오다 / 쓰러지다,R4
+1919,niedaleko,멀지 않은 곳에,R4
+1920,opinia,의견 / 평판,R4
+1921,wypuścić,풀어 주다,R4
+1922,obudź,깨워라,R4
+1923,ekipa,팀 / 작업반,R4
+1925,nastąpić,뒤따르다 / 일어나다,R4
+1927,uraz,부상 / 트라우마,R4
+1928,wybuch,폭발,R4
+1930,opcja,선택지 / 옵션,R4
+1931,geniusz,천재,R4
+1932,stanąć,서다 / 멈추다,R4
+1933,kolejka,줄 / 대기열,R4
+1934,gang,갱단,R4
+1935,opowieść,이야기,R4
+1936,pełnia,충만 / 보름달,R4
+1937,wybory,선거,R4
+1938,prosze,부탁합니다,R4
+1939,przynosić,가져오다,R4
+1940,wyobrazić,상상하다,R5
+1943,zazdrosny,질투하는,R5
+1944,pułapka,함정 / 덫,R5
+1945,niezbyt,그다지 ~않게,R5
+1946,kolano,무릎,R5
+1947,wzywać,부르다 / 호출하다,R5
+1948,nieprawdaż,그렇지 않나요,R5
+1949,zarabiać,(돈을) 벌다,R5
+1950,polityka,정치 / 정책,R5
+1951,najlepszą,가장 좋은,R5
+1952,korytarz,복도,R5
+1953,sobota,토요일,R5
+1954,prędkość,속도,R5
+1955,tekst,글 / 텍스트,R5
+1956,normalnie,정상적으로,R5
+1958,były,~였다(복수),R5
+1959,łeb,머리(속어),R5
+1960,zajęcie,수업 / 할 일,R5
+1962,rosnąć,자라다 / 늘다,R5
+1964,burmistrz,시장(市長),R5
+1965,obejrzeć,구경하다/보다,R5
+1966,skupić się,집중하다,R5
+1967,dodać,더하다 / 덧붙이다,R5
+1968,wyluzuj,진정해라,R5
+1969,idealnie,완벽하게,R5
+1970,męski,남자의 / 남성적인,R5
+1972,trójka,셋 / 3,R5
+1973,przystojny,잘생긴,R5
+1974,pokaz,쇼 / 시연,R5
+1975,postanowić,결심하다,R5
+1976,drobny,작은 / 사소한,R5
+1977,wyścig,경주,R5
+1978,tunel,터널,R5
+1979,trakt,길,R5
+1980,spalić,태우다,R5
+1981,umówić się,약속을 잡다,R5
+1982,przerażać,겁주다 / 무섭게 하다,R5
+1983,sugerować,암시하다 / 제안하다,R5
+1984,złodziej,도둑,R5
+1985,siostro,누나/여동생(호칭),R5
+1988,zdolność,능력,R5
+1989,przywódca,지도자,R5
+1992,agencja,기관 / 대행사,R5
+1993,piwnica,지하실,R5
+1994,cholernie,빌어먹게/매우,R5
+1996,fałszywy,가짜의 / 거짓의,R5
+1998,reakcja,반응,R5
+1999,technologia,기술,R5

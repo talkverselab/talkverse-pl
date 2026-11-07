@@ -7,18 +7,32 @@ import '../core/l10n.dart';
 class KoReadingPrefs {
   KoReadingPrefs._();
 
-  static const _key = 'show_ko_reading';
-  static final ValueNotifier<bool> show = ValueNotifier<bool>(true);
+  // 키를 바꿔 기존 사용자도 기본 미표시로 시작한다(사용자 지시 2026-11-07, 일본어앱 후리가나 토글과 같음).
+  static const _key = 'show_ko_reading_v2';
+  static final ValueNotifier<bool> show = ValueNotifier<bool>(false);
 
   static Future<void> load() async {
     final p = await SharedPreferences.getInstance();
-    show.value = p.getBool(_key) ?? true;
+    show.value = p.getBool(_key) ?? false;
   }
 
   static Future<void> toggle() async {
     show.value = !show.value;
     final p = await SharedPreferences.getInstance();
     await p.setBool(_key, show.value);
+  }
+
+  /// 앱바·프로필 공용 — 표시로 켤 때만 한 번 알린다.
+  static Future<void> toggleWithHint(BuildContext context) async {
+    await toggle();
+    if (show.value && context.mounted) {
+      ScaffoldMessenger.of(context)
+        ..hideCurrentSnackBar()
+        ..showSnackBar(SnackBar(
+          content: Text(tr('힘들어도 한글 독음을 보지 않고 익혀보세요')),
+          duration: const Duration(seconds: 3),
+        ));
+    }
   }
 }
 
@@ -36,7 +50,7 @@ class KoReadingToggleAction extends StatelessWidget {
         final color = on ? base : base.withValues(alpha: 0.35);
         return IconButton(
           tooltip: on ? tr('한글독음 숨기기') : tr('한글독음 표시'),
-          onPressed: KoReadingPrefs.toggle,
+          onPressed: () => KoReadingPrefs.toggleWithHint(context),
           icon: Container(
             padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
             decoration: BoxDecoration(

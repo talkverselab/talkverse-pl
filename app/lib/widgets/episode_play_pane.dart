@@ -6,14 +6,17 @@ import '../core/l10n.dart';
 import '../core/pane.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
+import '../data/db/app_database.dart';
 import '../screens/dialogue_card_screen.dart';
 import '../services/achievement_service.dart';
 import '../services/art_service.dart';
 import '../services/content_sync.dart';
 import '../services/dialogue_service.dart';
+import '../services/ko_reading.dart';
 import '../services/learner_prefs.dart';
 import '../services/gender_form.dart';
 import '../services/tts_service.dart';
+import '../services/word_lookup.dart';
 import 'word_anatomy_sheet.dart';
 import 'lemma_chips.dart';
 import 'learner_setup_dialog.dart';
@@ -40,7 +43,6 @@ class _EpisodePlayPaneState extends State<EpisodePlayPane> {
   bool _playing = false;
   double _rate = 1.0; // 0.75 / 1.0 / 1.25
   bool _showGloss = false;
-  bool _showRd = true;
   final Map<int, bool> _flip = {}; // 「나라면?」 성별 칩 — 턴 번호별로 프로필 성별과 반대 판 보기
 
   /// 이 턴을 여성판으로 보일지(성별로 어미가 바뀌는 턴만).
@@ -127,28 +129,33 @@ class _EpisodePlayPaneState extends State<EpisodePlayPane> {
   String _gender(String sp) => d.voiceGender(sp); // 지금 회화는 화자 성별이 데이터에 정해져 있다(A Mark 남 · B Sari 여)
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => ValueListenableBuilder<bool>(
+        valueListenable: KoReadingPrefs.show,
+        builder: (context, rd, _) => _body(context, rd),
+      );
+
+  Widget _body(BuildContext context, bool rd) {
     final wide = isWide(context);
     final script = _Script(
       d: d,
       current: _i,
       keys: _keys,
       showGloss: _showGloss,
-      showRd: _showRd,
+      showRd: rd,
       showKo: _showKo,
       onTap: (i) => _goto(i, play: true),
       onSpeak: _speakOne,
       female: _female,
       onFlip: (t) => setState(() => _flip[t.num] = !(_flip[t.num] ?? false)),
     );
-    final cut = _CutPanel(d: d, turn: turn, showGloss: _showGloss, showRd: _showRd, showKo: _showKo, female: _female(turn), onSpeak: () => _speakOne(turn));
+    final cut = _CutPanel(d: d, turn: turn, showGloss: _showGloss, showRd: rd, showKo: _showKo, female: _female(turn), onSpeak: () => _speakOne(turn));
     final controls = _ControlBar(
       playing: _playing,
       index: _i,
       total: d.turns.length,
       rate: _rate,
       showGloss: _showGloss,
-      showRd: _showRd,
+      showRd: rd,
       showKo: _showKo,
       hasRd: d.turns.any((t) => t.rd.isNotEmpty),
       hasGloss: d.turns.any((t) => t.gloss.isNotEmpty),
@@ -156,7 +163,7 @@ class _EpisodePlayPaneState extends State<EpisodePlayPane> {
       onSeek: (v) => _goto(v),
       onRate: () => setState(() => _rate = _rate >= 1.25 ? 0.75 : (_rate + 0.25)),
       onGloss: () => setState(() => _showGloss = !_showGloss),
-      onRd: () => setState(() => _showRd = !_showRd),
+      onRd: () => KoReadingPrefs.toggleWithHint(context),
       onKo: () => setState(() => _showKo = !_showKo),
     );
     return LayoutBuilder(builder: (context, c) {
@@ -626,6 +633,7 @@ class _GenderChip extends StatelessWidget {
 }
 
 /// 낱말마다 누를 수 있는 문장(캡션).
+/// 문장 낱말 탭 → 낱말 해부(레마·뜻). 단어장에 있는 레마는 밑줄 색을 다르게(사용자 지시 2026-11-07).
 class _TappableWords extends StatelessWidget {
   final String text;
   final TextStyle style;
@@ -634,14 +642,31 @@ class _TappableWords extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final parts = RegExp(r"[\p{L}'-]+|[^\p{L}'-]+", unicode: true).allMatches(text).map((m) => m.group(0)!).toList();
-    return Wrap(children: [
-      for (final p in parts)
-        RegExp(r"\p{L}", unicode: true).hasMatch(p)
-            ? InkWell(
-                onTap: () => WordAnatomySheet.show(context, p.toLowerCase(), lemma: turn?.lemmaOf(p)?.base),
-                child: Text(p, style: style.copyWith(decoration: TextDecoration.underline, decorationColor: AppColors.line, decorationStyle: TextDecorationStyle.dotted)),
-              )
-            : Text(p, style: style),
-    ]);
+    final bases = (turn?.lemmas ?? const <Lemma>[]).map((l) => l.base);
+    return FutureBuilder<Map<String, WordRow>>(
+      key: ValueKey(text),
+      future: WordLookup.byLemmas(bases),
+      builder: (context, snap) {
+        final found = snap.data ?? const <String, WordRow>{};
+        return Wrap(children: [
+          for (final p in parts)
+            if (RegExp(r"\p{L}", unicode: true).hasMatch(p))
+              Builder(builder: (context) {
+                final base = turn?.lemmaOf(p)?.base;
+                final row = base == null ? null : found[base.toLowerCase()];
+                return InkWell(
+                  onTap: () => WordAnatomySheet.show(context, p.toLowerCase(), lemma: base, meaning: row?.meaningKo),
+                  child: Text(p, style: style.copyWith(
+                    decoration: TextDecoration.underline,
+                    decorationColor: row != null ? AppColors.ai : AppColors.line,
+                    decorationStyle: row != null ? TextDecorationStyle.solid : TextDecorationStyle.dotted,
+                  )),
+                );
+              })
+            else
+              Text(p, style: style),
+        ]);
+      },
+    );
   }
 }

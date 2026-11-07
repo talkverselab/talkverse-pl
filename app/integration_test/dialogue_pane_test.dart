@@ -41,7 +41,9 @@ void main() {
     await wait(t, 1500);
     await shot(t, '01_home_wide');
 
-    await t.tap(find.text('회화').first);
+    await t.ensureVisible(find.text('Rozmowa'));
+    await wait(t, 500);
+    await t.tap(find.text('Rozmowa'));
     await wait(t, 2500);
     await shot(t, '02_dialogue_home_right');
 
@@ -73,5 +75,24 @@ void main() {
     await t.tap(rail('프로필'));
     await wait(t, 1500);
     await shot(t, '09_profile');
+
+    // 2026-11-07 단어·메뉴 개편
+    await t.tap(rail('앱 소개'));
+    await wait(t, 1500);
+    await shot(t, '10_about');
+
+    await t.tap(rail('홈'));
+    await wait(t, 1200);
+    await t.ensureVisible(find.text('R1~R5'));
+    await wait(t, 500);
+    await shot(t, '11_home_menu');
+    await t.tap(find.text('R1~R5'));
+    await wait(t, 3000);
+    await shot(t, '12_cliff_words');
+    await t.tap(find.textContaining('회화 단어 포함'));
+    await wait(t, 800);
+    await t.tap(find.text('회화').last);
+    await wait(t, 1500);
+    await shot(t, '13_cliff_conv');
   });
 }
