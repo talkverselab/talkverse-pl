@@ -9,8 +9,8 @@ _전체 다시 씀 2026-11-03, 상태 표 2026-11-06 갱신. 공통 절차 = `~/
 | ① 캐릭터 시트 | ✅ v4 사용자 통과 — `CHARACTERS.md`, `data/review/art/chars_pl_v4.jpg`, 그림 저장소 `chars/pl_sheet.jpg`(talkversehanja `8082287`) |
 | ② UX/UI 시안 | ✅ pl-01 사용자 통과 — `data/review/uxui/sian_pl_01.md|.jpg`(시안 02 + 낱말 해부 시트 + 「나라면?」 성별 칩), 적용 전 태그 `pre-grok-uxui` |
 | ③ 아이패드 빌드 | ✅ 코드 `817a10b`·`b23703d` — 두 화면·시안 02 리더·낱말 해부(7격 칩, 사전형 데이터는 준비 중)·성별 칩(-łem→-łam 규칙 치환)·그림 카드·성과·학습자 프로필. 아이패드 스크린샷 9장 넘침 0·예외 0(`integration_test/dialogue_pane_test.dart`, 시뮬레이터 `pl-shots iPad Air 11` 912018B3…, 끔) |
-| Zealot | **빌드 4** https://apps.talkverse.uk/PIaqQ/281 (커밋 `6787cee`). ⚠ PC 백업 안 됨 — 2026-11-05 밤 PC 에 D: 가 안 보임, APK 는 `app/build/app/outputs/flutter-apk/`, 복구되면 백업 |
-| TestFlight | **업로드 성공 빌드 2611052356**(IPA `app/build/ios/ipa_appstore/`, PC 백업 안 됨 — 위와 같음). ⚠ App ID 에 Sign in with Apple capability 를 켜야 Apple 로그인 동작(사용자, 포털) |
+| Zealot | **빌드 5** https://apps.talkverse.uk/PIaqQ/308 (커밋 `a805269`, 메뉴·단어 개편). /307 은 실패 빌드 뒤 옛 빌드 4 가 잘못 다시 올라간 것 — 쓰지 말 것. ⚠ PC 백업 안 됨(2026-11-05 밤부터 PC 에 D: 가 안 보임). |
+| TestFlight | **업로드 성공 빌드 2611071827**(커밋 `a805269`, IPA `app/build/ios/ipa_appstore/`, PC 백업 안 됨 — 위와 같음). ⚠ App ID 에 Sign in with Apple 설정 남음. |
 | Talkverse ID 로그인·평생 이용권 | ✅ 코드 — 유료 범위 미정이라 잠금 끔(`Entitlement.lockEnabled=false`) |
 | 단어 그림 | ✅ `/art/pl/manifest` 1,040단어 공유 그림, 새 그림 117+음식 50 은 uk 대기열 |
 | 회화 | R1 7편 56턴(자체 제작, draft) — **작성 금지 중** |
@@ -21,7 +21,7 @@ _전체 다시 씀 2026-11-03, 상태 표 2026-11-06 갱신. 공통 절차 = `~/
 1. (사용자 지시 뒤) 회화 ④ — `~/talkverse/LANG_APP_REPLICATE_PROMPT.md` §12 + Gemini 검수(아래 메모). 낱말 해부의 사전형·격 데이터도 이때.
 2. 사용자가 유료 범위를 정하면 `Entitlement.lockEnabled=true`·`freeEpisodes`.
 3. GitHub 저장소가 생기면 push + 리포 시크릿 4개, 그 뒤 Zealot 은 `tools/zealot_push.sh --ci`.
-4. 다음 빌드 번호 Android 5 이상(Zealot 4 까지 사용), iOS 는 시각 기반 자동.
+4. 다음 빌드 번호 Android 6 이상(Zealot 5 까지 사용), iOS 는 시각 기반 자동.
 
 ## 사용자 결정·작업 대기
 - GitHub 저장소 생성 여부 · 유료 범위·가격 · App ID `com.talkverse.pl` Sign in with Apple capability(빌드 2611030137 에 applesignin 없음) · 인앱 상품 등록(`com.talkverse.pl.lifetime`, Play `lang_pl`). (App Store Connect 앱 레코드는 생겨서 업로드 성공.)
@@ -41,3 +41,7 @@ _전체 다시 씀 2026-11-03, 상태 표 2026-11-06 갱신. 공통 절차 = `~/
 - **Grok 대기(사용자 지시 2026-11-03, 2026-11-07 해제)**: 사용자가 따로 지시할 때까지 Grok 작업을 시작하지 않는다. M4 Grok 은 새 계정(원본 `~/chrome-grok`, 9222; 옛 계정은 11/9 까지 한도) — 새 계정엔 프로젝트·챗·GitHub 커넥터 없음(예전 방 「talkverse UXUI pl」 6be2a374 는 옛 계정). 시작할 때: ① 쿠키를 M4 안에서 `~/chrome-grok` 에서 다시 복사 ② 샘플 1~2개 먼저 시험 ③ 결과를 PushNotification 으로 사용자 통과 요청 ④ 통과 뒤 본작업.
 - **Grok 요청문 작성법(사용자 지시 2026-11-03, 중국어앱 정리)**: `~/talkverse/GROK_PROMPT_GUIDE.md` — 전문가 모델·편마다 새 방·답은 30초 뒤 다시 받기 / 재작성 = 판정 말고 재작성 + 카오스·재미·심쿵을 맨 위 + "모든 줄 새로, 유지 금지" + 한 줄 출력 형식 고정 / 받은 재작성은 리뷰 후 반영(너무 깎음·부호 삭제·직원 반말·논리 깨짐·좋은 심쿵 줄 삭제 주의) / 컷 = 캐릭터 시트+시안 첨부, 조연 외모 고정, 글자 없는 간판, 컷마다 한 요청, 접촉 시트로 리뷰. 틀 = `~/talkverse/zh/tools/`(prompts/rewrite_grok.md·rewrite_request.py·scene_prompts.py·grok_*.py) 복사해 코드만 pl 로.
 
+## 2026-11-07 메뉴·단어 개편(a805269)
+- ja `docs/MENU_WORDS_2026-11-07.md` §1·§3~§6 반영(§2 글자 절벽은 ja/zh 전용). 절벽 단어 R5 2,000위 컷·20단어 단원·타일·회화 단어 버튼, 앱 소개, 메뉴 순서, 문장 레마 탭, 한글 독음 기본 숨김. 레마 기준은 러시아어앱과 같게 두기로 사용자 확인.
+- ⚠ 새 화면은 위젯 테스트(320~1024 폭)만 통과, 시뮬레이터 화면으로는 못 봄 — `~/logs/rc/RELAY_xcode_20261107.md` 해결 뒤 `tools/pane_shots.py` 로 확인(특히 홈 기초·문법 줄의 타일 1칸).
+- `--no-pub` 으로 release APK 를 빌드하면 integration_test 등록이 남아 컴파일 실패할 수 있음 — APK 는 pub 포함으로 빌드. 빌드 실패 시 zealot_push.sh 는 옛 APK 를 그대로 올리므로 성공 확인 뒤 실행.
