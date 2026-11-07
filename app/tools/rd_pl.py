@@ -70,10 +70,7 @@ def hangul(p):
             cons, vow, nxt = c, p[j], j + 1
         else:  # 뒤에 모음 없는 자음
             if c == "r" and j < n and p[j] == "l":
-                out.append("르")
-                out[-1] = "ㄹ"  # 샤를로트카: 앞 음절 ㄹ받침 + 뒤 '르'
-                out.append("르")
-                out.pop()
+                out.append("를")  # 샤를로트카
             elif j < n and p[j] == "l" and c in "bpdtgkfvsz" and j + 1 < n and is_v(p[j + 1]):
                 out.append(syl(ONSET[c], "ㅡ", "ㄹ"))  # 블리스코·들라
             else:
