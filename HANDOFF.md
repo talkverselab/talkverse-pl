@@ -9,8 +9,8 @@ _전체 다시 씀 2026-11-03, 상태 표 2026-11-06 갱신. 공통 절차 = `~/
 | ① 캐릭터 시트 | ✅ v4 사용자 통과 — `CHARACTERS.md`, `data/review/art/chars_pl_v4.jpg`, 그림 저장소 `chars/pl_sheet.jpg`(talkversehanja `8082287`) |
 | ② UX/UI 시안 | ✅ pl-01 사용자 통과 — `data/review/uxui/sian_pl_01.md|.jpg`(시안 02 + 낱말 해부 시트 + 「나라면?」 성별 칩), 적용 전 태그 `pre-grok-uxui` |
 | ③ 아이패드 빌드 | ✅ 코드 `817a10b`·`b23703d` — 두 화면·시안 02 리더·낱말 해부(7격 칩, 사전형 데이터는 준비 중)·성별 칩(-łem→-łam 규칙 치환)·그림 카드·성과·학습자 프로필. 아이패드 스크린샷 9장 넘침 0·예외 0(`integration_test/dialogue_pane_test.dart`, 시뮬레이터 `pl-shots iPad Air 11` 912018B3…, 끔) |
-| Zealot | **빌드 5** https://apps.talkverse.uk/PIaqQ/308 (커밋 `a805269`, 메뉴·단어 개편). /307 은 실패 빌드 뒤 옛 빌드 4 가 잘못 다시 올라간 것 — 쓰지 말 것. ⚠ PC 백업 안 됨(2026-11-05 밤부터 PC 에 D: 가 안 보임). |
-| TestFlight | **업로드 성공 빌드 2611071827**(커밋 `a805269`, IPA `app/build/ios/ipa_appstore/`, PC 백업 안 됨 — 위와 같음). ⚠ App ID 에 Sign in with Apple 설정 남음. |
+| Zealot | **빌드 5** https://apps.talkverse.uk/PIaqQ/308 (커밋 `a805269`, 메뉴·단어 개편). /307 은 실패 빌드 뒤 옛 빌드 4 가 잘못 다시 올라간 것 — 쓰지 말 것. PC 백업 `D:\OneDrive\app project\polish_universe\` 완료(2026-11-07 D: 복구). |
+| TestFlight | **업로드 성공 빌드 2611071827**(커밋 `a805269`, IPA `app/build/ios/ipa_appstore/`, PC 백업은 같은 폴더 `ios\`). ⚠ App ID 에 Sign in with Apple 설정 남음. |
 | Talkverse ID 로그인·평생 이용권 | ✅ 코드 — 유료 범위 미정이라 잠금 끔(`Entitlement.lockEnabled=false`) |
 | 단어 그림 | ✅ `/art/pl/manifest` 1,040단어 공유 그림, 새 그림 117+음식 50 은 uk 대기열 |
 | 회화 | R1 7편 56턴(자체 제작, draft) — **작성 금지 중** |
