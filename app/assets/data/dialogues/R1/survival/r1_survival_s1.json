@@ -39,7 +39,8 @@
    "twist": false,
    "flags": [],
    "es_f": "Dzień dobry! Co dla pani?",
-   "rd_f": "지엔 도브리! 초 들라 파니?"
+   "rd_f": "지엔 도브리! 초 들라 파니?",
+   "emotion": "polite"
   },
   {
    "num": 2,
@@ -50,7 +51,8 @@
    "note": "~, proszę = ~ 주세요",
    "tags": [],
    "twist": false,
-   "flags": []
+   "flags": [],
+   "emotion": "stiff"
   },
   {
    "num": 3,
@@ -61,7 +63,8 @@
    "note": "coś jeszcze = 또 다른 것",
    "tags": [],
    "twist": false,
-   "flags": []
+   "flags": [],
+   "emotion": "polite"
   },
   {
    "num": 4,
@@ -72,7 +75,8 @@
    "note": null,
    "tags": [],
    "twist": false,
-   "flags": []
+   "flags": [],
+   "emotion": "stiff"
   },
   {
    "num": 5,
@@ -83,7 +87,8 @@
    "note": "pączki = 폴란드식 도넛",
    "tags": [],
    "twist": false,
-   "flags": []
+   "flags": [],
+   "emotion": "cheerful"
   },
   {
    "num": 6,
@@ -94,7 +99,8 @@
    "note": "no = 음, 그게(머뭇거림)",
    "tags": [],
    "twist": false,
-   "flags": []
+   "flags": [],
+   "emotion": "flustered"
   },
   {
    "num": 7,
@@ -105,7 +111,17 @@
    "note": "razem = 합해서",
    "tags": [],
    "twist": true,
-   "flags": []
+   "flags": [],
+   "segs": [
+    [
+     "excited",
+     "Super!"
+    ],
+    [
+     "cheerful",
+     "Razem sto złotych. Torbę też?"
+    ]
+   ]
   },
   {
    "num": 8,
@@ -120,7 +136,27 @@
    "twist": false,
    "flags": [],
    "es_f": "Tak... Nie! Ja chciałam tylko kawę!",
-   "rd_f": "탁... 니에! 야 흐치아왐 틸코 카베!"
+   "rd_f": "탁... 니에! 야 흐치아왐 틸코 카베!",
+   "segs": [
+    [
+     "flustered",
+     "Tak..."
+    ],
+    [
+     "shout",
+     "Nie! Ja chciałem tylko kawę!"
+    ]
+   ],
+   "segs_f": [
+    [
+     "flustered",
+     "Tak..."
+    ],
+    [
+     "shout",
+     "Nie! Ja chciałam tylko kawę!"
+    ]
+   ]
   }
  ],
  "region": "Kraków",

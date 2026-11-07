@@ -1,0 +1,61 @@
+#!/usr/bin/python3
+"""회화 파일의 감정 → 감정 계획 data/tts/plan/<편id>.json 자동 생성(감정을 손으로 다시 적지 않는다).
+  python3 tools/tts/plan_from_dialogue.py [--write-back] [편id...]   (없으면 emotion·segs 가 있는 편 전부)
+턴: emotion(한 감정) 또는 segs([[감정, 본문]...], 감정이 바뀔 때). 여성판 es_f 가 있고 segs 로 나눈 턴은 segs_f 도 쓴다(한 감정이면 자동).
+목소리: 편의 cast 가 있으면 그것, 없으면 speakers 이름을 CAST 에서 찾는다. 찾지 못하면 멈춘다(빈 값으로 만들지 않음).
+--write-back: 이미 있는 계획의 감정을 회화 파일 쪽으로 옮긴다(기존 편 한 번)."""
+import json, os, sys
+import ttslib as L
+CAST = {'Kasia': 'kasia', 'Ola': 'ola', 'Kuba': 'kuba', 'Marek': 'marek', 'Babcia': 'babcia', 'Sprzedawczyni': 'woman_m', 'Kelner': 'man_m', 'Kelnerka': 'woman_y'}
+
+
+def cast(d):
+    c = {}
+    for k, name in d['speakers'].items():
+        if k != 'A':
+            v = d.get('cast', {}).get(k) or CAST.get(name)
+            if not v:
+                sys.exit(f"{d['id']}: 화자 {k}={name} 목소리 없음 — 편에 cast 를 적을 것")
+            c[k] = v
+    return c
+
+
+def turn(t):
+    segs = t.get('segs') or [[t['emotion'], t['es']]]
+    T = {'segs': segs}
+    if t.get('es_f'):
+        f = t.get('segs_f') or ([[segs[0][0], t['es_f']]] if len(segs) == 1 else None)
+        if not f:
+            sys.exit(f"턴 {t['num']}: 나뉜 턴의 여성판 segs_f 없음")
+        T['f'] = {'segs': f}
+    return T
+
+
+def write_back(ep):
+    P = json.load(open(f'{L.R}/data/tts/plan/{ep}.json', encoding='utf-8')); p = L.EP[ep]; d = json.load(open(p, encoding='utf-8'))
+    for t in d['turns']:
+        T = P['turns'][str(t['num'])]
+        if len(T['segs']) == 1:
+            t['emotion'] = T['segs'][0][0]
+        else:
+            t['segs'] = T['segs']
+            if T.get('f'):
+                t['segs_f'] = T['f']['segs']
+    open(p, 'w', encoding='utf-8').write(json.dumps(d, ensure_ascii=False, indent=1) + '\n')
+
+
+def main():
+    a = sys.argv[1:]; back = '--write-back' in a; ids = [x for x in a if x != '--write-back'] or sorted(L.EP)
+    for ep in ids:
+        if back:
+            write_back(ep)
+        d = json.load(open(L.EP[ep], encoding='utf-8'))
+        if not all(t.get('emotion') or t.get('segs') for t in d['turns']):
+            print('감정 없음, 건너뜀', ep); continue
+        P = {'ep': ep, 'cast': cast(d), 'turns': {str(t['num']): turn(t) for t in d['turns']}}
+        json.dump(P, open(f'{L.R}/data/tts/plan/{ep}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        print(ep, len(P['turns']), '턴')
+
+
+if __name__ == '__main__':
+    main()

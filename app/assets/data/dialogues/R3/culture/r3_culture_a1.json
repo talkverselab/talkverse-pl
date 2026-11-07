@@ -36,7 +36,8 @@
    "note": null,
    "tags": [],
    "twist": false,
-   "flags": []
+   "flags": [],
+   "emotion": "cheerful"
   },
   {
    "num": 2,
@@ -47,7 +48,8 @@
    "note": null,
    "tags": [],
    "twist": false,
-   "flags": []
+   "flags": [],
+   "emotion": "surprised"
   },
   {
    "num": 3,
@@ -58,7 +60,8 @@
    "note": null,
    "tags": [],
    "twist": false,
-   "flags": []
+   "flags": [],
+   "emotion": "amused"
   },
   {
    "num": 4,
@@ -69,7 +72,17 @@
    "note": "dam radę = 해낼 수 있어",
    "tags": [],
    "twist": false,
-   "flags": []
+   "flags": [],
+   "segs": [
+    [
+     "neutral",
+     "Dobrze, dam radę."
+    ],
+    [
+     "neutral",
+     "A czemu przy stole jest jedno puste miejsce?"
+    ]
+   ]
   },
   {
    "num": 5,
@@ -80,7 +93,8 @@
    "note": null,
    "tags": [],
    "twist": false,
-   "flags": []
+   "flags": [],
+   "emotion": "gentle"
   },
   {
    "num": 6,
@@ -95,7 +109,27 @@
    "twist": false,
    "flags": [],
    "es_f": "Ładnie. Aha, a gdzie jest Zenek? Od rana go nie widziałam.",
-   "rd_f": "와드니에. 아하, 아 그지에 예스트 제넥? 오트 라나 고 니에 비지아왐."
+   "rd_f": "와드니에. 아하, 아 그지에 예스트 제넥? 오트 라나 고 니에 비지아왐.",
+   "segs": [
+    [
+     "cheerful",
+     "Ładnie."
+    ],
+    [
+     "worried",
+     "Aha, a gdzie jest Zenek? Od rana go nie widziałem."
+    ]
+   ],
+   "segs_f": [
+    [
+     "cheerful",
+     "Ładnie."
+    ],
+    [
+     "worried",
+     "Aha, a gdzie jest Zenek? Od rana go nie widziałam."
+    ]
+   ]
   },
   {
    "num": 7,
@@ -106,7 +140,8 @@
    "note": null,
    "tags": [],
    "twist": false,
-   "flags": []
+   "flags": [],
+   "emotion": "surprised"
   },
   {
    "num": 8,
@@ -121,7 +156,8 @@
    "twist": false,
    "flags": [],
    "es_f": "No ten w wannie. Wczoraj długo z nim rozmawiałam, świetnie słucha.",
-   "rd_f": "노 텐 브 반니에. 프초라이 드우고 즈 님 로즈마비아왐, 시피에트니에 스우하."
+   "rd_f": "노 텐 브 반니에. 프초라이 드우고 즈 님 로즈마비아왐, 시피에트니에 스우하.",
+   "emotion": "cheerful"
   },
   {
    "num": 9,
@@ -136,7 +172,8 @@
    "twist": false,
    "flags": [],
    "es_f": "Z kim ty rozmawiałaś, dziecko?",
-   "rd_f": "스 킴 티 로즈마비아와시, 지에츠코?"
+   "rd_f": "스 킴 티 로즈마비아와시, 지에츠코?",
+   "emotion": "worried"
   },
   {
    "num": 10,
@@ -151,7 +188,8 @@
    "twist": false,
    "flags": [],
    "es_f": "Z tą dużą rybą. Dałam mu imię i uczę go polskiego.",
-   "rd_f": "스 통 두종 리봉. 다왐 무 이미에 이 우체 고 폴스키에고."
+   "rd_f": "스 통 두종 리봉. 다왐 무 이미에 이 우체 고 폴스키에고.",
+   "emotion": "excited"
   },
   {
    "num": 11,
@@ -166,7 +204,8 @@
    "twist": false,
    "flags": [],
    "es_f": "O nie. Babciu, nie mów jej.",
-   "rd_f": "오 니에. 바프치우, 니에 무프 예이."
+   "rd_f": "오 니에. 바프치우, 니에 무프 예이.",
+   "emotion": "flustered"
   },
   {
    "num": 12,
@@ -177,7 +216,8 @@
    "note": "karp w galarecie = 잉어 젤리(이브 요리)",
    "tags": [],
    "twist": true,
-   "flags": []
+   "flags": [],
+   "emotion": "gentle"
   },
   {
    "num": 13,
@@ -188,7 +228,8 @@
    "note": null,
    "tags": [],
    "twist": false,
-   "flags": []
+   "flags": [],
+   "emotion": "sad"
   },
   {
    "num": 14,
@@ -199,7 +240,8 @@
    "note": null,
    "tags": [],
    "twist": false,
-   "flags": []
+   "flags": [],
+   "emotion": "cheerful"
   },
   {
    "num": 15,
@@ -210,7 +252,8 @@
    "note": null,
    "tags": [],
    "twist": false,
-   "flags": []
+   "flags": [],
+   "emotion": "sad"
   }
  ],
  "region": "Kraków",

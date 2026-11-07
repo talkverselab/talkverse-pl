@@ -35,7 +35,8 @@
    "note": null,
    "tags": [],
    "twist": false,
-   "flags": []
+   "flags": [],
+   "emotion": "teasing"
   },
   {
    "num": 2,
@@ -46,7 +47,8 @@
    "note": "po co? = 뭐 하러?",
    "tags": [],
    "twist": false,
-   "flags": []
+   "flags": [],
+   "emotion": "amused"
   },
   {
    "num": 3,
@@ -57,7 +59,8 @@
    "note": "o to chodzi = 그게 요점이다",
    "tags": [],
    "twist": false,
-   "flags": []
+   "flags": [],
+   "emotion": "neutral"
   },
   {
    "num": 4,
@@ -68,7 +71,8 @@
    "note": null,
    "tags": [],
    "twist": false,
-   "flags": []
+   "flags": [],
+   "emotion": "teasing"
   },
   {
    "num": 5,
@@ -79,7 +83,8 @@
    "note": "Nie gadaj = 말 그만해 / 설마",
    "tags": [],
    "twist": false,
-   "flags": []
+   "flags": [],
+   "emotion": "annoyed"
   },
   {
    "num": 6,
@@ -90,7 +95,17 @@
    "note": null,
    "tags": [],
    "twist": false,
-   "flags": []
+   "flags": [],
+   "segs": [
+    [
+     "amused",
+     "Dobra, dobra."
+    ],
+    [
+     "surprised",
+     "A co jest w tej kopercie?"
+    ]
+   ]
   },
   {
    "num": 7,
@@ -101,7 +116,8 @@
    "note": "zostaw = 놔둬",
    "tags": [],
    "twist": false,
-   "flags": []
+   "flags": [],
+   "emotion": "flustered"
   },
   {
    "num": 8,
@@ -112,7 +128,8 @@
    "note": null,
    "tags": [],
    "twist": true,
-   "flags": []
+   "flags": [],
+   "emotion": "surprised"
   },
   {
    "num": 9,
@@ -123,7 +140,8 @@
    "note": "No i co? = 그래서 뭐?",
    "tags": [],
    "twist": false,
-   "flags": []
+   "flags": [],
+   "emotion": "shy"
   },
   {
    "num": 10,
@@ -134,7 +152,8 @@
    "note": null,
    "tags": [],
    "twist": false,
-   "flags": []
+   "flags": [],
+   "emotion": "gentle"
   },
   {
    "num": 11,
@@ -145,7 +164,8 @@
    "note": null,
    "tags": [],
    "twist": false,
-   "flags": []
+   "flags": [],
+   "emotion": "shy"
   }
  ],
  "region": "Kraków",
