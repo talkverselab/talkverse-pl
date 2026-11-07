@@ -33,3 +33,5 @@ Thumbs.db
 *.keystore
 **/android/app/signing-key.jks
 .local_tools/
+app/tools/__pycache__/
+app/tools/tts/__pycache__/

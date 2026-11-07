@@ -1,0 +1,181 @@
+{
+ "ep": "r3_culture_a1",
+ "cast": {
+  "B": "kasia",
+  "C": "babcia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Siadaj, siadaj, dziecko! Dwanaście potraw, musisz spróbować każdej."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Wszystkich dwunastu? Pani żartuje."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Ona nigdy nie żartuje. Taka tradycja."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Dobrze, dam radę."
+    ],
+    [
+     "neutral",
+     "A czemu przy stole jest jedno puste miejsce?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Dla niespodziewanego gościa. Zawsze zostawiamy jedno nakrycie więcej."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Ładnie."
+    ],
+    [
+     "worried",
+     "Aha, a gdzie jest Zenek? Od rana go nie widziałem."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "cheerful",
+      "Ładnie."
+     ],
+     [
+      "worried",
+      "Aha, a gdzie jest Zenek? Od rana go nie widziałam."
+     ]
+    ]
+   }
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Jaki Zenek? Nie mamy żadnego Zenka."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "No ten w wannie. Wczoraj długo z nim rozmawiałem, świetnie słucha."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "cheerful",
+      "No ten w wannie. Wczoraj długo z nim rozmawiałam, świetnie słucha."
+     ]
+    ]
+   }
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "Z kim ty rozmawiałeś, dziecko?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "worried",
+      "Z kim ty rozmawiałaś, dziecko?"
+     ]
+    ]
+   }
+  },
+  "10": {
+   "segs": [
+    [
+     "excited",
+     "Z tą dużą rybą. Dałem mu imię i uczę go polskiego."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "excited",
+      "Z tą dużą rybą. Dałam mu imię i uczę go polskiego."
+     ]
+    ]
+   }
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "O nie. Babciu, nie mów mu."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "flustered",
+      "O nie. Babciu, nie mów jej."
+     ]
+    ]
+   }
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Zenek leży przed tobą, dziecko. W galarecie."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "sad",
+     "Zenek?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Jedz, jedz. Zostało jeszcze jedenaście potraw."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "sad",
+     "Przepraszam, Zenek. Jesteś pyszny."
+    ]
+   ]
+  }
+ }
+}

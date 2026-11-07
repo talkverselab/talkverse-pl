@@ -1,0 +1,100 @@
+{
+ "ep": "r2_love_b1",
+ "cast": {
+  "B": "ola"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "teasing",
+     "Stój tak. Nie ruszaj się."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Znowu robisz mi zdjęcie? Po co?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Światło jest dobre. Tylko o to chodzi."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Mówiłaś to wczoraj. I przedwczoraj."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Bo wczoraj też było dobre. Nie gadaj tyle."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Dobra, dobra."
+    ],
+    [
+     "surprised",
+     "A co jest w tej kopercie?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Ej, zostaw! To nie twoje!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Trzydzieści sześć zdjęć... I na każdym jestem ja."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "No i co? Mówiłam, światło jest dobre."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Tylko światło?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Nie patrz tak na mnie. Bo zrobię jeszcze jedno."
+    ]
+   ]
+  }
+ }
+}

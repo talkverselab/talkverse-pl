@@ -1,0 +1,100 @@
+{
+ "ep": "r1_survival_s1",
+ "cast": {
+  "C": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Dzień dobry! Co dla pana?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "polite",
+      "Dzień dobry! Co dla pani?"
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "stiff",
+     "Dzień dobry. Kawę, proszę."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "Może coś jeszcze? Sernik?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "stiff",
+     "Tak, proszę."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "I szarlotkę? Pączki też są dobre."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "No... tak, proszę."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "Super!"
+    ],
+    [
+     "cheerful",
+     "Razem sto złotych. Torbę też?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Tak..."
+    ],
+    [
+     "shout",
+     "Nie! Ja chciałem tylko kawę!"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "flustered",
+      "Tak..."
+     ],
+     [
+      "shout",
+      "Nie! Ja chciałam tylko kawę!"
+     ]
+    ]
+   }
+  }
+ }
+}

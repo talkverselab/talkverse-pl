@@ -1,0 +1,125 @@
+{
+ "_meta": "폴란드어 회화 음성 — 목소리·감정. 한국어앱 data/tts/voices.json 과 같은 짜임. 참고 음성은 VoxCPM2(설명은 영어), 문장은 MOSS-TTS.",
+ "base_text": "Dzisiaj po południu mam spotkanie, więc wcześniej przygotuję dokumenty. Potem pójdziemy razem na kolację?",
+ "voices": {
+  "am": {
+   "desc": "A young Polish man in his twenties, clear and gentle voice"
+  },
+  "af": {
+   "desc": "A young Polish woman in her twenties, clear and soft voice"
+  },
+  "kasia": {
+   "desc": "A Polish woman in her early twenties, warm, smiling and lively voice"
+  },
+  "ola": {
+   "desc": "A Polish woman in her early twenties, cool, quick and slightly husky voice"
+  },
+  "kuba": {
+   "desc": "A Polish man in his mid twenties, relaxed, easygoing and slightly deep voice"
+  },
+  "marek": {
+   "desc": "A Polish man in his late twenties, polite, serious and calm voice"
+  },
+  "man_y": {
+   "desc": "A Polish man around twenty, natural and clear voice"
+  },
+  "man_m": {
+   "desc": "A Polish man in his forties, steady and calm voice"
+  },
+  "man_o": {
+   "desc": "A Polish man in his seventies, aged and gentle voice"
+  },
+  "woman_y": {
+   "desc": "A Polish woman around twenty, natural and clear voice"
+  },
+  "woman_m": {
+   "desc": "A Polish woman in her forties, composed and kind voice"
+  },
+  "woman_o": {
+   "desc": "A Polish woman in her seventies, aged and warm voice"
+  },
+  "babcia": {
+   "desc": "A Polish grandmother in her seventies, aged, firm and affectionate voice"
+  }
+ },
+ "emotions": {
+  "neutral": {
+   "instruct": "calm and natural, everyday tone",
+   "ref": "Dzisiaj po południu mam spotkanie, więc wcześniej przygotuję dokumenty."
+  },
+  "polite": {
+   "instruct": "polite and professional, like a clerk or station staff",
+   "ref": "Dzień dobry, proszę pana. Zamówienie jest gotowe. Smacznego."
+  },
+  "stiff": {
+   "instruct": "very nervous and stiff, formal and overly polite",
+   "ref": "Bardzo dziękuję za poświęcony czas. Postaram się. Proszę o wyrozumiałość."
+  },
+  "cheerful": {
+   "instruct": "cheerful, bright and friendly",
+   "ref": "O, jesteś! Super, że przyszedłeś. Dzisiaj jest piękny dzień."
+  },
+  "amused": {
+   "instruct": "amused, laughing warmly, relaxed",
+   "ref": "Ha ha, ale to śmieszne. Dobra, zostajemy przy tym."
+  },
+  "teasing": {
+   "instruct": "teasing, playful and mischievous",
+   "ref": "Co to za mina? No powiedz szczerze. Nikomu nie powiem."
+  },
+  "excited": {
+   "instruct": "excited, bursting with energy, bright and loud",
+   "ref": "Udało się! Sam nie wierzę. Dziękuję ci, naprawdę!"
+  },
+  "surprised": {
+   "instruct": "surprised, caught off guard, voice jumps",
+   "ref": "Co? Naprawdę? Czekaj, czekaj. O czym ty mówisz?"
+  },
+  "shout": {
+   "instruct": "surprised and loud, an exaggerated comic retort",
+   "ref": "Co takiego? Teraz? Nie można tak nagle, ludzie!"
+  },
+  "tsukkomi": {
+   "instruct": "a quick sharp comic retort, exasperated but fond",
+   "ref": "Nie, nie o to chodzi! Dlaczego ty to robisz, serio."
+  },
+  "annoyed": {
+   "instruct": "annoyed, irritated, sighing",
+   "ref": "No nie. Znowu to samo? Daj już spokój."
+  },
+  "sad": {
+   "instruct": "sad, quiet, voice slightly trembling",
+   "ref": "Po prostu było mi ciężko. Nic się nie stało. Nie martw się."
+  },
+  "worried": {
+   "instruct": "worried and anxious, hesitant",
+   "ref": "Wszystko w porządku? Coś cię boli? Może pójdziemy do lekarza?"
+  },
+  "flustered": {
+   "instruct": "flustered and embarrassed, stammering, unsure",
+   "ref": "Yyy, to znaczy, chwileczkę... Nie wiem, co powiedzieć..."
+  },
+  "shy": {
+   "instruct": "shy, soft, slightly trailing off",
+   "ref": "No... ja też cię lubię. To znaczy... chodźmy razem."
+  },
+  "gentle": {
+   "instruct": "gentle, warm and tender, quiet",
+   "ref": "Spokojnie. Nie musisz się spieszyć. Jestem przy tobie."
+  }
+ },
+ "fill": {
+  "{name}": {
+   "m": {
+    "text": "Alex",
+    "rd": "알렉스",
+    "ko": "알렉스"
+   },
+   "f": {
+    "text": "Emma",
+    "rd": "엠마",
+    "ko": "에마"
+   }
+  }
+ }
+}
