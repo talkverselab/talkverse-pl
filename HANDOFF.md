@@ -13,7 +13,7 @@ _전체 다시 씀 2026-11-03, 상태 표 2026-11-06 갱신. 공통 절차 = `~/
 | TestFlight | **업로드 성공 빌드 2611071827**(커밋 `a805269`, IPA `app/build/ios/ipa_appstore/`, PC 백업은 같은 폴더 `ios\`). ⚠ App ID 에 Sign in with Apple 설정 남음. |
 | Talkverse ID 로그인·평생 이용권 | ✅ 코드 — 유료 범위 미정이라 잠금 끔(`Entitlement.lockEnabled=false`) |
 | 단어 그림 | ✅ `/art/pl/manifest` 1,040단어 공유 그림, 새 그림 117+음식 50 은 uk 대기열 |
-| 회화 | R1 7편 56턴(자체 제작, draft) — **작성 금지 중** |
+| 회화 | R1 7편 56턴(자체 제작, draft) + 2026-11-07 레벨별 Claude 초안 3편(앱 미포함, Grok 은 11/10 뒤). 굴절어라 **레벨별 1편에서 멈춤**(사용자 지시) — 더 쓰지 말 것 |
 | 일본어앱 공통 변경 8건(2026-11-04, `LANG_APP_REPLICATE_PROMPT.md` §5-1) | ✅ 코드 `aa2ed77` — ① 말풍선 대신 그림 아래 대사 띠(재생 컷엔 없음) ② 카드 앞면 한국어 뜻 ③ 턴 `lemmas` + 레마 칩(단어장 있으면 뜻, 누르면 낱말 해부에 사전형) — 없는 65개 `data/review/write/missing_lemmas.csv` uk 세션에 보냄 ④ `ContentSync`·`SyncScreen`(단어 그림 562장(단어 항목 1,554개가 공유) + 장면 컷 0장, 장면 매니페스트 실패해도 진행) ⑤ `assets/data/version.json` db=3 ⑥ 이름 없으면 묻기(지금 데이터엔 `{name}` 없음 — 민수 고정) ⑦ `_f` 장면 컷 우선(코드만) / ⑧ 조연 시트·⑦ 여자판 컷 그림은 **Grok 대기라 안 함** |
 | GitHub `talkverselab/talkverse-pl` | 없음 — 사용자 결정 대기 |
 

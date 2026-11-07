@@ -26,7 +26,8 @@ HANGUL = re.compile(r"[가-힣]")
 NON_RD = re.compile(r"[^가-힣\s…,.?!\-]")
 # 학습자(남) 성별로 바뀌는 형태 — 학습자 자신의 과거형 -łem, 학습자에게 하는 -łeś, 학습자를 부르는 pan.
 # 이 형태가 있는 턴은 gender_m 태그가 있어야 성별판 치환 대상이 된다(B·C 여성 화자 자신의 -łam/-łaś 는 고정이라 제외).
-GENDERED = re.compile(r"\b(\w+(łem|łeś)|pan)\b", re.IGNORECASE)
+GENDERED = re.compile(r"\b(\w+(łem|łeś)|pan|pana|panu)\b", re.IGNORECASE)
+VAR = re.compile(r"\{\w+\}")
 PL_CHARS = re.compile(r"^[A-Za-zĄąĆćĘęŁłŃńÓóŚśŹźŻż0-9\s" + re.escape(PUNCT) + r"]+$")
 
 
@@ -56,10 +57,33 @@ def stem_known(w: str, known: set) -> bool:
     return any(len(k) >= 4 and (w.startswith(k[:-1]) or k.startswith(w[:-1])) for k in known if abs(len(k) - len(w)) <= 3)
 
 
+def lemma_ranks():
+    """표면형 → 가장 앞선 레마 순위. 레마 절벽 CSV 의 forms 열을 쓴다(분석기 없이 레마 기준 검사)."""
+    m = {}
+    with (ROOT.parent / "data/cliff/pl_lemma_top5000.csv").open(encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            for w in {r["lemma"], *r["forms"].split()}:
+                m.setdefault(w.lower(), int(r["rank"]))
+    return m
+
+
+CAP = {"R1": 136, "R2": 218, "R3": 594, "R4": 1939}
+_RANKS = {}
+
+
+def band_warn(ep, turns):
+    """구간 레마 밖 낱말 — 장면 낱말은 불가피해 경고로만 알린다."""
+    if not _RANKS:
+        _RANKS.update(lemma_ranks())
+    cap = CAP.get(ep.get("level"), 1939)
+    over = sorted({w for t in turns for w in words(VAR.sub("", t.get("es") or "")) if _RANKS.get(w.lower(), 99999) > cap})
+    return [f"{ep['id']}: {ep.get('level')} 레마 {cap}위 밖 {len(over)}개 — {' '.join(over)}"] if over else []
+
+
 def check_file(path: Path, known: set):
     errors, warns = [], []
     d = json.loads(path.read_text(encoding="utf-8"))
-    for ep in d.get("episodes", []):
+    for ep in (d.get("episodes") or [d]):  # L1.json 묶음 또는 R<레벨>/<주제>/<편id>.json 한 편
         eid = ep.get("id", "?")
         level = ep.get("level")
         for k in ("purpose", "domain", "region", "scene", "level"):
@@ -80,10 +104,18 @@ def check_file(path: Path, known: set):
             errors.append(f"{eid}: twist {len(twists)}회 (정확히 1회)")
         elif twists[0] <= n / 2:
             errors.append(f"{eid}: twist 위치 {twists[0]}/{n} — 본론 후반이어야 함")
+        if "episodes" not in d:  # 새 편 형식 — 반전 종류·표현 노출
+            if ep.get("twist_type") not in ("chaos", "slip", "reveal", "emotion", "ignore"):
+                errors.append(f"{eid}: twist_type 없음")
+            text = " ".join(t.get("es") or "" for t in turns).lower()
+            hit = [x for x in ep.get("expressions", []) if x.lower() in text]
+            if len(hit) < 2:
+                errors.append(f"{eid}: 표현 노출 {len(hit)}개 (2개 이상)")
+            warns += band_warn(ep, turns)
         unknown = set()
         for t in turns:
             tid = f"{eid}#{t['num']}"
-            pl, rd = t.get("es") or "", t.get("rd") or ""
+            pl, rd = VAR.sub("", t.get("es") or ""), VAR.sub("", t.get("rd") or "")
             tags = t.get("tags") or []
             ws = words(pl)
             if not PL_CHARS.match(pl):
@@ -105,6 +137,8 @@ def check_file(path: Path, known: set):
             bad = set(t.get("flags") or []) - FLAGS_OK
             if bad:
                 errors.append(f"{tid}: flags 허용값 아님 {bad}")
+            if "gender_m" in tags and "episodes" not in d and not t.get("es_f"):
+                errors.append(f"{tid}: gender_m 턴에 여성판 es_f 없음")
             if GENDERED.search(pl) and "gender_m" not in tags:
                 errors.append(f"{tid}: 성별 활용형(과거형 -łem/-łeś, pan/pani)인데 gender_m 태그 없음 — '{pl}'")
             for w in ws:
@@ -116,7 +150,19 @@ def check_file(path: Path, known: set):
 
 
 def main():
-    files = [Path(a) for a in sys.argv[1:]] or sorted((DATA / "dialogues").glob("L*.json"))
+    args = [a for a in sys.argv[1:] if a != "--fix-rd"]
+    files = [Path(a).resolve() for a in args] or sorted((DATA / "dialogues").glob("L*.json"))
+    if "--fix-rd" in sys.argv:
+        sys.path.insert(0, str(ROOT / "tools"))
+        from rd_pl import to_rd
+        for f in files:
+            d = json.loads(f.read_text(encoding="utf-8"))
+            for t in d.get("turns", []):
+                if not t.get("rd_manual"):
+                    t["rd"] = to_rd(t["es"])
+                    if t.get("es_f"):
+                        t["rd_f"] = to_rd(t["es_f"])
+            f.write_text(json.dumps(d, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     known = vocab()
     total_err = 0
     for f in files:

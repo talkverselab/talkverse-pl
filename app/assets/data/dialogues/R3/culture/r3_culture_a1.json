@@ -1,0 +1,222 @@
+{
+ "id": "r3_culture_a1",
+ "level": "R3",
+ "island": "culture",
+ "kind": "long",
+ "title": "욕조의 제네크",
+ "emoji": "🎄",
+ "scene": "크리스마스이브 카시아 할머니 댁. 요리 열두 가지 앞에서 A 는 욕조에서 사귄 친구가 안 보여 걱정이다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kasia",
+  "C": "Babcia"
+ },
+ "register": "섞임(친구·어른)",
+ "twist_type": "reveal",
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "goal": "이브 전통과 놀람 표현: dam radę · Smacznego · O nie · Pani żartuje",
+ "expressions": [
+  "dam radę",
+  "Pani żartuje",
+  "O nie",
+  "Jaki Zenek"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "es": "Siadaj, siadaj, dziecko! Dwanaście potraw, musisz spróbować każdej.",
+   "rd": "시아다이, 시아다이, 지에츠코! 드바나시치에 포트라프, 무시슈 스프루보바치 카즈데이.",
+   "ko": "앉아, 앉아! 요리가 열두 가지야, 전부 맛봐야 해.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Wszystkich dwunastu? Pani żartuje.",
+   "rd": "프시스트키흐 드부나스투? 파니 자르투예.",
+   "ko": "열두 가지 전부요? 농담이시죠.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Ona nigdy nie żartuje. Taka tradycja.",
+   "rd": "오나 니그디 니에 자르투예. 타카 트라디츠야.",
+   "ko": "할머니는 농담 안 하셔. 전통이야.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Dobrze, dam radę. A czemu przy stole jest jedno puste miejsce?",
+   "rd": "도브제, 담 라데. 아 체무 프시 스톨레 예스트 예드노 푸스테 미에이스체?",
+   "ko": "좋아, 할 수 있어. 근데 왜 식탁에 빈자리가 하나 있어?",
+   "note": "dam radę = 해낼 수 있어",
+   "tags": [],
+   "twist": false,
+   "flags": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Dla niespodziewanego gościa. Zawsze zostawiamy jedno nakrycie więcej.",
+   "rd": "들라 니에스포지에바네고 고시치아. 자프셰 조스타비아미 예드노 나크리치에 비엥체이.",
+   "ko": "뜻밖의 손님 자리야. 늘 한 자리 더 차려 둬.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Ładnie. Aha, a gdzie jest Zenek? Od rana go nie widziałem.",
+   "rd": "와드니에. 아하, 아 그지에 예스트 제넥? 오트 라나 고 니에 비지아웸.",
+   "ko": "멋지다. 아, 근데 제네크는 어디 있어? 아침부터 안 보이네.",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Ładnie. Aha, a gdzie jest Zenek? Od rana go nie widziałam.",
+   "rd_f": "와드니에. 아하, 아 그지에 예스트 제넥? 오트 라나 고 니에 비지아왐."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Jaki Zenek? Nie mamy żadnego Zenka.",
+   "rd": "야키 제넥? 니에 마미 자드네고 젠카.",
+   "ko": "무슨 제네크? 우리 집에 제네크 없는데.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "No ten w wannie. Wczoraj długo z nim rozmawiałem, świetnie słucha.",
+   "rd": "노 텐 브 반니에. 프초라이 드우고 즈 님 로즈마비아웸, 시피에트니에 스우하.",
+   "ko": "그 욕조에 있는 애. 어제 오래 얘기했는데, 진짜 잘 들어 줘.",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "No ten w wannie. Wczoraj długo z nim rozmawiałam, świetnie słucha.",
+   "rd_f": "노 텐 브 반니에. 프초라이 드우고 즈 님 로즈마비아왐, 시피에트니에 스우하."
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "es": "Z kim ty rozmawiałeś, dziecko?",
+   "rd": "스 킴 티 로즈마비아웨시, 지에츠코?",
+   "ko": "누구랑 얘기를 했다고, 얘야?",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Z kim ty rozmawiałaś, dziecko?",
+   "rd_f": "스 킴 티 로즈마비아와시, 지에츠코?"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Z tą dużą rybą. Dałem mu imię i uczę go polskiego.",
+   "rd": "스 통 두종 리봉. 다웸 무 이미에 이 우체 고 폴스키에고.",
+   "ko": "그 큰 물고기요. 이름도 지어 주고 폴란드어도 가르치고 있어요.",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Z tą dużą rybą. Dałam mu imię i uczę go polskiego.",
+   "rd_f": "스 통 두종 리봉. 다왐 무 이미에 이 우체 고 폴스키에고."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "O nie. Babciu, nie mów mu.",
+   "rd": "오 니에. 바프치우, 니에 무프 무.",
+   "ko": "안 돼. 할머니, 말하지 마세요.",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "O nie. Babciu, nie mów jej.",
+   "rd_f": "오 니에. 바프치우, 니에 무프 예이."
+  },
+  {
+   "num": 12,
+   "speaker": "C",
+   "es": "Zenek leży przed tobą, dziecko. W galarecie.",
+   "rd": "제넥 레지 프셰트 토봉, 지에츠코. 브 갈라레치에.",
+   "ko": "제네크는 네 앞에 있단다, 얘야. 젤리 속에.",
+   "note": "karp w galarecie = 잉어 젤리(이브 요리)",
+   "tags": [],
+   "twist": true,
+   "flags": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Zenek?",
+   "rd": "제넥?",
+   "ko": "제네크?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": []
+  },
+  {
+   "num": 14,
+   "speaker": "C",
+   "es": "Jedz, jedz. Zostało jeszcze jedenaście potraw.",
+   "rd": "예츠, 예츠. 조스타워 예슈체 예데나시치에 포트라프.",
+   "ko": "먹어, 먹어. 아직 열한 가지 남았어.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": []
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "es": "Przepraszam, Zenek. Jesteś pyszny.",
+   "rd": "프셰프라샴, 제넥. 예스테시 피슈니.",
+   "ko": "미안해, 제네크. 너 맛있다.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": []
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-07"
+ }
+}

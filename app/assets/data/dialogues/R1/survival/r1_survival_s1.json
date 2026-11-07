@@ -1,0 +1,132 @@
+{
+ "id": "r1_survival_s1",
+ "level": "R1",
+ "island": "survival",
+ "kind": "survival",
+ "title": "네, 네, 네",
+ "emoji": "🥐",
+ "scene": "빵집 계산대. 커피 한 잔만 사러 왔는데 뭘 물어도 반사적으로 tak 이 나온다",
+ "speakers": {
+  "A": "{name}",
+  "C": "Sprzedawczyni"
+ },
+ "register": "존칭(가게)",
+ "twist_type": "chaos",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "주문·거절: Co dla pana? · Coś jeszcze? · Tak, proszę · Nie, dziękuję",
+ "expressions": [
+  "Dzień dobry",
+  "Tak, proszę",
+  "coś jeszcze",
+  "Ja chciałem tylko"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "es": "Dzień dobry! Co dla pana?",
+   "rd": "지엔 도브리! 초 들라 파나?",
+   "ko": "안녕하세요! 뭐 드릴까요?",
+   "note": "Co dla pana/pani? = 뭐 드릴까요?",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Dzień dobry! Co dla pani?",
+   "rd_f": "지엔 도브리! 초 들라 파니?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Dzień dobry. Kawę, proszę.",
+   "rd": "지엔 도브리. 카베, 프로셰.",
+   "ko": "안녕하세요. 커피요.",
+   "note": "~, proszę = ~ 주세요",
+   "tags": [],
+   "twist": false,
+   "flags": []
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "es": "Może coś jeszcze? Sernik?",
+   "rd": "모제 초시 예슈체? 세르닉?",
+   "ko": "더 필요한 건요? 치즈케이크는요?",
+   "note": "coś jeszcze = 또 다른 것",
+   "tags": [],
+   "twist": false,
+   "flags": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Tak, proszę.",
+   "rd": "탁, 프로셰.",
+   "ko": "네, 주세요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": []
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "es": "I szarlotkę? Pączki też są dobre.",
+   "rd": "이 샬로트케? 퐁치키 테슈 송 도브레.",
+   "ko": "사과파이도요? 도넛도 맛있어요.",
+   "note": "pączki = 폴란드식 도넛",
+   "tags": [],
+   "twist": false,
+   "flags": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "No... tak, proszę.",
+   "rd": "노... 탁, 프로셰.",
+   "ko": "음… 네, 주세요.",
+   "note": "no = 음, 그게(머뭇거림)",
+   "tags": [],
+   "twist": false,
+   "flags": []
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "es": "Super! Razem sto złotych. Torbę też?",
+   "rd": "수페르! 라젬 스토 즈워티흐. 토르베 테슈?",
+   "ko": "좋아요! 전부 100즈워티요. 봉투도요?",
+   "note": "razem = 합해서",
+   "tags": [],
+   "twist": true,
+   "flags": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Tak... Nie! Ja chciałem tylko kawę!",
+   "rd": "탁... 니에! 야 흐치아웸 틸코 카베!",
+   "ko": "네… 아니요! 전 커피만 사려고 했다고요!",
+   "note": "chciałem/chciałam = 원했다(남/여)",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Tak... Nie! Ja chciałam tylko kawę!",
+   "rd_f": "탁... 니에! 야 흐치아왐 틸코 카베!"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-07"
+ }
+}
