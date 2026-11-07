@@ -35,3 +35,4 @@ Thumbs.db
 .local_tools/
 app/tools/__pycache__/
 app/tools/tts/__pycache__/
+app/.wrangler/
