@@ -46,3 +46,4 @@ _전체 다시 씀 2026-11-03, 상태 표 2026-11-06 갱신. 공통 절차 = `~/
 - ⚠ 새 화면은 위젯 테스트(320~1024 폭)만 통과, 시뮬레이터 화면으로는 못 봄 — `~/logs/rc/RELAY_xcode_20261107.md` 해결 뒤 `tools/pane_shots.py` 로 확인(특히 홈 기초·문법 줄의 타일 1칸).
 - `--no-pub` 으로 release APK 를 빌드하면 integration_test 등록이 남아 컴파일 실패할 수 있음 — APK 는 pub 포함으로 빌드. 빌드 실패 시 zealot_push.sh 는 옛 APK 를 그대로 올리므로 성공 확인 뒤 실행.
 - **회화 검수 순서(사용자 지시 2026-11-07)**: Claude 초안 → Grok 재작성(11/10 뒤) → Gemini 감수(`~/talkverse/GEMINI_REVIEW_GUIDE.md`). 레벨별 1편 제한 유지. 시험 음성은 uk 의 "지금 시작" 뒤(스페인어 다음), 본문이 바뀌면 그 턴은 다시 만든다.
+- **회화 시험 음성(2026-11-07 22:02)**: 3편 68줄 약 211초, R2 `audio/pl/`·D1 `audio_lines` 올림. 받아쓰기 유사도 평균 0.975, 기준 미달 1조각(r3_culture_a1 13턴 남성 「Zenek?」 0.57 — 이름 한 단어라 받아쓰기가 약함, 귀로 확인 필요). 작업 폴더 `~/tts_work/pl`, 진행기 `tools/tts/run_all.py <폴더> 3`. 리뷰 https://talkverse.uk/talkverse/review/pl/ . 앱 쪽 음성 재생(content_sync·dialogue_audio)은 아직 안 넣음 — 회화가 앱에 들어갈 때 함께.
