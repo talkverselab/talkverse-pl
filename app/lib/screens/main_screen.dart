@@ -6,6 +6,7 @@ import '../core/theme.dart';
 import '../main.dart';
 import '../widgets/spanish_decor.dart';
 import 'about_screen.dart';
+import 'alphabet_screen.dart';
 import 'chunk_search_screen.dart';
 import 'conversation_screen.dart';
 import 'dialogue_screen.dart';
@@ -389,8 +390,8 @@ class _MenuGrid extends StatelessWidget {
   Widget build(BuildContext context) {
     final groups = <(String, List<_MenuItem>)>[
       (tr('기초'), [
-        _MenuItem(label: tr('발음'), sub: 'Wymowa', badge: 'Ł', color: AppColors.er,
-          builder: (_) => _ComingSoon(title: tr('발음 (sz · cz · ł · 강세)'))),
+        _MenuItem(label: tr('문자와 발음'), sub: 'Alfabet i wymowa', badge: 'Ł', color: AppColors.er,
+          builder: (_) => const AlphabetScreen()),
       ]),
       (tr('문법'), [
         _MenuItem(label: tr('문법'), sub: 'Gramatyka', badge: 'G', color: AppColors.rojoDeep,
@@ -507,25 +508,6 @@ class _MenuTile extends StatelessWidget {
               ),
             ],
           ),
-        ),
-      ),
-    );
-  }
-}
-
-class _ComingSoon extends StatelessWidget {
-  final String title;
-  const _ComingSoon({required this.title});
-
-  @override
-  Widget build(BuildContext context) {
-    return Scaffold(
-      backgroundColor: AppColors.cal,
-      appBar: AppBar(title: Text(title)),
-      body: Center(
-        child: Text(
-          tr('Próximamente · 준비 중'),
-          style: TextStyle(color: AppColors.tintaLight, letterSpacing: 2),
         ),
       ),
     );

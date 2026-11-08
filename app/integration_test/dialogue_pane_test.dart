@@ -2,6 +2,7 @@
 // 실행: python3 tools/pane_shots.py <아이패드 UDID> <출력폴더> integration_test/dialogue_pane_test.dart
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:polish_universe/screens/word_freq_screen.dart';
 import 'package:integration_test/integration_test.dart';
 import 'package:polish_universe/core/l10n.dart';
 import 'package:polish_universe/data/db/app_database.dart';
@@ -81,6 +82,8 @@ void main() {
     await wait(t, 1500);
     await shot(t, '10_about');
 
+    await t.pageBack(); // 앱 소개는 전체 화면이라 레일이 가려진다
+    await wait(t, 800);
     await t.tap(rail('홈'));
     await wait(t, 1200);
     await t.ensureVisible(find.text('R1~R5'));
@@ -91,8 +94,30 @@ void main() {
     await shot(t, '12_cliff_words');
     await t.tap(find.textContaining('회화 단어 포함'));
     await wait(t, 800);
-    await t.tap(find.text('회화').last);
+    final wfs = find.byType(WordFreqScreen);
+    final conv = find.descendant(of: wfs, matching: find.text('회화'));
+    await t.dragUntilVisible(conv, find.descendant(of: wfs, matching: find.byType(ListView)).first, const Offset(-200, 0)); // 칩 목록 끝(왼쪽 메뉴 「회화」 타일과 구분)
+    await t.tap(conv.last);
     await wait(t, 1500);
     await shot(t, '13_cliff_conv');
+
+    // 문자와 발음(2026-11-08)
+    await t.ensureVisible(find.text('Alfabet i wymowa'));
+    await wait(t, 800);
+    await t.tap(find.text('Alfabet i wymowa'));
+    await wait(t, 1500);
+    await shot(t, '14_alphabet');
+    await t.tap(find.text('A a'));
+    await wait(t, 2500);
+    await shot(t, '15_sheet_vowel');
+    await t.tapAt(const Offset(600, 200)); // 넓은 화면은 시트가 오른쪽 칸 안에 열린다
+    await wait(t, 800);
+    await t.tap(find.text('자음 23'));
+    await wait(t, 600);
+    await t.tap(find.text('Ł ł'));
+    await wait(t, 1500);
+    await t.tap(find.text('자음 조음 위치 그림 보기'));
+    await wait(t, 1200);
+    await shot(t, '16_sheet_consonant');
   });
 }

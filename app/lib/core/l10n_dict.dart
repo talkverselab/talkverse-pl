@@ -4,6 +4,26 @@
 // ignore_for_file: lines_longer_than_80_chars
 
 const Map<String, String> kDictEn = {
+  // 문자와 발음(2026-11-08)
+  '문자와 발음': 'Letters & sounds',
+  '탭하면 발음·IPA 상세': 'Tap for sound & IPA',
+  '한글 보조 표기': 'Korean reading aid',
+  '모음 9': 'Vowels 9',
+  '자음 23': 'Consonants 23',
+  '이중 문자·연음 12': 'Digraphs & soft 12',
+  '한글 표기 {0}': 'Korean spelling {0}',
+  '👄 소리나는 곳 · 입모양': '👄 Where it is made · mouth shape',
+  '📍 모음 위치 — 폴란드어 vs 한국어': '📍 Vowel position — Polish vs Korean',
+  '자음 조음 위치 그림 보기': 'Show places of articulation',
+  '🇰🇷 한국어와 비교': '🇰🇷 Compared with Korean',
+  '비슷한 소리: {0}\n\n{1}': 'Similar sound: {0}\n\n{1}',
+  '폴란드어': 'Polish',
+  '전설': 'Front',
+  '중설': 'Central',
+  '후설': 'Back',
+  '고': 'High',
+  '중': 'Mid',
+  '저': 'Low',
   // 공통
   '홈': 'Home', '학습': 'Learn', '진행': 'Progress', '프로필': 'Profile', '설정': 'Settings', '정보': 'About',
   '어휘': 'Vocabulary', '문화': 'Culture', 'Language / 언어': 'Language / 언어',

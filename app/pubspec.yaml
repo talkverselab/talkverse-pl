@@ -60,6 +60,7 @@ flutter:
     - assets/data/version.json
     - assets/data/dialogues/
     - assets/data/freq/
+    - assets/images/ipa/
     - assets/data/grammar/
     - assets/data/vocab/
 
