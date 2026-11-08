@@ -120,6 +120,20 @@ def check_file(path: Path, known: set):
             if len(hit) < 2:
                 errors.append(f"{eid}: 표현 노출 {len(hit)}개 (2개 이상)")
             warns += band_warn(ep, turns)
+            # 굴절 반복(사용자 지시 2026-11-08): inflect = [[기본형, 꼴1, 꼴2, ...], ...] — 꼴마다 대사에 실제로 있어야 하고, 낱말마다 다른 꼴 2개 이상
+            need = 1 if ep.get("level") == "R0" else 2
+            inf = ep.get("inflect") or []
+            low = " ".join(t.get("es") or "" for t in turns).lower()
+            ok = 0
+            for row in inf:
+                fs = [f for f in row[1:] if re.search(r"(?<![\wąćęłńóśźż])" + re.escape(f.lower()) + r"(?![\wąćęłńóśźż])", low)]
+                if len(set(f.lower() for f in fs)) >= 2:
+                    ok += 1
+                missing = [f for f in row[1:] if f not in fs]
+                if missing:
+                    errors.append(f"{eid}: inflect {row[0]} 의 꼴 {missing} 이 대사에 없음")
+            if ok < need:
+                errors.append(f"{eid}: 굴절 반복 {ok}개 (레벨 {ep.get('level')} 은 {need}개 이상 — 같은 낱말을 다른 격·인칭으로)")
             if ep.get("level") in ("R0", "R1", "R2"):  # 단수 우선(굴절어 전략 A3) — 숨은 복수
                 for t in turns:
                     low = [w.lower() for w in words(t.get("es") or "")]
