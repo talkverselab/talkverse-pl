@@ -17,11 +17,13 @@ _전체 다시 씀 2026-11-03, 상태 표 2026-11-06 갱신. 공통 절차 = `~/
 | 일본어앱 공통 변경 8건(2026-11-04, `LANG_APP_REPLICATE_PROMPT.md` §5-1) | ✅ 코드 `aa2ed77` — ① 말풍선 대신 그림 아래 대사 띠(재생 컷엔 없음) ② 카드 앞면 한국어 뜻 ③ 턴 `lemmas` + 레마 칩(단어장 있으면 뜻, 누르면 낱말 해부에 사전형) — 없는 65개 `data/review/write/missing_lemmas.csv` uk 세션에 보냄 ④ `ContentSync`·`SyncScreen`(단어 그림 562장(단어 항목 1,554개가 공유) + 장면 컷 0장, 장면 매니페스트 실패해도 진행) ⑤ `assets/data/version.json` db=3 ⑥ 이름 없으면 묻기(지금 데이터엔 `{name}` 없음 — 민수 고정) ⑦ `_f` 장면 컷 우선(코드만) / ⑧ 조연 시트·⑦ 여자판 컷 그림은 **Grok 대기라 안 함** |
 | GitHub `talkverselab/talkverse-pl` | 없음 — 사용자 결정 대기 |
 
-## 다음 할 일(순서)
-1. (사용자 지시 뒤) 회화 ④ — `~/talkverse/LANG_APP_REPLICATE_PROMPT.md` §12 + Gemini 검수(아래 메모). 낱말 해부의 사전형·격 데이터도 이때.
-2. 사용자가 유료 범위를 정하면 `Entitlement.lockEnabled=true`·`freeEpisodes`.
-3. GitHub 저장소가 생기면 push + 리포 시크릿 4개, 그 뒤 Zealot 은 `tools/zealot_push.sh --ci`.
-4. 다음 빌드 번호 Android 8 이상(Zealot 7 까지 사용), iOS 는 시각 기반 자동.
+## 다음 할 일(순서) — 2026-11-08 세션 종료 시점(사용자 지시로 굴절어 세션 종료)
+1. **회화 Grok 완전 재작성**(11/9 13:30 Grok 재개 뒤, 사용자 지시가 있으면): 150편 초안 `app/assets/data/dialogues/R0~R4/` → 편마다 Grok 「모든 줄 새로 쓰기」(공통 프롬프터 §12, 일본어앱 `tools/prompts/rewrite_grok*.md`) → **Gemini 3.1 Pro 감수**(`~/talkverse/GEMINI_REVIEW_GUIDE.md`, 도구는 `~/talkverse/vi/tools/` 복사, Chrome 포트 배정 먼저) → 검사기 `app/tools/check_dialogues.py --fix-rd` 오류 0 → 리뷰 페이지(`app/tools/review_html.py` → `data/review/REVIEW_pl.html` → uk 에 "REVIEW_pl 갱신").
+2. **DB 반영**: 새 편 형식(R 폴더별 편 JSON)을 앱이 읽게 — 지금 앱은 `dialogues/L1.json`(옛 7편)만 읽는다. 레벨 0~4 화면·`version.json` db 번호(올리면 진행 기록 초기화 주의), 턴 `lemmas`(레마 분석기 venv 다시 만들어야 함, `.local_tools/add_lemmas.py`).
+3. **전편 음성**: 재작성 확정 뒤 `app/tools/tts/plan_from_dialogue.py` → `run_all.py ~/tts_work/pl 12`(uk 의 "지금 시작" 뒤, PC 한 세션만). 시험 음성 3편은 옛 id(r1_survival_s1·r3_culture_a1) 로 남아 있음 — 전편 때 다시.
+4. **그림**: 한자 세션이 PL-CAST-01 조연 시트를 받아 오면 사용자 전달 → `req_scene_ep1_f.md` 샘플 → `req_cast_school.md` → 여자판 24컷(HANDOFF 메모 ⑦⑧).
+5. 사용자가 유료 범위를 정하면 `Entitlement.lockEnabled=true`·`freeEpisodes`. GitHub 저장소가 생기면 push(지금은 원격 없음 — 커밋만 로컬 main).
+6. 다음 빌드 번호 Android 8 이상(Zealot 7 까지 사용), iOS 는 시각 기반 자동. 빌드할 때마다 Android·iOS 함께.
 
 ## 사용자 결정·작업 대기
 - GitHub 저장소 생성 여부 · 유료 범위·가격 · App ID `com.talkverse.pl` Sign in with Apple capability(빌드 2611030137 에 applesignin 없음) · 인앱 상품 등록(`com.talkverse.pl.lifetime`, Play `lang_pl`). (App Store Connect 앱 레코드는 생겨서 업로드 성공.)
