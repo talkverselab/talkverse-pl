@@ -1,0 +1,96 @@
+{
+ "ep": "r2_friends_c7",
+ "cast": {
+  "B": "kasia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Kasiu! Mam nową fryzurę. Co myślisz?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "O! Czekaj, zaraz zobaczę."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shy",
+     "Tylko szczerze."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Jasne. Zawsze jestem szczera."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Dobra. Już masz."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "I co?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Kasiu? Widzę, że przeczytałaś..."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "sad",
+     "Jest tak źle?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Sorry! Mama mówi, że jest fajna."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Cały dzień i tylko fajna?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "No. Tata mówi, że nie."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "ep": "r2_friends_c3",
+ "cast": {
+  "B": "kasia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "gentle",
+     "Śpisz?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Nie. Mam egzamin. Nic nie wiem."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Ja też nie. Mam to samo."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "Myślę, że nie dam rady."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Dasz radę. Co jeszcze zostało?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "Wszystko. I jestem głodny."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "sad",
+      "Wszystko. I jestem głodna."
+     ]
+    ]
+   }
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Czekaj. Daj mi chwilę."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "Kasiu? Gdzie jesteś?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Patrz przez okno."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Co?! Ty tu jesteś?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Zapiekanka dla ciebie. I druga też dla ciebie."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Kasiu... kocham cię. Naprawdę."
+    ]
+   ]
+  }
+ }
+}

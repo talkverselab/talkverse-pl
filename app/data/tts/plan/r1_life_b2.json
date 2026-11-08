@@ -1,0 +1,72 @@
+{
+ "ep": "r1_life_b2",
+ "cast": {
+  "B": "kuba"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "surprised",
+     "Kubo, tam ktoś stoi. I ma coś dla ciebie."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "To pewnie sąsiadka. Znowu."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Jeszcze jedno ciasto? Za co?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Mam imieniny."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Czekaj. Dzień Jakuba? Kto to jest Jakub?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "No ja. Kuba to Jakub."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Co?! To ty nie jesteś Kuba?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Jestem. Ale ciasto możesz mi dać."
+    ]
+   ]
+  }
+ }
+}

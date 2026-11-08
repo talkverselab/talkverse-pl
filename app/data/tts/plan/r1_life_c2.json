@@ -1,0 +1,80 @@
+{
+ "ep": "r1_life_c2",
+ "cast": {
+  "B": "kuba"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Hej, jesteś w domu?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Tak. Co tam?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Babcia coś mi wysłała. Odbierzesz?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Odebrałem. Ale co to jest?!"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "surprised",
+      "Odebrałam. Ale co to jest?!"
+     ]
+    ]
+   }
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Spoko, to tylko ziemniaki."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shout",
+     "To wszystko ziemniaki?!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Babcia już jedzie. Z dziadkiem. Na miesiąc."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "I co teraz?"
+    ]
+   ]
+  }
+ }
+}

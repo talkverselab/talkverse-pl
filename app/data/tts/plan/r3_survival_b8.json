@@ -1,0 +1,162 @@
+{
+ "ep": "r3_survival_b8",
+ "cast": {
+  "B": "woman_o",
+  "C": "kuba",
+  "D": "babcia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "To jest prawdziwy bar mleczny. Tanio i jak u babci."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "shout",
+     "Następny! Co dla pana?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "shout",
+      "Następny! Co dla pani?"
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "Dzień dobry. Poproszę żurek i pierogi ruskie."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "stiff",
+     "Dwadzieścia jeden złotych. Proszę czekać, zawołam."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "A ja to samo, ale podwójne. I kompot."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shout",
+     "Żurek i ruskie!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "To moje! Dziękuję."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "Czekaj, to chyba nie twoje. Ta pani z tyłu też zamówiła żurek."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "annoyed",
+     "Proszę pana, to mój żurek! A pan ma moje ruskie!"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "annoyed",
+      "Proszę pani, to mój żurek! A pani ma moje ruskie!"
+     ]
+    ]
+   }
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Przepraszam! Proszę, niech pani weźmie."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shout",
+     "Kto zabrał bigos ze stolika pięć?! I gdzie są naleśniki dla studentów?!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Patrz, wszyscy zamieniają się talerzami. Przez ciebie."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "cheerful",
+     "Wie pan co? Te naleśniki są lepsze niż mój żurek. Smacznego!"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "cheerful",
+      "Wie pani co? Te naleśniki są lepsze niż mój żurek. Smacznego!"
+     ]
+    ]
+   }
+  },
+  "14": {
+   "segs": [
+    [
+     "worried",
+     "To ja w końcu co jem?"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "stiff",
+     "Pan je to, co pan ma. U nas tak zawsze."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "stiff",
+      "Pani je to, co pani ma. U nas tak zawsze."
+     ]
+    ]
+   }
+  }
+ }
+}

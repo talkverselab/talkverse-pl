@@ -1,0 +1,229 @@
+{
+ "id": "r3_survival_b5",
+ "level": "R3",
+ "island": "survival",
+ "kind": "long",
+ "title": "소포가 아니라 이사",
+ "emoji": "📦",
+ "scene": "우체국 창구. 카시아 할머니가 싸 준 음식을 고향에 부치려는데 뒷줄 사람들이 하나둘 끼어든다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Urzędniczka",
+  "C": "Kasia",
+  "D": "Zbigniew"
+ },
+ "register": "섞임(친구·우체국)",
+ "twist_type": "chaos",
+ "purpose": [
+  "daily",
+  "study_abroad"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "우체국 말과 복수 존칭: Co państwo wysyłają? · Ile to kosztuje? · zapłacimy razem",
+ "expressions": [
+  "przepraszam",
+  "o matko"
+ ],
+ "cast": {
+  "B": "woman_o",
+  "D": "man_o"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Następny, proszę. Co państwo wysyłają?",
+   "rd": "나스템프니, 프로셰. 초 판스트포 비시와용?",
+   "ko": "다음 분. 뭘 보내세요?",
+   "note": "Co państwo wysyłają? = (두 분) 뭘 보내세요?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Dzień dobry. Paczkę do domu. Do mamy.",
+   "rd": "지엔 도브리. 파치케 도 도무. 도 마미.",
+   "ko": "안녕하세요. 집에 소포요. 엄마한테요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Co jest w środku?",
+   "rd": "초 예스트 프 시로트쿠?",
+   "ko": "안에 뭐가 들었어요?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 4,
+   "speaker": "C",
+   "es": "Prezenty od mojej babci. Ogórki, bigos i sernik.",
+   "rd": "프레젠티 오트 모예이 바프치. 오구르키, 비고스 이 세르닉.",
+   "ko": "우리 할머니 선물이에요. 오이 피클, 비고스, 치즈케이크요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Bigos? W paczce? Proszę pani, to waży dziewięć kilo.",
+   "rd": "비고스? 프 파치체? 프로셰 파니, 토 바지 지에비엥치 킬로.",
+   "ko": "비고스요? 소포에요? 아가씨, 이거 9킬로예요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Dziewięć? Ile to kosztuje?",
+   "rd": "지에비엥치? 일레 토 코슈투예?",
+   "ko": "9킬로요? 얼마예요?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Dużo. I jedzenie musi być w innym pudełku.",
+   "rd": "두조. 이 예제니에 무시 비치 브 인님 푸데우쿠.",
+   "ko": "많이요. 그리고 음식은 다른 상자에 넣어야 해요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 8,
+   "speaker": "D",
+   "es": "Przepraszam. Dokąd państwo wysyłają? Mój syn też mieszka za granicą.",
+   "rd": "프셰프라샴. 도콩트 판스트포 비시와용? 무이 신 테슈 미에슈카 자 그라니총.",
+   "ko": "실례합니다. 어디로 보내요? 우리 아들도 외국에 살아서.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Bardzo daleko. Na drugi koniec świata.",
+   "rd": "바르조 달레코. 나 드루기 코니에츠 시피아타.",
+   "ko": "아주 멀어요. 지구 반대편이요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 10,
+   "speaker": "D",
+   "es": "To może dorzucę coś dla syna? Zapłacimy razem, będzie taniej!",
+   "rd": "토 모제 도주체 초시 들라 시나? 자프와치미 라젬, 벵지에 타니에이!",
+   "ko": "그럼 우리 아들 것도 좀 넣을까요? 같이 내면 싸잖아요!",
+   "note": "zapłacimy = 우리 낼게요(복수 미래)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "es": "Dobry pomysł! Babcia ma jeszcze dużo w samochodzie.",
+   "rd": "도브리 포미스우! 바프치아 마 예슈체 두조 프 사모호지에.",
+   "ko": "좋은 생각! 할머니 차에 더 많아요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Proszę państwa! Co wy robicie? Cała kolejka coś dorzuca!",
+   "rd": "프로셰 판스트파! 초 비 로비치에? 차와 콜레이카 초시 도주차!",
+   "ko": "여러분! 뭐 하시는 거예요? 줄 선 사람이 전부 뭘 넣고 있잖아요!",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "O matko, ja nie znam tych ludzi!",
+   "rd": "오 마트코, 야 니에 즈남 티흐 루지!",
+   "ko": "맙소사, 저 이 사람들 몰라요!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 14,
+   "speaker": "D",
+   "es": "Teraz już pan zna. Jestem Zbigniew, a to cała kolejka.",
+   "rd": "테라스 유슈 판 즈나. 예스템 즈비그니에프, 아 토 차와 콜레이카.",
+   "ko": "이제 알잖아요. 나는 즈비그니에프, 이쪽은 줄 선 사람 전부.",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Teraz już pani zna. Jestem Zbigniew, a to cała kolejka.",
+   "emotion": "cheerful",
+   "rd_f": "테라스 유슈 파니 즈나. 예스템 즈비그니에프, 아 토 차와 콜레이카."
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "es": "Proszę pana, to już nie jest paczka. To przeprowadzka.",
+   "rd": "프로셰 파나, 토 유슈 니에 예스트 파치카. 토 프셰프로바츠카.",
+   "ko": "손님, 이건 이제 소포가 아니에요. 이사예요.",
+   "note": "Proszę pana/pani = 손님(부를 때)",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Proszę pani, to już nie jest paczka. To przeprowadzka.",
+   "emotion": "stiff",
+   "rd_f": "프로셰 파니, 토 유슈 니에 예스트 파치카. 토 프셰프로바츠카."
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

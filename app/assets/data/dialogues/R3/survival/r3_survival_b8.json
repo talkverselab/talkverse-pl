@@ -1,0 +1,239 @@
+{
+ "id": "r3_survival_b8",
+ "level": "R3",
+ "island": "survival",
+ "kind": "long",
+ "title": "누구 거 주레크",
+ "emoji": "🥣",
+ "scene": "바르 믈레치니(값싼 대중식당). 쿠바와 줄을 섰는데 A 가 남의 쟁반을 집으면서 식당 전체 음식이 뒤섞인다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kasjerka",
+  "C": "Kuba",
+  "D": "Starsza pani"
+ },
+ "register": "섞임(친구·식당)",
+ "twist_type": "chaos",
+ "purpose": [
+  "daily",
+  "travel"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "카운터 주문과 존칭 3인칭: Co dla pana? · niech pani weźmie · Pan je to, co pan ma",
+ "expressions": [
+  "poproszę",
+  "smacznego",
+  "patrz",
+  "czekaj"
+ ],
+ "cast": {
+  "B": "woman_o",
+  "D": "babcia"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "es": "To jest prawdziwy bar mleczny. Tanio i jak u babci.",
+   "rd": "토 예스트 프라브지비 바르 므레치니. 타니오 이 약 우 바프치.",
+   "ko": "여기가 진짜 바르 믈레치니야. 싸고 할머니 밥 같아.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Następny! Co dla pana?",
+   "rd": "나스템프니! 초 들라 파나?",
+   "ko": "다음! 뭐 드려요?",
+   "note": "Co dla pana/pani? = 뭐 드릴까요?",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Następny! Co dla pani?",
+   "emotion": "shout",
+   "rd_f": "나스템프니! 초 들라 파니?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Dzień dobry. Poproszę żurek i pierogi ruskie.",
+   "rd": "지엔 도브리. 포프로셰 주렉 이 피에로기 루스키에.",
+   "ko": "안녕하세요. 주레크하고 감자치즈 피에로기 주세요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Dwadzieścia jeden złotych. Proszę czekać, zawołam.",
+   "rd": "드바지에시치아 예덴 즈워티흐. 프로셰 체카치, 자보왐.",
+   "ko": "21즐로티. 기다리세요, 부를게요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "es": "A ja to samo, ale podwójne. I kompot.",
+   "rd": "아 야 토 사모, 알레 포드부이네. 이 콤포트.",
+   "ko": "난 같은 거 곱빼기로. 그리고 콤포트.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Żurek i ruskie!",
+   "rd": "주렉 이 루스키에!",
+   "ko": "주레크하고 루스키!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "To moje! Dziękuję.",
+   "rd": "토 모예! 지엥쿠예.",
+   "ko": "제 거예요! 감사합니다.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "C",
+   "es": "Czekaj, to chyba nie twoje. Ta pani z tyłu też zamówiła żurek.",
+   "rd": "체카이, 토 히바 니에 트포예. 타 파니 스 티우 테슈 자무비와 주렉.",
+   "ko": "잠깐, 그거 네 거 아닌 것 같은데. 뒤에 아주머니도 주레크 시켰어.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 9,
+   "speaker": "D",
+   "es": "Proszę pana, to mój żurek! A pan ma moje ruskie!",
+   "rd": "프로셰 파나, 토 무이 주렉! 아 판 마 모예 루스키에!",
+   "ko": "이봐요, 그거 내 주레크예요! 내 루스키도 갖고 있고!",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Proszę pani, to mój żurek! A pani ma moje ruskie!",
+   "emotion": "annoyed",
+   "rd_f": "프로셰 파니, 토 무이 주렉! 아 파니 마 모예 루스키에!"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Przepraszam! Proszę, niech pani weźmie.",
+   "rd": "프셰프라샴! 프로셰, 니에흐 파니 베즈미에.",
+   "ko": "죄송해요! 여기요, 가져가세요.",
+   "note": "niech pani weźmie = 가져가세요(존칭)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Kto zabrał bigos ze stolika pięć?! I gdzie są naleśniki dla studentów?!",
+   "rd": "크토 자브라우 비고스 제 스톨리카 피엥치?! 이 그지에 송 날레시니키 들라 스투덴투프?!",
+   "ko": "5번 테이블 비고스 누가 가져갔어요?! 학생들 팬케이크는 어디 갔고?!",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 12,
+   "speaker": "C",
+   "es": "Patrz, wszyscy zamieniają się talerzami. Przez ciebie.",
+   "rd": "파트슈, 프시스치 자미에니아용 시엥 탈레자미. 프셰스 치에비에.",
+   "ko": "봐 봐, 다들 접시를 바꾸고 있어. 너 때문에.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 13,
+   "speaker": "D",
+   "es": "Wie pan co? Te naleśniki są lepsze niż mój żurek. Smacznego!",
+   "rd": "비에 판 초? 테 날레시니키 송 레프셰 니슈 무이 주렉. 스마치네고!",
+   "ko": "있잖아요? 이 팬케이크가 내 주레크보다 맛있네. 맛있게 들어요!",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Wie pani co? Te naleśniki są lepsze niż mój żurek. Smacznego!",
+   "emotion": "cheerful",
+   "rd_f": "비에 파니 초? 테 날레시니키 송 레프셰 니슈 무이 주렉. 스마치네고!"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "To ja w końcu co jem?",
+   "rd": "토 야 프 콘추 초 옘?",
+   "ko": "그럼 저는 결국 뭘 먹어요?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "es": "Pan je to, co pan ma. U nas tak zawsze.",
+   "rd": "판 예 토, 초 판 마. 우 나스 탁 자프셰.",
+   "ko": "손님은 손에 든 걸 드세요. 여기선 늘 그래요.",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Pani je to, co pani ma. U nas tak zawsze.",
+   "emotion": "stiff",
+   "rd_f": "파니 예 토, 초 파니 마. 우 나스 탁 자프셰."
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

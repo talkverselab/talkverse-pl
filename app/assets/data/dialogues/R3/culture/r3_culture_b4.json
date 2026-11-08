@@ -1,0 +1,232 @@
+{
+ "id": "r3_culture_b4",
+ "level": "R3",
+ "island": "culture",
+ "kind": "long",
+ "title": "젖은 월요일",
+ "emoji": "💦",
+ "scene": "부활절 다음 월요일(시미구스 딩구스). 카시아가 산책하자고 꾀어낸 날, 동네 전체가 물을 들고 기다린다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kasia",
+  "C": "Babcia",
+  "D": "Chłopiec"
+ },
+ "register": "섞임(친구·아이·어른)",
+ "twist_type": "chaos",
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "goal": "명절 놀이와 복수 2인칭·존칭: Co wy robicie? · Przepraszamy, proszę pana · Wesołych Świąt",
+ "expressions": [
+  "proszę pana",
+  "o rany"
+ ],
+ "cast": {
+  "D": "man_y"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Dlaczego ci chłopcy mają pistolety na wodę? Wojna?",
+   "rd": "들라체고 치 흐워프치 마용 피스톨레티 나 보데? 보이나?",
+   "ko": "저 남자애들은 왜 물총을 들고 있어? 전쟁이야?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Nie, nic. Zwykły poniedziałek. Idziemy na spacer?",
+   "rd": "니에, 니츠. 즈비크위 포니에지아웩. 이지에미 나 스파체르?",
+   "ko": "아니, 아무것도. 그냥 월요일이야. 산책 갈까?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 3,
+   "speaker": "D",
+   "es": "Śmigus-dyngus!",
+   "rd": "시미구스-딘구스!",
+   "ko": "시미구스 딩구스!",
+   "note": "Śmigus-dyngus = 부활절 다음 월요일 물놀이 풍습",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Hej! Co wy robicie?!",
+   "rd": "헤이! 초 비 로비치에?!",
+   "ko": "야! 너희 뭐 하는 거야?!",
+   "note": "wy robicie = 너희가 하다(복수 2인칭)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 5,
+   "speaker": "D",
+   "es": "Przepraszamy! Taka tradycja, proszę pana!",
+   "rd": "프셰프라샤미! 타카 트라디츠야, 프로셰 파나!",
+   "ko": "죄송해요! 전통이에요, 아저씨!",
+   "note": "proszę pana/pani = 아저씨/아주머니(부를 때)",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Przepraszamy! Taka tradycja, proszę pani!",
+   "emotion": "teasing",
+   "rd_f": "프셰프라샤미! 타카 트라디츠야, 프로셰 파니!"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Tradycja? Kasia, wiedziałaś?",
+   "rd": "트라디츠야? 카샤, 비에지아와시?",
+   "ko": "전통? 카시아, 너 알았어?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "No... może trochę. W lany poniedziałek wszyscy leją wszystkich.",
+   "rd": "노... 모제 트로헤. 브 라니 포니에지아웩 프시스치 레용 프시스트키흐.",
+   "ko": "음... 조금? 물 붓는 월요일엔 다들 서로한테 물을 부어.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Wszyscy? Starsi ludzie też?",
+   "rd": "프시스치? 스타르시 루지에 테슈?",
+   "ko": "다들? 어르신들도?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Starsi najbardziej. Spokojnie, tutaj już nikogo nie ma.",
+   "rd": "스타르시 나이바르지에이. 스포코이니에, 투타이 유슈 니코고 니에 마.",
+   "ko": "어르신들이 제일 심해. 걱정 마, 여긴 이제 아무도 없어.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Dzień dobry, pani Zofio! Wesołych Świąt!",
+   "rd": "지엔 도브리, 파니 조피오! 베소위흐 시피옹트!",
+   "ko": "안녕하세요, 조피아 할머니! 즐거운 부활절 보내세요!",
+   "note": "pani Zofio = 호격",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "es": "Wesołych Świąt, dziecko! Poczekaj, mam coś dla ciebie.",
+   "rd": "베소위흐 시피옹트, 지에츠코! 포체카이, 맘 초시 들라 치에비에.",
+   "ko": "즐거운 부활절, 얘야! 기다려, 줄 게 있어.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "C",
+   "es": "Śmigus-dyngus!",
+   "rd": "시미구스-딘구스!",
+   "ko": "시미구스 딩구스!",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "O rany! Pani też?!",
+   "rd": "오 라니! 파니 테슈?!",
+   "ko": "세상에! 할머니도요?!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "A teraz ja. Wesołych Świąt!",
+   "rd": "아 테라스 야. 베소위흐 시피옹트!",
+   "ko": "자, 이제 내 차례. 즐거운 부활절!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "segs": [
+    [
+     "teasing",
+     "A teraz ja."
+    ],
+    [
+     "excited",
+     "Wesołych Świąt!"
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "es": "Kasia! Miałaś mnie chronić!",
+   "rd": "카샤! 미아와시 므니에 흐로니치!",
+   "ko": "카시아! 날 지켜 준다며!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

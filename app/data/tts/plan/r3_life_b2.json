@@ -1,0 +1,169 @@
+{
+ "ep": "r3_life_b2",
+ "cast": {
+  "B": "woman_m",
+  "C": "kuba"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "gentle",
+     "Idź, twoja kolej. Nie martw się, mów powoli."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Dzień dobry. Proszę usiąść. Co panu dolega?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "polite",
+      "Dzień dobry. Proszę usiąść. Co pani dolega?"
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "stiff",
+     "Dzień dobry. Boli mnie głowa i oczy. I ciągle kicham."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "Od kiedy?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "polite",
+     "Od tygodnia. Od kiedy mieszkamy z kolegą w nowym mieszkaniu."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "polite",
+     "Proszę otworzyć usta. Gardło czerwone. Coś jeszcze?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Tak. W nocy jest najgorzej."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "polite",
+     "Co dzieje się w nocy?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "W nocy ciągle mam kota. Takiego dużego, ciężkiego kota."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Kota? U nas mieć kota znaczy być trochę szalonym."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Nie, nie! Chciałem powiedzieć kaszel!"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "flustered",
+      "Nie, nie! Chciałam powiedzieć kaszel!"
+     ]
+    ]
+   }
+  },
+  "12": {
+   "segs": [
+    [
+     "polite",
+     "Rozumiem. A czy ma pan w domu prawdziwego kota?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "polite",
+      "Rozumiem. A czy ma pani w domu prawdziwego kota?"
+     ]
+    ]
+   }
+  },
+  "13": {
+   "segs": [
+    [
+     "stiff",
+     "Kolega ma. Śpi na mojej poduszce."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "To już wszystko wiem."
+    ],
+    [
+     "polite",
+     "Ma pan alergię na kota. Ten kot to pana choroba."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "amused",
+      "To już wszystko wiem."
+     ],
+     [
+      "polite",
+      "Ma pani alergię na kota. Ten kot to pani choroba."
+     ]
+    ]
+   }
+  },
+  "15": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Co? Alergia na Pączka? To ty się wyprowadzasz, nie Pączek."
+    ]
+   ]
+  }
+ }
+}

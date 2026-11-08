@@ -1,0 +1,134 @@
+{
+ "ep": "r3_culture_b5",
+ "cast": {
+  "B": "kasia",
+  "C": "ola",
+  "D": "woman_o"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Andrzejki! Dzisiaj lejemy wosk i wróżymy. Kto pierwszy?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Jak to działa?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Lejesz gorący wosk przez klucz do zimnej wody. Potem patrzymy na cień na ścianie."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Dobra... Gotowe. Co widzicie?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Hm. To pies. Albo kanapka."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "To znaczy, że poznasz miłość przy jedzeniu. Albo z psem."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "stiff",
+     "Dobry wieczór. Przepraszam, czy państwo mogą trochę ciszej? Jest dziesiąta."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "polite",
+     "Przepraszamy, pani Krystyno! Andrzejki. Może pani też chce wosk?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "stiff",
+     "No dobrze, ale tylko na chwilę."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Kasia, teraz ty."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "excited",
+     "O! Patrzcie! To okulary. I chyba serce."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Okulary? Kto nosi okulary, Kasiu? Kto robi ci kawę co rano?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "flustered",
+     "Cicho! To nic nie znaczy!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Marek? Serio? Dlatego codziennie pijesz trzy kawy?"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "amused",
+     "Ja z mężem też zaczęłam od kawy."
+    ],
+    [
+     "gentle",
+     "Pięćdziesiąt lat temu."
+    ]
+   ]
+  }
+ }
+}

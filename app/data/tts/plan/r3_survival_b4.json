@@ -1,0 +1,137 @@
+{
+ "ep": "r3_survival_b4",
+ "cast": {
+  "B": "woman_m",
+  "C": "kuba"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "sad",
+     "Dzień dobry. Mam katar i boli mnie gardło. Kuba też."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "Ja mam gorzej. Ja chyba już nie żyję."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "Rozumiem. Od kiedy państwo są chorzy?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "Ja od tygodnia, Kuba od trzech dni. Mieszkamy razem."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "polite",
+     "Proszę ten syrop, dwa razy dziennie. I dużo herbaty."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "A coś lepszego? Żebym jutro był zdrowy?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Jutro? Nie ma takiego leku. A pan niech już nie śpiewa pod prysznicem w nocy. Gardło musi odpocząć."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "amused",
+      "Jutro? Nie ma takiego leku. A pani niech już nie śpiewa pod prysznicem w nocy. Gardło musi odpocząć."
+     ]
+    ]
+   }
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Słucham? Skąd pani wie, że śpiewam?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Wszyscy wiedzą. Cały dom wie."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Jerzy to mój brat. Dzwonił rano. Mówi, że państwo kichają przez ścianę całą noc."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Wszystko słychać? Przez ścianę?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Wszystko. Wiem też, kto zjadł jego sernik."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "flustered",
+     "To nie ja. To znaczy... ile kosztuje ten syrop?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "polite",
+     "Trzydzieści złotych. Kartą czy gotówką?"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Kartą. I poproszę jeszcze jeden syrop. Dla Kuby, na kłamstwa."
+    ]
+   ]
+  }
+ }
+}

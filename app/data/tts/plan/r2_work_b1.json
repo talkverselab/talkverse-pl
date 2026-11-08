@@ -1,0 +1,104 @@
+{
+ "ep": "r2_work_b1",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "surprised",
+     "Co tak pachnie? Na cały dom."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "To mój bigos. Kuba mi zrobił."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Bigos w mikrofalówce? Odważnie."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Dlaczego? To pachnie super."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Dla ciebie. A szef już pyta, co to."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "stiff",
+     "Luz, Magdo. Jeszcze chwila."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Czekaj... Co to za dym?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Kurczę! Zapomniałem zdjąć folię!"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "flustered",
+      "Kurczę! Zapomniałam zdjąć folię!"
+     ]
+    ]
+   }
+  },
+  "9": {
+   "segs": [
+    [
+     "shout",
+     "Alarm! Cały budynek wychodzi! Straż jedzie!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Przez mój bigos?!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Spoko. A szef pyta, czy jest jeszcze bigos."
+    ]
+   ]
+  }
+ }
+}

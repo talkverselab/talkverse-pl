@@ -1,0 +1,142 @@
+{
+ "ep": "r3_culture_b4",
+ "cast": {
+  "B": "kasia",
+  "C": "babcia",
+  "D": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "surprised",
+     "Dlaczego ci chłopcy mają pistolety na wodę? Wojna?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "stiff",
+     "Nie, nic. Zwykły poniedziałek. Idziemy na spacer?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shout",
+     "Śmigus-dyngus!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shout",
+     "Hej! Co wy robicie?!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Przepraszamy! Taka tradycja, proszę pana!"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "teasing",
+      "Przepraszamy! Taka tradycja, proszę pani!"
+     ]
+    ]
+   }
+  },
+  "6": {
+   "segs": [
+    [
+     "annoyed",
+     "Tradycja? Kasia, wiedziałaś?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "No... może trochę. W lany poniedziałek wszyscy leją wszystkich."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "Wszyscy? Starsi ludzie też?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Starsi najbardziej. Spokojnie, tutaj już nikogo nie ma."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "polite",
+     "Dzień dobry, pani Zofio! Wesołych Świąt!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Wesołych Świąt, dziecko! Poczekaj, mam coś dla ciebie."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shout",
+     "Śmigus-dyngus!"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shout",
+     "O rany! Pani też?!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "A teraz ja."
+    ],
+    [
+     "excited",
+     "Wesołych Świąt!"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Kasia! Miałaś mnie chronić!"
+    ]
+   ]
+  }
+ }
+}

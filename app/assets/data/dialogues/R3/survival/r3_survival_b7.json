@@ -1,0 +1,242 @@
+{
+ "id": "r3_survival_b7",
+ "level": "R3",
+ "island": "survival",
+ "kind": "long",
+ "title": "2센티 아니고 12센티",
+ "emoji": "💇",
+ "scene": "동네 미용실. 처음 온 A 가 옆에서 카시아가 떠드는 사이 드라이어 소리에 묻힌 질문에 tak 이라고 답한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Fryzjerka",
+  "C": "Kasia"
+ },
+ "register": "섞임(친구·미용실)",
+ "twist_type": "slip",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "미용실 요청과 숫자: trochę krócej · dwa czy dwanaście? · tak jak pan chciał · idziemy",
+ "expressions": [
+  "szczerze?",
+  "spoko",
+  "ej"
+ ],
+ "cast": {
+  "B": "woman_y"
+ },
+ "tags": [
+  "callback:r3_survival_s1"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Dzień dobry, zapraszam. Pan pierwszy raz u nas?",
+   "rd": "지엔 도브리, 자프라샴. 판 피에르프시 라스 우 나스?",
+   "ko": "안녕하세요, 어서 오세요. 저희 가게 처음이세요?",
+   "note": "Pan pierwszy raz? = 처음이세요?(존칭)",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Dzień dobry, zapraszam. Pani pierwszy raz u nas?",
+   "emotion": "polite",
+   "rd_f": "지엔 도브리, 자프라샴. 파니 피에르프시 라스 우 나스?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Tak, pierwszy raz. Szczerze? Trochę się boję.",
+   "rd": "탁, 피에르프시 라스. 슈체제? 트로헤 시엥 보예.",
+   "ko": "네, 처음이에요. 솔직히요? 좀 무서워요.",
+   "note": "szczerze? = 솔직히?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Nie ma czego. To co robimy?",
+   "rd": "니에 마 체고. 토 초 로비미?",
+   "ko": "무서울 거 없어요. 자, 어떻게 할까요?",
+   "note": "robimy = 우리 하다(복수 1인칭, 미용사 말투)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Tylko trochę krócej. Z tyłu i z boku.",
+   "rd": "틸코 트로헤 크루체이. 스 티우 이 즈 보쿠.",
+   "ko": "조금만 짧게요. 뒤랑 옆만.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Dobrze. Ile? Dwa centymetry?",
+   "rd": "도브제. 일레? 드바 첸티메트리?",
+   "ko": "네. 얼마나요? 2센티?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "es": "Ej, w sobotę idziemy do Oli na imprezę. Masz wyglądać dobrze.",
+   "rd": "에이, 프 소보테 이지에미 도 올리 나 임프레제. 마슈 비글롱다치 도브제.",
+   "ko": "야, 토요일에 올라네 파티 가잖아. 잘생겨 보여야 해.",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Ej, w sobotę idziemy do Oli na imprezę. Masz wyglądać ładnie.",
+   "emotion": "teasing",
+   "rd_f": "에이, 프 소보테 이지에미 도 올리 나 임프레제. 마슈 비글롱다치 와드니에."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Spoko. Będę najładniejszy na imprezie.",
+   "rd": "스포코. 벵데 나이와드니에이시 나 임프레지에.",
+   "ko": "걱정 마. 파티에서 내가 제일 멋질 거야.",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Spoko. Będę najładniejsza na imprezie.",
+   "emotion": "amused",
+   "rd_f": "스포코. 벵데 나이와드니에이샤 나 임프레지에."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Przepraszam, suszarka. Dwa czy dwanaście?",
+   "rd": "프셰프라샴, 수샤르카. 드바 치 드바나시치에?",
+   "ko": "죄송해요, 드라이어 소리가. 2센티요, 12센티요?",
+   "note": "dwa = 2, dwanaście = 12",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Tak, tak, proszę.",
+   "rd": "탁, 탁, 프로셰.",
+   "ko": "네, 네, 그렇게 해 주세요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "es": "Patrz, Ola pisze, że będą też chłopaki z jej pracy.",
+   "rd": "파트슈, 올라 피셰, 제 벵동 테슈 흐워파키 즈 예이 프라치.",
+   "ko": "봐 봐, 올라가 자기 회사 남자들도 온대.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Gotowe! Proszę spojrzeć w lustro.",
+   "rd": "고토베! 프로셰 스포이제치 브 루스트로.",
+   "ko": "다 됐습니다! 거울 보세요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Gdzie są moje włosy?!",
+   "rd": "그지에 송 모예 브워시?!",
+   "ko": "내 머리카락 어디 갔어요?!",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Dwanaście centymetrów, tak jak pan chciał.",
+   "rd": "드바나시치에 첸티메트루프, 탁 약 판 흐치아우.",
+   "ko": "12센티요, 원하신 대로.",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Dwanaście centymetrów, tak jak pani chciała.",
+   "emotion": "surprised",
+   "rd_f": "드바나시치에 첸티메트루프, 탁 약 파니 흐치아와."
+  },
+  {
+   "num": 14,
+   "speaker": "C",
+   "es": "Znowu powiedziałeś tak na wszystko?",
+   "rd": "즈노부 포비에지아웨시 탁 나 프시스트코?",
+   "ko": "또 다 '네'라고 했어?",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Znowu powiedziałaś tak na wszystko?",
+   "emotion": "tsukkomi",
+   "rd_f": "즈노부 포비에지아와시 탁 나 프시스트코?"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "es": "Kasia... może w sobotę zostaniemy w domu.",
+   "rd": "카샤... 모제 프 소보테 조스타니에미 브 도무.",
+   "ko": "카시아... 토요일엔 그냥 집에 있자.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

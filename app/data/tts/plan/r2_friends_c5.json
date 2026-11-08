@@ -1,0 +1,120 @@
+{
+ "ep": "r2_friends_c5",
+ "cast": {
+  "B": "kasia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Hej! Już idę, zaraz jestem!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Super. Ja już tu jestem."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Ty? Pierwszy? Kim ty jesteś?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "teasing",
+      "Ty? Pierwsza? Kim ty jesteś?"
+     ]
+    ]
+   }
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Ha ha. Spoko, czekam."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Dzięki! Jesteś najlepszy."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "gentle",
+      "Dzięki! Jesteś najlepsza."
+     ]
+    ]
+   }
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Wiem, wiem."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Kubo, Kasia się spóźni. Godzina jak nic. Weź coś do jedzenia."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Kubo?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Ojej. To nie do ciebie."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "annoyed",
+     "Godzina? Jak nic?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Dobra. To teraz idę powoli."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Nie, nie, nie! Kasiu!"
+    ]
+   ]
+  }
+ }
+}

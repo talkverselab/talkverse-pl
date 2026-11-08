@@ -1,0 +1,255 @@
+{
+ "id": "r3_life_b2",
+ "level": "R3",
+ "island": "life",
+ "kind": "long",
+ "title": "저 고양이 있어요",
+ "emoji": "🩺",
+ "scene": "동네 진료소. 쿠바와 같이 간 A 가 기침(kaszel)이라는 말 대신 '고양이(kot)'라고 말해 버린다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lekarka",
+  "C": "Kuba"
+ },
+ "register": "섞임(친구·의사)",
+ "twist_type": "slip",
+ "purpose": [
+  "daily",
+  "study_abroad"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "증상 말하기와 존칭: Co panu dolega? · Boli mnie głowa · mieszkamy · mieć kota(관용구)",
+ "expressions": [
+  "nie martw się",
+  "powoli",
+  "co?"
+ ],
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "es": "Idź, twoja kolej. Nie martw się, mów powoli.",
+   "rd": "이치, 트포야 콜레이. 니에 마르트프 시엥, 무프 포볼리.",
+   "ko": "가, 네 차례야. 걱정 마, 천천히 말해.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Dzień dobry. Proszę usiąść. Co panu dolega?",
+   "rd": "지엔 도브리. 프로셰 우시옹시치. 초 파누 돌레가?",
+   "ko": "안녕하세요. 앉으세요. 어디가 불편하세요?",
+   "note": "Co panu/pani dolega? = 어디가 불편하세요?",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Dzień dobry. Proszę usiąść. Co pani dolega?",
+   "emotion": "polite",
+   "rd_f": "지엔 도브리. 프로셰 우시옹시치. 초 파니 돌레가?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Dzień dobry. Boli mnie głowa i oczy. I ciągle kicham.",
+   "rd": "지엔 도브리. 볼리 므니에 그워바 이 오치. 이 치옹글레 키함.",
+   "ko": "안녕하세요. 머리랑 눈이 아파요. 그리고 계속 재채기해요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Od kiedy?",
+   "rd": "오트 키에디?",
+   "ko": "언제부터요?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Od tygodnia. Od kiedy mieszkamy z kolegą w nowym mieszkaniu.",
+   "rd": "오트 티고드니아. 오트 키에디 미에슈카미 스 콜레공 브 노빔 미에슈카니우.",
+   "ko": "일주일 됐어요. 친구랑 새집에 같이 살고부터요.",
+   "note": "mieszkamy = 우리가 산다",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Proszę otworzyć usta. Gardło czerwone. Coś jeszcze?",
+   "rd": "프로셰 오트포지치 우스타. 가르드워 체르보네. 초시 예슈체?",
+   "ko": "입 벌려 보세요. 목이 빨갛네요. 또 다른 건요?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Tak. W nocy jest najgorzej.",
+   "rd": "탁. 브 노치 예스트 나이고제이.",
+   "ko": "네. 밤에 제일 심해요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Co dzieje się w nocy?",
+   "rd": "초 지에예 시엥 브 노치?",
+   "ko": "밤에 어떤데요?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "W nocy ciągle mam kota. Takiego dużego, ciężkiego kota.",
+   "rd": "브 노치 치옹글레 맘 코타. 타키에고 두제고, 치엥슈키에고 코타.",
+   "ko": "밤에 계속 고양이가 있어요. 크고 무거운 고양이요.",
+   "note": "kaszel = 기침, kot = 고양이",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Kota? U nas mieć kota znaczy być trochę szalonym.",
+   "rd": "코타? 우 나스 미에치 코타 즈나치 비치 트로헤 샬로님.",
+   "ko": "고양이요? 폴란드에서 '고양이가 있다'는 좀 미쳤다는 뜻이에요.",
+   "note": "mieć kota = 좀 이상하다(관용구)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Nie, nie! Chciałem powiedzieć kaszel!",
+   "rd": "니에, 니에! 흐치아웸 포비에지에치 카셸!",
+   "ko": "아뇨, 아뇨! 기침이라고 하려던 거예요!",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Nie, nie! Chciałam powiedzieć kaszel!",
+   "emotion": "flustered",
+   "rd_f": "니에, 니에! 흐치아왐 포비에지에치 카셸!"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Rozumiem. A czy ma pan w domu prawdziwego kota?",
+   "rd": "로주미엠. 아 치 마 판 브 도무 프라브지베고 코타?",
+   "ko": "알겠어요. 그런데 집에 진짜 고양이 있어요?",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Rozumiem. A czy ma pani w domu prawdziwego kota?",
+   "emotion": "polite",
+   "rd_f": "로주미엠. 아 치 마 파니 브 도무 프라브지베고 코타?"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Kolega ma. Śpi na mojej poduszce.",
+   "rd": "콜레가 마. 시피 나 모예이 포두슈체.",
+   "ko": "친구가 키워요. 제 베개에서 자요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "To już wszystko wiem. Ma pan alergię na kota. Ten kot to pana choroba.",
+   "rd": "토 유슈 프시스트코 비엠. 마 판 알레르기에 나 코타. 텐 코트 토 파나 호로바.",
+   "ko": "이제 다 알겠네요. 고양이 알레르기예요. 그 고양이가 병이에요.",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "To już wszystko wiem. Ma pani alergię na kota. Ten kot to pani choroba.",
+   "segs": [
+    [
+     "amused",
+     "To już wszystko wiem."
+    ],
+    [
+     "polite",
+     "Ma pan alergię na kota. Ten kot to pana choroba."
+    ]
+   ],
+   "segs_f": [
+    [
+     "amused",
+     "To już wszystko wiem."
+    ],
+    [
+     "polite",
+     "Ma pani alergię na kota. Ten kot to pani choroba."
+    ]
+   ],
+   "rd_f": "토 유슈 프시스트코 비엠. 마 파니 알레르기에 나 코타. 텐 코트 토 파니 호로바."
+  },
+  {
+   "num": 15,
+   "speaker": "C",
+   "es": "Co? Alergia na Pączka? To ty się wyprowadzasz, nie Pączek.",
+   "rd": "초? 알레르기아 나 퐁치카? 토 티 시엥 비프로바자슈, 니에 퐁첵.",
+   "ko": "뭐? 퐁치크한테 알레르기? 그럼 네가 나가, 퐁치크 말고.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

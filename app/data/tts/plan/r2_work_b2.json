@@ -1,0 +1,112 @@
+{
+ "ep": "r2_work_b2",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "gentle",
+     "Masz, kawa. Bez cukru, tak?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Tak. Skąd wiesz?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Ja wszystko wiem. Pamiętasz?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Słuchaj, laptop znowu mi nie działa."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Daj. Patrz, kabel. Już działa."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Super. Co ja bym bez ciebie zrobił?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "cheerful",
+      "Super. Co ja bym bez ciebie zrobiła?"
+     ]
+    ]
+   }
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Nic. I zjedz coś. Masz tu kanapkę."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Dzięki, mamo."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Że co?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Nie, nie! Chciałem powiedzieć: Magdo!"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "flustered",
+      "Nie, nie! Chciałam powiedzieć: Magdo!"
+     ]
+    ]
+   }
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Za późno. Teraz mów mi mamo. I umyj kubek."
+    ]
+   ]
+  }
+ }
+}

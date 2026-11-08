@@ -1,0 +1,241 @@
+{
+ "id": "r3_survival_b3",
+ "level": "R3",
+ "island": "survival",
+ "kind": "long",
+ "title": "얼마예요, 당신",
+ "emoji": "☕",
+ "scene": "단골 카페. 어제 같이 카드놀이한 바리스타 마레크가 오늘따라 A 에게 존댓말을 쓴다. 뒤에 사장님이 서 있다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marek",
+  "C": "Szefowa"
+ },
+ "register": "섞임(친구·카페)",
+ "twist_type": "slip",
+ "purpose": [
+  "daily",
+  "making_friends"
+ ],
+ "domain": [
+  "life",
+  "friends"
+ ],
+ "goal": "반말↔존칭 대비와 가격 묻기: Ile to kosztuje? · Czy pan chce...? · mówimy · graliśmy",
+ "expressions": [
+  "poproszę",
+  "co tam?",
+  "co ty?"
+ ],
+ "cast": {
+  "C": "woman_m"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Cześć, Marek! Co tam? Jak zwykle, duża czarna.",
+   "rd": "체시치, 마렉! 초 탐? 약 즈비클레, 두자 차르나.",
+   "ko": "안녕, 마레크! 잘 지내? 늘 먹던 걸로, 큰 블랙.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Dzień dobry. Co podać? Czy pan chce coś do kawy?",
+   "rd": "지엔 도브리. 초 포다치? 치 판 흐체 초시 도 카비?",
+   "ko": "안녕하세요. 뭘 드릴까요? 커피랑 같이 드실 건 필요하세요?",
+   "note": "Czy pan chce...? = ~ 원하세요?(존칭)",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Dzień dobry. Co podać? Czy pani chce coś do kawy?",
+   "emotion": "stiff",
+   "rd_f": "지엔 도브리. 초 포다치? 치 파니 흐체 초시 도 카비?"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Pan? Marek, co ty? Wczoraj graliśmy razem w karty.",
+   "rd": "판? 마렉, 초 티? 프초라이 그랄리시미 라젬 프 카르티.",
+   "ko": "'손님'? 마레크, 무슨 소리야? 어제 같이 카드놀이했잖아.",
+   "note": "graliśmy = 우리 했다(복수 과거)",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Pani? Marek, co ty? Wczoraj graliśmy razem w karty.",
+   "emotion": "surprised",
+   "rd_f": "파니? 마렉, 초 티? 프초라이 그랄리시미 라젬 프 카르티."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Cicho. Szefowa stoi za mną. W pracy nie mówię do klientów po imieniu.",
+   "rd": "치호. 셰포바 스토이 자 므농. 프 프라치 니에 무비에 도 클리엔투프 포 이미에니우.",
+   "ko": "쉿. 사장님이 뒤에 계셔. 일할 땐 손님 이름 안 불러.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Aha. Rozumiem. To ja też będę oficjalny.",
+   "rd": "아하. 로주미엠. 토 야 테슈 벵데 오피츠얄니.",
+   "ko": "아하. 알았어. 그럼 나도 격식 차릴게.",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Aha. Rozumiem. To ja też będę oficjalna.",
+   "emotion": "amused",
+   "rd_f": "아하. 로주미엠. 토 야 테슈 벵데 오피츠얄나."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Poproszę dużą czarną kawę i ten sernik.",
+   "rd": "포프로셰 두종 차르농 카베 이 텐 세르닉.",
+   "ko": "큰 블랙커피하고 그 치즈케이크 주세요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Oczywiście. Coś jeszcze?",
+   "rd": "오치비시치에. 초시 예슈체?",
+   "ko": "물론입니다. 더 필요하신 건요?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Tak. Ile pan kosztuje?",
+   "rd": "탁. 일레 판 코슈투예?",
+   "ko": "네. 당신은 얼마예요?",
+   "note": "Ile to kosztuje? = 이거 얼마예요?(pan 을 넣으면 '당신은 얼마?')",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": true,
+   "flags": [],
+   "es_f": "Tak. Ile pan kosztuje?",
+   "emotion": "polite",
+   "rd_f": "탁. 일레 판 코슈투예?"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Ja? Słucham?",
+   "rd": "야? 스우함?",
+   "ko": "저요? 네?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "es": "Marek nie jest na sprzedaż. Ale sernik kosztuje dwanaście złotych.",
+   "rd": "마렉 니에 예스트 나 스프셰다슈. 알레 세르닉 코슈투예 드바나시치에 즈워티흐.",
+   "ko": "마레크는 파는 거 아니에요. 치즈케이크는 12즐로티고요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Przepraszam! Chciałem zapytać, ile to kosztuje!",
+   "rd": "프셰프라샴! 흐치아웸 자피타치, 일레 토 코슈투예!",
+   "ko": "죄송해요! 이거 얼마냐고 물어보려던 거예요!",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Przepraszam! Chciałam zapytać, ile to kosztuje!",
+   "emotion": "flustered",
+   "rd_f": "프셰프라샴! 흐치아왐 자피타치, 일레 토 코슈투예!"
+  },
+  {
+   "num": 12,
+   "speaker": "C",
+   "es": "Szkoda. Mamy dużo klientek, które pytają o to samo.",
+   "rd": "슈코다. 마미 두조 클리엔텍, 크투레 피타용 오 토 사모.",
+   "ko": "아쉽네. 똑같은 거 물어보는 여자 손님 많은데.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Pani kierownik, proszę...",
+   "rd": "파니 키에로브닉, 프로셰...",
+   "ko": "사장님, 제발...",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 14,
+   "speaker": "C",
+   "es": "Dobra, Marek, możesz mówić do kolegi po imieniu. Tylko nie sprzedawaj się za tanio.",
+   "rd": "도브라, 마렉, 모제슈 무비치 도 콜레기 포 이미에니우. 틸코 니에 스프셰다바이 시엥 자 타니오.",
+   "ko": "됐어, 마레크, 친구한테는 이름 불러도 돼. 대신 너무 싸게 팔리지는 마.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "es": "Słyszysz? Jesteś drogi.",
+   "rd": "스위시슈? 예스테시 드로기.",
+   "ko": "들었지? 너 비싸대.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

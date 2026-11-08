@@ -1,0 +1,233 @@
+{
+ "id": "r3_life_b3",
+ "level": "R3",
+ "island": "life",
+ "kind": "long",
+ "title": "새벽 두 시의 노래",
+ "emoji": "🎶",
+ "scene": "새벽 두 시, 하숙집 주인 예지 아저씨가 문을 두드린다. 밤마다 누가 노래를 부른다는데 A 와 쿠바는 억울하다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jerzy",
+  "C": "Kuba"
+ },
+ "register": "섞임(친구·집주인)",
+ "twist_type": "reveal",
+ "purpose": [
+  "daily",
+  "study_abroad"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "항의·해명과 복수 인칭: Ktoś u państwa śpiewa · My śpimy · Macie tu kogoś? · słyszycie?",
+ "expressions": [
+  "czekaj",
+  "dzięki",
+  "dobra"
+ ],
+ "tags": [
+  "callback:r3_survival_b4"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Dobry wieczór, panowie. Mamy problem.",
+   "rd": "도브리 비에추르, 파노비에. 마미 프로블렘.",
+   "ko": "안녕들 하신가. 문제가 있네.",
+   "note": "panowie = 남자 여러분",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Dobry wieczór, proszę państwa. Mamy problem.",
+   "emotion": "stiff",
+   "rd_f": "도브리 비에추르, 프로셰 판스트파. 마미 프로블렘."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Dobry wieczór. Co się stało? Znowu woda?",
+   "rd": "도브리 비에추르. 초 시엥 스타워? 즈노부 보다?",
+   "ko": "안녕하세요. 무슨 일이에요? 또 물이요?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Nie. Ktoś u państwa śpiewa w nocy. O drugiej, o trzeciej.",
+   "rd": "니에. 크토시 우 판스트파 시피에바 브 노치. 오 드루기에이, 오 트셰치에이.",
+   "ko": "아니. 자네들 집에서 누가 밤에 노래를 해. 두 시, 세 시에.",
+   "note": "u państwa = 당신들 집에서",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 4,
+   "speaker": "C",
+   "es": "My? Śpiewamy? Panie Jerzy, my w nocy śpimy jak dzieci.",
+   "rd": "미? 시피에바미? 파니에 예지, 미 브 노치 시피미 약 지에치.",
+   "ko": "우리가요? 노래를요? 예지 아저씨, 우린 밤에 애기처럼 자요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Słyszę przez ścianę. Piękny głos. Stare piosenki.",
+   "rd": "스위셰 프셰스 시치아네. 피엥크니 그워스. 스타레 피오센키.",
+   "ko": "벽 너머로 들려. 목소리가 좋아. 옛날 노래들.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "To nie my. Ja śpiewam tylko pod prysznicem, a Kuba w ogóle nie umie.",
+   "rd": "토 니에 미. 야 시피에밤 틸코 포트 프리슈니쳄, 아 쿠바 브 오굴레 니에 우미에.",
+   "ko": "저희 아니에요. 저는 샤워할 때만 부르고, 쿠바는 아예 못 불러요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "es": "Dzięki. Ale to prawda.",
+   "rd": "지엥키. 알레 토 프라브다.",
+   "ko": "고맙다. 근데 맞아.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "To kto? Może macie tu kogoś? Dziewczynę?",
+   "rd": "토 크토? 모제 마치에 투 코고시? 지에프치네?",
+   "ko": "그럼 누구야? 여기 누구 숨겨 놨나? 여자 친구?",
+   "note": "macie = 너희 있다(복수 2인칭)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Nikogo nie mamy! Proszę wejść i zobaczyć.",
+   "rd": "니코고 니에 마미! 프로셰 베이시치 이 조바치치.",
+   "ko": "아무도 없어요! 들어와서 보세요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "es": "Czekajcie... słyszycie? Teraz ktoś śpiewa.",
+   "rd": "체카이치에... 스위시치에? 테라스 크토시 시피에바.",
+   "ko": "잠깐만요... 들려요? 지금 누가 노래해요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "To z góry. To pani Zofia!",
+   "rd": "토 즈 구리. 토 파니 조피아!",
+   "ko": "위층이에요. 조피아 할머니예요!",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Pani Zofia? Ta od sernika? Taki głos?",
+   "rd": "파니 조피아? 타 오트 세르니카? 타키 그워스?",
+   "ko": "조피아 부인이? 치즈케이크 굽는 그분이? 그런 목소리를?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "segs": [
+    [
+     "surprised",
+     "Pani Zofia?"
+    ],
+    [
+     "shy",
+     "Ta od sernika? Taki głos?"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "C",
+   "es": "Panie Jerzy, co z twarzą? Czerwona jak burak.",
+   "rd": "파니에 예지, 초 스 트파종? 체르보나 약 부락.",
+   "ko": "예지 아저씨, 얼굴이 왜 그래요? 비트처럼 빨개요.",
+   "note": "czerwony jak burak = 홍당무처럼 빨간",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Cicho. Można u państwa posiedzieć? Tylko jedną piosenkę.",
+   "rd": "치호. 모즈나 우 판스트파 포시에지에치? 틸코 예드농 피오센케.",
+   "ko": "쉿. 자네들 집에 좀 앉아 있어도 되나? 딱 한 곡만.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "es": "Dobra. Ale o czwartej śpiewamy wszyscy razem.",
+   "rd": "도브라. 알레 오 치파르테이 시피에바미 프시스치 라젬.",
+   "ko": "좋아요. 대신 네 시엔 다 같이 불러요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

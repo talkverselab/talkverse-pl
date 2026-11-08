@@ -1,0 +1,120 @@
+{
+ "ep": "r2_travel_b3",
+ "cast": {
+  "B": "kuba"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Hej! Gotowy? Tam jest zimno."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "cheerful",
+      "Hej! Gotowa? Tam jest zimno."
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Gotowy! Mam wszystko."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "excited",
+      "Gotowa! Mam wszystko."
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Pamiętasz? Coś ciepłego."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Jasne! Jest tutaj."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "A gdzie twoja kurtka?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Kurtka? Nie mam. Ale mam to!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "Proszę. Coś ciepłego. Pomidorowa!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Co to jest?!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "No, coś ciepłego, prawda?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Coś ciepłego na siebie! Nie do jedzenia!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "...Daj. Ja też chcę."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shout",
+     "Kubo! To dla mnie!"
+    ]
+   ]
+  }
+ }
+}

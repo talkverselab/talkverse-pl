@@ -1,0 +1,92 @@
+{
+ "ep": "r1_life_b1",
+ "cast": {
+  "B": "kuba"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "O matko, co za upał."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Wiem. Pisałem do pana Jerzego."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "worried",
+      "Wiem. Pisałam do pana Jerzego."
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "I co? Co mówi?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Nic. Jak zawsze."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Spoko. Masz, to dla ciebie. Zimne."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Dzięki. Wiesz, jestem bardzo gorący."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "cheerful",
+      "Dzięki. Wiesz, jestem bardzo gorąca."
+     ]
+    ]
+   }
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Serio? Gratulacje."
+    ],
+    [
+     "teasing",
+     "Ale mów: jest mi gorąco."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Jest mi gorąco... i teraz głupio."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "ep": "r2_work_c4",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Masz tort? A szef będzie za godzinę."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Mam! Z napisem: Wszystkiego najlepszego, szefie!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Super. Gdzie jesteś?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "W tramwaju. Tort jest cały i zdrowy."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "sad",
+     "Był cały."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Co?! Co się stało?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Tramwaj stanął. Facet obok usiadł na nim."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "No nie... Dobra, kupię coś innego."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shout",
+     "Za późno! A szef już jest. Wcześniej!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "A ty gdzie jesteś?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "Pod biurkiem. Z balonem. Cały dział też."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Spoko. Wiozę resztę tortu. I tego faceta."
+    ]
+   ]
+  }
+ }
+}

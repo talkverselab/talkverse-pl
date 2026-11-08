@@ -1,0 +1,234 @@
+{
+ "id": "r3_culture_b6",
+ "level": "R3",
+ "island": "culture",
+ "kind": "long",
+ "title": "할머니라고 불러",
+ "emoji": "🥟",
+ "scene": "조피아 할머니 부엌. 카시아와 셋이서 피에로기를 빚는데 A 의 피에로기만 냄비 속에서 터진다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kasia",
+  "C": "Babcia"
+ },
+ "register": "섞임(친구·어른)",
+ "twist_type": "emotion",
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "goal": "존칭에서 가족 호칭으로: Pani mi pokaże? · pani Zofio → babciu · lepimy · nic nie szkodzi",
+ "expressions": [
+  "nic nie szkodzi",
+  "o matko",
+  "patrz",
+  "jeszcze raz"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "es": "Dziś lepimy pierogi. Ręce umyte? To do roboty!",
+   "rd": "지시 레피미 피에로기. 렝체 우미테? 토 도 로보티!",
+   "ko": "오늘은 피에로기 빚자. 손 씻었니? 그럼 시작!",
+   "note": "lepimy = 우리 빚는다",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Umyte. Pani mi pokaże, jak to się robi?",
+   "rd": "우미테. 파니 미 포카제, 약 토 시엥 로비?",
+   "ko": "씻었어요. 어떻게 하는지 보여 주실래요?",
+   "note": "Pani mi pokaże? = 보여 주시겠어요?(존칭 + 3인칭)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "es": "Patrz. Kółko ciasta, łyżka farszu i zamykasz. Mocno, palcami.",
+   "rd": "파트슈. 쿠우코 치아스타, 위슈카 파르슈 이 자미카슈. 모츠노, 팔차미.",
+   "ko": "봐라. 반죽 한 장, 소 한 숟가락, 그리고 닫아. 손가락으로 꼭꼭.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Babcia robi sto pierogów na godzinę. Ja dziesięć.",
+   "rd": "바프치아 로비 스토 피에로구프 나 고지네. 야 지에시엥치.",
+   "ko": "할머니는 한 시간에 백 개 빚으셔. 난 열 개.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Mój wygląda jak mała poduszka.",
+   "rd": "무이 비글롱다 약 마와 포두슈카.",
+   "ko": "내 건 작은 베개 같아.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "es": "Nic nie szkodzi. Pierwsze zawsze są brzydkie. Moje też były.",
+   "rd": "니츠 니에 슈코지. 피에르프셰 자프셰 송 브지트키에. 모예 테슈 비위.",
+   "ko": "괜찮아. 처음 건 늘 못생겼어. 내 것도 그랬단다.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Tylko nie za dużo farszu, bo w wodzie się otworzą.",
+   "rd": "틸코 니에 자 두조 파르슈, 보 브 보지에 시엥 오트포종.",
+   "ko": "소는 너무 많이 넣지 마, 물에서 터져.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Za późno. Już są w garnku.",
+   "rd": "자 푸즈노. 유슈 송 브 가른쿠.",
+   "ko": "늦었어. 벌써 냄비에 있어.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "es": "O matko. Ruskie zrobiły się zupą.",
+   "rd": "오 마트코. 루스키에 즈로비위 시엥 주퐁.",
+   "ko": "맙소사. 루스키가 수프가 됐네.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Zrobiłeś nową potrawę. Zupa z pierogów.",
+   "rd": "즈로비웨시 노봉 포트라베. 주파 스 피에로구프.",
+   "ko": "새 요리를 만들었네. 피에로기 수프.",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Zrobiłaś nową potrawę. Zupa z pierogów.",
+   "emotion": "tsukkomi",
+   "rd_f": "즈로비와시 노봉 포트라베. 주파 스 피에로구프."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Przepraszam, pani Zofio. Zmarnowałem całe ciasto.",
+   "rd": "프셰프라샴, 파니 조피오. 즈마르노바웸 차웨 치아스토.",
+   "ko": "죄송해요, 조피아 할머니. 반죽을 다 버렸어요.",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Przepraszam, pani Zofio. Zmarnowałam całe ciasto.",
+   "emotion": "sad",
+   "rd_f": "프셰프라샴, 파니 조피오. 즈마르노바왐 차웨 치아스토."
+  },
+  {
+   "num": 12,
+   "speaker": "C",
+   "es": "Nie mów do mnie pani. Kto lepi ze mną pierogi, mówi do mnie babciu.",
+   "rd": "니에 무프 도 므니에 파니. 크토 레피 제 므농 피에로기, 무비 도 므니에 바프치우.",
+   "ko": "'할머님'이라고 하지 마. 나랑 피에로기 빚는 사람은 날 '할머니'라고 부르는 거야.",
+   "note": "babciu = 할머니(호격, 가족 호칭)",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Dobrze... babciu.",
+   "rd": "도브제... 바프치우.",
+   "ko": "네... 할머니.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Serio? Mój kuzyn czekał na to pięć lat.",
+   "rd": "세리오? 무이 쿠진 체카우 나 토 피엥치 라트.",
+   "ko": "진짜? 내 사촌은 그 말 듣는 데 5년 걸렸는데.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "segs": [
+    [
+     "surprised",
+     "Serio?"
+    ],
+    [
+     "teasing",
+     "Mój kuzyn czekał na to pięć lat."
+    ]
+   ]
+  },
+  {
+   "num": 15,
+   "speaker": "C",
+   "es": "Bo twój kuzyn lepi gorzej. No, jeszcze raz. Babcia patrzy.",
+   "rd": "보 트푸이 쿠진 레피 고제이. 노, 예슈체 라스. 바프치아 파트시.",
+   "ko": "네 사촌은 더 못 빚으니까. 자, 한 번 더. 할머니가 본다.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

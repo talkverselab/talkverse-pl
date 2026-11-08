@@ -1,0 +1,112 @@
+{
+ "ep": "r2_work_c1",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Gdzie jesteś? Tu jest masakra."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "W tramwaju. Co się dzieje?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Drukarka nie działa. A szef na nią krzyczy."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Serio? Krzyczy na drukarkę?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Serio. A teraz kawa też nie działa."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "O nie. Bez kawy nie jestem człowiekiem."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Czekaj. Internet też nie działa."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "To może dziś praca z domu?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shout",
+     "Za późno. A szef utknął w windzie. Z drukarką."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Żartujesz?!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Nie. I chce, żebyś mu kupił kawę."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "teasing",
+      "Nie. I chce, żebyś mu kupiła kawę."
+     ]
+    ]
+   }
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Wiesz co? Jadę bardzo powoli."
+    ]
+   ]
+  }
+ }
+}

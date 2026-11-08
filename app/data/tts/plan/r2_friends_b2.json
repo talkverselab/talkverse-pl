@@ -1,0 +1,105 @@
+{
+ "ep": "r2_friends_b2",
+ "cast": {
+  "B": "kasia",
+  "C": "ola"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Dobra. Dziś robię pierogi. Ty pomożesz."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Jasne! Co mam robić?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Ty robisz małe, ja duże."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Ok. Ile ich zrobić?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Ile? Moja mama zawsze mówi: więcej."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Kasiu, już nic nie ma w środku."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "stiff",
+     "Nic? Spoko. Daj, co jest."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Hej... co tu się dzieje?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Olu, Kasia mówi: z tym, co jest."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "No dobra. A ten jest z czym?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Nie wiem... Gdzie mój klucz?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "surprised",
+     "Ej... ten jest jakiś twardy."
+    ]
+   ]
+  }
+ }
+}

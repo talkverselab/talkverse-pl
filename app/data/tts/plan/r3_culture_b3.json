@@ -1,0 +1,149 @@
+{
+ "ep": "r3_culture_b3",
+ "cast": {
+  "B": "kasia",
+  "C": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Wesołych Świąt! Siadajcie. Najpierw dzielimy się jajkiem."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Każdy bierze kawałek jajka i składa życzenia."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "Zdrowia i szczęścia dla pani! I dużo słońca."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Dziękuję, kochanie. Żurku? Mamy biały barszcz z jajkiem i kiełbasą."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "polite",
+     "Dziękuję, bardzo dziękuję!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "stiff",
+     "Aha. Dobrze. Kasiu, a ty?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Poproszę, mamo. Dużo."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "Kasia... dlaczego ja nic nie dostałem?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "worried",
+      "Kasia... dlaczego ja nic nie dostałam?"
+     ]
+    ]
+   }
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Bo powiedziałeś dziękuję. U nas przy stole dziękuję znaczy nie, dziękuję."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "amused",
+      "Bo powiedziałaś dziękuję. U nas przy stole dziękuję znaczy nie, dziękuję."
+     ]
+    ]
+   }
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "A może sernik? Babka? Mazurek?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "polite",
+     "Dziękuję!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Znowu?!"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "flustered",
+     "Nie! To znaczy... poproszę! Wszystko poproszę!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "No nareszcie! Kasiu, przynieś jeszcze dwa talerze!"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "stiff",
+     "Dziękuję..."
+    ],
+    [
+     "flustered",
+     "To znaczy, nie dziękuję. To znaczy... smacznego."
+    ]
+   ]
+  }
+ }
+}

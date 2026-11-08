@@ -1,0 +1,220 @@
+{
+ "id": "r3_survival_b2",
+ "level": "R3",
+ "island": "survival",
+ "kind": "long",
+ "title": "피에로기 예순세 개",
+ "emoji": "🥟",
+ "scene": "구시가 전통 식당. 쿠바·올라와 셋이 피에로기를 시키는데 주문이 자꾸 불어난다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Tomasz",
+  "C": "Kuba",
+  "D": "Ola"
+ },
+ "register": "섞임(친구·식당)",
+ "twist_type": "chaos",
+ "purpose": [
+  "daily",
+  "travel"
+ ],
+ "domain": [
+  "life",
+  "friends"
+ ],
+ "goal": "식당 주문과 복수 인칭: Co podać państwu? · Państwo są pewni? · spróbujemy · umiecie",
+ "expressions": [
+  "poproszę",
+  "to wszystko",
+  "spoko",
+  "czekaj"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Dobry wieczór. Co podać państwu?",
+   "rd": "도브리 비에추르. 초 포다치 판스트푸?",
+   "ko": "안녕하세요. 뭘 드릴까요?",
+   "note": "państwu = 여러분께(존칭 복수)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Dobry wieczór. Poproszę trzy porcje pierogów. Dla nas wszystkich.",
+   "rd": "도브리 비에추르. 포프로셰 치 포르츠예 피에로구프. 들라 나스 프시스트키흐.",
+   "ko": "안녕하세요. 피에로기 3인분 주세요. 우리 셋 먹을 거요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "es": "Czekaj. Jakie pierogi? Ruskie, z mięsem czy z kapustą?",
+   "rd": "체카이. 야키에 피에로기? 루스키에, 즈 미엥셈 치 스 카푸스통?",
+   "ko": "잠깐. 무슨 피에로기? 감자치즈, 고기, 양배추 중에?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 4,
+   "speaker": "D",
+   "es": "Weź wszystkie. Spróbujemy każdych.",
+   "rd": "베시 프시스트키에. 스프루부예미 카즈디흐.",
+   "ko": "다 시켜. 하나씩 다 먹어 보자.",
+   "note": "spróbujemy = 우리 먹어 보자(복수 1인칭)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Dobra. To ruskie, z mięsem i z kapustą. Po trzy porcje.",
+   "rd": "도브라. 토 루스키에, 즈 미엥셈 이 스 카푸스통. 포 치 포르츠예.",
+   "ko": "좋아. 그럼 감자치즈, 고기, 양배추. 각각 3인분이요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Po trzy porcje każdych? To dziewięć porcji. Sześćdziesiąt trzy pierogi. Państwo są pewni?",
+   "rd": "포 치 포르츠예 카즈디흐? 토 지에비엥치 포르츠이. 셰시치지에시옹트 치 피에로기. 판스트포 송 페브니?",
+   "ko": "각각 3인분이요? 그럼 9인분, 피에로기 예순세 개입니다. 확실하세요?",
+   "note": "Państwo są pewni? = 확실하세요?(복수 존칭)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "es": "Spoko, jesteśmy głodni. I jeszcze barszcz dla każdego.",
+   "rd": "스포코, 예스테시미 그워드니. 이 예슈체 바르슈치 들라 카즈데고.",
+   "ko": "괜찮아요, 우리 배고파요. 그리고 다들 바르슈치 하나씩.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "D",
+   "es": "I placki. Kuba, zawsze mówisz, że nie jesteś głodny, a potem jesz moje.",
+   "rd": "이 플라츠키. 쿠바, 자프셰 무비슈, 제 니에 예스테시 그워드니, 아 포템 예슈 모예.",
+   "ko": "감자전도. 쿠바, 너 맨날 배 안 고프다면서 내 거 먹잖아.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Coś jeszcze? Może od razu całą kuchnię?",
+   "rd": "초시 예슈체? 모제 오트 라주 차웡 쿠흐니에?",
+   "ko": "더 필요하신 거? 아예 주방을 통째로 드릴까요?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Nie, nie, to wszystko. Chyba.",
+   "rd": "니에, 니에, 토 프시스트코. 히바.",
+   "ko": "아뇨, 아뇨, 이게 다예요. 아마도.",
+   "note": "to wszystko = 이게 다예요",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Mam złą wiadomość. Zabrakło ciasta. Kucharz pyta, czy państwo umieją lepić pierogi.",
+   "rd": "맘 즈웡 비아도모시치. 자브라크워 치아스타. 쿠하슈 피타, 치 판스트포 우미에용 레피치 피에로기.",
+   "ko": "안 좋은 소식이 있습니다. 반죽이 떨어졌어요. 주방장이 여러분 피에로기 빚을 줄 아시냐고 묻는데요.",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 12,
+   "speaker": "D",
+   "es": "My? Mamy lepić własne pierogi?",
+   "rd": "미? 마미 레피치 브와스네 피에로기?",
+   "ko": "우리가요? 우리 피에로기를 직접 빚으라고요?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 13,
+   "speaker": "C",
+   "es": "Ja umiem! Babcia mnie uczyła. Chodźcie, idziemy!",
+   "rd": "야 우미엠! 바프치아 므니에 우치와. 호치치에, 이지에미!",
+   "ko": "나 할 줄 알아! 할머니한테 배웠어. 가자, 가자!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Fartuchy są przy drzwiach. Rachunek będzie mniejszy.",
+   "rd": "파르투히 송 프시 드즈비아흐. 라후넥 벵지에 므니에이시.",
+   "ko": "앞치마는 문 옆에 있습니다. 계산서는 줄어들 겁니다.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "es": "Przyszliśmy na kolację, a teraz pracujemy w kuchni.",
+   "rd": "프시슈리시미 나 콜라츠예, 아 테라스 프라추예미 프 쿠흐니.",
+   "ko": "저녁 먹으러 왔는데 지금 주방에서 일하고 있네.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

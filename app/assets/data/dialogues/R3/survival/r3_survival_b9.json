@@ -1,0 +1,232 @@
+{
+ "id": "r3_survival_b9",
+ "level": "R3",
+ "island": "survival",
+ "kind": "long",
+ "title": "짝수 장미",
+ "emoji": "💐",
+ "scene": "꽃집. 조피아 할머니 이름의 날에 드릴 꽃을 고르는데 쿠바가 일부러 엉뚱한 꽃을 권한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kwiaciarka",
+  "C": "Kuba"
+ },
+ "register": "섞임(친구·꽃집)",
+ "twist_type": "reveal",
+ "purpose": [
+  "daily",
+  "making_friends"
+ ],
+ "domain": [
+  "culture",
+  "life"
+ ],
+ "goal": "꽃 사기와 숫자: Poproszę cztery... · Pan jest pewien? · U nas daje się nieparzystą liczbę",
+ "expressions": [
+  "poproszę",
+  "spoko"
+ ],
+ "cast": {
+  "B": "woman_m"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Dzień dobry. Poproszę kwiaty na imieniny. Dla babci mojej koleżanki.",
+   "rd": "지엔 도브리. 포프로셰 크피아티 나 이미에니니. 들라 바프치 모예이 콜레잔키.",
+   "ko": "안녕하세요. 이름의 날 꽃 주세요. 친구 할머니께 드릴 거예요.",
+   "note": "imieniny = 이름의 날(축일)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Bardzo ładnie. Dla starszej pani? To może róże albo tulipany?",
+   "rd": "바르조 와드니에. 들라 스타르셰이 파니? 토 모제 루제 알보 툴리파니?",
+   "ko": "좋네요. 어르신께요? 그럼 장미나 튤립 어때요?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "es": "Weź te białe. Są duże i tanie.",
+   "rd": "베시 테 비아웨. 송 두제 이 타니에.",
+   "ko": "저 흰 거 사. 크고 싸.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Dobra. Poproszę te białe chryzantemy. Cztery.",
+   "rd": "도브라. 포프로셰 테 비아웨 흐리잔테미. 치테리.",
+   "ko": "좋아. 저 흰 국화 주세요. 네 송이.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Chryzantemy? Na imieniny? Pan jest pewien?",
+   "rd": "흐리잔테미? 나 이미에니니? 판 예스트 페비엔?",
+   "ko": "국화요? 이름의 날에요? 확실하세요?",
+   "note": "Pan jest pewien? = 확실하세요?",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Chryzantemy? Na imieniny? Pani jest pewna?",
+   "emotion": "worried",
+   "rd_f": "흐리잔테미? 나 이미에니니? 파니 예스트 페브나?"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "A co? Są ładne.",
+   "rd": "아 초? 송 와드네.",
+   "ko": "왜요? 예쁜데요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "es": "Bardzo ładne. Mówię ci.",
+   "rd": "바르조 와드네. 무비에 치.",
+   "ko": "엄청 예뻐. 진짜로.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Chryzantemy nosimy na cmentarz. Pierwszego listopada.",
+   "rd": "흐리잔테미 노시미 나 츠멘타슈. 피에르프셰고 리스토파다.",
+   "ko": "국화는 묘지에 가져가요. 11월 1일에.",
+   "note": "nosimy = 우리는 가져간다(복수 1인칭)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Kuba! Ty to wiesz od początku!",
+   "rd": "쿠바! 티 토 비에슈 오트 포총트쿠!",
+   "ko": "쿠바! 너 처음부터 알았지!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "es": "Spoko, spoko. Weź róże.",
+   "rd": "스포코, 스포코. 베시 루제.",
+   "ko": "진정, 진정. 장미 사.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Dobrze. To proszę cztery czerwone róże.",
+   "rd": "도브제. 토 프로셰 치테리 체르보네 루제.",
+   "ko": "네. 그럼 빨간 장미 네 송이 주세요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Cztery? Parzysta liczba też jest na pogrzeb. U nas dajemy trzy, pięć albo siedem.",
+   "rd": "치테리? 파지스타 리치바 테슈 예스트 나 포그젭. 우 나스 다예미 치, 피엥치 알보 시에뎀.",
+   "ko": "네 송이요? 짝수도 장례식용이에요. 우리는 셋, 다섯, 일곱 송이 드려요.",
+   "note": "parzysta liczba = 짝수",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Czyli prawie przyniosłem babci pogrzeb. Dwa razy.",
+   "rd": "칠리 프라비에 프시니오스웸 바프치 포그젭. 드바 라지.",
+   "ko": "그러니까 할머니께 장례식을 들고 갈 뻔했네. 두 번이나.",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Czyli prawie przyniosłam babci pogrzeb. Dwa razy.",
+   "emotion": "tsukkomi",
+   "rd_f": "칠리 프라비에 프시니오스왐 바프치 포그젭. 드바 라지."
+  },
+  {
+   "num": 14,
+   "speaker": "C",
+   "es": "Babcia Zofia ma poczucie humoru. Ale nie aż takie.",
+   "rd": "바프치아 조피아 마 포추치에 후모루. 알레 니에 아슈 타키에.",
+   "ko": "조피아 할머니 유머 감각 있으셔. 근데 그 정도는 아니야.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "es": "Pięć róż i trochę zieleni. Gratis, żeby pan przeżył te imieniny.",
+   "rd": "피엥치 루슈 이 트로헤 지엘레니. 그라티스, 제비 판 프셰지우 테 이미에니니.",
+   "ko": "장미 다섯 송이에 초록 잎 조금. 덤이에요, 이름의 날 무사히 넘기시라고.",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Pięć róż i trochę zieleni. Gratis, żeby pani przeżyła te imieniny.",
+   "emotion": "gentle",
+   "rd_f": "피엥치 루슈 이 트로헤 지엘레니. 그라티스, 제비 파니 프셰지와 테 이미에니니."
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

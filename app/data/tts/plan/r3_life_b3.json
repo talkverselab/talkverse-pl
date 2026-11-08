@@ -1,0 +1,141 @@
+{
+ "ep": "r3_life_b3",
+ "cast": {
+  "B": "man_o",
+  "C": "kuba"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "stiff",
+     "Dobry wieczór, panowie. Mamy problem."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "stiff",
+      "Dobry wieczór, proszę państwa. Mamy problem."
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Dobry wieczór. Co się stało? Znowu woda?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "stiff",
+     "Nie. Ktoś u państwa śpiewa w nocy. O drugiej, o trzeciej."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "My? Śpiewamy? Panie Jerzy, my w nocy śpimy jak dzieci."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Słyszę przez ścianę. Piękny głos. Stare piosenki."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "polite",
+     "To nie my. Ja śpiewam tylko pod prysznicem, a Kuba w ogóle nie umie."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Dzięki. Ale to prawda."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "To kto? Może macie tu kogoś? Dziewczynę?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Nikogo nie mamy! Proszę wejść i zobaczyć."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Czekajcie... słyszycie? Teraz ktoś śpiewa."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "To z góry. To pani Zofia!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "surprised",
+     "Pani Zofia?"
+    ],
+    [
+     "shy",
+     "Ta od sernika? Taki głos?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Panie Jerzy, co z twarzą? Czerwona jak burak."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "shy",
+     "Cicho. Można u państwa posiedzieć? Tylko jedną piosenkę."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "amused",
+     "Dobra. Ale o czwartej śpiewamy wszyscy razem."
+    ]
+   ]
+  }
+ }
+}

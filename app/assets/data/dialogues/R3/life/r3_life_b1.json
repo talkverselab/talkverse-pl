@@ -1,0 +1,225 @@
+{
+ "id": "r3_life_b1",
+ "level": "R3",
+ "island": "life",
+ "kind": "long",
+ "title": "계단의 옷장",
+ "emoji": "🚪",
+ "scene": "하숙집 계단. 쿠바와 중고 옷장을 4층으로 올리는데 집주인 예지 아저씨가 지휘를 맡는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jerzy",
+  "C": "Kuba",
+  "D": "Basia"
+ },
+ "register": "섞임(친구·이웃 어른)",
+ "twist_type": "chaos",
+ "purpose": [
+  "daily",
+  "study_abroad"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "방향·지시와 복수 존칭: Panowie/Proszę państwa · w lewo · czy państwo długo jeszcze? · wyjmiemy",
+ "expressions": [
+  "chwila",
+  "i co teraz?",
+  "ojej"
+ ],
+ "cast": {
+  "D": "woman_m"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "es": "Ta szafa nie wejdzie. Mówię ci.",
+   "rd": "타 샤파 니에 베이지에. 무비에 치.",
+   "ko": "이 옷장 안 들어가. 진짜야.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Wejdzie. Jerzy mówi, że wejdzie.",
+   "rd": "베이지에. 예지 무비, 제 베이지에.",
+   "ko": "들어가. 예지 아저씨가 들어간대.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Panowie, spokojnie! Ja wnosiłem większe rzeczy. Pianino na czwarte piętro!",
+   "rd": "파노비에, 스포코이니에! 야 브노시웸 비엥크셰 제치. 피아니노 나 치파르테 피엥트로!",
+   "ko": "자네들, 진정해! 난 더 큰 것도 올려 봤어. 피아노를 4층까지!",
+   "note": "Panowie = 여러분(남자들)",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Proszę państwa, spokojnie! Ja wnosiłem większe rzeczy. Pianino na czwarte piętro!",
+   "emotion": "cheerful",
+   "rd_f": "프로셰 판스트파, 스포코이니에! 야 브노시웸 비엥크셰 제치. 피아니노 나 치파르테 피엥트로!"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Pianino? Sam?",
+   "rd": "피아니노? 삼?",
+   "ko": "피아노를요? 혼자서요?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Z sąsiadem. Sąsiad potem miesiąc leżał. Ale pianino stoi do dziś.",
+   "rd": "스 송시아뎀. 송시아트 포템 미에시옹츠 레자우. 알레 피아니노 스토이 도 지시.",
+   "ko": "이웃이랑. 이웃은 그 뒤로 한 달 누워 있었지. 그래도 피아노는 아직 서 있어.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "es": "Super. To my też będziemy leżeć miesiąc.",
+   "rd": "수페르. 토 미 테슈 벵지에미 레제치 미에시옹츠.",
+   "ko": "최고네. 그럼 우리도 한 달 눕겠네.",
+   "note": "będziemy = 우리 ~ 할 거야(복수 미래)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Dobra, na trzy. Raz, dwa, trzy! W lewo! Nie, w moje lewo!",
+   "rd": "도브라, 나 치. 라스, 드바, 치! 브 레보! 니에, 브 모예 레보!",
+   "ko": "자, 셋 세면. 하나, 둘, 셋! 왼쪽! 아니, 내 왼쪽!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Czyje lewo?! Pańskie czy moje?!",
+   "rd": "치예 레보?! 판스키에 치 모예?!",
+   "ko": "누구 왼쪽이요?! 아저씨 왼쪽이요, 제 왼쪽이요?!",
+   "note": "pańskie = 당신의(존칭 소유)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 9,
+   "speaker": "D",
+   "es": "Dzień dobry! Panie Jerzy, czy państwo długo jeszcze? Muszę wyjść z psem.",
+   "rd": "지엔 도브리! 파니에 예지, 치 판스트포 드우고 예슈체? 무셰 비이시치 스 프셈.",
+   "ko": "안녕하세요! 예지 씨, 아직 오래 걸리세요? 개 데리고 나가야 하는데.",
+   "note": "Panie Jerzy = 호격",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Pani Basiu, chwila! Proszę trzymać z drugiej strony.",
+   "rd": "파니 바시우, 흐필라! 프로셰 트시마치 즈 드루기에이 스트로니.",
+   "ko": "바시아 씨, 잠깐만요! 반대쪽 좀 잡아 주세요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 11,
+   "speaker": "D",
+   "es": "Ojej! Szafa stoi w drzwiach! Nie mogę wyjść z mieszkania!",
+   "rd": "오예이! 샤파 스토이 브 드즈비아흐! 니에 모게 비이시치 즈 미에슈카니아!",
+   "ko": "어머나! 옷장이 문에 끼었어요! 집에서 못 나가요!",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 12,
+   "speaker": "C",
+   "es": "I co teraz? Pani jest po tamtej stronie, a my po tej.",
+   "rd": "이 초 테라스? 파니 예스트 포 탐테이 스트로니에, 아 미 포 테이.",
+   "ko": "이제 어떡해요? 아주머니는 저쪽, 우리는 이쪽인데.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Spokojnie. Mam pomysł. Wyjmiemy drzwi z szafy.",
+   "rd": "스포코이니에. 맘 포미스우. 비이미에미 드즈비 스 샤피.",
+   "ko": "진정해. 생각이 있어. 옷장 문을 떼어 내자.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 14,
+   "speaker": "D",
+   "es": "Panie Jerzy, mój pies już przeszedł przez szafę. Jest u państwa w mieszkaniu.",
+   "rd": "파니에 예지, 무이 피에스 유슈 프셰셰드우 프셰스 샤페. 예스트 우 판스트파 브 미에슈카니우.",
+   "ko": "예지 씨, 우리 개가 벌써 옷장을 통과했어요. 지금 두 분 집에 있어요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "es": "Świetnie. Teraz mamy szafę, przez którą chodzą psy.",
+   "rd": "시피에트니에. 테라스 마미 샤페, 프셰스 크투롱 호종 프시.",
+   "ko": "잘됐네. 이제 우리한테 개가 지나다니는 옷장이 생겼어.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

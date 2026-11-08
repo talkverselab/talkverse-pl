@@ -1,0 +1,105 @@
+{
+ "ep": "r2_friends_c8",
+ "cast": {
+  "B": "kasia",
+  "C": "kuba"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Gdzie jesteś? Ja już na miejscu."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Na lodzie! Mówiłam, że to proste!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Ty? Mówiłaś, że trochę."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Trochę znaczy dobrze."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Ok. Sorry. Leżę."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Serio? Wszystko dobrze?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Tak! Ale Kuba chciał pomóc i teraz on też."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "stiff",
+     "Spoko. Tu jest fajnie."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Teraz też jakieś dzieci. I ich tata."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "excited",
+     "Każdy myśli, że to gra. Teraz leży każdy."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Wiesz co? Ja tu zostanę."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Za późno. Kuba już idzie po ciebie."
+    ]
+   ]
+  }
+ }
+}

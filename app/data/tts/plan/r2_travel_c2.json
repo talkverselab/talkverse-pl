@@ -1,0 +1,112 @@
+{
+ "ep": "r2_travel_c2",
+ "cast": {
+  "B": "kuba"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Kubo, pomóż! Gdzie dobre pierogi na Kazimierzu?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Spoko. Daj mi chwilę."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Jestem głodny jak wilk."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "sad",
+      "Jestem głodna jak wilk."
+     ]
+    ]
+   }
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Kubo?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Wiem, że to widzisz."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "annoyed",
+     "Dobra. Sam coś znajdę."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "annoyed",
+      "Dobra. Sama coś znajdę."
+     ]
+    ]
+   }
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Ok. Jestem w jakimś małym miejscu."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Wiem."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Co? Jak to wiesz?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Jestem tu od godziny. Za tobą."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Twoje jedzenie już czeka."
+    ]
+   ]
+  }
+ }
+}

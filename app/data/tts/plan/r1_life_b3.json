@@ -1,0 +1,72 @@
+{
+ "ep": "r1_life_b3",
+ "cast": {
+  "B": "kuba"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Kubo, woda. Znowu."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Spoko. Sam to zrobię."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Sam? Ty nie możesz otworzyć słoika."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Słoik to coś innego. Daj mi to."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shout",
+     "Kubo! Tu jest woda! I tu!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Luz! Wszystko w porządku! Kran mam tutaj."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Sąsiad dzwoni. Ma wodę w łóżku."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Dobra... Teraz możesz dzwonić."
+    ]
+   ]
+  }
+ }
+}

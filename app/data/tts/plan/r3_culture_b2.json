@@ -1,0 +1,162 @@
+{
+ "ep": "r3_culture_b2",
+ "cast": {
+  "B": "kasia",
+  "C": "babcia",
+  "D": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Pamiętasz? Dzisiaj imieniny babci. Masz kwiaty?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Mam. Pięć róż, nie cztery. Nauczyłem się."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "amused",
+      "Mam. Pięć róż, nie cztery. Nauczyłam się."
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Dziecko, wejdź, wejdź! Jakie piękne róże!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "Wszystkiego najlepszego z okazji imienin! To dla pani."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Dziękuję, kochanie. Siadaj, zaraz będzie tort."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "Zosiu, sto lat! O, róże! Dla mnie? Ja też jestem Zofia!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "To ciocia Zofia. U nas w rodzinie są trzy Zofie."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Trzy? I wszystkie mają dzisiaj imieniny?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Wszystkie. I jeszcze sąsiadka z dołu. I jej córka."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Już są! Zofie, chodźcie, śpiewamy sto lat!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Ej, patrz! Każda Zofia bierze jedną różę!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Dobrze, że kupiłem pięć, a nie cztery."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "tsukkomi",
+      "Dobrze, że kupiłam pięć, a nie cztery."
+     ]
+    ]
+   }
+  },
+  "13": {
+   "segs": [
+    [
+     "excited",
+     "A teraz gość! Niech gość zaśpiewa sto lat po polsku. Sam!"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "excited",
+      "A teraz gość! Niech pani zaśpiewa sto lat po polsku. Sama!"
+     ]
+    ]
+   }
+  },
+  "14": {
+   "segs": [
+    [
+     "flustered",
+     "Sam? Przy pięciu Zofiach?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "flustered",
+      "Sama? Przy pięciu Zofiach?"
+     ]
+    ]
+   }
+  },
+  "15": {
+   "segs": [
+    [
+     "gentle",
+     "Śpiewaj, dziecko. Zofie są cierpliwe."
+    ]
+   ]
+  }
+ }
+}

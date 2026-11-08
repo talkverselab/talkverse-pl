@@ -1,0 +1,227 @@
+{
+ "id": "r3_survival_b4",
+ "level": "R3",
+ "island": "survival",
+ "kind": "long",
+ "title": "벽 너머 재채기",
+ "emoji": "💊",
+ "scene": "동네 약국. 같이 사는 쿠바와 감기약을 사러 왔는데 약사가 A 의 밤 생활을 다 알고 있다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Farmaceutka",
+  "C": "Kuba"
+ },
+ "register": "섞임(친구·약국)",
+ "twist_type": "reveal",
+ "purpose": [
+  "daily",
+  "study_abroad"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "증상 말하기와 존칭: Boli mnie gardło · Od kiedy państwo są chorzy? · Kartą czy gotówką?",
+ "expressions": [
+  "kartą czy gotówką?",
+  "poproszę",
+  "słucham"
+ ],
+ "cast": {
+  "B": "woman_m"
+ },
+ "tags": [
+  "callback:r3_life_b3"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Dzień dobry. Mam katar i boli mnie gardło. Kuba też.",
+   "rd": "지엔 도브리. 맘 카타르 이 볼리 므니에 가르드워. 쿠바 테슈.",
+   "ko": "안녕하세요. 콧물 나고 목이 아파요. 쿠바도요.",
+   "note": "boli mnie ~ = ~ 가 아파요",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 2,
+   "speaker": "C",
+   "es": "Ja mam gorzej. Ja chyba już nie żyję.",
+   "rd": "야 맘 고제이. 야 히바 유슈 니에 지예.",
+   "ko": "난 더 심해요. 나 죽나 봐요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Rozumiem. Od kiedy państwo są chorzy?",
+   "rd": "로주미엠. 오트 키에디 판스트포 송 호지?",
+   "ko": "알겠습니다. 두 분 언제부터 아프셨어요?",
+   "note": "państwo są = 두 분은 ~ 이세요(복수 존칭)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Ja od tygodnia, Kuba od trzech dni. Mieszkamy razem.",
+   "rd": "야 오트 티고드니아, 쿠바 오트 트셰흐 드니. 미에슈카미 라젬.",
+   "ko": "저는 일주일, 쿠바는 사흘 됐어요. 같이 살아요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Proszę ten syrop, dwa razy dziennie. I dużo herbaty.",
+   "rd": "프로셰 텐 시롭, 드바 라지 지엔니에. 이 두조 헤르바티.",
+   "ko": "이 시럽 하루 두 번 드세요. 그리고 차 많이요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "es": "A coś lepszego? Żebym jutro był zdrowy?",
+   "rd": "아 초시 레프셰고? 제빔 유트로 비우 즈드로비?",
+   "ko": "더 좋은 건 없어요? 내일 바로 낫게요?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Jutro? Nie ma takiego leku. A pan niech już nie śpiewa pod prysznicem w nocy. Gardło musi odpocząć.",
+   "rd": "유트로? 니에 마 타키에고 레쿠. 아 판 니에흐 유슈 니에 시피에바 포트 프리슈니쳄 브 노치. 가르드워 무시 오트포총치.",
+   "ko": "내일이요? 그런 약은 없어요. 그리고 손님은 이제 밤에 샤워하면서 노래 부르지 마세요. 목도 쉬어야죠.",
+   "note": "niech pan nie ~ = ~ 하지 마세요",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Jutro? Nie ma takiego leku. A pani niech już nie śpiewa pod prysznicem w nocy. Gardło musi odpocząć.",
+   "emotion": "amused",
+   "rd_f": "유트로? 니에 마 타키에고 레쿠. 아 파니 니에흐 유슈 니에 시피에바 포트 프리슈니쳄 브 노치. 가르드워 무시 오트포총치."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Słucham? Skąd pani wie, że śpiewam?",
+   "rd": "스우함? 스콩트 파니 비에, 제 시피에밤?",
+   "ko": "네? 제가 노래하는 걸 어떻게 아세요?",
+   "note": "Słucham? = 네?(되물을 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "es": "Wszyscy wiedzą. Cały dom wie.",
+   "rd": "프시스치 비에종. 차위 돔 비에.",
+   "ko": "다 알아. 건물 전체가 알아.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Jerzy to mój brat. Dzwonił rano. Mówi, że państwo kichają przez ścianę całą noc.",
+   "rd": "예지 토 무이 브라트. 즈보니우 라노. 무비, 제 판스트포 키하용 프셰스 시치아네 차웡 노츠.",
+   "ko": "예지가 우리 오빠예요. 아침에 전화 왔어요. 두 분이 밤새 벽 너머로 재채기한다고.",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Wszystko słychać? Przez ścianę?",
+   "rd": "프시스트코 스위하치? 프셰스 시치아네?",
+   "ko": "다 들려요? 벽 너머로?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Wszystko. Wiem też, kto zjadł jego sernik.",
+   "rd": "프시스트코. 비엠 테슈, 크토 즈야드우 예고 세르닉.",
+   "ko": "전부요. 오빠 치즈케이크 누가 먹었는지도 알아요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 13,
+   "speaker": "C",
+   "es": "To nie ja. To znaczy... ile kosztuje ten syrop?",
+   "rd": "토 니에 야. 토 즈나치... 일레 코슈투예 텐 시롭?",
+   "ko": "나 아니에요. 그러니까... 이 시럽 얼마예요?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Trzydzieści złotych. Kartą czy gotówką?",
+   "rd": "치지에시치 즈워티흐. 카르통 치 고투프콩?",
+   "ko": "30즐로티입니다. 카드예요, 현금이에요?",
+   "note": "Kartą czy gotówką? = 카드예요 현금이에요?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "es": "Kartą. I poproszę jeszcze jeden syrop. Dla Kuby, na kłamstwa.",
+   "rd": "카르통. 이 포프로셰 예슈체 예덴 시롭. 들라 쿠비, 나 크왐스트파.",
+   "ko": "카드요. 그리고 시럽 하나 더 주세요. 쿠바 거요, 거짓말에 듣는 걸로.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

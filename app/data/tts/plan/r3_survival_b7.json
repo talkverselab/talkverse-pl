@@ -1,0 +1,169 @@
+{
+ "ep": "r3_survival_b7",
+ "cast": {
+  "B": "woman_y",
+  "C": "kasia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Dzień dobry, zapraszam. Pan pierwszy raz u nas?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "polite",
+      "Dzień dobry, zapraszam. Pani pierwszy raz u nas?"
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "stiff",
+     "Tak, pierwszy raz. Szczerze? Trochę się boję."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Nie ma czego. To co robimy?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "Tylko trochę krócej. Z tyłu i z boku."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "polite",
+     "Dobrze. Ile? Dwa centymetry?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Ej, w sobotę idziemy do Oli na imprezę. Masz wyglądać dobrze."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "teasing",
+      "Ej, w sobotę idziemy do Oli na imprezę. Masz wyglądać ładnie."
+     ]
+    ]
+   }
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Spoko. Będę najładniejszy na imprezie."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "amused",
+      "Spoko. Będę najładniejsza na imprezie."
+     ]
+    ]
+   }
+  },
+  "8": {
+   "segs": [
+    [
+     "polite",
+     "Przepraszam, suszarka. Dwa czy dwanaście?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Tak, tak, proszę."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Patrz, Ola pisze, że będą też chłopaki z jej pracy."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Gotowe! Proszę spojrzeć w lustro."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shout",
+     "Gdzie są moje włosy?!"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "surprised",
+     "Dwanaście centymetrów, tak jak pan chciał."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "surprised",
+      "Dwanaście centymetrów, tak jak pani chciała."
+     ]
+    ]
+   }
+  },
+  "14": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Znowu powiedziałeś tak na wszystko?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "tsukkomi",
+      "Znowu powiedziałaś tak na wszystko?"
+     ]
+    ]
+   }
+  },
+  "15": {
+   "segs": [
+    [
+     "sad",
+     "Kasia... może w sobotę zostaniemy w domu."
+    ]
+   ]
+  }
+ }
+}

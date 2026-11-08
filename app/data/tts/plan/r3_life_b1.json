@@ -1,0 +1,138 @@
+{
+ "ep": "r3_life_b1",
+ "cast": {
+  "B": "man_o",
+  "C": "kuba",
+  "D": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Ta szafa nie wejdzie. Mówię ci."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "stiff",
+     "Wejdzie. Jerzy mówi, że wejdzie."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Panowie, spokojnie! Ja wnosiłem większe rzeczy. Pianino na czwarte piętro!"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "cheerful",
+      "Proszę państwa, spokojnie! Ja wnosiłem większe rzeczy. Pianino na czwarte piętro!"
+     ]
+    ]
+   }
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Pianino? Sam?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Z sąsiadem. Sąsiad potem miesiąc leżał. Ale pianino stoi do dziś."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Super. To my też będziemy leżeć miesiąc."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Dobra, na trzy. Raz, dwa, trzy! W lewo! Nie, w moje lewo!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shout",
+     "Czyje lewo?! Pańskie czy moje?!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "polite",
+     "Dzień dobry! Panie Jerzy, czy państwo długo jeszcze? Muszę wyjść z psem."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Pani Basiu, chwila! Proszę trzymać z drugiej strony."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shout",
+     "Ojej! Szafa stoi w drzwiach! Nie mogę wyjść z mieszkania!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "I co teraz? Pani jest po tamtej stronie, a my po tej."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "stiff",
+     "Spokojnie. Mam pomysł. Wyjmiemy drzwi z szafy."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "surprised",
+     "Panie Jerzy, mój pies już przeszedł przez szafę. Jest u państwa w mieszkaniu."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Świetnie. Teraz mamy szafę, przez którą chodzą psy."
+    ]
+   ]
+  }
+ }
+}

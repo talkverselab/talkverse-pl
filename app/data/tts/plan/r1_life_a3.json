@@ -1,0 +1,84 @@
+{
+ "ep": "r1_life_a3",
+ "cast": {
+  "B": "kuba"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Hej! Chodź tu, no już!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "annoyed",
+     "Co? Teraz? Po co?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Nie gadaj. Patrz tam."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "O rany... Pierwszy raz widzę śnieg!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Wiem. Mówiłeś mi to raz."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "gentle",
+      "Wiem. Mówiłaś mi to raz."
+     ]
+    ]
+   }
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Raz? I ty to jeszcze wiesz?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "No ba. Masz, moja czapka. Brzydka, ale dobra."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Już idę!"
+    ],
+    [
+     "amused",
+     "O matko, naprawdę brzydka."
+    ]
+   ]
+  }
+ }
+}

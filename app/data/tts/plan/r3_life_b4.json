@@ -1,0 +1,166 @@
+{
+ "ep": "r3_life_b4",
+ "cast": {
+  "B": "man_o",
+  "C": "man_m",
+  "D": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "stiff",
+     "Burek je o ósmej, spacer o dziewiątej. I nigdy nie puszczamy go ze smyczy."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Rozumiem. Spokojnie, dam radę. Kiedy państwo wracają?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "W niedzielę wieczorem. Żona mówi, że pan jest odpowiedzialny."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "gentle",
+      "W niedzielę wieczorem. Żona mówi, że pani jest odpowiedzialna."
+     ]
+    ]
+   }
+  },
+  "4": {
+   "segs": [
+    [
+     "shout",
+     "Burek! Burek, stój! O matko..."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "polite",
+     "Dzień dobry. Coś się stało? Pan tak krzyczy."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "polite",
+      "Dzień dobry. Coś się stało? Pani tak krzyczy."
+     ]
+    ]
+   }
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Pies mi uciekł. Mały, brązowy, z białym uchem."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "polite",
+     "Spokojnie. Zaraz go znajdziemy. Burek!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "polite",
+     "Przepraszam, szukają państwo psa? Tam biegnie jakiś brązowy."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "excited",
+     "Dziękuję! Burek!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Chwila... tu jest drugi brązowy. I trzeci."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "To cała grupa! Wszystkie psy z Plant biegną do pana!"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "cheerful",
+      "To cała grupa! Wszystkie psy z Plant biegną do pani!"
+     ]
+    ]
+   }
+  },
+  "12": {
+   "segs": [
+    [
+     "stiff",
+     "Który jest pana?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "stiff",
+      "Który jest pani?"
+     ]
+    ]
+   }
+  },
+  "13": {
+   "segs": [
+    [
+     "flustered",
+     "Nie wiem! Wszystkie wyglądają jak Burek!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Halo? Wszystko dobrze? Burek zjadł, śpi?"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "stiff",
+     "Tak, tak. Wszystko dobrze."
+    ],
+    [
+     "flustered",
+     "Tylko... ile psów to za dużo?"
+    ]
+   ]
+  }
+ }
+}

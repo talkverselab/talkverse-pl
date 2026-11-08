@@ -1,0 +1,239 @@
+{
+ "id": "r3_culture_b2",
+ "level": "R3",
+ "island": "culture",
+ "kind": "long",
+ "title": "장미 다섯 송이, 조피아 다섯 명",
+ "emoji": "🌹",
+ "scene": "조피아 할머니의 이름의 날. 꽃집에서 배운 대로 장미 다섯 송이를 들고 갔는데 조피아가 계속 늘어난다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kasia",
+  "C": "Babcia",
+  "D": "Ciocia Zofia"
+ },
+ "register": "섞임(친구·어른)",
+ "twist_type": "chaos",
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "goal": "이름의 날 축하와 복수: Wszystkiego najlepszego z okazji imienin · mają imieniny · śpiewamy · Sto lat",
+ "expressions": [
+  "wszystkiego najlepszego",
+  "ej",
+  "patrz"
+ ],
+ "cast": {
+  "D": "woman_m"
+ },
+ "tags": [
+  "callback:r3_survival_b9"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Pamiętasz? Dzisiaj imieniny babci. Masz kwiaty?",
+   "rd": "파미엥타슈? 지시아이 이미에니니 바프치. 마슈 크피아티?",
+   "ko": "기억하지? 오늘 할머니 이름의 날이야. 꽃 샀어?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Mam. Pięć róż, nie cztery. Nauczyłem się.",
+   "rd": "맘. 피엥치 루슈, 니에 치테리. 나우치웸 시엥.",
+   "ko": "샀지. 장미 다섯 송이, 네 송이 말고. 배웠거든.",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Mam. Pięć róż, nie cztery. Nauczyłam się.",
+   "emotion": "amused",
+   "rd_f": "맘. 피엥치 루슈, 니에 치테리. 나우치왐 시엥."
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "es": "Dziecko, wejdź, wejdź! Jakie piękne róże!",
+   "rd": "지에츠코, 베이치, 베이치! 야키에 피엥크네 루제!",
+   "ko": "얘야, 들어와, 들어와! 장미 참 예쁘구나!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Wszystkiego najlepszego z okazji imienin! To dla pani.",
+   "rd": "프시스트키에고 나이레프셰고 즈 오카즈이 이미에닌! 토 들라 파니.",
+   "ko": "이름의 날 축하드려요! 할머니께 드리는 거예요.",
+   "note": "Wszystkiego najlepszego z okazji imienin = 이름의 날 축하해요",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "es": "Dziękuję, kochanie. Siadaj, zaraz będzie tort.",
+   "rd": "지엥쿠예, 코하니에. 시아다이, 자라스 벵지에 토르트.",
+   "ko": "고맙다, 얘야. 앉아, 곧 케이크 나온다.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "D",
+   "es": "Zosiu, sto lat! O, róże! Dla mnie? Ja też jestem Zofia!",
+   "rd": "조시우, 스토 라트! 오, 루제! 들라 므니에? 야 테슈 예스템 조피아!",
+   "ko": "조시아, 축하해! 어, 장미네! 내 거야? 나도 조피아잖아!",
+   "note": "Zosia = Zofia 의 애칭",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "To ciocia Zofia. U nas w rodzinie są trzy Zofie.",
+   "rd": "토 치오치아 조피아. 우 나스 브 로지니에 송 치 조피에.",
+   "ko": "조피아 이모야. 우리 집안엔 조피아가 셋이야.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Trzy? I wszystkie mają dzisiaj imieniny?",
+   "rd": "치? 이 프시스트키에 마용 지시아이 이미에니니?",
+   "ko": "셋이나? 다들 오늘 이름의 날이야?",
+   "note": "mają = 그들은 갖고 있다(복수 3인칭)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Wszystkie. I jeszcze sąsiadka z dołu. I jej córka.",
+   "rd": "프시스트키에. 이 예슈체 송시아트카 즈 도우. 이 예이 추르카.",
+   "ko": "전부. 아래층 아주머니도. 그 딸도.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 10,
+   "speaker": "D",
+   "es": "Już są! Zofie, chodźcie, śpiewamy sto lat!",
+   "rd": "유슈 송! 조피에, 호치치에, 시피에바미 스토 라트!",
+   "ko": "왔다! 조피아들, 와, 생일 노래 부르자!",
+   "note": "śpiewamy = 우리 부르자",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Ej, patrz! Każda Zofia bierze jedną różę!",
+   "rd": "에이, 파트슈! 카즈다 조피아 비에제 예드농 루제!",
+   "ko": "야, 봐 봐! 조피아마다 장미를 한 송이씩 가져가!",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Dobrze, że kupiłem pięć, a nie cztery.",
+   "rd": "도브제, 제 쿠피웸 피엥치, 아 니에 치테리.",
+   "ko": "네 송이 말고 다섯 송이 사길 잘했다.",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Dobrze, że kupiłam pięć, a nie cztery.",
+   "emotion": "tsukkomi",
+   "rd_f": "도브제, 제 쿠피왐 피엥치, 아 니에 치테리."
+  },
+  {
+   "num": 13,
+   "speaker": "D",
+   "es": "A teraz gość! Niech gość zaśpiewa sto lat po polsku. Sam!",
+   "rd": "아 테라스 고시치! 니에흐 고시치 자시피에바 스토 라트 포 폴스쿠. 삼!",
+   "ko": "이제 손님 차례! 손님이 폴란드어로 축하 노래 불러요. 혼자서!",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "A teraz gość! Niech pani zaśpiewa sto lat po polsku. Sama!",
+   "emotion": "excited",
+   "rd_f": "아 테라스 고시치! 니에흐 파니 자시피에바 스토 라트 포 폴스쿠. 사마!"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Sam? Przy pięciu Zofiach?",
+   "rd": "삼? 프시 피엥치우 조피아흐?",
+   "ko": "혼자요? 조피아 다섯 분 앞에서요?",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Sama? Przy pięciu Zofiach?",
+   "emotion": "flustered",
+   "rd_f": "사마? 프시 피엥치우 조피아흐?"
+  },
+  {
+   "num": 15,
+   "speaker": "C",
+   "es": "Śpiewaj, dziecko. Zofie są cierpliwe.",
+   "rd": "시피에바이, 지에츠코. 조피에 송 치에르플리베.",
+   "ko": "불러, 얘야. 조피아들은 참을성이 많단다.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

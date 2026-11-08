@@ -1,0 +1,76 @@
+{
+ "ep": "r1_life_c1",
+ "cast": {
+  "B": "kuba"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Jesteś w sklepie? Kup chleb."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Jasne. Coś jeszcze?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Nic. Tylko chleb. Dzięki!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Mam chleb. I coś dla ciebie."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "excited",
+     "Super!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Tęsknię za tobą. Kocham cię!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Ee... ja ciebie też."
+    ],
+    [
+     "amused",
+     "Ale chleb masz?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Sorry! To do mamy!"
+    ]
+   ]
+  }
+ }
+}

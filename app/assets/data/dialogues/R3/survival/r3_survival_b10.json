@@ -1,0 +1,247 @@
+{
+ "id": "r3_survival_b10",
+ "level": "R3",
+ "island": "survival",
+ "kind": "long",
+ "title": "늘 먹던 걸로",
+ "emoji": "🍲",
+ "scene": "비 오는 저녁 전통 식당. 고향에 두 달 다녀오기 전날 밤, 카시아와 토마시 아저씨네 창가 자리에 앉는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Tomasz",
+  "C": "Kasia"
+ },
+ "register": "섞임(친구·식당)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily",
+  "making_friends"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "단골 주문과 존칭 권유: jak zawsze · niech pan wraca · jedziemy · państwo",
+ "expressions": [
+  "poproszę",
+  "smacznego",
+  "ej"
+ ],
+ "tags": [
+  "callback:r3_survival_b2"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Dobry wieczór. Stolik przy oknie, jak zawsze?",
+   "rd": "도브리 비에추르. 스톨릭 프시 오크니에, 약 자프셰?",
+   "ko": "안녕하세요. 늘 앉던 창가 자리요?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Dobry wieczór. Tak, poproszę. Dzisiaj jesteśmy we dwoje.",
+   "rd": "도브리 비에추르. 탁, 포프로셰. 지시아이 예스테시미 베 드보예.",
+   "ko": "안녕하세요. 네, 그걸로요. 오늘은 둘이에요.",
+   "note": "we dwoje = 둘이서(남녀)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "es": "Zobaczysz, tu nawet nie trzeba nic mówić. Wszystko wiedzą.",
+   "rd": "조바치슈, 투 나베트 니에 트셰바 니츠 무비치. 프시스트코 비에종.",
+   "ko": "두고 봐, 여긴 말할 필요도 없어. 다 알아.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Żurek, pierogi z mięsem, kompot. Bez cebuli, bo pan nie lubi.",
+   "rd": "주렉, 피에로기 즈 미엥셈, 콤포트. 베스 체불리, 보 판 니에 루비.",
+   "ko": "주레크, 고기 피에로기, 콤포트. 양파 빼고요, 안 좋아하시니까.",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Żurek, pierogi z mięsem, kompot. Bez cebuli, bo pani nie lubi.",
+   "emotion": "stiff",
+   "rd_f": "주렉, 피에로기 즈 미엥셈, 콤포트. 베스 체불리, 보 파니 니에 루비."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Widzisz? Wszystko pamięta.",
+   "rd": "비지슈? 프시스트코 파미엥타.",
+   "ko": "봤지? 다 기억하셔.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "es": "Panie Tomaszu, a my jutro jedziemy. Na dwa miesiące.",
+   "rd": "파니에 토마슈, 아 미 유트로 예지에미. 나 드바 미에시옹체.",
+   "ko": "토마시 아저씨, 저희 내일 떠나요. 두 달 동안요.",
+   "note": "Panie Tomaszu = 호격",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Na dwa miesiące. Rozumiem.",
+   "rd": "나 드바 미에시옹체. 로주미엠.",
+   "ko": "두 달이요. 그렇군요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Ale wracam. Proszę tu nic nie zmieniać.",
+   "rd": "알레 브라참. 프로셰 투 니츠 니에 즈미에니아치.",
+   "ko": "근데 돌아와요. 여기 아무것도 바꾸지 마세요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Tu nic się nie zmienia od trzydziestu lat. Spokojnie.",
+   "rd": "투 니츠 시엥 니에 즈미에니아 오트 트시지에스투 라트. 스포코이니에.",
+   "ko": "여긴 30년째 그대로입니다. 걱정 마세요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "es": "Smacznego! Ej, to nie jest żurek. To rosół?",
+   "rd": "스마치네고! 에이, 토 니에 예스트 주렉. 토 로수우?",
+   "ko": "맛있게 먹어! 어, 이거 주레크 아닌데. 로수우(닭고기 수프)야?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Rosół na drogę. Moja mama tak robiła, kiedy ktoś wyjeżdżał. Żeby wrócił.",
+   "rd": "로수우 나 드로게. 모야 마마 탁 로비와, 키에디 크토시 비예즈지아우. 제비 브루치우.",
+   "ko": "길 떠나는 사람한테 주는 수프예요. 우리 어머니가 누가 떠날 때 늘 끓이셨어요. 꼭 돌아오라고.",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Nie wiem, co powiedzieć.",
+   "rd": "니에 비엠, 초 포비에지에치.",
+   "ko": "뭐라고 해야 할지 모르겠어요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "To niech pan je, póki ciepły. I niech pan wraca. Bez pana jest tu za cicho.",
+   "rd": "토 니에흐 판 예, 푸키 치에프위. 이 니에흐 판 브라차. 베스 파나 예스트 투 자 치호.",
+   "ko": "그럼 식기 전에 드세요. 그리고 꼭 돌아와요. 없으면 여기 너무 조용해요.",
+   "note": "niech pan wraca = 돌아오세요(존칭 권유)",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "To niech pani je, póki ciepły. I niech pani wraca. Bez pani jest tu za cicho.",
+   "segs": [
+    [
+     "stiff",
+     "To niech pan je, póki ciepły."
+    ],
+    [
+     "gentle",
+     "I niech pan wraca. Bez pana jest tu za cicho."
+    ]
+   ],
+   "segs_f": [
+    [
+     "stiff",
+     "To niech pani je, póki ciepły."
+    ],
+    [
+     "gentle",
+     "I niech pani wraca. Bez pani jest tu za cicho."
+    ]
+   ],
+   "rd_f": "토 니에흐 파니 예, 푸키 치에프위. 이 니에흐 파니 브라차. 베스 파니 예스트 투 자 치호."
+  },
+  {
+   "num": 14,
+   "speaker": "C",
+   "es": "Panie Tomaszu, to łzy?",
+   "rd": "파니에 토마슈, 토 우지?",
+   "ko": "토마시 아저씨, 그거 눈물이에요?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "es": "To cebula. Z kuchni.",
+   "rd": "토 체불라. 스 쿠흐니.",
+   "ko": "양파입니다. 주방에서 온.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

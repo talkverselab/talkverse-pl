@@ -1,0 +1,245 @@
+{
+ "id": "r3_survival_b6",
+ "level": "R3",
+ "island": "survival",
+ "kind": "long",
+ "title": "전차 한 대 몽땅",
+ "emoji": "🚋",
+ "scene": "트램 정류장 발권기. 올라와 표 두 장을 사려다 스물두 장이 나오고, 바로 검표원이 탄다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kontroler",
+  "C": "Ola"
+ },
+ "register": "섞임(친구·검표원)",
+ "twist_type": "chaos",
+ "purpose": [
+  "travel",
+  "daily"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "goal": "표 사기와 복수 존칭: Proszę państwa, bilety do kontroli · Po co panu tyle? · mamy dwa",
+ "expressions": [
+  "zwariowałeś?",
+  "czekaj",
+  "dobra"
+ ],
+ "cast": {
+  "B": "man_m"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "es": "Szybko, kup bilety w automacie. Tu ciągle jest kontrola.",
+   "rd": "시프코, 쿱 빌레티 브 아우토마치에. 투 치옹글레 예스트 콘트롤라.",
+   "ko": "빨리 발권기에서 표 사. 여기 맨날 검표해.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Dobra, dobra. Ale tu wszystko jest po polsku. Ile biletów?",
+   "rd": "도브라, 도브라. 알레 투 프시스트코 예스트 포 폴스쿠. 일레 빌레투프?",
+   "ko": "알았어, 알았어. 근데 다 폴란드어야. 몇 장?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "es": "Dwa. Naciśnij dwa i zapłać.",
+   "rd": "드바. 나치시니 드바 이 자프와치.",
+   "ko": "두 장. 2 누르고 계산해.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Nacisnąłem. Czekaj, dlaczego to ciągle wychodzi?",
+   "rd": "나치스농웸. 체카이, 들라체고 토 치옹글레 비호지?",
+   "ko": "눌렀어. 잠깐, 왜 계속 나와?",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Nacisnęłam. Czekaj, dlaczego to ciągle wychodzi?",
+   "emotion": "flustered",
+   "rd_f": "나치스넹왐. 체카이, 들라체고 토 치옹글레 비호지?"
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "es": "Ile ty kupiłeś? Dwadzieścia dwa bilety?",
+   "rd": "일레 티 쿠피웨시? 드바지에시치아 드바 빌레티?",
+   "ko": "너 몇 장 산 거야? 스물두 장?",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Ile ty kupiłaś? Dwadzieścia dwa bilety?",
+   "emotion": "surprised",
+   "rd_f": "일레 티 쿠피와시? 드바지에시치아 드바 빌레티?"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Dzień dobry, kontrola biletów. Proszę państwa, bilety do kontroli.",
+   "rd": "지엔 도브리, 콘트롤라 빌레투프. 프로셰 판스트파, 빌레티 도 콘트롤리.",
+   "ko": "안녕하세요, 검표입니다. 여러분, 표 보여 주세요.",
+   "note": "Proszę państwa = 여러분(존칭 복수)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Proszę bardzo. Mamy dwa. I jeszcze dwadzieścia.",
+   "rd": "프로셰 바르조. 마미 드바. 이 예슈체 드바지에시치아.",
+   "ko": "여기요. 두 장 있어요. 그리고 스무 장 더.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Dwadzieścia? Po co panu tyle biletów?",
+   "rd": "드바지에시치아? 포 초 파누 틸레 빌레투프?",
+   "ko": "스무 장이요? 표가 왜 그렇게 많이 필요하세요?",
+   "note": "Po co panu ~? = ~ 이 왜 필요하세요?",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Dwadzieścia? Po co pani tyle biletów?",
+   "emotion": "surprised",
+   "rd_f": "드바지에시치아? 포 초 파니 틸레 빌레투프?"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Pomyłka. Może komuś się przydadzą?",
+   "rd": "포미우카. 모제 코무시 시엥 프시다종?",
+   "ko": "실수예요. 혹시 누구 필요할까요?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Hm. Ta pani nie ma biletu. Tamci studenci też nie. Połowa ludzi jedzie na gapę.",
+   "rd": "흠. 타 파니 니에 마 빌레투. 탐치 스투덴치 테슈 니에. 포워바 루지 예지에 나 가페.",
+   "ko": "흠. 이 아주머니 표 없으시고. 저 대학생들도 없고. 사람 절반이 무임승차네.",
+   "note": "na gapę = 무임승차로",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "To proszę! Bilet dla pani, dla was, dla wszystkich!",
+   "rd": "토 프로셰! 빌레트 들라 파니, 들라 바스, 들라 프시스트키흐!",
+   "ko": "그럼 여기요! 아주머니 거, 너희 거, 다 드려요!",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 12,
+   "speaker": "C",
+   "es": "Zwariowałeś? Dajesz bilety przy kontroli?",
+   "rd": "즈바리오바웨시? 다예슈 빌레티 프시 콘트롤리?",
+   "ko": "미쳤어? 검표원 앞에서 표를 나눠 줘?",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Zwariowałaś? Dajesz bilety przy kontroli?",
+   "emotion": "tsukkomi",
+   "rd_f": "즈바리오바와시? 다예슈 빌레티 프시 콘트롤리?"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Proszę państwa, kontrola. Wszyscy mają bilety?",
+   "rd": "프로셰 판스트파, 콘트롤라. 프시스치 마용 빌레티?",
+   "ko": "여러분, 검표... 다들 표가 있어요?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "segs": [
+    [
+     "stiff",
+     "Proszę państwa, kontrola."
+    ],
+    [
+     "surprised",
+     "Wszyscy mają bilety?"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Wszyscy. Dzisiaj ja stawiam wszystkim.",
+   "rd": "프시스치. 지시아이 야 스타비암 프시스트킴.",
+   "ko": "전부요. 오늘은 제가 다 쏩니다.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "es": "Pierwszy raz w życiu cały tramwaj ma bilety. Mogę zrobić zdjęcie?",
+   "rd": "피에르프시 라스 브 지치우 차위 트람바이 마 빌레티. 모게 즈로비치 즈디엥치에?",
+   "ko": "살면서 처음 봅니다, 트램 전체가 표가 있는 건. 사진 찍어도 될까요?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "ep": "r3_survival_b10",
+ "cast": {
+  "B": "man_m",
+  "C": "kasia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Dobry wieczór. Stolik przy oknie, jak zawsze?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Dobry wieczór. Tak, poproszę. Dzisiaj jesteśmy we dwoje."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Zobaczysz, tu nawet nie trzeba nic mówić. Wszystko wiedzą."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "stiff",
+     "Żurek, pierogi z mięsem, kompot. Bez cebuli, bo pan nie lubi."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "stiff",
+      "Żurek, pierogi z mięsem, kompot. Bez cebuli, bo pani nie lubi."
+     ]
+    ]
+   }
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Widzisz? Wszystko pamięta."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Panie Tomaszu, a my jutro jedziemy. Na dwa miesiące."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "stiff",
+     "Na dwa miesiące. Rozumiem."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "polite",
+     "Ale wracam. Proszę tu nic nie zmieniać."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Tu nic się nie zmienia od trzydziestu lat. Spokojnie."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Smacznego! Ej, to nie jest żurek. To rosół?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Rosół na drogę. Moja mama tak robiła, kiedy ktoś wyjeżdżał. Żeby wrócił."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Nie wiem, co powiedzieć."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "stiff",
+     "To niech pan je, póki ciepły."
+    ],
+    [
+     "gentle",
+     "I niech pan wraca. Bez pana jest tu za cicho."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "stiff",
+      "To niech pani je, póki ciepły."
+     ],
+     [
+      "gentle",
+      "I niech pani wraca. Bez pani jest tu za cicho."
+     ]
+    ]
+   }
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Panie Tomaszu, to łzy?"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "stiff",
+     "To cebula. Z kuchni."
+    ]
+   ]
+  }
+ }
+}

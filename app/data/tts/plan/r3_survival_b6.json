@@ -1,0 +1,165 @@
+{
+ "ep": "r3_survival_b6",
+ "cast": {
+  "B": "man_m",
+  "C": "ola"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Szybko, kup bilety w automacie. Tu ciągle jest kontrola."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Dobra, dobra. Ale tu wszystko jest po polsku. Ile biletów?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "stiff",
+     "Dwa. Naciśnij dwa i zapłać."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Nacisnąłem. Czekaj, dlaczego to ciągle wychodzi?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "flustered",
+      "Nacisnęłam. Czekaj, dlaczego to ciągle wychodzi?"
+     ]
+    ]
+   }
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Ile ty kupiłeś? Dwadzieścia dwa bilety?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "surprised",
+      "Ile ty kupiłaś? Dwadzieścia dwa bilety?"
+     ]
+    ]
+   }
+  },
+  "6": {
+   "segs": [
+    [
+     "polite",
+     "Dzień dobry, kontrola biletów. Proszę państwa, bilety do kontroli."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Proszę bardzo. Mamy dwa. I jeszcze dwadzieścia."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Dwadzieścia? Po co panu tyle biletów?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "surprised",
+      "Dwadzieścia? Po co pani tyle biletów?"
+     ]
+    ]
+   }
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Pomyłka. Może komuś się przydadzą?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "stiff",
+     "Hm. Ta pani nie ma biletu. Tamci studenci też nie. Połowa ludzi jedzie na gapę."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "To proszę! Bilet dla pani, dla was, dla wszystkich!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Zwariowałeś? Dajesz bilety przy kontroli?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "tsukkomi",
+      "Zwariowałaś? Dajesz bilety przy kontroli?"
+     ]
+    ]
+   }
+  },
+  "13": {
+   "segs": [
+    [
+     "stiff",
+     "Proszę państwa, kontrola."
+    ],
+    [
+     "surprised",
+     "Wszyscy mają bilety?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Wszyscy. Dzisiaj ja stawiam wszystkim."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "stiff",
+     "Pierwszy raz w życiu cały tramwaj ma bilety. Mogę zrobić zdjęcie?"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "ep": "r2_friends_c1",
+ "cast": {
+  "B": "kasia",
+  "C": "babcia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Hej, {name}! W sobotę mam imieniny. Będziesz?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "No pewnie! Co mam wziąć?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Nic. Tylko siebie."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "DZIEŃ DOBRY. TU BABCIA."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Babciu?! Co ty tu robisz?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "KTO TO JEST TEN NOWY? MA DZIEWCZYNĘ?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "excited",
+      "KTO TO JEST TA NOWA? MA CHŁOPAKA?"
+     ]
+    ]
+   }
+  },
+  "7": {
+   "segs": [
+    [
+     "shout",
+     "Babciu! Przestań!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Dzień dobry! Nie, nie mam."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "excited",
+     "TO DOBRZE. TO PIEROGI U MNIE. DLA WSZYSTKICH STĄD."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "Babciu... tu jest cały akademik."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "TO DOBRZE. ZROBIĘ WIĘCEJ. CAŁY DZIEŃ I CAŁĄ NOC."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "tsukkomi",
+     "No. Teraz znasz moją rodzinę."
+    ]
+   ]
+  }
+ }
+}

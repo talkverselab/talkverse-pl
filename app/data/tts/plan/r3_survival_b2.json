@@ -1,0 +1,130 @@
+{
+ "ep": "r3_survival_b2",
+ "cast": {
+  "B": "man_m",
+  "C": "kuba",
+  "D": "ola"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Dobry wieczór. Co podać państwu?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Dobry wieczór. Poproszę trzy porcje pierogów. Dla nas wszystkich."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "Czekaj. Jakie pierogi? Ruskie, z mięsem czy z kapustą?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Weź wszystkie. Spróbujemy każdych."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Dobra. To ruskie, z mięsem i z kapustą. Po trzy porcje."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "stiff",
+     "Po trzy porcje każdych? To dziewięć porcji. Sześćdziesiąt trzy pierogi. Państwo są pewni?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Spoko, jesteśmy głodni. I jeszcze barszcz dla każdego."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "I placki. Kuba, zawsze mówisz, że nie jesteś głodny, a potem jesz moje."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "stiff",
+     "Coś jeszcze? Może od razu całą kuchnię?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Nie, nie, to wszystko. Chyba."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "polite",
+     "Mam złą wiadomość. Zabrakło ciasta. Kucharz pyta, czy państwo umieją lepić pierogi."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "surprised",
+     "My? Mamy lepić własne pierogi?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "excited",
+     "Ja umiem! Babcia mnie uczyła. Chodźcie, idziemy!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "stiff",
+     "Fartuchy są przy drzwiach. Rachunek będzie mniejszy."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Przyszliśmy na kolację, a teraz pracujemy w kuchni."
+    ]
+   ]
+  }
+ }
+}

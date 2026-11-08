@@ -1,0 +1,149 @@
+{
+ "ep": "r3_culture_b6",
+ "cast": {
+  "B": "kasia",
+  "C": "babcia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Dziś lepimy pierogi. Ręce umyte? To do roboty!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Umyte. Pani mi pokaże, jak to się robi?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Patrz. Kółko ciasta, łyżka farszu i zamykasz. Mocno, palcami."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Babcia robi sto pierogów na godzinę. Ja dziesięć."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Mój wygląda jak mała poduszka."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Nic nie szkodzi. Pierwsze zawsze są brzydkie. Moje też były."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Tylko nie za dużo farszu, bo w wodzie się otworzą."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "stiff",
+     "Za późno. Już są w garnku."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "O matko. Ruskie zrobiły się zupą."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Zrobiłeś nową potrawę. Zupa z pierogów."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "tsukkomi",
+      "Zrobiłaś nową potrawę. Zupa z pierogów."
+     ]
+    ]
+   }
+  },
+  "11": {
+   "segs": [
+    [
+     "sad",
+     "Przepraszam, pani Zofio. Zmarnowałem całe ciasto."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "sad",
+      "Przepraszam, pani Zofio. Zmarnowałam całe ciasto."
+     ]
+    ]
+   }
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Nie mów do mnie pani. Kto lepi ze mną pierogi, mówi do mnie babciu."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shy",
+     "Dobrze... babciu."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "surprised",
+     "Serio?"
+    ],
+    [
+     "teasing",
+     "Mój kuzyn czekał na to pięć lat."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "cheerful",
+     "Bo twój kuzyn lepi gorzej. No, jeszcze raz. Babcia patrzy."
+    ]
+   ]
+  }
+ }
+}

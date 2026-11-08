@@ -1,0 +1,177 @@
+{
+ "ep": "r3_survival_b1",
+ "cast": {
+  "B": "woman_o",
+  "C": "kasia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Chodź, pokażę ci najlepsze jabłka w Krakowie. Pani Halina zawsze daje coś gratis."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Serio? To kupujemy dużo. Mamy dzisiaj gości."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Dzień dobry, kochani! Co dla państwa?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "Dzień dobry. Poproszę dwa kilo jabłek i trochę śliwek."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "O, pan mówi po polsku! Pamiętam pana. Rok temu pan tylko pokazywał palcem."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "amused",
+      "O, pani mówi po polsku! Pamiętam panią. Rok temu pani tylko pokazywała palcem."
+     ]
+    ]
+   }
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Prawda. Pokazywałeś palcem i mówiłeś tylko: to, to, to."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "teasing",
+      "Prawda. Pokazywałaś palcem i mówiłaś tylko: to, to, to."
+     ]
+    ]
+   }
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Kurczę, Kasia, nie wszystko naraz. Ile płacimy?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Dwanaście złotych. A to dla pana, gratis. Miód od mojej siostry."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "cheerful",
+      "Dwanaście złotych. A to dla pani, gratis. Miód od mojej siostry."
+     ]
+    ]
+   }
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Miód? Za co? Przecież kupujemy tylko jabłka."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Mój syn mieszka za granicą. Na początku też tylko pokazywał palcem. Jak pan mówi po polsku, to jakbym słyszała jego."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "gentle",
+      "Mój syn mieszka za granicą. Na początku też tylko pokazywał palcem. Jak pani mówi po polsku, to jakbym słyszała jego."
+     ]
+    ]
+   }
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Pani Halino... Nie wiem, co powiedzieć."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "To niech pan nic nie mówi."
+    ],
+    [
+     "cheerful",
+     "Niech pan przychodzi w każdą sobotę. Po polsku."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "amused",
+      "To niech pani nic nie mówi."
+     ],
+     [
+      "cheerful",
+      "Niech pani przychodzi w każdą sobotę. Po polsku."
+     ]
+    ]
+   }
+  },
+  "13": {
+   "segs": [
+    [
+     "teasing",
+     "Pani Halino, a ja? Ja przychodzę od dziesięciu lat."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "To w sobotę przyjdziemy razem. Kasia też dostanie miód?"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "Kasia? Jedną śliwkę. Może dwie."
+    ]
+   ]
+  }
+ }
+}

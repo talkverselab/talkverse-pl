@@ -1,0 +1,169 @@
+{
+ "ep": "r3_survival_b3",
+ "cast": {
+  "B": "marek",
+  "C": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Cześć, Marek! Co tam? Jak zwykle, duża czarna."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "stiff",
+     "Dzień dobry. Co podać? Czy pan chce coś do kawy?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "stiff",
+      "Dzień dobry. Co podać? Czy pani chce coś do kawy?"
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Pan? Marek, co ty? Wczoraj graliśmy razem w karty."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "surprised",
+      "Pani? Marek, co ty? Wczoraj graliśmy razem w karty."
+     ]
+    ]
+   }
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Cicho. Szefowa stoi za mną. W pracy nie mówię do klientów po imieniu."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Aha. Rozumiem. To ja też będę oficjalny."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "amused",
+      "Aha. Rozumiem. To ja też będę oficjalna."
+     ]
+    ]
+   }
+  },
+  "6": {
+   "segs": [
+    [
+     "polite",
+     "Poproszę dużą czarną kawę i ten sernik."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "polite",
+     "Oczywiście. Coś jeszcze?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "polite",
+     "Tak. Ile pan kosztuje?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "polite",
+      "Tak. Ile pan kosztuje?"
+     ]
+    ]
+   }
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Ja? Słucham?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Marek nie jest na sprzedaż. Ale sernik kosztuje dwanaście złotych."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Przepraszam! Chciałem zapytać, ile to kosztuje!"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "flustered",
+      "Przepraszam! Chciałam zapytać, ile to kosztuje!"
+     ]
+    ]
+   }
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Szkoda. Mamy dużo klientek, które pytają o to samo."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shy",
+     "Pani kierownik, proszę..."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Dobra, Marek, możesz mówić do kolegi po imieniu. Tylko nie sprzedawaj się za tanio."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "Słyszysz? Jesteś drogi."
+    ]
+   ]
+  }
+ }
+}

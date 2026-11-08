@@ -1,0 +1,108 @@
+{
+ "ep": "r2_travel_b1",
+ "cast": {
+  "B": "kuba"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Spoko. Znam skrót. Godzina i jesteś na miejscu."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Serio? Znasz drogę?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "stiff",
+     "Jasne. Wszystko mam w głowie."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Kubo, idę i idę. Gdzie ten twój skrót?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Chwila. Mam pierogi. Chcesz?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shout",
+     "Kubo! Nie teraz!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Bez tego nie myślę dobrze."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "Dobra... to teraz gdzie?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "excited",
+     "Idź za owcą. Zna drogę."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Za owcą?! Kubo, serio?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "excited",
+     "Patrz, to start!"
+    ],
+    [
+     "sad",
+     "A tam ostatni autobus. Pa, autobus."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Kubo... ją też już nie widzę."
+    ]
+   ]
+  }
+ }
+}

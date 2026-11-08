@@ -1,0 +1,231 @@
+{
+ "id": "r3_culture_b5",
+ "level": "R3",
+ "island": "culture",
+ "kind": "long",
+ "title": "촛농 속 안경",
+ "emoji": "🕯️",
+ "scene": "11월 말 안드제이키 밤, 카시아·올라 집. 촛농을 열쇠 구멍으로 부어 그림자로 점을 친다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kasia",
+  "C": "Ola",
+  "D": "Pani Krystyna"
+ },
+ "register": "섞임(친구·이웃)",
+ "twist_type": "reveal",
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "culture"
+ ],
+ "goal": "점치기 풍습과 복수 인칭: lejemy · Co widzicie? · czy państwo mogą ciszej? · patrzcie",
+ "expressions": [
+  "serio?",
+  "patrz"
+ ],
+ "cast": {
+  "D": "woman_o"
+ },
+ "tags": [
+  "callback:r3_survival_b3"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "es": "Andrzejki! Dzisiaj lejemy wosk i wróżymy. Kto pierwszy?",
+   "rd": "안드제이키! 지시아이 레예미 보스크 이 브루지미. 크토 피에르프시?",
+   "ko": "안드제이키다! 오늘은 촛농 붓고 점쳐. 누가 먼저?",
+   "note": "lejemy = 우리가 붓는다",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Jak to działa?",
+   "rd": "약 토 지아와?",
+   "ko": "그거 어떻게 하는 거야?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Lejesz gorący wosk przez klucz do zimnej wody. Potem patrzymy na cień na ścianie.",
+   "rd": "레예슈 고롱치 보스크 프셰스 클루치 도 짐네이 보디. 포템 파트시미 나 치엔 나 시치아니에.",
+   "ko": "뜨거운 촛농을 열쇠 구멍으로 찬물에 부어. 그다음 벽에 비친 그림자를 보는 거야.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Dobra... Gotowe. Co widzicie?",
+   "rd": "도브라... 고토베. 초 비지치에?",
+   "ko": "좋아... 됐다. 뭐가 보여?",
+   "note": "widzicie = 너희 보인다(복수 2인칭)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "es": "Hm. To pies. Albo kanapka.",
+   "rd": "흠. 토 피에스. 알보 카나프카.",
+   "ko": "흠. 개네. 아니면 샌드위치.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "To znaczy, że poznasz miłość przy jedzeniu. Albo z psem.",
+   "rd": "토 즈나치, 제 포즈나슈 미워시치 프시 예제니우. 알보 스 프셈.",
+   "ko": "그럼 밥 먹다가 사랑을 만난다는 뜻이야. 아니면 개랑.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "D",
+   "es": "Dobry wieczór. Przepraszam, czy państwo mogą trochę ciszej? Jest dziesiąta.",
+   "rd": "도브리 비에추르. 프셰프라샴, 치 판스트포 모공 트로헤 치셰이? 예스트 지에시옹타.",
+   "ko": "안녕하세요. 미안한데 좀 조용히 해 줄 수 있어요? 열 시예요.",
+   "note": "czy państwo mogą = (여러분) ~ 해 주실 수 있어요?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Przepraszamy, pani Krystyno! Andrzejki. Może pani też chce wosk?",
+   "rd": "프셰프라샤미, 파니 크리스티노! 안드제이키. 모제 파니 테슈 흐체 보스크?",
+   "ko": "죄송해요, 크리스티나 아주머니! 안드제이키라서요. 아주머니도 해 보실래요?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 9,
+   "speaker": "D",
+   "es": "No dobrze, ale tylko na chwilę.",
+   "rd": "노 도브제, 알레 틸코 나 흐필레.",
+   "ko": "뭐 좋아요, 잠깐만이에요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "es": "Kasia, teraz ty.",
+   "rd": "카샤, 테라스 티.",
+   "ko": "카시아, 이제 너.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "O! Patrzcie! To okulary. I chyba serce.",
+   "rd": "오! 파트슈치에! 토 오쿨라리. 이 히바 세르체.",
+   "ko": "오! 봐 봐! 안경이야. 그리고 하트 같은데.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 12,
+   "speaker": "C",
+   "es": "Okulary? Kto nosi okulary, Kasiu? Kto robi ci kawę co rano?",
+   "rd": "오쿨라리? 크토 노시 오쿨라리, 카시우? 크토 로비 치 카베 초 라노?",
+   "ko": "안경? 누가 안경 쓰더라, 카시아? 누가 매일 아침 너한테 커피 타 주더라?",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Cicho! To nic nie znaczy!",
+   "rd": "치호! 토 니츠 니에 즈나치!",
+   "ko": "조용히 해! 그거 아무 뜻 없어!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Marek? Serio? Dlatego codziennie pijesz trzy kawy?",
+   "rd": "마렉? 세리오? 들라테고 초지엔니에 피예슈 치 카비?",
+   "ko": "마레크? 진짜? 그래서 매일 커피를 세 잔씩 마셨어?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 15,
+   "speaker": "D",
+   "es": "Ja z mężem też zaczęłam od kawy. Pięćdziesiąt lat temu.",
+   "rd": "야 즈 멩젬 테슈 자쳉왐 오트 카비. 피엥치지에시옹트 라트 테무.",
+   "ko": "나도 남편이랑 커피로 시작했어요. 50년 전에.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "segs": [
+    [
+     "amused",
+     "Ja z mężem też zaczęłam od kawy."
+    ],
+    [
+     "gentle",
+     "Pięćdziesiąt lat temu."
+    ]
+   ]
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "ep": "r2_work_c3",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Słyszałeś? Jest ktoś nowy w dziale."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "excited",
+      "Słyszałaś? Jest ktoś nowy w dziale."
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Już wiesz? Jak?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Ja zawsze wiem pierwsza."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "No i? Jaki jest?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Duży facet. Cały czas coś je."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Hm. Mów dalej."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Na wszystko mówi: spoko."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Czekaj. Taki z brodą?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "excited",
+     "Tak! Znasz go?!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Znam. To Kuba. Mieszkam z nim."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "excited",
+     "Serio?! To mów wszystko. Ma dziewczynę?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Ma. Ale to chleb. Długa historia."
+    ]
+   ]
+  }
+ }
+}

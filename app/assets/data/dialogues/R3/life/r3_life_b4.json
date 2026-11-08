@@ -1,0 +1,246 @@
+{
+ "id": "r3_life_b4",
+ "level": "R3",
+ "island": "life",
+ "kind": "long",
+ "title": "부레크는 몇 마리",
+ "emoji": "🐕",
+ "scene": "집주인 예지 아저씨 부부가 주말에 떠나며 개 부레크를 맡긴다. 플란티 공원에서 줄이 풀린다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Jerzy",
+  "C": "Policjant",
+  "D": "Pani z psem"
+ },
+ "register": "섞임(이웃·경찰·행인)",
+ "twist_type": "chaos",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "부탁·설명과 존칭: Kiedy państwo wracają? · Coś się stało? · Który jest pana?",
+ "expressions": [
+  "dam radę",
+  "o matko",
+  "chwila"
+ ],
+ "cast": {
+  "C": "man_m",
+  "D": "woman_y"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Burek je o ósmej, spacer o dziewiątej. I nigdy nie puszczamy go ze smyczy.",
+   "rd": "부렉 예 오 우스메이, 스파체르 오 지에비옹테이. 이 니그디 니에 푸슈차미 고 제 스미치.",
+   "ko": "부레크는 8시에 밥, 9시에 산책. 그리고 절대 줄을 풀지 않아.",
+   "note": "puszczamy = 우리는 풀어 준다(복수 1인칭)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Rozumiem. Spokojnie, dam radę. Kiedy państwo wracają?",
+   "rd": "로주미엠. 스포코이니에, 담 라데. 키에디 판스트포 브라차용?",
+   "ko": "알겠어요. 걱정 마세요, 할 수 있어요. 언제 돌아오세요?",
+   "note": "Kiedy państwo wracają? = (두 분) 언제 오세요?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "W niedzielę wieczorem. Żona mówi, że pan jest odpowiedzialny.",
+   "rd": "브 니에지엘레 비에초렘. 조나 무비, 제 판 예스트 오트포비에지알니.",
+   "ko": "일요일 저녁. 아내가 자네는 믿을 만하다더군.",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "W niedzielę wieczorem. Żona mówi, że pani jest odpowiedzialna.",
+   "emotion": "gentle",
+   "rd_f": "브 니에지엘레 비에초렘. 조나 무비, 제 파니 예스트 오트포비에지알나."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Burek! Burek, stój! O matko...",
+   "rd": "부렉! 부렉, 스투이! 오 마트코...",
+   "ko": "부레크! 부레크, 서! 맙소사...",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "es": "Dzień dobry. Coś się stało? Pan tak krzyczy.",
+   "rd": "지엔 도브리. 초시 시엥 스타워? 판 탁 크시치.",
+   "ko": "안녕하세요. 무슨 일 있어요? 소리를 지르시길래.",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Dzień dobry. Coś się stało? Pani tak krzyczy.",
+   "emotion": "polite",
+   "rd_f": "지엔 도브리. 초시 시엥 스타워? 파니 탁 크시치."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Pies mi uciekł. Mały, brązowy, z białym uchem.",
+   "rd": "피에스 미 우치에크우. 마위, 브롱조비, 즈 비아윔 우헴.",
+   "ko": "개가 도망갔어요. 작고 갈색에 귀 한쪽이 하얘요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "es": "Spokojnie. Zaraz go znajdziemy. Burek!",
+   "rd": "스포코이니에. 자라스 고 즈나이지에미. 부렉!",
+   "ko": "진정하세요. 금방 찾을 겁니다. 부레크!",
+   "note": "znajdziemy = 우리가 찾을 거예요",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 8,
+   "speaker": "D",
+   "es": "Przepraszam, szukają państwo psa? Tam biegnie jakiś brązowy.",
+   "rd": "프셰프라샴, 슈카용 판스트포 프사? 탐 비에그니에 야키시 브롱조비.",
+   "ko": "실례지만, 개 찾으세요? 저기 갈색 개 하나 뛰어가요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Dziękuję! Burek!",
+   "rd": "지엥쿠예! 부렉!",
+   "ko": "감사합니다! 부레크!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "es": "Chwila... tu jest drugi brązowy. I trzeci.",
+   "rd": "흐필라... 투 예스트 드루기 브롱조비. 이 트셰치.",
+   "ko": "잠깐... 여기 갈색 또 있어요. 세 번째도.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 11,
+   "speaker": "D",
+   "es": "To cała grupa! Wszystkie psy z Plant biegną do pana!",
+   "rd": "토 차와 그루파! 프시스트키에 프시 스 플란트 비에그농 도 파나!",
+   "ko": "아예 무리네요! 플란티 개들이 전부 이쪽으로 달려와요!",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": true,
+   "flags": [],
+   "es_f": "To cała grupa! Wszystkie psy z Plant biegną do pani!",
+   "emotion": "cheerful",
+   "rd_f": "토 차와 그루파! 프시스트키에 프시 스 플란트 비에그농 도 파니!"
+  },
+  {
+   "num": 12,
+   "speaker": "C",
+   "es": "Który jest pana?",
+   "rd": "크투리 예스트 파나?",
+   "ko": "어느 개가 당신 거예요?",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Który jest pani?",
+   "emotion": "stiff",
+   "rd_f": "크투리 예스트 파니?"
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Nie wiem! Wszystkie wyglądają jak Burek!",
+   "rd": "니에 비엠! 프시스트키에 비글롱다용 약 부렉!",
+   "ko": "모르겠어요! 다 부레크처럼 생겼어요!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Halo? Wszystko dobrze? Burek zjadł, śpi?",
+   "rd": "할로? 프시스트코 도브제? 부렉 즈야드우, 시피?",
+   "ko": "여보세요? 다 괜찮아? 부레크 밥 먹고 자나?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "es": "Tak, tak. Wszystko dobrze. Tylko... ile psów to za dużo?",
+   "rd": "탁, 탁. 프시스트코 도브제. 틸코... 일레 프수프 토 자 두조?",
+   "ko": "네, 네. 다 괜찮아요. 그냥... 개 몇 마리부터가 너무 많은 거예요?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "segs": [
+    [
+     "stiff",
+     "Tak, tak. Wszystko dobrze."
+    ],
+    [
+     "flustered",
+     "Tylko... ile psów to za dużo?"
+    ]
+   ]
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

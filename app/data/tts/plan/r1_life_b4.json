@@ -1,0 +1,72 @@
+{
+ "ep": "r1_life_b4",
+ "cast": {
+  "B": "kuba"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "teasing",
+     "Ej, mam coś dla ciebie. Tylko spokój."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Co? Kubo, to jest kot!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Nie ma domu. Chciał do mnie."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Dobra. Jeden kot. Może być."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Czekaj... Tu jest jeszcze jeden."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "annoyed",
+     "Jeszcze jeden? Kubo, co ty tam masz?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "I jeszcze jeden. I chyba ich mama."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shout",
+     "Kubo... to kot sąsiadki z góry!"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,146 @@
+{
+ "ep": "r3_survival_b5",
+ "cast": {
+  "B": "woman_o",
+  "C": "kasia",
+  "D": "man_o"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "stiff",
+     "Następny, proszę. Co państwo wysyłają?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Dzień dobry. Paczkę do domu. Do mamy."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "stiff",
+     "Co jest w środku?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Prezenty od mojej babci. Ogórki, bigos i sernik."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Bigos? W paczce? Proszę pani, to waży dziewięć kilo."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Dziewięć? Ile to kosztuje?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "stiff",
+     "Dużo. I jedzenie musi być w innym pudełku."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Przepraszam. Dokąd państwo wysyłają? Mój syn też mieszka za granicą."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "polite",
+     "Bardzo daleko. Na drugi koniec świata."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "excited",
+     "To może dorzucę coś dla syna? Zapłacimy razem, będzie taniej!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "excited",
+     "Dobry pomysł! Babcia ma jeszcze dużo w samochodzie."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shout",
+     "Proszę państwa! Co wy robicie? Cała kolejka coś dorzuca!"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "flustered",
+     "O matko, ja nie znam tych ludzi!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Teraz już pan zna. Jestem Zbigniew, a to cała kolejka."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "cheerful",
+      "Teraz już pani zna. Jestem Zbigniew, a to cała kolejka."
+     ]
+    ]
+   }
+  },
+  "15": {
+   "segs": [
+    [
+     "stiff",
+     "Proszę pana, to już nie jest paczka. To przeprowadzka."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "stiff",
+      "Proszę pani, to już nie jest paczka. To przeprowadzka."
+     ]
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "ep": "r2_work_c2",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "annoyed",
+     "Słuchaj, szef znowu chce raport na wczoraj."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Wiadomo. Jak zawsze."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "On ma w głowie tylko tabelki."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Ha ha. Mów dalej."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "I ten krawat w kaczki. Kto mu to kupił?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Czekaj. Gdzie ty to piszesz?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Do ciebie. A co?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shout",
+     "To czat działu! I szef też tu jest!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Nie gadaj... Napisałem to do wszystkich?!"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "flustered",
+      "Nie gadaj... Napisałam to do wszystkich?!"
+     ]
+    ]
+   }
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "O nie. On pisze..."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "No i napisał: krawat jest od mamy."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Kurczę. Szukam nowej pracy."
+    ]
+   ]
+  }
+ }
+}

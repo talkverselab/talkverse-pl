@@ -1,0 +1,72 @@
+{
+ "ep": "r1_life_a1",
+ "cast": {
+  "B": "kuba"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Słuchaj, robię teraz pierogi. Chcesz?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Jasne! Dużo robisz?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Nie, trochę. Dla ciebie i dla mnie."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Kubo? Co tu się stało?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Spoko, to tylko mąka. Trochę jest też na mnie."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "No dobra. Ile ich jest?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "Nie wiem. Cały dom już tu idzie. Z dziećmi."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "To jest trochę?!"
+    ]
+   ]
+  }
+ }
+}

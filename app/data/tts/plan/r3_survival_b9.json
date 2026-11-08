@@ -1,0 +1,153 @@
+{
+ "ep": "r3_survival_b9",
+ "cast": {
+  "B": "woman_m",
+  "C": "kuba"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Dzień dobry. Poproszę kwiaty na imieniny. Dla babci mojej koleżanki."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Bardzo ładnie. Dla starszej pani? To może róże albo tulipany?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Weź te białe. Są duże i tanie."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "Dobra. Poproszę te białe chryzantemy. Cztery."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Chryzantemy? Na imieniny? Pan jest pewien?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "worried",
+      "Chryzantemy? Na imieniny? Pani jest pewna?"
+     ]
+    ]
+   }
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "A co? Są ładne."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "stiff",
+     "Bardzo ładne. Mówię ci."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "stiff",
+     "Chryzantemy nosimy na cmentarz. Pierwszego listopada."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shout",
+     "Kuba! Ty to wiesz od początku!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Spoko, spoko. Weź róże."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "polite",
+     "Dobrze. To proszę cztery czerwone róże."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "worried",
+     "Cztery? Parzysta liczba też jest na pogrzeb. U nas dajemy trzy, pięć albo siedem."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Czyli prawie przyniosłem babci pogrzeb. Dwa razy."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "tsukkomi",
+      "Czyli prawie przyniosłam babci pogrzeb. Dwa razy."
+     ]
+    ]
+   }
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Babcia Zofia ma poczucie humoru. Ale nie aż takie."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "gentle",
+     "Pięć róż i trochę zieleni. Gratis, żeby pan przeżył te imieniny."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "gentle",
+      "Pięć róż i trochę zieleni. Gratis, żeby pani przeżyła te imieniny."
+     ]
+    ]
+   }
+  }
+ }
+}
