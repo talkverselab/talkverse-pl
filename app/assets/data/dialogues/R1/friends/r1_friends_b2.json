@@ -1,0 +1,132 @@
+{
+ "id": "r1_friends_b2",
+ "level": "R1",
+ "island": "friends",
+ "kind": "long",
+ "title": "크라쿠프 최고의 피에로기",
+ "emoji": "🥟",
+ "scene": "쿠바가 최고의 피에로기 집을 안다며 한 시간째 걷게 한다. 도착한 곳은 카시아 할머니 집",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kasia",
+  "C": "Kuba"
+ },
+ "register": "반말(친구)",
+ "twist_type": "reveal",
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "격 골격: najlepsze pierogi(대격) · Kuba 의 spoko · bardziej(비교)",
+ "expressions": [
+  "serio",
+  "spoko",
+  "czekaj"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "es": "Chodź. Znam tu najlepsze pierogi.",
+   "rd": "호치. 즈남 투 나이레프셰 피에로기.",
+   "ko": "가자. 여기 최고의 피에로기 알아.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Serio? Daleko?",
+   "rd": "세리오? 달레코?",
+   "ko": "진짜? 멀어?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "es": "Trochę daleko. Ale spoko.",
+   "rd": "트로헤 달레코. 알레 스포코.",
+   "ko": "좀 멀어. 근데 괜찮아.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Kuba, ile jeszcze? Już nie mogę!",
+   "rd": "쿠바, 일레 예슈체? 유슈 니에 모게!",
+   "ko": "쿠바, 아직 멀었어? 나 더는 못 걸어!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "es": "Już! To tu. Ten dom.",
+   "rd": "유슈! 토 투. 텐 돔.",
+   "ko": "다 왔어! 여기야. 이 집.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Kuba... to moja babcia!",
+   "rd": "쿠바... 토 모야 바프치아!",
+   "ko": "쿠바… 여기 우리 할머니야!",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Czekaj. A skąd Kuba to wie?",
+   "rd": "체카이. 아 스콩트 쿠바 토 비에?",
+   "ko": "잠깐. 쿠바는 그걸 어떻게 알아?",
+   "note": "skąd = 어디서(어떻게)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "C",
+   "es": "Spoko. Twoja babcia kocha mnie bardziej.",
+   "rd": "스포코. 트포야 바프치아 코하 므니에 바르지에이.",
+   "ko": "괜찮아. 너희 할머니는 나를 더 좋아해.",
+   "note": "bardziej = 더(비교)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

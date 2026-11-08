@@ -1,0 +1,73 @@
+{
+ "ep": "r1_study_c1",
+ "cast": {
+  "B": "man_y",
+  "C": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Ej, ktoś ma zadanie?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Ja mam. A co?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "Daj zdjęcie! Tylko dla mnie!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Dobra... ale to jest grupa."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Spoko, tu nikogo nie ma."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Wojtek... teraz każdy chce zdjęcie."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "No to jedno zdjęcie dla wszystkich!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "polite",
+     "Dzień dobry. Ja też poproszę."
+    ]
+   ]
+  }
+ }
+}

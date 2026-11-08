@@ -1,0 +1,144 @@
+{
+ "id": "r1_friends_b3",
+ "level": "R1",
+ "island": "friends",
+ "kind": "long",
+ "title": "이웃으로 난 창문",
+ "emoji": "🔨",
+ "scene": "카시아 방에 그림을 걸려고 벽을 뚫다가 구멍이 옆집까지 난다. 옆집 예지 아저씨가 고개를 내민다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kasia",
+  "C": "Jerzy"
+ },
+ "register": "반말(친구)",
+ "twist_type": "chaos",
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "격 골격: Pomożesz mi?(여격) · Dam radę · z tego(생격)",
+ "expressions": [
+  "jasne",
+  "dam radę",
+  "czekaj",
+  "o rany",
+  "spoko",
+  "nic się nie stało"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Pomożesz mi? Ten obraz musi być tu.",
+   "rd": "포모제슈 미? 텐 오브라스 무시 비치 투.",
+   "ko": "도와줄래? 이 그림 여기 걸어야 돼.",
+   "note": "Pomożesz mi? = 나 도와줄래?(여격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Jasne. Daj, ja to zrobię.",
+   "rd": "야스네. 다이, 야 토 즈로비에.",
+   "ko": "당연하지. 줘, 내가 할게.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Wiesz, jak to się robi?",
+   "rd": "비에슈, 약 토 시엥 로비?",
+   "ko": "어떻게 하는지는 알아?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "No pewnie. Dam radę.",
+   "rd": "노 페브니에. 담 라데.",
+   "ko": "당연하지. 할 수 있어.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Czekaj... Za dużo! Za dużo!",
+   "rd": "체카이... 자 두조! 자 두조!",
+   "ko": "잠깐… 너무 깊어! 너무!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Spoko, to nic... O rany.",
+   "rd": "스포코, 토 니츠... 오 라니.",
+   "ko": "괜찮아, 별거 아니… 세상에.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "segs": [
+    [
+     "stiff",
+     "Spoko, to nic..."
+    ],
+    [
+     "surprised",
+     "O rany."
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "es": "Dzień dobry! Widzę cię. Mam pomóc?",
+   "rd": "지엔 도브리! 비제 치에. 맘 포무츠?",
+   "ko": "안녕! 너 보인다. 도와줄까?",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 8,
+   "speaker": "C",
+   "es": "Nic się nie stało. Zaraz zrobię z tego drzwi.",
+   "rd": "니츠 시엥 니에 스타워. 자라스 즈로비에 스 테고 드즈비.",
+   "ko": "괜찮아. 금방 이걸로 문을 만들어 주마.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

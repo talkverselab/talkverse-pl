@@ -1,0 +1,88 @@
+{
+ "ep": "r1_friends_a3",
+ "cast": {
+  "B": "kasia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Jeździsz na łyżwach?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Jasne. W domu byłem najlepszy."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "excited",
+      "Jasne. W domu byłam najlepsza."
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Serio? No to chodź!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Czekaj... Jak się tu stoi?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "tsukkomi",
+     "No weź! Byłeś najlepszy, tak?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "tsukkomi",
+      "No weź! Byłaś najlepsza, tak?"
+     ]
+    ]
+   }
+  },
+  "6": {
+   "segs": [
+    [
+     "shout",
+     "Nie mogę stać! Trzymaj mnie!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Za tobą dziecko, jego mama i jej mama!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Spoko. W domu tak się jeździ!"
+    ]
+   ]
+  }
+ }
+}

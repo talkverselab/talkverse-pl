@@ -1,0 +1,84 @@
+{
+ "ep": "r1_friends_a4",
+ "cast": {
+  "B": "kasia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "surprised",
+     "Kasiu? Już jesteś? Naprawdę?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "No pewnie. Jestem tu pierwsza."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Ty? Pierwsza? Ty nigdy nie jesteś pierwsza!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Wiem. Ale teraz jest nowa Kasia."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Super! I od kiedy tu jesteś?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "stiff",
+     "Od wczoraj."
+    ],
+    [
+     "annoyed",
+     "Bo to było wczoraj."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Co?! Czekaj... To ja się spóźniłem?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "surprised",
+      "Co?! Czekaj... To ja się spóźniłam?"
+     ]
+    ]
+   }
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Tak. Jeden dzień. Teraz wiesz, jak to jest."
+    ]
+   ]
+  }
+ }
+}

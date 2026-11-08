@@ -1,0 +1,142 @@
+{
+ "id": "r1_friends_b5",
+ "level": "R1",
+ "island": "friends",
+ "kind": "long",
+ "title": "덥다는 말",
+ "emoji": "🍲",
+ "scene": "카시아 할머니 집 부엌. 수프를 계속 받던 A 가 덥다고 말하려다 엉뚱한 말을 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kasia",
+  "C": "Babcia Zofia"
+ },
+ "register": "반말(친구)",
+ "twist_type": "slip",
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "격 골격: zupy(부분 생격) · jestem gorący ≠ gorąco mi(여격)",
+ "expressions": [
+  "nic nie szkodzi",
+  "o matko"
+ ],
+ "cast": {
+  "C": "babcia"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "es": "Jeszcze zupy? Jeszcze trochę?",
+   "rd": "예슈체 주피? 예슈체 트로헤?",
+   "ko": "수프 더 줄까? 조금만 더?",
+   "note": "zupy = 수프를 좀(부분 생격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Dziękuję, ale już mam dużo.",
+   "rd": "지엥쿠예, 알레 유슈 맘 두조.",
+   "ko": "감사합니다, 근데 벌써 많이 먹었어요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "es": "Dużo? To nic! Masz jeszcze.",
+   "rd": "두조? 토 니츠! 마슈 예슈체.",
+   "ko": "많이? 그게 무슨! 더 먹어.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Babcia zawsze tak. Nie mów nie.",
+   "rd": "바프치아 자프셰 탁. 니에 무프 니에.",
+   "ko": "할머니는 늘 이래. 싫다고 하지 마.",
+   "note": "Nie mów = 말하지 마",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "es": "Wszystko dobrze? Jesteś taki... inny.",
+   "rd": "프시스트코 도브제? 예스테시 타키... 인니.",
+   "ko": "괜찮니? 얼굴이 좀… 이상한데.",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "es_f": "Wszystko dobrze? Jesteś taka... inna.",
+   "rd_f": "프시스트코 도브제? 예스테시 타카... 인나."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Bo jestem bardzo gorący!",
+   "rd": "보 예스템 바르조 고롱치!",
+   "ko": "제가 너무 뜨거워서요!(=섹시해서요!)",
+   "note": "jestem gorący = (사람이) 섹시하다 / 덥다는 gorąco mi",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": true,
+   "flags": [],
+   "emotion": "flustered",
+   "es_f": "Bo jestem bardzo gorąca!",
+   "rd_f": "보 예스템 바르조 고롱차!"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "O matko! Mówi się: gorąco mi!",
+   "rd": "오 마트코! 무비 시엥 고롱초 미!",
+   "ko": "맙소사! '나 더워'라고 해야지!",
+   "note": "gorąco mi = 나 더워(여격 mi)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 8,
+   "speaker": "C",
+   "es": "Nic nie szkodzi. Ja też taka byłam.",
+   "rd": "니츠 니에 슈코지. 야 테슈 타카 비왐.",
+   "ko": "괜찮아. 나도 왕년엔 그랬지.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "ep": "r1_study_b1",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "teasing",
+     "Słuchaj. Wiem, co będzie na teście."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Co? Jak to wiesz?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Wiem i już. Pierwsze: dom, domu, domem."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Serio? Masz to?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Nie. Ale wiem, kto go robi."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "No kto? Mów!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "stiff",
+     "Nasza nauczycielka? To moja mama."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Co?! To czemu ty zawsze się spóźniasz?"
+    ]
+   ]
+  }
+ }
+}

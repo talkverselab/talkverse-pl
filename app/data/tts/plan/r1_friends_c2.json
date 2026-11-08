@@ -1,0 +1,80 @@
+{
+ "ep": "r1_friends_c2",
+ "cast": {
+  "B": "kasia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Hej, jesteś?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Jestem. Co tam?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Mój nowy sąsiad cały czas śpiewa."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "O rany. I jak śpiewa?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Masakra. Teraz też. Słuchaj..."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Czekaj. To ty tak pukasz?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Tak... Czekaj. To ty?!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "No cześć, sąsiad."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "teasing",
+      "No cześć, sąsiadka."
+     ]
+    ]
+   }
+  }
+ }
+}

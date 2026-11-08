@@ -1,0 +1,73 @@
+{
+ "ep": "r1_friends_b2",
+ "cast": {
+  "B": "kasia",
+  "C": "kuba"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Chodź. Znam tu najlepsze pierogi."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Serio? Daleko?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Trochę daleko. Ale spoko."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Kuba, ile jeszcze? Już nie mogę!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "excited",
+     "Już! To tu. Ten dom."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Kuba... to moja babcia!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Czekaj. A skąd Kuba to wie?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Spoko. Twoja babcia kocha mnie bardziej."
+    ]
+   ]
+  }
+ }
+}

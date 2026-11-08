@@ -1,0 +1,150 @@
+{
+ "id": "r1_study_c2",
+ "level": "R1",
+ "island": "study",
+ "kind": "chat",
+ "title": "지금 어디야",
+ "emoji": "🛏️",
+ "scene": "수업 직전. 늘 지각하던 보이텍이 처음으로 먼저 와서 A 를 찾는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Wojtek"
+ },
+ "register": "반말(친구)",
+ "twist_type": "slip",
+ "purpose": [
+  "study_abroad"
+ ],
+ "domain": [
+  "study"
+ ],
+ "goal": "격 골격: w łóżku · w tramwaju(처소격)",
+ "expressions": [
+  "sorry",
+  "już idę",
+  "serio",
+  "dobra",
+  "spoko"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Hej, gdzie jesteś? Już czas!",
+   "rd": "헤이, 그지에 예스테시? 유슈 차스!",
+   "ko": "야, 어디야? 벌써 시간 됐어!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "ui": "bubble",
+   "at": "8:59"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Sorry! Już idę!",
+   "rd": "소르리! 유슈 이데!",
+   "ko": "미안! 지금 가!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "ui": "bubble",
+   "at": "9:00"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Serio? To ja jestem tu pierwszy!",
+   "rd": "세리오? 토 야 예스템 투 피에르프시!",
+   "ko": "진짜? 내가 먼저 왔다고!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "ui": "bubble",
+   "at": "9:00"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Wiem, wiem. Wszystko przez budzik.",
+   "rd": "비엠, 비엠. 프시스트코 프셰스 부직.",
+   "ko": "알아, 알아. 다 알람 때문이야.",
+   "note": "przez + 대격 = ~ 때문에",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "annoyed",
+   "ui": "bubble",
+   "at": "9:01"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Dobra. A gdzie teraz jesteś?",
+   "rd": "도브라. 아 그지에 테라스 예스테시?",
+   "ko": "알았어. 근데 지금 어디야?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "ui": "bubble",
+   "at": "9:01"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "W łóżku! Zaraz jestem!",
+   "rd": "브 우슈쿠! 자라스 예스템!",
+   "ko": "침대야! 금방 가!",
+   "note": "w łóżku = 침대에(처소격)",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "flustered",
+   "ui": "bubble",
+   "at": "9:02"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "W TRAMWAJU! W tramwaju!",
+   "rd": "프 트람바유! 프 트람바유!",
+   "ko": "트램! 트램이라고!",
+   "note": "w tramwaju = 트램에(처소격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shout",
+   "ui": "bubble",
+   "at": "9:02"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Spoko. Ja też tam cały czas jestem.",
+   "rd": "스포코. 야 테슈 탐 차위 차스 예스템.",
+   "ko": "괜찮아. 나도 맨날 거기 있어.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "ui": "bubble",
+   "at": "9:03",
+   "stamp": "😂"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

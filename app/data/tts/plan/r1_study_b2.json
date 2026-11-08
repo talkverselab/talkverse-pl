@@ -1,0 +1,73 @@
+{
+ "ep": "r1_study_b2",
+ "cast": {
+  "B": "man_y",
+  "C": "kuba"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Wojtek, pomożesz mi z testem?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Jasne. Chodź do mnie."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "stiff",
+     "Tylko ty i ja, dobrze? Bez ludzi."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "No pewnie. Tylko ty, ja i... Kuba."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "excited",
+     "Cześć! Mam pierogi! Spoko, spoko."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Kuba? Co ty tu robisz?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Spoko. Za mną jest jeszcze cały pierwszy rok."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "No to smacznego! A test? Jaki test?"
+    ]
+   ]
+  }
+ }
+}

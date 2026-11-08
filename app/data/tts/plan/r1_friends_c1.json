@@ -1,0 +1,73 @@
+{
+ "ep": "r1_friends_c1",
+ "cast": {
+  "B": "kasia",
+  "C": "babcia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Hej! Kto chce kawę?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Ja! Gdzie?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Chodź do mnie. Tylko ty i ja. Super?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Dzień dobry! Tu babcia!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Babciu?! Co ty tu robisz? Chyba coś nie tak."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "Nie, nie! Wszyscy do mnie na obiad!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Twoja mama też tu jest! I cały mój dom!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Ja chcę tylko kawę."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "ep": "r1_friends_a6",
+ "cast": {
+  "B": "kasia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Chwila! Weź moją zapiekankę."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Spoko. A ty gdzie?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Zaraz jestem. Tylko nikomu jej nie daj!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Jasne. Nikomu, mówię serio."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Jestem! Daj moją zapiekankę."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "stiff",
+     "Słuchaj... tu jest taki jeden gołąb. Tylko jeden."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "No i co? Jeden gołąb to nic."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Patrz za siebie. Teraz jest ich cały Rynek."
+    ]
+   ]
+  }
+ }
+}

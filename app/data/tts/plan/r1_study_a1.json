@@ -1,0 +1,72 @@
+{
+ "ep": "r1_study_a1",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Daj, wydrukuję ci to."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Dzięki! Tylko jedną, dobrze?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Jasne, jasne. Już."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Czekaj... Co to jest?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Nic. Tylko jeszcze jedna."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shout",
+     "I jeszcze jedna! I jeszcze!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "O matko. To się robi samo!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Spoko. Teraz cała szkoła ma twoje zadanie."
+    ]
+   ]
+  }
+ }
+}

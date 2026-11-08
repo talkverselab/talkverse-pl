@@ -1,0 +1,96 @@
+{
+ "ep": "r1_friends_a5",
+ "cast": {
+  "B": "kasia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Ej, gdzie masz parasol?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "Nie mam. Nie wiem, gdzie jest."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "No weź."
+    ],
+    [
+     "gentle",
+     "Chodź tu, mam jeden."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "Dzięki. Wiesz, trochę tęsknię za domem."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Za domem? Za mamą?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "Za mamą. Za domem. A tu jestem sam."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "sad",
+      "Za mamą. Za domem. A tu jestem sama."
+     ]
+    ]
+   }
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Nie jesteś sam. Masz mnie. I mój parasol."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "gentle",
+      "Nie jesteś sama. Masz mnie. I mój parasol."
+     ]
+    ]
+   }
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Masz rację."
+    ],
+    [
+     "amused",
+     "Ale twój parasol jest bardzo mały."
+    ]
+   ]
+  }
+ }
+}

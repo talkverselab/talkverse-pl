@@ -1,0 +1,144 @@
+{
+ "id": "r1_friends_a4",
+ "level": "R1",
+ "island": "friends",
+ "kind": "short",
+ "title": "새 카시아",
+ "emoji": "⏰",
+ "scene": "늘 늦던 카시아가 웬일로 광장에 먼저 와 있다. 그런데 약속은 어제였다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kasia"
+ },
+ "register": "반말(친구)",
+ "twist_type": "reveal",
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "격 골격: nigdy nie(이중 부정) · od + 생격 · 과거 spóźniłem/spóźniłam",
+ "expressions": [
+  "naprawdę",
+  "no pewnie",
+  "super"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Kasiu? Już jesteś? Naprawdę?",
+   "rd": "카시우? 유슈 예스테시? 나프라브데?",
+   "ko": "카시아? 벌써 왔어? 진짜로?",
+   "note": "Kasiu = 카시아야(호격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "No pewnie. Jestem tu pierwsza.",
+   "rd": "노 페브니에. 예스템 투 피에르프샤.",
+   "ko": "당연하지. 내가 먼저 왔지.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Ty? Pierwsza? Ty nigdy nie jesteś pierwsza!",
+   "rd": "티? 피에르프샤? 티 니그디 니에 예스테시 피에르프샤!",
+   "ko": "네가? 먼저? 넌 한 번도 먼저 온 적 없잖아!",
+   "note": "nigdy nie = 한 번도 ~ 않다(이중 부정)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Wiem. Ale teraz jest nowa Kasia.",
+   "rd": "비엠. 알레 테라스 예스트 노바 카샤.",
+   "ko": "알아. 근데 이제 새 카시아야.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Super! I od kiedy tu jesteś?",
+   "rd": "수페르! 이 오트 키에디 투 예스테시?",
+   "ko": "대박! 근데 언제부터 와 있었어?",
+   "note": "od kiedy = 언제부터",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Od wczoraj. Bo to było wczoraj.",
+   "rd": "오트 프초라이. 보 토 비워 프초라이.",
+   "ko": "어제부터. 약속이 어제였거든.",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "segs": [
+    [
+     "stiff",
+     "Od wczoraj."
+    ],
+    [
+     "annoyed",
+     "Bo to było wczoraj."
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Co?! Czekaj... To ja się spóźniłem?",
+   "rd": "초?! 체카이... 토 야 시엥 스푸즈니웸?",
+   "ko": "뭐?! 잠깐… 그럼 내가 늦은 거야?",
+   "note": "spóźniłem/spóźniłam się = 늦었어(남/여)",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "es_f": "Co?! Czekaj... To ja się spóźniłam?",
+   "rd_f": "초?! 체카이... 토 야 시엥 스푸즈니왐?"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Tak. Jeden dzień. Teraz wiesz, jak to jest.",
+   "rd": "탁. 예덴 지엔. 테라스 비에슈, 약 토 예스트.",
+   "ko": "응. 딱 하루. 이제 그게 어떤 기분인지 알겠지.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

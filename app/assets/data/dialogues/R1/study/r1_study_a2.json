@@ -1,0 +1,153 @@
+{
+ "id": "r1_study_a2",
+ "level": "R1",
+ "island": "study",
+ "kind": "short",
+ "title": "밤새 마셨어",
+ "emoji": "📝",
+ "scene": "시험 전날 어학원. 집에서 썼다는 말을 하려던 A 가 「마셨다」고 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Wojtek"
+ },
+ "register": "반말(친구)",
+ "twist_type": "slip",
+ "purpose": [
+  "study_abroad"
+ ],
+ "domain": [
+  "study"
+ ],
+ "goal": "과거형 성별: byłem/byłam · piłem(마셨다) ≠ pisałem(썼다)",
+ "expressions": [
+  "tak sobie",
+  "dasz radę",
+  "zwariowałeś"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Hej. Wyglądasz tak sobie. Co jest?",
+   "rd": "헤이. 비글롱다슈 탁 소비에. 초 예스트?",
+   "ko": "야. 너 상태 별로다. 무슨 일이야?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Nic nie wiem. Nic!",
+   "rd": "니츠 니에 비엠. 니츠!",
+   "ko": "아무것도 몰라. 하나도!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Spoko, dasz radę. Byłeś w domu?",
+   "rd": "스포코, 다슈 라데. 비웨시 브 도무?",
+   "ko": "괜찮아, 넌 할 수 있어. 집에 있었어?",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "es_f": "Spoko, dasz radę. Byłaś w domu?",
+   "rd_f": "스포코, 다슈 라데. 비와시 브 도무?"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Tak. Byłem w domu cały dzień.",
+   "rd": "탁. 비웸 브 도무 차위 지엔.",
+   "ko": "응. 하루 종일 집에 있었어.",
+   "note": "byłem/byłam = 있었어(남/여)",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "es_f": "Tak. Byłam w domu cały dzień.",
+   "rd_f": "탁. 비왐 브 도무 차위 지엔."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "I co tam w domu?",
+   "rd": "이 초 탐 브 도무?",
+   "ko": "그래서 집에서 뭐 했는데?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Bardzo dużo piłem!",
+   "rd": "바르조 두조 피웸!",
+   "ko": "엄청 많이 마셨어!",
+   "note": "piłem = 마셨다 / pisałem = 썼다",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": true,
+   "flags": [
+    "alcohol"
+   ],
+   "emotion": "excited",
+   "es_f": "Bardzo dużo piłam!",
+   "rd_f": "바르조 두조 피왐!"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Piłeś? Teraz? Zwariowałeś?",
+   "rd": "피웨시? 테라스? 즈바리오바웨시?",
+   "ko": "마셨다고? 지금? 너 미쳤어?",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "shout",
+   "es_f": "Piłaś? Teraz? Zwariowałaś?",
+   "rd_f": "피와시? 테라스? 즈바리오바와시?"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Nie! Nie piłem! Pisałem!",
+   "rd": "니에! 니에 피웸! 피사웸!",
+   "ko": "아니! 안 마셨어! 썼다고!",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi",
+   "es_f": "Nie! Nie piłam! Pisałam!",
+   "rd_f": "니에! 니에 피왐! 피사왐!"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

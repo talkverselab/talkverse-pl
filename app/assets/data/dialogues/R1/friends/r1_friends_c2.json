@@ -1,0 +1,154 @@
+{
+ "id": "r1_friends_c2",
+ "level": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "title": "벽 너머",
+ "emoji": "🎤",
+ "scene": "밤 11시, A 가 새 이웃이 밤새 노래한다고 카시아에게 하소연한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kasia"
+ },
+ "register": "반말(친구)",
+ "twist_type": "reveal",
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "격 골격: Mój nowy sąsiad · cały czas(대격) · 3인칭 단수 śpiewa",
+ "expressions": [
+  "co tam",
+  "o rany",
+  "masakra",
+  "słuchaj",
+  "czekaj"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Hej, jesteś?",
+   "rd": "헤이, 예스테시?",
+   "ko": "야, 있어?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "ui": "bubble",
+   "at": "23:40"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Jestem. Co tam?",
+   "rd": "예스템. 초 탐?",
+   "ko": "있어. 왜?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "ui": "bubble",
+   "at": "23:41"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Mój nowy sąsiad cały czas śpiewa.",
+   "rd": "무이 노비 송시아트 차위 차스 시피에바.",
+   "ko": "새 이웃이 계속 노래해.",
+   "note": "cały czas = 계속(대격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "annoyed",
+   "ui": "bubble",
+   "at": "23:41"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "O rany. I jak śpiewa?",
+   "rd": "오 라니. 이 약 시피에바?",
+   "ko": "세상에. 잘 불러?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "ui": "bubble",
+   "at": "23:42"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Masakra. Teraz też. Słuchaj...",
+   "rd": "마사크라. 테라스 테슈. 스우하이...",
+   "ko": "최악. 지금도 불러. 들어 봐…",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "annoyed",
+   "ui": "bubble",
+   "at": "23:42"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Czekaj. To ty tak pukasz?",
+   "rd": "체카이. 토 티 탁 푸카슈?",
+   "ko": "잠깐. 벽 두드리는 거 너야?",
+   "note": "pukasz = 두드려(노크)",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "surprised",
+   "ui": "bubble",
+   "at": "23:43"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Tak... Czekaj. To ty?!",
+   "rd": "탁... 체카이. 토 티?!",
+   "ko": "응… 잠깐. 그게 너야?!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "ui": "bubble",
+   "at": "23:43"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "No cześć, sąsiad.",
+   "rd": "노 체시치, 송시아트.",
+   "ko": "그럼 안녕, 이웃님.",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "es_f": "No cześć, sąsiadka.",
+   "ui": "bubble",
+   "at": "23:44",
+   "stamp": "😅",
+   "rd_f": "노 체시치, 송시아트카."
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

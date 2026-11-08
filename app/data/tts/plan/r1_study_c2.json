@@ -1,0 +1,72 @@
+{
+ "ep": "r1_study_c2",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Hej, gdzie jesteś? Już czas!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Sorry! Już idę!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Serio? To ja jestem tu pierwszy!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Wiem, wiem. Wszystko przez budzik."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Dobra. A gdzie teraz jesteś?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "W łóżku! Zaraz jestem!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shout",
+     "W TRAMWAJU! W tramwaju!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Spoko. Ja też tam cały czas jestem."
+    ]
+   ]
+  }
+ }
+}

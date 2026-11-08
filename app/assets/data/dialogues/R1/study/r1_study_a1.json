@@ -1,0 +1,133 @@
+{
+ "id": "r1_study_a1",
+ "level": "R1",
+ "island": "study",
+ "kind": "short",
+ "title": "한 장만",
+ "emoji": "🖨️",
+ "scene": "어학원. 보이텍이 A 의 숙제를 한 장 뽑아 준다더니 프린터가 멈추지 않는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Wojtek"
+ },
+ "register": "반말(친구)",
+ "twist_type": "chaos",
+ "purpose": [
+  "study_abroad"
+ ],
+ "domain": [
+  "study"
+ ],
+ "goal": "격 골격: ci(여격) · jedną(대격) · cała szkoła",
+ "expressions": [
+  "dzięki",
+  "jasne",
+  "czekaj",
+  "o matko",
+  "spoko"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Daj, wydrukuję ci to.",
+   "rd": "다이, 비드루쿠예 치 토.",
+   "ko": "줘, 내가 뽑아 줄게.",
+   "note": "ci = 너에게(여격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Dzięki! Tylko jedną, dobrze?",
+   "rd": "지엥키! 틸코 예드농, 도브제?",
+   "ko": "고마워! 한 장만, 알았지?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Jasne, jasne. Już.",
+   "rd": "야스네, 야스네. 유슈.",
+   "ko": "그럼, 그럼. 됐다.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Czekaj... Co to jest?",
+   "rd": "체카이... 초 토 예스트?",
+   "ko": "잠깐… 프린터 왜 저래?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Nic. Tylko jeszcze jedna.",
+   "rd": "니츠. 틸코 예슈체 예드나.",
+   "ko": "아무것도. 한 장 더 나온 것뿐이야.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "I jeszcze jedna! I jeszcze!",
+   "rd": "이 예슈체 예드나! 이 예슈체!",
+   "ko": "또 한 장! 또!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "O matko. To się robi samo!",
+   "rd": "오 마트코. 토 시엥 로비 사모!",
+   "ko": "맙소사. 저절로 막 나와!",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Spoko. Teraz cała szkoła ma twoje zadanie.",
+   "rd": "스포코. 테라스 차와 슈코와 마 트포예 자다니에.",
+   "ko": "괜찮아. 이제 학교 전체가 네 숙제 갖고 있어.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

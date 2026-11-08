@@ -1,0 +1,77 @@
+{
+ "ep": "r1_friends_b4",
+ "cast": {
+  "B": "kasia",
+  "C": "ola"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Patrz, jaki śnieg! Chodź na Planty!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "stiff",
+     "Dobra. Ale ja nic nie robię."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Masz! To za wszystko!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shout",
+     "Ej! No to ty też masz!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "annoyed",
+     "Au! Kto to był?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Nie ja! To Kasia!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shout",
+     "Dobra. Ludzie! Wszyscy na Kasię!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shout",
+     "Czekaj! Ja ich nie znam!"
+    ],
+    [
+     "surprised",
+     "Mama?!"
+    ]
+   ]
+  }
+ }
+}

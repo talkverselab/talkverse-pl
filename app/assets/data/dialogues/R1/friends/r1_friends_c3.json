@@ -1,0 +1,151 @@
+{
+ "id": "r1_friends_c3",
+ "level": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "title": "새 머리",
+ "emoji": "💇",
+ "scene": "머리를 새로 한 A 가 사진을 보냈는데 카시아가 읽고 답이 없다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kasia"
+ },
+ "register": "반말(친구)",
+ "twist_type": "ignore",
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "격 골격: nową fryzurę(대격) · Powiedz coś · Kasiu(호격)",
+ "expressions": [
+  "co tam",
+  "serio",
+  "no i co",
+  "sorry"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Hej! Co tam?",
+   "rd": "헤이! 초 탐?",
+   "ko": "안녕! 뭐 해?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "ui": "bubble",
+   "at": "14:08"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Nic. Mam czas. Co jest?",
+   "rd": "니츠. 맘 차스. 초 예스트?",
+   "ko": "별일 없어. 시간 있어. 왜?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "ui": "bubble",
+   "at": "14:09"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Mam nową fryzurę!",
+   "rd": "맘 노봉 프리주레!",
+   "ko": "나 머리 새로 했어!",
+   "note": "nową fryzurę = 새 머리를(대격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "ui": "bubble",
+   "at": "14:09"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Serio? Chcę zobaczyć!",
+   "rd": "세리오? 흐체 조바치치!",
+   "ko": "진짜? 보고 싶어!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "ui": "bubble",
+   "at": "14:09"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "No i co?",
+   "rd": "노 이 초?",
+   "ko": "어때?",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "shy",
+   "ui": "bubble",
+   "at": "14:10",
+   "stamp": "📷",
+   "read": false
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Hej?",
+   "rd": "헤이?",
+   "ko": "저기요?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "ui": "bubble",
+   "at": "14:40"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Kasiu? Powiedz coś!",
+   "rd": "카시우? 포비에츠 초시!",
+   "ko": "카시아? 뭐라고 말 좀 해!",
+   "note": "Powiedz coś = 뭐라도 말해",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "ui": "bubble",
+   "at": "15:12"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Sorry! Ola się śmieje. Już godzinę.",
+   "rd": "소르리! 올라 시엥 시미에예. 유슈 고지네.",
+   "ko": "미안! 올라가 웃고 있어. 벌써 한 시간째.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "ui": "bubble",
+   "at": "15:13",
+   "stamp": "😂"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

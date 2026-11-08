@@ -1,0 +1,158 @@
+{
+ "id": "r1_friends_a5",
+ "level": "R1",
+ "island": "friends",
+ "kind": "short",
+ "title": "작은 우산",
+ "emoji": "☔",
+ "scene": "비 오는 Planty. 우산 없이 걷던 A 에게 카시아가 하나뿐인 우산을 씌워 준다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kasia"
+ },
+ "register": "반말(친구)",
+ "twist_type": "emotion",
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "격 골격: tęsknię za + 조격(domem·mamą) · Nie jesteś sam/sama",
+ "expressions": [
+  "no weź",
+  "tęsknię",
+  "masz rację",
+  "dzięki"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Ej, gdzie masz parasol?",
+   "rd": "에이, 그지에 마슈 파라솔?",
+   "ko": "야, 우산 어디 있어?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Nie mam. Nie wiem, gdzie jest.",
+   "rd": "니에 맘. 니에 비엠, 그지에 예스트.",
+   "ko": "없어. 어디 있는지 몰라.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "No weź. Chodź tu, mam jeden.",
+   "rd": "노 베시. 호치 투, 맘 예덴.",
+   "ko": "아 진짜. 이리 와, 하나 있어.",
+   "note": "No weź = 아 좀(핀잔)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "segs": [
+    [
+     "annoyed",
+     "No weź."
+    ],
+    [
+     "gentle",
+     "Chodź tu, mam jeden."
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Dzięki. Wiesz, trochę tęsknię za domem.",
+   "rd": "지엥키. 비에슈, 트로헤 텡스크니에 자 도멤.",
+   "ko": "고마워. 있잖아, 좀 집이 그리워.",
+   "note": "tęsknić za + 조격 = ~가 그립다",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Za domem? Za mamą?",
+   "rd": "자 도멤? 자 마몽?",
+   "ko": "집이? 엄마가?",
+   "note": "za mamą = 엄마가(조격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Za mamą. Za domem. A tu jestem sam.",
+   "rd": "자 마몽. 자 도멤. 아 투 예스템 삼.",
+   "ko": "엄마도. 집도. 근데 여긴 나 혼자야.",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad",
+   "es_f": "Za mamą. Za domem. A tu jestem sama.",
+   "rd_f": "자 마몽. 자 도멤. 아 투 예스템 사마."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Nie jesteś sam. Masz mnie. I mój parasol.",
+   "rd": "니에 예스테시 삼. 마슈 므니에. 이 무이 파라솔.",
+   "ko": "너 혼자 아니야. 내가 있잖아. 내 우산도.",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": true,
+   "flags": [],
+   "emotion": "gentle",
+   "es_f": "Nie jesteś sama. Masz mnie. I mój parasol.",
+   "rd_f": "니에 예스테시 사마. 마슈 므니에. 이 무이 파라솔."
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Masz rację. Ale twój parasol jest bardzo mały.",
+   "rd": "마슈 라츠예. 알레 트푸이 파라솔 예스트 바르조 마위.",
+   "ko": "맞아. 근데 네 우산 진짜 작다.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "segs": [
+    [
+     "gentle",
+     "Masz rację."
+    ],
+    [
+     "amused",
+     "Ale twój parasol jest bardzo mały."
+    ]
+   ]
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

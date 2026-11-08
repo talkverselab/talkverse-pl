@@ -1,0 +1,134 @@
+{
+ "id": "r1_friends_b1",
+ "level": "R1",
+ "island": "friends",
+ "kind": "long",
+ "title": "멀쩡한 카메라",
+ "emoji": "📷",
+ "scene": "카시아가 올라의 필름카메라를 고장 냈다. 비밀을 지키겠다던 A 가 올라 앞에서 너무 열심히 부정한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kasia",
+  "C": "Ola"
+ },
+ "register": "반말(친구)",
+ "twist_type": "slip",
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "격 골격: czego(부정 생격) · jej aparat(대격) · nic nie powiem",
+ "expressions": [
+  "słuchaj",
+  "masakra",
+  "spoko",
+  "co tam",
+  "wielkie dzięki"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Słuchaj. Ola nie może wiedzieć.",
+   "rd": "스우하이. 올라 니에 모제 비에지에치.",
+   "ko": "있잖아. 올라가 알면 안 돼.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Czego nie może wiedzieć?",
+   "rd": "체고 니에 모제 비에지에치?",
+   "ko": "뭘 알면 안 되는데?",
+   "note": "czego = 무엇을(부정문 생격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Wzięłam jej aparat. I teraz nie działa.",
+   "rd": "브지엥왐 예이 아파라트. 이 테라스 니에 지아와.",
+   "ko": "걔 카메라를 빌렸는데. 이제 안 돼.",
+   "note": "jej aparat = 걔 카메라를(대격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Masakra. Ale spoko, nic nie powiem.",
+   "rd": "마사크라. 알레 스포코, 니츠 니에 포비엠.",
+   "ko": "망했다. 근데 걱정 마, 아무 말 안 할게.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "es": "Hej! Co tam?",
+   "rd": "헤이! 초 탐?",
+   "ko": "안녕! 뭐 해?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Nic! Twój aparat jest cały. Naprawdę!",
+   "rd": "니츠! 트푸이 아파라트 예스트 차위. 나프라브데!",
+   "ko": "아무것도! 네 카메라 멀쩡해. 진짜로!",
+   "note": "cały = 전부의 / 멀쩡한",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "es": "Kasiu? Mój aparat?",
+   "rd": "카시우? 무이 아파라트?",
+   "ko": "카시아? 내 카메라?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "No to wielkie dzięki. Naprawdę.",
+   "rd": "노 토 비엘키에 지엥키. 나프라브데.",
+   "ko": "아주 고맙다. 진짜로.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

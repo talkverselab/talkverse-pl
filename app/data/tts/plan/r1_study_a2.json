@@ -1,0 +1,112 @@
+{
+ "ep": "r1_study_a2",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "teasing",
+     "Hej. Wyglądasz tak sobie. Co jest?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Nic nie wiem. Nic!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Spoko, dasz radę. Byłeś w domu?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "gentle",
+      "Spoko, dasz radę. Byłaś w domu?"
+     ]
+    ]
+   }
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Tak. Byłem w domu cały dzień."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "neutral",
+      "Tak. Byłam w domu cały dzień."
+     ]
+    ]
+   }
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "I co tam w domu?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "Bardzo dużo piłem!"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "excited",
+      "Bardzo dużo piłam!"
+     ]
+    ]
+   }
+  },
+  "7": {
+   "segs": [
+    [
+     "shout",
+     "Piłeś? Teraz? Zwariowałeś?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "shout",
+      "Piłaś? Teraz? Zwariowałaś?"
+     ]
+    ]
+   }
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Nie! Nie piłem! Pisałem!"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "tsukkomi",
+      "Nie! Nie piłam! Pisałam!"
+     ]
+    ]
+   }
+  }
+ }
+}

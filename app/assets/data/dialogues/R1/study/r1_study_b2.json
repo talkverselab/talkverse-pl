@@ -1,0 +1,133 @@
+{
+ "id": "r1_study_b2",
+ "level": "R1",
+ "island": "study",
+ "kind": "long",
+ "title": "둘이서만 공부",
+ "emoji": "📚",
+ "scene": "시험 기간 기숙사. 둘이서 조용히 공부하기로 했는데 사람이 끝없이 몰려온다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Wojtek",
+  "C": "Kuba"
+ },
+ "register": "반말(친구)",
+ "twist_type": "chaos",
+ "purpose": [
+  "study_abroad"
+ ],
+ "domain": [
+  "study"
+ ],
+ "goal": "격 골격: z testem(조격) · bez ludzi(생격) · za mną(조격)",
+ "expressions": [
+  "jasne",
+  "no pewnie",
+  "spoko",
+  "smacznego"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Wojtek, pomożesz mi z testem?",
+   "rd": "보이텍, 포모제슈 미 스 테스템?",
+   "ko": "보이텍, 시험공부 좀 도와줄래?",
+   "note": "z testem = 시험(조격) 좀",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Jasne. Chodź do mnie.",
+   "rd": "야스네. 호치 도 므니에.",
+   "ko": "그럼. 우리 방으로 와.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Tylko ty i ja, dobrze? Bez ludzi.",
+   "rd": "틸코 티 이 야, 도브제? 베스 루지.",
+   "ko": "너랑 나만이다, 알았지? 딴 사람 없이.",
+   "note": "bez + 생격 = ~ 없이",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "No pewnie. Tylko ty, ja i... Kuba.",
+   "rd": "노 페브니에. 틸코 티, 야 이... 쿠바.",
+   "ko": "당연하지. 너, 나 그리고… 쿠바.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "es": "Cześć! Mam pierogi! Spoko, spoko.",
+   "rd": "체시치! 맘 피에로기! 스포코, 스포코.",
+   "ko": "안녕! 피에로기 가져왔어! 괜찮아, 괜찮아.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Kuba? Co ty tu robisz?",
+   "rd": "쿠바? 초 티 투 로비슈?",
+   "ko": "쿠바? 너 여기서 뭐 해?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "es": "Spoko. Za mną jest jeszcze cały pierwszy rok.",
+   "rd": "스포코. 자 므농 예스트 예슈체 차위 피에르프시 록.",
+   "ko": "괜찮아. 내 뒤에 1학년 전체가 더 와.",
+   "note": "za mną = 내 뒤에(조격)",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "No to smacznego! A test? Jaki test?",
+   "rd": "노 토 스마치네고! 아 테스트? 야키 테스트?",
+   "ko": "그럼 맛있게 먹자! 근데 시험? 무슨 시험?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

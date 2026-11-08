@@ -1,0 +1,141 @@
+{
+ "id": "r1_friends_a3",
+ "level": "R1",
+ "island": "friends",
+ "kind": "short",
+ "title": "우리 동네 최고",
+ "emoji": "⛸️",
+ "scene": "얼음판 위. 동네에선 최고였다던 A 가 서지도 못하고, 붙잡은 사람이 줄줄이 늘어난다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kasia"
+ },
+ "register": "반말(친구)",
+ "twist_type": "chaos",
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "격 골격: na łyżwach(처소격) · za tobą(조격) · 과거 byłem/byłam",
+ "expressions": [
+  "jasne",
+  "serio",
+  "no weź",
+  "czekaj",
+  "spoko"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Jeździsz na łyżwach?",
+   "rd": "예즈지슈 나 위즈바흐?",
+   "ko": "너 스케이트 탈 줄 알아?",
+   "note": "jeździć na łyżwach = 스케이트 타다(처소격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Jasne. W domu byłem najlepszy.",
+   "rd": "야스네. 브 도무 비웸 나이레프시.",
+   "ko": "당연하지. 우리 동네에선 내가 최고였어.",
+   "note": "byłem/byłam najlepszy/najlepsza = 최고였어(남/여)",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "es_f": "Jasne. W domu byłam najlepsza.",
+   "rd_f": "야스네. 브 도무 비왐 나이레프샤."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Serio? No to chodź!",
+   "rd": "세리오? 노 토 호치!",
+   "ko": "진짜? 그럼 가 보자!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Czekaj... Jak się tu stoi?",
+   "rd": "체카이... 약 시엥 투 스토이?",
+   "ko": "잠깐… 여기서 어떻게 서 있는 거야?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "No weź! Byłeś najlepszy, tak?",
+   "rd": "노 베시! 비웨시 나이레프시, 탁?",
+   "ko": "아 좀! 최고였다며?",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi",
+   "es_f": "No weź! Byłaś najlepsza, tak?",
+   "rd_f": "노 베시! 비와시 나이레프샤, 탁?"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Nie mogę stać! Trzymaj mnie!",
+   "rd": "니에 모게 스타치! 트시마이 므니에!",
+   "ko": "못 서겠어! 나 좀 잡아!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Za tobą dziecko, jego mama i jej mama!",
+   "rd": "자 토봉 지에츠코, 예고 마마 이 예이 마마!",
+   "ko": "네 뒤에 애, 걔 엄마, 그리고 걔 할머니까지!",
+   "note": "za tobą = 네 뒤에(조격)",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Spoko. W domu tak się jeździ!",
+   "rd": "스포코. 브 도무 탁 시엥 예즈지!",
+   "ko": "괜찮아. 우리 동네에선 원래 이렇게 타!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

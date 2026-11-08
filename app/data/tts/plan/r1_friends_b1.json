@@ -1,0 +1,73 @@
+{
+ "ep": "r1_friends_b1",
+ "cast": {
+  "B": "kasia",
+  "C": "ola"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Słuchaj. Ola nie może wiedzieć."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Czego nie może wiedzieć?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Wzięłam jej aparat. I teraz nie działa."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Masakra. Ale spoko, nic nie powiem."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Hej! Co tam?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "stiff",
+     "Nic! Twój aparat jest cały. Naprawdę!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "Kasiu? Mój aparat?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "No to wielkie dzięki. Naprawdę."
+    ]
+   ]
+  }
+ }
+}

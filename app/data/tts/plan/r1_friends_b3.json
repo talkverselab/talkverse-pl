@@ -1,0 +1,77 @@
+{
+ "ep": "r1_friends_b3",
+ "cast": {
+  "B": "kasia",
+  "C": "man_o"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Pomożesz mi? Ten obraz musi być tu."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Jasne. Daj, ja to zrobię."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Wiesz, jak to się robi?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "No pewnie. Dam radę."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shout",
+     "Czekaj... Za dużo! Za dużo!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "stiff",
+     "Spoko, to nic..."
+    ],
+    [
+     "surprised",
+     "O rany."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Dzień dobry! Widzę cię. Mam pomóc?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Nic się nie stało. Zaraz zrobię z tego drzwi."
+    ]
+   ]
+  }
+ }
+}

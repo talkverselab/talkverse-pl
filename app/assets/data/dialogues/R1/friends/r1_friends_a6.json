@@ -1,0 +1,133 @@
+{
+ "id": "r1_friends_a6",
+ "level": "R1",
+ "island": "friends",
+ "kind": "short",
+ "title": "비둘기 한 마리",
+ "emoji": "🕊️",
+ "scene": "광장에서 카시아가 자피에칸카를 맡기고 잠깐 자리를 비운다. 돌아와 보니 비둘기가…",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kasia"
+ },
+ "register": "반말(친구)",
+ "twist_type": "chaos",
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "격 골격: moją zapiekankę(대격) · nikomu(여격) · za siebie(대격)",
+ "expressions": [
+  "chwila",
+  "spoko",
+  "mówię serio",
+  "słuchaj",
+  "no i co"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Chwila! Weź moją zapiekankę.",
+   "rd": "흐필라! 베시 모용 자피에칸케.",
+   "ko": "잠깐! 내 자피에칸카 좀 들고 있어.",
+   "note": "moją zapiekankę = 내 자피에칸카를(대격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Spoko. A ty gdzie?",
+   "rd": "스포코. 아 티 그지에?",
+   "ko": "오케이. 넌 어디 가?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Zaraz jestem. Tylko nikomu jej nie daj!",
+   "rd": "자라스 예스템. 틸코 니코무 예이 니에 다이!",
+   "ko": "금방 올게. 아무한테도 주지 마!",
+   "note": "nikomu = 아무에게도(여격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Jasne. Nikomu, mówię serio.",
+   "rd": "야스네. 니코무, 무비에 세리오.",
+   "ko": "알았어. 아무한테도. 진심이야.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Jestem! Daj moją zapiekankę.",
+   "rd": "예스템! 다이 모용 자피에칸케.",
+   "ko": "나 왔어! 내 자피에칸카 줘.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Słuchaj... tu jest taki jeden gołąb. Tylko jeden.",
+   "rd": "스우하이... 투 예스트 타키 예덴 고웜프. 틸코 예덴.",
+   "ko": "있잖아… 여기 비둘기가 한 마리 있는데. 딱 한 마리.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "No i co? Jeden gołąb to nic.",
+   "rd": "노 이 초? 예덴 고웜프 토 니츠.",
+   "ko": "그래서 뭐? 비둘기 한 마리쯤이야.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Patrz za siebie. Teraz jest ich cały Rynek.",
+   "rd": "파트슈 자 시에비에. 테라스 예스트 이흐 차위 리넥.",
+   "ko": "뒤 돌아봐. 이제 광장 전체가 비둘기야.",
+   "note": "za siebie = 자기 뒤로(대격)",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "flustered"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

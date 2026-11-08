@@ -1,0 +1,153 @@
+{
+ "id": "r1_friends_c1",
+ "level": "R1",
+ "island": "friends",
+ "kind": "chat",
+ "title": "커피 모임",
+ "emoji": "💬",
+ "scene": "카시아가 커피 모임 단톡방을 만들었는데 할머니가 들어와 판을 키운다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kasia",
+  "C": "Babcia Zofia"
+ },
+ "register": "반말(친구)",
+ "twist_type": "chaos",
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "격 골격: do mnie(생격) · na obiad(대격) · Babciu(호격)",
+ "expressions": [
+  "chyba",
+  "super"
+ ],
+ "cast": {
+  "C": "babcia"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Hej! Kto chce kawę?",
+   "rd": "헤이! 크토 흐체 카베?",
+   "ko": "안녕! 커피 마실 사람?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "ui": "bubble",
+   "at": "19:02"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Ja! Gdzie?",
+   "rd": "야! 그지에?",
+   "ko": "나! 어디서?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "ui": "bubble",
+   "at": "19:03"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Chodź do mnie. Tylko ty i ja. Super?",
+   "rd": "호치 도 므니에. 틸코 티 이 야. 수페르?",
+   "ko": "우리 집으로 와. 너랑 나만. 좋지?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "ui": "bubble",
+   "at": "19:03"
+  },
+  {
+   "num": 4,
+   "speaker": "C",
+   "es": "Dzień dobry! Tu babcia!",
+   "rd": "지엔 도브리! 투 바프치아!",
+   "ko": "안녕! 할머니다!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "ui": "bubble",
+   "at": "19:05",
+   "stamp": "👋"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Babciu?! Co ty tu robisz? Chyba coś nie tak.",
+   "rd": "바프치우?! 초 티 투 로비슈? 히바 초시 니에 탁.",
+   "ko": "할머니?! 여기서 뭐 해? 뭔가 잘못됐나 봐.",
+   "note": "Babciu = 할머니(호격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "ui": "bubble",
+   "at": "19:05"
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "es": "Nie, nie! Wszyscy do mnie na obiad!",
+   "rd": "니에, 니에! 프시스치 도 므니에 나 오비아트!",
+   "ko": "안 돼, 안 돼! 다들 우리 집으로 밥 먹으러 와!",
+   "note": "na obiad = 점심 먹으러(대격)",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "excited",
+   "ui": "bubble",
+   "at": "19:06"
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "es": "Twoja mama też tu jest! I cały mój dom!",
+   "rd": "트포야 마마 테슈 투 예스트! 이 차위 무이 돔!",
+   "ko": "네 엄마도 여기 있어! 우리 아파트 사람 전부도!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "ui": "bubble",
+   "at": "19:06",
+   "stamp": "🍲"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Ja chcę tylko kawę.",
+   "rd": "야 흐체 틸코 카베.",
+   "ko": "난 그냥 커피만 마시고 싶은데.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "ui": "bubble",
+   "at": "19:07",
+   "stamp": "😂"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "id": "r1_study_c1",
+ "level": "R1",
+ "island": "study",
+ "kind": "chat",
+ "title": "나만 볼게",
+ "emoji": "📸",
+ "scene": "어학원 단톡방. 보이텍이 숙제 사진을 「나만 볼게」라며 달라는데 다들 달라고 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Wojtek",
+  "C": "Agnieszka"
+ },
+ "register": "반말(친구)",
+ "twist_type": "chaos",
+ "purpose": [
+  "study_abroad"
+ ],
+ "domain": [
+  "study"
+ ],
+ "goal": "격 골격: dla mnie · dla wszystkich(생격) · nikogo(부정 생격)",
+ "expressions": [
+  "dobra",
+  "spoko",
+  "poproszę",
+  "no to"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Ej, ktoś ma zadanie?",
+   "rd": "에이, 크토시 마 자다니에?",
+   "ko": "야, 숙제 한 사람?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "ui": "bubble",
+   "at": "22:58"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Ja mam. A co?",
+   "rd": "야 맘. 아 초?",
+   "ko": "나 했어. 왜?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "ui": "bubble",
+   "at": "22:59"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Daj zdjęcie! Tylko dla mnie!",
+   "rd": "다이 즈디엥치에! 틸코 들라 므니에!",
+   "ko": "사진 줘! 나만 볼게!",
+   "note": "dla mnie = 나를 위해(생격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "ui": "bubble",
+   "at": "22:59"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Dobra... ale to jest grupa.",
+   "rd": "도브라... 알레 토 예스트 그루파.",
+   "ko": "알았어… 근데 여기 단톡방이야.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "ui": "bubble",
+   "at": "23:00"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Spoko, tu nikogo nie ma.",
+   "rd": "스포코, 투 니코고 니에 마.",
+   "ko": "괜찮아, 여기 아무도 없어.",
+   "note": "nikogo = 아무도(부정 생격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff",
+   "ui": "bubble",
+   "at": "23:00"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Wojtek... teraz każdy chce zdjęcie.",
+   "rd": "보이텍... 테라스 카즈디 흐체 즈디엥치에.",
+   "ko": "보이텍… 이제 다들 사진 달래.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "ui": "bubble",
+   "at": "23:03"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "No to jedno zdjęcie dla wszystkich!",
+   "rd": "노 토 예드노 즈디엥치에 들라 프시스트키흐!",
+   "ko": "그럼 모두한테 사진 한 장!",
+   "note": "dla wszystkich = 모두를 위해(생격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "ui": "bubble",
+   "at": "23:03"
+  },
+  {
+   "num": 8,
+   "speaker": "C",
+   "es": "Dzień dobry. Ja też poproszę.",
+   "rd": "지엔 도브리. 야 테슈 포프로셰.",
+   "ko": "안녕하세요. 저도 부탁해요.",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "polite",
+   "ui": "bubble",
+   "at": "23:05"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "ep": "r1_friends_a2",
+ "cast": {
+  "B": "kasia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Hej! Wiesz co? Mam imieniny."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Naprawdę? Wszystkiego najlepszego!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Dzięki! Masz czas? Chodź do mnie."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Jasne! A kto jeszcze będzie?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Nikt. Tylko ty, ja i moja mama."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "Super! To ile masz teraz lat?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "tsukkomi",
+     "To nie urodziny! To imieniny!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "To... ile lat ma twoje imię?"
+    ]
+   ]
+  }
+ }
+}
