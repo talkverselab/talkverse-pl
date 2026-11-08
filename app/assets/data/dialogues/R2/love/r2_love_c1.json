@@ -1,0 +1,195 @@
+{
+ "id": "r2_love_c1",
+ "level": "R2",
+ "island": "love",
+ "kind": "chat",
+ "title": "남는 표",
+ "emoji": "🎫",
+ "scene": "올라가 카시아가 못 오게 된 콘서트 표가 있다며 A 를 부른다. 그런데 그 표는 처음부터 카시아 것이 아니었다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ola"
+ },
+ "register": "반말(썸·채팅)",
+ "twist_type": "emotion",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "goal": "채팅 짧은 답: Chyba tak · Szczerze? · Serio? · No to",
+ "expressions": [
+  "chyba tak",
+  "szczerze?",
+  "serio?",
+  "no to"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Hej. Masz dziś czas?",
+   "rd": "헤이. 마슈 지시 차스?",
+   "ko": "안녕. 오늘 시간 있어?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "ui": "bubble",
+   "at": "18:40"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Chyba tak. A co?",
+   "rd": "히바 탁. 아 초?",
+   "ko": "아마도. 왜?",
+   "note": "chyba tak = 아마 그럴걸",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "ui": "bubble",
+   "at": "18:41"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Kasia nie może. Mam jej bilet na koncert.",
+   "rd": "카샤 니에 모제. 맘 예이 빌레트 나 콘체르트.",
+   "ko": "카시아가 못 온대. 걔 콘서트 표가 있어.",
+   "note": "bilet na koncert = 콘서트 표",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff",
+   "ui": "bubble",
+   "at": "18:41"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Szczerze? Ja nie wiem, kto to.",
+   "rd": "슈체제? 야 니에 비엠, 크토 토.",
+   "ko": "솔직히? 나 누군지 몰라.",
+   "note": "szczerze? = 솔직히?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "ui": "bubble",
+   "at": "18:43"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Serio? Nic?",
+   "rd": "세리오? 니츠?",
+   "ko": "진짜? 하나도?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "ui": "bubble",
+   "at": "18:43",
+   "stamp": "😂"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Nic a nic. Będę stać jak dziecko.",
+   "rd": "니츠 아 니츠. 벵데 스타치 약 지에츠코.",
+   "ko": "아예. 애처럼 멀뚱히 서 있을걸.",
+   "note": "nic a nic = 하나도 안",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "ui": "bubble",
+   "at": "18:44"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "No to dobrze. Ja też nie wiem.",
+   "rd": "노 토 도브제. 야 테슈 니에 비엠.",
+   "ko": "그럼 잘됐네. 나도 몰라.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "ui": "bubble",
+   "at": "18:44"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Co? To dlaczego chcesz iść?",
+   "rd": "초? 토 들라체고 흐체슈 이시치?",
+   "ko": "뭐? 그럼 왜 가고 싶은데?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi",
+   "ui": "bubble",
+   "at": "18:45"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "A ty jak myślisz? Ten bilet nie jest od Kasi.",
+   "rd": "아 티 약 미시리슈? 텐 빌레트 니에 예스트 오트 카시.",
+   "ko": "넌 왜일 것 같아? 그 표, 카시아 거 아니야.",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "shy",
+   "ui": "bubble",
+   "at": "18:49"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Olu... ty go kupiłaś? Dla mnie?",
+   "rd": "올루... 티 고 쿠피와시? 들라 므니에?",
+   "ko": "올라… 네가 산 거야? 나 주려고?",
+   "note": "Olu = 올라(부르는 꼴)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "ui": "bubble",
+   "at": "18:53"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "O dziewiątej. I przyjdź sam.",
+   "rd": "오 지에비옹테이. 이 프시이치 삼.",
+   "ko": "9시. 그리고 혼자 와.",
+   "note": "przyjdź = 와",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "O dziewiątej. I przyjdź sama.",
+   "emotion": "teasing",
+   "ui": "bubble",
+   "at": "18:53",
+   "rd_f": "오 지에비옹테이. 이 프시이치 사마."
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

@@ -1,0 +1,120 @@
+{
+ "ep": "r2_life_b4",
+ "cast": {
+  "B": "kuba"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Byłem u babci Kasi. Masakra."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "excited",
+      "Byłam u babci Kasi. Masakra."
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Masakra? Co się stało?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "No i ciasto, ciasto, jeszcze raz ciasto."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Wiadomo. Jeszcze jeden, jeszcze jeden!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Tak! Ty też to znasz?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "stiff",
+     "Każdy to zna. I co jeszcze?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "I zawsze: masz już dziewczynę?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "amused",
+      "I zawsze: masz już chłopaka?"
+     ]
+    ]
+   }
+  },
+  "8": {
+   "segs": [
+    [
+     "stiff",
+     "Wiem. Mnie też. Zawsze."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Ciebie? Czekaj... skąd ty ją znasz?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Bo to też moja babcia."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shout",
+     "Co?! Ty i Kasia...?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "No. A teraz ty też jesteś trochę rodzina."
+    ]
+   ]
+  }
+ }
+}

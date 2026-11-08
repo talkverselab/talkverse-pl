@@ -1,0 +1,180 @@
+{
+ "id": "r2_love_b2",
+ "level": "R2",
+ "island": "love",
+ "kind": "long",
+ "title": "자기야, 뭐 줄까?",
+ "emoji": "🍳",
+ "scene": "일요일 아침 카시아·올라네 부엌. 어제 올라에게서 배운 'kochanie' 를 A 가 '친구'라는 뜻인 줄 알고 쓴다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ola",
+  "C": "Kasia"
+ },
+ "register": "반말(친구)",
+ "twist_type": "slip",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "goal": "애칭 오해: Co słychać? · Jasne · kochanie",
+ "expressions": [
+  "co słychać?",
+  "jasne",
+  "chwila"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "es": "Hej, {name}! Co słychać?",
+   "rd": "헤이, {name}! 초 스위하치?",
+   "ko": "안녕, {name}! 잘 지내?",
+   "note": "co słychać? = 잘 지내?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Wszystko dobrze. A gdzie Ola?",
+   "rd": "프시스트코 도브제. 아 그지에 올라?",
+   "ko": "다 좋아. 올라는?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "es": "Ola? Teraz? Nigdy.",
+   "rd": "올라? 테라스? 니그디.",
+   "ko": "올라? 지금? 절대 안 일어나.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Jestem tu. I wszystko wiem, Kasiu.",
+   "rd": "예스템 투. 이 프시스트코 비엠, 카시우.",
+   "ko": "나 여기 있어. 다 들었어, 카시아.",
+   "note": "Kasiu = 카시아(부르는 꼴)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "O, hej! Dobrze wyglądasz.",
+   "rd": "오, 헤이! 도브제 비글롱다슈.",
+   "ko": "오, 안녕! 좋아 보이네.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Jasne, jasne. Ale dzięki.",
+   "rd": "야스네, 야스네. 알레 지엥키.",
+   "ko": "그래, 그래. 그래도 고마워.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Kochanie, chcesz coś? Robię śniadanie.",
+   "rd": "코하니에, 흐체슈 초시? 로비에 시니아다니에.",
+   "ko": "자기야, 뭐 줄까? 아침 만들어.",
+   "note": "kochanie = 자기야(연인끼리)",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 8,
+   "speaker": "C",
+   "es": "Co?! Kochanie?!",
+   "rd": "초?! 코하니에?!",
+   "ko": "뭐?! 자기야?!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Co? To znaczy: przyjaciel, nie?",
+   "rd": "초? 토 즈나치 프시야치엘, 니에?",
+   "ko": "왜? '친구'라는 뜻 아냐?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "es": "Kto ci to powiedział?",
+   "rd": "크토 치 토 포비에지아우?",
+   "ko": "누가 그래?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Ola. W nocy. Tak mi powiedziała.",
+   "rd": "올라. 브 노치. 탁 미 포비에지아와.",
+   "ko": "올라가. 밤에. 나한테 그렇게 말했어.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Kasiu... idź stąd. Na chwilę.",
+   "rd": "카시우... 이치 스통트. 나 흐필레.",
+   "ko": "카시아… 나가 있어. 잠깐만.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

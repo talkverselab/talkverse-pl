@@ -1,0 +1,200 @@
+{
+ "id": "r2_life_b2",
+ "level": "R2",
+ "island": "life",
+ "kind": "long",
+ "title": "나 뜨거워",
+ "emoji": "🛋️",
+ "scene": "엘리베이터 없는 건물로 이사하는 날. 소파를 나르다 지친 A 가 '덥다'를 잘못 말한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuba"
+ },
+ "register": "반말(친구)",
+ "twist_type": "slip",
+ "purpose": [
+  "daily",
+  "making_friends"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "Gorąco mi(덥다) vs Jestem gorący(섹시하다)",
+ "expressions": [
+  "czekaj",
+  "chwila",
+  "jasne"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Gotowy? Do góry!",
+   "rd": "고토비? 도 구리!",
+   "ko": "준비됐지? 위로!",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Gotowa? Do góry!",
+   "emotion": "excited",
+   "rd_f": "고토바? 도 구리!"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Kubo, ile jeszcze?",
+   "rd": "쿠보, 일레 예슈체?",
+   "ko": "쿠바, 얼마나 더 가?",
+   "note": "Kubo = 쿠바(부르는 꼴)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Jeszcze trochę. Zaraz koniec.",
+   "rd": "예슈체 트로헤. 자라스 코니에츠.",
+   "ko": "조금만 더. 곧 끝이야.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Tu nie ma windy?!",
+   "rd": "투 니에 마 빈디?!",
+   "ko": "여기 엘리베이터 없어?!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Nie ma. Ale to dobre dla ciebie.",
+   "rd": "니에 마. 알레 토 도브레 들라 치에비에.",
+   "ko": "없어. 근데 너한테 좋은 거야.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Czekaj, chwila. Nie mogę.",
+   "rd": "체카이, 흐필라. 니에 모게.",
+   "ko": "잠깐, 잠깐만. 못 하겠어.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Co jest? Zmęczony?",
+   "rd": "초 예스트? 즈멩초니?",
+   "ko": "왜? 지쳤어?",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Co jest? Zmęczona?",
+   "emotion": "teasing",
+   "rd_f": "초 예스트? 즈멩초나?"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Nie. Jestem gorący. Bardzo gorący.",
+   "rd": "니에. 예스템 고롱치. 바르조 고롱치.",
+   "ko": "아니. 나 섹시해. 엄청 섹시해.",
+   "note": "Jestem gorący = 나 섹시해(오해) / Gorąco mi = 더워",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": true,
+   "flags": [],
+   "es_f": "Nie. Jestem gorąca. Bardzo gorąca.",
+   "emotion": "annoyed",
+   "rd_f": "니에. 예스템 고롱차. 바르조 고롱차."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "No jasne! Wiem, wiem.",
+   "rd": "노 야스네! 비엠, 비엠.",
+   "ko": "당연하지! 알아, 알아.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Co? Co ja powiedziałem?",
+   "rd": "초? 초 야 포비에지아웸?",
+   "ko": "뭐? 내가 뭐라고 했는데?",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Co? Co ja powiedziałam?",
+   "emotion": "surprised",
+   "rd_f": "초? 초 야 포비에지아왐?"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Mówi się: gorąco mi. A ty powiedziałeś coś innego.",
+   "rd": "무비 시엥 고롱초 미. 아 티 포비에지아웨시 초시 인네고.",
+   "ko": "'gorąco mi(더워)'라고 하는 거야. 넌 다른 말 했어.",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Mówi się: gorąco mi. A ty powiedziałaś coś innego.",
+   "emotion": "amused",
+   "rd_f": "무비 시엥 고롱초 미. 아 티 포비에지아와시 초시 인네고."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Patrz. Ta dziewczyna z góry chyba też tak myśli.",
+   "rd": "파트슈. 타 지에프치나 즈 구리 히바 테슈 탁 미시리.",
+   "ko": "봐. 위층 저 여자도 그렇게 생각하나 봐.",
+   "note": "patrz = 봐",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

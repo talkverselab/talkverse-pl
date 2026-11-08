@@ -1,0 +1,105 @@
+{
+ "ep": "r2_love_b2",
+ "cast": {
+  "B": "ola",
+  "C": "kasia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Hej, {name}! Co słychać?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Wszystko dobrze. A gdzie Ola?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Ola? Teraz? Nigdy."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Jestem tu. I wszystko wiem, Kasiu."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "O, hej! Dobrze wyglądasz."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Jasne, jasne. Ale dzięki."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Kochanie, chcesz coś? Robię śniadanie."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shout",
+     "Co?! Kochanie?!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Co? To znaczy: przyjaciel, nie?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Kto ci to powiedział?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "neutral",
+     "Ola. W nocy. Tak mi powiedziała."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Kasiu... idź stąd. Na chwilę."
+    ]
+   ]
+  }
+ }
+}

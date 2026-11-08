@@ -1,0 +1,104 @@
+{
+ "ep": "r2_love_c3",
+ "cast": {
+  "B": "ola"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Ej. Jest problem."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Jaki problem?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Kasia myśli, że dziś to randka. Ty i ja."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Co? Dlaczego?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Nie wiem. Powiedziałam jej, że nic nie ma."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "No i co?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Powiedziała babci. A potem wszystkim."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shout",
+     "Jak to wszystkim?!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shout",
+     "Tak. U babci już jest tort. Na wesele."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Na wesele?! A gdzie randka?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "No właśnie. I co teraz?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Wiesz co? Chodź. Niech będzie randka. Dla babci."
+    ]
+   ]
+  }
+ }
+}

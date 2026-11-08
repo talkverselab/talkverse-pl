@@ -1,0 +1,104 @@
+{
+ "ep": "r2_love_c1",
+ "cast": {
+  "B": "ola"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Hej. Masz dziś czas?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Chyba tak. A co?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "stiff",
+     "Kasia nie może. Mam jej bilet na koncert."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Szczerze? Ja nie wiem, kto to."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Serio? Nic?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Nic a nic. Będę stać jak dziecko."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "No to dobrze. Ja też nie wiem."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Co? To dlaczego chcesz iść?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "A ty jak myślisz? Ten bilet nie jest od Kasi."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Olu... ty go kupiłaś? Dla mnie?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "O dziewiątej. I przyjdź sam."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "teasing",
+      "O dziewiątej. I przyjdź sama."
+     ]
+    ]
+   }
+  }
+ }
+}

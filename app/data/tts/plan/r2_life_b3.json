@@ -1,0 +1,104 @@
+{
+ "ep": "r2_life_b3",
+ "cast": {
+  "B": "kuba"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "surprised",
+     "Kubo... dlaczego wszystko tu jest różowe?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Wszystko? Daj zobaczyć."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Moje koszule! Całe białe!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Ojej. To chyba moja skarpetka. Ta czerwona."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Jedna skarpetka? Na wszystko?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Spoko, wiem, co robić. Daj mi to."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Kubo, nie. Ty zawsze tak mówisz..."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "stiff",
+     "Luz. Patrz."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shout",
+     "Teraz wszystko jest różowe. Moje, twoje, ręce, nawet ty!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Wiem. Dobrze mi w tym, nie?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "Kubo, a cały dom to widzi."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "No i co? Teraz różowe to nowe białe."
+    ]
+   ]
+  }
+ }
+}

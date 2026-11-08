@@ -1,0 +1,116 @@
+{
+ "ep": "r2_life_c1",
+ "cast": {
+  "B": "kuba"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Hej, co tam? Gdzie jesteś?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "W domu. Jestem chory."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "sad",
+      "W domu. Jestem chora."
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Serio? Co ci jest?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "Głowa i wszystko."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Masakra. Masz coś w domu?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "Nic. Tylko mnie."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Spoko. Daj mi godzinę."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Godzinę? Na co?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Mama robi rosół. Mówi, że dla ciebie też."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "I mówi, że teraz jesteś jej dzieckiem."
+    ],
+    [
+     "amused",
+     "Sorry, mama tak ma."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "sad",
+     "Kubo... chyba płaczę."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Spoko. To gorączka."
+    ]
+   ]
+  }
+ }
+}

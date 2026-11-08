@@ -1,0 +1,181 @@
+{
+ "id": "r2_life_b3",
+ "level": "R2",
+ "island": "life",
+ "kind": "long",
+ "title": "분홍은 새로운 흰색",
+ "emoji": "🧺",
+ "scene": "기숙사 세탁실. A 의 흰 셔츠가 전부 분홍이 됐다. 쿠바가 고치겠다고 나선다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuba"
+ },
+ "register": "반말(친구)",
+ "twist_type": "chaos",
+ "purpose": [
+  "daily",
+  "making_friends"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "수습 반말: Ojej · Luz · No i co?",
+ "expressions": [
+  "ojej",
+  "spoko",
+  "luz",
+  "no i co?"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Kubo... dlaczego wszystko tu jest różowe?",
+   "rd": "쿠보... 들라체고 프시스트코 투 예스트 루조베?",
+   "ko": "쿠바… 왜 다 분홍색이야?",
+   "note": "Kubo = 쿠바(부르는 꼴)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Wszystko? Daj zobaczyć.",
+   "rd": "프시스트코? 다이 조바치치.",
+   "ko": "다? 보여 줘.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Moje koszule! Całe białe!",
+   "rd": "모예 코슐레! 차웨 비아웨!",
+   "ko": "내 셔츠들! 새하얀 거였는데!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Ojej. To chyba moja skarpetka. Ta czerwona.",
+   "rd": "오예이. 토 히바 모야 스카르페트카. 타 체르보나.",
+   "ko": "어머. 아마 내 양말이야. 그 빨간 거.",
+   "note": "ojej = 어머/아이고",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Jedna skarpetka? Na wszystko?",
+   "rd": "예드나 스카르페트카? 나 프시스트코?",
+   "ko": "양말 한 짝이? 전부를?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Spoko, wiem, co robić. Daj mi to.",
+   "rd": "스포코, 비엠, 초 로비치. 다이 미 토.",
+   "ko": "괜찮아, 방법 알아. 이리 줘.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Kubo, nie. Ty zawsze tak mówisz...",
+   "rd": "쿠보, 니에. 티 자프셰 탁 무비슈...",
+   "ko": "쿠바, 안 돼. 너 맨날 그렇게 말하잖아…",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Luz. Patrz.",
+   "rd": "루스. 파트슈.",
+   "ko": "편하게 있어. 봐 봐.",
+   "note": "luz = 편하게/괜찮아",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Teraz wszystko jest różowe. Moje, twoje, ręce, nawet ty!",
+   "rd": "테라스 프시스트코 예스트 루조베. 모예, 트포예, 렝체, 나베트 티!",
+   "ko": "이젠 다 분홍이야. 내 거, 네 거, 손, 너까지!",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Wiem. Dobrze mi w tym, nie?",
+   "rd": "비엠. 도브제 미 프 팀, 니에?",
+   "ko": "알아. 나 잘 어울리지 않아?",
+   "note": "dobrze mi w tym = 나한테 잘 어울려",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Kubo, a cały dom to widzi.",
+   "rd": "쿠보, 아 차위 돔 토 비지.",
+   "ko": "쿠바, 기숙사 사람들 다 보고 있어.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "No i co? Teraz różowe to nowe białe.",
+   "rd": "노 이 초? 테라스 루조베 토 노베 비아웨.",
+   "ko": "그래서 뭐? 분홍이 새로운 흰색이야.",
+   "note": "no i co? = 그래서 뭐?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

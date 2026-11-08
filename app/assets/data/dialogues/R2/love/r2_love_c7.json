@@ -1,0 +1,209 @@
+{
+ "id": "r2_love_c7",
+ "level": "R2",
+ "island": "love",
+ "kind": "chat",
+ "title": "기차는 아직 서 있는데",
+ "emoji": "🚆",
+ "scene": "올라가 한 달 동안 다른 도시로 떠나는 아침, 역에서 문자가 온다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ola"
+ },
+ "register": "반말(썸·채팅)",
+ "twist_type": "emotion",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "goal": "작별 채팅: Zaraz · Trzymaj się · Pa · Tęsknię",
+ "expressions": [
+  "zaraz",
+  "trzymaj się",
+  "pa",
+  "tęsknię"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Jestem na dworcu. Zaraz mnie nie ma.",
+   "rd": "예스템 나 드보르추. 자라스 므니에 니에 마.",
+   "ko": "역이야. 곧 떠나.",
+   "note": "zaraz = 곧",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff",
+   "ui": "bubble",
+   "at": "07:50"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Już? Myślałem, że o dziewiątej.",
+   "rd": "유슈? 미시라웸, 제 오 지에비옹테이.",
+   "ko": "벌써? 9시인 줄 알았는데.",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Już? Myślałam, że o dziewiątej.",
+   "emotion": "surprised",
+   "ui": "bubble",
+   "at": "07:51",
+   "rd_f": "유슈? 미시라왐, 제 오 지에비옹테이."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Mówiłam ci. Nie słuchasz mnie.",
+   "rd": "무비왐 치. 니에 스우하슈 므니에.",
+   "ko": "말했잖아. 내 말 안 듣지.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "ui": "bubble",
+   "at": "07:51"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Słucham. Zawsze.",
+   "rd": "스우함. 자프셰.",
+   "ko": "듣고 있어. 항상.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "ui": "bubble",
+   "at": "07:52"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Cały miesiąc, wiesz?",
+   "rd": "차위 미에시옹츠, 비에슈?",
+   "ko": "한 달 내내야, 알아?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad",
+   "ui": "bubble",
+   "at": "07:53"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Wiem. Kto teraz będzie mi mówić, że jestem głupek?",
+   "rd": "비엠. 크토 테라스 벵지에 미 무비치, 제 예스템 그우펙?",
+   "ko": "알아. 이제 누가 나한테 바보라고 해 줘?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "ui": "bubble",
+   "at": "07:53"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Kasia. Ona też to lubi.",
+   "rd": "카샤. 오나 테슈 토 루비.",
+   "ko": "카시아. 걔도 그거 좋아해.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "ui": "bubble",
+   "at": "07:54",
+   "stamp": "😏"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Dobra, czas na mnie.",
+   "rd": "도브라, 차스 나 므니에.",
+   "ko": "그래, 갈 시간이야.",
+   "note": "czas na mnie = 나 갈 시간이야",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff",
+   "ui": "bubble",
+   "at": "07:58"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Trzymaj się. Pa.",
+   "rd": "트시마이 시엥. 파.",
+   "ko": "잘 지내. 안녕.",
+   "note": "trzymaj się = 잘 지내",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "ui": "bubble",
+   "at": "07:58"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Tęsknię.",
+   "rd": "텡스크니에.",
+   "ko": "보고 싶어.",
+   "note": "tęsknię = 보고 싶어",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "shy",
+   "ui": "bubble",
+   "at": "08:01"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "A pociąg jeszcze stoi.",
+   "rd": "아 포치옹크 예슈체 스토이.",
+   "ko": "기차는 아직 서 있는데.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "ui": "bubble",
+   "at": "08:01"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Ja też. Od wczoraj.",
+   "rd": "야 테슈. 오트 프초라이.",
+   "ko": "나도. 어제부터.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "ui": "bubble",
+   "at": "08:02"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

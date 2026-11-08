@@ -1,0 +1,199 @@
+{
+ "id": "r2_life_c3",
+ "level": "R2",
+ "island": "life",
+ "kind": "chat",
+ "title": "어머니를 사랑해요",
+ "emoji": "💌",
+ "scene": "다 나은 A 가 쿠바 엄마에게 수프 고맙다는 말을 전해 달라는데, 한 단어를 빼먹는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuba"
+ },
+ "register": "반말(친구·채팅)",
+ "twist_type": "slip",
+ "purpose": [
+  "daily",
+  "making_friends"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "감사 전하기: Powiedz mamie · Wiadomo · ją / jej",
+ "expressions": [
+  "spoko",
+  "super",
+  "wiadomo"
+ ],
+ "tags": [
+  "callback:r2_life_c1"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Kubo, powiedz mamie: dziękuję! Już jestem zdrowy.",
+   "rd": "쿠보, 포비에츠 마미에 지엥쿠예! 유슈 예스템 즈드로비.",
+   "ko": "쿠바, 어머니께 고맙다고 전해 줘! 나 이제 다 나았어.",
+   "note": "powiedz mamie = 엄마한테 말해 줘",
+   "tags": [
+    "callback:r2_life_c1",
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Kubo, powiedz mamie: dziękuję! Już jestem zdrowa.",
+   "emotion": "cheerful",
+   "ui": "bubble",
+   "at": "19:00",
+   "rd_f": "쿠보, 포비에츠 마미에 지엥쿠예! 유슈 예스템 즈드로바."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Spoko. A jak? Dobre?",
+   "rd": "스포코. 아 약? 도브레?",
+   "ko": "오케이. 어땠어? 맛있었어?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "ui": "bubble",
+   "at": "19:02"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Bardzo! Najlepsze w moim życiu.",
+   "rd": "바르조! 나이레프셰 브 모임 지치우.",
+   "ko": "엄청! 인생 최고였어.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "ui": "bubble",
+   "at": "19:02"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Mama mówi: super. Co jeszcze lubisz?",
+   "rd": "마마 무비 수페르. 초 예슈체 루비슈?",
+   "ko": "엄마가 '잘됐다'래. 또 뭐 좋아해?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "ui": "bubble",
+   "at": "19:04"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Wszystko. Pierogi też.",
+   "rd": "프시스트코. 피에로기 테슈.",
+   "ko": "다. 피에로기도.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "ui": "bubble",
+   "at": "19:04"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Wiadomo. Coś jeszcze jej powiedzieć?",
+   "rd": "비아도모. 초시 예슈체 예이 포비에지에치?",
+   "ko": "당연하지. 엄마한테 또 할 말 있어?",
+   "note": "wiadomo = 뻔하지/당연하지",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "ui": "bubble",
+   "at": "19:05"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Tak! Powiedz jej, że ją kocham.",
+   "rd": "탁! 포비에츠 예이, 제 용 코함.",
+   "ko": "응! 사랑한다고 전해 줘.",
+   "note": "ją = 그녀를 / jej zupę = 그녀의 수프를",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "excited",
+   "ui": "bubble",
+   "at": "19:05"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Ją? Czy jej zupę?",
+   "rd": "용? 치 예이 주페?",
+   "ko": "엄마를? 아니면 엄마 수프를?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi",
+   "ui": "bubble",
+   "at": "19:06"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "No zupę! Oczywiście, że zupę!",
+   "rd": "노 주페! 오치비시치에, 제 주페!",
+   "ko": "수프지! 당연히 수프지!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "ui": "bubble",
+   "at": "19:06",
+   "stamp": "😱"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Za późno. Mama już wie.",
+   "rd": "자 푸즈노. 마마 유슈 비에.",
+   "ko": "늦었어. 엄마 벌써 알아.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "ui": "bubble",
+   "at": "19:07"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Mama mówi: ja ciebie też. A tata chce wiedzieć, kim jesteś.",
+   "rd": "마마 무비 야 치에비에 테슈. 아 타타 흐체 비에지에치, 킴 예스테시.",
+   "ko": "엄마가 '나도'래. 아빠는 너 누구냐고 묻고.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "ui": "bubble",
+   "at": "19:08"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

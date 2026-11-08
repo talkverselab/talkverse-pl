@@ -1,0 +1,190 @@
+{
+ "id": "r2_love_c5",
+ "level": "R2",
+ "island": "love",
+ "kind": "chat",
+ "title": "지루한 얘기 해 줘",
+ "emoji": "🌙",
+ "scene": "새벽에 잠이 안 온다는 올라가 A 에게 지루한 얘기를 해 달라고 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ola"
+ },
+ "register": "반말(썸·채팅)",
+ "twist_type": "emotion",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "goal": "밤 채팅: Co jest? · Dobra · Masakra · Nic z tego",
+ "expressions": [
+  "masakra",
+  "dobra",
+  "co jest"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Nie mogę spać.",
+   "rd": "니에 모게 스파치.",
+   "ko": "잠이 안 와.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad",
+   "ui": "bubble",
+   "at": "00:52"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Ja też nie. Co jest?",
+   "rd": "야 테슈 니에. 초 예스트?",
+   "ko": "나도. 무슨 일 있어?",
+   "note": "co jest? = 무슨 일이야?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "ui": "bubble",
+   "at": "00:53"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Nic. Powiedz mi coś nudnego.",
+   "rd": "니츠. 포비에츠 미 초시 누드네고.",
+   "ko": "아무것도. 지루한 얘기 좀 해 줘.",
+   "note": "nudny = 지루한",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff",
+   "ui": "bubble",
+   "at": "00:53"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Nudnego? Dobra. Dziś cały dzień nic.",
+   "rd": "누드네고? 도브라. 지시 차위 지엔 니츠.",
+   "ko": "지루한 거? 좋아. 오늘 하루 종일 아무것도 안 했어.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "ui": "bubble",
+   "at": "00:54"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "I co jeszcze?",
+   "rd": "이 초 예슈체?",
+   "ko": "그리고 또?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "ui": "bubble",
+   "at": "00:54"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Potem jeszcze trochę nic.",
+   "rd": "포템 예슈체 트로헤 니츠.",
+   "ko": "그다음엔 아무것도 조금 더.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "ui": "bubble",
+   "at": "00:55"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Masakra. Mów, mów.",
+   "rd": "마사크라. 무프, 무프.",
+   "ko": "최악이다. 계속해, 계속.",
+   "note": "masakra = 끔찍해",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "ui": "bubble",
+   "at": "00:55",
+   "stamp": "😴"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Potem noc. I nic. Koniec.",
+   "rd": "포템 노츠. 이 니츠. 코니에츠.",
+   "ko": "그다음엔 밤. 그리고 아무것도. 끝.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "ui": "bubble",
+   "at": "00:56"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Nic z tego. Teraz myślę o tobie. Jeszcze bardziej.",
+   "rd": "니츠 스 테고. 테라스 미시레 오 토비에. 예슈체 바르지에이.",
+   "ko": "소용없어. 이제 네 생각 나. 더 많이.",
+   "note": "nic z tego = 소용없어",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "shy",
+   "ui": "bubble",
+   "at": "00:59"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Olu... to ja też nie mogę spać.",
+   "rd": "올루... 토 야 테슈 니에 모게 스파치.",
+   "ko": "올라… 그럼 나도 잠 못 자.",
+   "note": "Olu = 올라(부르는 꼴)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "ui": "bubble",
+   "at": "01:01"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "To dobrze. Dobranoc. Nie śpij.",
+   "rd": "토 도브제. 도브라노츠. 니에 시피.",
+   "ko": "잘됐네. 잘 자. 자지 마.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "ui": "bubble",
+   "at": "01:01"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

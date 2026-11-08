@@ -1,0 +1,220 @@
+{
+ "id": "r2_love_c4",
+ "level": "R2",
+ "island": "love",
+ "kind": "chat",
+ "title": "금요일 데이트 상대",
+ "emoji": "👗",
+ "scene": "올라가 금요일 데이트에 입을 옷을 골라 달라고 사진 두 장을 보낸다. A 는 괜히 서운하다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ola"
+ },
+ "register": "반말(썸·채팅)",
+ "twist_type": "reveal",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "goal": "질투 숨기기 채팅: Aha · Super · Czekaj · Serio?",
+ "expressions": [
+  "super",
+  "fajny",
+  "głupek",
+  "czekaj",
+  "serio?"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Pomożesz? Która? Pierwsza czy druga?",
+   "rd": "포모제슈? 크투라? 피에르프샤 치 드루가?",
+   "ko": "도와줘. 어느 거? 첫 번째 아니면 두 번째?",
+   "note": "która? = 어느 거?(여성)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "ui": "bubble",
+   "at": "20:15"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "A na co?",
+   "rd": "아 나 초?",
+   "ko": "뭐 하는데?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "ui": "bubble",
+   "at": "20:16"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Mam randkę. W piątek.",
+   "rd": "맘 란트케. 프 피옹텍.",
+   "ko": "데이트 있어. 금요일에.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "ui": "bubble",
+   "at": "20:16"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "A... z kim?",
+   "rd": "아... 스 킴?",
+   "ko": "아… 누구랑?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [
+    "jealousy"
+   ],
+   "emotion": "stiff",
+   "ui": "bubble",
+   "at": "20:18"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Z facetem. Fajny. Trochę głupek.",
+   "rd": "스 파체템. 파이니. 트로헤 그우펙.",
+   "ko": "남자랑. 괜찮은 애야. 좀 바보고.",
+   "note": "fajny = 멋진/괜찮은",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "ui": "bubble",
+   "at": "20:18"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "No. Super.",
+   "rd": "노. 수페르.",
+   "ko": "아. 좋겠네.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff",
+   "ui": "bubble",
+   "at": "20:19"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Co, jesteś zły?",
+   "rd": "초, 예스테시 즈위?",
+   "ko": "뭐야, 삐졌어?",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Co, jesteś zła?",
+   "emotion": "teasing",
+   "ui": "bubble",
+   "at": "20:19",
+   "rd_f": "초, 예스테시 즈와?"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Nie. Druga. W drugiej wyglądasz bardzo dobrze.",
+   "rd": "니에. 드루가. 브 드루기에이 비글롱다슈 바르조 도브제.",
+   "ko": "아니. 두 번째. 두 번째가 잘 어울려.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff",
+   "ui": "bubble",
+   "at": "20:21"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Tylko dobrze?",
+   "rd": "틸코 도브제?",
+   "ko": "잘 어울리기만 해?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "ui": "bubble",
+   "at": "20:21"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Bardzo dobrze. Ten facet ma szczęście.",
+   "rd": "바르조 도브제. 텐 파체트 마 슈쳉시치에.",
+   "ko": "엄청. 그 남자 운 좋네.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad",
+   "ui": "bubble",
+   "at": "20:23"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Wiem. Ten głupek to ty. W piątek o siódmej.",
+   "rd": "비엠. 텐 그우펙 토 티. 프 피옹텍 오 시우드메이.",
+   "ko": "알아. 그 바보가 너야. 금요일 7시.",
+   "note": "głupek = 바보(애칭)",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "segs": [
+    [
+     "teasing",
+     "Wiem."
+    ],
+    [
+     "shy",
+     "Ten głupek to ty. W piątek o siódmej."
+    ]
+   ],
+   "ui": "bubble",
+   "at": "20:23"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Czekaj. Serio? Ja?",
+   "rd": "체카이. 세리오? 야?",
+   "ko": "잠깐. 진짜? 나?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "ui": "bubble",
+   "at": "20:24"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

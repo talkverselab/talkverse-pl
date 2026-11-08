@@ -1,0 +1,104 @@
+{
+ "ep": "r2_life_c3",
+ "cast": {
+  "B": "kuba"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Kubo, powiedz mamie: dziękuję! Już jestem zdrowy."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "cheerful",
+      "Kubo, powiedz mamie: dziękuję! Już jestem zdrowa."
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Spoko. A jak? Dobre?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "Bardzo! Najlepsze w moim życiu."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Mama mówi: super. Co jeszcze lubisz?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Wszystko. Pierogi też."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Wiadomo. Coś jeszcze jej powiedzieć?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "Tak! Powiedz jej, że ją kocham."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Ją? Czy jej zupę?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "No zupę! Oczywiście, że zupę!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Za późno. Mama już wie."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Mama mówi: ja ciebie też. A tata chce wiedzieć, kim jesteś."
+    ]
+   ]
+  }
+ }
+}

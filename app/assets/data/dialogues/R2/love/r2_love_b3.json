@@ -1,0 +1,195 @@
+{
+ "id": "r2_love_b3",
+ "level": "R2",
+ "island": "love",
+ "kind": "long",
+ "title": "열 셀 동안",
+ "emoji": "🌅",
+ "scene": "해 질 녘 비스와 강변. 올라가 처음으로 둘이 같이 찍겠다며 셀프타이머를 맞춘다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ola"
+ },
+ "register": "반말(썸)",
+ "twist_type": "chaos",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "goal": "급한 반말 명령: Stań · Patrz · Nie ruszaj się · O matko",
+ "expressions": [
+  "patrz",
+  "o matko",
+  "dobra"
+ ],
+ "tags": [
+  "callback:r2_love_b1"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Chodź tu. Światło jest dobre.",
+   "rd": "호치 투. 시피아트워 예스트 도브레.",
+   "ko": "이리 와. 빛이 좋아.",
+   "note": "callback: 빛이 좋아서",
+   "tags": [
+    "callback:r2_love_b1"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Zawsze ja. A ty, Olu?",
+   "rd": "자프셰 야. 아 티, 올루?",
+   "ko": "맨날 나야. 넌, 올라?",
+   "note": "Olu = 올라(부르는 꼴)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Dobra. Dziś ja i ty. Razem.",
+   "rd": "도브라. 지시 야 이 티. 라젬.",
+   "ko": "좋아. 오늘은 너랑 나. 같이.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Już! Idę, idę! Patrz tu!",
+   "rd": "유슈! 이데, 이데! 파트슈 투!",
+   "ko": "됐다! 간다, 간다! 여기 봐!",
+   "note": "patrz = 봐",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Olu, aparat idzie sam!",
+   "rd": "올루, 아파라트 이지에 삼!",
+   "ko": "올라, 카메라가 혼자 가!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Co? Nie, nie, nie!",
+   "rd": "초? 니에, 니에, 니에!",
+   "ko": "뭐? 안 돼, 안 돼!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Czekaj, czekaj! Już go mam...",
+   "rd": "체카이, 체카이! 유슈 고 맘...",
+   "ko": "잠깐, 잠깐! 거의 잡았…",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Mam go! Ale jestem w wodzie! Facet robi mi zdjęcie! I drugi!",
+   "rd": "맘 고! 알레 예스템 브 보지에! 파체트 로비 미 즈디엥치에! 이 드루기!",
+   "ko": "잡았다! 근데 나 물속이야! 어떤 남자가 날 찍어! 또 한 명도!",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "O matko! Ty jesteś cały w wodzie!",
+   "rd": "오 마트코! 티 예스테시 차위 브 보지에!",
+   "ko": "세상에! 너 홀딱 젖었어!",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "O matko! Ty jesteś cała w wodzie!",
+   "segs": [
+    [
+     "surprised",
+     "O matko!"
+    ],
+    [
+     "amused",
+     "Ty jesteś cały w wodzie!"
+    ]
+   ],
+   "segs_f": [
+    [
+     "surprised",
+     "O matko!"
+    ],
+    [
+     "amused",
+     "Ty jesteś cała w wodzie!"
+    ]
+   ],
+   "rd_f": "오 마트코! 티 예스테시 차와 브 보지에!"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "A twoje zdjęcie? Jest?",
+   "rd": "아 트포예 즈디엥치에? 예스트?",
+   "ko": "네 사진은? 찍혔어?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Jest. Najlepsze w moim życiu. Nie ruszaj się, jeszcze jedno.",
+   "rd": "예스트. 나이레프셰 브 모임 지치우. 니에 루샤이 시엥, 예슈체 예드노.",
+   "ko": "찍혔어. 내 인생 최고야. 움직이지 마, 한 장 더.",
+   "note": "nie ruszaj się = 움직이지 마",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

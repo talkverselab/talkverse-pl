@@ -1,0 +1,116 @@
+{
+ "ep": "r2_love_c4",
+ "cast": {
+  "B": "ola"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Pomożesz? Która? Pierwsza czy druga?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "A na co?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "Mam randkę. W piątek."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "stiff",
+     "A... z kim?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Z facetem. Fajny. Trochę głupek."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "stiff",
+     "No. Super."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Co, jesteś zły?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "teasing",
+      "Co, jesteś zła?"
+     ]
+    ]
+   }
+  },
+  "8": {
+   "segs": [
+    [
+     "stiff",
+     "Nie. Druga. W drugiej wyglądasz bardzo dobrze."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Tylko dobrze?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "sad",
+     "Bardzo dobrze. Ten facet ma szczęście."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Wiem."
+    ],
+    [
+     "shy",
+     "Ten głupek to ty. W piątek o siódmej."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "surprised",
+     "Czekaj. Serio? Ja?"
+    ]
+   ]
+  }
+ }
+}

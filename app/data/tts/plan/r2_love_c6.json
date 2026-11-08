@@ -1,0 +1,104 @@
+{
+ "ep": "r2_love_c6",
+ "cast": {
+  "B": "ola"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "flustered",
+     "Pomożesz? Jak się robi pierogi?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "teasing",
+     "Ty? Pierogi? Serio?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Dla ciebie. Za godzinę tu jesteś!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Spoko. Mąka, ręce i trochę czasu."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Mąka jest tu, tam, na mnie..."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Haha. A pierogi?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Czekaj. Coś jest nie tak."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shout",
+     "Coś się pali! Sąsiad tu jest! Jego pies ma pierogi! Mama wszystko widzi!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "O matko. Ile zostało?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "sad",
+     "Jeden. Mały i trochę czarny."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Daj spokój. Jestem pod twoim domem. Mam pierogi od mamy."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Ale ten czarny jest mój. Bo twój."
+    ]
+   ]
+  }
+ }
+}

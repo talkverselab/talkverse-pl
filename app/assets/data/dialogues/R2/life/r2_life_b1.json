@@ -1,0 +1,169 @@
+{
+ "id": "r2_life_b1",
+ "level": "R2",
+ "island": "life",
+ "kind": "long",
+ "title": "조금만 시킬게",
+ "emoji": "🥟",
+ "scene": "쿠바가 단골 우유 식당(bar mleczny)에서 '조금만' 시키겠다는데 테이블이 모자란다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuba"
+ },
+ "register": "반말(친구)",
+ "twist_type": "chaos",
+ "purpose": [
+  "daily",
+  "making_friends"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "음식 권하기: Dasz radę · Smacznego · Spoko",
+ "expressions": [
+  "spoko",
+  "dasz radę",
+  "smacznego",
+  "dobra"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Dziś ja. Ty nic nie mówisz.",
+   "rd": "지시 야. 티 니츠 니에 무비슈.",
+   "ko": "오늘은 내가 시켜. 넌 아무 말 하지 마.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Dobra. Ale trochę, jestem po obiedzie.",
+   "rd": "도브라. 알레 트로헤, 예스템 포 오비에지에.",
+   "ko": "알았어. 근데 조금만, 나 점심 먹었어.",
+   "note": "po obiedzie = 점심 먹은 뒤",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Spoko. Trochę. Pierogi...",
+   "rd": "스포코. 트로헤. 피에로기...",
+   "ko": "걱정 마. 조금. 피에로기…",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Kubo, to już dużo.",
+   "rd": "쿠보, 토 유슈 두조.",
+   "ko": "쿠바, 그거면 충분해.",
+   "note": "Kubo = 쿠바(부르는 꼴)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "...i jeszcze pierogi. Inne. Dla ciebie.",
+   "rd": "...이 예슈체 피에로기. 인네. 들라 치에비에.",
+   "ko": "…피에로기 또. 다른 걸로. 네 거.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Dla mnie? Kubo, nie!",
+   "rd": "들라 므니에? 쿠보, 니에!",
+   "ko": "내 거? 쿠바, 안 돼!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Dasz radę. I naleśniki.",
+   "rd": "다슈 라데. 이 날레시니키.",
+   "ko": "할 수 있어. 그리고 팬케이크.",
+   "note": "dasz radę = 넌 할 수 있어",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Kubo! Już nie ma miejsca!",
+   "rd": "쿠보! 유슈 니에 마 미에이스차!",
+   "ko": "쿠바! 이제 놓을 데가 없어!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Spoko. Tam jest drugi stół. I zaraz będzie deser!",
+   "rd": "스포코. 탐 예스트 드루기 스투우. 이 자라스 벵지에 데세르!",
+   "ko": "괜찮아. 저기 테이블 하나 더 있어. 그리고 곧 디저트도 나와!",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Kubo, każdy to widzi. A ty... nic?",
+   "rd": "쿠보, 카즈디 토 비지. 아 티... 니츠?",
+   "ko": "쿠바, 다들 보고 있어. 근데 너는… 안 먹어?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Ja? Nie. Jestem po obiedzie. Smacznego!",
+   "rd": "야? 니에. 예스템 포 오비에지에. 스마치네고!",
+   "ko": "나? 아니. 나 점심 먹었어. 맛있게 먹어!",
+   "note": "smacznego = 맛있게 먹어",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

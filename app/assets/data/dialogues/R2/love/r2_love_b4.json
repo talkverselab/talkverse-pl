@@ -1,0 +1,178 @@
+{
+ "id": "r2_love_b4",
+ "level": "R2",
+ "island": "love",
+ "kind": "long",
+ "title": "종점까지",
+ "emoji": "🚋",
+ "scene": "밤 트램. 올라는 늘 종점 근처에 산다며 A 보다 늦게 내린다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ola"
+ },
+ "register": "반말(썸)",
+ "twist_type": "reveal",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "goal": "밤 트램 대화: Spoko · Czekaj · prawda?",
+ "expressions": [
+  "spoko",
+  "czekaj"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Twój przystanek zaraz.",
+   "rd": "트푸이 프시스타넥 자라스.",
+   "ko": "네 정류장 곧이야.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "A twój?",
+   "rd": "아 트푸이?",
+   "ko": "네 건?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Mój? Daleko. Na samym końcu.",
+   "rd": "무이? 달레코. 나 사밈 콘추.",
+   "ko": "내 거? 멀어. 맨 끝.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Zawsze tak daleko? Sama?",
+   "rd": "자프셰 탁 달레코? 사마?",
+   "ko": "맨날 그렇게 멀리? 혼자?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Spoko. Lubię tramwaj w nocy.",
+   "rd": "스포코. 루비에 트람바이 브 노치.",
+   "ko": "괜찮아. 밤 트램 좋아해.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Czekaj... Ty mieszkasz z Kasią, prawda?",
+   "rd": "체카이... 티 미에슈카슈 스 카시옹, 프라브다?",
+   "ko": "잠깐… 너 카시아랑 살지, 그치?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "No... tak. A co?",
+   "rd": "노... 탁. 아 초?",
+   "ko": "응… 그런데. 왜?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "A twój dom jest przy Rynku. Tam, gdzie wsiadłaś.",
+   "rd": "아 트푸이 돔 예스트 프시 린쿠. 탐, 그지에 프시아드와시.",
+   "ko": "근데 카시아는 리넥 옆에 살잖아. 네가 탄 데.",
+   "note": "wsiadłaś = 네가 탔다(여성)",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Nie patrz tak na mnie.",
+   "rd": "니에 파트슈 탁 나 므니에.",
+   "ko": "그렇게 보지 마.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Olu. Zawsze?",
+   "rd": "올루. 자프셰?",
+   "ko": "올라. 맨날?",
+   "note": "Olu = 올라(부르는 꼴)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Nie zawsze. Tylko z tobą.",
+   "rd": "니에 자프셰. 틸코 스 토봉.",
+   "ko": "맨날은 아니고. 너랑 탈 때만.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Twój przystanek. Chcesz iść? ...Nie musisz.",
+   "rd": "트푸이 프시스타넥. 흐체슈 이시치? ...니에 무시슈.",
+   "ko": "네 정류장이야. 내릴 거야? …안 내려도 돼.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

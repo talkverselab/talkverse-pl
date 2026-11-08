@@ -1,0 +1,96 @@
+{
+ "ep": "r2_life_c5",
+ "cast": {
+  "B": "kuba"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Hej! Chodź przed dom! Szybko!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Śnieg! Pierwszy raz go widzę!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Serio? To chodź na Planty."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Jestem. Gdzie ty?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "excited",
+     "Tu. Ten wielki bałwan to mój."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Wielki? On jest wielki jak dom!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Jakieś dziecko, jego mama, jakiś facet... Każdy chce pomóc."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shout",
+     "Kubo! Tu jest cały Kraków! Każdy robi zdjęcie! Nawet telewizja!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Wiem. Dlatego potrzebuje szalika. Daj swój."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Mój? A ja?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Spoko. Chodź tu. Jestem duży."
+    ]
+   ]
+  }
+ }
+}

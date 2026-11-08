@@ -1,0 +1,220 @@
+{
+ "id": "r2_life_c1",
+ "level": "R2",
+ "island": "life",
+ "kind": "chat",
+ "title": "엄마표 수프",
+ "emoji": "🍲",
+ "scene": "감기로 앓아누운 A 에게 쿠바가 문자한다. 한 시간만 달라더니 쿠바 엄마가 수프를 끓이고 있다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuba"
+ },
+ "register": "반말(친구·채팅)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily",
+  "making_friends"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "안부·걱정 채팅: Co tam? · Serio? · Masakra · Spoko",
+ "expressions": [
+  "co tam?",
+  "serio?",
+  "masakra",
+  "spoko",
+  "sorry"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Hej, co tam? Gdzie jesteś?",
+   "rd": "헤이, 초 탐? 그지에 예스테시?",
+   "ko": "야, 뭐 해? 어디야?",
+   "note": "co tam? = 뭐 해?/별일 없어?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "ui": "bubble",
+   "at": "12:10"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "W domu. Jestem chory.",
+   "rd": "브 도무. 예스템 호리.",
+   "ko": "집. 나 아파.",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "W domu. Jestem chora.",
+   "emotion": "sad",
+   "ui": "bubble",
+   "at": "12:14",
+   "rd_f": "브 도무. 예스템 호라."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Serio? Co ci jest?",
+   "rd": "세리오? 초 치 예스트?",
+   "ko": "진짜? 어디가 아파?",
+   "note": "co ci jest? = 어디 아파?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "ui": "bubble",
+   "at": "12:14"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Głowa i wszystko.",
+   "rd": "그워바 이 프시스트코.",
+   "ko": "머리랑, 그냥 전부.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad",
+   "ui": "bubble",
+   "at": "12:15"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Masakra. Masz coś w domu?",
+   "rd": "마사크라. 마슈 초시 브 도무?",
+   "ko": "최악이다. 집에 먹을 거 있어?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "ui": "bubble",
+   "at": "12:15"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Nic. Tylko mnie.",
+   "rd": "니츠. 틸코 므니에.",
+   "ko": "아무것도. 나밖에 없어.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad",
+   "ui": "bubble",
+   "at": "12:16",
+   "stamp": "🥲"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Spoko. Daj mi godzinę.",
+   "rd": "스포코. 다이 미 고지네.",
+   "ko": "걱정 마. 한 시간만 줘.",
+   "note": "daj mi godzinę = 한 시간만 줘",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "ui": "bubble",
+   "at": "12:16"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Godzinę? Na co?",
+   "rd": "고지네? 나 초?",
+   "ko": "한 시간? 뭐 하게?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "ui": "bubble",
+   "at": "12:17"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Mama robi rosół. Mówi, że dla ciebie też.",
+   "rd": "마마 로비 로수우. 무비, 제 들라 치에비에 테슈.",
+   "ko": "엄마가 로수우 끓여. 네 것도 한대.",
+   "note": "rosół = 폴란드식 닭고기 수프",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "ui": "bubble",
+   "at": "12:20"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "I mówi, że teraz jesteś jej dzieckiem. Sorry, mama tak ma.",
+   "rd": "이 무비, 제 테라스 예스테시 예이 지에츠키엠. 소르리, 마마 탁 마.",
+   "ko": "그리고 이제 네가 엄마 자식이래. 미안, 엄마가 원래 그래.",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "segs": [
+    [
+     "gentle",
+     "I mówi, że teraz jesteś jej dzieckiem."
+    ],
+    [
+     "amused",
+     "Sorry, mama tak ma."
+    ]
+   ],
+   "ui": "bubble",
+   "at": "12:21"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Kubo... chyba płaczę.",
+   "rd": "쿠보... 히바 프와체.",
+   "ko": "쿠바… 나 우는 것 같아.",
+   "note": "Kubo = 쿠바(부르는 꼴)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad",
+   "ui": "bubble",
+   "at": "12:23"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Spoko. To gorączka.",
+   "rd": "스포코. 토 고롱치카.",
+   "ko": "괜찮아. 열 때문이야.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "ui": "bubble",
+   "at": "12:23"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

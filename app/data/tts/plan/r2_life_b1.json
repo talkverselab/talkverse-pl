@@ -1,0 +1,96 @@
+{
+ "ep": "r2_life_b1",
+ "cast": {
+  "B": "kuba"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "teasing",
+     "Dziś ja. Ty nic nie mówisz."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Dobra. Ale trochę, jestem po obiedzie."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Spoko. Trochę. Pierogi..."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Kubo, to już dużo."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "...i jeszcze pierogi. Inne. Dla ciebie."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shout",
+     "Dla mnie? Kubo, nie!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Dasz radę. I naleśniki."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shout",
+     "Kubo! Już nie ma miejsca!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "excited",
+     "Spoko. Tam jest drugi stół. I zaraz będzie deser!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Kubo, każdy to widzi. A ty... nic?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Ja? Nie. Jestem po obiedzie. Smacznego!"
+    ]
+   ]
+  }
+ }
+}

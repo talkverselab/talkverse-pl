@@ -1,0 +1,112 @@
+{
+ "ep": "r2_love_b3",
+ "cast": {
+  "B": "ola"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "teasing",
+     "Chodź tu. Światło jest dobre."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Zawsze ja. A ty, Olu?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shy",
+     "Dobra. Dziś ja i ty. Razem."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Już! Idę, idę! Patrz tu!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Olu, aparat idzie sam!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shout",
+     "Co? Nie, nie, nie!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shout",
+     "Czekaj, czekaj! Już go mam..."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shout",
+     "Mam go! Ale jestem w wodzie! Facet robi mi zdjęcie! I drugi!"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "O matko!"
+    ],
+    [
+     "amused",
+     "Ty jesteś cały w wodzie!"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "surprised",
+      "O matko!"
+     ],
+     [
+      "amused",
+      "Ty jesteś cała w wodzie!"
+     ]
+    ]
+   }
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "A twoje zdjęcie? Jest?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "Jest. Najlepsze w moim życiu. Nie ruszaj się, jeszcze jedno."
+    ]
+   ]
+  }
+ }
+}

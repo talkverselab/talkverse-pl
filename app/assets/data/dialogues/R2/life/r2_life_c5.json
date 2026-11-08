@@ -1,0 +1,190 @@
+{
+ "id": "r2_life_c5",
+ "level": "R2",
+ "island": "life",
+ "kind": "chat",
+ "title": "첫눈 눈사람",
+ "emoji": "⛄",
+ "scene": "A 가 처음 보는 눈 오는 아침. 쿠바가 플란티에서 눈사람을 만드는데 일이 점점 커진다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuba"
+ },
+ "register": "반말(친구·채팅)",
+ "twist_type": "chaos",
+ "purpose": [
+  "daily",
+  "making_friends"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "들뜬 채팅: Serio? · Szybko · Spoko",
+ "expressions": [
+  "serio?",
+  "spoko"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Hej! Chodź przed dom! Szybko!",
+   "rd": "헤이! 호치 프셰트 돔! 시프코!",
+   "ko": "야! 집 앞으로 나와! 빨리!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "ui": "bubble",
+   "at": "08:00"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Śnieg! Pierwszy raz go widzę!",
+   "rd": "시니엑! 피에르프시 라스 고 비제!",
+   "ko": "눈이다! 나 눈 처음 봐!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "ui": "bubble",
+   "at": "08:01",
+   "stamp": "❄️"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Serio? To chodź na Planty.",
+   "rd": "세리오? 토 호치 나 플란티.",
+   "ko": "진짜? 그럼 플란티로 와.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "ui": "bubble",
+   "at": "08:01"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Jestem. Gdzie ty?",
+   "rd": "예스템. 그지에 티?",
+   "ko": "왔어. 너 어디야?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "ui": "bubble",
+   "at": "09:10"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Tu. Ten wielki bałwan to mój.",
+   "rd": "투. 텐 비엘키 바우반 토 무이.",
+   "ko": "여기. 저 큰 눈사람 내 거야.",
+   "note": "bałwan = 눈사람",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "ui": "bubble",
+   "at": "09:11"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Wielki? On jest wielki jak dom!",
+   "rd": "비엘키? 온 예스트 비엘키 약 돔!",
+   "ko": "크다고? 집채만 한데!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi",
+   "ui": "bubble",
+   "at": "09:12"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Jakieś dziecko, jego mama, jakiś facet... Każdy chce pomóc.",
+   "rd": "야키에시 지에츠코, 예고 마마, 야키시 파체트... 카즈디 흐체 포무츠.",
+   "ko": "웬 애, 걔 엄마, 웬 남자… 다들 돕고 싶대.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "ui": "bubble",
+   "at": "09:13"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Kubo! Tu jest cały Kraków! Każdy robi zdjęcie! Nawet telewizja!",
+   "rd": "쿠보! 투 예스트 차위 크라쿠프! 카즈디 로비 즈디엥치에! 나베트 텔레비즈야!",
+   "ko": "쿠바! 크라쿠프 사람 다 왔어! 다들 사진 찍어! 방송국까지!",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "shout",
+   "ui": "bubble",
+   "at": "09:30"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Wiem. Dlatego potrzebuje szalika. Daj swój.",
+   "rd": "비엠. 들라테고 포트셰부예 샬리카. 다이 스푸이.",
+   "ko": "알아. 그래서 목도리가 필요해. 네 거 줘.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "ui": "bubble",
+   "at": "09:31"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Mój? A ja?",
+   "rd": "무이? 아 야?",
+   "ko": "내 거? 그럼 나는?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi",
+   "ui": "bubble",
+   "at": "09:31"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Spoko. Chodź tu. Jestem duży.",
+   "rd": "스포코. 호치 투. 예스템 두지.",
+   "ko": "괜찮아. 이리 와. 나 덩치 크잖아.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "ui": "bubble",
+   "at": "09:32"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

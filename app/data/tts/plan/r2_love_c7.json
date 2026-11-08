@@ -1,0 +1,112 @@
+{
+ "ep": "r2_love_c7",
+ "cast": {
+  "B": "ola"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "stiff",
+     "Jestem na dworcu. Zaraz mnie nie ma."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Już? Myślałem, że o dziewiątej."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "surprised",
+      "Już? Myślałam, że o dziewiątej."
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Mówiłam ci. Nie słuchasz mnie."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Słucham. Zawsze."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "sad",
+     "Cały miesiąc, wiesz?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Wiem. Kto teraz będzie mi mówić, że jestem głupek?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Kasia. Ona też to lubi."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "stiff",
+     "Dobra, czas na mnie."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Trzymaj się. Pa."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Tęsknię."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "A pociąg jeszcze stoi."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Ja też. Od wczoraj."
+    ]
+   ]
+  }
+ }
+}
