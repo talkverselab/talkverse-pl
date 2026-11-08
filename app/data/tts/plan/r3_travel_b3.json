@@ -1,0 +1,137 @@
+{
+ "ep": "r3_travel_b3",
+ "cast": {
+  "B": "kuba",
+  "C": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Dobry wieczór, witamy w Gdańsku. Mają Państwo rezerwację?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Tak, na nazwisko Nowak. Pokój z widokiem na morze."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "Chwila... Tak, jest. Pokój dla dwóch osób, dwie noce."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Z widokiem na morze? Za te pieniądze? Kubo, jak ty to robisz?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Spoko, mam swoje sposoby."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "polite",
+     "To pokój sto dwa, na parterze. Proszę, to dla pana."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "polite",
+      "To pokój sto dwa, na parterze. Proszę, to dla pani."
+     ]
+    ]
+   }
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Na parterze? A morze jest daleko?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "polite",
+     "Morze jest piętnaście minut tramwajem."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Tramwajem? Ale było napisane, że widok na morze jest w pokoju."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "polite",
+     "Tak, oczywiście."
+    ],
+    [
+     "cheerful",
+     "Nad łóżkiem jest bardzo ładny obraz. Morze w nocy."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Obraz. W sumie mamy widok na obraz."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "No... to też jest widok na morze."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "polite",
+     "Jeśli Państwo chcą, za sto złotych więcej mamy pokój na czwartym piętrze."
+    ],
+    [
+     "teasing",
+     "Tam jest okno."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "annoyed",
+     "Kubo, płacisz ty."
+    ]
+   ]
+  }
+ }
+}

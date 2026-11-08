@@ -1,0 +1,149 @@
+{
+ "ep": "r3_work_b5",
+ "cast": {
+  "B": "man_m",
+  "C": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Słuchaj, mam złą wiadomość. Szef dzisiaj ma ważne spotkanie ze wszystkimi."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "tsukkomi",
+     "No i co? Mamy spotkania co tydzień."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Ale tym razem to cały dzień. I był u dyrektora. Dwa razy."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Myślisz, że będą zwolnienia?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Ja nie myślę. Ja wiem. Ja zawsze wiem."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "stiff",
+     "Dzień dobry Państwu. Proszę wszystkich do sali. Mamy ważną sprawę."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "sad",
+     "Magdo, ja dopiero znalazłem mieszkanie..."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "sad",
+      "Magdo, ja dopiero znalazłam mieszkanie..."
+     ]
+    ]
+   }
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Spokojnie. Jak nas zwolnią, otworzymy razem budkę z zapiekankami."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "stiff",
+     "Proszę Państwa, od jutra nie będzie mnie w pracy."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "surprised",
+     "Widzisz? Szefa zwalniają pierwszego!"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "Panie Krzysztofie, czy wszystko w porządku?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "stiff",
+     "Wszystko w porządku."
+    ],
+    [
+     "gentle",
+     "Zostanę dziadkiem. Biorę dwa tygodnie urlopu. Pierwszy raz od dwunastu lat."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "excited",
+     "Gratulacje! To wspaniała wiadomość!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Dziękuję. Dyrektor ma pięcioro wnuków. Dawał mi rady."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "sad",
+     "Dziadkiem... Pierwszy raz w życiu się pomyliłam."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "teasing",
+     "Szkoda. Budka z zapiekankami to był dobry plan."
+    ]
+   ]
+  }
+ }
+}

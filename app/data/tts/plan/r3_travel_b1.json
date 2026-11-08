@@ -1,0 +1,141 @@
+{
+ "ep": "r3_travel_b1",
+ "cast": {
+  "B": "kuba",
+  "C": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Dzień dobry. Dokąd Państwo jadą?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Dzień dobry. Do Gdańska, jutro rano. Dwa bilety poproszę."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "Mają Państwo legitymacje studenckie?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Ja mam! Proszę bardzo."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Ta legitymacja jest z dwa tysiące dwunastego roku."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Spoko, to były piękne czasy."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Czyli płacimy jak wszyscy. Dwa bilety."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Czekaj. Właściwie trzy. Moja ciocia jedzie z nami."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Twoja ciocia? Od kiedy?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Od wczoraj. I ciocia ma psa. Duży, ale bardzo dobry."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "stiff",
+     "Pies też potrzebuje biletu. Coś jeszcze?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Rower cioci. I kot. Ale kot jest mały, więc się nie liczy, prawda?"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "stiff",
+     "Liczy się. Czyli trzy bilety, pies, kot i rower do Gdańska."
+    ],
+    [
+     "polite",
+     "Kartą czy gotówką?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "surprised",
+     "Do Gdańska? Nie, nie. Ciocia mieszka w Zakopanem."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "shout",
+     "Kubo, my jedziemy nad morze, nie w góry!"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "annoyed",
+     "Proszę Państwa, za Państwem stoi czterdzieści osób."
+    ]
+   ]
+  }
+ }
+}

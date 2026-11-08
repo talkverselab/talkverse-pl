@@ -1,0 +1,241 @@
+{
+ "id": "r3_work_b5",
+ "level": "R3",
+ "island": "work",
+ "kind": "long",
+ "title": "마그다의 첫 오보",
+ "emoji": "👶",
+ "scene": "마그다가 \"정리해고\" 소문을 들고 오고, 팀장이 팀 전체를 회의실로 부른다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Krzysztof",
+  "C": "Magda"
+ },
+ "register": "섞임(동료 반말·상사 존칭)",
+ "twist_type": "reveal",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "work"
+ ],
+ "goal": "복수 인칭(otworzymy·zwolnią)과 Państwo 공지(Proszę Państwa, od przyszłego tygodnia…)",
+ "expressions": [
+  "słuchaj",
+  "no i co?",
+  "gratulacje"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "es": "Słuchaj, mam złą wiadomość. Szef dzisiaj ma ważne spotkanie ze wszystkimi.",
+   "rd": "스우하이, 맘 즈웡 비아도모시치. 셰프 지시아이 마 바즈네 스포트카니에 제 프시스트키미.",
+   "ko": "들어 봐, 나쁜 소식 있어. 팀장님이 오늘 팀 전체랑 중요한 회의를 한대.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "No i co? Mamy spotkania co tydzień.",
+   "rd": "노 이 초? 마미 스포트카니아 초 티지엔.",
+   "ko": "그래서 뭐? 회의는 매주 하잖아.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "es": "Ale tym razem to cały dzień. I był u dyrektora. Dwa razy.",
+   "rd": "알레 팀 라젬 토 차위 지엔. 이 비우 우 디레크토라. 드바 라지.",
+   "ko": "근데 이번엔 하루 종일이래. 그리고 사장실에 갔대. 두 번이나.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Myślisz, że będą zwolnienia?",
+   "rd": "미시리슈, 제 벵동 즈볼니에니아?",
+   "ko": "정리해고 있을 거라고 생각해?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "es": "Ja nie myślę. Ja wiem. Ja zawsze wiem.",
+   "rd": "야 니에 미시레. 야 비엠. 야 자프셰 비엠.",
+   "ko": "생각하는 게 아니라 아는 거야. 난 늘 알아.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Dzień dobry Państwu. Proszę wszystkich do sali. Mamy ważną sprawę.",
+   "rd": "지엔 도브리 판스트푸. 프로셰 프시스트키흐 도 살리. 마미 바즈농 스프라베.",
+   "ko": "안녕하세요, 여러분. 모두 회의실로 와 주세요. 중요한 일이 있습니다.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Magdo, ja dopiero znalazłem mieszkanie...",
+   "rd": "마그도, 야 도피에로 즈날라즈웸 미에슈카니에...",
+   "ko": "마그다, 나 이제 막 집 구했는데…",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Magdo, ja dopiero znalazłam mieszkanie...",
+   "emotion": "sad",
+   "rd_f": "마그도, 야 도피에로 즈날라즈왐 미에슈카니에..."
+  },
+  {
+   "num": 8,
+   "speaker": "C",
+   "es": "Spokojnie. Jak nas zwolnią, otworzymy razem budkę z zapiekankami.",
+   "rd": "스포코이니에. 약 나스 즈볼니옹, 오트포지미 라젬 부트케 즈 자피에칸카미.",
+   "ko": "진정해. 우리 잘리면 같이 자피에칸카 가게 차리자.",
+   "note": "zapiekanka = 바게트 피자(길거리 음식)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Proszę Państwa, od jutra nie będzie mnie w pracy.",
+   "rd": "프로셰 판스트파, 오트 유트라 니에 벵지에 므니에 프 프라치.",
+   "ko": "여러분, 내일부터 저는 회사에 나오지 않습니다.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "es": "Widzisz? Szefa zwalniają pierwszego!",
+   "rd": "비지슈? 셰파 즈발니아용 피에르프셰고!",
+   "ko": "봤지? 팀장님을 제일 먼저 자르는 거야!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Panie Krzysztofie, czy wszystko w porządku?",
+   "rd": "파니에 크시슈토피에, 치 프시스트코 프 포종트쿠?",
+   "ko": "팀장님, 괜찮으세요?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Wszystko w porządku. Zostanę dziadkiem. Biorę dwa tygodnie urlopu. Pierwszy raz od dwunastu lat.",
+   "rd": "프시스트코 프 포종트쿠. 조스타네 지아트키엠. 비오레 드바 티고드니에 우를로푸. 피에르프시 라스 오트 드부나스투 라트.",
+   "ko": "괜찮아요. 할아버지가 됩니다. 2주 휴가를 내요. 12년 만에 처음으로.",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "segs": [
+    [
+     "stiff",
+     "Wszystko w porządku."
+    ],
+    [
+     "gentle",
+     "Zostanę dziadkiem. Biorę dwa tygodnie urlopu. Pierwszy raz od dwunastu lat."
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Gratulacje! To wspaniała wiadomość!",
+   "rd": "그라툴라츠예! 토 프스파니아와 비아도모시치!",
+   "ko": "축하드려요! 정말 좋은 소식이네요!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Dziękuję. Dyrektor ma pięcioro wnuków. Dawał mi rady.",
+   "rd": "지엥쿠예. 디레크토르 마 피엥치오로 브누쿠프. 다바우 미 라디.",
+   "ko": "고마워요. 사장님은 손주가 다섯이라. 조언을 좀 들었죠.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 15,
+   "speaker": "C",
+   "es": "Dziadkiem... Pierwszy raz w życiu się pomyliłam.",
+   "rd": "지아트키엠... 피에르프시 라스 브 지치우 시엥 포밀리왐.",
+   "ko": "할아버지… 태어나서 처음으로 틀렸어.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "es": "Szkoda. Budka z zapiekankami to był dobry plan.",
+   "rd": "슈코다. 부트카 즈 자피에칸카미 토 비우 도브리 플란.",
+   "ko": "아쉽다. 자피에칸카 가게 좋은 계획이었는데.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

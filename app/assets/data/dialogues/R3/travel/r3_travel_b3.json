@@ -1,0 +1,229 @@
+{
+ "id": "r3_travel_b3",
+ "level": "R3",
+ "island": "travel",
+ "kind": "long",
+ "title": "바다 전망 객실",
+ "emoji": "🌊",
+ "scene": "그단스크 호텔 프런트. 쿠바가 싸게 잡은 \"바다 전망 객실\"의 정체",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuba",
+  "C": "Recepcjonistka"
+ },
+ "register": "섞임(친구 반말·낯선 사람 존칭)",
+ "twist_type": "reveal",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "goal": "Państwo 존칭(Mają Państwo…?)과 복수 1인칭(mamy)",
+ "expressions": [
+  "spoko",
+  "w sumie",
+  "chwila"
+ ],
+ "cast": {
+  "C": "woman_y"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "es": "Dobry wieczór, witamy w Gdańsku. Mają Państwo rezerwację?",
+   "rd": "도브리 비에추르, 비타미 브 그단스쿠. 마용 판스트포 레제르바츠예?",
+   "ko": "안녕하세요, 그단스크에 오신 걸 환영합니다. 예약하셨어요?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Tak, na nazwisko Nowak. Pokój z widokiem na morze.",
+   "rd": "탁, 나 나즈비스코 노박. 포쿠이 즈 비도키엠 나 모제.",
+   "ko": "네, 노바크로요. 바다 전망 방이요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "es": "Chwila... Tak, jest. Pokój dla dwóch osób, dwie noce.",
+   "rd": "흐필라... 탁, 예스트. 포쿠이 들라 드부흐 오숩, 드비에 노체.",
+   "ko": "잠시만요… 네, 있네요. 2인실, 2박이요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Z widokiem na morze? Za te pieniądze? Kubo, jak ty to robisz?",
+   "rd": "즈 비도키엠 나 모제? 자 테 피에니옹제? 쿠보, 약 티 토 로비슈?",
+   "ko": "바다 전망? 그 돈에? 쿠바, 너 어떻게 한 거야?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Spoko, mam swoje sposoby.",
+   "rd": "스포코, 맘 스포예 스포소비.",
+   "ko": "걱정 마, 나만의 방법이 있지.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "es": "To pokój sto dwa, na parterze. Proszę, to dla pana.",
+   "rd": "토 포쿠이 스토 드바, 나 파르테제. 프로셰, 토 들라 파나.",
+   "ko": "102호, 1층입니다. 여기요, 열쇠.",
+   "note": "parter = 1층(지면 층)",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "To pokój sto dwa, na parterze. Proszę, to dla pani.",
+   "emotion": "polite",
+   "rd_f": "토 포쿠이 스토 드바, 나 파르테제. 프로셰, 토 들라 파니."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Na parterze? A morze jest daleko?",
+   "rd": "나 파르테제? 아 모제 예스트 달레코?",
+   "ko": "1층이요? 바다는 멀어요?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 8,
+   "speaker": "C",
+   "es": "Morze jest piętnaście minut tramwajem.",
+   "rd": "모제 예스트 피엥트나시치에 미누트 트람바옘.",
+   "ko": "바다는 트램으로 15분이에요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Tramwajem? Ale było napisane, że widok na morze jest w pokoju.",
+   "rd": "트람바옘? 알레 비워 나피사네, 제 비독 나 모제 예스트 프 포코유.",
+   "ko": "트램이요? 근데 분명 방에 바다 전망이 있다고 했는데요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "es": "Tak, oczywiście. Nad łóżkiem jest bardzo ładny obraz. Morze w nocy.",
+   "rd": "탁, 오치비시치에. 나트 우슈키엠 예스트 바르조 와드니 오브라스. 모제 브 노치.",
+   "ko": "네, 물론이죠. 침대 위에 아주 예쁜 그림이 있어요. 밤바다요.",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "segs": [
+    [
+     "polite",
+     "Tak, oczywiście."
+    ],
+    [
+     "cheerful",
+     "Nad łóżkiem jest bardzo ładny obraz. Morze w nocy."
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Obraz. W sumie mamy widok na obraz.",
+   "rd": "오브라스. 프 수미에 마미 비독 나 오브라스.",
+   "ko": "그림. 결국 우리는 그림 전망이네.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "No... to też jest widok na morze.",
+   "rd": "노... 토 테슈 예스트 비독 나 모제.",
+   "ko": "음… 이것도 바다 전망은 맞지.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 13,
+   "speaker": "C",
+   "es": "Jeśli Państwo chcą, za sto złotych więcej mamy pokój na czwartym piętrze. Tam jest okno.",
+   "rd": "예시리 판스트포 흐총, 자 스토 즈워티흐 비엥체이 마미 포쿠이 나 치파르팀 피엥트셰. 탐 예스트 오크노.",
+   "ko": "원하시면 100즐로티 더 내고 5층 방이 있어요. 거긴 창문이 있어요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "segs": [
+    [
+     "polite",
+     "Jeśli Państwo chcą, za sto złotych więcej mamy pokój na czwartym piętrze."
+    ],
+    [
+     "teasing",
+     "Tam jest okno."
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Kubo, płacisz ty.",
+   "rd": "쿠보, 프와치슈 티.",
+   "ko": "쿠바, 네가 내.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "annoyed"
+  }
+ ],
+ "region": "Gdańsk",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

@@ -1,0 +1,157 @@
+{
+ "ep": "r3_travel_b7",
+ "cast": {
+  "B": "kuba",
+  "C": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Gofry, dobre gofry! Co dla Państwa?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Dwa gofry z bitą śmietaną. Duże."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "Proszę, dla pana też. Tylko proszę uważać na mewy. Tutaj nie mają wstydu."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "polite",
+      "Proszę, dla pani też. Tylko proszę uważać na mewy. Tutaj nie mają wstydu."
+     ]
+    ]
+   }
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Spoko, ja się nie boję mew. Jestem większy."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Kubo... za tobą..."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Co?"
+    ],
+    [
+     "shout",
+     "Ej! Mój gofr!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "stiff",
+     "Mówiłam. Następny dwanaście złotych."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "annoyed",
+     "Dobra, jeszcze jeden. Tym razem będę go trzymać wysoko."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Wysoko? Kubo, one latają!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "stiff",
+     "Spokojnie, mam plan."
+    ],
+    [
+     "surprised",
+     "Czekaj... dlaczego ich jest pięć?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "Kubo, one już nas znają. Wszystkie tu lecą!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "surprised",
+     "O nie, lecą do mnie!"
+    ],
+    [
+     "shout",
+     "Proszę Państwa, uciekamy!"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shout",
+     "Kubo, zostaw ten gofr! Daj im go!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "shout",
+     "Nigdy! Mój gofr!"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "stiff",
+     "Kubo... masz mewę na głowie."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "cheerful",
+     "Spoko. Ona jest ze mną."
+    ]
+   ]
+  }
+ }
+}

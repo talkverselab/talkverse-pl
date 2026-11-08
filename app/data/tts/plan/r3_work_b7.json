@@ -1,0 +1,157 @@
+{
+ "ep": "r3_work_b7",
+ "cast": {
+  "B": "man_m",
+  "C": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Szybko, tort pod stół! Dzisiaj szef ma imieniny."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Imieniny? Ale szef już miał urodziny."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Urodziny to urodziny, a imieniny to imieniny. W Polsce masz dwa takie dni w roku."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Dwa razy tort? Kocham ten kraj."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Ty masz świeczki, ja światło, a wszyscy śpiewają. Jasne?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Jasne. Ile świeczek?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Nie wiem, ile szef ma lat. Daj wszystkie."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "Dlaczego tu nie ma światła? Halo? Państwo jeszcze tu są?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shout",
+     "Teraz! Sto lat, sto lat!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "excited",
+     "Wszystkiego najlepszego, panie Krzysztofie!"
+    ],
+    [
+     "worried",
+     "Magdo, czemu tu tyle dymu?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shout",
+     "Bo dałeś pięćdziesiąt świeczek!"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "shout",
+      "Bo dałaś pięćdziesiąt świeczek!"
+     ]
+    ]
+   }
+  },
+  "12": {
+   "segs": [
+    [
+     "surprised",
+     "Co to jest?"
+    ],
+    [
+     "shout",
+     "Woda! Z sufitu leci woda!"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shout",
+     "Ratujcie tort!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Tort przeżył. Szef trochę mniej."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "gentle",
+     "Pierwsze imieniny w tej firmie, o których ktoś pamiętał."
+    ],
+    [
+     "amused",
+     "Następne proszę zrobić na zewnątrz."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "teasing",
+     "Magdo... to ile szef w końcu ma lat?"
+    ]
+   ]
+  }
+ }
+}

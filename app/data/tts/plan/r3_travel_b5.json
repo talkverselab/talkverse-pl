@@ -1,0 +1,153 @@
+{
+ "ep": "r3_travel_b5",
+ "cast": {
+  "B": "kuba",
+  "C": "woman_o"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Państwo do Gdańska? Ja też. Siedem godzin! Może kanapkę?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Nie, dziękuję, już jadłem."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "polite",
+      "Nie, dziękuję, już jadłam."
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "To było rano. Proszę, z domu."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "A ja tak! Ja zawsze jestem głodny."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Kolega dobrze je. A pan taki mały, taki biedny... Proszę jeść, proszę jeść!"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "worried",
+      "Kolega dobrze je. A pani taka mała, taka biedna... Proszę jeść, proszę jeść!"
+     ]
+    ]
+   }
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "No dobrze, jedną. O, dobra!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "Wiedziałam! To jeszcze pierogi, jeszcze ciepłe."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "Pani ma pierogi? W pociągu? Pani jest najlepsza."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Mam jeszcze ciasto. Smacznego! Państwo jedzą, ja patrzę."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "worried",
+     "Kubo, ja już nie mogę. Najadłem się na tydzień."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "worried",
+      "Kubo, ja już nie mogę. Najadłam się na tydzień."
+     ]
+    ]
+   }
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Spoko, zjem za ciebie."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Za godzinę przyjdzie moja siostra. Z zupą."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "surprised",
+     "Zupę? W pociągu?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "stiff",
+     "Pomidorową. Bez obiadu nikt z tego pociągu nie wyjdzie."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "gentle",
+     "Proszę pani, ja chyba zostanę w tym pociągu na zawsze."
+    ]
+   ]
+  }
+ }
+}

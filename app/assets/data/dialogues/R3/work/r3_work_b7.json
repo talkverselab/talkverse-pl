@@ -1,0 +1,258 @@
+{
+ "id": "r3_work_b7",
+ "level": "R3",
+ "island": "work",
+ "kind": "long",
+ "title": "팀장님의 영명축일",
+ "emoji": "🎂",
+ "scene": "팀장의 영명축일(imieniny). 마그다가 깜짝 파티를 꾸미는데 A 는 영명축일이 뭔지 모른다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Krzysztof",
+  "C": "Magda"
+ },
+ "register": "섞임(동료 반말·상사 존칭)",
+ "twist_type": "chaos",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "work"
+ ],
+ "goal": "imieniny 문화와 복수 명령(ratujcie)·Państwo, 동료 반말",
+ "expressions": [
+  "jasne",
+  "wszystkiego najlepszego"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "es": "Szybko, tort pod stół! Dzisiaj szef ma imieniny.",
+   "rd": "시프코, 토르트 포트 스투우! 지시아이 셰프 마 이미에니니.",
+   "ko": "빨리, 케이크 숨겨! 오늘 팀장님 영명축일이야.",
+   "note": "imieniny = 영명축일(자기 이름의 성인 축일)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Imieniny? Ale szef już miał urodziny.",
+   "rd": "이미에니니? 알레 셰프 유슈 미아우 우로지니.",
+   "ko": "영명축일? 근데 팀장님 생일 벌써 지났잖아.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "es": "Urodziny to urodziny, a imieniny to imieniny. W Polsce masz dwa takie dni w roku.",
+   "rd": "우로지니 토 우로지니, 아 이미에니니 토 이미에니니. 프 폴스체 마슈 드바 타키에 드니 브 로쿠.",
+   "ko": "생일은 생일이고 영명축일은 영명축일이야. 폴란드에선 그런 날이 1년에 두 번이야.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Dwa razy tort? Kocham ten kraj.",
+   "rd": "드바 라지 토르트? 코함 텐 크라이.",
+   "ko": "케이크가 두 번? 이 나라 사랑해.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "es": "Ty masz świeczki, ja światło, a wszyscy śpiewają. Jasne?",
+   "rd": "티 마슈 시피에치키, 야 시피아트워, 아 프시스치 시피에바용. 야스네?",
+   "ko": "넌 초 담당, 난 불 담당, 나머지는 노래. 알겠지?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Jasne. Ile świeczek?",
+   "rd": "야스네. 일레 시피에첵?",
+   "ko": "알았어. 초 몇 개?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "es": "Nie wiem, ile szef ma lat. Daj wszystkie.",
+   "rd": "니에 비엠, 일레 셰프 마 라트. 다이 프시스트키에.",
+   "ko": "팀장님이 몇 살인지 몰라. 다 꽂아.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Dlaczego tu nie ma światła? Halo? Państwo jeszcze tu są?",
+   "rd": "들라체고 투 니에 마 시피아트와? 할로? 판스트포 예슈체 투 송?",
+   "ko": "왜 이렇게 어두워요? 여보세요? 아직 다들 있어요?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "es": "Teraz! Sto lat, sto lat!",
+   "rd": "테라스! 스토 라트, 스토 라트!",
+   "ko": "지금! 백 년, 백 년!",
+   "note": "Sto lat = 축하 노래(백 년 사세요)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Wszystkiego najlepszego, panie Krzysztofie! Magdo, czemu tu tyle dymu?",
+   "rd": "프시스트키에고 나이레프셰고, 파니에 크시슈토피에! 마그도, 체무 투 틸레 디무?",
+   "ko": "축하드려요, 팀장님! 마그다, 왜 이렇게 연기가 많아?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "segs": [
+    [
+     "excited",
+     "Wszystkiego najlepszego, panie Krzysztofie!"
+    ],
+    [
+     "worried",
+     "Magdo, czemu tu tyle dymu?"
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "es": "Bo dałeś pięćdziesiąt świeczek!",
+   "rd": "보 다웨시 피엥치지에시옹트 시피에첵!",
+   "ko": "네가 초를 쉰 개나 꽂았으니까!",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Bo dałaś pięćdziesiąt świeczek!",
+   "emotion": "shout",
+   "rd_f": "보 다와시 피엥치지에시옹트 시피에첵!"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Co to jest? Woda! Z sufitu leci woda!",
+   "rd": "초 토 예스트? 보다! 스 수피투 레치 보다!",
+   "ko": "이게 뭐지? 물! 천장에서 물이 쏟아져!",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "segs": [
+    [
+     "surprised",
+     "Co to jest?"
+    ],
+    [
+     "shout",
+     "Woda! Z sufitu leci woda!"
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Ratujcie tort!",
+   "rd": "라투이치에 토르트!",
+   "ko": "케이크 구해!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 14,
+   "speaker": "C",
+   "es": "Tort przeżył. Szef trochę mniej.",
+   "rd": "토르트 프셰지우. 셰프 트로헤 므니에이.",
+   "ko": "케이크는 살았어. 팀장님은 좀 덜 살았고.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "es": "Pierwsze imieniny w tej firmie, o których ktoś pamiętał. Następne proszę zrobić na zewnątrz.",
+   "rd": "피에르프셰 이미에니니 프 테이 피르미에, 오 크투리흐 크토시 파미엥타우. 나스템프네 프로셰 즈로비치 나 제브농트슈.",
+   "ko": "이 회사에서 누가 기억해 준 첫 영명축일이네요. 다음엔 밖에서 해 주세요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "segs": [
+    [
+     "gentle",
+     "Pierwsze imieniny w tej firmie, o których ktoś pamiętał."
+    ],
+    [
+     "amused",
+     "Następne proszę zrobić na zewnątrz."
+    ]
+   ]
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "es": "Magdo... to ile szef w końcu ma lat?",
+   "rd": "마그도... 토 일레 셰프 프 콘추 마 라트?",
+   "ko": "마그다… 그래서 팀장님 결국 몇 살이야?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

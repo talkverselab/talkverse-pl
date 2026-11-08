@@ -1,0 +1,153 @@
+{
+ "ep": "r3_work_b3",
+ "cast": {
+  "B": "man_m",
+  "C": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Pomocy! Ekspres znowu nie działa. A klienci są za dziesięć minut."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Spokojnie. Pokaż. Może trzeba go wyłączyć?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Zrobiłam to już trzy razy. On mnie nie lubi."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Patrz, coś się dzieje. Działa!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Działa... ale czemu on tak robi?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "polite",
+     "Proszę Państwa, zapraszam. Tu jest nasza kuchnia. Zaraz będzie kawa."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Szef z klientami. Już. Teraz."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "polite",
+     "Pan zrobi nam cztery kawy, prawda?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "polite",
+      "Pani zrobi nam cztery kawy, prawda?"
+     ]
+    ]
+   }
+  },
+  "9": {
+   "segs": [
+    [
+     "stiff",
+     "Oczywiście, panie Krzysztofie. Z mlekiem?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "polite",
+     "Z mlekiem. Nasi goście lubią dużo piany."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "stiff",
+     "Dobrze. Mleko, tutaj..."
+    ],
+    [
+     "worried",
+     "Magdo, co on robi?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shout",
+     "Uwaga! Piana! Wszędzie piana!"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "stiff",
+     "Proszę Państwa, to jest..."
+    ],
+    [
+     "flustered",
+     "nasza nowa kawa."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Szefie, krawat! Piana na krawacie!"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "surprised",
+     "Klienci mówią, że u nas jest jak w cyrku. I chcą z nami pracować."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "amused",
+     "Magdo, ekspres dostaje podwyżkę."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,273 @@
+{
+ "id": "r3_travel_b6",
+ "level": "R3",
+ "island": "travel",
+ "kind": "long",
+ "title": "뜨거운 사람",
+ "emoji": "🧀",
+ "scene": "자코파네 거리 시장. 구운 오스치펙을 맛본 A 가 \"덥다\"를 잘못 말한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuba",
+  "C": "Góral"
+ },
+ "register": "섞임(친구 반말·낯선 사람 존칭)",
+ "twist_type": "slip",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "goal": "jest mi gorąco(덥다) vs jestem gorący, 존칭 Pan się targuje",
+ "expressions": [
+  "o rany",
+  "dobra",
+  "czekaj"
+ ],
+ "cast": {
+  "C": "man_o"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "es": "Oscypki! Prosto z gór! Proszę spróbować!",
+   "rd": "오스치프키! 프로스토 즈 구르! 프로셰 스프루보바치!",
+   "ko": "오스치펙이요! 산에서 바로 왔어요! 드셔 보세요!",
+   "note": "oscypek = 산지 훈제 양젖 치즈",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "To jest najlepsze jedzenie w Zakopanem. Weźmiemy dwa.",
+   "rd": "토 예스트 나이레프셰 예제니에 브 자코파넴. 베즈미에미 드바.",
+   "ko": "이게 자코파네 최고 음식이야. 두 개 살게요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "es": "Proszę bardzo. Dla pana prosto z ognia.",
+   "rd": "프로셰 바르조. 들라 파나 프로스토 즈 오그니아.",
+   "ko": "여기 있어요. 손님 건 불에서 바로.",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Proszę bardzo. Dla pani prosto z ognia.",
+   "emotion": "polite",
+   "rd_f": "프로셰 바르조. 들라 파니 프로스토 즈 오그니아."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Dziękuję. O rany, jaki gorący!",
+   "rd": "지엥쿠예. 오 라니, 야키 고롱치!",
+   "ko": "감사합니다. 앗, 뜨거워!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Czekaj, daj mu chwilę!",
+   "rd": "체카이, 다이 무 흐필레!",
+   "ko": "잠깐, 좀 식혀야지!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Za późno. Ale dobry! Ile kosztuje jeden?",
+   "rd": "자 푸즈노. 알레 도브리! 일레 코슈투예 예덴?",
+   "ko": "늦었어. 근데 맛있다! 하나에 얼마예요?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "es": "Dziesięć złotych sztuka.",
+   "rd": "지에시엥치 즈워티흐 슈투카.",
+   "ko": "하나에 10즐로티.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "A trzy za dwadzieścia?",
+   "rd": "아 치 자 드바지에시치아?",
+   "ko": "세 개에 20은요?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [
+    "haggle"
+   ],
+   "emotion": "teasing"
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "es": "Ho, ho! Pan się targuje jak góral. Niech będzie dwadzieścia pięć.",
+   "rd": "호, 호! 판 시엥 타르구예 약 구랄. 니에흐 벵지에 드바지에시치아 피엥치.",
+   "ko": "허허! 산사람처럼 흥정하시네. 25로 합시다.",
+   "note": "góral = 산악 지방 사람",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [
+    "haggle"
+   ],
+   "es_f": "Ho, ho! Pani się targuje jak góralka. Niech będzie dwadzieścia pięć.",
+   "emotion": "amused",
+   "rd_f": "호, 호! 파니 시엥 타르구예 약 구랄카. 니에흐 벵지에 드바지에시치아 피엥치."
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Dobra. Uff, to słońce i ten ser... Jestem bardzo gorący!",
+   "rd": "도브라. 우프프, 토 스원체 이 텐 세르... 예스템 바르조 고롱치!",
+   "ko": "좋아요. 휴, 이 햇볕이랑 치즈 때문에… 저 엄청 핫해요!",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": true,
+   "flags": [],
+   "es_f": "Dobra. Uff, to słońce i ten ser... Jestem bardzo gorąca!",
+   "segs": [
+    [
+     "cheerful",
+     "Dobra."
+    ],
+    [
+     "flustered",
+     "Uff, to słońce i ten ser... Jestem bardzo gorący!"
+    ]
+   ],
+   "segs_f": [
+    [
+     "cheerful",
+     "Dobra."
+    ],
+    [
+     "flustered",
+     "Uff, to słońce i ten ser... Jestem bardzo gorąca!"
+    ]
+   ],
+   "rd_f": "도브라. 우프프, 토 스원체 이 텐 세르... 예스템 바르조 고롱차!"
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "es": "Pan jest gorący? To ja dzwonię do córki.",
+   "rd": "판 예스트 고롱치? 토 야 즈보니에 도 추르키.",
+   "ko": "핫하시다고? 그럼 우리 딸한테 전화해야지.",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Pani jest gorąca? To ja dzwonię do syna.",
+   "emotion": "teasing",
+   "rd_f": "파니 예스트 고롱차? 토 야 즈보니에 도 시나."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Nie, nie! Mówi się: jest mi gorąco. Inaczej to znaczy, że jesteś bardzo... przystojny.",
+   "rd": "니에, 니에! 무비 시엥 예스트 미 고롱초. 이나체이 토 즈나치, 제 예스테시 바르조... 프시스토이니.",
+   "ko": "아니, 아니! \"나 더워\"라고 해야지. 안 그러면 엄청… 잘생겼다는 뜻이야.",
+   "note": "jest mi gorąco = 나 더워",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Nie, nie! Mówi się: jest mi gorąco. Inaczej to znaczy, że jesteś bardzo... ładna.",
+   "segs": [
+    [
+     "amused",
+     "Nie, nie!"
+    ],
+    [
+     "tsukkomi",
+     "Mówi się: jest mi gorąco. Inaczej to znaczy, że jesteś bardzo... przystojny."
+    ]
+   ],
+   "segs_f": [
+    [
+     "amused",
+     "Nie, nie!"
+    ],
+    [
+     "tsukkomi",
+     "Mówi się: jest mi gorąco. Inaczej to znaczy, że jesteś bardzo... ładna."
+    ]
+   ],
+   "rd_f": "니에, 니에! 무비 시엥 예스트 미 고롱초. 이나체이 토 즈나치, 제 예스테시 바르조... 와드나."
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "O nie. Jest mi gorąco! Bardzo mi gorąco!",
+   "rd": "오 니에. 예스트 미 고롱초! 바르조 미 고롱초!",
+   "ko": "안 돼. 저 더워요! 너무 더워요!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 14,
+   "speaker": "C",
+   "es": "Szkoda. Córka już idzie.",
+   "rd": "슈코다. 추르카 유슈 이지에.",
+   "ko": "아쉽네. 딸은 벌써 오는 중인데.",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Szkoda. Syn już idzie.",
+   "emotion": "teasing",
+   "rd_f": "슈코다. 신 유슈 이지에."
+  }
+ ],
+ "region": "Zakopane",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

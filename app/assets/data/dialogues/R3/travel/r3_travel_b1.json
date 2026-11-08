@@ -1,0 +1,241 @@
+{
+ "id": "r3_travel_b1",
+ "level": "R3",
+ "island": "travel",
+ "kind": "long",
+ "title": "표 두 장… 아니 다섯 장",
+ "emoji": "🚆",
+ "scene": "크라쿠프 중앙역 매표소. A 와 쿠바가 그단스크행 표를 사는데 쿠바가 자꾸 일행을 늘린다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuba",
+  "C": "Kasjerka"
+ },
+ "register": "섞임(친구 반말·낯선 사람 존칭)",
+ "twist_type": "chaos",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "goal": "Państwo 존칭(Dokąd Państwo jadą?)과 복수 인칭(jedziemy·mamy)",
+ "expressions": [
+  "poproszę",
+  "czekaj",
+  "spoko",
+  "kartą czy gotówką?"
+ ],
+ "cast": {
+  "C": "woman_m"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "es": "Dzień dobry. Dokąd Państwo jadą?",
+   "rd": "지엔 도브리. 도콩트 판스트포 야동?",
+   "ko": "안녕하세요. 어디로 가세요?",
+   "note": "Państwo = 두 분 이상에게 쓰는 존칭(동사는 3인칭 복수)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Dzień dobry. Do Gdańska, jutro rano. Dwa bilety poproszę.",
+   "rd": "지엔 도브리. 도 그단스카, 유트로 라노. 드바 빌레티 포프로셰.",
+   "ko": "안녕하세요. 그단스크요, 내일 아침. 표 두 장 주세요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "es": "Mają Państwo legitymacje studenckie?",
+   "rd": "마용 판스트포 레기티마츠예 스투덴츠키에?",
+   "ko": "학생증 있으세요?",
+   "note": "legitymacja studencka = 학생증(할인용)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Ja mam! Proszę bardzo.",
+   "rd": "야 맘! 프로셰 바르조.",
+   "ko": "나 있어! 여기요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "es": "Ta legitymacja jest z dwa tysiące dwunastego roku.",
+   "rd": "타 레기티마츠야 예스트 즈 드바 티시옹체 드부나스테고 로쿠.",
+   "ko": "이 학생증은 2012년 건데요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Spoko, to były piękne czasy.",
+   "rd": "스포코, 토 비위 피엥크네 차시.",
+   "ko": "괜찮아요, 좋은 시절이었죠.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Czyli płacimy jak wszyscy. Dwa bilety.",
+   "rd": "칠리 프와치미 약 프시스치. 드바 빌레티.",
+   "ko": "그러니까 남들처럼 다 내는 거죠. 두 장이요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Czekaj. Właściwie trzy. Moja ciocia jedzie z nami.",
+   "rd": "체카이. 브와시치비에 치. 모야 치오치아 예지에 즈 나미.",
+   "ko": "잠깐. 사실 세 장. 우리 이모도 같이 가.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Twoja ciocia? Od kiedy?",
+   "rd": "트포야 치오치아? 오트 키에디?",
+   "ko": "너희 이모? 언제부터?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Od wczoraj. I ciocia ma psa. Duży, ale bardzo dobry.",
+   "rd": "오트 프초라이. 이 치오치아 마 프사. 두지, 알레 바르조 도브리.",
+   "ko": "어제부터. 그리고 이모가 개를 키워. 큰데 엄청 착해.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "es": "Pies też potrzebuje biletu. Coś jeszcze?",
+   "rd": "피에스 테슈 포트셰부예 빌레투. 초시 예슈체?",
+   "ko": "개도 표가 필요합니다. 더 있으세요?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Rower cioci. I kot. Ale kot jest mały, więc się nie liczy, prawda?",
+   "rd": "로베르 치오치. 이 코트. 알레 코트 예스트 마위, 비엥츠 시엥 니에 리치, 프라브다?",
+   "ko": "이모 자전거요. 그리고 고양이. 근데 고양이는 작으니까 안 세죠?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 13,
+   "speaker": "C",
+   "es": "Liczy się. Czyli trzy bilety, pies, kot i rower do Gdańska. Kartą czy gotówką?",
+   "rd": "리치 시엥. 칠리 치 빌레티, 피에스, 코트 이 로베르 도 그단스카. 카르통 치 고투프콩?",
+   "ko": "셉니다. 그러니까 표 세 장, 개, 고양이, 자전거, 그단스크까지. 카드예요, 현금이에요?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "segs": [
+    [
+     "stiff",
+     "Liczy się. Czyli trzy bilety, pies, kot i rower do Gdańska."
+    ],
+    [
+     "polite",
+     "Kartą czy gotówką?"
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Do Gdańska? Nie, nie. Ciocia mieszka w Zakopanem.",
+   "rd": "도 그단스카? 니에, 니에. 치오치아 미에슈카 브 자코파넴.",
+   "ko": "그단스크요? 아뇨, 아뇨. 이모는 자코파네 사는데요.",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "es": "Kubo, my jedziemy nad morze, nie w góry!",
+   "rd": "쿠보, 미 예지에미 나트 모제, 니에 브 구리!",
+   "ko": "쿠바, 우리 바다 가는 거야, 산 말고!",
+   "note": "nad morze = 바닷가로 · w góry = 산으로",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 16,
+   "speaker": "C",
+   "es": "Proszę Państwa, za Państwem stoi czterdzieści osób.",
+   "rd": "프로셰 판스트파, 자 판스트펨 스토이 치테르지에시치 오숩.",
+   "ko": "손님들, 뒤에 마흔 명이 서 계세요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "annoyed"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

@@ -1,0 +1,247 @@
+{
+ "id": "r3_travel_b4",
+ "level": "R3",
+ "island": "travel",
+ "kind": "long",
+ "title": "산장의 밤",
+ "emoji": "⛰️",
+ "scene": "타트리 산장. 비에 젖어 늦게 도착한 A 와 쿠바, 침대는 없고 사람은 자꾸 늘어난다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuba",
+  "C": "Gospodarz"
+ },
+ "register": "섞임(친구 반말·낯선 사람 존칭)",
+ "twist_type": "chaos",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "goal": "복수 인칭(oni będą·zostajemy)과 존칭 질문(Państwo są głodni?)",
+ "expressions": [
+  "spoko",
+  "czekaj"
+ ],
+ "cast": {
+  "C": "man_o"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Dobry wieczór! Są jeszcze wolne miejsca?",
+   "rd": "도브리 비에추르! 송 예슈체 볼네 미에이스차?",
+   "ko": "안녕하세요! 아직 빈자리 있어요?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "C",
+   "es": "Wolne łóżka? Nie ma. Ale podłoga jest wolna.",
+   "rd": "볼네 우슈카? 니에 마. 알레 포드워가 예스트 볼나.",
+   "ko": "빈 침대요? 없어요. 근데 바닥은 비어 있지.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Na podłodze? Jesteśmy cali mokrzy...",
+   "rd": "나 포드워제? 예스테시미 찰리 모크시...",
+   "ko": "바닥에서요? 저희 완전 다 젖었는데…",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 4,
+   "speaker": "C",
+   "es": "Na podłodze też się dobrze śpi. Państwo są głodni?",
+   "rd": "나 포드워제 테슈 시엥 도브제 시피. 판스트포 송 그워드니?",
+   "ko": "바닥에서도 잘 자요. 배고프세요?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Bardzo. Dwa razy żurek i szarlotka. Spoko, podłoga też jest super.",
+   "rd": "바르조. 드바 라지 주렉 이 샤를로트카. 스포코, 포드워가 테슈 예스트 수페르.",
+   "ko": "엄청요. 주레크 두 개랑 사과 파이요. 괜찮아, 바닥도 최고지.",
+   "note": "żurek = 시큼한 호밀 수프",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "es": "Proszę. Tylko szybko, bo zaraz przyjdzie grupa z Warszawy. Dwanaście osób.",
+   "rd": "프로셰. 틸코 시프코, 보 자라스 프시이지에 그루파 즈 바르샤비. 드바나시치에 오숩.",
+   "ko": "여기요. 근데 빨리 드세요, 곧 바르샤바에서 단체가 와요. 열두 명.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Dwanaście? A gdzie oni będą spać?",
+   "rd": "드바나시치에? 아 그지에 오니 벵동 스파치?",
+   "ko": "열두 명이요? 그 사람들은 어디서 자요?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 8,
+   "speaker": "C",
+   "es": "Też na podłodze. Pan się chyba nie boi ludzi, prawda?",
+   "rd": "테슈 나 포드워제. 판 시엥 히바 니에 보이 루지, 프라브다?",
+   "ko": "그 사람들도 바닥이지. 사람 무서워하진 않죠?",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Też na podłodze. Pani się chyba nie boi ludzi, prawda?",
+   "emotion": "teasing",
+   "rd_f": "테슈 나 포드워제. 파니 시엥 히바 니에 보이 루지, 프라브다?"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Nie... ale ile jeszcze osób przyjdzie?",
+   "rd": "니에... 알레 일레 예슈체 오숩 프시이지에?",
+   "ko": "아뇨… 근데 몇 명이나 더 와요?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "es": "Jeszcze harcerze. Trzydzieścioro dzieci i dwa psy.",
+   "rd": "예슈체 하르체제. 트시지에시치오로 지에치 이 드바 프시.",
+   "ko": "스카우트도 와요. 애들 서른 명이랑 개 두 마리.",
+   "note": "harcerze = 스카우트 대원들",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Czekaj, to te dzieci, co nie śpią całą noc?",
+   "rd": "체카이, 토 테 지에치, 초 니에 시피옹 차웡 노츠?",
+   "ko": "잠깐, 밤새 안 자는 그 애들이요?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 12,
+   "speaker": "C",
+   "es": "Te same. I jeszcze jedno. Przez burzę zamknęli drogę. Zostajemy tu wszyscy do niedzieli.",
+   "rd": "테 사메. 이 예슈체 예드노. 프셰스 부제 잠크넹리 드로게. 조스타예미 투 프시스치 도 니에지엘리.",
+   "ko": "바로 그 애들. 그리고 하나 더. 폭풍 때문에 등산로가 닫혔어요. 일요일까지 다 같이 여기 있는 거예요.",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "segs": [
+    [
+     "amused",
+     "Te same."
+    ],
+    [
+     "stiff",
+     "I jeszcze jedno. Przez burzę zamknęli drogę. Zostajemy tu wszyscy do niedzieli."
+    ]
+   ]
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Do niedzieli? Na podłodze, z trzydzieściorgiem dzieci?",
+   "rd": "도 니에지엘리? 나 포드워제, 스 트시지에시치오르기엠 지에치?",
+   "ko": "일요일까지요? 바닥에서, 애들 서른 명이랑?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Spoko. Szarlotka jest dobra, a w niedzielę będziemy znać wszystkie dzieci po imieniu.",
+   "rd": "스포코. 샤를로트카 예스트 도브라, 아 브 니에지엘레 벵지에미 즈나치 프시스트키에 지에치 포 이미에니우.",
+   "ko": "괜찮아. 사과 파이 맛있고, 일요일엔 애들 이름 다 외우겠지.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 15,
+   "speaker": "C",
+   "es": "Dobra wiadomość: dla pana mam jeszcze miejsce przy ogniu. Między psami.",
+   "rd": "도브라 비아도모시치 들라 파나 맘 예슈체 미에이스체 프시 오그니우. 미엥지 프사미.",
+   "ko": "좋은 소식은, 손님 자리는 난롯불 옆에 하나 있어요. 개들 사이에.",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Dobra wiadomość: dla pani mam jeszcze miejsce przy ogniu. Między psami.",
+   "emotion": "teasing",
+   "rd_f": "도브라 비아도모시치 들라 파니 맘 예슈체 미에이스체 프시 오그니우. 미엥지 프사미."
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "es": "Dziękuję. Chyba.",
+   "rd": "지엥쿠예. 히바.",
+   "ko": "감사합니다. 아마도요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  }
+ ],
+ "region": "Tatry",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

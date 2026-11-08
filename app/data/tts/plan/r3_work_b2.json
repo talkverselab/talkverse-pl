@@ -1,0 +1,193 @@
+{
+ "ep": "r3_work_b2",
+ "cast": {
+  "B": "man_m",
+  "C": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "teasing",
+     "Ej, szef chce cię widzieć. Coś ty zrobił?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "teasing",
+      "Ej, szef chce cię widzieć. Coś ty zrobiła?"
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Nic! Chyba nic..."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "stiff",
+     "Pan pozwoli na chwilę. Proszę usiąść."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "stiff",
+      "Pani pozwoli na chwilę. Proszę usiąść."
+     ]
+    ]
+   }
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Panie Krzysztofie, jeśli chodzi o ten błąd w tabelce..."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Jaki błąd? Klient z Gdańska podpisał umowę. Dzisiaj rano."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "Naprawdę? Ten duży klient?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Tak. Mówili, że pan rozmawiał z nimi bardzo... po ludzku."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "gentle",
+      "Tak. Mówili, że pani rozmawiała z nimi bardzo... po ludzku."
+     ]
+    ]
+   }
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Po prostu długo ich słuchałem. Mieli dużo problemów."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "shy",
+      "Po prostu długo ich słuchałam. Mieli dużo problemów."
+     ]
+    ]
+   }
+  },
+  "9": {
+   "segs": [
+    [
+     "sad",
+     "Właśnie. Ja tego nie umiem. Trzydzieści lat w pracy i nie umiem słuchać."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Nie, to nie tak. Kiedy byłem nowy, słuchał mnie pan każdego dnia."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "gentle",
+      "Nie, to nie tak. Kiedy byłam nowa, słuchał mnie pan każdego dnia."
+     ]
+    ]
+   }
+  },
+  "11": {
+   "segs": [
+    [
+     "sad",
+     "Mój syn mieszka daleko. Pan mi go trochę przypomina."
+    ],
+    [
+     "gentle",
+     "Mówmy sobie po imieniu. Krzysztof."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "sad",
+      "Moja córka mieszka daleko. Pani mi ją trochę przypomina."
+     ],
+     [
+      "gentle",
+      "Mówmy sobie po imieniu. Krzysztof."
+     ]
+    ]
+   }
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Krzysztof... To dziwne. Ale miłe."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shout",
+     "Co? Jesteś z szefem na ty? Ja tu pracuję pięć lat i dalej jestem pani Magda!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "amused",
+     "Pani Magdo, pani też może mówić mi po imieniu. Od jutra."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Od jutra? Dlaczego nie od dzisiaj?"
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "teasing",
+     "Bo dzisiaj jeszcze nie skończyła pani raportu."
+    ]
+   ]
+  }
+ }
+}

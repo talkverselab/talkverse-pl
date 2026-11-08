@@ -1,0 +1,157 @@
+{
+ "ep": "r3_travel_b4",
+ "cast": {
+  "B": "kuba",
+  "C": "man_o"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Dobry wieczór! Są jeszcze wolne miejsca?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Wolne łóżka? Nie ma. Ale podłoga jest wolna."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Na podłodze? Jesteśmy cali mokrzy..."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Na podłodze też się dobrze śpi. Państwo są głodni?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Bardzo. Dwa razy żurek i szarlotka. Spoko, podłoga też jest super."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "polite",
+     "Proszę. Tylko szybko, bo zaraz przyjdzie grupa z Warszawy. Dwanaście osób."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Dwanaście? A gdzie oni będą spać?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Też na podłodze. Pan się chyba nie boi ludzi, prawda?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "teasing",
+      "Też na podłodze. Pani się chyba nie boi ludzi, prawda?"
+     ]
+    ]
+   }
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "Nie... ale ile jeszcze osób przyjdzie?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Jeszcze harcerze. Trzydzieścioro dzieci i dwa psy."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "Czekaj, to te dzieci, co nie śpią całą noc?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Te same."
+    ],
+    [
+     "stiff",
+     "I jeszcze jedno. Przez burzę zamknęli drogę. Zostajemy tu wszyscy do niedzieli."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shout",
+     "Do niedzieli? Na podłodze, z trzydzieściorgiem dzieci?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "cheerful",
+     "Spoko. Szarlotka jest dobra, a w niedzielę będziemy znać wszystkie dzieci po imieniu."
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "Dobra wiadomość: dla pana mam jeszcze miejsce przy ogniu. Między psami."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "teasing",
+      "Dobra wiadomość: dla pani mam jeszcze miejsce przy ogniu. Między psami."
+     ]
+    ]
+   }
+  },
+  "16": {
+   "segs": [
+    [
+     "stiff",
+     "Dziękuję. Chyba."
+    ]
+   ]
+  }
+ }
+}

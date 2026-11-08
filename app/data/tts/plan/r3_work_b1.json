@@ -1,0 +1,157 @@
+{
+ "ep": "r3_work_b1",
+ "cast": {
+  "B": "man_m",
+  "C": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Patrz, znowu pączki. Co czwartek, od roku. I nikt nie wie, od kogo."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Może od kogoś z dołu?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Sprawdziłam. To nie oni. Ja wiem wszystko o wszystkich, a tego nie wiem."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Wszystko? To kto dostanie podwyżkę?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Ty. Ale jeszcze o tym nie wiesz."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "stiff",
+     "Dzień dobry Państwu. Pani Magdo, raport jest gotowy?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Prawie, panie Krzysztofie! Jeszcze tylko jedna tabelka."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "stiff",
+     "A pan już jadł pączka?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "stiff",
+      "A pani już jadła pączka?"
+     ]
+    ]
+   }
+  },
+  "9": {
+   "segs": [
+    [
+     "polite",
+     "Jeszcze nie, panie Krzysztofie. Magda mówi, że to tajemnica firmy."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "stiff",
+     "Tajemnica. No tak. Proszę jeść, zanim wystygną."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Zanim wystygną? Skąd szef wie, że są ciepłe?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "surprised",
+     "Czekaj... dziś rano widziałem jego samochód pod biurem. O szóstej."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "surprised",
+      "Czekaj... dziś rano widziałam jego samochód pod biurem. O szóstej."
+     ]
+    ]
+   }
+  },
+  "13": {
+   "segs": [
+    [
+     "stiff",
+     "Dobrze. Powiem Państwu prawdę."
+    ],
+    [
+     "gentle",
+     "Moja żona robi je co tydzień. Czterdzieści pączków. Dla nas dwojga."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "shout",
+     "Pańska żona? I ja o tym nie wiedziałam?"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "amused",
+     "Pani Magdo, pani nie wie wszystkiego. Ja też mam swoje tajemnice."
+    ]
+   ]
+  },
+  "16": {
+   "segs": [
+    [
+     "teasing",
+     "Magdo... to kto w końcu dostanie podwyżkę?"
+    ]
+   ]
+  }
+ }
+}

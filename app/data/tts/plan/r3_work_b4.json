@@ -1,0 +1,165 @@
+{
+ "ep": "r3_work_b4",
+ "cast": {
+  "B": "man_m",
+  "C": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "stiff",
+     "I dlatego w tym miesiącu mamy siedem nowych tabelek. Pytania?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "annoyed",
+     "Siedem tabelek. Ja zaraz umrę."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Ja już nie żyję. Czekaj, nagram ci coś."
+    ],
+    [
+     "teasing",
+     "Magdo, ratuj. Szef kocha swoje tabelki bardziej niż nas."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Nic nie przyszło. Do kogo to poszło?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "O, wiadomość głosowa. Przepraszam Państwa, to może być ważne."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Nie, nie, panie Krzysztofie, to nic ważnego! Proszę nie słuchać!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "O nie. W telefonie masz nas jedno pod drugim. Magda i Krzysztof."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "stiff",
+     "Szef kocha swoje tabelki bardziej niż nas."
+    ],
+    [
+     "stiff",
+     "Hm. Pan to nagrał?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "stiff",
+      "Szef kocha swoje tabelki bardziej niż nas."
+     ],
+     [
+      "stiff",
+      "Hm. Pani to nagrała?"
+     ]
+    ]
+   }
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Ja... to był żart. Dla Magdy."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "stiff",
+     "Ja nic nie wiem. Ja tu tylko pracuję."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "stiff",
+     "Siedem tabelek. To naprawdę dużo."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "worried",
+     "Panie Krzysztofie, naprawdę przepraszam."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "stiff",
+     "Nie, ma pan rację."
+    ],
+    [
+     "amused",
+     "Ja też ich nie lubię. To dyrektor mi każe."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "stiff",
+      "Nie, ma pani rację."
+     ],
+     [
+      "amused",
+      "Ja też ich nie lubię. To dyrektor mi każe."
+     ]
+    ]
+   }
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Panie Krzysztofie, naprawdę? To najlepsza plotka tego roku!"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "teasing",
+     "Pani Magdo, jeśli to wyjdzie z tego pokoju, tabelka numer osiem będzie pani."
+    ]
+   ]
+  }
+ }
+}

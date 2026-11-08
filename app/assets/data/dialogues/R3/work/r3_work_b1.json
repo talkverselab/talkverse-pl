@@ -1,0 +1,244 @@
+{
+ "id": "r3_work_b1",
+ "level": "R3",
+ "island": "work",
+ "kind": "long",
+ "title": "목요일의 도넛",
+ "emoji": "🍩",
+ "scene": "크라쿠프 사무실. 1년째 목요일마다 놓이는 도넛의 주인을 마그다가 캐는데",
+ "speakers": {
+  "A": "{name}",
+  "B": "Krzysztof",
+  "C": "Magda"
+ },
+ "register": "섞임(동료 반말·상사 존칭)",
+ "twist_type": "reveal",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "work"
+ ],
+ "goal": "동료 반말 ↔ 상사 존칭(Pan już jadł…?) 전환, Państwo 3인칭 복수",
+ "expressions": [
+  "patrz",
+  "czekaj"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "es": "Patrz, znowu pączki. Co czwartek, od roku. I nikt nie wie, od kogo.",
+   "rd": "파트슈, 즈노부 퐁치키. 초 치파르텍, 오트 로쿠. 이 니크트 니에 비에, 오트 코고.",
+   "ko": "봐, 또 도넛이야. 1년째 목요일마다. 근데 누가 놓는지 아무도 몰라.",
+   "note": "pączek = 폴란드식 도넛",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Może od kogoś z dołu?",
+   "rd": "모제 오트 코고시 즈 도우?",
+   "ko": "아래층 사람 아닐까?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "es": "Sprawdziłam. To nie oni. Ja wiem wszystko o wszystkich, a tego nie wiem.",
+   "rd": "스프라브지왐. 토 니에 오니. 야 비엠 프시스트코 오 프시스트키흐, 아 테고 니에 비엠.",
+   "ko": "확인했어. 걔네 아니야. 난 모든 사람에 대해 다 아는데 이것만 몰라.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Wszystko? To kto dostanie podwyżkę?",
+   "rd": "프시스트코? 토 크토 도스타니에 포드비슈케?",
+   "ko": "다 알아? 그럼 누가 연봉 올라?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "es": "Ty. Ale jeszcze o tym nie wiesz.",
+   "rd": "티. 알레 예슈체 오 팀 니에 비에슈.",
+   "ko": "너. 근데 넌 아직 모르는 걸로 해.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Dzień dobry Państwu. Pani Magdo, raport jest gotowy?",
+   "rd": "지엔 도브리 판스트푸. 파니 마그도, 라포르트 예스트 고토비?",
+   "ko": "안녕하세요, 여러분. 마그다 씨, 보고서 다 됐어요?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "es": "Prawie, panie Krzysztofie! Jeszcze tylko jedna tabelka.",
+   "rd": "프라비에, 파니에 크시슈토피에! 예슈체 틸코 예드나 타벨카.",
+   "ko": "거의요, 팀장님! 표 하나만 더요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "A pan już jadł pączka?",
+   "rd": "아 판 유슈 야드우 퐁치카?",
+   "ko": "그리고, 도넛은 먹었어요?",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "A pani już jadła pączka?",
+   "emotion": "stiff",
+   "rd_f": "아 파니 유슈 야드와 퐁치카?"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Jeszcze nie, panie Krzysztofie. Magda mówi, że to tajemnica firmy.",
+   "rd": "예슈체 니에, 파니에 크시슈토피에. 마그다 무비, 제 토 타옘니차 피르미.",
+   "ko": "아직이요, 팀장님. 마그다 씨가 회사 비밀이래요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Tajemnica. No tak. Proszę jeść, zanim wystygną.",
+   "rd": "타옘니차. 노 탁. 프로셰 예시치, 자님 비스티그농.",
+   "ko": "비밀이라. 그렇군요. 식기 전에 들어요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "es": "Zanim wystygną? Skąd szef wie, że są ciepłe?",
+   "rd": "자님 비스티그농? 스콩트 셰프 비에, 제 송 치에프웨?",
+   "ko": "식기 전에? 팀장님은 따뜻한 걸 어떻게 알아?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Czekaj... dziś rano widziałem jego samochód pod biurem. O szóstej.",
+   "rd": "체카이... 지시 라노 비지아웸 예고 사모후트 포트 비우렘. 오 슈스테이.",
+   "ko": "잠깐… 오늘 아침에 회사 앞에서 팀장님 차 봤어. 6시에.",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "es_f": "Czekaj... dziś rano widziałam jego samochód pod biurem. O szóstej.",
+   "emotion": "surprised",
+   "rd_f": "체카이... 지시 라노 비지아왐 예고 사모후트 포트 비우렘. 오 슈스테이."
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Dobrze. Powiem Państwu prawdę. Moja żona robi je co tydzień. Czterdzieści pączków. Dla nas dwojga.",
+   "rd": "도브제. 포비엠 판스트푸 프라브데. 모야 조나 로비 예 초 티지엔. 치테르지에시치 퐁치쿠프. 들라 나스 드보이가.",
+   "ko": "좋아요. 사실대로 말하죠. 제 아내가 매주 만들어요. 도넛 마흔 개. 우리 둘 먹으라고.",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "segs": [
+    [
+     "stiff",
+     "Dobrze. Powiem Państwu prawdę."
+    ],
+    [
+     "gentle",
+     "Moja żona robi je co tydzień. Czterdzieści pączków. Dla nas dwojga."
+    ]
+   ]
+  },
+  {
+   "num": 14,
+   "speaker": "C",
+   "es": "Pańska żona? I ja o tym nie wiedziałam?",
+   "rd": "판스카 조나? 이 야 오 팀 니에 비에지아왐?",
+   "ko": "사모님이요? 그걸 제가 몰랐다고요?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "es": "Pani Magdo, pani nie wie wszystkiego. Ja też mam swoje tajemnice.",
+   "rd": "파니 마그도, 파니 니에 비에 프시스트키에고. 야 테슈 맘 스포예 타옘니체.",
+   "ko": "마그다 씨, 모든 걸 알진 못하죠. 나도 비밀은 있어요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 16,
+   "speaker": "A",
+   "es": "Magdo... to kto w końcu dostanie podwyżkę?",
+   "rd": "마그도... 토 크토 프 콘추 도스타니에 포드비슈케?",
+   "ko": "마그다… 그래서 결국 누가 연봉 올라?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

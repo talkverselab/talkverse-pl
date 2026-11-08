@@ -1,0 +1,193 @@
+{
+ "ep": "r3_travel_b2",
+ "cast": {
+  "B": "kuba",
+  "C": "man_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "stiff",
+     "Dzień dobry, kontrola biletów. Bilety proszę."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "O matko, kanar. Masz bilet?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Mam. Nawet dwa. Proszę bardzo."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "stiff",
+     "Bilety nie są skasowane. Mandat dla Państwa obu."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Ale my dopiero weszliśmy! Dwa przystanki temu... to znaczy, przed chwilą."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "stiff",
+     "Dwa przystanki temu. Rozumiem. Dowód proszę."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Przepraszam, jestem w Krakowie od tygodnia. Nie wiedziałem, że trzeba skasować."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "worried",
+      "Przepraszam, jestem w Krakowie od tygodnia. Nie wiedziałam, że trzeba skasować."
+     ]
+    ]
+   }
+  },
+  "8": {
+   "segs": [
+    [
+     "polite",
+     "Pan nie jest stąd?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "polite",
+      "Pani nie jest stąd?"
+     ]
+    ]
+   }
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Nie, jestem turystą. I bardzo lubię kanary. Dzień dobry, panie kanarze!"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "cheerful",
+      "Nie, jestem turystką. I bardzo lubię kanary. Dzień dobry, panie kanarze!"
+     ]
+    ]
+   }
+  },
+  "10": {
+   "segs": [
+    [
+     "annoyed",
+     "Jak Pan do mnie powiedział?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "annoyed",
+      "Jak Pani do mnie powiedziała?"
+     ]
+    ]
+   }
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Przepraszam! Mój przyjaciel jest nowy w Polsce."
+    ],
+    [
+     "worried",
+     "Tak się do nich nie mówi!"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "flustered",
+      "Przepraszam! Moja przyjaciółka jest nowa w Polsce."
+     ],
+     [
+      "worried",
+      "Tak się do nich nie mówi!"
+     ]
+    ]
+   }
+  },
+  "12": {
+   "segs": [
+    [
+     "surprised",
+     "Jak to? Przecież to ładne słowo. Taki mały ptaszek."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Ładne. Ale nie do nich."
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "stiff",
+     "Dobrze. Mandatu nie będzie."
+    ],
+    [
+     "amused",
+     "Kanar odlatuje. Ale następnym razem kasujemy bilet, panie turysto."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "stiff",
+      "Dobrze. Mandatu nie będzie."
+     ],
+     [
+      "amused",
+      "Kanar odlatuje. Ale następnym razem kasujemy bilet, pani turystko."
+     ]
+    ]
+   }
+  },
+  "15": {
+   "segs": [
+    [
+     "cheerful",
+     "Do widzenia, panie kontrolerze!"
+    ]
+   ]
+  }
+ }
+}

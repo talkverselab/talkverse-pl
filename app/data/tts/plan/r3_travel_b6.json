@@ -1,0 +1,185 @@
+{
+ "ep": "r3_travel_b6",
+ "cast": {
+  "B": "kuba",
+  "C": "man_o"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Oscypki! Prosto z gór! Proszę spróbować!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "To jest najlepsze jedzenie w Zakopanem. Weźmiemy dwa."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "Proszę bardzo. Dla pana prosto z ognia."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "polite",
+      "Proszę bardzo. Dla pani prosto z ognia."
+     ]
+    ]
+   }
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Dziękuję. O rany, jaki gorący!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Czekaj, daj mu chwilę!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Za późno. Ale dobry! Ile kosztuje jeden?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "polite",
+     "Dziesięć złotych sztuka."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "A trzy za dwadzieścia?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "amused",
+     "Ho, ho! Pan się targuje jak góral. Niech będzie dwadzieścia pięć."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "amused",
+      "Ho, ho! Pani się targuje jak góralka. Niech będzie dwadzieścia pięć."
+     ]
+    ]
+   }
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Dobra."
+    ],
+    [
+     "flustered",
+     "Uff, to słońce i ten ser... Jestem bardzo gorący!"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "cheerful",
+      "Dobra."
+     ],
+     [
+      "flustered",
+      "Uff, to słońce i ten ser... Jestem bardzo gorąca!"
+     ]
+    ]
+   }
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Pan jest gorący? To ja dzwonię do córki."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "teasing",
+      "Pani jest gorąca? To ja dzwonię do syna."
+     ]
+    ]
+   }
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Nie, nie!"
+    ],
+    [
+     "tsukkomi",
+     "Mówi się: jest mi gorąco. Inaczej to znaczy, że jesteś bardzo... przystojny."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "amused",
+      "Nie, nie!"
+     ],
+     [
+      "tsukkomi",
+      "Mówi się: jest mi gorąco. Inaczej to znaczy, że jesteś bardzo... ładna."
+     ]
+    ]
+   }
+  },
+  "13": {
+   "segs": [
+    [
+     "flustered",
+     "O nie. Jest mi gorąco! Bardzo mi gorąco!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Szkoda. Córka już idzie."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "teasing",
+      "Szkoda. Syn już idzie."
+     ]
+    ]
+   }
+  }
+ }
+}

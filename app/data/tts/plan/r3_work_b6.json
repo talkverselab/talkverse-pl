@@ -1,0 +1,177 @@
+{
+ "ep": "r3_work_b6",
+ "cast": {
+  "B": "man_m",
+  "C": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "teasing",
+     "Słuchaj, płyniesz z szefem. W jednym kajaku. Powodzenia."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Z szefem? Na całą godzinę? Magdo, zamień się ze mną!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Nigdy w życiu. Ja płynę z chłopakami. Oni mają kiełbasę."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Pan siada tutaj. Ja prowadzę. Znam to jezioro od dziecka."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "cheerful",
+      "Pani siada tutaj. Ja prowadzę. Znam to jezioro od dziecka."
+     ]
+    ]
+   }
+  },
+  "5": {
+   "segs": [
+    [
+     "polite",
+     "Dobrze, panie Krzysztofie. A w którą stronę płyniemy?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "Prosto do wyspy. Wiosłujemy razem: raz, dwa! Raz, dwa!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Panie Krzysztofie... wyspa jest coraz dalej."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "annoyed",
+     "Bo pan wiosłuje tylko z jednej strony!"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "annoyed",
+      "Bo pani wiosłuje tylko z jednej strony!"
+     ]
+    ]
+   }
+  },
+  "9": {
+   "segs": [
+    [
+     "shout",
+     "Szefie! Państwo płyną w złą stronę! Wyspa jest tam!"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "annoyed",
+     "Wiem, gdzie jest wyspa!"
+    ],
+    [
+     "stiff",
+     "My tylko sprawdzamy wodę."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shout",
+     "Uwaga, łabędź! Bardzo duży łabędź!"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "stiff",
+     "Spokojnie, łabędzie są miłe..."
+    ],
+    [
+     "surprised",
+     "On leci na nas! Płyniemy! Szybko!"
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "shout",
+     "Masakra! Wpadliśmy do wody! Kiełbasa!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "excited",
+     "Panie Krzysztofie, jesteśmy na wyspie! Udało się!"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "sad",
+     "Nie mam wiosła ani godności."
+    ],
+    [
+     "gentle",
+     "Ale wiosłuje pan już z obu stron. Dobra robota."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "sad",
+      "Nie mam wiosła ani godności."
+     ],
+     [
+      "gentle",
+      "Ale wiosłuje pani już z obu stron. Dobra robota."
+     ]
+    ]
+   }
+  },
+  "16": {
+   "segs": [
+    [
+     "excited",
+     "Kiełbasa żyje! Integracja się udała!"
+    ]
+   ]
+  }
+ }
+}
