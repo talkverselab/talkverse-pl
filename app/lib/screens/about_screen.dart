@@ -11,7 +11,7 @@ import 'word_freq_screen.dart' show kWordCap, kWordCliffs;
 class AboutScreen extends StatelessWidget {
   const AboutScreen({super.key});
 
-  static const wordCapPct = 80.2; // 2,000위 누적
+  static const wordCapPct = 83.3; // 3,000위 누적(사용자 결정 2026-11-08)
 
   @override
   Widget build(BuildContext context) {
@@ -39,7 +39,7 @@ class AboutScreen extends StatelessWidget {
             cap: kWordCap,
             capPct: wordCapPct,
             unit: tr('위'),
-            note: tr('격·인칭으로 바뀐 모양은 기본형 하나로 셉니다. R5 는 2,000위에서 끊습니다(누적 80.2%). 화면에서는 사람 이름·비속어를 빼서 칸 수가 조금 적습니다.'),
+            note: tr('격·인칭으로 바뀐 모양은 기본형 하나로 셉니다. R5 는 3,000위에서 끊습니다(누적 83.3%). 화면에서는 사람 이름·비속어를 빼서 칸 수가 조금 적습니다.'),
           ),
           const SizedBox(height: 18),
           _H(tr('2. 산출 방식')),
@@ -48,7 +48,7 @@ class AboutScreen extends StatelessWidget {
           _Para(tr('구간 — 빈도순으로 누적해 55%·60%·70%·80%에 처음 닿는 순위가 R1·R2·R3·R4 의 끝. 80% 밖은 R5. 이 네 비율은 Talkverse 언어 앱 공통 기준입니다(2026-11-03).')),
           const SizedBox(height: 18),
           _H(tr('3. 앱에서 쓰는 곳')),
-          _Para(tr('절벽 단어 — R1→R5 순서로 20어씩 한 단원. 「회화 단어 포함」을 누르면 회화에 나오지만 2,000위 밖인 단어가 「회화」 구간으로 뒤에 붙습니다.')),
+          _Para(tr('절벽 단어 — R1→R5 순서로 20어씩 한 단원. 「회화 단어 포함」을 누르면 회화에 나오지만 3,000위 밖인 단어가 「회화」 구간으로 뒤에 붙습니다.')),
           _Para(tr('회화 — 문장의 낱말을 누르면 기본형과 뜻이 나옵니다.')),
           const SizedBox(height: 24),
           const BandDivider(),

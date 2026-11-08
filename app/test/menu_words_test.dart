@@ -40,7 +40,7 @@ void main() {
       await t.pumpWidget(const MaterialApp(home: AboutScreen()));
       await t.pump();
       expect(find.text('1-136'), findsOneWidget);
-      expect(find.text('1940-2000'), findsOneWidget);
+      expect(find.text('1940-3000'), findsOneWidget);
       expect(t.takeException(), isNull);
     });
   }

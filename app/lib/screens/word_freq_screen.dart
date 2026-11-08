@@ -11,8 +11,8 @@ import '../services/art_service.dart';
 import '../services/content_sync.dart';
 import '../services/tts_service.dart';
 
-/// 절벽 단어 — 빈도 1~2,000위를 절벽구간(R1~R5)별 **20어 단원**으로, 단어는 **네모 타일**로 보여 준다(사용자 지시 2026-11-07, 일본어앱과 같은 구조).
-/// 「회화 단어 포함」이면 회화에 나오지만 2,000위 밖인 단어(assets/data/freq/conv_words_pl.json)가 「회화」 구간으로 뒤에 붙는다.
+/// 절벽 단어 — 빈도 1~3,000위를 절벽구간(R1~R5)별 **20어 단원**으로, 단어는 **네모 타일**로 보여 준다(사용자 지시 2026-11-07, 일본어앱과 같은 구조).
+/// 「회화 단어 포함」이면 회화에 나오지만 3,000위 밖인 단어(assets/data/freq/conv_words_pl.json)가 「회화」 구간으로 뒤에 붙는다.
 /// 단어 DB 는 그대로 두고 화면에서만 합친다. 순위는 절벽 표의 순위라 이름·비속어를 뺀 자리는 건너뛴다.
 class WordFreqScreen extends StatefulWidget {
   const WordFreqScreen({super.key});
@@ -21,10 +21,10 @@ class WordFreqScreen extends StatefulWidget {
   State<WordFreqScreen> createState() => _WordFreqScreenState();
 }
 
-const int kWordCap = 2000;
+const int kWordCap = 3000;
 const int kUnit = 20;
 
-/// 레마 절벽(누적 55/60/70/80% 첫 순위) — 앱 소개와 같은 값. R5 는 2,000위에서 끊는다.
+/// 레마 절벽(누적 55/60/70/80% 첫 순위) — 앱 소개와 같은 값. R5 는 3,000위에서 끊는다.
 const List<int> kWordCliffs = [136, 218, 594, 1939];
 
 class _WordFreqScreenState extends State<WordFreqScreen> {
@@ -93,7 +93,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
           children: [
             Text(tr('절벽 단어'), style: const TextStyle(color: AppColors.sumi, fontSize: 16, fontWeight: FontWeight.w800)),
             const SizedBox(height: 2),
-            Text(trf('빈도 {0}위 · {1}어 단원 · 탭하면 발음', ['2,000', kUnit]),
+            Text(trf('빈도 {0}위 · {1}어 단원 · 탭하면 발음', ['3,000', kUnit]),
                 style: const TextStyle(color: AppColors.sumiLight, fontSize: 10, letterSpacing: 1)),
           ],
         ),
