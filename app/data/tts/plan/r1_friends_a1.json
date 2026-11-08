@@ -1,0 +1,80 @@
+{
+ "ep": "r1_friends_a1",
+ "cast": {
+  "B": "kasia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "W sobotę mam urodziny. Będziesz?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Jasne! Co mam wziąć?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Nic. Możesz przyjść z kimś."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Hej! Wszystkiego najlepszego! Przyszedłem z kimś."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "excited",
+      "Hej! Wszystkiego najlepszego! Przyszłam z kimś."
+     ]
+    ]
+   }
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "O, fajnie! Kto to jest?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Mój sąsiad. I jego pies. I jego mama."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Czekaj. A kto jeszcze tam stoi?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Sama mówiłaś: z kimś!"
+    ]
+   ]
+  }
+ }
+}

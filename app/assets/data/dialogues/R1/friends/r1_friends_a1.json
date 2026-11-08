@@ -1,0 +1,136 @@
+{
+ "id": "r1_friends_a1",
+ "level": "R1",
+ "island": "friends",
+ "kind": "short",
+ "title": "누구랑 같이 와",
+ "emoji": "🎂",
+ "scene": "카시아 생일. 「누구랑 같이 와도 돼」라는 말에 A 가 동네 사람을 줄줄이 데려온다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kasia"
+ },
+ "register": "반말(친구)",
+ "twist_type": "chaos",
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "격 골격: z kimś(조격) · mój/jego(소유) · 과거 przyszedłem/przyszłam",
+ "expressions": [
+  "Jasne",
+  "Wszystkiego najlepszego",
+  "Czekaj",
+  "fajnie"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "W sobotę mam urodziny. Będziesz?",
+   "rd": "프 소보테 맘 우로지니. 벵지에슈?",
+   "ko": "토요일에 내 생일이야. 올 거지?",
+   "note": "Będziesz? = 올 거야?(있을 거야?)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Jasne! Co mam wziąć?",
+   "rd": "야스네! 초 맘 브지옹치?",
+   "ko": "당연하지! 뭐 가져갈까?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Nic. Możesz przyjść z kimś.",
+   "rd": "니츠. 모제슈 프시이시치 스 킴시.",
+   "ko": "아무것도. 누구랑 같이 와도 돼.",
+   "note": "z kimś = 누군가와(조격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Hej! Wszystkiego najlepszego! Przyszedłem z kimś.",
+   "rd": "헤이! 프시스트키에고 나이레프셰고! 프시셰드웸 스 킴시.",
+   "ko": "안녕! 생일 축하해! 누구랑 같이 왔어.",
+   "note": "przyszedłem/przyszłam = 왔어(남/여)",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "es_f": "Hej! Wszystkiego najlepszego! Przyszłam z kimś.",
+   "rd_f": "헤이! 프시스트키에고 나이레프셰고! 프시슈왐 스 킴시."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "O, fajnie! Kto to jest?",
+   "rd": "오, 파이니에! 크토 토 예스트?",
+   "ko": "오, 좋다! 누구야?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Mój sąsiad. I jego pies. I jego mama.",
+   "rd": "무이 송시아트. 이 예고 피에스. 이 예고 마마.",
+   "ko": "우리 옆집 사람. 그리고 그 사람 개. 그리고 그 사람 엄마.",
+   "note": "mój/jego = 내/그의",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Czekaj. A kto jeszcze tam stoi?",
+   "rd": "체카이. 아 크토 예슈체 탐 스토이?",
+   "ko": "잠깐. 저기 또 서 있는 사람은 누구야?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Sama mówiłaś: z kimś!",
+   "rd": "사마 무비와시 스 킴시!",
+   "ko": "네가 그랬잖아, 누구랑 같이 오라고!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

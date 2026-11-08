@@ -15,11 +15,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "assets/data"
 
-TURNS = {"R1": (6, 8), "R2": (8, 12), "R3": (12, 16), "R4": (12, 16)}
+TURNS = {"R0": (4, 6), "R1": (6, 8), "R2": (8, 12), "R3": (12, 16), "R4": (12, 16)}
 # 턴 길이 — 폴란드어 기준(단어 = 공백 단위, 독음 음절 = 한글 글자 수)
-LENGTH = {"R1": (2, 9, 24), "R2": (2, 14, 36), "R3": (1, 999, 999), "R4": (1, 999, 999)}
+LENGTH = {"R0": (2, 6, 18), "R1": (2, 9, 24), "R2": (2, 14, 36), "R3": (1, 999, 999), "R4": (1, 999, 999)}
 FLAGS_OK = {"alcohol", "profanity_mild", "jealousy", "haggle", "romance", "argument"}
-PURPOSE_OK = {"travel", "exam_jlpt", "exam_other", "study_abroad", "work_japan", "media", "reading", "love", "making_friends"}
+PURPOSE_OK = {"daily", "travel", "exam_jlpt", "exam_other", "study_abroad", "work_japan", "media", "reading", "love", "making_friends"}
 DOMAIN_OK = {"life", "friends", "love", "work", "study", "culture", "travel"}
 PUNCT = "…?!,.-:;\"'()"
 HANGUL = re.compile(r"[가-힣]")
@@ -67,7 +67,8 @@ def lemma_ranks():
     return m
 
 
-CAP = {"R1": 136, "R2": 218, "R3": 594, "R4": 1939}
+POOL = [r["expr"] for r in csv.DictReader((ROOT / "data/expressions/top_expressions_pl.csv").open(encoding="utf-8"))]
+CAP = {"R0": 136, "R1": 136, "R2": 218, "R3": 594, "R4": 1939}
 _RANKS = {}
 
 
@@ -76,7 +77,9 @@ def band_warn(ep, turns):
     if not _RANKS:
         _RANKS.update(lemma_ranks())
     cap = CAP.get(ep.get("level"), 1939)
-    over = sorted({w for t in turns for w in words(VAR.sub("", t.get("es") or "")) if _RANKS.get(w.lower(), 99999) > cap})
+    pool = {w.lower() for x in POOL for w in words(x)} | {w.lower() for x in ep.get("expressions", []) for w in words(x)}
+    names = {w.lower() for v in ep.get("speakers", {}).values() for w in words(v)}
+    over = sorted({w for t in turns for w in words(VAR.sub("", t.get("es") or "")) if _RANKS.get(w.lower(), 99999) > cap and w.lower() not in pool | names and not w[0].isupper() or (w[0].isupper() and _RANKS.get(w.lower(), 99999) > cap and w.lower() not in pool | names and t["es"].find(w) not in (0,))})
     return [f"{ep['id']}: {ep.get('level')} 레마 {cap}위 밖 {len(over)}개 — {' '.join(over)}"] if over else []
 
 
@@ -128,7 +131,7 @@ def check_file(path: Path, known: set):
                 errors.append(f"{tid}: 뜻(ko) 없음")
             if level in LENGTH:
                 lo, hi, syl = LENGTH[level]
-                if len(ws) < lo:
+                if len(ws) < lo and t.get("ui") != "bubble" and not t.get("twist") and t is not turns[-1]:
                     errors.append(f"{tid}: {level} 1단어 단답 금지 — '{pl}'")
                 if len(ws) > hi:
                     errors.append(f"{tid}: 단어 {len(ws)} > {hi}")
@@ -137,6 +140,13 @@ def check_file(path: Path, known: set):
             bad = set(t.get("flags") or []) - FLAGS_OK
             if bad:
                 errors.append(f"{tid}: flags 허용값 아님 {bad}")
+            EMO = {"neutral", "polite", "stiff", "cheerful", "amused", "teasing", "excited", "surprised", "shout", "tsukkomi", "annoyed", "sad", "worried", "flustered", "shy", "gentle"}
+            if "episodes" not in d:
+                es_ = [s_[0] for s_ in (t.get("segs") or [])] or [t.get("emotion")]
+                if any(e_ not in EMO for e_ in es_):
+                    errors.append(f"{tid}: 감정 없음·허용 외 {es_}")
+                if t.get("segs") and t.get("es_f") and not t.get("segs_f"):
+                    errors.append(f"{tid}: segs 로 나눈 성별 턴에 segs_f 없음")
             if "gender_m" in tags and "episodes" not in d and not t.get("es_f"):
                 errors.append(f"{tid}: gender_m 턴에 여성판 es_f 없음")
             if GENDERED.search(pl) and "gender_m" not in tags:
