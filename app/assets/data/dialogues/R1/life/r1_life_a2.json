@@ -1,0 +1,130 @@
+{
+ "id": "r1_life_a2",
+ "level": "R1",
+ "island": "life",
+ "kind": "short",
+ "title": "벽 너머 사랑해",
+ "emoji": "🍞",
+ "scene": "밤마다 벽 너머로 쿠바가 「사랑해」라고 속삭인다. 아침에 A 가 슬쩍 떠본다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuba"
+ },
+ "register": "반말(룸메이트)",
+ "twist_type": "reveal",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "z kim(조격) · do chleba(생격) · potrzebować + 생격 · 이중 부정 Nic nie mówię",
+ "expressions": [
+  "no weź",
+  "serio"
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Hej, z kim ty mówisz w nocy?",
+   "rd": "헤이, 스 킴 티 무비슈 브 노치?",
+   "ko": "야, 너 밤에 누구랑 얘기해?",
+   "note": "z kim = 누구와(조격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Ja? Z nikim. Nic nie mówię.",
+   "rd": "야? 즈 니킴. 니츠 니에 무비에.",
+   "ko": "나? 아무하고도. 아무 말도 안 해.",
+   "note": "Nic nie mówię = 아무 말도 안 해(이중 부정)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Mówisz: kocham cię. I jeszcze raz.",
+   "rd": "무비슈 코함 치에. 이 예슈체 라스.",
+   "ko": "「사랑해」 하잖아. 그리고 한 번 더.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Nikt. Nie twoja sprawa.",
+   "rd": "니크트. 니에 트포야 스프라바.",
+   "ko": "아무도 아니야. 네가 알 거 없어.",
+   "note": "Nie twoja sprawa = 네 알 바 아니야",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "No weź! Kto to jest?",
+   "rd": "노 베시! 크토 토 예스트?",
+   "ko": "아 좀! 누군데?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Nie. Mówię tak do chleba.",
+   "rd": "니에. 무비에 탁 도 흐레바.",
+   "ko": "아니. 빵한테 그렇게 말하는 거야.",
+   "note": "do chleba = 빵에게(생격)",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Do chleba? Serio?",
+   "rd": "도 흐레바? 세리오?",
+   "ko": "빵한테? 진짜로?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Serio. Dobry chleb potrzebuje miłości.",
+   "rd": "세리오. 도브리 흐렙 포트셰부예 미워시치.",
+   "ko": "진짜. 좋은 빵은 사랑이 필요하거든.",
+   "note": "potrzebuje miłości = 사랑이 필요하다(생격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle"
+  }
+ ]
+}

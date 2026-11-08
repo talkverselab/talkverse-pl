@@ -1,0 +1,180 @@
+{
+ "id": "r2_work_b2",
+ "level": "R2",
+ "island": "work",
+ "kind": "long",
+ "title": "고마워, 엄마",
+ "emoji": "☕",
+ "scene": "마그다가 A 의 커피를 챙기고, 노트북을 고치고, 점심까지 챙긴다. 그러다 A 입에서 그만…",
+ "speakers": {
+  "A": "{name}",
+  "B": "Magda"
+ },
+ "register": "반말(동료)",
+ "twist_type": "slip",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "work"
+ ],
+ "goal": "Skąd wiesz? · Co ja bym bez ciebie zrobił? · 호격 mamo·Magdo",
+ "expressions": [
+  "słuchaj",
+  "patrz",
+  "super"
+ ],
+ "tags": [
+  "callback:r2_work_c3"
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Masz, kawa. Bez cukru, tak?",
+   "rd": "마슈, 카바. 베스 추크루, 탁?",
+   "ko": "자, 커피. 설탕 없이, 맞지?",
+   "note": "bez cukru = 설탕 없이(생격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Tak. Skąd wiesz?",
+   "rd": "탁. 스콩트 비에슈?",
+   "ko": "응. 어떻게 알았어?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Ja wszystko wiem. Pamiętasz?",
+   "rd": "야 프시스트코 비엠. 파미엥타슈?",
+   "ko": "난 다 알아. 기억나지?",
+   "note": null,
+   "tags": [
+    "callback:r2_work_c3"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Słuchaj, laptop znowu mi nie działa.",
+   "rd": "스우하이, 라프톱 즈노부 미 니에 지아와.",
+   "ko": "있잖아, 노트북이 또 안 돼.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Daj. Patrz, kabel. Już działa.",
+   "rd": "다이. 파트슈, 카벨. 유슈 지아와.",
+   "ko": "줘 봐. 봐, 케이블. 이제 된다.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Super. Co ja bym bez ciebie zrobił?",
+   "rd": "수페르. 초 야 빔 베스 치에비에 즈로비우?",
+   "ko": "최고. 너 없으면 나 어떡하냐?",
+   "note": "bym ... zrobił/zrobiła = ~했을까(가정, 남/여)",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "es_f": "Super. Co ja bym bez ciebie zrobiła?",
+   "rd_f": "수페르. 초 야 빔 베스 치에비에 즈로비와?"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Nic. I zjedz coś. Masz tu kanapkę.",
+   "rd": "니츠. 이 즈예츠 초시. 마슈 투 카나프케.",
+   "ko": "아무것도 못 하지. 그리고 뭐 좀 먹어. 여기 샌드위치.",
+   "note": "zjedz = 먹어(명령)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Dzięki, mamo.",
+   "rd": "지엥키, 마모.",
+   "ko": "고마워, 엄마.",
+   "note": "mamo = 엄마(호격)",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Że co?",
+   "rd": "제 초?",
+   "ko": "뭐라고?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Nie, nie! Chciałem powiedzieć: Magdo!",
+   "rd": "니에, 니에! 흐치아웸 포비에지에치 마그도!",
+   "ko": "아냐, 아냐! 「마그다」라고 하려던 거야!",
+   "note": "chciałem/chciałam powiedzieć = 말하려고 했어(남/여)",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "es_f": "Nie, nie! Chciałam powiedzieć: Magdo!",
+   "rd_f": "니에, 니에! 흐치아왐 포비에지에치 마그도!"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Za późno. Teraz mów mi mamo. I umyj kubek.",
+   "rd": "자 푸즈노. 테라스 무프 미 마모. 이 우미이 쿠벡.",
+   "ko": "늦었어. 이제 나 엄마라고 불러. 그리고 컵 씻어.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  }
+ ]
+}

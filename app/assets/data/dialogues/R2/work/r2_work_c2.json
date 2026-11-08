@@ -1,0 +1,210 @@
+{
+ "id": "r2_work_c2",
+ "level": "R2",
+ "island": "work",
+ "kind": "chat",
+ "title": "그 방이 아니야",
+ "emoji": "😱",
+ "scene": "A 가 마그다에게만 하는 줄 알고 부장 흉을 본다. 그런데 거기는…",
+ "speakers": {
+  "A": "{name}",
+  "B": "Magda"
+ },
+ "register": "반말(동료)",
+ "twist_type": "slip",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "work"
+ ],
+ "goal": "채팅 말투: na wczoraj · Mów dalej · napisałem/napisałam do wszystkich",
+ "expressions": [
+  "słuchaj",
+  "wiadomo",
+  "czekaj",
+  "nie gadaj",
+  "kurczę"
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Słuchaj, szef znowu chce raport na wczoraj.",
+   "rd": "스우하이, 셰프 즈노부 흐체 라포르트 나 프초라이.",
+   "ko": "있잖아, 부장이 또 보고서 어제까지 달래.",
+   "note": "na wczoraj = 어제까지(=당장)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "annoyed",
+   "ui": "bubble",
+   "at": "14:02"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Wiadomo. Jak zawsze.",
+   "rd": "비아도모. 약 자프셰.",
+   "ko": "뻔하지. 늘 그렇지.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "ui": "bubble",
+   "at": "14:02"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "On ma w głowie tylko tabelki.",
+   "rd": "온 마 브 그워비에 틸코 타벨키.",
+   "ko": "머릿속에 표밖에 없어.",
+   "note": "w głowie = 머릿속에(처소격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "ui": "bubble",
+   "at": "14:03"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Ha ha. Mów dalej.",
+   "rd": "하 하. 무프 달레이.",
+   "ko": "ㅋㅋ 계속해 봐.",
+   "note": "Mów dalej = 계속 말해",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "ui": "bubble",
+   "at": "14:03"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "I ten krawat w kaczki. Kto mu to kupił?",
+   "rd": "이 텐 크라바트 프 카치키. 크토 무 토 쿠피우?",
+   "ko": "그리고 그 오리 무늬 넥타이. 누가 사 준 거야?",
+   "note": "w kaczki = 오리 무늬의",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "ui": "bubble",
+   "at": "14:04"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Czekaj. Gdzie ty to piszesz?",
+   "rd": "체카이. 그지에 티 토 피셰슈?",
+   "ko": "잠깐. 너 그거 어디다 쓰는 거야?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "ui": "bubble",
+   "at": "14:05"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Do ciebie. A co?",
+   "rd": "도 치에비에. 아 초?",
+   "ko": "너한테. 왜?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "ui": "bubble",
+   "at": "14:05"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "To czat działu! I szef też tu jest!",
+   "rd": "토 차트 지아우! 이 셰프 테슈 투 예스트!",
+   "ko": "여기 부서 단톡이야! 부장도 있다고!",
+   "note": "czat działu = 부서 채팅방(생격)",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "shout",
+   "ui": "bubble",
+   "at": "14:05"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Nie gadaj... Napisałem to do wszystkich?!",
+   "rd": "니에 가다이... 나피사웸 토 도 프시스트키흐?!",
+   "ko": "말도 안 돼… 그걸 다한테 보냈다고?!",
+   "note": "napisałem/napisałam = 썼어(남/여)",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "es_f": "Nie gadaj... Napisałam to do wszystkich?!",
+   "ui": "bubble",
+   "at": "14:06",
+   "rd_f": "니에 가다이... 나피사왐 토 도 프시스트키흐?!"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "O nie. On pisze...",
+   "rd": "오 니에. 온 피셰...",
+   "ko": "아 안 돼. 부장 입력 중…",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "ui": "bubble",
+   "at": "14:06"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "No i napisał: krawat jest od mamy.",
+   "rd": "노 이 나피사우 크라바트 예스트 오트 마미.",
+   "ko": "부장 답장: 넥타이는 엄마가 준 거래.",
+   "note": "od mamy = 엄마한테서(생격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "ui": "bubble",
+   "at": "14:07"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Kurczę. Szukam nowej pracy.",
+   "rd": "쿠르체. 슈캄 노베이 프라치.",
+   "ko": "젠장. 새 직장 알아봐야겠다.",
+   "note": "nowej pracy = 새 일을(생격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "ui": "bubble",
+   "at": "14:07",
+   "stamp": "🫠"
+  }
+ ]
+}

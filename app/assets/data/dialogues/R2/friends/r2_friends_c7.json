@@ -1,0 +1,191 @@
+{
+ "id": "r2_friends_c7",
+ "level": "R2",
+ "island": "friends",
+ "kind": "chat",
+ "title": "솔직하게 말해 줘",
+ "emoji": "💇",
+ "scene": "새로 한 머리 사진을 보낸 A. 카시아는 읽고 답이 없다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kasia"
+ },
+ "register": "반말(친구)",
+ "twist_type": "ignore",
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "Szczerze? · Czekaj · 읽씹 뒤의 한마디",
+ "expressions": [
+  "szczerze?",
+  "czekaj",
+  "jasne"
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Kasiu! Mam nową fryzurę. Co myślisz?",
+   "rd": "카시우! 맘 노봉 프리주레. 초 미시리슈?",
+   "ko": "카시아! 나 머리 새로 했어. 어때?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "at": "15:02",
+   "ui": "bubble"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "O! Czekaj, zaraz zobaczę.",
+   "rd": "오! 체카이, 자라스 조바체.",
+   "ko": "오! 잠깐, 바로 볼게.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "at": "15:03",
+   "ui": "bubble"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Tylko szczerze.",
+   "rd": "틸코 슈체제.",
+   "ko": "솔직하게만.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "at": "15:03",
+   "ui": "bubble"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Jasne. Zawsze jestem szczera.",
+   "rd": "야스네. 자프셰 예스템 슈체라.",
+   "ko": "당연하지. 난 늘 솔직해.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "at": "15:04",
+   "ui": "bubble"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Dobra. Już masz.",
+   "rd": "도브라. 유슈 마슈.",
+   "ko": "좋아. 보냈어.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "at": "15:04",
+   "ui": "bubble"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "I co?",
+   "rd": "이 초?",
+   "ko": "어때?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "at": "15:10",
+   "ui": "bubble"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Kasiu? Widzę, że przeczytałaś...",
+   "rd": "카시우? 비제, 제 프셰치타와시...",
+   "ko": "카시아? 읽은 거 다 보여…",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "worried",
+   "at": "15:40",
+   "read": false,
+   "ui": "bubble"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Jest tak źle?",
+   "rd": "예스트 탁 즈레?",
+   "ko": "그렇게 별로야?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad",
+   "at": "17:15",
+   "ui": "bubble"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Sorry! Mama mówi, że jest fajna.",
+   "rd": "소르리! 마마 무비, 제 예스트 파이나.",
+   "ko": "미안! 엄마가 괜찮대.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "at": "17:20",
+   "ui": "bubble"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Cały dzień i tylko fajna?",
+   "rd": "차위 지엔 이 틸코 파이나?",
+   "ko": "하루 종일 걸려서 겨우 '괜찮다'?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi",
+   "at": "17:21",
+   "ui": "bubble"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "No. Tata mówi, że nie.",
+   "rd": "노. 타타 무비, 제 니에.",
+   "ko": "응. 아빠는 아니래.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "at": "17:22",
+   "stamp": "🙈",
+   "ui": "bubble"
+  }
+ ]
+}

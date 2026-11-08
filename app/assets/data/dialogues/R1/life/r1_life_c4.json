@@ -1,0 +1,149 @@
+{
+ "id": "r1_life_c4",
+ "level": "R1",
+ "island": "life",
+ "kind": "chat",
+ "title": "밤 열한 시",
+ "emoji": "🌙",
+ "scene": "밤늦게 A 가 집이 그리워 짧은 문자를 보낸다. 답은 옆방에서 온다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuba"
+ },
+ "register": "반말(룸메이트)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "tęsknić za + 조격(za domem·za mamą·za wszystkimi) · ci(여격)",
+ "expressions": [
+  "co tam?",
+  "tęsknię",
+  "nie gadaj",
+  "już idę"
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Śpisz?",
+   "rd": "시피슈?",
+   "ko": "자?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "ui": "bubble",
+   "at": "23:12"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Nie. Co tam?",
+   "rd": "니에. 초 탐?",
+   "ko": "아니. 왜?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "ui": "bubble",
+   "at": "23:12"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Nic. Tęsknię za domem.",
+   "rd": "니츠. 텡스크니에 자 도멤.",
+   "ko": "아무것도. 집이 그리워.",
+   "note": "tęsknię za domem = 집이 그리워(조격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad",
+   "ui": "bubble",
+   "at": "23:13"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Za mamą?",
+   "rd": "자 마몽?",
+   "ko": "엄마가?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "ui": "bubble",
+   "at": "23:13"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Za wszystkimi. Głupie, nie?",
+   "rd": "자 프시스트키미. 그우피에, 니에?",
+   "ko": "다들. 바보 같지?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad",
+   "ui": "bubble",
+   "at": "23:14"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Nie gadaj. Każdy tak ma.",
+   "rd": "니에 가다이. 카즈디 탁 마.",
+   "ko": "그런 말 마. 다들 그래.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "ui": "bubble",
+   "at": "23:14"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Chodź. Robię ci pierogi.",
+   "rd": "호치. 로비에 치 피에로기.",
+   "ko": "와. 피에로기 해 줄게.",
+   "note": "ci = 너에게(여격)",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "gentle",
+   "ui": "bubble",
+   "at": "23:15"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Już idę. W piżamie.",
+   "rd": "유슈 이데. 프 피자미에.",
+   "ko": "지금 가. 잠옷 바람으로.",
+   "note": "w piżamie = 잠옷 입고(처소격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "ui": "bubble",
+   "at": "23:15",
+   "stamp": "🥹"
+  }
+ ]
+}

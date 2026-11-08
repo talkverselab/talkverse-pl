@@ -1,0 +1,130 @@
+{
+ "id": "r1_life_b3",
+ "level": "R1",
+ "island": "life",
+ "kind": "long",
+ "title": "내가 고칠게",
+ "emoji": "🔧",
+ "scene": "부엌 수도꼭지가 샌다. 쿠바는 집주인을 부르지 말고 자기가 고치겠단다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuba"
+ },
+ "register": "반말(룸메이트)",
+ "twist_type": "chaos",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "sam(직접) · coś innego·z dołu(생격) · w łóżku·w porządku(처소격)",
+ "expressions": [
+  "spoko",
+  "luz"
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Kubo, woda. Znowu.",
+   "rd": "쿠보, 보다. 즈노부.",
+   "ko": "쿠바, 물. 또 샌다.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Spoko. Sam to zrobię.",
+   "rd": "스포코. 삼 토 즈로비에.",
+   "ko": "괜찮아. 내가 직접 할게.",
+   "note": "sam = 직접, 혼자",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Sam? Ty nie możesz otworzyć słoika.",
+   "rd": "삼? 티 니에 모제슈 오트포지치 스워이카.",
+   "ko": "네가? 너 병뚜껑도 못 열잖아.",
+   "note": "słoika = 병을(생격, 부정문)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Słoik to coś innego. Daj mi to.",
+   "rd": "스워익 토 초시 인네고. 다이 미 토.",
+   "ko": "병은 다른 문제지. 이리 줘 봐.",
+   "note": "coś innego = 다른 것(생격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Kubo! Tu jest woda! I tu!",
+   "rd": "쿠보! 투 예스트 보다! 이 투!",
+   "ko": "쿠바! 여기 물! 여기도!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Luz! Wszystko w porządku! Kran mam tutaj.",
+   "rd": "루스! 프시스트코 프 포종트쿠! 크란 맘 투타이.",
+   "ko": "진정해! 다 괜찮아! 수도꼭지는 여기 있어.",
+   "note": "w porządku = 괜찮아(처소격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Sąsiad dzwoni. Ma wodę w łóżku.",
+   "rd": "송시아트 즈보니. 마 보데 브 우슈쿠.",
+   "ko": "아래층 사람 전화야. 침대에 물이 샌대.",
+   "note": "w łóżku = 침대에(처소격)",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Dobra... Teraz możesz dzwonić.",
+   "rd": "도브라... 테라스 모제슈 즈보니치.",
+   "ko": "알았어… 이제 전화해도 돼.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
+  }
+ ]
+}

@@ -1,0 +1,198 @@
+{
+ "id": "r2_travel_c2",
+ "level": "R2",
+ "island": "travel",
+ "kind": "chat",
+ "title": "맛집 물어봤는데",
+ "emoji": "🥟",
+ "scene": "카지미에시에서 배고픈 A 가 맛집 박사 쿠바에게 묻는다. 쿠바는 읽고 답이 없다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuba"
+ },
+ "register": "반말(친구)",
+ "twist_type": "ignore",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "goal": "głodny jak wilk(배고파 죽겠어) · Daj mi chwilę",
+ "expressions": [
+  "spoko",
+  "dobra"
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Kubo, pomóż! Gdzie dobre pierogi na Kazimierzu?",
+   "rd": "쿠보, 포무슈! 그지에 도브레 피에로기 나 카지미에주?",
+   "ko": "쿠바, 도와줘! 카지미에시에 피에로기 맛있는 데 어디야?",
+   "note": "Kazimierz = 크라쿠프 옛 동네",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "at": "19:00",
+   "ui": "bubble"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Spoko. Daj mi chwilę.",
+   "rd": "스포코. 다이 미 흐필레.",
+   "ko": "걱정 마. 잠깐만.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "at": "19:01",
+   "ui": "bubble"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Jestem głodny jak wilk.",
+   "rd": "예스템 그워드니 약 빌크.",
+   "ko": "배고파 죽겠어.",
+   "note": "głodny jak wilk = 늑대처럼 배고프다",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad",
+   "es_f": "Jestem głodna jak wilk.",
+   "at": "19:01",
+   "ui": "bubble",
+   "rd_f": "예스템 그워드나 약 빌크."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Kubo?",
+   "rd": "쿠보?",
+   "ko": "쿠바?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "at": "19:10",
+   "ui": "bubble"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Wiem, że to widzisz.",
+   "rd": "비엠, 제 토 비지슈.",
+   "ko": "보고 있는 거 다 알아.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "annoyed",
+   "at": "19:20",
+   "ui": "bubble"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Dobra. Sam coś znajdę.",
+   "rd": "도브라. 삼 초시 즈나이데.",
+   "ko": "알았어. 내가 알아서 찾을게.",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": true,
+   "flags": [],
+   "emotion": "annoyed",
+   "es_f": "Dobra. Sama coś znajdę.",
+   "at": "19:40",
+   "read": false,
+   "ui": "bubble",
+   "rd_f": "도브라. 사마 초시 즈나이데."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Ok. Jestem w jakimś małym miejscu.",
+   "rd": "옥. 예스템 브 야킴시 마윔 미에이스추.",
+   "ko": "오케이. 어디 작은 가게에 들어왔어.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "at": "20:05",
+   "ui": "bubble"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Wiem.",
+   "rd": "비엠.",
+   "ko": "알아.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "at": "20:06",
+   "ui": "bubble"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Co? Jak to wiesz?",
+   "rd": "초? 약 토 비에슈?",
+   "ko": "뭐? 어떻게 알아?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "at": "20:06",
+   "ui": "bubble"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Jestem tu od godziny. Za tobą.",
+   "rd": "예스템 투 오트 고지니. 자 토봉.",
+   "ko": "나 한 시간 전부터 여기 있어. 네 뒤에.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "at": "20:07",
+   "ui": "bubble"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Twoje jedzenie już czeka.",
+   "rd": "트포예 예제니에 유슈 체카.",
+   "ko": "네 밥 벌써 나와 있어.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "at": "20:07",
+   "stamp": "😋",
+   "ui": "bubble"
+  }
+ ]
+}

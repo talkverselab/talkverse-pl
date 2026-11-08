@@ -1,0 +1,131 @@
+{
+ "id": "r1_life_a1",
+ "level": "R1",
+ "island": "life",
+ "kind": "short",
+ "title": "조금만 만든다며",
+ "emoji": "🥟",
+ "scene": "쿠바가 피에로기를 「조금만」 만든다더니, 저녁에 돌아온 A 앞에 부엌이 온통 하얗다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuba"
+ },
+ "register": "반말(룸메이트)",
+ "twist_type": "chaos",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "격 골격: dla ciebie/dla mnie(생격) · na mnie(처소격) · Ile ich jest?",
+ "expressions": [
+  "słuchaj",
+  "jasne",
+  "spoko"
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Słuchaj, robię teraz pierogi. Chcesz?",
+   "rd": "스우하이, 로비에 테라스 피에로기. 흐체슈?",
+   "ko": "있잖아, 나 지금 피에로기 만들어. 먹을래?",
+   "note": "robię = (내가) 만들어",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Jasne! Dużo robisz?",
+   "rd": "야스네! 두조 로비슈?",
+   "ko": "당연하지! 많이 만들어?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Nie, trochę. Dla ciebie i dla mnie.",
+   "rd": "니에, 트로헤. 들라 치에비에 이 들라 므니에.",
+   "ko": "아니, 조금. 너랑 나 먹을 만큼.",
+   "note": "dla ciebie / dla mnie = 너를 위해 / 나를 위해(생격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Kubo? Co tu się stało?",
+   "rd": "쿠보? 초 투 시엥 스타워?",
+   "ko": "쿠바? 여기 무슨 일이야?",
+   "note": "Kubo = 쿠바야(호격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Spoko, to tylko mąka. Trochę jest też na mnie.",
+   "rd": "스포코, 토 틸코 몽카. 트로헤 예스트 테슈 나 므니에.",
+   "ko": "괜찮아, 그냥 밀가루야. 나한테도 좀 묻었고.",
+   "note": "na mnie = 내 위에(처소격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "No dobra. Ile ich jest?",
+   "rd": "노 도브라. 일레 이흐 예스트?",
+   "ko": "그래, 알았어. 몇 개야?",
+   "note": "ich = 그것들의(생격) — ile 뒤는 생격",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Nie wiem. Cały dom już tu idzie. Z dziećmi.",
+   "rd": "니에 비엠. 차위 돔 유슈 투 이지에. 즈 지에치미.",
+   "ko": "몰라. 건물 사람 다 지금 오는 중이야. 애들까지 데리고.",
+   "note": "z dziećmi = 아이들과 같이(조격)",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "To jest trochę?!",
+   "rd": "토 예스트 트로헤?!",
+   "ko": "이게 조금이야?!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi"
+  }
+ ]
+}

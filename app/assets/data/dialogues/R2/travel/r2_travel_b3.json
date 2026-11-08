@@ -1,0 +1,186 @@
+{
+ "id": "r2_travel_b3",
+ "level": "R2",
+ "island": "travel",
+ "kind": "long",
+ "title": "따뜻한 거 챙겨",
+ "emoji": "🥣",
+ "scene": "새벽 버스 정류장, 산에 가는 날. 쿠바가 「따뜻한 거 챙겨」라고 했는데 A 가 챙긴 건 다른 것이다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuba"
+ },
+ "register": "반말(친구)",
+ "twist_type": "slip",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "goal": "coś ciepłego(따뜻한 것) · na siebie(입을 것)",
+ "expressions": [
+  "jasne",
+  "hej"
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Hej! Gotowy? Tam jest zimno.",
+   "rd": "헤이! 고토비? 탐 예스트 짐노.",
+   "ko": "안녕! 준비됐어? 거기 추워.",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "es_f": "Hej! Gotowa? Tam jest zimno.",
+   "rd_f": "헤이! 고토바? 탐 예스트 짐노."
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Gotowy! Mam wszystko.",
+   "rd": "고토비! 맘 프시스트코.",
+   "ko": "준비됐어! 다 챙겼어.",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "es_f": "Gotowa! Mam wszystko.",
+   "rd_f": "고토바! 맘 프시스트코."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Pamiętasz? Coś ciepłego.",
+   "rd": "파미엥타슈? 초시 치에프웨고.",
+   "ko": "기억하지? 따뜻한 거.",
+   "note": "coś ciepłego = 따뜻한 것",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Jasne! Jest tutaj.",
+   "rd": "야스네! 예스트 투타이.",
+   "ko": "당연하지! 여기 있어.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "A gdzie twoja kurtka?",
+   "rd": "아 그지에 트포야 쿠르트카?",
+   "ko": "근데 네 점퍼는 어딨어?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Kurtka? Nie mam. Ale mam to!",
+   "rd": "쿠르트카? 니에 맘. 알레 맘 토!",
+   "ko": "점퍼? 없어. 대신 이거 있어!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Proszę. Coś ciepłego. Pomidorowa!",
+   "rd": "프로셰. 초시 치에프웨고. 포미도로바!",
+   "ko": "자. 따뜻한 거. 토마토 수프!",
+   "note": "pomidorowa = 토마토 수프",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Co to jest?!",
+   "rd": "초 토 예스트?!",
+   "ko": "이게 뭐야?!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "No, coś ciepłego, prawda?",
+   "rd": "노, 초시 치에프웨고, 프라브다?",
+   "ko": "음, 따뜻한 거 맞잖아?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Coś ciepłego na siebie! Nie do jedzenia!",
+   "rd": "초시 치에프웨고 나 시에비에! 니에 도 예제니아!",
+   "ko": "입을 따뜻한 거! 먹을 거 말고!",
+   "note": "na siebie = 몸에 걸칠",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "...Daj. Ja też chcę.",
+   "rd": "...다이. 야 테슈 흐체.",
+   "ko": "…줘 봐. 나도 먹을래.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Kubo! To dla mnie!",
+   "rd": "쿠보! 토 들라 므니에!",
+   "ko": "쿠바! 그거 내 거야!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shout"
+  }
+ ]
+}

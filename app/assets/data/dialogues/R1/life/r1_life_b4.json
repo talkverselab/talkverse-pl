@@ -1,0 +1,131 @@
+{
+ "id": "r1_life_b4",
+ "level": "R1",
+ "island": "life",
+ "kind": "long",
+ "title": "계단의 손님",
+ "emoji": "🐈",
+ "scene": "쿠바가 집 없는 고양이를 「구조」해 왔다. 그런데 자꾸 늘어난다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuba"
+ },
+ "register": "반말(룸메이트)",
+ "twist_type": "chaos",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "coś dla ciebie(생격) · chciał do mnie(과거 3인칭) · jeszcze jeden · ich mama",
+ "expressions": [
+  "spokój",
+  "czekaj",
+  "chyba"
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Ej, mam coś dla ciebie. Tylko spokój.",
+   "rd": "에이, 맘 초시 들라 치에비에. 틸코 스포쿠이.",
+   "ko": "야, 너한테 보여 줄 게 있어. 진정하고.",
+   "note": "coś dla ciebie = 너를 위한 것(생격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Co? Kubo, to jest kot!",
+   "rd": "초? 쿠보, 토 예스트 코트!",
+   "ko": "뭐? 쿠바, 이거 고양이잖아!",
+   "note": "Kubo = 쿠바야(호격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Nie ma domu. Chciał do mnie.",
+   "rd": "니에 마 도무. 흐치아우 도 므니에.",
+   "ko": "집이 없대. 나한테 오고 싶었대.",
+   "note": "chciał = 원했어(과거 3인칭 남성)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Dobra. Jeden kot. Może być.",
+   "rd": "도브라. 예덴 코트. 모제 비치.",
+   "ko": "알았어. 고양이 한 마리. 그 정도는 봐줄게.",
+   "note": "Może być = 괜찮아, 그럭저럭",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Czekaj... Tu jest jeszcze jeden.",
+   "rd": "체카이... 투 예스트 예슈체 예덴.",
+   "ko": "잠깐… 여기 한 마리 더 있다.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Jeszcze jeden? Kubo, co ty tam masz?",
+   "rd": "예슈체 예덴? 쿠보, 초 티 탐 마슈?",
+   "ko": "한 마리 더? 쿠바, 너 거기 뭐 숨겼어?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "I jeszcze jeden. I chyba ich mama.",
+   "rd": "이 예슈체 예덴. 이 히바 이흐 마마.",
+   "ko": "그리고 또 한 마리. 그리고 아마 얘네 엄마.",
+   "note": "ich = 그들의",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Kubo... to kot sąsiadki z góry!",
+   "rd": "쿠보... 토 코트 송시아트키 즈 구리!",
+   "ko": "쿠바… 이거 윗집 아주머니 고양이잖아!",
+   "note": "sąsiadki = 이웃 아주머니의(생격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shout"
+  }
+ ]
+}

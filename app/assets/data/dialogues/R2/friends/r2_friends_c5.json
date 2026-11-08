@@ -1,0 +1,213 @@
+{
+ "id": "r2_friends_c5",
+ "level": "R2",
+ "island": "friends",
+ "kind": "chat",
+ "title": "너한테 보낸 거 아니야",
+ "emoji": "📱",
+ "scene": "약속 장소에서 기다리던 A 가 쿠바에게 보낼 말을 카시아에게 보내 버린다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kasia"
+ },
+ "register": "반말(친구)",
+ "twist_type": "slip",
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "실수 수습: Ojej · jak nic(틀림없이) · powoli",
+ "expressions": [
+  "ojej",
+  "powoli",
+  "spoko",
+  "już idę"
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Hej! Już idę, zaraz jestem!",
+   "rd": "헤이! 유슈 이데, 자라스 예스템!",
+   "ko": "안녕! 지금 가, 금방 도착해!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "at": "17:40",
+   "ui": "bubble"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Super. Ja już tu jestem.",
+   "rd": "수페르. 야 유슈 투 예스템.",
+   "ko": "좋아. 난 벌써 와 있어.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "at": "17:41",
+   "ui": "bubble"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Ty? Pierwszy? Kim ty jesteś?",
+   "rd": "티? 피에르프시? 킴 티 예스테시?",
+   "ko": "네가? 일등으로? 너 누구야?",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "es_f": "Ty? Pierwsza? Kim ty jesteś?",
+   "at": "17:41",
+   "ui": "bubble",
+   "rd_f": "티? 피에르프샤? 킴 티 예스테시?"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Ha ha. Spoko, czekam.",
+   "rd": "하 하. 스포코, 체캄.",
+   "ko": "하하. 괜찮아, 기다릴게.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "at": "17:42",
+   "ui": "bubble"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Dzięki! Jesteś najlepszy.",
+   "rd": "지엥키! 예스테시 나이레프시.",
+   "ko": "고마워! 네가 최고야.",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "es_f": "Dzięki! Jesteś najlepsza.",
+   "at": "17:43",
+   "ui": "bubble",
+   "rd_f": "지엥키! 예스테시 나이레프샤."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Wiem, wiem.",
+   "rd": "비엠, 비엠.",
+   "ko": "알아, 알아.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "at": "17:43",
+   "ui": "bubble"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Kubo, Kasia się spóźni. Godzina jak nic. Weź coś do jedzenia.",
+   "rd": "쿠보, 카샤 시엥 스푸즈니. 고지나 약 니츠. 베시 초시 도 예제니아.",
+   "ko": "쿠바, 카시아 늦을 거야. 한 시간은 틀림없어. 먹을 거 챙겨 와.",
+   "note": "jak nic = 틀림없이",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "teasing",
+   "at": "17:46",
+   "ui": "bubble"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Kubo?",
+   "rd": "쿠보?",
+   "ko": "쿠바?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "at": "17:46",
+   "ui": "bubble"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Ojej. To nie do ciebie.",
+   "rd": "오예이. 토 니에 도 치에비에.",
+   "ko": "어머. 그거 너한테 보낸 거 아니야.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "at": "17:47",
+   "ui": "bubble"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Godzina? Jak nic?",
+   "rd": "고지나? 약 니츠?",
+   "ko": "한 시간? 틀림없이?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "annoyed",
+   "at": "17:47",
+   "ui": "bubble"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Dobra. To teraz idę powoli.",
+   "rd": "도브라. 토 테라스 이데 포볼리.",
+   "ko": "알았어. 그럼 이제 천천히 갈게.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "at": "17:48",
+   "stamp": "🐢",
+   "ui": "bubble"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Nie, nie, nie! Kasiu!",
+   "rd": "니에, 니에, 니에! 카시우!",
+   "ko": "아냐, 아냐, 아냐! 카시아!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "at": "17:48",
+   "ui": "bubble"
+  }
+ ]
+}

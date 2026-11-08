@@ -1,0 +1,134 @@
+{
+ "id": "r1_life_a4",
+ "level": "R1",
+ "island": "life",
+ "kind": "short",
+ "title": "분홍 셔츠",
+ "emoji": "🧺",
+ "scene": "A 가 처음으로 빨래를 했다. 쿠바의 흰 셔츠와 A 의 빨간 후드를 같이",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuba"
+ },
+ "register": "반말(룸메이트)",
+ "twist_type": "chaos",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "z moją bluzą·z tą czerwoną(조격) · zrobiłem/zrobiłam · rozmowa o pracę",
+ "expressions": [
+  "czekaj",
+  "nie martw się"
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Co to jest? To moja koszula?",
+   "rd": "초 토 예스트? 토 모야 코슐라?",
+   "ko": "이게 뭐야? 이거 내 셔츠야?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Tak! Zrobiłem pranie. Z moją bluzą.",
+   "rd": "탁! 즈로비웸 프라니에. 즈 모용 블루종.",
+   "ko": "응! 내가 빨래했어. 내 후드랑 같이.",
+   "note": "zrobiłem/zrobiłam = 했어(남/여) · z moją bluzą = 내 후드랑(조격)",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "es_f": "Tak! Zrobiłam pranie. Z moją bluzą.",
+   "rd_f": "탁! 즈로비왐 프라니에. 즈 모용 블루종."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Z czerwoną?!",
+   "rd": "스 체르보농?!",
+   "ko": "빨간 거랑?!",
+   "note": "z czerwoną = 빨간 것과(조격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Nie martw się. Teraz jest taka... nowa.",
+   "rd": "니에 마르트프 시엥. 테라스 예스트 타카... 노바.",
+   "ko": "걱정 마. 이제 좀… 새것 같아.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Czekaj. Nowa?! Jest cała różowa!",
+   "rd": "체카이. 노바?! 예스트 차와 루조바!",
+   "ko": "잠깐. 새것?! 완전 분홍이잖아!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "No... ale dobrze wygląda, nie?",
+   "rd": "노... 알레 도브제 비글롱다, 니에?",
+   "ko": "음… 그래도 보기 좋지 않아?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Wszystko mam takie! A jutro mam rozmowę o pracę!",
+   "rd": "프시스트코 맘 타키에! 아 유트로 맘 로즈모베 오 프라체!",
+   "ko": "내 옷 다 이래! 나 내일 면접인데!",
+   "note": "rozmowa o pracę = 면접",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Spoko. Nikt cię nie zapomni.",
+   "rd": "스포코. 니크트 치에 니에 자폼니.",
+   "ko": "괜찮아. 아무도 너 못 잊을 거야.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  }
+ ]
+}

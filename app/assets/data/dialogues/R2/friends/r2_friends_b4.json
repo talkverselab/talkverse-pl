@@ -1,0 +1,189 @@
+{
+ "id": "r2_friends_b4",
+ "level": "R2",
+ "island": "friends",
+ "kind": "long",
+ "title": "여기도 네 집이야",
+ "emoji": "☔",
+ "scene": "비 오는 Planty. 우산 없는 A 가 카시아 우산 밑으로 들어간다. 오늘따라 집 생각이 난다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kasia"
+ },
+ "register": "반말(친구)",
+ "twist_type": "emotion",
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends",
+  "life"
+ ],
+ "goal": "Tęsknię za… · Co się stało? · Wiesz co?",
+ "expressions": [
+  "o rany",
+  "tęsknię",
+  "wiesz co?"
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "O rany, ale leje.",
+   "rd": "오 라니, 알레 레예.",
+   "ko": "세상에, 비 엄청 온다.",
+   "note": "ale leje = 비가 퍼붓는다",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "A ja nie mam parasola.",
+   "rd": "아 야 니에 맘 파라솔라.",
+   "ko": "난 우산도 없는데.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Chodź pod mój. Jest duży.",
+   "rd": "호치 포트 무이. 예스트 두지.",
+   "ko": "내 거 밑으로 와. 커.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Dzięki. Dziś nie mój dzień.",
+   "rd": "지엥키. 지시 니에 무이 지엔.",
+   "ko": "고마워. 오늘은 내 날이 아니야.",
+   "note": "nie mój dzień = 일진이 안 좋다",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Co się stało?",
+   "rd": "초 시엥 스타워?",
+   "ko": "무슨 일 있어?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Nic. Tęsknię za domem. Za mamą.",
+   "rd": "니츠. 텡스크니에 자 도멤. 자 마몽.",
+   "ko": "아무것도. 집이 그리워. 엄마도.",
+   "note": "Tęsknię za… = ~가 그리워",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Rozumiem. Ja też tak miałam, jak byłam daleko.",
+   "rd": "로주미엠. 야 테슈 탁 미아왐, 약 비왐 달레코.",
+   "ko": "알아. 나도 멀리 있을 때 그랬어.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "I co wtedy?",
+   "rd": "이 초 프테디?",
+   "ko": "그때 어떻게 했어?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Wiesz co? Chodź do mnie. Mam zupę od babci.",
+   "rd": "비에슈 초? 호치 도 므니에. 맘 주페 오트 바프치.",
+   "ko": "있잖아? 우리 집 가자. 할머니 수프 있어.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Teraz? W taki deszcz?",
+   "rd": "테라스? 프 타키 데슈치?",
+   "ko": "지금? 이 비에?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Tak. Tu też masz dom, wiesz?",
+   "rd": "탁. 투 테슈 마슈 돔, 비에슈?",
+   "ko": "응. 여기도 네 집이야, 알지?",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Wiem... Ale w domu nie ma babci.",
+   "rd": "비엠... 알레 브 도무 니에 마 바프치.",
+   "ko": "알아… 근데 우리 집엔 할머니가 없잖아.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "segs": [
+    [
+     "shy",
+     "Wiem..."
+    ],
+    [
+     "amused",
+     "Ale w domu nie ma babci."
+    ]
+   ]
+  }
+ ]
+}

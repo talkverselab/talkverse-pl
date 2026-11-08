@@ -1,0 +1,188 @@
+{
+ "id": "r2_travel_b2",
+ "level": "R2",
+ "island": "travel",
+ "kind": "long",
+ "title": "카약, 별거 아니야",
+ "emoji": "🛶",
+ "scene": "비스와강 카약 체험. 처음인 둘, 쿠바만 자신만만하다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuba"
+ },
+ "register": "반말(친구)",
+ "twist_type": "chaos",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "goal": "nic takiego(별거 아냐) · Co może pójść źle?",
+ "expressions": [
+  "spoko",
+  "czekaj",
+  "ej"
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Spoko. Kajak to nic takiego.",
+   "rd": "스포코. 카약 토 니츠 타키에고.",
+   "ko": "걱정 마. 카약은 별거 아니야.",
+   "note": "nic takiego = 별거 아니다",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Kubo, ja pierwszy raz.",
+   "rd": "쿠보, 야 피에르프시 라스.",
+   "ko": "쿠바, 나 처음이야.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Ja też. Ale co może pójść źle?",
+   "rd": "야 테슈. 알레 초 모제 푸이시치 즈레?",
+   "ko": "나도. 근데 뭐가 잘못되겠어?",
+   "note": "Co może pójść źle? = 뭐가 잘못되겠어?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Kubo... gdzie twoje wiosło?",
+   "rd": "쿠보... 그지에 트포예 비오스워?",
+   "ko": "쿠바… 네 노 어디 갔어?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "No... w wodzie.",
+   "rd": "노... 브 보지에.",
+   "ko": "음… 물속에.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "W wodzie?! A jak teraz?",
+   "rd": "브 보지에?! 아 약 테라스?",
+   "ko": "물속?! 그럼 이제 어떡해?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Spoko. Mam ręce.",
+   "rd": "스포코. 맘 렝체.",
+   "ko": "괜찮아. 손 있잖아.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Kubo, kajak idzie sam!",
+   "rd": "쿠보, 카약 이지에 삼!",
+   "ko": "쿠바, 카약이 혼자 가!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "To nie problem. To też droga.",
+   "rd": "토 니에 프로블렘. 토 테슈 드로가.",
+   "ko": "문제없어. 이것도 길이야.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Kubo... ten łabędź jest zły.",
+   "rd": "쿠보... 텐 와벵치 예스트 즈위.",
+   "ko": "쿠바… 저 백조 화났어.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Spoko, on chce tylko... ej! To moje!",
+   "rd": "스포코, 온 흐체 틸코... 에이! 토 모예!",
+   "ko": "괜찮아, 쟤는 그냥… 야! 그거 내 거야!",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "segs": [
+    [
+     "stiff",
+     "Spoko, on chce tylko..."
+    ],
+    [
+     "shout",
+     "ej! To moje!"
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Kubo... on teraz tu jest. Ze mną.",
+   "rd": "쿠보... 온 테라스 투 예스트. 제 므농.",
+   "ko": "쿠바… 쟤 지금 여기 있어. 내 옆에.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
+  }
+ ]
+}

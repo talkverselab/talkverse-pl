@@ -1,0 +1,146 @@
+{
+ "id": "r1_life_a3",
+ "level": "R1",
+ "island": "life",
+ "kind": "short",
+ "title": "첫눈",
+ "emoji": "❄️",
+ "scene": "새벽에 쿠바가 A 를 깨운다. 창밖에는 크라쿠프의 첫눈",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuba"
+ },
+ "register": "반말(룸메이트)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "과거형 mówiłeś/mówiłaś · Pierwszy raz widzę ~ · Po co?",
+ "expressions": [
+  "nie gadaj",
+  "o rany",
+  "no ba",
+  "już idę",
+  "o matko"
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Hej! Chodź tu, no już!",
+   "rd": "헤이! 호치 투, 노 유슈!",
+   "ko": "야! 이리 와, 얼른!",
+   "note": "chodź = 와",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Co? Teraz? Po co?",
+   "rd": "초? 테라스? 포 초?",
+   "ko": "뭐? 지금? 왜?",
+   "note": "po co = 뭐 하러",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Nie gadaj. Patrz tam.",
+   "rd": "니에 가다이. 파트슈 탐.",
+   "ko": "말 말고. 저기 봐.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "O rany... Pierwszy raz widzę śnieg!",
+   "rd": "오 라니... 피에르프시 라스 비제 시니엑!",
+   "ko": "와… 나 눈 처음 봐!",
+   "note": "Pierwszy raz widzę ~ = ~ 처음 봐",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Wiem. Mówiłeś mi to raz.",
+   "rd": "비엠. 무비웨시 미 토 라스.",
+   "ko": "알아. 네가 한 번 그랬잖아.",
+   "note": "mówiłeś/mówiłaś = 네가 말했어(남/여)",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": true,
+   "flags": [],
+   "emotion": "gentle",
+   "es_f": "Wiem. Mówiłaś mi to raz.",
+   "rd_f": "비엠. 무비와시 미 토 라스."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Raz? I ty to jeszcze wiesz?",
+   "rd": "라스? 이 티 토 예슈체 비에슈?",
+   "ko": "한 번? 그걸 아직 기억해?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "No ba. Masz, moja czapka. Brzydka, ale dobra.",
+   "rd": "노 바. 마슈, 모야 차프카. 브지트카, 알레 도브라.",
+   "ko": "당연하지. 자, 내 모자. 못생겼어도 쓸 만해.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Już idę! O matko, naprawdę brzydka.",
+   "rd": "유슈 이데! 오 마트코, 나프라브데 브지트카.",
+   "ko": "지금 가! 세상에, 진짜 못생겼다.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "segs": [
+    [
+     "excited",
+     "Już idę!"
+    ],
+    [
+     "amused",
+     "O matko, naprawdę brzydka."
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,209 @@
+{
+ "id": "r2_friends_c3",
+ "level": "R2",
+ "island": "friends",
+ "kind": "chat",
+ "title": "새벽 두 시, 자니?",
+ "emoji": "🌙",
+ "scene": "시험 전날 새벽, 공부하다 지친 A 에게 카시아가 「자?」 하고 보낸다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kasia"
+ },
+ "register": "반말(친구)",
+ "twist_type": "emotion",
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends",
+  "study"
+ ],
+ "goal": "응원 표현: Dasz radę · dam radę · Patrz",
+ "expressions": [
+  "dasz radę",
+  "dam radę",
+  "patrz"
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Śpisz?",
+   "rd": "시피슈?",
+   "ko": "자?",
+   "note": "Śpisz? = 자?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "at": "01:58",
+   "ui": "bubble"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Nie. Mam egzamin. Nic nie wiem.",
+   "rd": "니에. 맘 에그자민. 니츠 니에 비엠.",
+   "ko": "아니. 시험 있어. 아무것도 모르겠어.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "at": "01:59",
+   "ui": "bubble"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Ja też nie. Mam to samo.",
+   "rd": "야 테슈 니에. 맘 토 사모.",
+   "ko": "나도 못 자. 나도 똑같아.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "at": "01:59",
+   "ui": "bubble"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Myślę, że nie dam rady.",
+   "rd": "미시레, 제 니에 담 라디.",
+   "ko": "나 못 할 것 같아.",
+   "note": "nie dam rady = 못 해내겠어",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad",
+   "at": "02:00",
+   "ui": "bubble"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Dasz radę. Co jeszcze zostało?",
+   "rd": "다슈 라데. 초 예슈체 조스타워?",
+   "ko": "넌 할 수 있어. 뭐 남았는데?",
+   "note": "Dasz radę = 넌 할 수 있어",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "at": "02:01",
+   "ui": "bubble"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Wszystko. I jestem głodny.",
+   "rd": "프시스트코. 이 예스템 그워드니.",
+   "ko": "전부. 그리고 배고파.",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad",
+   "es_f": "Wszystko. I jestem głodna.",
+   "at": "02:01",
+   "ui": "bubble",
+   "rd_f": "프시스트코. 이 예스템 그워드나."
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Czekaj. Daj mi chwilę.",
+   "rd": "체카이. 다이 미 흐필레.",
+   "ko": "기다려. 잠깐만.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "at": "02:02",
+   "ui": "bubble"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Kasiu? Gdzie jesteś?",
+   "rd": "카시우? 그지에 예스테시?",
+   "ko": "카시아? 어디야?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "at": "02:10",
+   "ui": "bubble"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Patrz przez okno.",
+   "rd": "파트슈 프셰스 오크노.",
+   "ko": "창밖 봐.",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "gentle",
+   "at": "02:10",
+   "ui": "bubble"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Co?! Ty tu jesteś?",
+   "rd": "초?! 티 투 예스테시?",
+   "ko": "뭐?! 너 여기 있어?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "at": "02:11",
+   "ui": "bubble"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Zapiekanka dla ciebie. I druga też dla ciebie.",
+   "rd": "자피에칸카 들라 치에비에. 이 드루가 테슈 들라 치에비에.",
+   "ko": "자피에칸카 네 거. 그리고 하나 더도 네 거.",
+   "note": "zapiekanka = 바게트 피자(밤참 단골)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "at": "02:11",
+   "ui": "bubble"
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Kasiu... kocham cię. Naprawdę.",
+   "rd": "카시우... 코함 치에. 나프라브데.",
+   "ko": "카시아… 사랑해. 진짜로.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "at": "02:12",
+   "stamp": "🥹",
+   "ui": "bubble"
+  }
+ ]
+}

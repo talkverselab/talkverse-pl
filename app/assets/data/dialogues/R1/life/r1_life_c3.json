@@ -1,0 +1,158 @@
+{
+ "id": "r1_life_c3",
+ "level": "R1",
+ "island": "life",
+ "kind": "chat",
+ "title": "누가 먹었어",
+ "emoji": "🙊",
+ "scene": "A 가 냉장고에 이름 붙여 둔 피에로기가 사라졌다. 쿠바는 읽고 답이 없다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuba"
+ },
+ "register": "반말(룸메이트)",
+ "twist_type": "ignore",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "w lodówce(처소격) · z kartką(조격) · Nie mam kota(부정 생격)",
+ "expressions": [
+  "nie wiem",
+  "może",
+  "sorry",
+  "wiesz co"
+ ],
+ "tags": [
+  "callback:r1_life_a1",
+  "callback:r1_life_b4"
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Kubo, gdzie moje pierogi?",
+   "rd": "쿠보, 그지에 모예 피에로기?",
+   "ko": "쿠바, 내 피에로기 어디 갔어?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "annoyed",
+   "ui": "bubble",
+   "at": "21:30"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Jakie pierogi?",
+   "rd": "야키에 피에로기?",
+   "ko": "무슨 피에로기?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff",
+   "ui": "bubble",
+   "at": "21:31"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "W lodówce. Te z kartką.",
+   "rd": "브 로두프체. 테 스 카르트콩.",
+   "ko": "냉장고에 있던 거. 쪽지 붙인 거.",
+   "note": "z kartką = 쪽지가 붙은(조격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "annoyed",
+   "ui": "bubble",
+   "at": "21:31"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Nie wiem. Może kot?",
+   "rd": "니에 비엠. 모제 코트?",
+   "ko": "몰라. 고양이일걸?",
+   "note": null,
+   "tags": [
+    "callback:r1_life_b4"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff",
+   "ui": "bubble",
+   "at": "21:32"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Nie mam kota, Kubo.",
+   "rd": "니에 맘 코타, 쿠보.",
+   "ko": "나 고양이 없거든, 쿠바.",
+   "note": "Nie mam kota = 고양이 없어(부정 → 생격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi",
+   "ui": "bubble",
+   "at": "21:32"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Kubo? Widzę, że czytasz.",
+   "rd": "쿠보? 비제, 제 치타슈.",
+   "ko": "쿠바? 읽은 거 다 보여.",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "annoyed",
+   "ui": "bubble",
+   "at": "21:35",
+   "read": false
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Sorry. Ale wiesz co? Super pierogi.",
+   "rd": "소르리. 알레 비에슈 초? 수페르 피에로기.",
+   "ko": "미안. 근데 있잖아? 피에로기 끝내주더라.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "ui": "bubble",
+   "at": "21:52",
+   "stamp": "😋"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Teraz ty robisz. Dużo.",
+   "rd": "테라스 티 로비슈. 두조.",
+   "ko": "이제 네가 만들어. 많이.",
+   "note": null,
+   "tags": [
+    "callback:r1_life_a1"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi",
+   "ui": "bubble",
+   "at": "21:52"
+  }
+ ]
+}

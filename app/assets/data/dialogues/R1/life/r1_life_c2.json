@@ -1,0 +1,153 @@
+{
+ "id": "r1_life_c2",
+ "level": "R1",
+ "island": "life",
+ "kind": "chat",
+ "title": "할머니의 작은 상자",
+ "emoji": "🥔",
+ "scene": "쿠바 할머니가 「작은 상자」를 보냈다며, 집에 있는 A 에게 받아 달란다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuba"
+ },
+ "register": "반말(룸메이트)",
+ "twist_type": "chaos",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "odebrałem/odebrałam · wysłała(과거 3인칭 여성) · z dziadkiem(조격) · na miesiąc",
+ "expressions": [
+  "co tam?",
+  "spoko",
+  "i co teraz?"
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Hej, jesteś w domu?",
+   "rd": "헤이, 예스테시 브 도무?",
+   "ko": "야, 집이야?",
+   "note": "w domu = 집에(처소격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "ui": "bubble",
+   "at": "10:15"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Tak. Co tam?",
+   "rd": "탁. 초 탐?",
+   "ko": "응. 왜?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "ui": "bubble",
+   "at": "10:16"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Babcia coś mi wysłała. Odbierzesz?",
+   "rd": "바프치아 초시 미 비스와와. 오드비에제슈?",
+   "ko": "할머니가 나한테 뭐 보냈어. 받아 줄래?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "ui": "bubble",
+   "at": "10:16"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Odebrałem. Ale co to jest?!",
+   "rd": "오데브라웸. 알레 초 토 예스트?!",
+   "ko": "받았어. 근데 이게 뭐야?!",
+   "note": "odebrałem/odebrałam = 받았어(남/여)",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "es_f": "Odebrałam. Ale co to jest?!",
+   "ui": "bubble",
+   "at": "10:40",
+   "rd_f": "오데브라왐. 알레 초 토 예스트?!"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Spoko, to tylko ziemniaki.",
+   "rd": "스포코, 토 틸코 지엠니아키.",
+   "ko": "괜찮아, 그냥 감자야.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "ui": "bubble",
+   "at": "10:41"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "To wszystko ziemniaki?!",
+   "rd": "토 프시스트코 지엠니아키?!",
+   "ko": "이게 전부 감자야?!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shout",
+   "ui": "bubble",
+   "at": "10:41",
+   "stamp": "😳"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Babcia już jedzie. Z dziadkiem. Na miesiąc.",
+   "rd": "바프치아 유슈 예지에. 즈 지아트키엠. 나 미에시옹츠.",
+   "ko": "할머니 벌써 출발하셨대. 할아버지랑. 한 달 동안.",
+   "note": "z dziadkiem = 할아버지와(조격)",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "worried",
+   "ui": "bubble",
+   "at": "10:44"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "I co teraz?",
+   "rd": "이 초 테라스?",
+   "ko": "이제 어떡해?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi",
+   "ui": "bubble",
+   "at": "10:44",
+   "stamp": "😱"
+  }
+ ]
+}

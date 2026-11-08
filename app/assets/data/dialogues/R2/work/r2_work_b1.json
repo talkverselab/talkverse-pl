@@ -1,0 +1,176 @@
+{
+ "id": "r2_work_b1",
+ "level": "R2",
+ "island": "work",
+ "kind": "long",
+ "title": "전자레인지 비고스",
+ "emoji": "🍲",
+ "scene": "점심시간 사무실 탕비실. A 가 데우는 비고스 냄새가 층 전체로 번진다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Magda"
+ },
+ "register": "반말(동료)",
+ "twist_type": "chaos",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "work"
+ ],
+ "goal": "Co tak pachnie? · przez + 대격(~때문에) · zapomniałem/zapomniałam",
+ "expressions": [
+  "super",
+  "czekaj",
+  "kurczę",
+  "luz",
+  "spoko"
+ ],
+ "tags": [
+  "callback:r1_life_a1"
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Co tak pachnie? Na cały dom.",
+   "rd": "초 탁 파흐니에? 나 차위 돔.",
+   "ko": "이게 무슨 냄새야? 건물 전체에 퍼졌어.",
+   "note": "Co tak pachnie? = 뭐가 이렇게 냄새가 나?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "To mój bigos. Kuba mi zrobił.",
+   "rd": "토 무이 비고스. 쿠바 미 즈로비우.",
+   "ko": "내 비고스야. 쿠바가 해 줬어.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Bigos w mikrofalówce? Odważnie.",
+   "rd": "비고스 브 미크로팔루프체? 오드바즈니에.",
+   "ko": "비고스를 전자레인지에? 용감하네.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Dlaczego? To pachnie super.",
+   "rd": "들라체고? 토 파흐니에 수페르.",
+   "ko": "왜? 냄새 끝내주는데.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Dla ciebie. A szef już pyta, co to.",
+   "rd": "들라 치에비에. 아 셰프 유슈 피타, 초 토.",
+   "ko": "너한테나. 옆방 부장이 벌써 물어보잖아.",
+   "note": "co to = 그게 뭐냐고",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Luz, Magdo. Jeszcze chwila.",
+   "rd": "루스, 마그도. 예슈체 흐필라.",
+   "ko": "진정해, 마그다. 조금만 더.",
+   "note": "Magdo = 마그다(호격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Czekaj... Co to za dym?",
+   "rd": "체카이... 초 토 자 딤?",
+   "ko": "잠깐… 이거 무슨 연기야?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Kurczę! Zapomniałem zdjąć folię!",
+   "rd": "쿠르체! 자폼니아웸 즈드용치 폴리에!",
+   "ko": "아 맞다! 비닐 벗기는 걸 깜빡했어!",
+   "note": "zapomniałem/zapomniałam = 깜빡했어(남/여)",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "es_f": "Kurczę! Zapomniałam zdjąć folię!",
+   "rd_f": "쿠르체! 자폼니아왐 즈드용치 폴리에!"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Alarm! Cały budynek wychodzi! Straż jedzie!",
+   "rd": "알라름! 차위 부디넥 비호지! 스트라슈 예지에!",
+   "ko": "경보야! 건물 전체가 대피해! 소방차 온대!",
+   "note": "straż = 소방대",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Przez mój bigos?!",
+   "rd": "프셰스 무이 비고스?!",
+   "ko": "내 비고스 때문에?!",
+   "note": "przez + 대격 = ~ 때문에",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Spoko. A szef pyta, czy jest jeszcze bigos.",
+   "rd": "스포코. 아 셰프 피타, 치 예스트 예슈체 비고스.",
+   "ko": "괜찮아. 부장이 비고스 남았냐고 물어.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  }
+ ]
+}

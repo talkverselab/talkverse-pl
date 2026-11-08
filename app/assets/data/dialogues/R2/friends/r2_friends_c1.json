@@ -1,0 +1,211 @@
+{
+ "id": "r2_friends_c1",
+ "level": "R2",
+ "island": "friends",
+ "kind": "chat",
+ "title": "단톡방에 할머니",
+ "emoji": "👵",
+ "scene": "카시아 이름의 날 단톡방에 할머니가 들어와 대문자로 말하기 시작한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kasia",
+  "C": "Babcia Zofia"
+ },
+ "register": "반말(친구)",
+ "twist_type": "chaos",
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "채팅 말투: No pewnie! · Co mam wziąć? · 호격 Babciu!",
+ "expressions": [
+  "no pewnie",
+  "nic"
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ },
+ "cast": {
+  "C": "babcia"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Hej, {name}! W sobotę mam imieniny. Będziesz?",
+   "rd": "헤이, {name}! 프 소보테 맘 이미에니니. 벵지에슈?",
+   "ko": "안녕, {name}! 토요일에 내 이름의 날이야. 올 거지?",
+   "note": "imieniny = 이름의 날(생일만큼 챙긴다)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "at": "18:02",
+   "ui": "bubble"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "No pewnie! Co mam wziąć?",
+   "rd": "노 페브니에! 초 맘 브지옹치?",
+   "ko": "당연하지! 뭐 가져갈까?",
+   "note": "Co mam wziąć? = 뭐 가져갈까?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "at": "18:03",
+   "ui": "bubble"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Nic. Tylko siebie.",
+   "rd": "니츠. 틸코 시에비에.",
+   "ko": "아무것도. 너만 오면 돼.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "at": "18:03",
+   "ui": "bubble"
+  },
+  {
+   "num": 4,
+   "speaker": "C",
+   "es": "DZIEŃ DOBRY. TU BABCIA.",
+   "rd": "지엔 도브리. 투 바프치아.",
+   "ko": "다들 안녕. 할머니다.",
+   "note": "Tu … = (전화·채팅) 나 ~야",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "at": "18:05",
+   "ui": "bubble"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Babciu?! Co ty tu robisz?",
+   "rd": "바프치우?! 초 티 투 로비슈?",
+   "ko": "할머니?! 여기서 뭐 해?",
+   "note": "Babciu = 할머니(부를 때, 호격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "at": "18:05",
+   "stamp": "😱",
+   "ui": "bubble"
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "es": "KTO TO JEST TEN NOWY? MA DZIEWCZYNĘ?",
+   "rd": "크토 토 예스트 텐 노비? 마 지에프치네?",
+   "ko": "이 새로 온 애는 누구니? 여자친구 있니?",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "es_f": "KTO TO JEST TA NOWA? MA CHŁOPAKA?",
+   "at": "18:06",
+   "ui": "bubble",
+   "rd_f": "크토 토 예스트 타 노바? 마 흐워파카?"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Babciu! Przestań!",
+   "rd": "바프치우! 프셰스탄!",
+   "ko": "할머니! 그만해!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shout",
+   "at": "18:06",
+   "ui": "bubble"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Dzień dobry! Nie, nie mam.",
+   "rd": "지엔 도브리! 니에, 니에 맘.",
+   "ko": "안녕하세요! 아뇨, 없어요.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "at": "18:07",
+   "ui": "bubble"
+  },
+  {
+   "num": 9,
+   "speaker": "C",
+   "es": "TO DOBRZE. TO PIEROGI U MNIE. DLA WSZYSTKICH STĄD.",
+   "rd": "토 도브제. 토 피에로기 우 므니에. 들라 프시스트키흐 스통트.",
+   "ko": "잘됐네. 그럼 우리 집에서 피에로기다. 여기 있는 사람 전부.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "at": "18:07",
+   "ui": "bubble"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Babciu... tu jest cały akademik.",
+   "rd": "바프치우... 투 예스트 차위 아카데믹.",
+   "ko": "할머니… 여기 기숙사 전체가 다 있어.",
+   "note": "akademik = 기숙사",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "worried",
+   "at": "18:08",
+   "ui": "bubble"
+  },
+  {
+   "num": 11,
+   "speaker": "C",
+   "es": "TO DOBRZE. ZROBIĘ WIĘCEJ. CAŁY DZIEŃ I CAŁĄ NOC.",
+   "rd": "토 도브제. 즈로비에 비엥체이. 차위 지엔 이 차웡 노츠.",
+   "ko": "그럼 됐다. 더 만들지. 밤낮없이.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "at": "18:08",
+   "ui": "bubble"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "No. Teraz znasz moją rodzinę.",
+   "rd": "노. 테라스 즈나슈 모용 로지네.",
+   "ko": "응. 이제 우리 가족 알겠지.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi",
+   "at": "18:09",
+   "ui": "bubble"
+  }
+ ]
+}

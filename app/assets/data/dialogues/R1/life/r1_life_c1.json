@@ -1,0 +1,160 @@
+{
+ "id": "r1_life_c1",
+ "level": "R1",
+ "island": "life",
+ "kind": "chat",
+ "title": "엄마한테 보낼 말",
+ "emoji": "💬",
+ "scene": "장 보러 간 A 가 엄마한테 보낼 문자를 쿠바와의 채팅방에 보낸다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuba"
+ },
+ "register": "반말(룸메이트)",
+ "twist_type": "slip",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "w sklepie(처소격) · coś dla ciebie(생격) · tęsknię za tobą(조격)",
+ "expressions": [
+  "jasne",
+  "super",
+  "tęsknię",
+  "sorry"
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Jesteś w sklepie? Kup chleb.",
+   "rd": "예스테시 프 스클레피에? 쿱 흐렙.",
+   "ko": "마트야? 빵 사 와.",
+   "note": "w sklepie = 가게에(처소격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "ui": "bubble",
+   "at": "18:02"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Jasne. Coś jeszcze?",
+   "rd": "야스네. 초시 예슈체?",
+   "ko": "응. 또 뭐?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "ui": "bubble",
+   "at": "18:03"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Nic. Tylko chleb. Dzięki!",
+   "rd": "니츠. 틸코 흐렙. 지엥키!",
+   "ko": "없어. 빵만. 땡큐!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "ui": "bubble",
+   "at": "18:03"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Mam chleb. I coś dla ciebie.",
+   "rd": "맘 흐렙. 이 초시 들라 치에비에.",
+   "ko": "빵 샀어. 그리고 너 줄 것도.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "ui": "bubble",
+   "at": "18:06",
+   "stamp": "🛒"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Super!",
+   "rd": "수페르!",
+   "ko": "최고!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "ui": "bubble",
+   "at": "18:06",
+   "stamp": "👍"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Tęsknię za tobą. Kocham cię!",
+   "rd": "텡스크니에 자 토봉. 코함 치에!",
+   "ko": "보고 싶어. 사랑해!",
+   "note": "tęsknię za tobą = 네가 보고 싶어(조격)",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "gentle",
+   "ui": "bubble",
+   "at": "18:08"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Ee... ja ciebie też. Ale chleb masz?",
+   "rd": "에에... 야 치에비에 테슈. 알레 흐렙 마슈?",
+   "ko": "어… 나도. 근데 빵은 샀지?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "segs": [
+    [
+     "flustered",
+     "Ee... ja ciebie też."
+    ],
+    [
+     "amused",
+     "Ale chleb masz?"
+    ]
+   ],
+   "ui": "bubble",
+   "at": "18:08"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Sorry! To do mamy!",
+   "rd": "소르리! 토 도 마미!",
+   "ko": "미안! 엄마한테 보낼 거였어!",
+   "note": "do mamy = 엄마에게(생격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "ui": "bubble",
+   "at": "18:09",
+   "stamp": "🙈"
+  }
+ ]
+}

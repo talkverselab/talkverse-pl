@@ -1,0 +1,187 @@
+{
+ "id": "r2_friends_b1",
+ "level": "R2",
+ "island": "friends",
+ "kind": "long",
+ "title": "고마워요 = 됐어요",
+ "emoji": "🍲",
+ "scene": "일요일 카시아 할머니 댁. 수프를 더 먹고 싶어서 「고맙습니다!」 했는데 접시가 사라진다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kasia",
+  "C": "Babcia Zofia"
+ },
+ "register": "반말(친구)",
+ "twist_type": "slip",
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends",
+  "culture"
+ ],
+ "goal": "권할 때 Dziękuję = 사양 · Poproszę = 주세요",
+ "expressions": [
+  "poproszę",
+  "co?"
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ },
+ "cast": {
+  "C": "babcia"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Uważaj. Babcia da ci dużo.",
+   "rd": "우바자이. 바프치아 다 치 두조.",
+   "ko": "조심해. 할머니가 엄청 많이 주실 거야.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Spoko. Ja dużo mogę.",
+   "rd": "스포코. 야 두조 모게.",
+   "ko": "괜찮아. 나 많이 먹을 수 있어.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "es": "Proszę. To dla ciebie.",
+   "rd": "프로셰. 토 들라 치에비에.",
+   "ko": "자. 네 수프다.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "O! To jest bardzo dobre!",
+   "rd": "오! 토 예스트 바르조 도브레!",
+   "ko": "음! 이거 진짜 맛있어요!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Mówiłam. To jest najlepsze na świecie.",
+   "rd": "무비왐. 토 예스트 나이레프셰 나 시피에치에.",
+   "ko": "말했잖아. 세상에서 제일 맛있다니까.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "es": "Dać ci jeszcze trochę?",
+   "rd": "다치 치 예슈체 트로헤?",
+   "ko": "좀 더 줄까?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Dziękuję! Bardzo dziękuję!",
+   "rd": "지엥쿠예! 바르조 지엥쿠예!",
+   "ko": "고맙습니다! 정말 고맙습니다!",
+   "note": "권할 때 Dziękuję = 괜찮아요(사양)",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 8,
+   "speaker": "C",
+   "es": "No... to nie.",
+   "rd": "노... 토 니에.",
+   "ko": "아… 그럼 안 먹는구나.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Kasiu? Gdzie moja zupa?",
+   "rd": "카시우? 그지에 모야 주파?",
+   "ko": "카시아? 내 수프 어디 갔어?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Powiedziałeś dziękuję. To znaczy nie.",
+   "rd": "포비에지아웨시 지엥쿠예. 토 즈나치 니에.",
+   "ko": "고맙다고 했잖아. 그건 됐다는 뜻이야.",
+   "note": "to znaczy = 그러니까 ~라는 뜻",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi",
+   "es_f": "Powiedziałaś dziękuję. To znaczy nie.",
+   "rd_f": "포비에지아와시 지엥쿠예. 토 즈나치 니에."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Co?! Dobra... Poproszę! Poproszę!",
+   "rd": "초?! 도브라... 포프로셰! 포프로셰!",
+   "ko": "뭐?! 알았어… 주세요! 주세요!",
+   "note": "Poproszę = 주세요",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 12,
+   "speaker": "C",
+   "es": "Dobrze, dziecko. Cały garnek.",
+   "rd": "도브제, 지에츠코. 차위 가르넥.",
+   "ko": "그래, 얘야. 냄비째 주마.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  }
+ ]
+}
