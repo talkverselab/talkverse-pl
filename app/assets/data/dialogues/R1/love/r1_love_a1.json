@@ -1,0 +1,125 @@
+{
+ "id": "r1_love_a1",
+ "level": "R1",
+ "island": "love",
+ "kind": "short",
+ "title": "작은 우산",
+ "emoji": "☂️",
+ "scene": "비 오는 플란티. 우산 없는 A 를 올라가 자기 우산 밑으로 부르는데, 우산이 이상하게 작다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ola"
+ },
+ "register": "반말(썸)",
+ "twist_type": "emotion",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "goal": "격 골격: do mnie(생격) · dla dziecka(생격) · 과거 został",
+ "expressions": [
+  "ej",
+  "głupek",
+  "nie gadaj"
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Ej, {name}! Gdzie masz parasol?",
+   "rd": "에이, {name}! 그지에 마슈 파라솔?",
+   "ko": "야, {name}! 우산 어디 있어?",
+   "note": "Gdzie masz...? = ~ 어디 있어?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Nie mam. Został w domu.",
+   "rd": "니에 맘. 조스타우 브 도무.",
+   "ko": "없어. 집에 두고 왔어.",
+   "note": "w domu = 집에(처소격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Głupek. Chodź do mnie.",
+   "rd": "그우펙. 호치 도 므니에.",
+   "ko": "바보. 이리 와.",
+   "note": "do mnie = 나한테로(생격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Ale to jest parasol dla dziecka!",
+   "rd": "알레 토 예스트 파라솔 들라 지에츠카!",
+   "ko": "근데 이거 애기 우산이잖아!",
+   "note": "dla dziecka = 아이용(생격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Wiem. Taki jest najlepszy.",
+   "rd": "비엠. 타키 예스트 나이레프시.",
+   "ko": "알아. 이런 게 제일 좋아.",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [
+    "romance"
+   ],
+   "emotion": "shy"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Najlepszy? Dlaczego?",
+   "rd": "나이레프시? 들라체고?",
+   "ko": "제일 좋아? 왜?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [
+    "romance"
+   ],
+   "emotion": "flustered"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Nie gadaj. Chodź do mnie jeszcze trochę.",
+   "rd": "니에 가다이. 호치 도 므니에 예슈체 트로헤.",
+   "ko": "말하지 마. 조금만 더 이리 와.",
+   "note": "Nie gadaj = 말 그만해",
+   "tags": [],
+   "twist": false,
+   "flags": [
+    "romance"
+   ],
+   "emotion": "shy"
+  }
+ ]
+}

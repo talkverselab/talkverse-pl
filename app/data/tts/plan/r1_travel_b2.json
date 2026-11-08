@@ -1,0 +1,72 @@
+{
+ "ep": "r1_travel_b2",
+ "cast": {
+  "B": "kuba"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Namiot stoi! Teraz kiełbasa."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Kubo, patrz tam! To nie jest dobre."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "stiff",
+     "Spoko. Nic nie będzie."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "tsukkomi",
+     "No i co? Już pada!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shout",
+     "Kurczę! Trzymaj namiot!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shout",
+     "Nie mogę! Sam idzie! I moje rzeczy też!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shout",
+     "Nieważne! Gdzie jest kiełbasa?!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Super. Jest kiełbasa. Nie ma domu."
+    ]
+   ]
+  }
+ }
+}

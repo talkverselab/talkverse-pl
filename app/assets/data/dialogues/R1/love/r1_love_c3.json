@@ -1,0 +1,150 @@
+{
+ "id": "r1_love_c3",
+ "level": "R1",
+ "island": "love",
+ "kind": "chat",
+ "title": "첫눈",
+ "emoji": "❄️",
+ "scene": "자정 직전 올라의 메시지. 창밖에 올해 첫눈이 온다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ola"
+ },
+ "register": "반말(썸)",
+ "twist_type": "emotion",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "goal": "여격 komuś·tobie·Kasi · 처소격 w tym roku",
+ "expressions": [
+  "co tam",
+  "o rany"
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Hej. Jesteś?",
+   "rd": "헤이. 예스테시?",
+   "ko": "야. 있어?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "ui": "bubble",
+   "at": "23:47"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Jestem. Co tam?",
+   "rd": "예스템. 초 탐?",
+   "ko": "있어. 무슨 일이야?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "ui": "bubble",
+   "at": "23:48"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Patrz za okno. Już!",
+   "rd": "파트슈 자 오크노. 유슈!",
+   "ko": "창밖 봐. 지금!",
+   "note": "za okno = 창밖으로(대격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "ui": "bubble",
+   "at": "23:48"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "O rany... śnieg! Pierwszy w tym roku!",
+   "rd": "오 라니... 시니엑! 피에르프시 프 팀 로쿠!",
+   "ko": "세상에… 눈이다! 올해 처음이야!",
+   "note": "w tym roku = 올해(처소격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "ui": "bubble",
+   "at": "23:50"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "No. Chcę to komuś powiedzieć.",
+   "rd": "노. 흐체 토 코무시 포비에지에치.",
+   "ko": "응. 누군가한테 말하고 싶어서.",
+   "note": "komuś = 누군가에게(여격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "ui": "bubble",
+   "at": "23:50"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Komuś? A Kasia?",
+   "rd": "코무시? 아 카샤?",
+   "ko": "누군가? 카시아는?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "ui": "bubble",
+   "at": "23:51"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Nie Kasi. Tobie.",
+   "rd": "니에 카시. 토비에.",
+   "ko": "카시아 말고. 너한테.",
+   "note": "Kasi·tobie = 여격",
+   "tags": [],
+   "twist": true,
+   "flags": [
+    "romance"
+   ],
+   "emotion": "shy",
+   "ui": "bubble",
+   "at": "23:53"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Ja też teraz widzę ten śnieg.",
+   "rd": "야 테슈 테라스 비제 텐 시니엑.",
+   "ko": "나도 지금 그 눈 보고 있어.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [
+    "romance"
+   ],
+   "emotion": "gentle",
+   "ui": "bubble",
+   "at": "23:58"
+  }
+ ]
+}

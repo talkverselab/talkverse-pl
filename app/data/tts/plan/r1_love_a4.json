@@ -1,0 +1,72 @@
+{
+ "ep": "r1_love_a4",
+ "cast": {
+  "B": "ola"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "amused",
+     "Cześć! To ty? Ty zawsze tu jesteś."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "stiff",
+     "No. Lubię to miejsce."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Twój dom jest tu?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "stiff",
+     "Tak... no, tutaj."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Czekaj. Mieszkasz z Kasią! To bardzo daleko!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Godzinę. Tramwajem."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Godzinę? Ale po co?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Szczerze? Bo ty tu jesteś."
+    ]
+   ]
+  }
+ }
+}

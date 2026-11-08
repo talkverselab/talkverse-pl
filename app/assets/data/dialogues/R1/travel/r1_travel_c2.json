@@ -1,0 +1,162 @@
+{
+ "id": "r1_travel_c2",
+ "level": "R1",
+ "island": "travel",
+ "kind": "chat",
+ "title": "담요 말고",
+ "emoji": "🧺",
+ "scene": "비스와 강가 피크닉 전날. 깔고 앉을 걸 가져간다던 A 의 문자에 쿠바가 놀란다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuba"
+ },
+ "register": "반말(친구)",
+ "twist_type": "slip",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "goal": "생물 대격 kota ↔ 사물 대격 koc · coś do siedzenia(생격)",
+ "expressions": [
+  "super",
+  "wiadomo",
+  "spoko",
+  "zwariowałeś?"
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Piknik! Ty, ja i Wisła!",
+   "rd": "피크닉! 티, 야 이 비스와!",
+   "ko": "피크닉! 너, 나, 그리고 비스와!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "ui": "bubble",
+   "at": "10:00"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Super! A co ja mam mieć?",
+   "rd": "수페르! 아 초 야 맘 미에치?",
+   "ko": "좋아! 나는 뭐 챙겨?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "ui": "bubble",
+   "at": "10:01"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Jedzenie mam ja, wiadomo.",
+   "rd": "예제니에 맘 야, 비아도모.",
+   "ko": "먹을 건 나지, 당연히.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "ui": "bubble",
+   "at": "10:02"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "To ja mam coś do siedzenia.",
+   "rd": "토 야 맘 초시 도 시에제니아.",
+   "ko": "그럼 난 깔고 앉을 거 챙길게.",
+   "note": "coś do siedzenia = 앉을 것(생격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "ui": "bubble",
+   "at": "10:03"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Spoko. Ale co?",
+   "rd": "스포코. 알레 초?",
+   "ko": "오케이. 근데 뭐?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "ui": "bubble",
+   "at": "10:03"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Mojego kota. Jest super!",
+   "rd": "모예고 코타. 예스트 수페르!",
+   "ko": "우리 고양이. 최고야!",
+   "note": "koc = 담요 / kot(kota) = 고양이",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "cheerful",
+   "ui": "bubble",
+   "at": "10:05"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Kota?! Zwariowałeś?",
+   "rd": "코타?! 즈바리오바웨시?",
+   "ko": "고양이?! 미쳤어?",
+   "note": "zwariowałeś/zwariowałaś = 미쳤어(남/여)",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "es_f": "Kota?! Zwariowałaś?",
+   "ui": "bubble",
+   "at": "10:05",
+   "stamp": "😂",
+   "rd_f": "코타?! 즈바리오바와시?"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Koc! Koc! Nie kot! Ale kot też chce iść.",
+   "rd": "코츠! 코츠! 니에 코트! 알레 코트 테슈 흐체 이시치.",
+   "ko": "담요! 담요! 고양이 말고! 근데 고양이도 가고 싶대.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "segs": [
+    [
+     "flustered",
+     "Koc! Koc! Nie kot!"
+    ],
+    [
+     "amused",
+     "Ale kot też chce iść."
+    ]
+   ],
+   "ui": "bubble",
+   "at": "10:07"
+  }
+ ]
+}

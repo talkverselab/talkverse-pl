@@ -1,0 +1,131 @@
+{
+ "id": "r1_travel_a1",
+ "level": "R1",
+ "island": "travel",
+ "kind": "short",
+ "title": "다 챙겼어",
+ "emoji": "🎒",
+ "scene": "당일치기 여행 출발. 다 챙겼다는 쿠바의 배낭을 열어 보니 먹을 것뿐이다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuba"
+ },
+ "register": "반말(친구)",
+ "twist_type": "chaos",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "goal": "od mamy(생격) · 호격 Kubo · co trzeba",
+ "expressions": [
+  "spoko",
+  "kurczę",
+  "ojej"
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Kubo, masz wszystko?",
+   "rd": "쿠보, 마슈 프시스트코?",
+   "ko": "쿠바, 다 챙겼어?",
+   "note": "Kubo = 쿠바(호격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Spoko. Mam wszystko, co trzeba.",
+   "rd": "스포코. 맘 프시스트코, 초 트셰바.",
+   "ko": "걱정 마. 필요한 건 다 있어.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Czekaj. Co to jest? Pierogi?",
+   "rd": "체카이. 초 토 예스트? 피에로기?",
+   "ko": "잠깐. 이게 뭐야? 피에로기?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Tak. I jeszcze pierogi. I pierogi.",
+   "rd": "탁. 이 예슈체 피에로기. 이 피에로기.",
+   "ko": "응. 또 피에로기. 또 피에로기.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "A to? Ojej, co to jest?",
+   "rd": "아 토? 오예이, 초 토 예스트?",
+   "ko": "이건? 어머, 이건 뭐야?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Zupa od mamy. Cała.",
+   "rd": "주파 오트 마미. 차와.",
+   "ko": "엄마 수프. 통째로.",
+   "note": "od mamy = 엄마한테서(생격)",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Kubo... A gdzie mapa?",
+   "rd": "쿠보... 아 그지에 마파?",
+   "ko": "쿠바… 근데 지도는?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Mapa? Kurczę. Ale jest jeszcze jedna zupa!",
+   "rd": "마파? 쿠르체. 알레 예스트 예슈체 예드나 주파!",
+   "ko": "지도? 아 이런. 근데 수프 하나 더 있어!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  }
+ ]
+}

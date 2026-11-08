@@ -1,0 +1,142 @@
+{
+ "id": "r1_love_a2",
+ "level": "R1",
+ "island": "love",
+ "kind": "short",
+ "title": "하트 모양 피에로기",
+ "emoji": "🥟",
+ "scene": "올라가 태어나서 처음 피에로기를 빚어 A 에게 먹인다. 하나가 하트 모양이다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ola"
+ },
+ "register": "반말(썸)",
+ "twist_type": "slip",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "goal": "대격 대명사: cię(너를) · je(그것들을) · 처소격 w życiu",
+ "expressions": [
+  "serio?",
+  "nie gadaj",
+  "o rany",
+  "no i co?"
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Moje pierogi. Pierwszy raz w życiu.",
+   "rd": "모예 피에로기. 피에르프시 라스 브 지치우.",
+   "ko": "내가 만든 피에로기. 태어나서 처음이야.",
+   "note": "w życiu = 평생(처소격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Serio? Ten jest jak serce.",
+   "rd": "세리오? 텐 예스트 약 세르체.",
+   "ko": "진짜? 이건 하트 같다.",
+   "note": "jak = ~ 같은",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "To nic. Nie gadaj.",
+   "rd": "토 니츠. 니에 가다이.",
+   "ko": "아무것도 아냐. 말하지 마.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "O rany. Dobre! Naprawdę dobre.",
+   "rd": "오 라니. 도브레! 나프라브데 도브레.",
+   "ko": "세상에. 맛있어! 진짜 맛있어.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "No i co? Lubisz je?",
+   "rd": "노 이 초? 루비슈 예?",
+   "ko": "그래서? 좋아?",
+   "note": "je = 그것들을(대격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Tak, lubię cię... Nie! Lubię je!",
+   "rd": "탁, 루비에 치에... 니에! 루비에 예!",
+   "ko": "응, 너 좋아… 아니! 그거 좋아!",
+   "note": "cię = 너를 / je = 그것들을",
+   "tags": [],
+   "twist": true,
+   "flags": [
+    "romance"
+   ],
+   "segs": [
+    [
+     "cheerful",
+     "Tak, lubię cię..."
+    ],
+    [
+     "flustered",
+     "Nie! Lubię je!"
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Już wiem. Ten jak serce jest twój.",
+   "rd": "유슈 비엠. 텐 약 세르체 예스트 트푸이.",
+   "ko": "이미 들었어. 하트 모양은 네 거야.",
+   "note": "twój = 네 것",
+   "tags": [],
+   "twist": false,
+   "flags": [
+    "romance"
+   ],
+   "segs": [
+    [
+     "teasing",
+     "Już wiem."
+    ],
+    [
+     "gentle",
+     "Ten jak serce jest twój."
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "ep": "r1_travel_a2",
+ "cast": {
+  "B": "kuba"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Jeszcze trochę! Zaraz będzie super."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "tsukkomi",
+     "To samo mówisz cały dzień."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Spoko. Chcesz coś?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Nie. Jestem bardzo gorący."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "annoyed",
+      "Nie. Jestem bardzo gorąca."
+     ]
+    ]
+   }
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Hahaha! Wiem, że jesteś. Ale mówi się: gorąco mi."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Gorąco mi! Ojej, i teraz wstyd mi."
+    ]
+   ]
+  }
+ }
+}

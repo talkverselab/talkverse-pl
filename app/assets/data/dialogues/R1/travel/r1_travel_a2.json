@@ -1,0 +1,111 @@
+{
+ "id": "r1_travel_a2",
+ "level": "R1",
+ "island": "travel",
+ "kind": "short",
+ "title": "덥다는 말",
+ "emoji": "☀️",
+ "scene": "산길을 오르는 쿠바와 A. 땀범벅인 A 가 「덥다」를 엉뚱하게 말한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuba"
+ },
+ "register": "반말(친구)",
+ "twist_type": "slip",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "goal": "여격 구문 gorąco mi · wstyd mi · 형용사 성별 gorący/gorąca",
+ "expressions": [
+  "zaraz",
+  "spoko",
+  "ojej"
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Jeszcze trochę! Zaraz będzie super.",
+   "rd": "예슈체 트로헤! 자라스 벵지에 수페르.",
+   "ko": "조금만 더! 곧 끝내줄 거야.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "To samo mówisz cały dzień.",
+   "rd": "토 사모 무비슈 차위 지엔.",
+   "ko": "하루 종일 같은 말이야.",
+   "note": "cały dzień = 하루 종일(대격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Spoko. Chcesz coś?",
+   "rd": "스포코. 흐체슈 초시?",
+   "ko": "괜찮아. 뭐 줄까?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Nie. Jestem bardzo gorący.",
+   "rd": "니에. 예스템 바르조 고롱치.",
+   "ko": "아니. 나 엄청 섹시해.",
+   "note": "Jestem gorący = 난 섹시해(!) / 더워 = Gorąco mi",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": true,
+   "flags": [],
+   "emotion": "annoyed",
+   "es_f": "Nie. Jestem bardzo gorąca.",
+   "rd_f": "니에. 예스템 바르조 고롱차."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Hahaha! Wiem, że jesteś. Ale mówi się: gorąco mi.",
+   "rd": "하하하! 비엠, 제 예스테시. 알레 무비 시엥 고롱초 미.",
+   "ko": "하하하! 알지, 섹시한 거. 근데 「더워」는 gorąco mi 야.",
+   "note": "mówi się = ~라고 말한다",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Gorąco mi! Ojej, i teraz wstyd mi.",
+   "rd": "고롱초 미! 오예이, 이 테라스 프스티트 미.",
+   "ko": "더워! 어휴, 이젠 창피하기까지 해.",
+   "note": "wstyd mi = 창피해(여격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
+  }
+ ]
+}

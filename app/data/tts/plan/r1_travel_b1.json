@@ -1,0 +1,72 @@
+{
+ "ep": "r1_travel_b1",
+ "cast": {
+  "B": "kuba"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Kubo, masz plan?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "stiff",
+     "Plan? Spoko. Jakoś to będzie."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Nic nie masz? Nic a nic?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Nic. Ja jestem człowiek spoko."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Czekaj. A co to jest?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Nic! Nie patrz! Daj mi to!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Plan na każdy dzień! I plan B!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "No dobra. Jakoś to będzie. Jak w planie."
+    ]
+   ]
+  }
+ }
+}

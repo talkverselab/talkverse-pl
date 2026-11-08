@@ -1,0 +1,76 @@
+{
+ "ep": "r1_love_b4",
+ "cast": {
+  "B": "ola"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shy",
+     "Słuchaj. Kogoś lubię."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Serio? Kto to jest? Mów!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Zawsze mówi: spoko."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Kuba! To jest Kuba!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Nie. I nie zna dobrze polskiego."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "Wiem! Ten nowy z pracy, tak?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "annoyed",
+     "Głupek."
+    ],
+    [
+     "shy",
+     "Patrz w lustro."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "W lustro? Czekaj... ja?"
+    ]
+   ]
+  }
+ }
+}

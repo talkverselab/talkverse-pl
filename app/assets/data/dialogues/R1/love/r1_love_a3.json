@@ -1,0 +1,145 @@
+{
+ "id": "r1_love_a3",
+ "level": "R1",
+ "island": "love",
+ "kind": "short",
+ "title": "놓지 마",
+ "emoji": "⛸️",
+ "scene": "얼음 공원. 스케이트를 처음 타는 A 를 올라가 끌고 나가는데, A 가 붙잡는 사람이 자꾸 늘어난다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ola"
+ },
+ "register": "반말(썸)",
+ "twist_type": "chaos",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "goal": "trzymaj się + 생격 · na + 대격 · ze mną(조격) · 과거 byłem/byłam",
+ "expressions": [
+  "trzymaj się",
+  "spoko",
+  "o matko",
+  "sorry"
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Chodź na lód. Trzymaj się mnie.",
+   "rd": "호치 나 루트. 트시마이 시엥 므니에.",
+   "ko": "얼음 위로 와. 나 꽉 잡아.",
+   "note": "trzymaj się + 생격 = ~를 붙잡아",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Nie mogę! Nigdy tu nie byłem!",
+   "rd": "니에 모게! 니그디 투 니에 비웸!",
+   "ko": "못 해! 여기 한 번도 안 와 봤어!",
+   "note": "byłem/byłam = 있었어(남/여)",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "es_f": "Nie mogę! Nigdy tu nie byłam!",
+   "rd_f": "니에 모게! 니그디 투 니에 비왐!"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Spoko. Patrz na mnie, nie na lód.",
+   "rd": "스포코. 파트슈 나 므니에, 니에 나 루트.",
+   "ko": "괜찮아. 얼음 말고 나를 봐.",
+   "note": "na + 대격 = ~를(보다)",
+   "tags": [],
+   "twist": false,
+   "flags": [
+    "romance"
+   ],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "O matko... Idę! Sam idę!",
+   "rd": "오 마트코... 이데! 삼 이데!",
+   "ko": "맙소사… 간다! 혼자 간다!",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "es_f": "O matko... Idę! Sama idę!",
+   "rd_f": "오 마트코... 이데! 사마 이데!"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Ej! Nie trzymaj tego dziecka! I mamy! I psa!",
+   "rd": "에이! 니에 트시마이 테고 지에츠카! 이 마미! 이 프사!",
+   "ko": "야! 그 애 잡지 마! 엄마도! 개도!",
+   "note": "nie trzymaj + 생격 = ~를 잡지 마",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Nie mogę! Wszystko idzie ze mną!",
+   "rd": "니에 모게! 프시스트코 이지에 제 므농!",
+   "ko": "못 놔! 다 나랑 같이 가!",
+   "note": "ze mną = 나랑(조격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Sorry... Nic ci nie jest?",
+   "rd": "소리... 니츠 치 니에 예스트?",
+   "ko": "미안… 괜찮아?",
+   "note": "Nic ci nie jest? = 다친 데 없어?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "rd_manual": true
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Nie. Ale trzymaj mnie dalej.",
+   "rd": "니에. 알레 트시마이 므니에 달레이.",
+   "ko": "응. 근데 계속 잡고 있어.",
+   "note": "dalej = 계속",
+   "tags": [],
+   "twist": false,
+   "flags": [
+    "romance"
+   ],
+   "emotion": "shy"
+  }
+ ]
+}

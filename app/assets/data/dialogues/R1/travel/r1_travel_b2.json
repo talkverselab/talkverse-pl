@@ -1,0 +1,133 @@
+{
+ "id": "r1_travel_b2",
+ "level": "R1",
+ "island": "travel",
+ "kind": "long",
+ "title": "호숫가 캠핑",
+ "emoji": "⛺",
+ "scene": "호숫가 캠핑. 텐트를 다 친 쿠바는 소시지 생각뿐인데 하늘이 시커메진다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuba"
+ },
+ "register": "반말(친구)",
+ "twist_type": "chaos",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "goal": "명령 trzymaj + 대격 · 부정 생격 nie ma domu · moje rzeczy",
+ "expressions": [
+  "spoko",
+  "kurczę",
+  "no i co?",
+  "super",
+  "nieważne"
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Namiot stoi! Teraz kiełbasa.",
+   "rd": "나미오트 스토이! 테라스 키에우바사.",
+   "ko": "텐트 섰다! 이제 소시지.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Kubo, patrz tam! To nie jest dobre.",
+   "rd": "쿠보, 파트슈 탐! 토 니에 예스트 도브레.",
+   "ko": "쿠바, 저기 봐! 저거 안 좋아.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Spoko. Nic nie będzie.",
+   "rd": "스포코. 니츠 니에 벵지에.",
+   "ko": "괜찮아. 아무 일 없을 거야.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "No i co? Już pada!",
+   "rd": "노 이 초? 유슈 파다!",
+   "ko": "그래서? 벌써 비 오잖아!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Kurczę! Trzymaj namiot!",
+   "rd": "쿠르체! 트시마이 나미오트!",
+   "ko": "아 이런! 텐트 잡아!",
+   "note": "trzymaj + 대격 = ~를 잡아",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Nie mogę! Sam idzie! I moje rzeczy też!",
+   "rd": "니에 모게! 삼 이지에! 이 모예 제치 테슈!",
+   "ko": "못 잡아! 혼자 날아가! 내 짐도!",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Nieważne! Gdzie jest kiełbasa?!",
+   "rd": "니에바즈네! 그지에 예스트 키에우바사?!",
+   "ko": "그게 중요해?! 소시지 어디 있어?!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Super. Jest kiełbasa. Nie ma domu.",
+   "rd": "수페르. 예스트 키에우바사. 니에 마 도무.",
+   "ko": "최고네. 소시지는 있어. 집이 없어.",
+   "note": "nie ma domu = 집이 없어(부정 생격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi"
+  }
+ ]
+}

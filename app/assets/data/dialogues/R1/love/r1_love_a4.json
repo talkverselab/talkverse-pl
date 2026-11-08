@@ -1,0 +1,135 @@
+{
+ "id": "r1_love_a4",
+ "level": "R1",
+ "island": "love",
+ "kind": "short",
+ "title": "같은 정류장",
+ "emoji": "🚋",
+ "scene": "아침마다 A 의 트램 정류장에 올라가 서 있다. 이 근처에 산다는데…",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ola"
+ },
+ "register": "반말(썸)",
+ "twist_type": "reveal",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "goal": "z Kasią(조격) · tramwajem(조격 = 수단) · to miejsce(대격)",
+ "expressions": [
+  "cześć",
+  "czekaj",
+  "szczerze?"
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Cześć! To ty? Ty zawsze tu jesteś.",
+   "rd": "체시치! 토 티? 티 자프셰 투 예스테시.",
+   "ko": "안녕! 너야? 너 맨날 여기 있네.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "No. Lubię to miejsce.",
+   "rd": "노. 루비에 토 미에이스체.",
+   "ko": "응. 여기가 좋아.",
+   "note": "to miejsce = 이 장소(대격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Twój dom jest tu?",
+   "rd": "트푸이 돔 예스트 투?",
+   "ko": "너네 집 여기야?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Tak... no, tutaj.",
+   "rd": "탁... 노, 투타이.",
+   "ko": "응… 뭐, 여기.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Czekaj. Mieszkasz z Kasią! To bardzo daleko!",
+   "rd": "체카이. 미에슈카슈 스 카시옹! 토 바르조 달레코!",
+   "ko": "잠깐. 너 카시아랑 살잖아! 엄청 멀어!",
+   "note": "z Kasią = 카시아와(조격)",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Godzinę. Tramwajem.",
+   "rd": "고지네. 트람바옘.",
+   "ko": "한 시간. 트램으로.",
+   "note": "tramwajem = 트램으로(조격)",
+   "tags": [],
+   "twist": false,
+   "flags": [
+    "romance"
+   ],
+   "emotion": "flustered"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Godzinę? Ale po co?",
+   "rd": "고지네? 알레 포 초?",
+   "ko": "한 시간? 근데 뭐 하러?",
+   "note": "po co? = 뭐 하러?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Szczerze? Bo ty tu jesteś.",
+   "rd": "슈체제? 보 티 투 예스테시.",
+   "ko": "솔직히? 네가 여기 있으니까.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [
+    "romance"
+   ],
+   "emotion": "shy"
+  }
+ ]
+}

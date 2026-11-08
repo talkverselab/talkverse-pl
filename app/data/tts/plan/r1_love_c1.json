@@ -1,0 +1,76 @@
+{
+ "ep": "r1_love_c1",
+ "cast": {
+  "B": "ola"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Dzięki, że jesteś z moim kotem!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Spoko. Jest super. Tylko gdzie on teraz jest..."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Jak to gdzie?! Nie wiesz?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "stiff",
+     "Wiem. Na drzewie."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shout",
+     "O matko! Nie idź tam!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "Kot jest już w domu. A ja na drzewie."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shout",
+     "I teraz cały dom mnie widzi!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Trzymaj się tam."
+    ],
+    [
+     "shy",
+     "Tęsknię... za kotem. Trochę za tobą."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,145 @@
+{
+ "id": "r1_love_b3",
+ "level": "R1",
+ "island": "love",
+ "kind": "long",
+ "title": "새벽 두 시 자피에칸카",
+ "emoji": "🌙",
+ "scene": "시험 기간 새벽, 기숙사에서 공부하던 A 에게 올라가 자피에칸카를 들고 나타난다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ola"
+ },
+ "register": "반말(썸)",
+ "twist_type": "emotion",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "goal": "dla + 생격(dla mnie·dla siebie) · 과거 chciałam",
+ "expressions": [
+  "masakra",
+  "o rany",
+  "jasne",
+  "dam radę"
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Hej. Ty jeszcze tu?",
+   "rd": "헤이. 티 예슈체 투?",
+   "ko": "안녕. 아직 여기 있어?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Mam egzamin. Masakra.",
+   "rd": "맘 에그자민. 마사크라.",
+   "ko": "시험 있어. 끔찍해.",
+   "note": "Masakra = 끔찍해",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Wiem. Masz. Zapiekanka.",
+   "rd": "비엠. 마슈. 자피에칸카.",
+   "ko": "알아. 자. 자피에칸카.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "O rany! Teraz? Dla mnie?",
+   "rd": "오 라니! 테라스? 들라 므니에?",
+   "ko": "세상에! 지금? 나 주려고?",
+   "note": "dla mnie = 나를 위해(생격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Nie dla ciebie. Dla siebie.",
+   "rd": "니에 들라 치에비에. 들라 시에비에.",
+   "ko": "너 주려고 아니야. 내 거야.",
+   "note": "dla siebie = 자기 거",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Jasne. To dlaczego jesteś tu?",
+   "rd": "야스네. 토 들라체고 예스테시 투?",
+   "ko": "그렇겠지. 그럼 왜 여기 있어?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Dobra. Chciałam cię zobaczyć. Masz.",
+   "rd": "도브라. 흐치아왐 치에 조바치치. 마슈.",
+   "ko": "그래. 너 보고 싶었어. 자.",
+   "note": "chciałam cię zobaczyć = 너 보고 싶었어",
+   "tags": [],
+   "twist": true,
+   "flags": [
+    "romance"
+   ],
+   "segs": [
+    [
+     "shy",
+     "Dobra. Chciałam cię zobaczyć."
+    ],
+    [
+     "flustered",
+     "Masz."
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Teraz chyba dam radę.",
+   "rd": "테라스 히바 담 라데.",
+   "ko": "이제 해낼 수 있을 것 같아.",
+   "note": "dam radę = 해낼 수 있어",
+   "tags": [],
+   "twist": false,
+   "flags": [
+    "romance"
+   ],
+   "emotion": "gentle"
+  }
+ ]
+}

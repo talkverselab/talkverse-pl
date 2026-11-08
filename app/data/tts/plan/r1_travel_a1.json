@@ -1,0 +1,72 @@
+{
+ "ep": "r1_travel_a1",
+ "cast": {
+  "B": "kuba"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Kubo, masz wszystko?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "stiff",
+     "Spoko. Mam wszystko, co trzeba."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Czekaj. Co to jest? Pierogi?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Tak. I jeszcze pierogi. I pierogi."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "A to? Ojej, co to jest?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "Zupa od mamy. Cała."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Kubo... A gdzie mapa?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Mapa? Kurczę. Ale jest jeszcze jedna zupa!"
+    ]
+   ]
+  }
+ }
+}

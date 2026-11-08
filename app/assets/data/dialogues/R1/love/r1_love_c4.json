@@ -1,0 +1,151 @@
+{
+ "id": "r1_love_c4",
+ "level": "R1",
+ "island": "love",
+ "kind": "chat",
+ "title": "카시아가 폰을 뺏었다",
+ "emoji": "📲",
+ "scene": "올라가 A 에게 내일 시간 있냐고 묻는 순간, 룸메이트 카시아가 올라 폰을 뺏어 들고 친다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ola",
+  "C": "Kasia"
+ },
+ "register": "반말(썸)",
+ "twist_type": "chaos",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "goal": "o tobie(처소격) · 여격 mi · 주격 moja mama, mój ojciec",
+ "expressions": [
+  "hej",
+  "serio?",
+  "kurczę"
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Hej. Masz jutro czas?",
+   "rd": "헤이. 마슈 유트로 차스?",
+   "ko": "안녕. 내일 시간 있어?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "ui": "bubble",
+   "at": "19:02"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Mam. A co?",
+   "rd": "맘. 아 초?",
+   "ko": "있어. 왜?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "ui": "bubble",
+   "at": "19:03"
+  },
+  {
+   "num": 3,
+   "speaker": "C",
+   "es": "Tu Kasia! Ola cię kocha!",
+   "rd": "투 카샤! 올라 치에 코하!",
+   "ko": "나 카시아야! 올라가 너 사랑한대!",
+   "note": "Tu Kasia = (나) 카시아야",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "ui": "bubble",
+   "at": "19:04",
+   "stamp": "💘"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Kasiu, nie! Daj mi to!",
+   "rd": "카시우, 니에! 다이 미 토!",
+   "ko": "카시아, 안 돼! 이리 내!",
+   "note": "Kasiu = 카시아(호격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shout",
+   "ui": "bubble",
+   "at": "19:04"
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "es": "Ola mówi o tobie cały czas!",
+   "rd": "올라 무비 오 토비에 차위 차스!",
+   "ko": "올라 맨날 네 얘기만 해!",
+   "note": "o tobie = 너에 대해(처소격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "ui": "bubble",
+   "at": "19:05"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Serio? Olu, to prawda?",
+   "rd": "세리오? 올루, 토 프라브다?",
+   "ko": "진짜? 올라, 정말이야?",
+   "note": "Olu = 올라(호격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "ui": "bubble",
+   "at": "19:06"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Kurczę. Teraz moja mama to wie. I mój ojciec!",
+   "rd": "쿠르체. 테라스 모야 마마 토 비에. 이 무이 오이치에츠!",
+   "ko": "아 진짜. 이제 우리 엄마도 알아. 아빠도!",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "flustered",
+   "ui": "bubble",
+   "at": "19:08"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Ale to prawda. To jak, jutro?",
+   "rd": "알레 토 프라브다. 토 약, 유트로?",
+   "ko": "근데… 그거 사실이야. 그래서, 내일?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [
+    "romance"
+   ],
+   "emotion": "shy",
+   "ui": "bubble",
+   "at": "19:10"
+  }
+ ]
+}

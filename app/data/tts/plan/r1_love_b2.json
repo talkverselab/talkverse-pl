@@ -1,0 +1,72 @@
+{
+ "ep": "r1_love_b2",
+ "cast": {
+  "B": "ola"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Masz. Zrób mi zdjęcie. Tylko jedno."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Ja? Serio? Dobra."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Wisła i ja. To proste."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Czekaj... Coś tu idzie. Do mnie!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shout",
+     "To łabędź! Nie patrz! Idź powoli!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shout",
+     "Nie mogę! Idzie za mną! I jego dzieci!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "sad",
+     "Sorry. Ciebie nie ma. Jest tylko łabędź."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Nieważne. I tak patrzyłam na ciebie."
+    ]
+   ]
+  }
+ }
+}

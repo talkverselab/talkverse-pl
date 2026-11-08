@@ -1,0 +1,72 @@
+{
+ "ep": "r1_travel_c1",
+ "cast": {
+  "B": "kuba"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Kubo, gdzie jesteś?! Jest pociąg!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "stiff",
+     "Spoko. Już idę."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "annoyed",
+     "Gdzie ty jesteś?! Już!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Już jestem! Ale nie widzę cię."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Kurczę. To chyba nie mój."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shout",
+     "Co?! A ja mam twoje pierogi!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "sad",
+     "O matko! Nie! Moje pierogi!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "I chyba nie mam biletu."
+    ]
+   ]
+  }
+ }
+}

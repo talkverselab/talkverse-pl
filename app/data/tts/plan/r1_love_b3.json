@@ -1,0 +1,76 @@
+{
+ "ep": "r1_love_b3",
+ "cast": {
+  "B": "ola"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "gentle",
+     "Hej. Ty jeszcze tu?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "Mam egzamin. Masakra."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Wiem. Masz. Zapiekanka."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "O rany! Teraz? Dla mnie?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "stiff",
+     "Nie dla ciebie. Dla siebie."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Jasne. To dlaczego jesteś tu?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Dobra. Chciałam cię zobaczyć."
+    ],
+    [
+     "flustered",
+     "Masz."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Teraz chyba dam radę."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "ep": "r1_love_a2",
+ "cast": {
+  "B": "ola"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shy",
+     "Moje pierogi. Pierwszy raz w życiu."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "teasing",
+     "Serio? Ten jest jak serce."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "stiff",
+     "To nic. Nie gadaj."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "O rany. Dobre! Naprawdę dobre."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "No i co? Lubisz je?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Tak, lubię cię..."
+    ],
+    [
+     "flustered",
+     "Nie! Lubię je!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Już wiem."
+    ],
+    [
+     "gentle",
+     "Ten jak serce jest twój."
+    ]
+   ]
+  }
+ }
+}

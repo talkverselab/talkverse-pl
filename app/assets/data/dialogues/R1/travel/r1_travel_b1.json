@@ -1,0 +1,132 @@
+{
+ "id": "r1_travel_b1",
+ "level": "R1",
+ "island": "travel",
+ "kind": "long",
+ "title": "스포코 인간",
+ "emoji": "📒",
+ "scene": "여행 전날 밤. 계획이 하나도 없다는 느긋한 쿠바의 가방에서 공책이 떨어진다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuba"
+ },
+ "register": "반말(친구)",
+ "twist_type": "reveal",
+ "purpose": [
+  "travel"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "goal": "부정 생격 nic nie masz · na każdy dzień(대격) · w planie(처소격)",
+ "expressions": [
+  "spoko",
+  "czekaj",
+  "dobra"
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Kubo, masz plan?",
+   "rd": "쿠보, 마슈 플란?",
+   "ko": "쿠바, 계획 있어?",
+   "note": "Kubo = 쿠바(호격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Plan? Spoko. Jakoś to będzie.",
+   "rd": "플란? 스포코. 야코시 토 벵지에.",
+   "ko": "계획? 괜찮아. 어떻게든 되겠지.",
+   "note": "Jakoś to będzie = 어떻게든 될 거야",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Nic nie masz? Nic a nic?",
+   "rd": "니츠 니에 마슈? 니츠 아 니츠?",
+   "ko": "아무것도 없어? 진짜 하나도?",
+   "note": "nic a nic = 전혀",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Nic. Ja jestem człowiek spoko.",
+   "rd": "니츠. 야 예스템 치워비엑 스포코.",
+   "ko": "하나도. 난 「스포코」 인간이야.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Czekaj. A co to jest?",
+   "rd": "체카이. 아 초 토 예스트?",
+   "ko": "잠깐. 이건 뭐야?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Nic! Nie patrz! Daj mi to!",
+   "rd": "니츠! 니에 파트슈! 다이 미 토!",
+   "ko": "아무것도 아냐! 보지 마! 이리 줘!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Plan na każdy dzień! I plan B!",
+   "rd": "플란 나 카즈디 지엔! 이 플란 베!",
+   "ko": "날마다 계획이 있어! 플랜 B 까지!",
+   "note": "na każdy dzień = 하루하루(대격)",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "amused",
+   "rd_manual": true
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "No dobra. Jakoś to będzie. Jak w planie.",
+   "rd": "노 도브라. 야코시 토 벵지에. 약 프 플라니에.",
+   "ko": "그래, 알았어. 어떻게든 되겠지. 계획대로.",
+   "note": "w planie = 계획에(처소격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi"
+  }
+ ]
+}

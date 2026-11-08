@@ -1,0 +1,142 @@
+{
+ "id": "r1_love_b1",
+ "level": "R1",
+ "island": "love",
+ "kind": "long",
+ "title": "너의 영명축일",
+ "emoji": "🎁",
+ "scene": "올라가 A 에게 영명축일(imieniny) 축하를 한다. A 에게 폴란드 이름을 골라 줬다는데",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ola"
+ },
+ "register": "반말(썸)",
+ "twist_type": "emotion",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "goal": "dla ciebie(생격) · z tobą(조격) · ten sam co",
+ "expressions": [
+  "Wszystkiego najlepszego",
+  "serio?"
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Wszystkiego najlepszego, {name}!",
+   "rd": "프시스트키에고 나이레프셰고, {name}!",
+   "ko": "축하해, {name}!",
+   "note": "Wszystkiego najlepszego = 축하해",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Za co? To nie jest mój dzień.",
+   "rd": "자 초? 토 니에 예스트 무이 지엔.",
+   "ko": "뭘? 오늘 내 날 아닌데.",
+   "note": "Za co? = 뭐 때문에?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Teraz jest twój. Imieniny! Mam dla ciebie imię.",
+   "rd": "테라스 예스트 트푸이. 이미에니니! 맘 들라 치에비에 이미에.",
+   "ko": "이제 네 날이야. 영명축일! 너한테 줄 이름 있어.",
+   "note": "imieniny = 이름의 날",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Jakie imię? Dobre?",
+   "rd": "야키에 이미에? 도브레?",
+   "ko": "무슨 이름? 좋은 거야?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Bonifacy. Dobre, prawda?",
+   "rd": "보니파치. 도브레, 프라브다?",
+   "ko": "보니파치. 좋지?",
+   "note": "Bonifacy/Bonifacja = 남/여 이름",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "es_f": "Bonifacja. Dobre, prawda?",
+   "rd_f": "보니파츠야. 도브레, 프라브다?"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Bonifacy? Serio? Dlaczego?",
+   "rd": "보니파치? 세리오? 들라체고?",
+   "ko": "보니파치? 진짜? 왜?",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi",
+   "es_f": "Bonifacja? Serio? Dlaczego?",
+   "rd_f": "보니파츠야? 세리오? 들라체고?"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Bo jego dzień jest... ten sam co mój.",
+   "rd": "보 예고 지엔 예스트... 텐 삼 초 무이.",
+   "ko": "그 이름의 날이… 내 거랑 같은 날이라서.",
+   "note": "ten sam co = ~ 와 같은",
+   "tags": [],
+   "twist": true,
+   "flags": [
+    "romance"
+   ],
+   "emotion": "shy"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "To co roku... z tobą.",
+   "rd": "토 초 로쿠... 스 토봉.",
+   "ko": "그럼 매년… 너랑.",
+   "note": "z tobą = 너와(조격)",
+   "tags": [],
+   "twist": false,
+   "flags": [
+    "romance"
+   ],
+   "emotion": "gentle"
+  }
+ ]
+}

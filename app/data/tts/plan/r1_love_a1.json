@@ -1,0 +1,64 @@
+{
+ "ep": "r1_love_a1",
+ "cast": {
+  "B": "ola"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "teasing",
+     "Ej, {name}! Gdzie masz parasol?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "Nie mam. Został w domu."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Głupek. Chodź do mnie."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Ale to jest parasol dla dziecka!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Wiem. Taki jest najlepszy."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Najlepszy? Dlaczego?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Nie gadaj. Chodź do mnie jeszcze trochę."
+    ]
+   ]
+  }
+ }
+}

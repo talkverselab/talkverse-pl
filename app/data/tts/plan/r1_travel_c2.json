@@ -1,0 +1,84 @@
+{
+ "ep": "r1_travel_c2",
+ "cast": {
+  "B": "kuba"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Piknik! Ty, ja i Wisła!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Super! A co ja mam mieć?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Jedzenie mam ja, wiadomo."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "To ja mam coś do siedzenia."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Spoko. Ale co?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Mojego kota. Jest super!"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "surprised",
+     "Kota?! Zwariowałeś?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "surprised",
+      "Kota?! Zwariowałaś?"
+     ]
+    ]
+   }
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Koc! Koc! Nie kot!"
+    ],
+    [
+     "amused",
+     "Ale kot też chce iść."
+    ]
+   ]
+  }
+ }
+}

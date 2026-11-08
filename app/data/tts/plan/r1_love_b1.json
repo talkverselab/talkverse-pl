@@ -1,0 +1,88 @@
+{
+ "ep": "r1_love_b1",
+ "cast": {
+  "B": "ola"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Wszystkiego najlepszego, {name}!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Za co? To nie jest mój dzień."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Teraz jest twój. Imieniny! Mam dla ciebie imię."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Jakie imię? Dobre?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Bonifacy. Dobre, prawda?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "amused",
+      "Bonifacja. Dobre, prawda?"
+     ]
+    ]
+   }
+  },
+  "6": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Bonifacy? Serio? Dlaczego?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "tsukkomi",
+      "Bonifacja? Serio? Dlaczego?"
+     ]
+    ]
+   }
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Bo jego dzień jest... ten sam co mój."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "To co roku... z tobą."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "ep": "r1_love_c2",
+ "cast": {
+  "B": "ola"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "teasing",
+     "Cześć. Dobre masz zdjęcia."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "amused",
+     "Dzięki! A ty masz tylko aparat."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Tak jest lepiej. Co robisz w życiu?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Nic. Zawsze jestem z Kubą."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Wiem. Jesteś teraz tam, gdzie zawsze."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Co?! Kim ty jesteś?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Patrz za siebie."
+    ],
+    [
+     "shy",
+     "Ja czekam od roku."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Olu?! Serio?! To ty?"
+    ]
+   ]
+  }
+ }
+}

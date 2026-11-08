@@ -1,0 +1,161 @@
+{
+ "id": "r1_love_c2",
+ "level": "R1",
+ "island": "love",
+ "kind": "chat",
+ "title": "카메라 프로필",
+ "emoji": "📱",
+ "scene": "데이팅앱 매칭. 상대 프로필 사진은 필름카메라뿐인데, A 를 너무 잘 안다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ola"
+ },
+ "register": "반말(썸)",
+ "twist_type": "reveal",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "goal": "kim(조격) jesteś · z Kubą(조격) · za siebie(대격)",
+ "expressions": [
+  "cześć",
+  "dzięki",
+  "serio?"
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Cześć. Dobre masz zdjęcia.",
+   "rd": "체시치. 도브레 마슈 즈드옝치아.",
+   "ko": "안녕. 사진 잘 나왔네.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "ui": "bubble",
+   "at": "21:03"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Dzięki! A ty masz tylko aparat.",
+   "rd": "지엥키! 아 티 마슈 틸코 아파라트.",
+   "ko": "고마워! 근데 넌 카메라만 있네.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "ui": "bubble",
+   "at": "21:05"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Tak jest lepiej. Co robisz w życiu?",
+   "rd": "탁 예스트 레피에이. 초 로비슈 브 지치우?",
+   "ko": "그게 나아. 평소에 뭐 해?",
+   "note": "w życiu = 살면서(처소격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "ui": "bubble",
+   "at": "21:06"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Nic. Zawsze jestem z Kubą.",
+   "rd": "니츠. 자프셰 예스템 스 쿠봉.",
+   "ko": "별거 없어. 맨날 쿠바랑 있어.",
+   "note": "z Kubą = 쿠바와(조격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "ui": "bubble",
+   "at": "21:08"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Wiem. Jesteś teraz tam, gdzie zawsze.",
+   "rd": "비엠. 예스테시 테라스 탐, 그지에 자프셰.",
+   "ko": "알아. 지금도 늘 있던 거기 있지.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "ui": "bubble",
+   "at": "21:09"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Co?! Kim ty jesteś?",
+   "rd": "초?! 킴 티 예스테시?",
+   "ko": "뭐?! 너 누구야?",
+   "note": "kim = 누구(조격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "ui": "bubble",
+   "at": "21:10"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Patrz za siebie. Ja czekam od roku.",
+   "rd": "파트슈 자 시에비에. 야 체캄 오트 로쿠.",
+   "ko": "뒤돌아봐. 나 일 년째 기다렸어.",
+   "note": "od roku = 일 년째(생격)",
+   "tags": [],
+   "twist": true,
+   "flags": [
+    "romance"
+   ],
+   "segs": [
+    [
+     "teasing",
+     "Patrz za siebie."
+    ],
+    [
+     "shy",
+     "Ja czekam od roku."
+    ]
+   ],
+   "ui": "bubble",
+   "at": "21:15",
+   "stamp": "📷"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Olu?! Serio?! To ty?",
+   "rd": "올루?! 세리오?! 토 티?",
+   "ko": "올라?! 진짜?! 너야?",
+   "note": "Olu = 올라(호격)",
+   "tags": [],
+   "twist": false,
+   "flags": [
+    "romance"
+   ],
+   "emotion": "flustered",
+   "ui": "bubble",
+   "at": "21:16"
+  }
+ ]
+}

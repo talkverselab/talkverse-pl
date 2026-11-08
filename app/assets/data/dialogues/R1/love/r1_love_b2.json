@@ -1,0 +1,136 @@
+{
+ "id": "r1_love_b2",
+ "level": "R1",
+ "island": "love",
+ "kind": "long",
+ "title": "딱 한 장",
+ "emoji": "🦢",
+ "scene": "비스와 강가 노을. 올라가 필름카메라를 맡기며 딱 한 장만 찍어 달라는데 백조가 나타난다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ola"
+ },
+ "register": "반말(썸)",
+ "twist_type": "chaos",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "goal": "명령 zrób · za mną(조격) · 과거 patrzyłam",
+ "expressions": [
+  "serio?",
+  "dobra",
+  "czekaj",
+  "sorry",
+  "nieważne"
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Masz. Zrób mi zdjęcie. Tylko jedno.",
+   "rd": "마슈. 즈룹 미 즈디엥치에. 틸코 예드노.",
+   "ko": "자. 나 찍어 줘. 딱 한 장.",
+   "note": "zrób = 해 줘(명령)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Ja? Serio? Dobra.",
+   "rd": "야? 세리오? 도브라.",
+   "ko": "내가? 진짜? 알았어.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Wisła i ja. To proste.",
+   "rd": "비스와 이 야. 토 프로스테.",
+   "ko": "비스와랑 나. 간단하지.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Czekaj... Coś tu idzie. Do mnie!",
+   "rd": "체카이... 초시 투 이지에. 도 므니에!",
+   "ko": "잠깐… 뭐가 와. 나한테!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "To łabędź! Nie patrz! Idź powoli!",
+   "rd": "토 와벵치! 니에 파트슈! 이치 포볼리!",
+   "ko": "백조야! 보지 마! 천천히 가!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Nie mogę! Idzie za mną! I jego dzieci!",
+   "rd": "니에 모게! 이지에 자 므농! 이 예고 지에치!",
+   "ko": "안 돼! 나 쫓아와! 새끼들도!",
+   "note": "za mną = 내 뒤를(조격)",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Sorry. Ciebie nie ma. Jest tylko łabędź.",
+   "rd": "소리. 치에비에 니에 마. 예스트 틸코 와벵치.",
+   "ko": "미안. 넌 없어. 백조만 있어.",
+   "note": "ciebie nie ma = 네가 없어(부정 생격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad",
+   "rd_manual": true
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Nieważne. I tak patrzyłam na ciebie.",
+   "rd": "니에바즈네. 이 탁 파트시왐 나 치에비에.",
+   "ko": "상관없어. 어차피 너만 보고 있었어.",
+   "note": "i tak = 어차피",
+   "tags": [],
+   "twist": false,
+   "flags": [
+    "romance"
+   ],
+   "emotion": "gentle"
+  }
+ ]
+}

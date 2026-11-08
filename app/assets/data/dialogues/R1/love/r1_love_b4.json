@@ -1,0 +1,145 @@
+{
+ "id": "r1_love_b4",
+ "level": "R1",
+ "island": "love",
+ "kind": "long",
+ "title": "그 사람은 누구",
+ "emoji": "🪞",
+ "scene": "올라가 좋아하는 사람이 있다며 힌트를 준다. A 는 신나서 엉뚱한 사람만 짚는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ola"
+ },
+ "register": "반말(썸)",
+ "twist_type": "slip",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "goal": "부정 생격 polskiego · kogoś(대격) · w lustro(w + 대격)",
+ "expressions": [
+  "słuchaj",
+  "serio?",
+  "głupek",
+  "czekaj"
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Słuchaj. Kogoś lubię.",
+   "rd": "스우하이. 코고시 루비에.",
+   "ko": "있잖아. 나 좋아하는 사람 있어.",
+   "note": "kogoś = 누군가를(대격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Serio? Kto to jest? Mów!",
+   "rd": "세리오? 크토 토 예스트? 무프!",
+   "ko": "진짜? 누군데? 말해!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Zawsze mówi: spoko.",
+   "rd": "자프셰 무비 스포코.",
+   "ko": "맨날 「스포코」 해.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Kuba! To jest Kuba!",
+   "rd": "쿠바! 토 예스트 쿠바!",
+   "ko": "쿠바! 쿠바구나!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Nie. I nie zna dobrze polskiego.",
+   "rd": "니에. 이 니에 즈나 도브제 폴스키에고.",
+   "ko": "아니. 그리고 폴란드어를 잘 몰라.",
+   "note": "nie zna polskiego = 폴란드어를 몰라(부정 생격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Wiem! Ten nowy z pracy, tak?",
+   "rd": "비엠! 텐 노비 스 프라치, 탁?",
+   "ko": "알았다! 회사에 새로 온 사람, 맞지?",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Głupek. Patrz w lustro.",
+   "rd": "그우펙. 파트슈 브 루스트로.",
+   "ko": "바보. 거울 봐.",
+   "note": "w lustro = 거울을(w + 대격)",
+   "tags": [],
+   "twist": false,
+   "flags": [
+    "romance"
+   ],
+   "segs": [
+    [
+     "annoyed",
+     "Głupek."
+    ],
+    [
+     "shy",
+     "Patrz w lustro."
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "W lustro? Czekaj... ja?",
+   "rd": "브 루스트로? 체카이... 야?",
+   "ko": "거울? 잠깐… 나?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [
+    "romance"
+   ],
+   "emotion": "flustered"
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "ep": "r1_love_c4",
+ "cast": {
+  "B": "ola",
+  "C": "kasia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shy",
+     "Hej. Masz jutro czas?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Mam. A co?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "excited",
+     "Tu Kasia! Ola cię kocha!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shout",
+     "Kasiu, nie! Daj mi to!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Ola mówi o tobie cały czas!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Serio? Olu, to prawda?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "flustered",
+     "Kurczę. Teraz moja mama to wie. I mój ojciec!"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Ale to prawda. To jak, jutro?"
+    ]
+   ]
+  }
+ }
+}
