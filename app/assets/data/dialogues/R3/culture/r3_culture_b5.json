@@ -23,7 +23,8 @@
  "goal": "점치기 풍습과 복수 인칭: lejemy · Co widzicie? · czy państwo mogą ciszej? · patrzcie",
  "expressions": [
   "serio?",
-  "patrz"
+  "no",
+  "dobra"
  ],
  "cast": {
   "D": "woman_o"

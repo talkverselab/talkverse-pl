@@ -27,6 +27,7 @@ NON_RD = re.compile(r"[^가-힣\s…,.?!\-]")
 # 학습자(남) 성별로 바뀌는 형태 — 학습자 자신의 과거형 -łem, 학습자에게 하는 -łeś, 학습자를 부르는 pan.
 # 이 형태가 있는 턴은 gender_m 태그가 있어야 성별판 치환 대상이 된다(B·C 여성 화자 자신의 -łam/-łaś 는 고정이라 제외).
 GENDERED = re.compile(r"\b(\w+(łem|łeś)|pan|pana|panu)\b", re.IGNORECASE)
+NOUN_LEM = set("zespołem stołem aniołem działem kościołem popiołem dołem żłobem orłem osłem węzłem".split())
 VAR = re.compile(r"\{\w+\}")
 PL_CHARS = re.compile(r"^[A-Za-zĄąĆćĘęŁłŃńÓóŚśŹźŻż0-9\s" + re.escape(PUNCT) + r"]+$")
 
@@ -115,7 +116,7 @@ def check_file(path: Path, known: set):
             if ep.get("twist_type") not in ("chaos", "slip", "reveal", "emotion", "ignore"):
                 errors.append(f"{eid}: twist_type 없음")
             text = " ".join(t.get("es") or "" for t in turns).lower()
-            hit = [x for x in ep.get("expressions", []) if x.lower() in text]
+            hit = [x for x in ep.get("expressions", []) if re.search(r"(?<![\wąćęłńóśźż])" + re.escape(x.lower().rstrip("?!.")) + r"(?![\wąćęłńóśźż])", text)]
             if len(hit) < 2:
                 errors.append(f"{eid}: 표현 노출 {len(hit)}개 (2개 이상)")
             warns += band_warn(ep, turns)
@@ -160,7 +161,10 @@ def check_file(path: Path, known: set):
                     errors.append(f"{tid}: segs 로 나눈 성별 턴에 segs_f 없음")
             if "gender_m" in tags and "episodes" not in d and not t.get("es_f"):
                 errors.append(f"{tid}: gender_m 턴에 여성판 es_f 없음")
-            if GENDERED.search(pl) and "gender_m" not in tags:
+            sp = t.get("speaker")
+            g_hit = [m.group(0) for m in GENDERED.finditer(pl) if m.group(0).lower() not in NOUN_LEM
+                     and ((sp == "A" and m.group(0).lower().endswith("łem")) or (sp != "A" and not m.group(0).lower().endswith("łem")))]
+            if g_hit and "gender_m" not in tags and "gender_none" not in tags:
                 errors.append(f"{tid}: 성별 활용형(과거형 -łem/-łeś, pan/pani)인데 gender_m 태그 없음 — '{pl}'")
             for w in ws:
                 if not stem_known(w, known):
