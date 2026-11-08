@@ -23,6 +23,13 @@
   "serio?",
   "spoko"
  ],
+ "inflect": [
+  [
+   "obwarzanek",
+   "Obwarzanek",
+   "obwarzanka"
+  ]
+ ],
  "turns": [
   {
    "num": 1,
@@ -76,10 +83,10 @@
   {
    "num": 5,
    "speaker": "A",
-   "es": "Ty mi dajesz? Serio?",
-   "rd": "티 미 다예슈? 세리오?",
-   "ko": "네가 나한테 준다고? 진짜?",
-   "note": null,
+   "es": "Ty mi dajesz obwarzanka? Serio?",
+   "rd": "티 미 다예슈 오브바잔카? 세리오?",
+   "ko": "네가 나한테 오브바자넥을 준다고? 진짜?",
+   "note": "obwarzanek → obwarzanka(대격)",
    "tags": [],
    "twist": false,
    "flags": [],

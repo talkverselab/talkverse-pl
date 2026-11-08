@@ -25,6 +25,23 @@
   "no i co?",
   "gratulacje"
  ],
+ "inflect": [
+  [
+   "spotkanie",
+   "spotkanie",
+   "spotkania"
+  ],
+  [
+   "dyrektor",
+   "dyrektora",
+   "dyrektor"
+  ],
+  [
+   "myśleć",
+   "myślisz",
+   "myślę"
+  ]
+ ],
  "turns": [
   {
    "num": 1,

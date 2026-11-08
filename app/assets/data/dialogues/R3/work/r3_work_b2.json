@@ -25,6 +25,20 @@
   "naprawdę?",
   "właśnie"
  ],
+ "inflect": [
+  [
+   "słuchać",
+   "słuchałem",
+   "słuchać",
+   "słuchał"
+  ],
+  [
+   "mówić",
+   "mówili",
+   "mówmy",
+   "mówić"
+  ]
+ ],
  "tags": [
   "callback:r3_work_b1"
  ],

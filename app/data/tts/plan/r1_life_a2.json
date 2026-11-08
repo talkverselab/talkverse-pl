@@ -24,9 +24,17 @@
    "segs": [
     [
      "teasing",
-     "Mówisz: kocham cię. I jeszcze raz."
+     "Słyszałem: kocham cię. I jeszcze raz."
     ]
-   ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "teasing",
+      "Słyszałam: kocham cię. I jeszcze raz."
+     ]
+    ]
+   }
   },
   "4": {
    "segs": [

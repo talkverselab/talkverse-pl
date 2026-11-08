@@ -7,16 +7,16 @@
   "1": {
    "segs": [
     [
-     "neutral",
-     "Hej, jesteś?"
+     "annoyed",
+     "Kasia, ktoś kradnie moje skarpetki!"
     ]
    ]
   },
   "2": {
    "segs": [
     [
-     "cheerful",
-     "Jestem. Co tam?"
+     "surprised",
+     "Co? Skąd?"
     ]
    ]
   },
@@ -24,31 +24,47 @@
    "segs": [
     [
      "annoyed",
-     "Mój nowy sąsiad cały czas śpiewa."
+     "Z pralni. Wczoraj miałem dużo skarpetek. Dziś nic!"
     ]
-   ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "annoyed",
+      "Z pralni. Wczoraj miałam dużo skarpetek. Dziś nic!"
+     ]
+    ]
+   }
   },
   "4": {
    "segs": [
     [
-     "amused",
-     "O rany. I jak śpiewa?"
+     "teasing",
+     "Może sąsiad? On wszystko wie."
     ]
    ]
   },
   "5": {
    "segs": [
     [
-     "annoyed",
-     "Masakra. Teraz też. Słuchaj..."
+     "worried",
+     "Pytałem. Nic nie wie. Kolorowe, w kropki..."
     ]
-   ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "worried",
+      "Pytałam. Nic nie wie. Kolorowe, w kropki..."
+     ]
+    ]
+   }
   },
   "6": {
    "segs": [
     [
-     "surprised",
-     "Czekaj. To ty tak pukasz?"
+     "flustered",
+     "W kropki? Różowe?"
     ]
    ]
   },
@@ -56,25 +72,17 @@
    "segs": [
     [
      "surprised",
-     "Tak... Czekaj. To ty?!"
+     "Tak! Skąd wiesz?"
     ]
    ]
   },
   "8": {
    "segs": [
     [
-     "teasing",
-     "No cześć, sąsiad."
+     "shy",
+     "Bo... mam je teraz na sobie. Sorry!"
     ]
-   ],
-   "f": {
-    "segs": [
-     [
-      "teasing",
-      "No cześć, sąsiadka."
-     ]
-    ]
-   }
+   ]
   }
  }
 }

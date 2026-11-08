@@ -3,9 +3,9 @@
  "level": "R1",
  "island": "love",
  "kind": "chat",
- "title": "고양이 맡기기",
- "emoji": "🐈",
- "scene": "여행 간 올라 대신 A 가 올라의 고양이를 봐 주는데, 고양이가 나무로 올라간다",
+ "title": "자전거로 갈게",
+ "emoji": "🚲",
+ "scene": "공공 자전거를 처음 빌린 올라가 A 에게 자전거로 가겠다고 메시지를 보낸다",
  "speakers": {
   "A": "{name}",
   "B": "Ola"
@@ -18,144 +18,154 @@
  "domain": [
   "love"
  ],
- "goal": "z moim kotem(조격) · 처소격 na drzewie · za + 조격(그리워)",
+ "goal": "조격 rowerem·z rowerem · 동사 인칭 jadę ↔ jedziesz ↔ jedzie",
  "expressions": [
-  "spoko",
-  "o matko",
-  "trzymaj się",
-  "tęsknię"
+  "super",
+  "nie wiem"
+ ],
+ "inflect": [
+  [
+   "rower",
+   "rowerem",
+   "rower"
+  ],
+  [
+   "jechać",
+   "jadę",
+   "jedziesz",
+   "jedzie"
+  ]
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Jadę do ciebie rowerem!",
+   "rd": "야데 도 치에비에 로베렘!",
+   "ko": "너한테 자전거 타고 간다!",
+   "note": "rowerem = 자전거로(조격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "ui": "bubble",
+   "at": "17:02"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Super! Gdzie jesteś?",
+   "rd": "수페르! 그지에 예스테시?",
+   "ko": "좋아! 어디야?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "ui": "bubble",
+   "at": "17:03"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Przy Wiśle. Chyba.",
+   "rd": "프시 비시레. 히바.",
+   "ko": "비스와 강가. 아마도.",
+   "note": "przy Wiśle = 강가에(처소격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff",
+   "ui": "bubble",
+   "at": "17:15"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Chyba? Jak ty jedziesz?",
+   "rd": "히바? 약 티 예지에슈?",
+   "ko": "아마도? 너 어떻게 가는 거야?",
+   "note": "jedziesz = 너는 (타고) 간다",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi",
+   "ui": "bubble",
+   "at": "17:16"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Telefon mówi: w lewo. Rower jedzie w prawo.",
+   "rd": "텔레폰 무비 브 레보. 로베르 예지에 프 프라보.",
+   "ko": "폰은 왼쪽이래. 자전거는 오른쪽으로 가.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "ui": "bubble",
+   "at": "17:24"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Jestem na promie. Z rowerem. I z wycieczką.",
+   "rd": "예스템 나 프로미에. 즈 로베렘. 이 즈 비치에치콩.",
+   "ko": "나 배 위야. 자전거랑. 관광객 단체랑.",
+   "note": "na promie = 배 위에(처소격)",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "excited",
+   "ui": "bubble",
+   "at": "17:40"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Ola! Gdzie ty płyniesz?!",
+   "rd": "올라! 그지에 티 프위니에슈?!",
+   "ko": "올라! 너 어디로 떠내려가?!",
+   "note": "płyniesz = (배로) 간다",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shout",
+   "ui": "bubble",
+   "at": "17:41"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Nie wiem. Kapitan dał mi kawę... Brakuje mi ciebie.",
+   "rd": "니에 비엠. 카피탄 다우 미 카베... 브라쿠예 미 치에비에.",
+   "ko": "몰라. 선장님이 커피 줬어… 네가 없어서 아쉽다.",
+   "note": "Brakuje mi ciebie = 네가 그리워(생격)",
+   "tags": [],
+   "twist": false,
+   "flags": [
+    "romance"
+   ],
+   "emotion": "gentle",
+   "segs": [
+    [
+     "amused",
+     "Nie wiem. Kapitan dał mi kawę..."
+    ],
+    [
+     "gentle",
+     "Brakuje mi ciebie."
+    ]
+   ],
+   "ui": "bubble",
+   "at": "17:45"
+  }
  ],
  "region": "Kraków",
  "variant": "pl_PL",
  "status": "draft",
  "review": {
   "claude_draft": "2026-11-08 Opus"
- },
- "turns": [
-  {
-   "num": 1,
-   "speaker": "B",
-   "es": "Dzięki, że jesteś z moim kotem!",
-   "rd": "지엥키, 제 예스테시 즈 모임 코템!",
-   "ko": "우리 고양이랑 있어 줘서 고마워!",
-   "note": "z moim kotem = 내 고양이와(조격)",
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "cheerful",
-   "ui": "bubble",
-   "at": "08:10",
-   "stamp": "🙏"
-  },
-  {
-   "num": 2,
-   "speaker": "A",
-   "es": "Spoko. Jest super. Tylko gdzie on teraz jest...",
-   "rd": "스포코. 예스트 수페르. 틸코 그지에 온 테라스 예스트...",
-   "ko": "괜찮아. 걔 최고야. 근데 지금 어디 있는지…",
-   "note": null,
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "worried",
-   "ui": "bubble",
-   "at": "08:12"
-  },
-  {
-   "num": 3,
-   "speaker": "B",
-   "es": "Jak to gdzie?! Nie wiesz?",
-   "rd": "약 토 그지에?! 니에 비에슈?",
-   "ko": "어디라니?! 몰라?",
-   "note": null,
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "worried",
-   "ui": "bubble",
-   "at": "08:13"
-  },
-  {
-   "num": 4,
-   "speaker": "A",
-   "es": "Wiem. Na drzewie.",
-   "rd": "비엠. 나 드제비에.",
-   "ko": "알아. 나무 위에.",
-   "note": "na drzewie = 나무 위에(처소격)",
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "stiff",
-   "ui": "bubble",
-   "at": "08:20"
-  },
-  {
-   "num": 5,
-   "speaker": "B",
-   "es": "O matko! Nie idź tam!",
-   "rd": "오 마트코! 니에 이치 탐!",
-   "ko": "맙소사! 거기 가지 마!",
-   "note": null,
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "shout",
-   "ui": "bubble",
-   "at": "08:21"
-  },
-  {
-   "num": 6,
-   "speaker": "A",
-   "es": "Kot jest już w domu. A ja na drzewie.",
-   "rd": "코트 예스트 유슈 브 도무. 아 야 나 드제비에.",
-   "ko": "고양이는 벌써 집에 있어. 나는 나무 위에.",
-   "note": null,
-   "tags": [],
-   "twist": true,
-   "flags": [],
-   "emotion": "sad",
-   "ui": "bubble",
-   "at": "08:40"
-  },
-  {
-   "num": 7,
-   "speaker": "A",
-   "es": "I teraz cały dom mnie widzi!",
-   "rd": "이 테라스 차위 돔 므니에 비지!",
-   "ko": "그리고 지금 건물 사람 다 날 보고 있어!",
-   "note": "cały dom = 건물 전체",
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "shout",
-   "ui": "bubble",
-   "at": "08:41",
-   "stamp": "😱"
-  },
-  {
-   "num": 8,
-   "speaker": "B",
-   "es": "Trzymaj się tam. Tęsknię... za kotem. Trochę za tobą.",
-   "rd": "트시마이 시엥 탐. 텡스크니에... 자 코템. 트로헤 자 토봉.",
-   "ko": "거기서 버텨. 보고 싶어… 고양이가. 너도 조금.",
-   "note": "za + 조격 = ~가 그리워",
-   "tags": [],
-   "twist": false,
-   "flags": [
-    "romance"
-   ],
-   "segs": [
-    [
-     "amused",
-     "Trzymaj się tam."
-    ],
-    [
-     "shy",
-     "Tęsknię... za kotem. Trochę za tobą."
-    ]
-   ],
-   "ui": "bubble",
-   "at": "08:43"
-  }
- ]
+ }
 }

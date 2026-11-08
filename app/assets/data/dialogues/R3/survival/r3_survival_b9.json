@@ -26,6 +26,18 @@
   "poproszę",
   "spoko"
  ],
+ "inflect": [
+  [
+   "róża",
+   "róże",
+   "róż"
+  ],
+  [
+   "babcia",
+   "babci",
+   "babcia"
+  ]
+ ],
  "cast": {
   "B": "woman_m"
  },

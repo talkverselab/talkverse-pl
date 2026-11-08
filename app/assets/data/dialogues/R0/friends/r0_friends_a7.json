@@ -25,6 +25,13 @@
   "spoko",
   "dobra"
  ],
+ "inflect": [
+  [
+   "zapiekanka",
+   "zapiekanki",
+   "zapiekanka"
+  ]
+ ],
  "turns": [
   {
    "num": 1,
@@ -89,10 +96,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "es": "Dobra! Masz, wszystko twoje!",
-   "rd": "도브라! 마슈, 프시스트코 트포예!",
-   "ko": "알았어! 옛다, 다 가져!",
-   "note": "wszystko twoje = 다 네 거",
+   "es": "Dobra! Masz! Cała zapiekanka twoja!",
+   "rd": "도브라! 마슈! 차와 자피에칸카 트포야!",
+   "ko": "알았어! 옛다! 자피에칸카 통째로 다 가져!",
+   "note": "zapiekanki → zapiekanka(주격)",
    "tags": [],
    "twist": false,
    "flags": [],

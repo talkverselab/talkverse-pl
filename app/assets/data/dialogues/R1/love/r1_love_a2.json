@@ -118,10 +118,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "es": "Już wiem. Ten jak serce jest twój.",
-   "rd": "유슈 비엠. 텐 약 세르체 예스트 트푸이.",
-   "ko": "이미 들었어. 하트 모양은 네 거야.",
-   "note": "twój = 네 것",
+   "es": "Już wiem. Ten z sercem jest twój.",
+   "rd": "유슈 비엠. 텐 스 세르쳄 예스트 트푸이.",
+   "ko": "이미 들었어. 하트 있는 건 네 거야.",
+   "note": "z sercem = 하트 달린(조격)",
    "tags": [],
    "twist": false,
    "flags": [
@@ -134,9 +134,21 @@
     ],
     [
      "gentle",
-     "Ten jak serce jest twój."
+     "Ten z sercem jest twój."
     ]
    ]
   }
+ ],
+ "inflect": [
+  [
+   "lubić",
+   "lubisz",
+   "lubię"
+  ],
+  [
+   "serce",
+   "serce",
+   "sercem"
+  ]
  ]
 }

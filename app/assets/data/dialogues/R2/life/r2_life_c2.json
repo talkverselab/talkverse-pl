@@ -25,6 +25,23 @@
   "i co teraz?",
   "co jest"
  ],
+ "inflect": [
+  [
+   "pies",
+   "pies",
+   "psa"
+  ],
+  [
+   "mieć",
+   "masz",
+   "mam"
+  ],
+  [
+   "tramwaj",
+   "tramwaj",
+   "tramwaju"
+  ]
+ ],
  "turns": [
   {
    "num": 1,
@@ -127,9 +144,9 @@
   {
    "num": 8,
    "speaker": "A",
-   "es": "Ktoś tam jest?",
-   "rd": "크토시 탐 예스트?",
-   "ko": "거기 누구 있어?",
+   "es": "Ktoś jest w tramwaju?",
+   "rd": "크토시 예스트 프 트람바유?",
+   "ko": "트램에 누구 있어?",
    "note": null,
    "tags": [],
    "twist": false,
@@ -155,9 +172,9 @@
   {
    "num": 10,
    "speaker": "A",
-   "es": "Kubo! I co teraz?!",
-   "rd": "쿠보! 이 초 테라스?!",
-   "ko": "쿠바! 이제 어떡해?!",
+   "es": "Kubo! Uważaj na psa! I co teraz?!",
+   "rd": "쿠보! 우바자이 나 프사! 이 초 테라스?!",
+   "ko": "쿠바! 개 조심해! 이제 어떡해?!",
    "note": "i co teraz? = 이제 어떡해?",
    "tags": [],
    "twist": false,

@@ -25,6 +25,19 @@
   "coś jeszcze",
   "Ja chciałem tylko"
  ],
+ "inflect": [
+  [
+   "kawa",
+   "kawę",
+   "kawa",
+   "kawy"
+  ],
+  [
+   "chcieć",
+   "chce",
+   "chciałem"
+  ]
+ ],
  "turns": [
   {
    "num": 1,
@@ -56,9 +69,9 @@
   },
   {
    "speaker": "C",
-   "es": "Duża czy mała? Dzisiaj mamy promocję.",
-   "rd": "두자 치 마와? 지시아이 마미 프로모츠예.",
-   "ko": "큰 거요, 작은 거요? 오늘 할인 중이에요.",
+   "es": "Duża czy mała kawa? Dzisiaj mamy promocję.",
+   "rd": "두자 치 마와 카바? 지시아이 마미 프로모츠예.",
+   "ko": "큰 커피요, 작은 커피요? 오늘 할인 중이에요.",
    "note": "Duża czy mała? = 큰 거요 작은 거요?",
    "tags": [],
    "twist": false,
@@ -81,9 +94,9 @@
   {
    "num": 5,
    "speaker": "C",
-   "es": "Może coś jeszcze? Sernik?",
-   "rd": "모제 초시 예슈체? 세르닉?",
-   "ko": "더 필요한 건요? 치즈케이크는요?",
+   "es": "Może coś do kawy? Sernik?",
+   "rd": "모제 초시 도 카비? 세르닉?",
+   "ko": "커피랑 같이 뭐 더 드릴까요? 치즈케이크는요?",
    "note": "coś jeszcze = 또 다른 것",
    "tags": [],
    "twist": false,
@@ -128,15 +141,19 @@
   },
   {
    "speaker": "C",
-   "es": "Pączki mamy z różą i z budyniem. Oba?",
-   "rd": "퐁치키 마미 즈 루종 이 즈 부디니엠. 오바?",
-   "ko": "도넛은 장미잼이랑 커스터드가 있어요. 둘 다요?",
+   "es": "Pączki mamy z różą i z budyniem. Chce pan oba?",
+   "rd": "퐁치키 마미 즈 루종 이 즈 부디니엠. 흐체 판 오바?",
+   "ko": "도넛은 장미잼이랑 커스터드가 있어요. 둘 다 드릴까요?",
    "note": "z różą = 장미잼(폴란드 도넛 단골 속)",
-   "tags": [],
+   "tags": [
+    "gender_m"
+   ],
    "twist": false,
    "flags": [],
    "emotion": "cheerful",
-   "num": 9
+   "num": 9,
+   "es_f": "Pączki mamy z różą i z budyniem. Chce pani oba?",
+   "rd_f": "퐁치키 마미 즈 루종 이 즈 부디니엠. 흐체 파니 오바?"
   },
   {
    "speaker": "A",

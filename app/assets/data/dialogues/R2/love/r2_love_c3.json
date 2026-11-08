@@ -25,6 +25,18 @@
   "i co teraz?",
   "wiesz co?"
  ],
+ "inflect": [
+  [
+   "powiedzieć",
+   "powiedziałam",
+   "powiedziała"
+  ],
+  [
+   "randka",
+   "randka",
+   "randki"
+  ]
+ ],
  "turns": [
   {
    "num": 1,
@@ -155,9 +167,9 @@
   {
    "num": 10,
    "speaker": "A",
-   "es": "Na wesele?! A gdzie randka?",
-   "rd": "나 베셀레?! 아 그지에 란트카?",
-   "ko": "결혼식?! 데이트는 어디 가고?",
+   "es": "Na wesele?! Bez randki?",
+   "rd": "나 베셀레?! 베스 란트키?",
+   "ko": "결혼식?! 데이트도 없이?",
    "note": null,
    "tags": [],
    "twist": false,

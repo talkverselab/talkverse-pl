@@ -25,6 +25,28 @@
   "super",
   "wiadomo"
  ],
+ "inflect": [
+  [
+   "powiedzieć",
+   "powiedz",
+   "powiedzieć"
+  ],
+  [
+   "mama",
+   "mamie",
+   "mama"
+  ],
+  [
+   "zupa",
+   "zupa",
+   "zupę"
+  ],
+  [
+   "ona",
+   "jej",
+   "ją"
+  ]
+ ],
  "tags": [
   "callback:r2_life_c1"
  ],
@@ -51,9 +73,9 @@
   {
    "num": 2,
    "speaker": "B",
-   "es": "Spoko. A jak? Dobre?",
-   "rd": "스포코. 아 약? 도브레?",
-   "ko": "오케이. 어땠어? 맛있었어?",
+   "es": "Spoko. A zupa? Dobra?",
+   "rd": "스포코. 아 주파? 도브라?",
+   "ko": "오케이. 수프는? 맛있었어?",
    "note": null,
    "tags": [],
    "twist": false,
@@ -65,8 +87,8 @@
   {
    "num": 3,
    "speaker": "A",
-   "es": "Bardzo! Najlepsze w moim życiu.",
-   "rd": "바르조! 나이레프셰 브 모임 지치우.",
+   "es": "Bardzo! Najlepsza w moim życiu.",
+   "rd": "바르조! 나이레프샤 브 모임 지치우.",
    "ko": "엄청! 인생 최고였어.",
    "note": null,
    "tags": [],

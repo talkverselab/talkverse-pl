@@ -26,6 +26,23 @@
   "nie martw się",
   "co ty?"
  ],
+ "inflect": [
+  [
+   "kot",
+   "kot",
+   "kota"
+  ],
+  [
+   "sąsiad",
+   "sąsiada",
+   "sąsiad"
+  ],
+  [
+   "cały",
+   "całe",
+   "cały"
+  ]
+ ],
  "region": "Kraków",
  "variant": "pl_PL",
  "status": "draft",
@@ -120,9 +137,9 @@
   {
    "num": 7,
    "speaker": "A",
-   "es": "Kasiu... nie ma go.",
-   "rd": "카시우... 니에 마 고.",
-   "ko": "카시아… 걔가 없어.",
+   "es": "Kasiu... nie ma kota.",
+   "rd": "카시우... 니에 마 코타.",
+   "ko": "카시아… 고양이가 없어.",
    "note": null,
    "tags": [],
    "twist": false,
@@ -162,8 +179,8 @@
   {
    "num": 10,
    "speaker": "A",
-   "es": "On mówi, że to teraz jego kot.",
-   "rd": "온 무비, 제 토 테라스 예고 코트.",
+   "es": "Sąsiad mówi, że to teraz jego kot.",
+   "rd": "송시아트 무비, 제 토 테라스 예고 코트.",
    "ko": "옆집 아저씨가 이제 자기 고양이래.",
    "note": null,
    "tags": [],

@@ -23,6 +23,18 @@
   "spoko",
   "dobra"
  ],
+ "inflect": [
+  [
+   "wiedzieć",
+   "wiem",
+   "wiesz"
+  ],
+  [
+   "być",
+   "jestem",
+   "jesteś"
+  ]
+ ],
  "region": "Kraków",
  "variant": "pl_PL",
  "status": "draft",
@@ -154,9 +166,9 @@
   {
    "num": 9,
    "speaker": "A",
-   "es": "Co? Jak to wiesz?",
-   "rd": "초? 약 토 비에슈?",
-   "ko": "뭐? 어떻게 알아?",
+   "es": "Co? Jak to wiesz? Gdzie jesteś?",
+   "rd": "초? 약 토 비에슈? 그지에 예스테시?",
+   "ko": "뭐? 어떻게 알아? 너 어딘데?",
    "note": null,
    "tags": [],
    "twist": false,

@@ -26,6 +26,24 @@
   "spoko",
   "kartą czy gotówką?"
  ],
+ "inflect": [
+  [
+   "bilet",
+   "bilety",
+   "biletu"
+  ],
+  [
+   "ciocia",
+   "ciocia",
+   "cioci"
+  ],
+  [
+   "jechać",
+   "jadą",
+   "jedzie",
+   "jedziemy"
+  ]
+ ],
  "cast": {
   "C": "woman_m"
  },

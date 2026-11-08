@@ -25,14 +25,21 @@
   "serio?",
   "spoko"
  ],
+ "inflect": [
+  [
+   "czekać",
+   "Czekam",
+   "czeka"
+  ]
+ ],
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "es": "Kasiu! Gdzie jesteś?",
-   "rd": "카시우! 그지에 예스테시?",
-   "ko": "카시아! 어디야?",
-   "note": "Kasiu = 카시아(부를 때)",
+   "es": "Kasiu! Gdzie jesteś? Czekam!",
+   "rd": "카시우! 그지에 예스테시? 체캄!",
+   "ko": "카시아! 어디야? 기다리고 있잖아!",
+   "note": "Czekam! = 나 기다려!",
    "tags": [],
    "twist": false,
    "flags": [],

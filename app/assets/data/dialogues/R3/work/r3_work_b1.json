@@ -24,6 +24,25 @@
   "patrz",
   "czekaj"
  ],
+ "inflect": [
+  [
+   "pączek",
+   "pączki",
+   "pączka",
+   "pączków"
+  ],
+  [
+   "tajemnica",
+   "tajemnica",
+   "tajemnice"
+  ],
+  [
+   "wiedzieć",
+   "wie",
+   "wiem",
+   "wiesz"
+  ]
+ ],
  "turns": [
   {
    "num": 1,

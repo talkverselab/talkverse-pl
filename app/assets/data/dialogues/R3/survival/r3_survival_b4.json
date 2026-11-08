@@ -26,6 +26,19 @@
   "poproszę",
   "słucham"
  ],
+ "inflect": [
+  [
+   "wiedzieć",
+   "wie",
+   "wiedzą",
+   "wiem"
+  ],
+  [
+   "śpiewać",
+   "śpiewa",
+   "śpiewam"
+  ]
+ ],
  "cast": {
   "B": "woman_m"
  },

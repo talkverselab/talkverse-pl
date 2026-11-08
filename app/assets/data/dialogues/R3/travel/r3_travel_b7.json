@@ -25,6 +25,19 @@
   "dobra",
   "ej"
  ],
+ "inflect": [
+  [
+   "gofr",
+   "gofry",
+   "gofr"
+  ],
+  [
+   "mewa",
+   "mewy",
+   "mew",
+   "mewę"
+  ]
+ ],
  "turns": [
   {
    "num": 1,

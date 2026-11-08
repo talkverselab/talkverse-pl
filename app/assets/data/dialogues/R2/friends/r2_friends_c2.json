@@ -25,6 +25,23 @@
   "serio?",
   "dobra"
  ],
+ "inflect": [
+  [
+   "tramwaj",
+   "tramwaju",
+   "tramwaj"
+  ],
+  [
+   "chwila",
+   "chwila",
+   "chwilę"
+  ],
+  [
+   "być",
+   "jesteś",
+   "jestem"
+  ]
+ ],
  "region": "Kraków",
  "variant": "pl_PL",
  "status": "draft",
@@ -92,9 +109,9 @@
   {
    "num": 5,
    "speaker": "A",
-   "es": "Serio? A gdzie teraz?",
-   "rd": "세리오? 아 그지에 테라스?",
-   "ko": "진짜? 지금 어딘데?",
+   "es": "Serio? A gdzie teraz ten tramwaj?",
+   "rd": "세리오? 아 그지에 테라스 텐 트람바이?",
+   "ko": "진짜? 그 트램 지금 어딘데?",
    "note": null,
    "tags": [],
    "twist": false,
@@ -190,9 +207,9 @@
   {
    "num": 12,
    "speaker": "B",
-   "es": "Dobra, dobra. Już naprawdę idę!",
-   "rd": "도브라, 도브라. 유슈 나프라브데 이데!",
-   "ko": "알았어, 알았어. 이번엔 진짜 간다!",
+   "es": "Dobra, dobra. Daj mi chwilę. Już naprawdę idę!",
+   "rd": "도브라, 도브라. 다이 미 흐필레. 유슈 나프라브데 이데!",
+   "ko": "알았어, 알았어. 잠깐만. 이번엔 진짜 간다!",
    "note": null,
    "tags": [],
    "twist": false,

@@ -24,6 +24,23 @@
   "spoko",
   "serio"
  ],
+ "inflect": [
+  [
+   "Jerzy",
+   "Jerzego",
+   "Jerzy"
+  ],
+  [
+   "pan",
+   "pana",
+   "pan"
+  ],
+  [
+   "mówić",
+   "mówi",
+   "mów"
+  ]
+ ],
  "region": "Kraków",
  "variant": "pl_PL",
  "status": "draft",
@@ -74,10 +91,10 @@
   {
    "num": 4,
    "speaker": "A",
-   "es": "Nic. Jak zawsze.",
-   "rd": "니츠. 약 자프셰.",
-   "ko": "아무 말도. 늘 그렇지.",
-   "note": null,
+   "es": "Nic. Pan Jerzy jak zawsze.",
+   "rd": "니츠. 판 예지 약 자프셰.",
+   "ko": "아무 말도. 예지 아저씨는 늘 그렇지.",
+   "note": "do pana Jerzego(생격) ↔ pan Jerzy(주격)",
    "tags": [],
    "twist": false,
    "flags": [],

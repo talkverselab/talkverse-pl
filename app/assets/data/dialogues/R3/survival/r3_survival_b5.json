@@ -26,6 +26,19 @@
   "przepraszam",
   "o matko"
  ],
+ "inflect": [
+  [
+   "paczka",
+   "paczkę",
+   "paczce",
+   "paczka"
+  ],
+  [
+   "znać",
+   "znam",
+   "zna"
+  ]
+ ],
  "cast": {
   "B": "woman_o",
   "D": "man_o"

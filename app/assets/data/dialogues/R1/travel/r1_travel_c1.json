@@ -77,10 +77,10 @@
   {
    "num": 4,
    "speaker": "B",
-   "es": "Już jestem! Ale nie widzę cię.",
-   "rd": "유슈 예스템! 알레 니에 비제 치에.",
-   "ko": "탔어! 근데 네가 안 보여.",
-   "note": null,
+   "es": "Już jestem w pociągu! Ale nie widzę cię.",
+   "rd": "유슈 예스템 프 포치옹구! 알레 니에 비제 치에.",
+   "ko": "기차 안이야! 근데 네가 안 보여.",
+   "note": "w pociągu = 기차 안에(처소격)",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -145,5 +145,17 @@
    "ui": "bubble",
    "at": "08:09"
   }
+ ],
+ "inflect": [
+  [
+   "pociąg",
+   "pociąg",
+   "pociągu"
+  ],
+  [
+   "być",
+   "jesteś",
+   "jestem"
+  ]
  ]
 }

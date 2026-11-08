@@ -25,6 +25,18 @@
   "sorry",
   "wiesz co"
  ],
+ "inflect": [
+  [
+   "kot",
+   "kot",
+   "kota"
+  ],
+  [
+   "pierogi",
+   "pierogi",
+   "pierogów"
+  ]
+ ],
  "tags": [
   "callback:r1_life_a1",
   "callback:r1_life_b4"
@@ -141,10 +153,10 @@
   {
    "num": 8,
    "speaker": "A",
-   "es": "Teraz ty robisz. Dużo.",
-   "rd": "테라스 티 로비슈. 두조.",
-   "ko": "이제 네가 만들어. 많이.",
-   "note": null,
+   "es": "Teraz ty robisz pierogi. Dużo pierogów.",
+   "rd": "테라스 티 로비슈 피에로기. 두조 피에로구프.",
+   "ko": "이제 네가 피에로기 만들어. 잔뜩.",
+   "note": "dużo + 생격 복수: pierogów",
    "tags": [
     "callback:r1_life_a1"
    ],

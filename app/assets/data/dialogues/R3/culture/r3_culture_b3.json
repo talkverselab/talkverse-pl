@@ -24,6 +24,18 @@
   "poproszę",
   "smacznego"
  ],
+ "inflect": [
+  [
+   "jajko",
+   "jajkiem",
+   "jajka"
+  ],
+  [
+   "chcieć",
+   "chcesz",
+   "chcę"
+  ]
+ ],
  "cast": {
   "C": "woman_m"
  },
@@ -91,9 +103,9 @@
   {
    "num": 6,
    "speaker": "C",
-   "es": "Aha. Dobrze. Kasiu, a ty?",
-   "rd": "아하. 도브제. 카시우, 아 티?",
-   "ko": "아. 그래. 카시아, 너는?",
+   "es": "Aha. Nie chcesz. Dobrze. Kasiu, a ty?",
+   "rd": "아하. 니에 흐체슈. 도브제. 카시우, 아 티?",
+   "ko": "아. 싫구나. 그래. 카시아, 너는?",
    "note": null,
    "tags": [],
    "twist": false,
@@ -103,9 +115,9 @@
   {
    "num": 7,
    "speaker": "B",
-   "es": "Poproszę, mamo. Dużo.",
-   "rd": "포프로셰, 마모. 두조.",
-   "ko": "주세요, 엄마. 많이.",
+   "es": "Chcę, mamo. Dużo.",
+   "rd": "흐체, 마모. 두조.",
+   "ko": "먹을래요, 엄마. 많이.",
    "note": null,
    "tags": [],
    "twist": false,

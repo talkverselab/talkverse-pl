@@ -24,6 +24,19 @@
   "czekaj",
   "chyba"
  ],
+ "inflect": [
+  [
+   "mieć",
+   "mam",
+   "masz",
+   "ma"
+  ],
+  [
+   "kot",
+   "kot",
+   "kotów"
+  ]
+ ],
  "region": "Kraków",
  "variant": "pl_PL",
  "status": "draft",
@@ -94,10 +107,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "es": "Jeszcze jeden? Kubo, co ty tam masz?",
-   "rd": "예슈체 예덴? 쿠보, 초 티 탐 마슈?",
-   "ko": "한 마리 더? 쿠바, 너 거기 뭐 숨겼어?",
-   "note": null,
+   "es": "Jeszcze jeden? Kubo, ile masz tych kotów?",
+   "rd": "예슈체 예덴? 쿠보, 일레 마슈 티흐 코투프?",
+   "ko": "한 마리 더? 쿠바, 고양이가 대체 몇 마리야?",
+   "note": "ile + 생격 복수: kotów",
    "tags": [],
    "twist": false,
    "flags": [],

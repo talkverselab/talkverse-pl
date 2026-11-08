@@ -23,6 +23,23 @@
   "spoko",
   "luz"
  ],
+ "inflect": [
+  [
+   "woda",
+   "woda",
+   "wodę"
+  ],
+  [
+   "słoik",
+   "słoika",
+   "słoik"
+  ],
+  [
+   "dzwonić",
+   "dzwoni",
+   "dzwonić"
+  ]
+ ],
  "region": "Kraków",
  "variant": "pl_PL",
  "status": "draft",

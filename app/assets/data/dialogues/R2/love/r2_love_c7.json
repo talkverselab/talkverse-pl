@@ -25,6 +25,18 @@
   "pa",
   "tęsknię"
  ],
+ "inflect": [
+  [
+   "mówić",
+   "mówiłam",
+   "mówić"
+  ],
+  [
+   "słuchać",
+   "słuchasz",
+   "słucham"
+  ]
+ ],
  "turns": [
   {
    "num": 1,

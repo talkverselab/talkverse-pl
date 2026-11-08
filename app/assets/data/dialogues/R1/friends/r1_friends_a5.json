@@ -3,9 +3,9 @@
  "level": "R1",
  "island": "friends",
  "kind": "short",
- "title": "작은 우산",
- "emoji": "☔",
- "scene": "비 오는 Planty. 우산 없이 걷던 A 에게 카시아가 하나뿐인 우산을 씌워 준다",
+ "title": "창문이 벽",
+ "emoji": "🏠",
+ "scene": "방을 구하러 하루 종일 돌아다닌 A. 벤치에서 카시아에게 오늘 본 방들을 하소연한다",
  "speakers": {
   "A": "{name}",
   "B": "Kasia"
@@ -18,78 +18,79 @@
  "domain": [
   "friends"
  ],
- "goal": "격 골격: tęsknię za + 조격(domem·mamą) · Nie jesteś sam/sama",
+ "goal": "격 골격: pokój → w pokoju(처소격) · babcia → z babcią(조격) · 과거형 był/pytała",
  "expressions": [
-  "no weź",
-  "tęsknię",
-  "masz rację",
-  "dzięki"
+  "bez sensu",
+  "słuchaj"
+ ],
+ "inflect": [
+  [
+   "pokój",
+   "pokój",
+   "pokoju"
+  ],
+  [
+   "babcia",
+   "babcia",
+   "babcią"
+  ]
  ],
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "es": "Ej, gdzie masz parasol?",
-   "rd": "에이, 그지에 마슈 파라솔?",
-   "ko": "야, 우산 어디 있어?",
-   "note": null,
+   "es": "No i? Jaki był ten pokój?",
+   "rd": "노 이? 야키 비우 텐 포쿠이?",
+   "ko": "그래서? 그 방 어땠어?",
+   "note": "był = ~였다(과거)",
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "teasing"
   },
   {
    "num": 2,
    "speaker": "A",
-   "es": "Nie mam. Nie wiem, gdzie jest.",
-   "rd": "니에 맘. 니에 비엠, 그지에 예스트.",
-   "ko": "없어. 어디 있는지 몰라.",
-   "note": null,
+   "es": "Mały. A łóżko w kuchni.",
+   "rd": "마위. 아 우슈코 프 쿠흐니.",
+   "ko": "작아. 그리고 침대가 부엌에 있어.",
+   "note": "w kuchni = 부엌에(처소격)",
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "sad"
+   "emotion": "annoyed"
   },
   {
    "num": 3,
    "speaker": "B",
-   "es": "No weź. Chodź tu, mam jeden.",
-   "rd": "노 베시. 호치 투, 맘 예덴.",
-   "ko": "아 진짜. 이리 와, 하나 있어.",
-   "note": "No weź = 아 좀(핀잔)",
+   "es": "Bez sensu. A ten drugi?",
+   "rd": "베스 센수. 아 텐 드루기?",
+   "ko": "말도 안 돼. 그럼 두 번째 방은?",
+   "note": null,
    "tags": [],
    "twist": false,
    "flags": [],
-   "segs": [
-    [
-     "annoyed",
-     "No weź."
-    ],
-    [
-     "gentle",
-     "Chodź tu, mam jeden."
-    ]
-   ]
+   "emotion": "tsukkomi"
   },
   {
    "num": 4,
    "speaker": "A",
-   "es": "Dzięki. Wiesz, trochę tęsknię za domem.",
-   "rd": "지엥키. 비에슈, 트로헤 텡스크니에 자 도멤.",
-   "ko": "고마워. 있잖아, 좀 집이 그리워.",
-   "note": "tęsknić za + 조격 = ~가 그립다",
+   "es": "Drogi. I w pokoju był ptak. Żywy.",
+   "rd": "드로기. 이 프 포코유 비우 프탁. 지비.",
+   "ko": "비싸. 그리고 방에 새가 있었어. 살아 있는 거.",
+   "note": "w pokoju = 방에(처소격)",
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "sad"
+   "emotion": "amused"
   },
   {
    "num": 5,
    "speaker": "B",
-   "es": "Za domem? Za mamą?",
-   "rd": "자 도멤? 자 마몽?",
-   "ko": "집이? 엄마가?",
-   "note": "za mamą = 엄마가(조격)",
+   "es": "Słuchaj... babcia ma wolny pokój.",
+   "rd": "스우하이... 바프치아 마 볼니 포쿠이.",
+   "ko": "있잖아… 할머니한테 빈방 있어.",
+   "note": "wolny = 비어 있는",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -98,55 +99,38 @@
   {
    "num": 6,
    "speaker": "A",
-   "es": "Za mamą. Za domem. A tu jestem sam.",
-   "rd": "자 마몽. 자 도멤. 아 투 예스템 삼.",
-   "ko": "엄마도. 집도. 근데 여긴 나 혼자야.",
-   "note": null,
-   "tags": [
-    "gender_m"
-   ],
+   "es": "Mieszkać z babcią? Serio?",
+   "rd": "미에슈카치 즈 바프치옹? 세리오?",
+   "ko": "할머니랑 살라고? 진짜?",
+   "note": "z babcią = 할머니와(조격)",
+   "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "sad",
-   "es_f": "Za mamą. Za domem. A tu jestem sama.",
-   "rd_f": "자 마몽. 자 도멤. 아 투 예스템 사마."
+   "emotion": "surprised"
   },
   {
    "num": 7,
    "speaker": "B",
-   "es": "Nie jesteś sam. Masz mnie. I mój parasol.",
-   "rd": "니에 예스테시 삼. 마슈 므니에. 이 무이 파라솔.",
-   "ko": "너 혼자 아니야. 내가 있잖아. 내 우산도.",
-   "note": null,
-   "tags": [
-    "gender_m"
-   ],
+   "es": "Pytała o ciebie. Już kupiła kubek. Dla ciebie.",
+   "rd": "피타와 오 치에비에. 유슈 쿠피와 쿠벡. 들라 치에비에.",
+   "ko": "할머니가 너 물어보셨어. 벌써 컵도 사 두셨어. 네 거.",
+   "note": "kupiła = 샀다(여성 과거)",
+   "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "gentle",
-   "es_f": "Nie jesteś sama. Masz mnie. I mój parasol.",
-   "rd_f": "니에 예스테시 사마. 마슈 므니에. 이 무이 파라솔."
+   "emotion": "gentle"
   },
   {
    "num": 8,
    "speaker": "A",
-   "es": "Masz rację. Ale twój parasol jest bardzo mały.",
-   "rd": "마슈 라츠예. 알레 트푸이 파라솔 예스트 바르조 마위.",
-   "ko": "맞아. 근데 네 우산 진짜 작다.",
+   "es": "Nie płaczę. To wiatr.",
+   "rd": "니에 프와체. 토 비아트르.",
+   "ko": "나 안 울어. 바람 때문이야.",
    "note": null,
    "tags": [],
    "twist": false,
    "flags": [],
-   "segs": [
-    [
-     "gentle",
-     "Masz rację."
-    ],
-    [
-     "amused",
-     "Ale twój parasol jest bardzo mały."
-    ]
-   ]
+   "emotion": "shy"
   }
  ],
  "region": "Kraków",

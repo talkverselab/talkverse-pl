@@ -26,6 +26,23 @@
   "czekaj",
   "spoko"
  ],
+ "inflect": [
+  [
+   "być",
+   "byłem",
+   "byłeś"
+  ],
+  [
+   "jeździć",
+   "jeździsz",
+   "jeździ"
+  ],
+  [
+   "stać",
+   "stoi",
+   "stać"
+  ]
+ ],
  "turns": [
   {
    "num": 1,

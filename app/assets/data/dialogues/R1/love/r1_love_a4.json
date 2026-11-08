@@ -58,10 +58,10 @@
   {
    "num": 3,
    "speaker": "A",
-   "es": "Twój dom jest tu?",
-   "rd": "트푸이 돔 예스트 투?",
-   "ko": "너네 집 여기야?",
-   "note": null,
+   "es": "Mieszkasz tu, tak?",
+   "rd": "미에슈카슈 투, 탁?",
+   "ko": "여기 사는 거지?",
+   "note": "mieszkasz = 너 살아(2인칭)",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -70,10 +70,10 @@
   {
    "num": 4,
    "speaker": "B",
-   "es": "Tak... no, tutaj.",
-   "rd": "탁... 노, 투타이.",
-   "ko": "응… 뭐, 여기.",
-   "note": null,
+   "es": "Tak... no, mieszkam tutaj.",
+   "rd": "탁... 노, 미에슈캄 투타이.",
+   "ko": "응… 뭐, 여기 살아.",
+   "note": "mieszkam = 나 살아(1인칭)",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -108,10 +108,10 @@
   {
    "num": 7,
    "speaker": "A",
-   "es": "Godzinę? Ale po co?",
-   "rd": "고지네? 알레 포 초?",
-   "ko": "한 시간? 근데 뭐 하러?",
-   "note": "po co? = 뭐 하러?",
+   "es": "Godzina w tramwaju? Ale po co?",
+   "rd": "고지나 프 트람바유? 알레 포 초?",
+   "ko": "트램에서 한 시간? 근데 뭐 하러?",
+   "note": "w tramwaju = 트램 안에서(처소격)",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -131,5 +131,22 @@
    ],
    "emotion": "shy"
   }
+ ],
+ "inflect": [
+  [
+   "mieszkać",
+   "mieszkasz",
+   "mieszkam"
+  ],
+  [
+   "godzina",
+   "godzinę",
+   "godzina"
+  ],
+  [
+   "tramwaj",
+   "tramwajem",
+   "tramwaju"
+  ]
  ]
 }

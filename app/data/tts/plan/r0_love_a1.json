@@ -7,48 +7,48 @@
   "1": {
    "segs": [
     [
-     "shy",
-     "O, mój przystanek."
+     "excited",
+     "Patrz! Duży miś!"
     ]
    ]
   },
   "2": {
    "segs": [
     [
-     "flustered",
-     "Już? Mój też!"
+     "teasing",
+     "Chcesz misia? Serio?"
     ]
    ]
   },
   "3": {
    "segs": [
     [
-     "shy",
-     "Kłamiesz. No... jeszcze jeden."
+     "teasing",
+     "Nie ja. Ty chcesz. Czekaj..."
     ]
    ]
   },
   "4": {
    "segs": [
     [
-     "gentle",
-     "Jeszcze jeden. Dobrze."
+     "cheerful",
+     "Ola, masz misia! Super!"
     ]
    ]
   },
   "5": {
    "segs": [
     [
-     "surprised",
-     "Czekaj... to ostatni przystanek?"
+     "shout",
+     "I jeszcze misia! I jeszcze!"
     ]
    ]
   },
   "6": {
    "segs": [
     [
-     "amused",
-     "Tak. I ostatni tramwaj."
+     "flustered",
+     "Ola... nic nie widzę!"
     ]
    ]
   }

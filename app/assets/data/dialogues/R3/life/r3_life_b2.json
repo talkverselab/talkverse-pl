@@ -26,6 +26,23 @@
   "powoli",
   "co?"
  ],
+ "inflect": [
+  [
+   "kot",
+   "kota",
+   "kot"
+  ],
+  [
+   "mieć",
+   "mam",
+   "ma"
+  ],
+  [
+   "alergia",
+   "alergię",
+   "alergia"
+  ]
+ ],
  "cast": {
   "B": "woman_m"
  },

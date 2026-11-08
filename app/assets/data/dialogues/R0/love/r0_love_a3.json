@@ -24,14 +24,21 @@
   "dzięki",
   "super"
  ],
+ "inflect": [
+  [
+   "patrzeć",
+   "patrzysz",
+   "patrzeć"
+  ]
+ ],
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "es": "Hej. Co jest?",
-   "rd": "헤이. 초 예스트?",
-   "ko": "야. 왜 그래?",
-   "note": "Co jest? = 왜 그래?",
+   "es": "Hej. Czemu tak patrzysz?",
+   "rd": "헤이. 체무 탁 파트시슈?",
+   "ko": "야. 왜 그렇게 쳐다봐?",
+   "note": "patrzysz = 너 쳐다본다",
    "tags": [],
    "twist": false,
    "flags": [],

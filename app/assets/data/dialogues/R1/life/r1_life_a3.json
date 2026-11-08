@@ -26,6 +26,18 @@
   "już idę",
   "o matko"
  ],
+ "inflect": [
+  [
+   "wiedzieć",
+   "wiem",
+   "wiesz"
+  ],
+  [
+   "czapka",
+   "czapkę",
+   "czapka"
+  ]
+ ],
  "region": "Kraków",
  "variant": "pl_PL",
  "status": "draft",
@@ -112,10 +124,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "es": "No ba. Masz, moja czapka. Brzydka, ale dobra.",
-   "rd": "노 바. 마슈, 모야 차프카. 브지트카, 알레 도브라.",
-   "ko": "당연하지. 자, 내 모자. 못생겼어도 쓸 만해.",
-   "note": null,
+   "es": "No ba. Weź moją czapkę. Brzydka, ale dobra.",
+   "rd": "노 바. 베시 모용 차프케. 브지트카, 알레 도브라.",
+   "ko": "당연하지. 내 모자 써. 못생겼어도 쓸 만해.",
+   "note": "moją czapkę = 내 모자를(대격)",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -124,9 +136,9 @@
   {
    "num": 8,
    "speaker": "A",
-   "es": "Już idę! O matko, naprawdę brzydka.",
-   "rd": "유슈 이데! 오 마트코, 나프라브데 브지트카.",
-   "ko": "지금 가! 세상에, 진짜 못생겼다.",
+   "es": "Już idę! O matko, ta czapka jest naprawdę brzydka.",
+   "rd": "유슈 이데! 오 마트코, 타 차프카 예스트 나프라브데 브지트카.",
+   "ko": "지금 가! 세상에, 이 모자 진짜 못생겼다.",
    "note": null,
    "tags": [],
    "twist": false,
@@ -138,7 +150,7 @@
     ],
     [
      "amused",
-     "O matko, naprawdę brzydka."
+     "O matko, ta czapka jest naprawdę brzydka."
     ]
    ]
   }

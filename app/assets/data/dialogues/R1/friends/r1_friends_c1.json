@@ -24,6 +24,23 @@
   "chyba",
   "super"
  ],
+ "inflect": [
+  [
+   "kawa",
+   "kawę",
+   "kawy"
+  ],
+  [
+   "chcieć",
+   "chce",
+   "chcę"
+  ],
+  [
+   "babcia",
+   "babcia",
+   "babciu"
+  ]
+ ],
  "cast": {
   "C": "babcia"
  },
@@ -131,10 +148,10 @@
   {
    "num": 8,
    "speaker": "A",
-   "es": "Ja chcę tylko kawę.",
-   "rd": "야 흐체 틸코 카베.",
+   "es": "Ja chcę tylko kawy.",
+   "rd": "야 흐체 틸코 카비.",
    "ko": "난 그냥 커피만 마시고 싶은데.",
-   "note": null,
+   "note": "chcę kawy = 커피 좀(생격) ↔ chce kawę(대격)",
    "tags": [],
    "twist": false,
    "flags": [],

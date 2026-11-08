@@ -24,6 +24,18 @@
   "o matko",
   "dobra"
  ],
+ "inflect": [
+  [
+   "iść",
+   "idę",
+   "idzie"
+  ],
+  [
+   "woda",
+   "wody",
+   "wodzie"
+  ]
+ ],
  "tags": [
   "callback:r2_love_b1"
  ],
@@ -93,9 +105,9 @@
   {
    "num": 6,
    "speaker": "B",
-   "es": "Co? Nie, nie, nie!",
-   "rd": "초? 니에, 니에, 니에!",
-   "ko": "뭐? 안 돼, 안 돼!",
+   "es": "Co? Nie, nie! Nie do wody!",
+   "rd": "초? 니에, 니에! 니에 도 보디!",
+   "ko": "뭐? 안 돼, 안 돼! 물에 빠진다!",
    "note": null,
    "tags": [],
    "twist": false,

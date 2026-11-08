@@ -3,9 +3,9 @@
  "level": "R1",
  "island": "travel",
  "kind": "short",
- "title": "덥다는 말",
- "emoji": "☀️",
- "scene": "산길을 오르는 쿠바와 A. 땀범벅인 A 가 「덥다」를 엉뚱하게 말한다",
+ "title": "잠금장치 말고",
+ "emoji": "🏰",
+ "scene": "당일치기로 바위 위 옛 성에 온 날. 바람 부는데 A 의 점퍼 지퍼가 고장 난다",
  "speakers": {
   "A": "{name}",
   "B": "Kuba"
@@ -18,94 +18,133 @@
  "domain": [
   "travel"
  ],
- "goal": "여격 구문 gorąco mi · wstyd mi · 형용사 성별 gorący/gorąca",
+ "goal": "zamek = 성/지퍼 · kurtka → w kurtce(처소격) · kanapkę(대격) → kanapka · Zimno mi(여격)",
  "expressions": [
-  "zaraz",
-  "spoko",
-  "ojej"
+  "patrz",
+  "czekaj"
  ],
- "region": "Kraków",
- "variant": "pl_PL",
- "status": "draft",
- "review": {
-  "claude_draft": "2026-11-08 Opus"
- },
+ "inflect": [
+  [
+   "kurtka",
+   "kurtka",
+   "kurtce"
+  ],
+  [
+   "kanapka",
+   "kanapkę",
+   "kanapka"
+  ]
+ ],
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "es": "Jeszcze trochę! Zaraz będzie super.",
-   "rd": "예슈체 트로헤! 자라스 벵지에 수페르.",
-   "ko": "조금만 더! 곧 끝내줄 거야.",
-   "note": null,
+   "es": "Patrz! Zamek na skale!",
+   "rd": "파트슈! 자멕 나 스칼레!",
+   "ko": "봐 봐! 바위 위에 성이다!",
+   "note": "zamek = 성(그리고 지퍼)",
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "excited"
   },
   {
    "num": 2,
    "speaker": "A",
-   "es": "To samo mówisz cały dzień.",
-   "rd": "토 사모 무비슈 차위 지엔.",
-   "ko": "하루 종일 같은 말이야.",
-   "note": "cały dzień = 하루 종일(대격)",
+   "es": "Super. Ale czekaj... moja kurtka.",
+   "rd": "수페르. 알레 체카이... 모야 쿠르트카.",
+   "ko": "멋지다. 근데 잠깐… 내 점퍼가.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Głodny jesteś? Mam kanapkę.",
+   "rd": "그워드니 예스테시? 맘 카나프케.",
+   "ko": "배고파? 샌드위치 있어.",
+   "note": "kanapkę = 샌드위치를(대격)",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "es_f": "Głodna jesteś? Mam kanapkę.",
+   "rd_f": "그워드나 예스테시? 맘 카나프케."
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Nie! Zamek nie działa!",
+   "rd": "니에! 자멕 니에 지아와!",
+   "ko": "아니! 지퍼가 고장 났어!",
+   "note": "zamek = 지퍼",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Zamek? Stoi tu od zawsze!",
+   "rd": "자멕? 스토이 투 오트 자프셰!",
+   "ko": "성이? 옛날부터 멀쩡히 서 있는데!",
+   "note": "od zawsze = 옛날부터",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Nie ten zamek! Ten w kurtce!",
+   "rd": "니에 텐 자멕! 텐 프 쿠르트체!",
+   "ko": "그 '자메크' 말고! 점퍼에 있는 거!",
+   "note": "w kurtce = 점퍼에(처소격)",
    "tags": [],
    "twist": false,
    "flags": [],
    "emotion": "tsukkomi"
   },
   {
-   "num": 3,
+   "num": 7,
    "speaker": "B",
-   "es": "Spoko. Chcesz coś?",
-   "rd": "스포코. 흐체슈 초시?",
-   "ko": "괜찮아. 뭐 줄까?",
+   "es": "Aha. To może kanapka pomoże?",
+   "rd": "아하. 토 모제 카나프카 포모제?",
+   "ko": "아하. 그럼 샌드위치가 도움이 될까?",
    "note": null,
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "gentle"
+   "emotion": "teasing"
   },
   {
-   "num": 4,
+   "num": 8,
    "speaker": "A",
-   "es": "Nie. Jestem bardzo gorący.",
-   "rd": "니에. 예스템 바르조 고롱치.",
-   "ko": "아니. 나 엄청 섹시해.",
-   "note": "Jestem gorący = 난 섹시해(!) / 더워 = Gorąco mi",
+   "es": "Kuba! Zimno mi, nie jestem głodny!",
+   "rd": "쿠바! 짐노 미, 니에 예스템 그워드니!",
+   "ko": "쿠바! 나 추운 거지, 배고픈 게 아니야!",
+   "note": "Zimno mi = 나 추워(여격)",
    "tags": [
     "gender_m"
    ],
-   "twist": true,
-   "flags": [],
-   "emotion": "annoyed",
-   "es_f": "Nie. Jestem bardzo gorąca.",
-   "rd_f": "니에. 예스템 바르조 고롱차."
-  },
-  {
-   "num": 5,
-   "speaker": "B",
-   "es": "Hahaha! Wiem, że jesteś. Ale mówi się: gorąco mi.",
-   "rd": "하하하! 비엠, 제 예스테시. 알레 무비 시엥 고롱초 미.",
-   "ko": "하하하! 알지, 섹시한 거. 근데 「더워」는 gorąco mi 야.",
-   "note": "mówi się = ~라고 말한다",
-   "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
-  },
-  {
-   "num": 6,
-   "speaker": "A",
-   "es": "Gorąco mi! Ojej, i teraz wstyd mi.",
-   "rd": "고롱초 미! 오예이, 이 테라스 프스티트 미.",
-   "ko": "더워! 어휴, 이젠 창피하기까지 해.",
-   "note": "wstyd mi = 창피해(여격)",
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "flustered"
+   "emotion": "tsukkomi",
+   "es_f": "Kuba! Zimno mi, nie jestem głodna!",
+   "rd_f": "쿠바! 짐노 미, 니에 예스템 그워드나!"
   }
- ]
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
 }

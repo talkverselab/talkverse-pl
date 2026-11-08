@@ -24,6 +24,18 @@
   "czekaj",
   "serio"
  ],
+ "inflect": [
+  [
+   "wiedzieć",
+   "wiesz",
+   "wiem"
+  ],
+  [
+   "znać",
+   "znasz",
+   "znam"
+  ]
+ ],
  "tags": [
   "callback:r1_life_a2"
  ],

@@ -3,9 +3,9 @@
  "level": "R1",
  "island": "love",
  "kind": "chat",
- "title": "첫눈",
- "emoji": "❄️",
- "scene": "자정 직전 올라의 메시지. 창밖에 올해 첫눈이 온다",
+ "title": "정전된 밤",
+ "emoji": "🕯️",
+ "scene": "밤, 길 하나를 사이에 둔 동네 전체가 정전된다. 맞은편 건물에 사는 올라에게서 메시지가 온다",
  "speakers": {
   "A": "{name}",
   "B": "Ola"
@@ -18,133 +18,155 @@
  "domain": [
   "love"
  ],
- "goal": "여격 komuś·tobie·Kasi · 처소격 w tym roku",
+ "goal": "Nie ma + 생격 światła ↔ 대격 światło · 동사 인칭 boisz się ↔ boję się",
  "expressions": [
-  "co tam",
-  "o rany"
+  "hej",
+  "patrz"
+ ],
+ "inflect": [
+  [
+   "światło",
+   "światła",
+   "światło"
+  ],
+  [
+   "bać się",
+   "boisz",
+   "boję"
+  ]
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Hej. U ciebie też nie ma światła?",
+   "rd": "헤이. 우 치에비에 테슈 니에 마 시피아트와?",
+   "ko": "야. 너네도 불 나갔어?",
+   "note": "nie ma światła = 불이 없다(생격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "ui": "bubble",
+   "at": "21:30"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Nie ma. Cała ulica ciemna.",
+   "rd": "니에 마. 차와 울리차 치엠나.",
+   "ko": "응, 없어. 거리 전체가 깜깜해.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "ui": "bubble",
+   "at": "21:31"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Mam tylko świeczkę i zimną herbatę.",
+   "rd": "맘 틸코 시피에치케 이 짐농 헤르바테.",
+   "ko": "나 초 하나랑 식은 차밖에 없어.",
+   "note": "świeczkę·zimną herbatę = 대격",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "ui": "bubble",
+   "at": "21:32"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Ola... boisz się?",
+   "rd": "올라... 보이슈 시엥?",
+   "ko": "올라… 무서워?",
+   "note": "boisz się = 너는 무서워한다",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "ui": "bubble",
+   "at": "21:33"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Trochę. Boję się ciemności. Nie śmiej się.",
+   "rd": "트로헤. 보예 시엥 치엠노시치. 니에 시미에이 시엥.",
+   "ko": "조금. 어둠이 무서워. 웃지 마.",
+   "note": "boję się + 생격 = ~이 무섭다",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "ui": "bubble",
+   "at": "21:34"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Nie śmieję się. Patrz w moje okno.",
+   "rd": "니에 시미에예 시엥. 파트슈 브 모예 오크노.",
+   "ko": "안 웃어. 우리 집 창문 봐.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "ui": "bubble",
+   "at": "21:35"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Widzę światło... To ty? Już się nie boję.",
+   "rd": "비제 시피아트워... 토 티? 유슈 시엥 니에 보예.",
+   "ko": "불빛이 보여… 너야? 이제 안 무서워.",
+   "note": "światło = 빛을(대격)",
+   "tags": [],
+   "twist": true,
+   "flags": [
+    "romance"
+   ],
+   "emotion": "gentle",
+   "segs": [
+    [
+     "surprised",
+     "Widzę światło... To ty?"
+    ],
+    [
+     "gentle",
+     "Już się nie boję."
+    ]
+   ],
+   "ui": "bubble",
+   "at": "21:36"
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Świecę dla ciebie. Do rana.",
+   "rd": "시피에체 들라 치에비에. 도 라나.",
+   "ko": "너를 위해 비출게. 아침까지.",
+   "note": "świecę = 비춘다",
+   "tags": [],
+   "twist": false,
+   "flags": [
+    "romance"
+   ],
+   "emotion": "gentle",
+   "ui": "bubble",
+   "at": "21:37"
+  }
  ],
  "region": "Kraków",
  "variant": "pl_PL",
  "status": "draft",
  "review": {
   "claude_draft": "2026-11-08 Opus"
- },
- "turns": [
-  {
-   "num": 1,
-   "speaker": "B",
-   "es": "Hej. Jesteś?",
-   "rd": "헤이. 예스테시?",
-   "ko": "야. 있어?",
-   "note": null,
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "shy",
-   "ui": "bubble",
-   "at": "23:47"
-  },
-  {
-   "num": 2,
-   "speaker": "A",
-   "es": "Jestem. Co tam?",
-   "rd": "예스템. 초 탐?",
-   "ko": "있어. 무슨 일이야?",
-   "note": null,
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "cheerful",
-   "ui": "bubble",
-   "at": "23:48"
-  },
-  {
-   "num": 3,
-   "speaker": "B",
-   "es": "Patrz za okno. Już!",
-   "rd": "파트슈 자 오크노. 유슈!",
-   "ko": "창밖 봐. 지금!",
-   "note": "za okno = 창밖으로(대격)",
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "excited",
-   "ui": "bubble",
-   "at": "23:48"
-  },
-  {
-   "num": 4,
-   "speaker": "A",
-   "es": "O rany... śnieg! Pierwszy w tym roku!",
-   "rd": "오 라니... 시니엑! 피에르프시 프 팀 로쿠!",
-   "ko": "세상에… 눈이다! 올해 처음이야!",
-   "note": "w tym roku = 올해(처소격)",
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "excited",
-   "ui": "bubble",
-   "at": "23:50"
-  },
-  {
-   "num": 5,
-   "speaker": "B",
-   "es": "No. Chcę to komuś powiedzieć.",
-   "rd": "노. 흐체 토 코무시 포비에지에치.",
-   "ko": "응. 누군가한테 말하고 싶어서.",
-   "note": "komuś = 누군가에게(여격)",
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "gentle",
-   "ui": "bubble",
-   "at": "23:50"
-  },
-  {
-   "num": 6,
-   "speaker": "A",
-   "es": "Komuś? A Kasia?",
-   "rd": "코무시? 아 카샤?",
-   "ko": "누군가? 카시아는?",
-   "note": null,
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "teasing",
-   "ui": "bubble",
-   "at": "23:51"
-  },
-  {
-   "num": 7,
-   "speaker": "B",
-   "es": "Nie Kasi. Tobie.",
-   "rd": "니에 카시. 토비에.",
-   "ko": "카시아 말고. 너한테.",
-   "note": "Kasi·tobie = 여격",
-   "tags": [],
-   "twist": true,
-   "flags": [
-    "romance"
-   ],
-   "emotion": "shy",
-   "ui": "bubble",
-   "at": "23:53"
-  },
-  {
-   "num": 8,
-   "speaker": "A",
-   "es": "Ja też teraz widzę ten śnieg.",
-   "rd": "야 테슈 테라스 비제 텐 시니엑.",
-   "ko": "나도 지금 그 눈 보고 있어.",
-   "note": null,
-   "tags": [],
-   "twist": false,
-   "flags": [
-    "romance"
-   ],
-   "emotion": "gentle",
-   "ui": "bubble",
-   "at": "23:58"
-  }
- ]
+ }
 }

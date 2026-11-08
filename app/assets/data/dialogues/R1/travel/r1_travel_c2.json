@@ -91,10 +91,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "es": "Spoko. Ale co?",
-   "rd": "스포코. 알레 초?",
-   "ko": "오케이. 근데 뭐?",
-   "note": null,
+   "es": "Spoko. Ale co masz?",
+   "rd": "스포코. 알레 초 마슈?",
+   "ko": "오케이. 근데 뭐 가져와?",
+   "note": "masz = 너 가졌어(2인칭)",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -158,5 +158,17 @@
    "ui": "bubble",
    "at": "10:07"
   }
+ ],
+ "inflect": [
+  [
+   "kot",
+   "kota",
+   "kot"
+  ],
+  [
+   "mieć",
+   "mam",
+   "masz"
+  ]
  ]
 }

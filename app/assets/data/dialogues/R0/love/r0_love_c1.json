@@ -23,14 +23,21 @@
   "spoko",
   "serio"
  ],
+ "inflect": [
+  [
+   "chcieć",
+   "Chcesz",
+   "chce"
+  ]
+ ],
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "es": "Kino jutro?",
-   "rd": "키노 유트로?",
-   "ko": "내일 영화?",
-   "note": "kino = 영화관",
+   "es": "Chcesz jutro do kina?",
+   "rd": "흐체슈 유트로 도 키나?",
+   "ko": "내일 영화 보러 갈래?",
+   "note": "do kina = 영화관에 / chcesz → chce",
    "tags": [],
    "twist": false,
    "flags": [],

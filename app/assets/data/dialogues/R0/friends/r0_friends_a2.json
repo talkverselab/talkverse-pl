@@ -24,6 +24,13 @@
   "ej",
   "no to"
  ],
+ "inflect": [
+  [
+   "babcia",
+   "babci",
+   "Babcia"
+  ]
+ ],
  "cast": {
   "C": "babcia"
  },
@@ -91,10 +98,10 @@
   {
    "num": 6,
    "speaker": "B",
-   "es": "Witaj w rodzinie.",
-   "rd": "비타이 브 로지니에.",
-   "ko": "우리 집안에 온 걸 환영해.",
-   "note": "Witaj = 환영해",
+   "es": "Babcia cię kocha. Witaj w rodzinie.",
+   "rd": "바프치아 치에 코하. 비타이 브 로지니에.",
+   "ko": "할머니가 너 좋아하신다. 우리 집안에 온 걸 환영해.",
+   "note": "przy babci → babcia(주격)",
    "tags": [],
    "twist": false,
    "flags": [],

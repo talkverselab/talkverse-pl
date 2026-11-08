@@ -45,10 +45,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "Za co? To nie jest mój dzień.",
-   "rd": "자 초? 토 니에 예스트 무이 지엔.",
-   "ko": "뭘? 오늘 내 날 아닌데.",
-   "note": "Za co? = 뭐 때문에?",
+   "es": "Za co? Nie mam dziś imienin.",
+   "rd": "자 초? 니에 맘 지시 이미에닌.",
+   "ko": "뭘? 오늘 내 영명축일 아닌데.",
+   "note": "nie mam imienin = 영명축일이 없어(부정 생격)",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -57,10 +57,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "es": "Teraz jest twój. Imieniny! Mam dla ciebie imię.",
-   "rd": "테라스 예스트 트푸이. 이미에니니! 맘 들라 치에비에 이미에.",
-   "ko": "이제 네 날이야. 영명축일! 너한테 줄 이름 있어.",
-   "note": "imieniny = 이름의 날",
+   "es": "Teraz masz imieniny! Mam dla ciebie imię.",
+   "rd": "테라스 마슈 이미에니니! 맘 들라 치에비에 이미에.",
+   "ko": "이제 생겼어! 너한테 줄 이름 있어.",
+   "note": "masz imieniny = 너 영명축일이야(대격)",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -138,5 +138,22 @@
    ],
    "emotion": "gentle"
   }
+ ],
+ "inflect": [
+  [
+   "imieniny",
+   "imienin",
+   "imieniny"
+  ],
+  [
+   "mieć",
+   "mam",
+   "masz"
+  ],
+  [
+   "ty",
+   "ciebie",
+   "tobą"
+  ]
  ]
 }

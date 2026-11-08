@@ -7,40 +7,40 @@
   "1": {
    "segs": [
     [
-     "cheerful",
-     "Hej! Co tam?"
+     "worried",
+     "Kasia! Jestem w windzie. Stoi!"
     ]
    ]
   },
   "2": {
    "segs": [
     [
-     "neutral",
-     "Nic. Mam czas. Co jest?"
+     "surprised",
+     "Serio? Między piętrami?"
     ]
    ]
   },
   "3": {
    "segs": [
     [
-     "excited",
-     "Mam nową fryzurę!"
+     "worried",
+     "Tak. Nie ma światła. Boję się."
     ]
    ]
   },
   "4": {
    "segs": [
     [
-     "excited",
-     "Serio? Chcę zobaczyć!"
+     "gentle",
+     "Spokojnie. Już idę!"
     ]
    ]
   },
   "5": {
    "segs": [
     [
-     "shy",
-     "No i co?"
+     "worried",
+     "Kasiu? Jesteś?"
     ]
    ]
   },
@@ -48,15 +48,15 @@
    "segs": [
     [
      "worried",
-     "Hej?"
+     "Halo? Tu jest ciemno!"
     ]
    ]
   },
   "7": {
    "segs": [
     [
-     "worried",
-     "Kasiu? Powiedz coś!"
+     "shout",
+     "Kasiu, odpisz! Proszę!"
     ]
    ]
   },
@@ -64,7 +64,7 @@
    "segs": [
     [
      "amused",
-     "Sorry! Ola się śmieje. Już godzinę."
+     "Sorry! Biegłam. Jestem pod windą. Z sąsiadem i pizzą!"
     ]
    ]
   }

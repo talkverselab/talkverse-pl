@@ -7,56 +7,60 @@
   "1": {
    "segs": [
     [
-     "shy",
-     "Hej. Jesteś?"
+     "worried",
+     "Hej. U ciebie też nie ma światła?"
     ]
    ]
   },
   "2": {
    "segs": [
     [
-     "cheerful",
-     "Jestem. Co tam?"
+     "surprised",
+     "Nie ma. Cała ulica ciemna."
     ]
    ]
   },
   "3": {
    "segs": [
     [
-     "excited",
-     "Patrz za okno. Już!"
+     "amused",
+     "Mam tylko świeczkę i zimną herbatę."
     ]
    ]
   },
   "4": {
    "segs": [
     [
-     "excited",
-     "O rany... śnieg! Pierwszy w tym roku!"
+     "gentle",
+     "Ola... boisz się?"
     ]
    ]
   },
   "5": {
    "segs": [
     [
-     "gentle",
-     "No. Chcę to komuś powiedzieć."
+     "shy",
+     "Trochę. Boję się ciemności. Nie śmiej się."
     ]
    ]
   },
   "6": {
    "segs": [
     [
-     "teasing",
-     "Komuś? A Kasia?"
+     "gentle",
+     "Nie śmieję się. Patrz w moje okno."
     ]
    ]
   },
   "7": {
    "segs": [
     [
-     "shy",
-     "Nie Kasi. Tobie."
+     "surprised",
+     "Widzę światło... To ty?"
+    ],
+    [
+     "gentle",
+     "Już się nie boję."
     ]
    ]
   },
@@ -64,7 +68,7 @@
    "segs": [
     [
      "gentle",
-     "Ja też teraz widzę ten śnieg."
+     "Świecę dla ciebie. Do rana."
     ]
    ]
   }

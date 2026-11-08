@@ -23,6 +23,18 @@
   "spoko",
   "czekaj"
  ],
+ "inflect": [
+  [
+   "mieszkać",
+   "mieszkam",
+   "mieszkasz"
+  ],
+  [
+   "tramwaj",
+   "tramwaju",
+   "tramwaj"
+  ]
+ ],
  "turns": [
   {
    "num": 1,
@@ -51,9 +63,9 @@
   {
    "num": 3,
    "speaker": "B",
-   "es": "Mój? Daleko. Na samym końcu.",
-   "rd": "무이? 달레코. 나 사밈 콘추.",
-   "ko": "내 거? 멀어. 맨 끝.",
+   "es": "Mój? Daleko. Mieszkam na samym końcu.",
+   "rd": "무이? 달레코. 미에슈캄 나 사밈 콘추.",
+   "ko": "내 거? 멀어. 맨 끝에 살아.",
    "note": null,
    "tags": [],
    "twist": false,
@@ -63,9 +75,9 @@
   {
    "num": 4,
    "speaker": "A",
-   "es": "Zawsze tak daleko? Sama?",
-   "rd": "자프셰 탁 달레코? 사마?",
-   "ko": "맨날 그렇게 멀리? 혼자?",
+   "es": "Zawsze tak daleko? Sama, w tramwaju?",
+   "rd": "자프셰 탁 달레코? 사마, 프 트람바유?",
+   "ko": "맨날 그렇게 멀리? 트램에서 혼자?",
    "note": null,
    "tags": [],
    "twist": false,

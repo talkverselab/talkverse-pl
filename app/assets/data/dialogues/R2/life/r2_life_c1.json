@@ -27,6 +27,24 @@
   "spoko",
   "sorry"
  ],
+ "inflect": [
+  [
+   "mama",
+   "mama",
+   "mamie"
+  ],
+  [
+   "mieć",
+   "masz",
+   "ma"
+  ],
+  [
+   "być",
+   "jesteś",
+   "jestem",
+   "jest"
+  ]
+ ],
  "turns": [
   {
    "num": 1,
@@ -185,9 +203,9 @@
   {
    "num": 11,
    "speaker": "A",
-   "es": "Kubo... chyba płaczę.",
-   "rd": "쿠보... 히바 프와체.",
-   "ko": "쿠바… 나 우는 것 같아.",
+   "es": "Kubo... podziękuj mamie. Chyba płaczę.",
+   "rd": "쿠보... 포지엥쿠이 마미에. 히바 프와체.",
+   "ko": "쿠바… 어머니께 고맙다고 전해 줘. 나 우는 것 같아.",
    "note": "Kubo = 쿠바(부르는 꼴)",
    "tags": [],
    "twist": false,

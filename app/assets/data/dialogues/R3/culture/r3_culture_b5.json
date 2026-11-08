@@ -26,6 +26,23 @@
   "no",
   "dobra"
  ],
+ "inflect": [
+  [
+   "kawa",
+   "kawę",
+   "kawy"
+  ],
+  [
+   "patrzeć",
+   "patrzymy",
+   "patrzcie"
+  ],
+  [
+   "lać",
+   "lejemy",
+   "lejesz"
+  ]
+ ],
  "cast": {
   "D": "woman_o"
  },

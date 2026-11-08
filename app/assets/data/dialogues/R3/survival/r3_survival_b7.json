@@ -25,6 +25,18 @@
   "spoko",
   "ej"
  ],
+ "inflect": [
+  [
+   "centymetr",
+   "centymetry",
+   "centymetrów"
+  ],
+  [
+   "impreza",
+   "imprezę",
+   "imprezie"
+  ]
+ ],
  "cast": {
   "B": "woman_y"
  },

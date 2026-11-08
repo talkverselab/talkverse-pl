@@ -90,10 +90,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "es": "Wiem. Jesteś teraz tam, gdzie zawsze.",
-   "rd": "비엠. 예스테시 테라스 탐, 그지에 자프셰.",
-   "ko": "알아. 지금도 늘 있던 거기 있지.",
-   "note": null,
+   "es": "Wiem. Kuba jest teraz obok ciebie, prawda?",
+   "rd": "비엠. 쿠바 예스트 테라스 오복 치에비에, 프라브다?",
+   "ko": "알아. 지금도 쿠바가 네 옆에 있지?",
+   "note": "obok ciebie = 네 옆에(생격)",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -157,5 +157,17 @@
    "ui": "bubble",
    "at": "21:16"
   }
+ ],
+ "inflect": [
+  [
+   "być",
+   "jestem",
+   "jesteś"
+  ],
+  [
+   "Kuba",
+   "Kubą",
+   "Kuba"
+  ]
  ]
 }

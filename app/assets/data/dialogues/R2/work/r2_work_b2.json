@@ -24,6 +24,18 @@
   "patrz",
   "super"
  ],
+ "inflect": [
+  [
+   "wiedzieć",
+   "wiesz",
+   "wiem"
+  ],
+  [
+   "mama",
+   "mamo",
+   "mama"
+  ]
+ ],
  "tags": [
   "callback:r2_work_c3"
  ],
@@ -139,9 +151,9 @@
   {
    "num": 9,
    "speaker": "B",
-   "es": "Że co?",
-   "rd": "제 초?",
-   "ko": "뭐라고?",
+   "es": "Że co? Jaka mama?",
+   "rd": "제 초? 야카 마마?",
+   "ko": "뭐라고? 무슨 엄마?",
    "note": null,
    "tags": [],
    "twist": false,

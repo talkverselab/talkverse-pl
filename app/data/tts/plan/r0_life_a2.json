@@ -8,32 +8,32 @@
   "1": {
    "segs": [
     [
-     "worried",
-     "Kubo, patrz. Tu jest woda."
+     "surprised",
+     "Ojej! Nie ma prądu!"
     ]
    ]
   },
   "2": {
    "segs": [
     [
-     "cheerful",
-     "Spoko. Ja to zrobię."
+     "worried",
+     "Lodówka nie działa. Lody!"
     ]
    ]
   },
   "3": {
    "segs": [
     [
-     "worried",
-     "Serio? Wiesz jak?"
+     "excited",
+     "Spoko. Ja ratuję lody!"
     ]
    ]
   },
   "4": {
    "segs": [
     [
-     "cheerful",
-     "No pewnie. To proste."
+     "tsukkomi",
+     "Kuba! Jesz moje lody?!"
     ]
    ]
   },
@@ -41,15 +41,15 @@
    "segs": [
     [
      "shout",
-     "Kubo! Wszędzie woda!"
+     "Kuba! Cały blok ma lody. Pomocy!"
     ]
    ]
   },
   "6": {
    "segs": [
     [
-     "annoyed",
-     "Znowu ty, Kuba?"
+     "excited",
+     "Już idę! Jem wszystko!"
     ]
    ]
   }

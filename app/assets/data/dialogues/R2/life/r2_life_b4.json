@@ -26,6 +26,23 @@
   "czekaj",
   "jeszcze raz"
  ],
+ "inflect": [
+  [
+   "babcia",
+   "babci",
+   "babcia"
+  ],
+  [
+   "znać",
+   "znasz",
+   "zna"
+  ],
+  [
+   "ciasto",
+   "ciasto",
+   "ciasta"
+  ]
+ ],
  "turns": [
   {
    "num": 1,
@@ -70,9 +87,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "es": "Wiadomo. Jeszcze jeden, jeszcze jeden!",
-   "rd": "비아도모. 예슈체 예덴, 예슈체 예덴!",
-   "ko": "당연하지. 할머니는 '하나 더, 하나 더!'",
+   "es": "Wiadomo. Jeszcze ciasta? Jeszcze jeden kawałek!",
+   "rd": "비아도모. 예슈체 치아스타? 예슈체 예덴 카바웩!",
+   "ko": "당연하지. '케이크 더 줄까? 한 조각만 더!'",
    "note": "wiadomo = 뻔하지",
    "tags": [],
    "twist": false,

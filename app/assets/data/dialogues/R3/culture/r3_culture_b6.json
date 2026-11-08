@@ -26,6 +26,23 @@
   "patrz",
   "jeszcze raz"
  ],
+ "inflect": [
+  [
+   "pieróg",
+   "pierogi",
+   "pierogów"
+  ],
+  [
+   "babcia",
+   "babcia",
+   "babciu"
+  ],
+  [
+   "lepić",
+   "lepimy",
+   "lepi"
+  ]
+ ],
  "turns": [
   {
    "num": 1,

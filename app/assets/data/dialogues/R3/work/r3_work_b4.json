@@ -25,6 +25,19 @@
   "przepraszam",
   "o nie"
  ],
+ "inflect": [
+  [
+   "tabelka",
+   "tabelek",
+   "tabelki",
+   "tabelka"
+  ],
+  [
+   "nagrać",
+   "nagram",
+   "nagrał"
+  ]
+ ],
  "tags": [
   "callback:r3_work_b1"
  ],

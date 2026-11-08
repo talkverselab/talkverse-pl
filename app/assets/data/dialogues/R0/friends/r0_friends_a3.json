@@ -24,6 +24,13 @@
   "dzięki",
   "serio?"
  ],
+ "inflect": [
+  [
+   "czapka",
+   "czapkę",
+   "czapka"
+  ]
+ ],
  "turns": [
   {
    "num": 1,
@@ -96,10 +103,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "es": "Nie! Zimno mi! Daj czapkę!",
-   "rd": "니에! 짐노 미! 다이 차프케!",
-   "ko": "아니! 나 추워! 모자 줘!",
-   "note": "Zimno mi = 나 추워",
+   "es": "Nie! Zimno mi! Gdzie czapka?!",
+   "rd": "니에! 짐노 미! 그지에 차프카?!",
+   "ko": "아니! 나 추워! 모자 어딨어?!",
+   "note": "czapkę(대격) → czapka(주격)",
    "tags": [],
    "twist": false,
    "flags": [],

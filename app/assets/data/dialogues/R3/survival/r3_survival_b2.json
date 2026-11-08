@@ -29,6 +29,23 @@
   "spoko",
   "czekaj"
  ],
+ "inflect": [
+  [
+   "pieróg",
+   "pierogów",
+   "pierogi"
+  ],
+  [
+   "porcja",
+   "porcje",
+   "porcji"
+  ],
+  [
+   "umieć",
+   "umieją",
+   "umiem"
+  ]
+ ],
  "turns": [
   {
    "num": 1,

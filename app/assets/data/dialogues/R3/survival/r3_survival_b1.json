@@ -26,6 +26,23 @@
   "serio?",
   "kurczę"
  ],
+ "inflect": [
+  [
+   "jabłko",
+   "jabłka",
+   "jabłek"
+  ],
+  [
+   "śliwka",
+   "śliwek",
+   "śliwkę"
+  ],
+  [
+   "przychodzić",
+   "przychodzi",
+   "przychodzę"
+  ]
+ ],
  "turns": [
   {
    "num": 1,

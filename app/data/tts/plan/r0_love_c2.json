@@ -8,31 +8,31 @@
    "segs": [
     [
      "cheerful",
-     "Hej! Super zdjęcia."
+     "Hej! Mam twoją rękawiczkę."
     ]
    ]
   },
   "2": {
    "segs": [
     [
-     "cheerful",
-     "Dzięki. To moje."
+     "surprised",
+     "Serio? Ojej, dzięki!"
     ]
    ]
   },
   "3": {
    "segs": [
     [
-     "excited",
-     "Super. Gdzie jesteś teraz?"
+     "cheerful",
+     "Czerwona, mała. Jutro, okej?"
     ]
    ]
   },
   "4": {
    "segs": [
     [
-     "teasing",
-     "Blisko. Bardzo blisko."
+     "shy",
+     "Jutro... albo teraz?"
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "teasing",
-     "Patrz za siebie."
+     "Jestem pod twoim oknem."
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "surprised",
-     "Ola?! To ty?!"
+     "Ola?! Bez rękawiczki?!"
     ]
    ]
   }

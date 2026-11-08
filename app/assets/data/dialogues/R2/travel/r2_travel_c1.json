@@ -24,6 +24,23 @@
   "chwila",
   "spoko"
  ],
+ "inflect": [
+  [
+   "góra",
+   "góry",
+   "gór"
+  ],
+  [
+   "widzieć",
+   "widzisz",
+   "widzę"
+  ],
+  [
+   "być",
+   "jesteś",
+   "jest"
+  ]
+ ],
  "region": "Kraków",
  "variant": "pl_PL",
  "status": "draft",
@@ -90,9 +107,9 @@
   {
    "num": 5,
    "speaker": "A",
-   "es": "Co? Gdzie ty jesteś?",
-   "rd": "초? 그지에 티 예스테시?",
-   "ko": "뭐? 너 어디야?",
+   "es": "Co? Nie widzisz gór? Gdzie jesteś?",
+   "rd": "초? 니에 비지슈 구르? 그지에 예스테시?",
+   "ko": "뭐? 산이 안 보여? 너 어디야?",
    "note": null,
    "tags": [],
    "twist": false,

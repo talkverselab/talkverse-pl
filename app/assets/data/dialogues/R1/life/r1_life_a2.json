@@ -23,6 +23,23 @@
   "no weź",
   "serio"
  ],
+ "inflect": [
+  [
+   "mówić",
+   "mówisz",
+   "mówię"
+  ],
+  [
+   "chleb",
+   "chleba",
+   "chleb"
+  ],
+  [
+   "kto",
+   "kim",
+   "kto"
+  ]
+ ],
  "region": "Kraków",
  "variant": "pl_PL",
  "status": "draft",
@@ -57,14 +74,18 @@
   {
    "num": 3,
    "speaker": "A",
-   "es": "Mówisz: kocham cię. I jeszcze raz.",
-   "rd": "무비슈 코함 치에. 이 예슈체 라스.",
-   "ko": "「사랑해」 하잖아. 그리고 한 번 더.",
-   "note": null,
-   "tags": [],
+   "es": "Słyszałem: kocham cię. I jeszcze raz.",
+   "es_f": "Słyszałam: kocham cię. I jeszcze raz.",
+   "rd": "스위샤웸 코함 치에. 이 예슈체 라스.",
+   "ko": "들었어. 「사랑해」. 그리고 한 번 더.",
+   "note": "słyszałem/słyszałam = 들었어(과거)",
+   "tags": [
+    "gender_m"
+   ],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "rd_f": "스위샤왐 코함 치에. 이 예슈체 라스."
   },
   {
    "num": 4,

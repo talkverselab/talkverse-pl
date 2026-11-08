@@ -25,6 +25,18 @@
   "dobra",
   "czekaj"
  ],
+ "inflect": [
+  [
+   "Kasia",
+   "Kasia",
+   "Kasię"
+  ],
+  [
+   "być",
+   "był",
+   "była"
+  ]
+ ],
  "turns": [
   {
    "num": 1,
@@ -89,10 +101,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "es": "Nie ja! To Kasia!",
-   "rd": "니에 야! 토 카샤!",
-   "ko": "나 아니야! 카시아야!",
-   "note": null,
+   "es": "Nie ja! To była Kasia!",
+   "rd": "니에 야! 토 비와 카샤!",
+   "ko": "나 아니야! 카시아였어!",
+   "note": "był(남) → była(여): Kasia 에 맞춤",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -104,7 +116,7 @@
    "es": "Dobra. Ludzie! Wszyscy na Kasię!",
    "rd": "도브라. 루지에! 프시스치 나 카셰!",
    "ko": "좋아. 여러분! 다 같이 카시아 공격!",
-   "note": "na Kasię = 카시아에게(대격)",
+   "note": "na Kasię = 카시아를 향해(대격)",
    "tags": [],
    "twist": true,
    "flags": [],

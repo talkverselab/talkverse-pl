@@ -128,10 +128,10 @@
   {
    "num": 8,
    "speaker": "B",
-   "es": "Spoko. Ja też tam cały czas jestem.",
-   "rd": "스포코. 야 테슈 탐 차위 차스 예스템.",
-   "ko": "괜찮아. 나도 맨날 거기 있어.",
-   "note": null,
+   "es": "Spoko. Ja też nie wstałem z łóżka.",
+   "rd": "스포코. 야 테슈 니에 프스타웸 즈 우슈카.",
+   "ko": "괜찮아. 나도 아직 침대에서 안 나왔어.",
+   "note": "z łóżka = 침대에서(생격), wstałem = 일어났어(과거)",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -146,5 +146,17 @@
  "status": "draft",
  "review": {
   "claude_draft": "2026-11-08 Opus"
- }
+ },
+ "inflect": [
+  [
+   "łóżko",
+   "łóżku",
+   "łóżka"
+  ],
+  [
+   "być",
+   "jesteś",
+   "jestem"
+  ]
+ ]
 }

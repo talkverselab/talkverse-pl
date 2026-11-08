@@ -3,9 +3,9 @@
  "level": "R1",
  "island": "love",
  "kind": "short",
- "title": "작은 우산",
- "emoji": "☂️",
- "scene": "비 오는 플란티. 우산 없는 A 를 올라가 자기 우산 밑으로 부르는데, 우산이 이상하게 작다",
+ "title": "손글씨 운세",
+ "emoji": "🥠",
+ "scene": "Wisła 강가 벤치. 올라가 포춘쿠키를 하나 건네는데, 안에 든 운세가 손글씨다",
  "speakers": {
   "A": "{name}",
   "B": "Ola"
@@ -18,73 +18,102 @@
  "domain": [
   "love"
  ],
- "goal": "격 골격: do mnie(생격) · dla dziecka(생격) · 과거 został",
+ "goal": "처소격 w ciasteczku · 대명사 격 ciebie(생격) ↔ tobie(처소격)",
  "expressions": [
-  "ej",
-  "głupek",
-  "nie gadaj"
+  "o rany",
+  "czekaj"
  ],
- "region": "Kraków",
- "variant": "pl_PL",
- "status": "draft",
- "review": {
-  "claude_draft": "2026-11-08 Opus"
- },
+ "inflect": [
+  [
+   "ciasteczko",
+   "ciasteczko",
+   "ciasteczku"
+  ],
+  [
+   "ty",
+   "ciebie",
+   "tobie"
+  ]
+ ],
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "es": "Ej, {name}! Gdzie masz parasol?",
-   "rd": "에이, {name}! 그지에 마슈 파라솔?",
-   "ko": "야, {name}! 우산 어디 있어?",
-   "note": "Gdzie masz...? = ~ 어디 있어?",
+   "es": "Masz! Ciasteczko z wróżbą. Otwórz!",
+   "rd": "마슈! 치아스테치코 즈 브루즈봉. 오트푸슈!",
+   "ko": "자! 포춘쿠키야. 열어 봐!",
+   "note": "z wróżbą = 운세가 든",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Ktoś blisko ciebie myśli o tobie. O rany.",
+   "rd": "크토시 블리스코 치에비에 미시리 오 토비에. 오 라니.",
+   "ko": "'네 가까이 있는 누군가가 너를 생각한다.' 세상에.",
+   "note": "blisko ciebie(생격) · o tobie(처소격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Ciekawe kto. A w moim ciasteczku nic!",
+   "rd": "치에카베 크토. 아 브 모임 치아스테치쿠 니츠!",
+   "ko": "누굴까. 근데 내 쿠키엔 아무것도 없어!",
+   "note": "w moim ciasteczku = 내 쿠키 안에(처소격)",
    "tags": [],
    "twist": false,
    "flags": [],
    "emotion": "teasing"
   },
   {
-   "num": 2,
-   "speaker": "A",
-   "es": "Nie mam. Został w domu.",
-   "rd": "니에 맘. 조스타우 브 도무.",
-   "ko": "없어. 집에 두고 왔어.",
-   "note": "w domu = 집에(처소격)",
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "sad"
-  },
-  {
-   "num": 3,
-   "speaker": "B",
-   "es": "Głupek. Chodź do mnie.",
-   "rd": "그우펙. 호치 도 므니에.",
-   "ko": "바보. 이리 와.",
-   "note": "do mnie = 나한테로(생격)",
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "gentle"
-  },
-  {
    "num": 4,
    "speaker": "A",
-   "es": "Ale to jest parasol dla dziecka!",
-   "rd": "알레 토 예스트 파라솔 들라 지에츠카!",
-   "ko": "근데 이거 애기 우산이잖아!",
-   "note": "dla dziecka = 아이용(생격)",
+   "es": "Czekaj... to jest pisane ręcznie.",
+   "rd": "체카이... 토 예스트 피사네 렝치니에.",
+   "ko": "잠깐… 이거 손으로 쓴 거잖아.",
+   "note": "ręcznie = 손으로",
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "tsukkomi"
+   "emotion": "surprised"
   },
   {
    "num": 5,
    "speaker": "B",
-   "es": "Wiem. Taki jest najlepszy.",
-   "rd": "비엠. 타키 예스트 나이레프시.",
-   "ko": "알아. 이런 게 제일 좋아.",
+   "es": "Serio? Pokaż. Hm, ładne litery.",
+   "rd": "세리오? 포카슈. 흠, 와드네 리테리.",
+   "ko": "진짜? 보여 줘. 흠, 글씨 예쁘네.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Ola. Kto to napisał?",
+   "rd": "올라. 크토 토 나피사우?",
+   "ko": "올라. 이거 누가 썼어?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Nie wiem. Ktoś... blisko ciebie.",
+   "rd": "니에 비엠. 크토시... 블리스코 치에비에.",
+   "ko": "몰라. 누군가… 네 가까이 있는 사람.",
    "note": null,
    "tags": [],
    "twist": true,
@@ -94,32 +123,24 @@
    "emotion": "shy"
   },
   {
-   "num": 6,
+   "num": 8,
    "speaker": "A",
-   "es": "Najlepszy? Dlaczego?",
-   "rd": "나이레프시? 들라체고?",
-   "ko": "제일 좋아? 왜?",
+   "es": "Jak blisko?",
+   "rd": "약 블리스코?",
+   "ko": "얼마나 가까이?",
    "note": null,
    "tags": [],
    "twist": false,
    "flags": [
     "romance"
    ],
-   "emotion": "flustered"
-  },
-  {
-   "num": 7,
-   "speaker": "B",
-   "es": "Nie gadaj. Chodź do mnie jeszcze trochę.",
-   "rd": "니에 가다이. 호치 도 므니에 예슈체 트로헤.",
-   "ko": "말하지 마. 조금만 더 이리 와.",
-   "note": "Nie gadaj = 말 그만해",
-   "tags": [],
-   "twist": false,
-   "flags": [
-    "romance"
-   ],
-   "emotion": "shy"
+   "emotion": "gentle"
   }
- ]
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
 }

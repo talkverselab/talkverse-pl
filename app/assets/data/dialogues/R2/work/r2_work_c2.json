@@ -26,6 +26,18 @@
   "nie gadaj",
   "kurczę"
  ],
+ "inflect": [
+  [
+   "pisać",
+   "piszesz",
+   "pisze"
+  ],
+  [
+   "napisać",
+   "napisałem",
+   "napisał"
+  ]
+ ],
  "region": "Kraków",
  "variant": "pl_PL",
  "status": "draft",

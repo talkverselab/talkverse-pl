@@ -3,9 +3,9 @@
  "level": "R0",
  "island": "love",
  "kind": "short",
- "title": "막차",
- "emoji": "🚋",
- "scene": "밤 트램. 올라가 내릴 정류장이 다가오는데 둘 다 일어나지 않는다",
+ "title": "곰 인형 하나만",
+ "emoji": "🧸",
+ "scene": "크리스마스 마켓 놀이 노점. 곰 인형을 갖고 싶은 올라가 공을 던지기 시작한다",
  "speakers": {
   "A": "{name}",
   "B": "Ola"
@@ -18,83 +18,90 @@
  "domain": [
   "love"
  ],
- "goal": "아쉬움: Już? · Jeszcze jeden · Mój też",
+ "goal": "대격 miś → misia · Chcesz?",
  "expressions": [
-  "czekaj",
-  "no"
+  "patrz",
+  "czekaj"
+ ],
+ "inflect": [
+  [
+   "miś",
+   "miś",
+   "misia"
+  ]
  ],
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "es": "O, mój przystanek.",
-   "rd": "오, 무이 프시스타넥.",
-   "ko": "아, 내 정류장이다.",
-   "note": "przystanek = 정류장",
+   "es": "Patrz! Duży miś!",
+   "rd": "파트슈! 두지 미시!",
+   "ko": "봐 봐! 큰 곰 인형!",
+   "note": "miś = 곰 인형",
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shy"
+   "emotion": "excited"
   },
   {
    "num": 2,
    "speaker": "A",
-   "es": "Już? Mój też!",
-   "rd": "유슈? 무이 테슈!",
-   "ko": "벌써? 내 정류장도야!",
-   "note": "Mój też = 내 것도",
+   "es": "Chcesz misia? Serio?",
+   "rd": "흐체슈 미시아? 세리오?",
+   "ko": "곰 인형 갖고 싶어? 진짜?",
+   "note": "misia = 곰 인형을(대격)",
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "teasing"
   },
   {
    "num": 3,
    "speaker": "B",
-   "es": "Kłamiesz. No... jeszcze jeden.",
-   "rd": "크와미에슈. 노... 예슈체 예덴.",
-   "ko": "거짓말. 음... 한 정거장만 더.",
-   "note": "jeszcze jeden = 하나 더",
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "shy"
-  },
-  {
-   "num": 4,
-   "speaker": "A",
-   "es": "Jeszcze jeden. Dobrze.",
-   "rd": "예슈체 예덴. 도브제.",
-   "ko": "한 정거장만 더. 좋아.",
+   "es": "Nie ja. Ty chcesz. Czekaj...",
+   "rd": "니에 야. 티 흐체슈. 체카이...",
+   "ko": "내가 아니라. 네가 갖고 싶은 거야. 잠깐…",
    "note": null,
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "gentle"
+   "emotion": "teasing"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Ola, masz misia! Super!",
+   "rd": "올라, 마슈 미시아! 수페르!",
+   "ko": "올라, 곰 인형 땄다! 대박!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
   },
   {
    "num": 5,
    "speaker": "B",
-   "es": "Czekaj... to ostatni przystanek?",
-   "rd": "체카이... 토 오스타트니 프시스타넥?",
-   "ko": "잠깐... 여기 종점이야?",
-   "note": "ostatni = 마지막",
+   "es": "I jeszcze misia! I jeszcze!",
+   "rd": "이 예슈체 미시아! 이 예슈체!",
+   "ko": "하나 더! 또 하나!",
+   "note": "I jeszcze = 또 하나",
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "shout"
   },
   {
    "num": 6,
    "speaker": "A",
-   "es": "Tak. I ostatni tramwaj.",
-   "rd": "탁. 이 오스타트니 트람바이.",
-   "ko": "응. 그리고 막차였어.",
-   "note": "tramwaj = 트램",
+   "es": "Ola... nic nie widzę!",
+   "rd": "올라... 니츠 니에 비제!",
+   "ko": "올라… 아무것도 안 보여!",
+   "note": "nic nie widzę = 아무것도 안 보여",
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "flustered"
   }
  ],
  "region": "Kraków",

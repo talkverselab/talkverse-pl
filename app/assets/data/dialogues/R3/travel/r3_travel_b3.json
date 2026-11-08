@@ -25,6 +25,18 @@
   "w sumie",
   "chwila"
  ],
+ "inflect": [
+  [
+   "widok",
+   "widokiem",
+   "widok"
+  ],
+  [
+   "pokój",
+   "pokój",
+   "pokoju"
+  ]
+ ],
  "cast": {
   "C": "woman_y"
  },

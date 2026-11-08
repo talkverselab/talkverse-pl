@@ -25,6 +25,18 @@
   "mówię serio",
   "dobra"
  ],
+ "inflect": [
+  [
+   "sernik",
+   "sernik",
+   "serniku"
+  ],
+  [
+   "wiedzieć",
+   "wie",
+   "wiesz"
+  ]
+ ],
  "region": "Kraków",
  "variant": "pl_PL",
  "status": "draft",
@@ -83,9 +95,9 @@
   {
    "num": 5,
    "speaker": "A",
-   "es": "Nawet ty?",
-   "rd": "나베트 티?",
-   "ko": "너도?",
+   "es": "Nawet ty nie wiesz?",
+   "rd": "나베트 티 니에 비에슈?",
+   "ko": "너도 몰라?",
    "note": null,
    "tags": [],
    "twist": false,
@@ -95,9 +107,9 @@
   {
    "num": 6,
    "speaker": "B",
-   "es": "Nawet mama. To tajemnica rodziny.",
-   "rd": "나베트 마마. 토 타옘니차 로지니.",
-   "ko": "엄마도. 집안 비밀이야.",
+   "es": "Nawet mama nie wie. To tajemnica rodziny.",
+   "rd": "나베트 마마 니에 비에. 토 타옘니차 로지니.",
+   "ko": "엄마도 몰라. 집안 비밀이야.",
    "note": null,
    "tags": [],
    "twist": false,
@@ -107,9 +119,9 @@
   {
    "num": 7,
    "speaker": "A",
-   "es": "Ale ty coś wiesz. Widzę.",
-   "rd": "알레 티 초시 비에슈. 비제.",
-   "ko": "근데 너 뭔가 알지. 다 보여.",
+   "es": "Ale ty coś wiesz o serniku. Widzę.",
+   "rd": "알레 티 초시 비에슈 오 세르니쿠. 비제.",
+   "ko": "근데 너 치즈케이크에 대해 뭔가 알지. 다 보여.",
    "note": null,
    "tags": [],
    "twist": false,

@@ -24,6 +24,24 @@
   "serio?",
   "chwila"
  ],
+ "inflect": [
+  [
+   "znać",
+   "znam",
+   "znasz",
+   "zna"
+  ],
+  [
+   "owca",
+   "owcą",
+   "owcy"
+  ],
+  [
+   "iść",
+   "idę",
+   "idź"
+  ]
+ ],
  "region": "Kraków",
  "variant": "pl_PL",
  "status": "draft",
@@ -175,8 +193,8 @@
   {
    "num": 12,
    "speaker": "A",
-   "es": "Kubo... ją też już nie widzę.",
-   "rd": "쿠보... 용 테슈 유슈 니에 비제.",
+   "es": "Kubo... owcy też już nie widzę.",
+   "rd": "쿠보... 오프치 테슈 유슈 니에 비제.",
    "ko": "쿠바… 양도 안 보여.",
    "note": null,
    "tags": [],

@@ -7,48 +7,48 @@
   "1": {
    "segs": [
     [
-     "teasing",
-     "Ej, {name}! Gdzie masz parasol?"
+     "excited",
+     "Masz! Ciasteczko z wróżbą. Otwórz!"
     ]
    ]
   },
   "2": {
    "segs": [
     [
-     "sad",
-     "Nie mam. Został w domu."
+     "amused",
+     "Ktoś blisko ciebie myśli o tobie. O rany."
     ]
    ]
   },
   "3": {
    "segs": [
     [
-     "gentle",
-     "Głupek. Chodź do mnie."
+     "teasing",
+     "Ciekawe kto. A w moim ciasteczku nic!"
     ]
    ]
   },
   "4": {
    "segs": [
     [
-     "tsukkomi",
-     "Ale to jest parasol dla dziecka!"
+     "surprised",
+     "Czekaj... to jest pisane ręcznie."
     ]
    ]
   },
   "5": {
    "segs": [
     [
-     "shy",
-     "Wiem. Taki jest najlepszy."
+     "stiff",
+     "Serio? Pokaż. Hm, ładne litery."
     ]
    ]
   },
   "6": {
    "segs": [
     [
-     "flustered",
-     "Najlepszy? Dlaczego?"
+     "teasing",
+     "Ola. Kto to napisał?"
     ]
    ]
   },
@@ -56,7 +56,15 @@
    "segs": [
     [
      "shy",
-     "Nie gadaj. Chodź do mnie jeszcze trochę."
+     "Nie wiem. Ktoś... blisko ciebie."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Jak blisko?"
     ]
    ]
   }

@@ -25,6 +25,18 @@
   "jasne",
   "chwila"
  ],
+ "inflect": [
+  [
+   "powiedzieć",
+   "powiedział",
+   "powiedziała"
+  ],
+  [
+   "Ola",
+   "Ola",
+   "Olę"
+  ]
+ ],
  "turns": [
   {
    "num": 1,
@@ -53,9 +65,9 @@
   {
    "num": 3,
    "speaker": "C",
-   "es": "Ola? Teraz? Nigdy.",
-   "rd": "올라? 테라스? 니그디.",
-   "ko": "올라? 지금? 절대 안 일어나.",
+   "es": "Ola? Teraz? Olę rano nikt nie widzi.",
+   "rd": "올라? 테라스? 올레 라노 니크트 니에 비지.",
+   "ko": "올라? 지금? 아침엔 아무도 올라 못 봐.",
    "note": null,
    "tags": [],
    "twist": false,

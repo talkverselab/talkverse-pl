@@ -118,14 +118,31 @@
   {
    "num": 8,
    "speaker": "B",
-   "es": "Mapa? Kurczę. Ale jest jeszcze jedna zupa!",
-   "rd": "마파? 쿠르체. 알레 예스트 예슈체 예드나 주파!",
-   "ko": "지도? 아 이런. 근데 수프 하나 더 있어!",
-   "note": null,
+   "es": "Kurczę, mapy nie mam. Ale mam drugą zupę!",
+   "rd": "쿠르체, 마피 니에 맘. 알레 맘 드루공 주페!",
+   "ko": "아 이런, 지도는 없어. 근데 수프 하나 더 있어!",
+   "note": "mapy nie mam = 지도가 없어(부정 생격)",
    "tags": [],
    "twist": false,
    "flags": [],
    "emotion": "cheerful"
   }
+ ],
+ "inflect": [
+  [
+   "mapa",
+   "mapa",
+   "mapy"
+  ],
+  [
+   "zupa",
+   "zupa",
+   "zupę"
+  ],
+  [
+   "mieć",
+   "masz",
+   "mam"
+  ]
  ]
 }

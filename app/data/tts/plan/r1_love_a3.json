@@ -7,56 +7,48 @@
   "1": {
    "segs": [
     [
-     "cheerful",
-     "Chodź na lód. Trzymaj się mnie."
-    ]
-   ]
-  },
-  "2": {
-   "segs": [
-    [
      "worried",
-     "Nie mogę! Nigdy tu nie byłem!"
+     "Ile proszku dałeś?"
     ]
    ],
    "f": {
     "segs": [
      [
       "worried",
-      "Nie mogę! Nigdy tu nie byłam!"
+      "Ile proszku dałaś?"
      ]
     ]
    }
   },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Trochę. Całe pudełko."
+    ]
+   ]
+  },
   "3": {
    "segs": [
     [
-     "gentle",
-     "Spoko. Patrz na mnie, nie na lód."
+     "shout",
+     "Całe?! O matko, patrz!"
     ]
    ]
   },
   "4": {
    "segs": [
     [
-     "excited",
-     "O matko... Idę! Sam idę!"
+     "flustered",
+     "Spokojnie. Piana jest... ładna?"
     ]
-   ],
-   "f": {
-    "segs": [
-     [
-      "excited",
-      "O matko... Idę! Sama idę!"
-     ]
-    ]
-   }
+   ]
   },
   "5": {
    "segs": [
     [
-     "shout",
-     "Ej! Nie trzymaj tego dziecka! I mamy! I psa!"
+     "tsukkomi",
+     "Ładna? Jest na podłodze!"
     ]
    ]
   },
@@ -64,23 +56,23 @@
    "segs": [
     [
      "surprised",
-     "Nie mogę! Wszystko idzie ze mną!"
+     "I na schodach. I na korytarzu..."
     ]
    ]
   },
   "7": {
    "segs": [
     [
-     "worried",
-     "Sorry... Nic ci nie jest?"
+     "gentle",
+     "I na tobie. Masz pianę we włosach."
     ]
    ]
   },
   "8": {
    "segs": [
     [
-     "shy",
-     "Nie. Ale trzymaj mnie dalej."
+     "gentle",
+     "Ty też. Nie ruszaj się..."
     ]
    ]
   }

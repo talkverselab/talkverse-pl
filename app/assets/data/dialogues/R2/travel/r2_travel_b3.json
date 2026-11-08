@@ -23,6 +23,18 @@
   "jasne",
   "hej"
  ],
+ "inflect": [
+  [
+   "kurtka",
+   "kurtka",
+   "kurtki"
+  ],
+  [
+   "pamiętać",
+   "pamiętasz",
+   "pamiętam"
+  ]
+ ],
  "region": "Kraków",
  "variant": "pl_PL",
  "status": "draft",
@@ -77,9 +89,9 @@
   {
    "num": 4,
    "speaker": "A",
-   "es": "Jasne! Jest tutaj.",
-   "rd": "야스네! 예스트 투타이.",
-   "ko": "당연하지! 여기 있어.",
+   "es": "Jasne! Pamiętam. Jest tutaj.",
+   "rd": "야스네! 파미엥탐. 예스트 투타이.",
+   "ko": "당연하지! 기억해. 여기 있어.",
    "note": null,
    "tags": [],
    "twist": false,
@@ -101,9 +113,9 @@
   {
    "num": 6,
    "speaker": "A",
-   "es": "Kurtka? Nie mam. Ale mam to!",
-   "rd": "쿠르트카? 니에 맘. 알레 맘 토!",
-   "ko": "점퍼? 없어. 대신 이거 있어!",
+   "es": "Kurtka? Nie mam kurtki. Ale mam to!",
+   "rd": "쿠르트카? 니에 맘 쿠르트키. 알레 맘 토!",
+   "ko": "점퍼? 점퍼 없어. 대신 이거 있어!",
    "note": null,
    "tags": [],
    "twist": false,

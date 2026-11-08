@@ -24,6 +24,18 @@
   "o matko",
   "super"
  ],
+ "inflect": [
+  [
+   "Kasia",
+   "Kasia",
+   "Kasi"
+  ],
+  [
+   "każdy",
+   "Każda",
+   "każdej"
+  ]
+ ],
  "turns": [
   {
    "num": 1,
@@ -88,10 +100,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "es": "O matko. Nie tylko twój dzień!",
-   "rd": "오 마트코. 니에 틸코 트푸이 지엔!",
-   "ko": "맙소사. 너만의 날이 아니잖아!",
-   "note": "O matko = 맙소사",
+   "es": "O matko. To dzień każdej Kasi!",
+   "rd": "오 마트코. 토 지엔 카즈데이 카시!",
+   "ko": "맙소사. 그럼 모든 카시아의 날이네!",
+   "note": "każda Kasia → każdej Kasi(생격)",
    "tags": [],
    "twist": false,
    "flags": [],

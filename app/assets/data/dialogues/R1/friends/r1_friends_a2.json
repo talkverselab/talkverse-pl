@@ -26,6 +26,19 @@
   "jasne",
   "super"
  ],
+ "inflect": [
+  [
+   "mieć",
+   "mam",
+   "masz",
+   "ma"
+  ],
+  [
+   "ja",
+   "mnie",
+   "ja"
+  ]
+ ],
  "turns": [
   {
    "num": 1,
@@ -102,10 +115,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "es": "To nie urodziny! To imieniny!",
-   "rd": "토 니에 우로지니! 토 이미에니니!",
-   "ko": "생일 아니라니까! 이름의 날이야!",
-   "note": null,
+   "es": "Nie mam urodzin! Mam imieniny!",
+   "rd": "니에 맘 우로진! 맘 이미에니니!",
+   "ko": "생일 아니라니까! 이름의 날이라고!",
+   "note": "nie mam urodzin = 생일이 없다(부정 생격) ↔ mam imieniny",
    "tags": [],
    "twist": false,
    "flags": [],

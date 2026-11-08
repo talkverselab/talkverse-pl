@@ -25,6 +25,23 @@
   "spoko",
   "wszystkiego najlepszego"
  ],
+ "inflect": [
+  [
+   "tort",
+   "tort",
+   "tortu"
+  ],
+  [
+   "szef",
+   "szef",
+   "szefie"
+  ],
+  [
+   "facet",
+   "facet",
+   "faceta"
+  ]
+ ],
  "region": "Kraków",
  "variant": "pl_PL",
  "status": "draft",

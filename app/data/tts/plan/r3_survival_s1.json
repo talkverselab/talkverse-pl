@@ -32,7 +32,7 @@
    "segs": [
     [
      "polite",
-     "Duża czy mała? Dzisiaj mamy promocję."
+     "Duża czy mała kawa? Dzisiaj mamy promocję."
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "polite",
-     "Może coś jeszcze? Sernik?"
+     "Może coś do kawy? Sernik?"
     ]
    ]
   },
@@ -80,9 +80,17 @@
    "segs": [
     [
      "cheerful",
-     "Pączki mamy z różą i z budyniem. Oba?"
+     "Pączki mamy z różą i z budyniem. Chce pan oba?"
     ]
-   ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "cheerful",
+      "Pączki mamy z różą i z budyniem. Chce pani oba?"
+     ]
+    ]
+   }
   },
   "10": {
    "segs": [

@@ -102,10 +102,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "es": "O matko. To się robi samo!",
-   "rd": "오 마트코. 토 시엥 로비 사모!",
-   "ko": "맙소사. 저절로 막 나와!",
-   "note": null,
+   "es": "O matko. Drukuje dla całej szkoły!",
+   "rd": "오 마트코. 드루쿠예 들라 차웨이 슈코위!",
+   "ko": "맙소사. 학교 전체 걸 뽑고 있어!",
+   "note": "dla całej szkoły = 학교 전체를 위해(생격)",
    "tags": [],
    "twist": true,
    "flags": [],
@@ -129,5 +129,22 @@
  "status": "draft",
  "review": {
   "claude_draft": "2026-11-08 Opus"
- }
+ },
+ "inflect": [
+  [
+   "jeden",
+   "jedną",
+   "jedna"
+  ],
+  [
+   "szkoła",
+   "szkoły",
+   "szkoła"
+  ],
+  [
+   "cały",
+   "całej",
+   "cała"
+  ]
+ ]
 }

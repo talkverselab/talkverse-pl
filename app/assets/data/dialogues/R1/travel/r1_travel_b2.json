@@ -36,10 +36,10 @@
   {
    "num": 1,
    "speaker": "B",
-   "es": "Namiot stoi! Teraz kiełbasa.",
-   "rd": "나미오트 스토이! 테라스 키에우바사.",
-   "ko": "텐트 섰다! 이제 소시지.",
-   "note": null,
+   "es": "Namiot stoi! Teraz robię kiełbasę.",
+   "rd": "나미오트 스토이! 테라스 로비에 키에우바세.",
+   "ko": "텐트 섰다! 이제 소시지 굽는다.",
+   "note": "kiełbasę = 소시지를(대격)",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -120,14 +120,26 @@
   {
    "num": 8,
    "speaker": "A",
-   "es": "Super. Jest kiełbasa. Nie ma domu.",
-   "rd": "수페르. 예스트 키에우바사. 니에 마 도무.",
-   "ko": "최고네. 소시지는 있어. 집이 없어.",
-   "note": "nie ma domu = 집이 없어(부정 생격)",
+   "es": "Super. Jest kiełbasa. Nie ma namiotu.",
+   "rd": "수페르. 예스트 키에우바사. 니에 마 나미오투.",
+   "ko": "최고네. 소시지는 있어. 텐트가 없어.",
+   "note": "nie ma namiotu = 텐트가 없어(부정 생격)",
    "tags": [],
    "twist": false,
    "flags": [],
    "emotion": "tsukkomi"
   }
+ ],
+ "inflect": [
+  [
+   "namiot",
+   "namiot",
+   "namiotu"
+  ],
+  [
+   "kiełbasa",
+   "kiełbasę",
+   "kiełbasa"
+  ]
  ]
 }

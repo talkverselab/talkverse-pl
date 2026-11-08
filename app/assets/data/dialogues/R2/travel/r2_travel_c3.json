@@ -24,6 +24,18 @@
   "spoko",
   "co?"
  ],
+ "inflect": [
+  [
+   "mama",
+   "mamy",
+   "mama"
+  ],
+  [
+   "jeść",
+   "jeść",
+   "jem"
+  ]
+ ],
  "region": "Kraków",
  "variant": "pl_PL",
  "status": "draft",
@@ -132,9 +144,9 @@
   {
    "num": 8,
    "speaker": "A",
-   "es": "Kubo... gdzie to jest?",
-   "rd": "쿠보... 그지에 토 예스트?",
-   "ko": "쿠바… 거기 어딘데?",
+   "es": "Kubo... ja tyle nie jem. Gdzie to jest?",
+   "rd": "쿠보... 야 틸레 니에 옘. 그지에 토 예스트?",
+   "ko": "쿠바… 나 그렇게 많이 안 먹어. 거기 어딘데?",
    "note": null,
    "tags": [],
    "twist": false,

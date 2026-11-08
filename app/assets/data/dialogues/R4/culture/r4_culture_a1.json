@@ -26,6 +26,19 @@
   "O nie",
   "Jaki Zenek"
  ],
+ "inflect": [
+  [
+   "Zenek",
+   "Zenek",
+   "Zenka",
+   "Zenku"
+  ],
+  [
+   "rozmawiać",
+   "rozmawiałem",
+   "rozmawiałeś"
+  ]
+ ],
  "turns": [
   {
    "num": 1,

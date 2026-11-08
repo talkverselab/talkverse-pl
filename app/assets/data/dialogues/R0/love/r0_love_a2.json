@@ -23,6 +23,14 @@
   "spoko",
   "chwila"
  ],
+ "inflect": [
+  [
+   "mieć",
+   "masz",
+   "mam",
+   "ma"
+  ]
+ ],
  "turns": [
   {
    "num": 1,

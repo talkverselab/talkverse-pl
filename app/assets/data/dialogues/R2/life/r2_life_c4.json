@@ -24,6 +24,23 @@
   "dobra",
   "co?"
  ],
+ "inflect": [
+  [
+   "mówić",
+   "mówisz",
+   "mów"
+  ],
+  [
+   "dziecko",
+   "dziećmi",
+   "dzieci"
+  ],
+  [
+   "uczyć",
+   "uczę",
+   "uczysz"
+  ]
+ ],
  "turns": [
   {
    "num": 1,
@@ -168,9 +185,9 @@
   {
    "num": 11,
    "speaker": "A",
-   "es": "Co?! Ty? Taki duży?",
-   "rd": "초?! 티? 타키 두지?",
-   "ko": "뭐?! 네가? 그 덩치로?",
+   "es": "Co?! Ty uczysz? Taki duży?",
+   "rd": "초?! 티 우치슈? 타키 두지?",
+   "ko": "뭐?! 네가 가르쳐? 그 덩치로?",
    "note": null,
    "tags": [],
    "twist": false,

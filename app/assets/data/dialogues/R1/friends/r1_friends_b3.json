@@ -28,6 +28,19 @@
   "spoko",
   "nic się nie stało"
  ],
+ "inflect": [
+  [
+   "pomóc",
+   "pomożesz",
+   "pomóc"
+  ],
+  [
+   "robić",
+   "zrobię",
+   "robi",
+   "robiłem"
+  ]
+ ],
  "turns": [
   {
    "num": 1,
@@ -68,14 +81,18 @@
   {
    "num": 4,
    "speaker": "A",
-   "es": "No pewnie. Dam radę.",
-   "rd": "노 페브니에. 담 라데.",
-   "ko": "당연하지. 할 수 있어.",
-   "note": null,
-   "tags": [],
+   "es": "No pewnie. Robiłem to w domu. Dam radę.",
+   "es_f": "No pewnie. Robiłam to w domu. Dam radę.",
+   "rd": "노 페브니에. 로비웸 토 브 도무. 담 라데.",
+   "ko": "당연하지. 집에서 해 봤어. 할 수 있어.",
+   "note": "robiłem/robiłam = 해 봤어(과거)",
+   "tags": [
+    "gender_m"
+   ],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "rd_f": "노 페브니에. 로비왐 토 브 도무. 담 라데."
   },
   {
    "num": 5,

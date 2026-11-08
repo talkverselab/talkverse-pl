@@ -24,6 +24,20 @@
   "no pewnie",
   "super"
  ],
+ "inflect": [
+  [
+   "być",
+   "jesteś",
+   "jestem",
+   "jest",
+   "było"
+  ],
+  [
+   "Kasia",
+   "Kasiu",
+   "Kasia"
+  ]
+ ],
  "turns": [
   {
    "num": 1,

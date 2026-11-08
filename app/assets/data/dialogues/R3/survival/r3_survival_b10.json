@@ -26,6 +26,18 @@
   "smacznego",
   "ej"
  ],
+ "inflect": [
+  [
+   "zmieniać",
+   "zmieniać",
+   "zmienia"
+  ],
+  [
+   "wracać",
+   "wracam",
+   "wraca"
+  ]
+ ],
  "tags": [
   "callback:r3_survival_b2"
  ],

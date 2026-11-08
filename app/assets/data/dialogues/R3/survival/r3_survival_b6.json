@@ -26,6 +26,20 @@
   "czekaj",
   "dobra"
  ],
+ "inflect": [
+  [
+   "bilet",
+   "bilety",
+   "biletów",
+   "biletu"
+  ],
+  [
+   "mieć",
+   "mamy",
+   "ma",
+   "mają"
+  ]
+ ],
  "cast": {
   "B": "man_m"
  },

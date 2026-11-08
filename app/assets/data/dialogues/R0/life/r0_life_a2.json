@@ -3,9 +3,9 @@
  "level": "R0",
  "island": "life",
  "kind": "short",
- "title": "내가 고칠게",
- "emoji": "🔧",
- "scene": "A 의 하숙방 수도꼭지가 샌다. 쿠바가 자신 있게 나선다",
+ "title": "정전의 아이스크림",
+ "emoji": "🍦",
+ "scene": "저녁, 하숙집 전체가 정전된다. 냉장고가 꺼지자 먹보 쿠바가 아이스크림 「구조」에 나선다",
  "speakers": {
   "A": "{name}",
   "B": "Kuba",
@@ -19,68 +19,74 @@
  "domain": [
   "life"
  ],
- "goal": "도와주기: Ja to zrobię · Na pewno? · No pewnie",
+ "goal": "동사 인칭 jem ↔ jesz · Nie ma + 생격(prądu)",
  "expressions": [
-  "no pewnie",
-  "spoko",
-  "serio?"
+  "ojej",
+  "spoko"
+ ],
+ "inflect": [
+  [
+   "jeść",
+   "jesz",
+   "jem"
+  ]
  ],
  "turns": [
   {
    "num": 1,
-   "speaker": "A",
-   "es": "Kubo, patrz. Tu jest woda.",
-   "rd": "쿠보, 파트슈. 투 예스트 보다.",
-   "ko": "쿠바, 봐. 여기 물이 있어.",
-   "note": "Tu jest = 여기 있다",
+   "speaker": "B",
+   "es": "Ojej! Nie ma prądu!",
+   "rd": "오예이! 니에 마 프롱두!",
+   "ko": "어! 전기 나갔어!",
+   "note": "Nie ma prądu = 전기가 없다(생격)",
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "surprised"
   },
   {
    "num": 2,
-   "speaker": "B",
-   "es": "Spoko. Ja to zrobię.",
-   "rd": "스포코. 야 토 즈로비에.",
-   "ko": "걱정 마. 내가 할게.",
-   "note": "Ja to zrobię = 내가 할게",
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "cheerful"
-  },
-  {
-   "num": 3,
    "speaker": "A",
-   "es": "Serio? Wiesz jak?",
-   "rd": "세리오? 비에슈 약?",
-   "ko": "확실해? 어떻게 하는지 알아?",
-   "note": "Wiesz jak? = 어떻게 하는지 알아?",
+   "es": "Lodówka nie działa. Lody!",
+   "rd": "로두프카 니에 지아와. 로디!",
+   "ko": "냉장고가 안 돼. 아이스크림!",
+   "note": "nie działa = 작동 안 한다",
    "tags": [],
    "twist": false,
    "flags": [],
    "emotion": "worried"
   },
   {
-   "num": 4,
+   "num": 3,
    "speaker": "B",
-   "es": "No pewnie. To proste.",
-   "rd": "노 페브니에. 토 프로스테.",
-   "ko": "당연하지. 간단해.",
-   "note": "No pewnie = 당연하지",
+   "es": "Spoko. Ja ratuję lody!",
+   "rd": "스포코. 야 라투예 로디!",
+   "ko": "걱정 마. 내가 아이스크림을 구한다!",
+   "note": "ratuję = 구한다",
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "excited"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Kuba! Jesz moje lody?!",
+   "rd": "쿠바! 예슈 모예 로디?!",
+   "ko": "쿠바! 내 아이스크림 먹는 거야?!",
+   "note": "jesz = 너는 먹는다",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi"
   },
   {
    "num": 5,
-   "speaker": "A",
-   "es": "Kubo! Wszędzie woda!",
-   "rd": "쿠보! 프솅지에 보다!",
-   "ko": "쿠바! 사방이 물이야!",
-   "note": "wszędzie = 어디에나",
+   "speaker": "C",
+   "es": "Kuba! Cały blok ma lody. Pomocy!",
+   "rd": "쿠바! 차위 블록 마 로디. 포모치!",
+   "ko": "쿠바! 건물 전체가 아이스크림 녹고 있어. 도와줘!",
+   "note": "Pomocy! = 도와줘!",
    "tags": [],
    "twist": true,
    "flags": [],
@@ -88,15 +94,15 @@
   },
   {
    "num": 6,
-   "speaker": "C",
-   "es": "Znowu ty, Kuba?",
-   "rd": "즈노부 티, 쿠바?",
-   "ko": "또 너냐, 쿠바?",
-   "note": "Znowu = 또",
+   "speaker": "B",
+   "es": "Już idę! Jem wszystko!",
+   "rd": "유슈 이데! 옘 프시스트코!",
+   "ko": "지금 가요! 다 먹을게요!",
+   "note": "jem = 나는 먹는다",
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "annoyed"
+   "emotion": "excited"
   }
  ],
  "region": "Kraków",

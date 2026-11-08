@@ -24,6 +24,18 @@
   "super",
   "Tak"
  ],
+ "inflect": [
+  [
+   "kochać",
+   "kocham",
+   "Kochasz"
+  ],
+  [
+   "kawa",
+   "kawę",
+   "Kawa"
+  ]
+ ],
  "turns": [
   {
    "num": 1,
@@ -76,10 +88,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "es": "Mnie? Już?",
-   "rd": "므니에? 유슈?",
-   "ko": "나를? 벌써?",
-   "note": null,
+   "es": "Kochasz mnie? Już?",
+   "rd": "코하슈 므니에? 유슈?",
+   "ko": "날 사랑한다고? 벌써?",
+   "note": "kocham → kochasz = 너는 사랑한다",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -88,10 +100,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "es": "Nie! Kawę kocham! Kawę!",
-   "rd": "니에! 카베 코함! 카베!",
-   "ko": "아니! 커피를 사랑한다고! 커피!",
-   "note": "kawę = 커피를(대격)",
+   "es": "Nie! Kawa! Kocham kawę!",
+   "rd": "니에! 카바! 코함 카베!",
+   "ko": "아니! 커피! 커피를 사랑한다고!",
+   "note": "kawa → kawę = 커피를(대격)",
    "tags": [],
    "twist": false,
    "flags": [],

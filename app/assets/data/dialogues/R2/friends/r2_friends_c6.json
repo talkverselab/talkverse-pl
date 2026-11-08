@@ -27,6 +27,18 @@
   "nie gadaj",
   "i co teraz?"
  ],
+ "inflect": [
+  [
+   "pieróg",
+   "pierogi",
+   "pierogach"
+  ],
+  [
+   "Kuba",
+   "Kuba",
+   "Kubie"
+  ]
+ ],
  "region": "Kraków",
  "variant": "pl_PL",
  "status": "draft",
@@ -94,9 +106,9 @@
   {
    "num": 5,
    "speaker": "B",
-   "es": "Mówi, że zna wszystkie dobre pierogi.",
-   "rd": "무비, 제 즈나 프시스트키에 도브레 피에로기.",
-   "ko": "맛있는 피에로기는 다 안대.",
+   "es": "Mówi, że wie wszystko o pierogach.",
+   "rd": "무비, 제 비에 프시스트코 오 피에로가흐.",
+   "ko": "피에로기에 대해선 다 안대.",
    "note": null,
    "tags": [],
    "twist": false,
@@ -193,9 +205,9 @@
   {
    "num": 12,
    "speaker": "B",
-   "es": "I co teraz? Już dałam serce.",
-   "rd": "이 초 테라스? 유슈 다왐 세르체.",
-   "ko": "이제 어떡해? 벌써 하트 눌렀는데.",
+   "es": "I co teraz? Już dałam Kubie serce.",
+   "rd": "이 초 테라스? 유슈 다왐 쿠비에 세르체.",
+   "ko": "이제 어떡해? 벌써 쿠바한테 하트 눌렀는데.",
    "note": null,
    "tags": [],
    "twist": false,

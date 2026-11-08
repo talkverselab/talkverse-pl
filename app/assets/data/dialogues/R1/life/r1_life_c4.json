@@ -77,10 +77,10 @@
   {
    "num": 4,
    "speaker": "B",
-   "es": "Za mamą?",
-   "rd": "자 마몽?",
-   "ko": "엄마가?",
-   "note": null,
+   "es": "Za mamą? Mama dzwoniła?",
+   "rd": "자 마몽? 마마 즈보니와?",
+   "ko": "엄마가? 엄마한테 전화 왔어?",
+   "note": "za mamą = 엄마가 그리워(조격)",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -119,10 +119,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "es": "Chodź. Robię ci pierogi.",
-   "rd": "호치. 로비에 치 피에로기.",
-   "ko": "와. 피에로기 해 줄게.",
-   "note": "ci = 너에게(여격)",
+   "es": "Chodź. Robię ci pierogi. Jak w domu.",
+   "rd": "호치. 로비에 치 피에로기. 약 브 도무.",
+   "ko": "와. 피에로기 해 줄게. 집에서처럼.",
+   "note": "w domu = 집에서(처소격)",
    "tags": [],
    "twist": true,
    "flags": [],
@@ -145,5 +145,17 @@
    "at": "23:15",
    "stamp": "🥹"
   }
+ ],
+ "inflect": [
+  [
+   "dom",
+   "domem",
+   "domu"
+  ],
+  [
+   "mama",
+   "mamą",
+   "mama"
+  ]
  ]
 }

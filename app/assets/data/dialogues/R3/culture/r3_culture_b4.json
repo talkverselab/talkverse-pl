@@ -25,6 +25,19 @@
   "proszę pana",
   "o rany"
  ],
+ "inflect": [
+  [
+   "lać",
+   "leją",
+   "leje",
+   "leję"
+  ],
+  [
+   "wszyscy",
+   "wszyscy",
+   "wszystkich"
+  ]
+ ],
  "cast": {
   "D": "man_y"
  },
@@ -180,9 +193,9 @@
   {
    "num": 13,
    "speaker": "A",
-   "es": "O rany! Pani też?!",
-   "rd": "오 라니! 파니 테슈?!",
-   "ko": "세상에! 할머니도요?!",
+   "es": "O rany! Pani też leje?!",
+   "rd": "오 라니! 파니 테슈 레예?!",
+   "ko": "세상에! 할머니도 물 부으세요?!",
    "note": null,
    "tags": [],
    "twist": false,
@@ -192,9 +205,9 @@
   {
    "num": 14,
    "speaker": "B",
-   "es": "A teraz ja. Wesołych Świąt!",
-   "rd": "아 테라스 야. 베소위흐 시피옹트!",
-   "ko": "자, 이제 내 차례. 즐거운 부활절!",
+   "es": "A teraz ja leję. Wesołych Świąt!",
+   "rd": "아 테라스 야 레예. 베소위흐 시피옹트!",
+   "ko": "자, 이제 내가 부을 차례. 즐거운 부활절!",
    "note": null,
    "tags": [],
    "twist": false,
@@ -202,7 +215,7 @@
    "segs": [
     [
      "teasing",
-     "A teraz ja."
+     "A teraz ja leję."
     ],
     [
      "excited",

@@ -26,6 +26,26 @@
   "ej",
   "patrz"
  ],
+ "inflect": [
+  [
+   "róża",
+   "róż",
+   "róże",
+   "różę"
+  ],
+  [
+   "Zofia",
+   "Zofia",
+   "Zofie",
+   "Zofiach"
+  ],
+  [
+   "mieć",
+   "masz",
+   "mam",
+   "mają"
+  ]
+ ],
  "cast": {
   "D": "woman_m"
  },

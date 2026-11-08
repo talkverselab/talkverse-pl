@@ -25,6 +25,23 @@
   "tęsknię",
   "sorry"
  ],
+ "inflect": [
+  [
+   "chleb",
+   "chleb",
+   "chleba"
+  ],
+  [
+   "ty",
+   "ciebie",
+   "tobą"
+  ],
+  [
+   "mieć",
+   "mam",
+   "masz"
+  ]
+ ],
  "region": "Kraków",
  "variant": "pl_PL",
  "status": "draft",
@@ -63,10 +80,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "es": "Nic. Tylko chleb. Dzięki!",
-   "rd": "니츠. 틸코 흐렙. 지엥키!",
-   "ko": "없어. 빵만. 땡큐!",
-   "note": null,
+   "es": "Nic. Tylko chleb. Bez chleba nie wracaj!",
+   "rd": "니츠. 틸코 흐렙. 베스 흐레바 니에 브라차이!",
+   "ko": "없어. 빵만. 빵 없이는 들어오지 마!",
+   "note": "bez chleba = 빵 없이(생격)",
    "tags": [],
    "twist": false,
    "flags": [],

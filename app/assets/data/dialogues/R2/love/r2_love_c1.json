@@ -25,6 +25,18 @@
   "serio?",
   "no to"
  ],
+ "inflect": [
+  [
+   "Kasia",
+   "Kasia",
+   "Kasi"
+  ],
+  [
+   "wiedzieć",
+   "wiem",
+   "wiesz"
+  ]
+ ],
  "turns": [
   {
    "num": 1,
@@ -85,9 +97,9 @@
   {
    "num": 5,
    "speaker": "B",
-   "es": "Serio? Nic?",
-   "rd": "세리오? 니츠?",
-   "ko": "진짜? 하나도?",
+   "es": "Serio? Nic nie wiesz?",
+   "rd": "세리오? 니츠 니에 비에슈?",
+   "ko": "진짜? 하나도 몰라?",
    "note": null,
    "tags": [],
    "twist": false,

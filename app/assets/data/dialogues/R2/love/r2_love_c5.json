@@ -24,6 +24,19 @@
   "dobra",
   "co jest"
  ],
+ "inflect": [
+  [
+   "spać",
+   "spać",
+   "śpię",
+   "śpij"
+  ],
+  [
+   "nudny",
+   "nudnego",
+   "nudne"
+  ]
+ ],
  "turns": [
   {
    "num": 1,
@@ -42,9 +55,9 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "Ja też nie. Co jest?",
-   "rd": "야 테슈 니에. 초 예스트?",
-   "ko": "나도. 무슨 일 있어?",
+   "es": "Ja też nie śpię. Co jest?",
+   "rd": "야 테슈 니에 시피에. 초 예스트?",
+   "ko": "나도 안 자. 무슨 일 있어?",
    "note": "co jest? = 무슨 일이야?",
    "tags": [],
    "twist": false,
@@ -112,9 +125,9 @@
   {
    "num": 7,
    "speaker": "B",
-   "es": "Masakra. Mów, mów.",
-   "rd": "마사크라. 무프, 무프.",
-   "ko": "최악이다. 계속해, 계속.",
+   "es": "Masakra. Nudne. Mów, mów.",
+   "rd": "마사크라. 누드네. 무프, 무프.",
+   "ko": "최악이다. 지루해. 계속해, 계속.",
    "note": "masakra = 끔찍해",
    "tags": [],
    "twist": false,

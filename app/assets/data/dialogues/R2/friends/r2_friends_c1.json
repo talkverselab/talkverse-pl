@@ -24,6 +24,29 @@
   "no pewnie",
   "nic"
  ],
+ "inflect": [
+  [
+   "babcia",
+   "babcia",
+   "babciu",
+   "babcię"
+  ],
+  [
+   "robić",
+   "robisz",
+   "robię"
+  ],
+  [
+   "mieć",
+   "mam",
+   "ma"
+  ],
+  [
+   "cały",
+   "cały",
+   "całą"
+  ]
+ ],
  "region": "Kraków",
  "variant": "pl_PL",
  "status": "draft",
@@ -154,9 +177,9 @@
   {
    "num": 9,
    "speaker": "C",
-   "es": "TO DOBRZE. TO PIEROGI U MNIE. DLA WSZYSTKICH STĄD.",
-   "rd": "토 도브제. 토 피에로기 우 므니에. 들라 프시스트키흐 스통트.",
-   "ko": "잘됐네. 그럼 우리 집에서 피에로기다. 여기 있는 사람 전부.",
+   "es": "TO DOBRZE. ROBIĘ U MNIE PIEROGI. DLA WSZYSTKICH STĄD.",
+   "rd": "토 도브제. 로비에 우 므니에 피에로기. 들라 프시스트키흐 스통트.",
+   "ko": "잘됐네. 그럼 우리 집에서 피에로기 만든다. 여기 있는 사람 전부.",
    "note": null,
    "tags": [],
    "twist": false,
@@ -196,9 +219,9 @@
   {
    "num": 12,
    "speaker": "B",
-   "es": "No. Teraz znasz moją rodzinę.",
-   "rd": "노. 테라스 즈나슈 모용 로지네.",
-   "ko": "응. 이제 우리 가족 알겠지.",
+   "es": "No. Teraz znasz moją babcię.",
+   "rd": "노. 테라스 즈나슈 모용 바프치에.",
+   "ko": "응. 이제 우리 할머니 알겠지.",
    "note": null,
    "tags": [],
    "twist": false,

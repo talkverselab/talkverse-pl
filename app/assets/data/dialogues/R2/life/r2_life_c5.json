@@ -24,13 +24,25 @@
   "serio?",
   "spoko"
  ],
+ "inflect": [
+  [
+   "śnieg",
+   "śnieg",
+   "śniegu"
+  ],
+  [
+   "dom",
+   "domu",
+   "dom"
+  ]
+ ],
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "es": "Hej! Chodź przed dom! Szybko!",
-   "rd": "헤이! 호치 프셰트 돔! 시프코!",
-   "ko": "야! 집 앞으로 나와! 빨리!",
+   "es": "Hej! Wyjdź z domu! Szybko!",
+   "rd": "헤이! 비이치 즈 도무! 시프코!",
+   "ko": "야! 집 밖으로 나와! 빨리!",
    "note": null,
    "tags": [],
    "twist": false,
@@ -71,9 +83,9 @@
   {
    "num": 4,
    "speaker": "A",
-   "es": "Jestem. Gdzie ty?",
-   "rd": "예스템. 그지에 티?",
-   "ko": "왔어. 너 어디야?",
+   "es": "Jestem. Ile tu śniegu! Gdzie ty?",
+   "rd": "예스템. 일레 투 시니에구! 그지에 티?",
+   "ko": "왔어. 눈 진짜 많다! 너 어디야?",
    "note": null,
    "tags": [],
    "twist": false,

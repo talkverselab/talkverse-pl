@@ -24,6 +24,13 @@
   "dzięki",
   "spoko"
  ],
+ "inflect": [
+  [
+   "pączek",
+   "pączka",
+   "pączki"
+  ]
+ ],
  "turns": [
   {
    "num": 1,
@@ -84,10 +91,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "es": "Spoko. Biorę wszystkie.",
-   "rd": "스포코. 비오레 프시스트키에.",
-   "ko": "오케이. 다 산다.",
-   "note": "wszystkie = 전부",
+   "es": "Spoko. Biorę wszystkie pączki.",
+   "rd": "스포코. 비오레 프시스트키에 퐁치키.",
+   "ko": "오케이. 퉁치키 다 산다.",
+   "note": "pączka → pączki(복수)",
    "tags": [],
    "twist": true,
    "flags": [],

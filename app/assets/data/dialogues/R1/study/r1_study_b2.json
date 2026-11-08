@@ -129,5 +129,18 @@
  "status": "draft",
  "review": {
   "claude_draft": "2026-11-08 Opus"
- }
+ },
+ "inflect": [
+  [
+   "test",
+   "testem",
+   "test"
+  ],
+  [
+   "ja",
+   "mi",
+   "mnie",
+   "mną"
+  ]
+ ]
 }

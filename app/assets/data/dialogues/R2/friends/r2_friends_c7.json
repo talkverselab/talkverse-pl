@@ -24,6 +24,18 @@
   "czekaj",
   "jasne"
  ],
+ "inflect": [
+  [
+   "fryzura",
+   "fryzurę",
+   "fryzura"
+  ],
+  [
+   "myśleć",
+   "myślisz",
+   "myśli"
+  ]
+ ],
  "region": "Kraków",
  "variant": "pl_PL",
  "status": "draft",
@@ -133,9 +145,9 @@
   {
    "num": 8,
    "speaker": "A",
-   "es": "Jest tak źle?",
-   "rd": "예스트 탁 즈레?",
-   "ko": "그렇게 별로야?",
+   "es": "Ta fryzura jest aż tak zła?",
+   "rd": "타 프리주라 예스트 아슈 탁 즈와?",
+   "ko": "이 머리 그렇게 별로야?",
    "note": null,
    "tags": [],
    "twist": false,
@@ -147,9 +159,9 @@
   {
    "num": 9,
    "speaker": "B",
-   "es": "Sorry! Mama mówi, że jest fajna.",
-   "rd": "소르리! 마마 무비, 제 예스트 파이나.",
-   "ko": "미안! 엄마가 괜찮대.",
+   "es": "Sorry! Mama myśli, że jest fajna.",
+   "rd": "소르리! 마마 미시리, 제 예스트 파이나.",
+   "ko": "미안! 엄마는 괜찮은 것 같대.",
    "note": null,
    "tags": [],
    "twist": false,

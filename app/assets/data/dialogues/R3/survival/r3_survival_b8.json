@@ -28,6 +28,18 @@
   "patrz",
   "czekaj"
  ],
+ "inflect": [
+  [
+   "jeść",
+   "jem",
+   "je"
+  ],
+  [
+   "żurek",
+   "żurek",
+   "żurki"
+  ]
+ ],
  "cast": {
   "B": "woman_o",
   "D": "babcia"
@@ -88,9 +100,9 @@
   {
    "num": 5,
    "speaker": "C",
-   "es": "A ja to samo, ale podwójne. I kompot.",
-   "rd": "아 야 토 사모, 알레 포드부이네. 이 콤포트.",
-   "ko": "난 같은 거 곱빼기로. 그리고 콤포트.",
+   "es": "A ja to samo, ale podwójne. Dwa żurki i kompot.",
+   "rd": "아 야 토 사모, 알레 포드부이네. 드바 주르키 이 콤포트.",
+   "ko": "난 같은 거 곱빼기로. 주레크 두 개랑 콤포트.",
    "note": null,
    "tags": [],
    "twist": false,

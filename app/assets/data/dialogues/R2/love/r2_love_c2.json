@@ -25,6 +25,23 @@
   "o matko",
   "na razie"
  ],
+ "inflect": [
+  [
+   "Kasia",
+   "Kasia",
+   "Kasiu"
+  ],
+  [
+   "powiedzieć",
+   "powiedzieć",
+   "powiedz"
+  ],
+  [
+   "jutro",
+   "jutro",
+   "jutra"
+  ]
+ ],
  "turns": [
   {
    "num": 1,

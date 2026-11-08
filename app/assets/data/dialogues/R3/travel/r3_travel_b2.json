@@ -24,6 +24,24 @@
   "o matko",
   "przepraszam"
  ],
+ "inflect": [
+  [
+   "bilet",
+   "bilety",
+   "bilet"
+  ],
+  [
+   "kanar",
+   "kanar",
+   "kanary",
+   "kanarze"
+  ],
+  [
+   "turysta",
+   "turystą",
+   "turysto"
+  ]
+ ],
  "cast": {
   "C": "man_m"
  },

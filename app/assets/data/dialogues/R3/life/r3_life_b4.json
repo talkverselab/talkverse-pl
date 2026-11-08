@@ -26,6 +26,20 @@
   "o matko",
   "chwila"
  ],
+ "inflect": [
+  [
+   "pies",
+   "pies",
+   "psa",
+   "psy",
+   "psów"
+  ],
+  [
+   "wracać",
+   "wracają",
+   "wracamy"
+  ]
+ ],
  "cast": {
   "C": "man_m",
   "D": "woman_y"
@@ -206,9 +220,9 @@
   {
    "num": 14,
    "speaker": "B",
-   "es": "Halo? Wszystko dobrze? Burek zjadł, śpi?",
-   "rd": "할로? 프시스트코 도브제? 부렉 즈야드우, 시피?",
-   "ko": "여보세요? 다 괜찮아? 부레크 밥 먹고 자나?",
+   "es": "Halo? Wszystko dobrze? Wracamy jutro rano. Burek zjadł, śpi?",
+   "rd": "할로? 프시스트코 도브제? 브라차미 유트로 라노. 부렉 즈야드우, 시피?",
+   "ko": "여보세요? 다 괜찮아? 우리 내일 아침에 돌아가. 부레크 밥 먹고 자나?",
    "note": null,
    "tags": [],
    "twist": false,

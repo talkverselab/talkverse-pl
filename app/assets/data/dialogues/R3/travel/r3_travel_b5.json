@@ -25,6 +25,20 @@
   "spoko",
   "smacznego"
  ],
+ "inflect": [
+  [
+   "jeść",
+   "jadłem",
+   "je",
+   "jeść",
+   "jedzą"
+  ],
+  [
+   "zupa",
+   "zupą",
+   "zupę"
+  ]
+ ],
  "cast": {
   "C": "woman_o"
  },

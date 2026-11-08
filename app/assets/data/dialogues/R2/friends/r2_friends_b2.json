@@ -26,6 +26,20 @@
   "o matko",
   "spoko"
  ],
+ "inflect": [
+  [
+   "robić",
+   "robię",
+   "robić",
+   "robisz"
+  ],
+  [
+   "pieróg",
+   "pierogi",
+   "pierogów",
+   "pieróg"
+  ]
+ ],
  "region": "Kraków",
  "variant": "pl_PL",
  "status": "draft",
@@ -72,9 +86,9 @@
   {
    "num": 4,
    "speaker": "A",
-   "es": "Ok. Ile ich zrobić?",
-   "rd": "옥. 일레 이흐 즈로비치?",
-   "ko": "오케이. 몇 개 만들어?",
+   "es": "Ok. Ile pierogów zrobić?",
+   "rd": "옥. 일레 피에로구프 즈로비치?",
+   "ko": "오케이. 피에로기 몇 개 만들어?",
    "note": null,
    "tags": [],
    "twist": false,
@@ -144,9 +158,9 @@
   {
    "num": 10,
    "speaker": "C",
-   "es": "No dobra. A ten jest z czym?",
-   "rd": "노 도브라. 아 텐 예스트 스 침?",
-   "ko": "그래 알았어. 그럼 이건 뭐 들었어?",
+   "es": "No dobra. A ten pieróg jest z czym?",
+   "rd": "노 도브라. 아 텐 피에룩 예스트 스 침?",
+   "ko": "그래 알았어. 그럼 이 피에로기는 뭐 들었어?",
    "note": null,
    "tags": [],
    "twist": false,

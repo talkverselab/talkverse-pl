@@ -24,6 +24,24 @@
   "spoko",
   "czekaj"
  ],
+ "inflect": [
+  [
+   "podłoga",
+   "podłoga",
+   "podłodze"
+  ],
+  [
+   "pies",
+   "psy",
+   "psami"
+  ],
+  [
+   "spać",
+   "śpi",
+   "spać",
+   "śpią"
+  ]
+ ],
  "cast": {
   "C": "man_o"
  },

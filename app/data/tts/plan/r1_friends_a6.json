@@ -7,24 +7,24 @@
   "1": {
    "segs": [
     [
-     "excited",
-     "Chwila! Weź moją zapiekankę."
+     "surprised",
+     "Hej! Ty... jesteś smokiem?"
     ]
    ]
   },
   "2": {
    "segs": [
     [
-     "neutral",
-     "Spoko. A ty gdzie?"
+     "flustered",
+     "Mówiłaś: Juwenalia, przebranie!"
     ]
    ]
   },
   "3": {
    "segs": [
     [
-     "teasing",
-     "Zaraz jestem. Tylko nikomu jej nie daj!"
+     "tsukkomi",
+     "Mówiłam: mały kapelusz. Nie smok!"
     ]
    ]
   },
@@ -32,39 +32,39 @@
    "segs": [
     [
      "cheerful",
-     "Jasne. Nikomu, mówię serio."
+     "Za późno. Patrz, każdy robi zdjęcie."
     ]
    ]
   },
   "5": {
    "segs": [
     [
-     "cheerful",
-     "Jestem! Daj moją zapiekankę."
+     "worried",
+     "Czekaj... ten chłopak idzie za tobą."
     ]
    ]
   },
   "6": {
    "segs": [
     [
-     "stiff",
-     "Słuchaj... tu jest taki jeden gołąb. Tylko jeden."
+     "surprised",
+     "I ta dziewczyna. I pies. I cała ulica!"
     ]
    ]
   },
   "7": {
    "segs": [
     [
-     "annoyed",
-     "No i co? Jeden gołąb to nic."
+     "shout",
+     "Telewizja! Machaj łapą, smoku!"
     ]
    ]
   },
   "8": {
    "segs": [
     [
-     "flustered",
-     "Patrz za siebie. Teraz jest ich cały Rynek."
+     "amused",
+     "Dobra. Smok idzie do Wisły."
     ]
    ]
   }

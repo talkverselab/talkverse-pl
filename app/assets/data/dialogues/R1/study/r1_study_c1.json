@@ -100,10 +100,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "es": "Wojtek... teraz każdy chce zdjęcie.",
-   "rd": "보이텍... 테라스 카즈디 흐체 즈디엥치에.",
-   "ko": "보이텍… 이제 다들 사진 달래.",
-   "note": null,
+   "es": "Wojtek... teraz każdy pisze o zdjęciu.",
+   "rd": "보이텍... 테라스 카즈디 피셰 오 즈드옝치우.",
+   "ko": "보이텍… 이제 다들 사진 얘기만 해.",
+   "note": "o zdjęciu = 사진에 대해(처소격)",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -145,5 +145,17 @@
  "status": "draft",
  "review": {
   "claude_draft": "2026-11-08 Opus"
- }
+ },
+ "inflect": [
+  [
+   "zdjęcie",
+   "zdjęcie",
+   "zdjęciu"
+  ],
+  [
+   "mieć",
+   "ma",
+   "mam"
+  ]
+ ]
 }

@@ -25,6 +25,18 @@
   "No i co",
   "zostaw"
  ],
+ "inflect": [
+  [
+   "zdjęcie",
+   "zdjęcie",
+   "zdjęciu"
+  ],
+  [
+   "mówić",
+   "mówiłaś",
+   "mówiłam"
+  ]
+ ],
  "turns": [
   {
    "num": 1,

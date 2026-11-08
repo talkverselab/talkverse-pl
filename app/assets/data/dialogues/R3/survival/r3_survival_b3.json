@@ -27,6 +27,23 @@
   "co tam?",
   "co ty?"
  ],
+ "inflect": [
+  [
+   "kawa",
+   "kawy",
+   "kawę"
+  ],
+  [
+   "mówić",
+   "mówię",
+   "mówić"
+  ],
+  [
+   "chcieć",
+   "chce",
+   "chciałem"
+  ]
+ ],
  "cast": {
   "C": "woman_m"
  },

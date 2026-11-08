@@ -25,6 +25,19 @@
   "wiesz co?",
   "spoko"
  ],
+ "inflect": [
+  [
+   "mówić",
+   "mówiłam",
+   "mówiłaś"
+  ],
+  [
+   "leżeć",
+   "leżę",
+   "leżysz",
+   "leży"
+  ]
+ ],
  "region": "Kraków",
  "variant": "pl_PL",
  "status": "draft",
@@ -105,9 +118,9 @@
   {
    "num": 6,
    "speaker": "A",
-   "es": "Serio? Wszystko dobrze?",
-   "rd": "세리오? 프시스트코 도브제?",
-   "ko": "진짜? 괜찮아?",
+   "es": "Serio? Leżysz? Wszystko dobrze?",
+   "rd": "세리오? 레지슈? 프시스트코 도브제?",
+   "ko": "진짜? 누워 있어? 괜찮아?",
    "note": null,
    "tags": [],
    "twist": false,

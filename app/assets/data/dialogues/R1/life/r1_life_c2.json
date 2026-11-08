@@ -24,6 +24,18 @@
   "spoko",
   "i co teraz?"
  ],
+ "inflect": [
+  [
+   "odebrać",
+   "odbierzesz",
+   "odebrałem"
+  ],
+  [
+   "ziemniaki",
+   "ziemniaki",
+   "ziemniaków"
+  ]
+ ],
  "region": "Kraków",
  "variant": "pl_PL",
  "status": "draft",
@@ -108,10 +120,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "es": "To wszystko ziemniaki?!",
-   "rd": "토 프시스트코 지엠니아키?!",
-   "ko": "이게 전부 감자야?!",
-   "note": null,
+   "es": "Tyle ziemniaków?!",
+   "rd": "틸레 지엠니아쿠프?!",
+   "ko": "감자가 이렇게 많아?!",
+   "note": "tyle + 생격 복수: ziemniaków",
    "tags": [],
    "twist": false,
    "flags": [],

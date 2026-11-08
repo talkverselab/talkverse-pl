@@ -130,10 +130,10 @@
   {
    "num": 8,
    "speaker": "A",
-   "es": "W lustro? Czekaj... ja?",
-   "rd": "브 루스트로? 체카이... 야?",
-   "ko": "거울? 잠깐… 나?",
-   "note": null,
+   "es": "W lustrze? Czekaj... ja?",
+   "rd": "브 루스트셰? 체카이... 야?",
+   "ko": "거울 속에? 잠깐… 나?",
+   "note": "w lustrze = 거울 속에(처소격)",
    "tags": [],
    "twist": false,
    "flags": [
@@ -141,5 +141,17 @@
    ],
    "emotion": "flustered"
   }
+ ],
+ "inflect": [
+  [
+   "lustro",
+   "lustro",
+   "lustrze"
+  ],
+  [
+   "mówić",
+   "mów",
+   "mówi"
+  ]
  ]
 }

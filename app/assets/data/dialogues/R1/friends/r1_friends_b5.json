@@ -3,9 +3,9 @@
  "level": "R1",
  "island": "friends",
  "kind": "long",
- "title": "덥다는 말",
- "emoji": "🍲",
- "scene": "카시아 할머니 집 부엌. 수프를 계속 받던 A 가 덥다고 말하려다 엉뚱한 말을 한다",
+ "title": "배불러 = 지긋지긋해",
+ "emoji": "🍓",
+ "scene": "카시아 할머니의 주말농장(działka). 할머니가 딴 딸기를 계속 입에 넣어 준다",
  "speakers": {
   "A": "{name}",
   "B": "Kasia",
@@ -19,10 +19,22 @@
  "domain": [
   "friends"
  ],
- "goal": "격 골격: zupy(부분 생격) · jestem gorący ≠ gorąco mi(여격)",
+ "goal": "격 골격: truskawka → truskawkę(대격) · Mam dość(질렸어) ≠ najadłem się(배불러)",
  "expressions": [
-  "nic nie szkodzi",
-  "o matko"
+  "o matko",
+  "no"
+ ],
+ "inflect": [
+  [
+   "truskawka",
+   "truskawka",
+   "truskawkę"
+  ],
+  [
+   "mieć",
+   "masz",
+   "mam"
+  ]
  ],
  "cast": {
   "C": "babcia"
@@ -31,10 +43,10 @@
   {
    "num": 1,
    "speaker": "C",
-   "es": "Jeszcze zupy? Jeszcze trochę?",
-   "rd": "예슈체 주피? 예슈체 트로헤?",
-   "ko": "수프 더 줄까? 조금만 더?",
-   "note": "zupy = 수프를 좀(부분 생격)",
+   "es": "Masz! Truskawka prosto z działki.",
+   "rd": "마슈! 트루스카프카 프로스토 즈 지아우키.",
+   "ko": "자! 밭에서 바로 딴 딸기야.",
+   "note": "prosto z działki = 밭에서 바로",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -43,94 +55,95 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "Dziękuję, ale już mam dużo.",
-   "rd": "지엥쿠예, 알레 유슈 맘 두조.",
-   "ko": "감사합니다, 근데 벌써 많이 먹었어요.",
+   "es": "Mmm! Słodka! Dziękuję!",
+   "rd": "음! 스워트카! 지엥쿠예!",
+   "ko": "음! 달아요! 감사합니다!",
    "note": null,
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "cheerful",
+   "rd_manual": true
   },
   {
    "num": 3,
+   "speaker": "B",
+   "es": "Uważaj. Babcia nie przestanie.",
+   "rd": "우바자이. 바프치아 니에 프셰스타니에.",
+   "ko": "조심해. 할머니 안 멈추셔.",
+   "note": "Uważaj = 조심해",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 4,
    "speaker": "C",
-   "es": "Dużo? To nic! Masz jeszcze.",
-   "rd": "두조? 토 니츠! 마슈 예슈체.",
-   "ko": "많이? 그게 무슨! 더 먹어.",
-   "note": null,
+   "es": "No, jeszcze jedną truskawkę?",
+   "rd": "노, 예슈체 예드농 트루스카프케?",
+   "ko": "자, 딸기 하나 더?",
+   "note": "truskawkę = 딸기를(대격)",
    "tags": [],
    "twist": false,
    "flags": [],
    "emotion": "gentle"
   },
   {
-   "num": 4,
-   "speaker": "B",
-   "es": "Babcia zawsze tak. Nie mów nie.",
-   "rd": "바프치아 자프셰 탁. 니에 무프 니에.",
-   "ko": "할머니는 늘 이래. 싫다고 하지 마.",
-   "note": "Nie mów = 말하지 마",
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "amused"
-  },
-  {
    "num": 5,
-   "speaker": "C",
-   "es": "Wszystko dobrze? Jesteś taki... inny.",
-   "rd": "프시스트코 도브제? 예스테시 타키... 인니.",
-   "ko": "괜찮니? 얼굴이 좀… 이상한데.",
-   "note": null,
-   "tags": [
-    "gender_m"
-   ],
-   "twist": false,
+   "speaker": "A",
+   "es": "Nie, dziękuję. Mam dość!",
+   "rd": "니에, 지엥쿠예. 맘 도시치!",
+   "ko": "아니요, 괜찮아요. 지긋지긋해요!(=배불러요 하려다)",
+   "note": "Mam dość = 질렸다, 지긋지긋하다",
+   "tags": [],
+   "twist": true,
    "flags": [],
-   "emotion": "worried",
-   "es_f": "Wszystko dobrze? Jesteś taka... inna.",
-   "rd_f": "프시스트코 도브제? 예스테시 타카... 인나."
+   "emotion": "cheerful"
   },
   {
    "num": 6,
-   "speaker": "A",
-   "es": "Bo jestem bardzo gorący!",
-   "rd": "보 예스템 바르조 고롱치!",
-   "ko": "제가 너무 뜨거워서요!(=섹시해서요!)",
-   "note": "jestem gorący = (사람이) 섹시하다 / 덥다는 gorąco mi",
-   "tags": [
-    "gender_m"
-   ],
-   "twist": true,
+   "speaker": "C",
+   "es": "Dość? Mnie masz dość?!",
+   "rd": "도시치? 므니에 마슈 도시치?!",
+   "ko": "지긋지긋해? 내가 지긋지긋하다고?!",
+   "note": "Mnie masz dość = 나한테 질렸다(생격)",
+   "tags": [],
+   "twist": false,
    "flags": [],
-   "emotion": "flustered",
-   "es_f": "Bo jestem bardzo gorąca!",
-   "rd_f": "보 예스템 바르조 고롱차!"
+   "emotion": "shout"
   },
   {
    "num": 7,
    "speaker": "B",
-   "es": "O matko! Mówi się: gorąco mi!",
-   "rd": "오 마트코! 무비 시엥 고롱초 미!",
-   "ko": "맙소사! '나 더워'라고 해야지!",
-   "note": "gorąco mi = 나 더워(여격 mi)",
-   "tags": [],
+   "es": "O matko! Mówi się: najadłem się!",
+   "rd": "오 마트코! 무비 시엥 나야드웸 시엥!",
+   "ko": "맙소사! '배불러요'라고 해야지!",
+   "note": "najadłem się = 배부르게 먹었다",
+   "tags": [
+    "gender_m"
+   ],
    "twist": false,
    "flags": [],
-   "emotion": "tsukkomi"
+   "emotion": "tsukkomi",
+   "es_f": "O matko! Mówi się: najadłam się!",
+   "rd_f": "오 마트코! 무비 시엥 나야드왐 시엥!"
   },
   {
    "num": 8,
    "speaker": "C",
-   "es": "Nic nie szkodzi. Ja też taka byłam.",
-   "rd": "니츠 니에 슈코지. 야 테슈 타카 비왐.",
-   "ko": "괜찮아. 나도 왕년엔 그랬지.",
-   "note": null,
-   "tags": [],
+   "es": "Najadłeś się? To teraz łopata. Tam.",
+   "rd": "나야드웨시 시엥? 토 테라스 워파타. 탐.",
+   "ko": "배부르다고? 그럼 이제 삽이다. 저기.",
+   "note": "łopata = 삽",
+   "tags": [
+    "gender_m"
+   ],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "teasing",
+   "es_f": "Najadłaś się? To teraz łopata. Tam.",
+   "rd_f": "나야드와시 시엥? 토 테라스 워파타. 탐."
   }
  ],
  "region": "Kraków",

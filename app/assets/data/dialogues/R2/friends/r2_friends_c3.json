@@ -25,6 +25,24 @@
   "dam radę",
   "patrz"
  ],
+ "inflect": [
+  [
+   "dać",
+   "dam",
+   "dasz",
+   "daj"
+  ],
+  [
+   "zapiekanka",
+   "zapiekankę",
+   "zapiekanka"
+  ],
+  [
+   "być",
+   "jestem",
+   "jesteś"
+  ]
+ ],
  "region": "Kraków",
  "variant": "pl_PL",
  "status": "draft",
@@ -105,9 +123,9 @@
   {
    "num": 6,
    "speaker": "A",
-   "es": "Wszystko. I jestem głodny.",
-   "rd": "프시스트코. 이 예스템 그워드니.",
-   "ko": "전부. 그리고 배고파.",
+   "es": "Wszystko. I jestem głodny. Chcę zapiekankę.",
+   "rd": "프시스트코. 이 예스템 그워드니. 흐체 자피에칸케.",
+   "ko": "전부. 그리고 배고파. 자피에칸카 먹고 싶다.",
    "note": null,
    "tags": [
     "gender_m"
@@ -115,10 +133,10 @@
    "twist": false,
    "flags": [],
    "emotion": "sad",
-   "es_f": "Wszystko. I jestem głodna.",
+   "es_f": "Wszystko. I jestem głodna. Chcę zapiekankę.",
    "at": "02:01",
    "ui": "bubble",
-   "rd_f": "프시스트코. 이 예스템 그워드나."
+   "rd_f": "프시스트코. 이 예스템 그워드나. 흐체 자피에칸케."
   },
   {
    "num": 7,

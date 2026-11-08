@@ -24,6 +24,23 @@
   "patrz",
   "zaraz"
  ],
+ "inflect": [
+  [
+   "kawa",
+   "kawa",
+   "kawy"
+  ],
+  [
+   "mleko",
+   "mlekiem",
+   "mleko"
+  ],
+  [
+   "piana",
+   "piany",
+   "piana"
+  ]
+ ],
  "turns": [
   {
    "num": 1,

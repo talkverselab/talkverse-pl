@@ -7,58 +7,82 @@
   "1": {
    "segs": [
     [
-     "cheerful",
-     "Jeszcze trochę! Zaraz będzie super."
+     "excited",
+     "Patrz! Zamek na skale!"
     ]
    ]
   },
   "2": {
    "segs": [
     [
-     "tsukkomi",
-     "To samo mówisz cały dzień."
+     "worried",
+     "Super. Ale czekaj... moja kurtka."
     ]
    ]
   },
   "3": {
    "segs": [
     [
-     "gentle",
-     "Spoko. Chcesz coś?"
-    ]
-   ]
-  },
-  "4": {
-   "segs": [
-    [
-     "annoyed",
-     "Nie. Jestem bardzo gorący."
+     "cheerful",
+     "Głodny jesteś? Mam kanapkę."
     ]
    ],
    "f": {
     "segs": [
      [
-      "annoyed",
-      "Nie. Jestem bardzo gorąca."
+      "cheerful",
+      "Głodna jesteś? Mam kanapkę."
      ]
     ]
    }
   },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Nie! Zamek nie działa!"
+    ]
+   ]
+  },
   "5": {
    "segs": [
     [
-     "amused",
-     "Hahaha! Wiem, że jesteś. Ale mówi się: gorąco mi."
+     "surprised",
+     "Zamek? Stoi tu od zawsze!"
     ]
    ]
   },
   "6": {
    "segs": [
     [
-     "flustered",
-     "Gorąco mi! Ojej, i teraz wstyd mi."
+     "tsukkomi",
+     "Nie ten zamek! Ten w kurtce!"
     ]
    ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Aha. To może kanapka pomoże?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "tsukkomi",
+     "Kuba! Zimno mi, nie jestem głodny!"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "tsukkomi",
+      "Kuba! Zimno mi, nie jestem głodna!"
+     ]
+    ]
+   }
   }
  }
 }

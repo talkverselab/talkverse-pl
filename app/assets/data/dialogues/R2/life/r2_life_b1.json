@@ -26,6 +26,23 @@
   "smacznego",
   "dobra"
  ],
+ "inflect": [
+  [
+   "pieróg",
+   "pierogi",
+   "pierogów"
+  ],
+  [
+   "mówić",
+   "mówisz",
+   "mówię"
+  ],
+  [
+   "ty",
+   "ty",
+   "ciebie"
+  ]
+ ],
  "turns": [
   {
    "num": 1,
@@ -42,9 +59,9 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "Dobra. Ale trochę, jestem po obiedzie.",
-   "rd": "도브라. 알레 트로헤, 예스템 포 오비에지에.",
-   "ko": "알았어. 근데 조금만, 나 점심 먹었어.",
+   "es": "Dobra. Nic nie mówię. Ale trochę, jestem po obiedzie.",
+   "rd": "도브라. 니츠 니에 무비에. 알레 트로헤, 예스템 포 오비에지에.",
+   "ko": "알았어. 아무 말 안 할게. 근데 조금만, 나 점심 먹었어.",
    "note": "po obiedzie = 점심 먹은 뒤",
    "tags": [],
    "twist": false,
@@ -66,9 +83,9 @@
   {
    "num": 4,
    "speaker": "A",
-   "es": "Kubo, to już dużo.",
-   "rd": "쿠보, 토 유슈 두조.",
-   "ko": "쿠바, 그거면 충분해.",
+   "es": "Kubo, to już dużo pierogów.",
+   "rd": "쿠보, 토 유슈 두조 피에로구프.",
+   "ko": "쿠바, 피에로기 벌써 많아.",
    "note": "Kubo = 쿠바(부르는 꼴)",
    "tags": [],
    "twist": false,

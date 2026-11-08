@@ -147,5 +147,22 @@
    "ui": "bubble",
    "at": "19:10"
   }
+ ],
+ "inflect": [
+  [
+   "Ola",
+   "Ola",
+   "Olu"
+  ],
+  [
+   "Kasia",
+   "Kasia",
+   "Kasiu"
+  ],
+  [
+   "mieć",
+   "masz",
+   "mam"
+  ]
  ]
 }

@@ -9,81 +9,81 @@
    "segs": [
     [
      "cheerful",
-     "Jeszcze zupy? Jeszcze trochę?"
+     "Masz! Truskawka prosto z działki."
     ]
    ]
   },
   "2": {
    "segs": [
     [
-     "polite",
-     "Dziękuję, ale już mam dużo."
+     "cheerful",
+     "Mmm! Słodka! Dziękuję!"
     ]
    ]
   },
   "3": {
    "segs": [
     [
-     "gentle",
-     "Dużo? To nic! Masz jeszcze."
+     "amused",
+     "Uważaj. Babcia nie przestanie."
     ]
    ]
   },
   "4": {
    "segs": [
     [
-     "amused",
-     "Babcia zawsze tak. Nie mów nie."
+     "gentle",
+     "No, jeszcze jedną truskawkę?"
     ]
    ]
   },
   "5": {
    "segs": [
     [
-     "worried",
-     "Wszystko dobrze? Jesteś taki... inny."
+     "cheerful",
+     "Nie, dziękuję. Mam dość!"
     ]
-   ],
-   "f": {
-    "segs": [
-     [
-      "worried",
-      "Wszystko dobrze? Jesteś taka... inna."
-     ]
-    ]
-   }
+   ]
   },
   "6": {
    "segs": [
     [
-     "flustered",
-     "Bo jestem bardzo gorący!"
+     "shout",
+     "Dość? Mnie masz dość?!"
     ]
-   ],
-   "f": {
-    "segs": [
-     [
-      "flustered",
-      "Bo jestem bardzo gorąca!"
-     ]
-    ]
-   }
+   ]
   },
   "7": {
    "segs": [
     [
      "tsukkomi",
-     "O matko! Mówi się: gorąco mi!"
+     "O matko! Mówi się: najadłem się!"
     ]
-   ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "tsukkomi",
+      "O matko! Mówi się: najadłam się!"
+     ]
+    ]
+   }
   },
   "8": {
    "segs": [
     [
-     "amused",
-     "Nic nie szkodzi. Ja też taka byłam."
+     "teasing",
+     "Najadłeś się? To teraz łopata. Tam."
     ]
-   ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "teasing",
+      "Najadłaś się? To teraz łopata. Tam."
+     ]
+    ]
+   }
   }
  }
 }

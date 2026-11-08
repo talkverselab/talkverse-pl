@@ -130,10 +130,10 @@
   {
    "num": 8,
    "speaker": "A",
-   "es": "Teraz chyba dam radę.",
-   "rd": "테라스 히바 담 라데.",
-   "ko": "이제 해낼 수 있을 것 같아.",
-   "note": "dam radę = 해낼 수 있어",
+   "es": "Z zapiekanką chyba dam radę.",
+   "rd": "즈 자피에칸콩 히바 담 라데.",
+   "ko": "자피에칸카 있으면 해낼 수 있을 것 같아.",
+   "note": "z zapiekanką = 자피에칸카랑(조격)",
    "tags": [],
    "twist": false,
    "flags": [
@@ -141,5 +141,22 @@
    ],
    "emotion": "gentle"
   }
+ ],
+ "inflect": [
+  [
+   "mieć",
+   "mam",
+   "masz"
+  ],
+  [
+   "zapiekanka",
+   "zapiekanka",
+   "zapiekanką"
+  ],
+  [
+   "ty",
+   "ciebie",
+   "cię"
+  ]
  ]
 }

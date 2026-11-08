@@ -24,6 +24,24 @@
   "czekaj",
   "co?"
  ],
+ "inflect": [
+  [
+   "Kuba",
+   "Kubo",
+   "Kuba"
+  ],
+  [
+   "Jakub",
+   "Jakuba",
+   "Jakub"
+  ],
+  [
+   "być",
+   "jest",
+   "jesteś",
+   "jestem"
+  ]
+ ],
  "region": "Kraków",
  "variant": "pl_PL",
  "status": "draft",

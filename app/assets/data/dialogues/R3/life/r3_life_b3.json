@@ -26,6 +26,19 @@
   "dzięki",
   "dobra"
  ],
+ "inflect": [
+  [
+   "śpiewać",
+   "śpiewa",
+   "śpiewamy",
+   "śpiewam"
+  ],
+  [
+   "mieć",
+   "mamy",
+   "macie"
+  ]
+ ],
  "tags": [
   "callback:r3_survival_b4"
  ],

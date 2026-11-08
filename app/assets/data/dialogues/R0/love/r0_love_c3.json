@@ -23,6 +23,18 @@
   "no i co teraz?",
   "patrz"
  ],
+ "inflect": [
+  [
+   "spać",
+   "śpisz",
+   "śpię"
+  ],
+  [
+   "patrzeć",
+   "Patrz",
+   "Patrzę"
+  ]
+ ],
  "turns": [
   {
    "num": 1,
@@ -55,10 +67,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "es": "Ja też nie. Patrz w górę.",
-   "rd": "야 테슈 니에. 파트슈 브 구레.",
+   "es": "Też nie śpię. Patrz w górę.",
+   "rd": "테슈 니에 시피에. 파트슈 브 구레.",
    "ko": "나도 안 자. 위를 봐.",
-   "note": "w górę = 위로",
+   "note": "śpisz → śpię = 나 자",
    "tags": [],
    "twist": false,
    "flags": [],

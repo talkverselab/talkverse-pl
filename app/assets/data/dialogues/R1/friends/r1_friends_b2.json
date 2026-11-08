@@ -25,6 +25,23 @@
   "spoko",
   "czekaj"
  ],
+ "inflect": [
+  [
+   "znać",
+   "znam",
+   "zna"
+  ],
+  [
+   "babcia",
+   "babcia",
+   "babcię"
+  ],
+  [
+   "Kuba",
+   "Kubo",
+   "Kuba"
+  ]
+ ],
  "turns": [
   {
    "num": 1,
@@ -65,10 +82,10 @@
   {
    "num": 4,
    "speaker": "B",
-   "es": "Kuba, ile jeszcze? Już nie mogę!",
-   "rd": "쿠바, 일레 예슈체? 유슈 니에 모게!",
+   "es": "Kubo, ile jeszcze? Już nie mogę!",
+   "rd": "쿠보, 일레 예슈체? 유슈 니에 모게!",
    "ko": "쿠바, 아직 멀었어? 나 더는 못 걸어!",
-   "note": null,
+   "note": "Kubo = 쿠바야(호격)",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -101,10 +118,10 @@
   {
    "num": 7,
    "speaker": "A",
-   "es": "Czekaj. A skąd Kuba to wie?",
-   "rd": "체카이. 아 스콩트 쿠바 토 비에?",
-   "ko": "잠깐. 쿠바는 그걸 어떻게 알아?",
-   "note": "skąd = 어디서(어떻게)",
+   "es": "Czekaj. Kuba zna twoją babcię?",
+   "rd": "체카이. 쿠바 즈나 트포용 바프치에?",
+   "ko": "잠깐. 쿠바가 너희 할머니를 알아?",
+   "note": "twoją babcię = 너희 할머니를(대격)",
    "tags": [],
    "twist": false,
    "flags": [],

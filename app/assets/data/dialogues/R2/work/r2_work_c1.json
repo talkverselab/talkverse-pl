@@ -27,6 +27,20 @@
   "wiesz co?",
   "powoli"
  ],
+ "inflect": [
+  [
+   "drukarka",
+   "drukarka",
+   "drukarkę",
+   "drukarką"
+  ],
+  [
+   "kawa",
+   "kawa",
+   "kawy",
+   "kawę"
+  ]
+ ],
  "region": "Kraków",
  "variant": "pl_PL",
  "status": "draft",

@@ -26,6 +26,18 @@
   "czekaj",
   "serio?"
  ],
+ "inflect": [
+  [
+   "drugi",
+   "druga",
+   "drugiej"
+  ],
+  [
+   "facet",
+   "facetem",
+   "facet"
+  ]
+ ],
  "turns": [
   {
    "num": 1,

@@ -3,9 +3,9 @@
  "level": "R1",
  "island": "love",
  "kind": "short",
- "title": "놓지 마",
- "emoji": "⛸️",
- "scene": "얼음 공원. 스케이트를 처음 타는 A 를 올라가 끌고 나가는데, A 가 붙잡는 사람이 자꾸 늘어난다",
+ "title": "세제 한 통",
+ "emoji": "🫧",
+ "scene": "기숙사 세탁실. 올라와 같이 빨래를 돌리는데 A 가 세제를 통째로 넣었다",
  "speakers": {
   "A": "{name}",
   "B": "Ola"
@@ -18,55 +18,107 @@
  "domain": [
   "love"
  ],
- "goal": "trzymaj się + 생격 · na + 대격 · ze mną(조격) · 과거 byłem/byłam",
+ "goal": "대격 pianę · 처소격 na podłodze·na schodach · 과거형 dałeś · ty ↔ tobie",
  "expressions": [
-  "trzymaj się",
-  "spoko",
   "o matko",
-  "sorry"
+  "ile?"
  ],
- "region": "Kraków",
- "variant": "pl_PL",
- "status": "draft",
- "review": {
-  "claude_draft": "2026-11-08 Opus"
- },
+ "inflect": [
+  [
+   "piana",
+   "piana",
+   "pianę"
+  ],
+  [
+   "ty",
+   "ty",
+   "tobie"
+  ]
+ ],
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "es": "Chodź na lód. Trzymaj się mnie.",
-   "rd": "호치 나 루트. 트시마이 시엥 므니에.",
-   "ko": "얼음 위로 와. 나 꽉 잡아.",
-   "note": "trzymaj się + 생격 = ~를 붙잡아",
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "cheerful"
-  },
-  {
-   "num": 2,
-   "speaker": "A",
-   "es": "Nie mogę! Nigdy tu nie byłem!",
-   "rd": "니에 모게! 니그디 투 니에 비웸!",
-   "ko": "못 해! 여기 한 번도 안 와 봤어!",
-   "note": "byłem/byłam = 있었어(남/여)",
+   "es": "Ile proszku dałeś?",
+   "rd": "일레 프로슈쿠 다웨시?",
+   "ko": "세제 얼마나 넣었어?",
+   "note": "dałeś = 네가 넣었다(과거)",
    "tags": [
     "gender_m"
    ],
    "twist": false,
    "flags": [],
    "emotion": "worried",
-   "es_f": "Nie mogę! Nigdy tu nie byłam!",
-   "rd_f": "니에 모게! 니그디 투 니에 비왐!"
+   "es_f": "Ile proszku dałaś?",
+   "rd_f": "일레 프로슈쿠 다와시?"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Trochę. Całe pudełko.",
+   "rd": "트로헤. 차웨 푸데우코.",
+   "ko": "조금. 한 통 다.",
+   "note": "całe pudełko = 상자 통째로",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
   },
   {
    "num": 3,
    "speaker": "B",
-   "es": "Spoko. Patrz na mnie, nie na lód.",
-   "rd": "스포코. 파트슈 나 므니에, 니에 나 루트.",
-   "ko": "괜찮아. 얼음 말고 나를 봐.",
-   "note": "na + 대격 = ~를(보다)",
+   "es": "Całe?! O matko, patrz!",
+   "rd": "차웨?! 오 마트코, 파트슈!",
+   "ko": "통째로?! 맙소사, 봐!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Spokojnie. Piana jest... ładna?",
+   "rd": "스포코이니에. 피아나 예스트... 와드나?",
+   "ko": "진정해. 거품이… 예쁘잖아?",
+   "note": "piana = 거품",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Ładna? Jest na podłodze!",
+   "rd": "와드나? 예스트 나 포드워제!",
+   "ko": "예뻐? 바닥에 다 넘쳤어!",
+   "note": "na podłodze = 바닥에(처소격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "I na schodach. I na korytarzu...",
+   "rd": "이 나 스호다흐. 이 나 코리타주...",
+   "ko": "계단에도. 복도에도…",
+   "note": "na schodach·na korytarzu = 처소격",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "I na tobie. Masz pianę we włosach.",
+   "rd": "이 나 토비에. 마슈 피아네 베 브워사흐.",
+   "ko": "너한테도. 머리에 거품 묻었어.",
+   "note": "pianę = 거품을(대격) · na tobie = 너한테(처소격)",
    "tags": [],
    "twist": false,
    "flags": [
@@ -75,71 +127,24 @@
    "emotion": "gentle"
   },
   {
-   "num": 4,
-   "speaker": "A",
-   "es": "O matko... Idę! Sam idę!",
-   "rd": "오 마트코... 이데! 삼 이데!",
-   "ko": "맙소사… 간다! 혼자 간다!",
-   "note": null,
-   "tags": [
-    "gender_m"
-   ],
-   "twist": false,
-   "flags": [],
-   "emotion": "excited",
-   "es_f": "O matko... Idę! Sama idę!",
-   "rd_f": "오 마트코... 이데! 사마 이데!"
-  },
-  {
-   "num": 5,
-   "speaker": "B",
-   "es": "Ej! Nie trzymaj tego dziecka! I mamy! I psa!",
-   "rd": "에이! 니에 트시마이 테고 지에츠카! 이 마미! 이 프사!",
-   "ko": "야! 그 애 잡지 마! 엄마도! 개도!",
-   "note": "nie trzymaj + 생격 = ~를 잡지 마",
-   "tags": [],
-   "twist": true,
-   "flags": [],
-   "emotion": "shout"
-  },
-  {
-   "num": 6,
-   "speaker": "A",
-   "es": "Nie mogę! Wszystko idzie ze mną!",
-   "rd": "니에 모게! 프시스트코 이지에 제 므농!",
-   "ko": "못 놔! 다 나랑 같이 가!",
-   "note": "ze mną = 나랑(조격)",
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "surprised"
-  },
-  {
-   "num": 7,
-   "speaker": "A",
-   "es": "Sorry... Nic ci nie jest?",
-   "rd": "소리... 니츠 치 니에 예스트?",
-   "ko": "미안… 괜찮아?",
-   "note": "Nic ci nie jest? = 다친 데 없어?",
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "worried",
-   "rd_manual": true
-  },
-  {
    "num": 8,
-   "speaker": "B",
-   "es": "Nie. Ale trzymaj mnie dalej.",
-   "rd": "니에. 알레 트시마이 므니에 달레이.",
-   "ko": "응. 근데 계속 잡고 있어.",
-   "note": "dalej = 계속",
+   "speaker": "A",
+   "es": "Ty też. Nie ruszaj się...",
+   "rd": "티 테슈. 니에 루샤이 시엥...",
+   "ko": "너도. 가만있어 봐…",
+   "note": "Nie ruszaj się = 움직이지 마",
    "tags": [],
    "twist": false,
    "flags": [
     "romance"
    ],
-   "emotion": "shy"
+   "emotion": "gentle"
   }
- ]
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
 }

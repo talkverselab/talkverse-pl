@@ -23,6 +23,13 @@
   "dzięki",
   "serio?"
  ],
+ "inflect": [
+  [
+   "chcieć",
+   "chcesz",
+   "Chcę"
+  ]
+ ],
  "turns": [
   {
    "num": 1,

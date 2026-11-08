@@ -26,6 +26,18 @@
   "luz",
   "spoko"
  ],
+ "inflect": [
+  [
+   "bigos",
+   "bigos",
+   "bigosu"
+  ],
+  [
+   "cały",
+   "całe",
+   "cały"
+  ]
+ ],
  "tags": [
   "callback:r1_life_a1"
  ],
@@ -39,9 +51,9 @@
   {
    "num": 1,
    "speaker": "B",
-   "es": "Co tak pachnie? Na cały dom.",
-   "rd": "초 탁 파흐니에? 나 차위 돔.",
-   "ko": "이게 무슨 냄새야? 건물 전체에 퍼졌어.",
+   "es": "Co tak pachnie? Na całe biuro.",
+   "rd": "초 탁 파흐니에? 나 차웨 비우로.",
+   "ko": "이게 무슨 냄새야? 사무실 전체에 퍼졌어.",
    "note": "Co tak pachnie? = 뭐가 이렇게 냄새가 나?",
    "tags": [],
    "twist": false,
@@ -163,9 +175,9 @@
   {
    "num": 11,
    "speaker": "B",
-   "es": "Spoko. A szef pyta, czy jest jeszcze bigos.",
-   "rd": "스포코. 아 셰프 피타, 치 예스트 예슈체 비고스.",
-   "ko": "괜찮아. 부장이 비고스 남았냐고 물어.",
+   "es": "Spoko. A szef pyta, czy masz jeszcze trochę bigosu.",
+   "rd": "스포코. 아 셰프 피타, 치 마슈 예슈체 트로헤 비고수.",
+   "ko": "괜찮아. 부장이 비고스 좀 남았냐고 물어.",
    "note": null,
    "tags": [],
    "twist": false,

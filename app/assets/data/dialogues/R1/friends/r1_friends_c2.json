@@ -3,9 +3,9 @@
  "level": "R1",
  "island": "friends",
  "kind": "chat",
- "title": "벽 너머",
- "emoji": "🎤",
- "scene": "밤 11시, A 가 새 이웃이 밤새 노래한다고 카시아에게 하소연한다",
+ "title": "양말 도둑",
+ "emoji": "🧦",
+ "scene": "건물 세탁실에 널어 둔 A 의 양말이 자꾸 사라진다. A 가 카시아에게 수사를 부탁한다",
  "speakers": {
   "A": "{name}",
   "B": "Kasia"
@@ -18,131 +18,144 @@
  "domain": [
   "friends"
  ],
- "goal": "격 골격: Mój nowy sąsiad · cały czas(대격) · 3인칭 단수 śpiewa",
+ "goal": "복수 대격 skarpetki → 생격 skarpetek · 과거형 miałem/pytałem · wie ↔ wiesz",
  "expressions": [
-  "co tam",
-  "o rany",
-  "masakra",
-  "słuchaj",
-  "czekaj"
+  "co?",
+  "sorry"
+ ],
+ "inflect": [
+  [
+   "skarpetka",
+   "skarpetki",
+   "skarpetek"
+  ],
+  [
+   "wiedzieć",
+   "wie",
+   "wiesz"
+  ]
  ],
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "es": "Hej, jesteś?",
-   "rd": "헤이, 예스테시?",
-   "ko": "야, 있어?",
-   "note": null,
+   "es": "Kasia, ktoś kradnie moje skarpetki!",
+   "rd": "카샤, 크토시 크라드니에 모예 스카르페트키!",
+   "ko": "카시아, 누가 내 양말을 훔쳐 가!",
+   "note": "kradnie = 훔친다",
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "neutral",
+   "emotion": "annoyed",
    "ui": "bubble",
-   "at": "23:40"
+   "at": "21:10"
   },
   {
    "num": 2,
    "speaker": "B",
-   "es": "Jestem. Co tam?",
-   "rd": "예스템. 초 탐?",
-   "ko": "있어. 왜?",
+   "es": "Co? Skąd?",
+   "rd": "초? 스콩트?",
+   "ko": "뭐? 어디서?",
    "note": null,
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful",
+   "emotion": "surprised",
    "ui": "bubble",
-   "at": "23:41"
+   "at": "21:11"
   },
   {
    "num": 3,
    "speaker": "A",
-   "es": "Mój nowy sąsiad cały czas śpiewa.",
-   "rd": "무이 노비 송시아트 차위 차스 시피에바.",
-   "ko": "새 이웃이 계속 노래해.",
-   "note": "cały czas = 계속(대격)",
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "annoyed",
-   "ui": "bubble",
-   "at": "23:41"
-  },
-  {
-   "num": 4,
-   "speaker": "B",
-   "es": "O rany. I jak śpiewa?",
-   "rd": "오 라니. 이 약 시피에바?",
-   "ko": "세상에. 잘 불러?",
-   "note": null,
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "amused",
-   "ui": "bubble",
-   "at": "23:42"
-  },
-  {
-   "num": 5,
-   "speaker": "A",
-   "es": "Masakra. Teraz też. Słuchaj...",
-   "rd": "마사크라. 테라스 테슈. 스우하이...",
-   "ko": "최악. 지금도 불러. 들어 봐…",
-   "note": null,
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "annoyed",
-   "ui": "bubble",
-   "at": "23:42"
-  },
-  {
-   "num": 6,
-   "speaker": "B",
-   "es": "Czekaj. To ty tak pukasz?",
-   "rd": "체카이. 토 티 탁 푸카슈?",
-   "ko": "잠깐. 벽 두드리는 거 너야?",
-   "note": "pukasz = 두드려(노크)",
-   "tags": [],
-   "twist": true,
-   "flags": [],
-   "emotion": "surprised",
-   "ui": "bubble",
-   "at": "23:43"
-  },
-  {
-   "num": 7,
-   "speaker": "A",
-   "es": "Tak... Czekaj. To ty?!",
-   "rd": "탁... 체카이. 토 티?!",
-   "ko": "응… 잠깐. 그게 너야?!",
-   "note": null,
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "surprised",
-   "ui": "bubble",
-   "at": "23:43"
-  },
-  {
-   "num": 8,
-   "speaker": "B",
-   "es": "No cześć, sąsiad.",
-   "rd": "노 체시치, 송시아트.",
-   "ko": "그럼 안녕, 이웃님.",
-   "note": null,
+   "es": "Z pralni. Wczoraj miałem dużo skarpetek. Dziś nic!",
+   "rd": "스 프랄니. 프초라이 미아웸 두조 스카르페텍. 지시 니츠!",
+   "ko": "세탁실에서. 어제 양말 많았는데. 오늘 하나도 없어!",
+   "note": "dużo skarpetek = 많은 양말(생격)",
    "tags": [
     "gender_m"
    ],
    "twist": false,
    "flags": [],
-   "emotion": "teasing",
-   "es_f": "No cześć, sąsiadka.",
+   "emotion": "annoyed",
+   "es_f": "Z pralni. Wczoraj miałam dużo skarpetek. Dziś nic!",
+   "rd_f": "스 프랄니. 프초라이 미아왐 두조 스카르페텍. 지시 니츠!",
    "ui": "bubble",
-   "at": "23:44",
-   "stamp": "😅",
-   "rd_f": "노 체시치, 송시아트카."
+   "at": "21:11"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Może sąsiad? On wszystko wie.",
+   "rd": "모제 송시아트? 온 프시스트코 비에.",
+   "ko": "옆집 아저씨 아냐? 그분 다 알잖아.",
+   "note": "wie = 안다",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "ui": "bubble",
+   "at": "21:12"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Pytałem. Nic nie wie. Kolorowe, w kropki...",
+   "rd": "피타웸. 니츠 니에 비에. 콜로로베, 프 크로프키...",
+   "ko": "물어봤어. 모른대. 알록달록하고, 물방울무늬…",
+   "note": "w kropki = 물방울무늬",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "es_f": "Pytałam. Nic nie wie. Kolorowe, w kropki...",
+   "rd_f": "피타왐. 니츠 니에 비에. 콜로로베, 프 크로프키...",
+   "ui": "bubble",
+   "at": "21:14"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "W kropki? Różowe?",
+   "rd": "프 크로프키? 루조베?",
+   "ko": "물방울? 분홍색?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "ui": "bubble",
+   "at": "21:16"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Tak! Skąd wiesz?",
+   "rd": "탁! 스콩트 비에슈?",
+   "ko": "응! 어떻게 알아?",
+   "note": "wiesz = 너는 안다",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "ui": "bubble",
+   "at": "21:16"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Bo... mam je teraz na sobie. Sorry!",
+   "rd": "보... 맘 예 테라스 나 소비에. 소르리!",
+   "ko": "그게… 지금 내가 신고 있어. 미안!",
+   "note": "na sobie = 몸에 걸치고",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "shy",
+   "ui": "bubble",
+   "at": "21:19",
+   "stamp": "🙈"
   }
  ],
  "region": "Kraków",

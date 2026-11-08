@@ -3,9 +3,9 @@
  "level": "R1",
  "island": "friends",
  "kind": "short",
- "title": "비둘기 한 마리",
- "emoji": "🕊️",
- "scene": "광장에서 카시아가 자피에칸카를 맡기고 잠깐 자리를 비운다. 돌아와 보니 비둘기가…",
+ "title": "작은 모자라며",
+ "emoji": "🐉",
+ "scene": "대학 축제 유베날리아(Juwenalia). 「분장하고 와」라는 말에 A 가 용 탈을 통째로 쓰고 Rynek 에 나타난다",
  "speakers": {
   "A": "{name}",
   "B": "Kasia"
@@ -18,57 +18,68 @@
  "domain": [
   "friends"
  ],
- "goal": "격 골격: moją zapiekankę(대격) · nikomu(여격) · za siebie(대격)",
+ "goal": "조격 smokiem · 호격 smoku · 과거형 mówiłaś ↔ mówiłam",
  "expressions": [
-  "chwila",
-  "spoko",
-  "mówię serio",
-  "słuchaj",
-  "no i co"
+  "czekaj",
+  "patrz",
+  "dobra"
+ ],
+ "inflect": [
+  [
+   "smok",
+   "smokiem",
+   "smok",
+   "smoku"
+  ],
+  [
+   "mówić",
+   "mówiłaś",
+   "mówiłam"
+  ]
  ],
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "es": "Chwila! Weź moją zapiekankę.",
-   "rd": "흐필라! 베시 모용 자피에칸케.",
-   "ko": "잠깐! 내 자피에칸카 좀 들고 있어.",
-   "note": "moją zapiekankę = 내 자피에칸카를(대격)",
+   "es": "Hej! Ty... jesteś smokiem?",
+   "rd": "헤이! 티... 예스테시 스모키엠?",
+   "ko": "야! 너… 용이야?",
+   "note": "smokiem = 용(조격, ~이다)",
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "surprised"
   },
   {
    "num": 2,
    "speaker": "A",
-   "es": "Spoko. A ty gdzie?",
-   "rd": "스포코. 아 티 그지에?",
-   "ko": "오케이. 넌 어디 가?",
-   "note": null,
+   "es": "Mówiłaś: Juwenalia, przebranie!",
+   "rd": "무비와시 유베날리아, 프셰브라니에!",
+   "ko": "네가 그랬잖아, 축제니까 분장하라고!",
+   "note": "mówiłaś = 네가 말했잖아",
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "neutral"
+   "emotion": "flustered"
   },
   {
    "num": 3,
    "speaker": "B",
-   "es": "Zaraz jestem. Tylko nikomu jej nie daj!",
-   "rd": "자라스 예스템. 틸코 니코무 예이 니에 다이!",
-   "ko": "금방 올게. 아무한테도 주지 마!",
-   "note": "nikomu = 아무에게도(여격)",
+   "es": "Mówiłam: mały kapelusz. Nie smok!",
+   "rd": "무비왐 마위 카펠루슈. 니에 스목!",
+   "ko": "작은 모자라고 했지. 용 말고!",
+   "note": "mówiłam = 내가 말했어",
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "tsukkomi"
   },
   {
    "num": 4,
    "speaker": "A",
-   "es": "Jasne. Nikomu, mówię serio.",
-   "rd": "야스네. 니코무, 무비에 세리오.",
-   "ko": "알았어. 아무한테도. 진심이야.",
+   "es": "Za późno. Patrz, każdy robi zdjęcie.",
+   "rd": "자 푸즈노. 파트슈, 카즈디 로비 즈디엥치에.",
+   "ko": "늦었어. 봐, 다들 사진 찍어.",
    "note": null,
    "tags": [],
    "twist": false,
@@ -78,50 +89,50 @@
   {
    "num": 5,
    "speaker": "B",
-   "es": "Jestem! Daj moją zapiekankę.",
-   "rd": "예스템! 다이 모용 자피에칸케.",
-   "ko": "나 왔어! 내 자피에칸카 줘.",
-   "note": null,
+   "es": "Czekaj... ten chłopak idzie za tobą.",
+   "rd": "체카이... 텐 흐워팍 이지에 자 토봉.",
+   "ko": "잠깐… 저 남자애가 너 따라와.",
+   "note": "za tobą = 네 뒤에(조격)",
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "worried"
   },
   {
    "num": 6,
    "speaker": "A",
-   "es": "Słuchaj... tu jest taki jeden gołąb. Tylko jeden.",
-   "rd": "스우하이... 투 예스트 타키 예덴 고웜프. 틸코 예덴.",
-   "ko": "있잖아… 여기 비둘기가 한 마리 있는데. 딱 한 마리.",
+   "es": "I ta dziewczyna. I pies. I cała ulica!",
+   "rd": "이 타 지에프치나. 이 피에스. 이 차와 울리차!",
+   "ko": "저 여자애도. 개도. 거리 전체가!",
    "note": null,
    "tags": [],
-   "twist": false,
+   "twist": true,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "surprised"
   },
   {
    "num": 7,
    "speaker": "B",
-   "es": "No i co? Jeden gołąb to nic.",
-   "rd": "노 이 초? 예덴 고웜프 토 니츠.",
-   "ko": "그래서 뭐? 비둘기 한 마리쯤이야.",
-   "note": null,
+   "es": "Telewizja! Machaj łapą, smoku!",
+   "rd": "텔레비즈야! 마하이 와퐁, 스모쿠!",
+   "ko": "방송국이다! 앞발 흔들어, 용아!",
+   "note": "smoku = 용아(호격)",
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "annoyed"
+   "emotion": "shout"
   },
   {
    "num": 8,
    "speaker": "A",
-   "es": "Patrz za siebie. Teraz jest ich cały Rynek.",
-   "rd": "파트슈 자 시에비에. 테라스 예스트 이흐 차위 리넥.",
-   "ko": "뒤 돌아봐. 이제 광장 전체가 비둘기야.",
-   "note": "za siebie = 자기 뒤로(대격)",
+   "es": "Dobra. Smok idzie do Wisły.",
+   "rd": "도브라. 스목 이지에 도 비스위.",
+   "ko": "알았어. 용은 비스와강으로 간다.",
+   "note": null,
    "tags": [],
-   "twist": true,
+   "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "amused"
   }
  ],
  "region": "Kraków",

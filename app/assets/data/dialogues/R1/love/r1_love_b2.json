@@ -108,10 +108,10 @@
   {
    "num": 7,
    "speaker": "A",
-   "es": "Sorry. Ciebie nie ma. Jest tylko łabędź.",
-   "rd": "소리. 치에비에 니에 마. 예스트 틸코 와벵치.",
-   "ko": "미안. 넌 없어. 백조만 있어.",
-   "note": "ciebie nie ma = 네가 없어(부정 생격)",
+   "es": "Sorry. Na zdjęciu nie ma ciebie. Tylko łabędź.",
+   "rd": "소리. 나 즈드옝치우 니에 마 치에비에. 틸코 와벵치.",
+   "ko": "미안. 사진에 너는 없어. 백조뿐이야.",
+   "note": "na zdjęciu = 사진에(처소격), nie ma ciebie = 네가 없어(부정 생격)",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -132,5 +132,22 @@
    ],
    "emotion": "gentle"
   }
+ ],
+ "inflect": [
+  [
+   "zdjęcie",
+   "zdjęcie",
+   "zdjęciu"
+  ],
+  [
+   "iść",
+   "idzie",
+   "idź"
+  ],
+  [
+   "patrzeć",
+   "patrz",
+   "patrzyłam"
+  ]
  ]
 }

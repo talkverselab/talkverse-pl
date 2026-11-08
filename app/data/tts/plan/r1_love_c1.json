@@ -7,48 +7,48 @@
   "1": {
    "segs": [
     [
-     "cheerful",
-     "Dzięki, że jesteś z moim kotem!"
+     "excited",
+     "Jadę do ciebie rowerem!"
     ]
    ]
   },
   "2": {
    "segs": [
     [
-     "worried",
-     "Spoko. Jest super. Tylko gdzie on teraz jest..."
+     "cheerful",
+     "Super! Gdzie jesteś?"
     ]
    ]
   },
   "3": {
    "segs": [
     [
-     "worried",
-     "Jak to gdzie?! Nie wiesz?"
+     "stiff",
+     "Przy Wiśle. Chyba."
     ]
    ]
   },
   "4": {
    "segs": [
     [
-     "stiff",
-     "Wiem. Na drzewie."
+     "tsukkomi",
+     "Chyba? Jak ty jedziesz?"
     ]
    ]
   },
   "5": {
    "segs": [
     [
-     "shout",
-     "O matko! Nie idź tam!"
+     "flustered",
+     "Telefon mówi: w lewo. Rower jedzie w prawo."
     ]
    ]
   },
   "6": {
    "segs": [
     [
-     "sad",
-     "Kot jest już w domu. A ja na drzewie."
+     "excited",
+     "Jestem na promie. Z rowerem. I z wycieczką."
     ]
    ]
   },
@@ -56,7 +56,7 @@
    "segs": [
     [
      "shout",
-     "I teraz cały dom mnie widzi!"
+     "Ola! Gdzie ty płyniesz?!"
     ]
    ]
   },
@@ -64,11 +64,11 @@
    "segs": [
     [
      "amused",
-     "Trzymaj się tam."
+     "Nie wiem. Kapitan dał mi kawę..."
     ],
     [
-     "shy",
-     "Tęsknię... za kotem. Trochę za tobą."
+     "gentle",
+     "Brakuje mi ciebie."
     ]
    ]
   }

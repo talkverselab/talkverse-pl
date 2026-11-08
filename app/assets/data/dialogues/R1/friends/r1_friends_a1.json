@@ -25,6 +25,18 @@
   "Czekaj",
   "fajnie"
  ],
+ "inflect": [
+  [
+   "mama",
+   "mamą",
+   "mamy"
+  ],
+  [
+   "przyjść",
+   "przyjść",
+   "przyszedłem"
+  ]
+ ],
  "turns": [
   {
    "num": 1,
@@ -81,10 +93,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "es": "O, fajnie! Kto to jest?",
-   "rd": "오, 파이니에! 크토 토 예스트?",
-   "ko": "오, 좋다! 누구야?",
-   "note": null,
+   "es": "O, fajnie! Z kim?",
+   "rd": "오, 파이니에! 스 킴?",
+   "ko": "오, 좋다! 누구랑?",
+   "note": "Z kim? = 누구랑?(kto 의 조격)",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -93,10 +105,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "es": "Mój sąsiad. I jego pies. I jego mama.",
-   "rd": "무이 송시아트. 이 예고 피에스. 이 예고 마마.",
-   "ko": "우리 옆집 사람. 그리고 그 사람 개. 그리고 그 사람 엄마.",
-   "note": "mój/jego = 내/그의",
+   "es": "Z sąsiadem. I jego psem. I jego mamą.",
+   "rd": "스 송시아뎀. 이 예고 프셈. 이 예고 마몽.",
+   "ko": "옆집 사람이랑. 그리고 그 사람 개랑. 그리고 그 사람 엄마랑.",
+   "note": "z + 조격: sąsiadem · psem · mamą",
    "tags": [],
    "twist": true,
    "flags": [],
@@ -120,7 +132,7 @@
    "es": "To chór jego mamy. Sama mówiłaś: z kimś!",
    "rd": "토 후르 예고 마미. 사마 무비와시 스 킴시!",
    "ko": "그 엄마네 합창단이야. 네가 그랬잖아, 누구랑 같이 오라고!",
-   "note": null,
+   "note": "jego mamy = 그 사람 엄마의(생격) — 앞의 z mamą(조격)와 비교",
    "tags": [],
    "twist": false,
    "flags": [],

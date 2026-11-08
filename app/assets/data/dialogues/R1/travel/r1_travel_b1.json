@@ -58,10 +58,10 @@
   {
    "num": 3,
    "speaker": "A",
-   "es": "Nic nie masz? Nic a nic?",
-   "rd": "니츠 니에 마슈? 니츠 아 니츠?",
-   "ko": "아무것도 없어? 진짜 하나도?",
-   "note": "nic a nic = 전혀",
+   "es": "Nie masz planu? Nic a nic?",
+   "rd": "니에 마슈 플라누? 니츠 아 니츠?",
+   "ko": "계획 없어? 진짜 하나도?",
+   "note": "nie masz planu = 계획이 없어(부정 생격)",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -70,10 +70,10 @@
   {
    "num": 4,
    "speaker": "B",
-   "es": "Nic. Ja jestem człowiek spoko.",
-   "rd": "니츠. 야 예스템 치워비엑 스포코.",
-   "ko": "하나도. 난 「스포코」 인간이야.",
-   "note": null,
+   "es": "Nic nie mam. Jestem człowiek spoko.",
+   "rd": "니츠 니에 맘. 예스템 치워비엑 스포코.",
+   "ko": "하나도 없어. 난 「스포코」 인간이야.",
+   "note": "nic nie mam = 아무것도 없어",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -128,5 +128,18 @@
    "flags": [],
    "emotion": "tsukkomi"
   }
+ ],
+ "inflect": [
+  [
+   "plan",
+   "plan",
+   "planu",
+   "planie"
+  ],
+  [
+   "mieć",
+   "masz",
+   "mam"
+  ]
  ]
 }

@@ -24,6 +24,21 @@
   "słuchaj",
   "masakra"
  ],
+ "inflect": [
+  [
+   "płynąć",
+   "płyniesz",
+   "płynę",
+   "płyniemy",
+   "płyną"
+  ],
+  [
+   "wyspa",
+   "wyspy",
+   "wyspa",
+   "wyspie"
+  ]
+ ],
  "turns": [
   {
    "num": 1,

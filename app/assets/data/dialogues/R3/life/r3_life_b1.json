@@ -27,6 +27,20 @@
   "i co teraz?",
   "ojej"
  ],
+ "inflect": [
+  [
+   "szafa",
+   "szafa",
+   "szafę",
+   "szafy"
+  ],
+  [
+   "pies",
+   "psem",
+   "pies",
+   "psy"
+  ]
+ ],
  "cast": {
   "D": "woman_m"
  },
