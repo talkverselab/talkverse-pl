@@ -137,7 +137,9 @@ def check_file(path: Path, known: set):
             if ep.get("level") in ("R0", "R1", "R2"):  # 단수 우선(굴절어 전략 A3) — 숨은 복수
                 for t in turns:
                     low = [w.lower() for w in words(t.get("es") or "")]
-                    num = [w for w in low if w in NUMERALS]
+                    # 결정 2026-11-08: 수사 2~4(+ dwoje·oba)는 레벨 1부터 통문장으로 허용, 5 이상은 레벨 3
+                    small = {"dwa", "dwie", "trzy", "cztery", "oba", "obie"}
+                    num = [w for w in low if w in NUMERALS and (ep.get("level") == "R0" or w not in small)]
                     pl = [w for w in low if w in PLURAL_VERBS]
                     if num or pl:
                         errors.append(f"{eid}#{t['num']}: {ep['level']} 에 복수 — 수사 {num} 복수 동사 {pl} (그래머2 레벨 3 부터)")
