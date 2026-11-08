@@ -1,6 +1,6 @@
 {
- "id": "r3_culture_a1",
- "level": "R3",
+ "id": "r4_culture_a1",
+ "level": "R4",
  "island": "culture",
  "kind": "long",
  "title": "욕조의 제네크",
@@ -54,8 +54,8 @@
   {
    "num": 3,
    "speaker": "B",
-   "es": "Ona nigdy nie żartuje. Taka tradycja.",
-   "rd": "오나 니그디 니에 자르투예. 타카 트라디츠야.",
+   "es": "Babcia nigdy nie żartuje. Taka tradycja.",
+   "rd": "바프치아 니그디 니에 자르투예. 타카 트라디츠야.",
    "ko": "할머니는 농담 안 하셔. 전통이야.",
    "note": null,
    "tags": [],
@@ -75,11 +75,11 @@
    "flags": [],
    "segs": [
     [
-     "neutral",
+     "excited",
      "Dobrze, dam radę."
     ],
     [
-     "neutral",
+     "surprised",
      "A czemu przy stole jest jedno puste miejsce?"
     ]
    ]
@@ -246,14 +246,23 @@
   {
    "num": 15,
    "speaker": "A",
-   "es": "Przepraszam, Zenek. Jesteś pyszny.",
-   "rd": "프셰프라샴, 제넥. 예스테시 피슈니.",
+   "es": "Przepraszam, Zenku. Jesteś pyszny.",
+   "rd": "프셰프라샴, 젠쿠. 예스테시 피슈니.",
    "ko": "미안해, 제네크. 너 맛있다.",
-   "note": null,
+   "note": "Zenku = 제네크야(호격)",
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "sad"
+   "segs": [
+    [
+     "sad",
+     "Przepraszam, Zenku."
+    ],
+    [
+     "amused",
+     "Jesteś pyszny."
+    ]
+   ]
   }
  ],
  "region": "Kraków",

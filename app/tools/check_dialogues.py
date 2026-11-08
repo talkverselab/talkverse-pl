@@ -67,6 +67,8 @@ def lemma_ranks():
     return m
 
 
+NUMERALS = set("dwa dwie dwóch dwoma trzy trzech cztery czterech pięć sześć siedem osiem dziewięć dziesięć jedenaście dwanaście trzynaście czternaście piętnaście szesnaście siedemnaście osiemnaście dziewiętnaście dwadzieścia trzydzieści czterdzieści pięćdziesiąt sześćdziesiąt sto dwieście tysiąc tysiące kilka kilku wiele parę".split())
+PLURAL_VERBS = set("jesteśmy jesteście są macie mają idziemy idziecie idą możemy możecie mogą chcemy chcecie chcą wiemy wiecie wiedzą robimy robicie robią mówimy mówicie mówią byliśmy byłyśmy byliście byłyście byli były będziemy będziecie będą zróbmy chodźmy idźmy".split())
 POOL = [r["expr"] for r in csv.DictReader((ROOT / "data/expressions/top_expressions_pl.csv").open(encoding="utf-8"))]
 CAP = {"R0": 136, "R1": 136, "R2": 218, "R3": 594, "R4": 1939}
 _RANKS = {}
@@ -115,6 +117,13 @@ def check_file(path: Path, known: set):
             if len(hit) < 2:
                 errors.append(f"{eid}: 표현 노출 {len(hit)}개 (2개 이상)")
             warns += band_warn(ep, turns)
+            if ep.get("level") in ("R0", "R1", "R2"):  # 단수 우선(굴절어 전략 A3) — 숨은 복수
+                for t in turns:
+                    low = [w.lower() for w in words(t.get("es") or "")]
+                    num = [w for w in low if w in NUMERALS]
+                    pl = [w for w in low if w in PLURAL_VERBS]
+                    if num or pl:
+                        errors.append(f"{eid}#{t['num']}: {ep['level']} 에 복수 — 수사 {num} 복수 동사 {pl} (그래머2 레벨 3 부터)")
         unknown = set()
         for t in turns:
             tid = f"{eid}#{t['num']}"

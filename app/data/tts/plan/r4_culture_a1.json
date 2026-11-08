@@ -1,5 +1,5 @@
 {
- "ep": "r3_culture_a1",
+ "ep": "r4_culture_a1",
  "cast": {
   "B": "kasia",
   "C": "babcia"
@@ -25,18 +25,18 @@
    "segs": [
     [
      "amused",
-     "Ona nigdy nie żartuje. Taka tradycja."
+     "Babcia nigdy nie żartuje. Taka tradycja."
     ]
    ]
   },
   "4": {
    "segs": [
     [
-     "neutral",
+     "excited",
      "Dobrze, dam radę."
     ],
     [
-     "neutral",
+     "surprised",
      "A czemu przy stole jest jedno puste miejsce?"
     ]
    ]
@@ -173,7 +173,11 @@
    "segs": [
     [
      "sad",
-     "Przepraszam, Zenek. Jesteś pyszny."
+     "Przepraszam, Zenku."
+    ],
+    [
+     "amused",
+     "Jesteś pyszny."
     ]
    ]
   }

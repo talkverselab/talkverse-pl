@@ -60,7 +60,7 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "neutral"
+   "emotion": "stiff"
   },
   {
    "num": 4,
@@ -122,10 +122,10 @@
   {
    "num": 8,
    "speaker": "A",
-   "es": "Trzydzieści sześć zdjęć... I na każdym jestem ja.",
-   "rd": "치지에시치 셰시치 즈디엥치... 이 나 카즈딤 예스템 야.",
-   "ko": "서른여섯 장… 전부 나네.",
-   "note": null,
+   "es": "Cała klisza... I na każdym zdjęciu jestem ja.",
+   "rd": "차와 클리샤... 이 나 카즈딤 즈드옝치우 예스템 야.",
+   "ko": "필름 한 롤 전부… 사진마다 다 나네.",
+   "note": "klisza = 필름 한 롤",
    "tags": [],
    "twist": true,
    "flags": [],

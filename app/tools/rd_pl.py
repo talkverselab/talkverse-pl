@@ -154,7 +154,7 @@ def fold(s):
 
 
 EXC = {"się": "시엥", "trzy": "치", "kasia": "카샤", "kasię": "카셰", "kasi": "카시", "kuba": "쿠바", "pan": "판", "tak": "탁",
-       "są": "송", "jak": "약", "już": "유시", "film": "필름", "zdjęcie": "즈디엥치에", "zdjęć": "즈디엥치", "trzydzieści": "치지에시치", "menu": "메뉴", "wszystko": "프시스트코", "cześć": "체시치", "dziękuję": "지엥쿠예", "dzięki": "지엥키",
+       "są": "송", "jak": "약", "już": "유슈", "film": "필름", "zdjęcie": "즈디엥치에", "zdjęć": "즈디엥치", "trzydzieści": "치지에시치", "menu": "메뉴", "wszystko": "프시스트코", "cześć": "체시치", "dziękuję": "지엥쿠예", "dzięki": "지엥키",
        "przepraszam": "프셰프라샴", "proszę": "프로셰", "spoko": "스포코"}
 PREP = {"w", "z"}
 

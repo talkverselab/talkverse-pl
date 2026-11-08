@@ -1,6 +1,6 @@
 {
- "id": "r1_survival_s1",
- "level": "R1",
+ "id": "r3_survival_s1",
+ "level": "R3",
  "island": "survival",
  "kind": "survival",
  "title": "네, 네, 네",
@@ -18,7 +18,7 @@
  "domain": [
   "life"
  ],
- "goal": "주문·거절: Co dla pana? · Coś jeszcze? · Tak, proszę · Nie, dziękuję",
+ "goal": "가게 존칭: Co dla pana? · Pan jest sam? · Duża czy mała? · Tak, proszę / Nie, dziękuję",
  "expressions": [
   "Dzień dobry",
   "Tak, proszę",
@@ -55,7 +55,31 @@
    "emotion": "stiff"
   },
   {
-   "num": 3,
+   "speaker": "C",
+   "es": "Duża czy mała? Dzisiaj mamy promocję.",
+   "rd": "두자 치 마와? 지시아이 마미 프로모츠예.",
+   "ko": "큰 거요, 작은 거요? 오늘 할인 중이에요.",
+   "note": "Duża czy mała? = 큰 거요 작은 거요?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite",
+   "num": 3
+  },
+  {
+   "speaker": "A",
+   "es": "Tak, proszę.",
+   "rd": "탁, 프로셰.",
+   "ko": "네, 주세요.",
+   "note": "둘 중 고르라는데 tak",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff",
+   "num": 4
+  },
+  {
+   "num": 5,
    "speaker": "C",
    "es": "Może coś jeszcze? Sernik?",
    "rd": "모제 초시 예슈체? 세르닉?",
@@ -67,7 +91,7 @@
    "emotion": "polite"
   },
   {
-   "num": 4,
+   "num": 6,
    "speaker": "A",
    "es": "Tak, proszę.",
    "rd": "탁, 프로셰.",
@@ -79,7 +103,7 @@
    "emotion": "stiff"
   },
   {
-   "num": 5,
+   "num": 7,
    "speaker": "C",
    "es": "I szarlotkę? Pączki też są dobre.",
    "rd": "이 샤를로트케? 퐁치키 테슈 송 도브레.",
@@ -91,7 +115,7 @@
    "emotion": "cheerful"
   },
   {
-   "num": 6,
+   "num": 8,
    "speaker": "A",
    "es": "No... tak, proszę.",
    "rd": "노... 탁, 프로셰.",
@@ -103,7 +127,59 @@
    "emotion": "flustered"
   },
   {
-   "num": 7,
+   "speaker": "C",
+   "es": "Pączki mamy z różą i z budyniem. Oba?",
+   "rd": "퐁치키 마미 즈 루종 이 즈 부디니엠. 오바?",
+   "ko": "도넛은 장미잼이랑 커스터드가 있어요. 둘 다요?",
+   "note": "z różą = 장미잼(폴란드 도넛 단골 속)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "num": 9
+  },
+  {
+   "speaker": "A",
+   "es": "Tak, tak.",
+   "rd": "탁, 탁.",
+   "ko": "네, 네.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "num": 10
+  },
+  {
+   "speaker": "C",
+   "es": "Świetnie. Pan jest sam? Może dla kolegów też?",
+   "rd": "시피에트니에. 판 예스트 삼? 모제 들라 콜레구프 테슈?",
+   "ko": "좋아요. 혼자세요? 동료분들 것도요?",
+   "note": "Pan/Pani + 3인칭 단수 = 존칭",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite",
+   "es_f": "Świetnie. Pani jest sama? Może dla kolegów też?",
+   "num": 11,
+   "rd_f": "시피에트니에. 파니 예스트 사마? 모제 들라 콜레구프 테슈?"
+  },
+  {
+   "speaker": "A",
+   "es": "Eee... tak?",
+   "rd": "에에에... 탁?",
+   "ko": "어… 네?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "num": 12
+  },
+  {
+   "num": 13,
    "speaker": "C",
    "es": "Super! Razem sto złotych. Torbę też?",
    "rd": "수페르! 라젬 스토 즈워티흐. 토르베 테슈?",
@@ -124,7 +200,7 @@
    ]
   },
   {
-   "num": 8,
+   "num": 14,
    "speaker": "A",
    "es": "Tak... Nie! Ja chciałem tylko kawę!",
    "rd": "탁... 니에! 야 흐치아웸 틸코 카베!",

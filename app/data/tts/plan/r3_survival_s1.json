@@ -1,5 +1,5 @@
 {
- "ep": "r1_survival_s1",
+ "ep": "r3_survival_s1",
  "cast": {
   "C": "woman_m"
  },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "polite",
-     "Może coś jeszcze? Sernik?"
+     "Duża czy mała? Dzisiaj mamy promocję."
     ]
    ]
   },
@@ -47,12 +47,28 @@
   "5": {
    "segs": [
     [
+     "polite",
+     "Może coś jeszcze? Sernik?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "stiff",
+     "Tak, proszę."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
      "cheerful",
      "I szarlotkę? Pączki też są dobre."
     ]
    ]
   },
-  "6": {
+  "8": {
    "segs": [
     [
      "flustered",
@@ -60,7 +76,47 @@
     ]
    ]
   },
-  "7": {
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Pączki mamy z różą i z budyniem. Oba?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "flustered",
+     "Tak, tak."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "polite",
+     "Świetnie. Pan jest sam? Może dla kolegów też?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "polite",
+      "Świetnie. Pani jest sama? Może dla kolegów też?"
+     ]
+    ]
+   }
+  },
+  "12": {
+   "segs": [
+    [
+     "flustered",
+     "Eee... tak?"
+    ]
+   ]
+  },
+  "13": {
    "segs": [
     [
      "excited",
@@ -72,7 +128,7 @@
     ]
    ]
   },
-  "8": {
+  "14": {
    "segs": [
     [
      "flustered",
