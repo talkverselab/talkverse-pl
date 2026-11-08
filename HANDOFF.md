@@ -9,8 +9,8 @@ _전체 다시 씀 2026-11-03, 상태 표 2026-11-06 갱신. 공통 절차 = `~/
 | ① 캐릭터 시트 | ✅ v4 사용자 통과 — `CHARACTERS.md`, `data/review/art/chars_pl_v4.jpg`, 그림 저장소 `chars/pl_sheet.jpg`(talkversehanja `8082287`) |
 | ② UX/UI 시안 | ✅ pl-01 사용자 통과 — `data/review/uxui/sian_pl_01.md|.jpg`(시안 02 + 낱말 해부 시트 + 「나라면?」 성별 칩), 적용 전 태그 `pre-grok-uxui` |
 | ③ 아이패드 빌드 | ✅ 코드 `817a10b`·`b23703d` — 두 화면·시안 02 리더·낱말 해부(7격 칩, 사전형 데이터는 준비 중)·성별 칩(-łem→-łam 규칙 치환)·그림 카드·성과·학습자 프로필. 아이패드 스크린샷 9장 넘침 0·예외 0(`integration_test/dialogue_pane_test.dart`, 시뮬레이터 `pl-shots iPad Air 11` 912018B3…, 끔) |
-| Zealot | **빌드 6** https://apps.talkverse.uk/PIaqQ/335 (커밋 `cc1ac55`, 절벽 단어 3,000). PC 백업 완료. iOS 는 M6 Xcode/CoreSimulator 문제(`~/logs/rc/RELAY_xcode_20261107.md`)로 보류 — 1174.21 이상이 되면 `tools/ios_release.sh` |
-| TestFlight | **업로드 성공 빌드 2611071827**(커밋 `a805269`, IPA `app/build/ios/ipa_appstore/`, PC 백업은 같은 폴더 `ios\`). ⚠ App ID 에 Sign in with Apple 설정 남음. |
+| Zealot | **빌드 7** https://apps.talkverse.uk/PIaqQ/366 (커밋 `709b3a4`, 문자와 발음 화면 + 절벽 단어 3,000). PC 백업 완료 |
+| TestFlight | **업로드 성공 빌드 2611081703**(커밋 `709b3a4`, PC 백업 `ios\`). ⚠ App ID 에 Sign in with Apple 설정 남음. |
 | Talkverse ID 로그인·평생 이용권 | ✅ 코드 — 유료 범위 미정이라 잠금 끔(`Entitlement.lockEnabled=false`) |
 | 단어 그림 | ✅ `/art/pl/manifest` 1,040단어 공유 그림, 새 그림 117+음식 50 은 uk 대기열 |
 | 회화 | **150편 Claude 초안(Opus, 2026-11-08)** — 레벨 0 20·1 50·2 45·3 34·4 1, 1,5xx턴, 감정 열·성별판·굴절 반복(inflect), 검사 오류 0. 다음: Grok 완전 재작성(11/10 뒤) → Gemini 감수 → DB 반영. 옛 L1.json 7편은 앱에 그대로 |
@@ -21,7 +21,7 @@ _전체 다시 씀 2026-11-03, 상태 표 2026-11-06 갱신. 공통 절차 = `~/
 1. (사용자 지시 뒤) 회화 ④ — `~/talkverse/LANG_APP_REPLICATE_PROMPT.md` §12 + Gemini 검수(아래 메모). 낱말 해부의 사전형·격 데이터도 이때.
 2. 사용자가 유료 범위를 정하면 `Entitlement.lockEnabled=true`·`freeEpisodes`.
 3. GitHub 저장소가 생기면 push + 리포 시크릿 4개, 그 뒤 Zealot 은 `tools/zealot_push.sh --ci`.
-4. 다음 빌드 번호 Android 7 이상(Zealot 6 까지 사용), iOS 는 시각 기반 자동.
+4. 다음 빌드 번호 Android 8 이상(Zealot 7 까지 사용), iOS 는 시각 기반 자동.
 
 ## 사용자 결정·작업 대기
 - GitHub 저장소 생성 여부 · 유료 범위·가격 · App ID `com.talkverse.pl` Sign in with Apple capability(빌드 2611030137 에 applesignin 없음) · 인앱 상품 등록(`com.talkverse.pl.lifetime`, Play `lang_pl`). (App Store Connect 앱 레코드는 생겨서 업로드 성공.)
@@ -48,3 +48,4 @@ _전체 다시 씀 2026-11-03, 상태 표 2026-11-06 갱신. 공통 절차 = `~/
 - **회화 검수 순서(사용자 지시 2026-11-07)**: Claude 초안 → Grok 재작성(11/10 뒤) → Gemini 감수(`~/talkverse/GEMINI_REVIEW_GUIDE.md`). 레벨별 1편 제한 유지. 시험 음성은 uk 의 "지금 시작" 뒤(스페인어 다음), 본문이 바뀌면 그 턴은 다시 만든다.
 - **회화 시험 음성(2026-11-07 22:02)**: 3편 68줄 약 211초, R2 `audio/pl/`·D1 `audio_lines` 올림. 받아쓰기 유사도 평균 0.975, 기준 미달 1조각(r3_culture_a1 13턴 남성 「Zenek?」 0.57 — 이름 한 단어라 받아쓰기가 약함, 귀로 확인 필요). 작업 폴더 `~/tts_work/pl`, 진행기 `tools/tts/run_all.py <폴더> 3`. 리뷰 https://talkverse.uk/talkverse/review/pl/ . 앱 쪽 음성 재생(content_sync·dialogue_audio)은 아직 안 넣음 — 회화가 앱에 들어갈 때 함께.
 - **회화 150편 초안(2026-11-08)**: 작성 지침 `app/tools/prompts/dialogue_pl.md`, 계획표 `app/data/dialogue_plan_pl.csv`, 규칙 `app/docs/DIALOGUE_RULES_pl.md`·문법 배치 `app/docs/GRAMMAR_LEVELS_pl.md`(★ 사용자 결정 대기 Q1~Q4 + 앞선 4건). 검사기 `app/tools/check_dialogues.py`(레벨 0~2 숨은 복수·감정·inflect·표현 노출). 표현 풀 `app/data/expressions/top_expressions_pl.csv`. 리뷰 https://talkverse.uk/talkverse/review/pl/ . 앱에는 아직 안 들어감(하위 폴더는 pubspec 자산 밖) — DB 반영 때 L1.json 형식 변환·앱 레벨 화면 필요. 음성은 3편 시험분만(옛 id), 전편 음성은 Grok·Gemini 뒤.
+- **문자와 발음(2026-11-08, 공통 프롬프터 §5-3)**: `lib/screens/alphabet_screen.dart`·`lib/widgets/letter_sound_sheet.dart`·`lib/services/pl_phonetics.dart`(44글자 자료)·`lib/widgets/vowel_compare_chart.dart`. 조음 그림 `assets/images/ipa/places_of_articulation.png` 은 임시(출처 표기 없음 — 출시 전 uk 공용 Grok 그림으로 교체). 시뮬레이터 캡처 14~16 확인.
