@@ -2,70 +2,62 @@
  "ep": "r3_travel_b6",
  "cast": {
   "B": "kuba",
-  "C": "man_o"
+  "C": "woman_m"
  },
  "turns": {
   "1": {
    "segs": [
     [
-     "cheerful",
-     "Oscypki! Prosto z gór! Proszę spróbować!"
+     "polite",
+     "Dzień dobry! Bursztyn prosto z plaży. Czego Państwo szukają?"
     ]
    ]
   },
   "2": {
    "segs": [
     [
-     "excited",
-     "To jest najlepsze jedzenie w Zakopanem. Weźmiemy dwa."
+     "cheerful",
+     "Szukamy prezentu dla mojej mamy. Coś ładnego, ale nie za drogiego."
     ]
    ]
   },
   "3": {
    "segs": [
     [
-     "polite",
-     "Proszę bardzo. Dla pana prosto z ognia."
+     "cheerful",
+     "To mam coś specjalnego. Proszę zobaczyć: w środku jest mucha."
     ]
-   ],
-   "f": {
-    "segs": [
-     [
-      "polite",
-      "Proszę bardzo. Dla pani prosto z ognia."
-     ]
-    ]
-   }
+   ]
   },
   "4": {
    "segs": [
     [
      "surprised",
-     "Dziękuję. O rany, jaki gorący!"
+     "Mucha? Prawdziwa?"
     ]
    ]
   },
   "5": {
    "segs": [
     [
-     "tsukkomi",
-     "Czekaj, daj mu chwilę!"
+     "polite",
+     "Prawdziwa. Ma czterdzieści milionów lat."
     ]
    ]
   },
   "6": {
    "segs": [
     [
-     "cheerful",
-     "Za późno. Ale dobry! Ile kosztuje jeden?"
+     "teasing",
+     "Starsza niż moja babcia. Ale niewiele."
     ]
    ]
   },
   "7": {
    "segs": [
     [
-     "polite",
-     "Dziesięć złotych sztuka."
+     "worried",
+     "Kubo, a skąd wiemy, że to prawdziwy bursztyn?"
     ]
    ]
   },
@@ -73,46 +65,30 @@
    "segs": [
     [
      "teasing",
-     "A trzy za dwadzieścia?"
+     "Mówiłem ci. Prawdziwego bursztynu trzeba spróbować. Językiem."
     ]
    ]
   },
   "9": {
    "segs": [
     [
-     "amused",
-     "Ho, ho! Pan się targuje jak góral. Niech będzie dwadzieścia pięć."
+     "polite",
+     "Przepraszam, czy mogę go posmakować?"
     ]
-   ],
-   "f": {
-    "segs": [
-     [
-      "amused",
-      "Ho, ho! Pani się targuje jak góralka. Niech będzie dwadzieścia pięć."
-     ]
-    ]
-   }
+   ]
   },
   "10": {
    "segs": [
     [
-     "cheerful",
-     "Dobra."
-    ],
-    [
-     "flustered",
-     "Uff, to słońce i ten ser... Jestem bardzo gorący!"
+     "surprised",
+     "Posmakować? Proszę pana, to nie jest cukierek!"
     ]
    ],
    "f": {
     "segs": [
      [
-      "cheerful",
-      "Dobra."
-     ],
-     [
-      "flustered",
-      "Uff, to słońce i ten ser... Jestem bardzo gorąca!"
+      "surprised",
+      "Posmakować? Proszę pani, to nie jest cukierek!"
      ]
     ]
    }
@@ -120,66 +96,62 @@
   "11": {
    "segs": [
     [
-     "teasing",
-     "Pan jest gorący? To ja dzwonię do córki."
+     "flustered",
+     "Ale mój kolega mówi, że tak się sprawdza."
     ]
-   ],
-   "f": {
-    "segs": [
-     [
-      "teasing",
-      "Pani jest gorąca? To ja dzwonię do syna."
-     ]
-    ]
-   }
+   ]
   },
   "12": {
    "segs": [
     [
      "amused",
-     "Nie, nie!"
-    ],
-    [
-     "tsukkomi",
-     "Mówi się: jest mi gorąco. Inaczej to znaczy, że jesteś bardzo... przystojny."
+     "Kolega? Ten pan był tu wczoraj z dwiema dziewczynami. One też chciały spróbować."
     ]
-   ],
-   "f": {
-    "segs": [
-     [
-      "amused",
-      "Nie, nie!"
-     ],
-     [
-      "tsukkomi",
-      "Mówi się: jest mi gorąco. Inaczej to znaczy, że jesteś bardzo... ładna."
-     ]
-    ]
-   }
+   ]
   },
   "13": {
    "segs": [
     [
-     "flustered",
-     "O nie. Jest mi gorąco! Bardzo mi gorąco!"
+     "amused",
+     "Ja tylko uczę języka. Polskiego i... tego drugiego."
     ]
    ]
   },
   "14": {
    "segs": [
     [
+     "annoyed",
+     "Kubo, jesteś okropny."
+    ],
+    [
+     "cheerful",
+     "Dobrze, biorę ten z muchą. Ile płacimy?"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
      "teasing",
-     "Szkoda. Córka już idzie."
+     "Sto dwadzieścia. Ale Państwu dam za sto. Niech pan spróbuje tylko oczami."
     ]
    ],
    "f": {
     "segs": [
      [
       "teasing",
-      "Szkoda. Syn już idzie."
+      "Sto dwadzieścia. Ale Państwu dam za sto. Niech pani spróbuje tylko oczami."
      ]
     ]
    }
+  },
+  "16": {
+   "segs": [
+    [
+     "teasing",
+     "Za sto? To jutro przyprowadzę następnych uczniów. Z bursztynem w ustach."
+    ]
+   ]
   }
  }
 }

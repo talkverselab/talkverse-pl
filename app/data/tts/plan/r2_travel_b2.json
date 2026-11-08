@@ -7,100 +7,96 @@
   "1": {
    "segs": [
     [
-     "cheerful",
-     "Spoko. Kajak to nic takiego."
+     "worried",
+     "Kubo, daleko jeszcze do jeziora? Idę i idę."
     ]
    ]
   },
   "2": {
    "segs": [
     [
-     "worried",
-     "Kubo, ja pierwszy raz."
+     "cheerful",
+     "Spoko. Jezioro jest tuż za rogiem."
     ]
    ]
   },
   "3": {
    "segs": [
     [
-     "teasing",
-     "Ja też. Ale co może pójść źle?"
+     "tsukkomi",
+     "Mówiłeś to godzinę temu."
     ]
    ]
   },
   "4": {
    "segs": [
     [
-     "surprised",
-     "Kubo... gdzie twoje wiosło?"
+     "teasing",
+     "Bo jezioro się rusza. Chcesz bułkę?"
     ]
    ]
   },
   "5": {
    "segs": [
     [
-     "flustered",
-     "No... w wodzie."
+     "amused",
+     "Nie. Ale ten koń chyba chce."
     ]
    ]
   },
   "6": {
    "segs": [
     [
-     "surprised",
-     "W wodzie?! A jak teraz?"
+     "gentle",
+     "Proszę, koniku. Smacznego!"
     ]
    ]
   },
   "7": {
    "segs": [
     [
-     "stiff",
-     "Spoko. Mam ręce."
+     "surprised",
+     "Kubo... on idzie za tobą."
     ]
    ]
   },
   "8": {
    "segs": [
     [
-     "shout",
-     "Kubo, kajak idzie sam!"
+     "cheerful",
+     "Bo mnie lubi. Każdy mnie lubi."
     ]
    ]
   },
   "9": {
    "segs": [
     [
-     "stiff",
-     "To nie problem. To też droga."
+     "shout",
+     "Za koniem jedzie wóz! I turyści! I facet z batem krzyczy!"
     ]
    ]
   },
   "10": {
    "segs": [
     [
-     "worried",
-     "Kubo... ten łabędź jest zły."
+     "excited",
+     "Spoko, mam jeszcze bułki!"
     ]
    ]
   },
   "11": {
    "segs": [
     [
-     "stiff",
-     "Spoko, on chce tylko..."
-    ],
-    [
      "shout",
-     "ej! To moje!"
+     "Nie dawaj! Teraz idzie drugi koń!"
     ]
    ]
   },
   "12": {
    "segs": [
     [
-     "flustered",
-     "Kubo... on teraz tu jest. Ze mną."
+     "cheerful",
+     "Patrz, jezioro! Mówiłem, tuż za rogiem. I nawet jest transport."
     ]
    ]
   }

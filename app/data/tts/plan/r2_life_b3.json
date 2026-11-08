@@ -7,48 +7,48 @@
   "1": {
    "segs": [
     [
-     "surprised",
-     "Kubo... dlaczego wszystko tu jest różowe?"
+     "cheerful",
+     "Kubo, to jest instrukcja. Przeczytasz?"
     ]
    ]
   },
   "2": {
    "segs": [
     [
-     "surprised",
-     "Wszystko? Daj zobaczyć."
+     "teasing",
+     "Nie potrzebuję instrukcji. Ja wszystko robię na oko."
     ]
    ]
   },
   "3": {
    "segs": [
     [
-     "annoyed",
-     "Moje koszule! Całe białe!"
+     "tsukkomi",
+     "Na oko? To szafa, nie kanapka."
     ]
    ]
   },
   "4": {
    "segs": [
     [
-     "flustered",
-     "Ojej. To chyba moja skarpetka. Ta czerwona."
+     "amused",
+     "Szafa, kanapka... spoko, to prawie to samo."
     ]
    ]
   },
   "5": {
    "segs": [
     [
-     "tsukkomi",
-     "Jedna skarpetka? Na wszystko?"
+     "worried",
+     "Dlaczego ta półka jest do góry nogami?"
     ]
    ]
   },
   "6": {
    "segs": [
     [
-     "cheerful",
-     "Spoko, wiem, co robić. Daj mi to."
+     "stiff",
+     "Bo tak jest lepiej. Nowy styl."
     ]
    ]
   },
@@ -56,7 +56,7 @@
    "segs": [
     [
      "worried",
-     "Kubo, nie. Ty zawsze tak mówisz..."
+     "A ta śrubka? I ta? I te śrubki tutaj?"
     ]
    ]
   },
@@ -64,39 +64,47 @@
    "segs": [
     [
      "stiff",
-     "Luz. Patrz."
+     "To zapas. W każdej szafie jest zapas."
     ]
    ]
   },
   "9": {
    "segs": [
     [
+     "worried",
+     "Czekaj..."
+    ],
+    [
      "shout",
-     "Teraz wszystko jest różowe. Moje, twoje, ręce, nawet ty!"
+     "Kubo! Szafa leci na ciebie!"
     ]
    ]
   },
   "10": {
    "segs": [
     [
-     "amused",
-     "Wiem. Dobrze mi w tym, nie?"
+     "cheerful",
+     "Spoko, trzymam szafę!"
+    ],
+    [
+     "shout",
+     "Nie trzymam jej!"
     ]
    ]
   },
   "11": {
    "segs": [
     [
-     "worried",
-     "Kubo, a cały dom to widzi."
+     "surprised",
+     "Kubo? Gdzie jesteś? Czemu szafa mówi?"
     ]
    ]
   },
   "12": {
    "segs": [
     [
-     "teasing",
-     "No i co? Teraz różowe to nowe białe."
+     "amused",
+     "W szafie. Tu jest całkiem fajnie. Podaj kanapkę."
     ]
    ]
   }

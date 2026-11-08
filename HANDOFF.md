@@ -13,7 +13,7 @@ _전체 다시 씀 2026-11-03, 상태 표 2026-11-06 갱신. 공통 절차 = `~/
 | TestFlight | **업로드 성공 빌드 2611071827**(커밋 `a805269`, IPA `app/build/ios/ipa_appstore/`, PC 백업은 같은 폴더 `ios\`). ⚠ App ID 에 Sign in with Apple 설정 남음. |
 | Talkverse ID 로그인·평생 이용권 | ✅ 코드 — 유료 범위 미정이라 잠금 끔(`Entitlement.lockEnabled=false`) |
 | 단어 그림 | ✅ `/art/pl/manifest` 1,040단어 공유 그림, 새 그림 117+음식 50 은 uk 대기열 |
-| 회화 | R1 7편 56턴(자체 제작, draft) + 2026-11-07 레벨별 Claude 초안 3편(앱 미포함, Grok 은 11/10 뒤). 굴절어라 **레벨별 1편에서 멈춤**(사용자 지시) — 더 쓰지 말 것 |
+| 회화 | **150편 Claude 초안(Opus, 2026-11-08)** — 레벨 0 20·1 50·2 45·3 34·4 1, 1,5xx턴, 감정 열·성별판·굴절 반복(inflect), 검사 오류 0. 다음: Grok 완전 재작성(11/10 뒤) → Gemini 감수 → DB 반영. 옛 L1.json 7편은 앱에 그대로 |
 | 일본어앱 공통 변경 8건(2026-11-04, `LANG_APP_REPLICATE_PROMPT.md` §5-1) | ✅ 코드 `aa2ed77` — ① 말풍선 대신 그림 아래 대사 띠(재생 컷엔 없음) ② 카드 앞면 한국어 뜻 ③ 턴 `lemmas` + 레마 칩(단어장 있으면 뜻, 누르면 낱말 해부에 사전형) — 없는 65개 `data/review/write/missing_lemmas.csv` uk 세션에 보냄 ④ `ContentSync`·`SyncScreen`(단어 그림 562장(단어 항목 1,554개가 공유) + 장면 컷 0장, 장면 매니페스트 실패해도 진행) ⑤ `assets/data/version.json` db=3 ⑥ 이름 없으면 묻기(지금 데이터엔 `{name}` 없음 — 민수 고정) ⑦ `_f` 장면 컷 우선(코드만) / ⑧ 조연 시트·⑦ 여자판 컷 그림은 **Grok 대기라 안 함** |
 | GitHub `talkverselab/talkverse-pl` | 없음 — 사용자 결정 대기 |
 
@@ -47,3 +47,4 @@ _전체 다시 씀 2026-11-03, 상태 표 2026-11-06 갱신. 공통 절차 = `~/
 - `--no-pub` 으로 release APK 를 빌드하면 integration_test 등록이 남아 컴파일 실패할 수 있음 — APK 는 pub 포함으로 빌드. 빌드 실패 시 zealot_push.sh 는 옛 APK 를 그대로 올리므로 성공 확인 뒤 실행.
 - **회화 검수 순서(사용자 지시 2026-11-07)**: Claude 초안 → Grok 재작성(11/10 뒤) → Gemini 감수(`~/talkverse/GEMINI_REVIEW_GUIDE.md`). 레벨별 1편 제한 유지. 시험 음성은 uk 의 "지금 시작" 뒤(스페인어 다음), 본문이 바뀌면 그 턴은 다시 만든다.
 - **회화 시험 음성(2026-11-07 22:02)**: 3편 68줄 약 211초, R2 `audio/pl/`·D1 `audio_lines` 올림. 받아쓰기 유사도 평균 0.975, 기준 미달 1조각(r3_culture_a1 13턴 남성 「Zenek?」 0.57 — 이름 한 단어라 받아쓰기가 약함, 귀로 확인 필요). 작업 폴더 `~/tts_work/pl`, 진행기 `tools/tts/run_all.py <폴더> 3`. 리뷰 https://talkverse.uk/talkverse/review/pl/ . 앱 쪽 음성 재생(content_sync·dialogue_audio)은 아직 안 넣음 — 회화가 앱에 들어갈 때 함께.
+- **회화 150편 초안(2026-11-08)**: 작성 지침 `app/tools/prompts/dialogue_pl.md`, 계획표 `app/data/dialogue_plan_pl.csv`, 규칙 `app/docs/DIALOGUE_RULES_pl.md`·문법 배치 `app/docs/GRAMMAR_LEVELS_pl.md`(★ 사용자 결정 대기 Q1~Q4 + 앞선 4건). 검사기 `app/tools/check_dialogues.py`(레벨 0~2 숨은 복수·감정·inflect·표현 노출). 표현 풀 `app/data/expressions/top_expressions_pl.csv`. 리뷰 https://talkverse.uk/talkverse/review/pl/ . 앱에는 아직 안 들어감(하위 폴더는 pubspec 자산 밖) — DB 반영 때 L1.json 형식 변환·앱 레벨 화면 필요. 음성은 3편 시험분만(옛 id), 전편 음성은 Grok·Gemini 뒤.

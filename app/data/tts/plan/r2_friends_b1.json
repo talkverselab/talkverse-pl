@@ -1,39 +1,38 @@
 {
  "ep": "r2_friends_b1",
  "cast": {
-  "B": "kasia",
-  "C": "babcia"
+  "B": "kasia"
  },
  "turns": {
   "1": {
    "segs": [
     [
      "teasing",
-     "Uważaj. Babcia da ci dużo."
+     "Cicho! Grzyby lubią ciszę."
     ]
    ]
   },
   "2": {
    "segs": [
     [
-     "cheerful",
-     "Spoko. Ja dużo mogę."
+     "amused",
+     "Serio? A czego ty szukasz?"
     ]
    ]
   },
   "3": {
    "segs": [
     [
-     "gentle",
-     "Proszę. To dla ciebie."
+     "cheerful",
+     "Kurek. Babcia chce kurki na obiad."
     ]
    ]
   },
   "4": {
    "segs": [
     [
-     "excited",
-     "O! To jest bardzo dobre!"
+     "surprised",
+     "Kurki? W lesie? Dobra, czemu nie."
     ]
    ]
   },
@@ -41,15 +40,15 @@
    "segs": [
     [
      "cheerful",
-     "Mówiłam. To jest najlepsze na świecie."
+     "Patrz pod drzewa. Kurka jest mała i żółta."
     ]
    ]
   },
   "6": {
    "segs": [
     [
-     "gentle",
-     "Dać ci jeszcze trochę?"
+     "excited",
+     "Mała i żółta. Jasne, już wiem."
     ]
    ]
   },
@@ -57,55 +56,51 @@
    "segs": [
     [
      "excited",
-     "Dziękuję! Bardzo dziękuję!"
+     "Mam! O, tu jest jeszcze jedna!"
     ]
    ]
   },
   "8": {
    "segs": [
     [
-     "sad",
-     "No... to nie."
+     "excited",
+     "Czekaj! Słyszę coś! Tam, za drzewem!"
     ]
    ]
   },
   "9": {
    "segs": [
     [
-     "surprised",
-     "Kasiu? Gdzie moja zupa?"
+     "tsukkomi",
+     "Słyszysz grzyba? Gratulacje."
     ]
    ]
   },
   "10": {
    "segs": [
     [
-     "tsukkomi",
-     "Powiedziałeś dziękuję. To znaczy nie."
+     "excited",
+     "Mam kurkę! Patrz, jaka duża!"
     ]
-   ],
-   "f": {
-    "segs": [
-     [
-      "tsukkomi",
-      "Powiedziałaś dziękuję. To znaczy nie."
-     ]
-    ]
-   }
+   ]
   },
   "11": {
    "segs": [
     [
-     "flustered",
-     "Co?! Dobra... Poproszę! Poproszę!"
+     "surprised",
+     "To jest kura! Żywa!"
+    ],
+    [
+     "tsukkomi",
+     "Babcia chciała grzyby, nie rosół!"
     ]
    ]
   },
   "12": {
    "segs": [
     [
-     "cheerful",
-     "Dobrze, dziecko. Cały garnek."
+     "amused",
+     "Dobra, oddaję. Ale ona chyba mnie lubi."
     ]
    ]
   }

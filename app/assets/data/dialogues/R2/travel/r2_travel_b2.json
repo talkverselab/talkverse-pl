@@ -3,9 +3,9 @@
  "level": "R2",
  "island": "travel",
  "kind": "long",
- "title": "카약, 별거 아니야",
- "emoji": "🛶",
- "scene": "비스와강 카약 체험. 처음인 둘, 쿠바만 자신만만하다",
+ "title": "바로 저 모퉁이",
+ "emoji": "🐴",
+ "scene": "모르스키에 오코 호수로 가는 긴 산길. 쿠바가 마차 끄는 말에게 빵 하나를 줬을 뿐인데",
  "speakers": {
   "A": "{name}",
   "B": "Kuba"
@@ -18,37 +18,43 @@
  "domain": [
   "travel"
  ],
- "goal": "nic takiego(별거 아냐) · Co może pójść źle?",
+ "goal": "tuż za rogiem(바로 코앞) · 격 변화 koń/konia/koniku · bułka/bułkę/bułki",
  "expressions": [
   "spoko",
-  "czekaj",
-  "ej"
+  "smacznego",
+  "patrz"
  ],
- "region": "Kraków",
+ "inflect": [
+  [
+   "koń",
+   "koń",
+   "koniku",
+   "koniem"
+  ],
+  [
+   "bułka",
+   "bułkę",
+   "bułki"
+  ],
+  [
+   "jezioro",
+   "jezioro",
+   "jeziora"
+  ]
+ ],
+ "region": "Tatry",
  "variant": "pl_PL",
  "status": "draft",
  "review": {
-  "claude_draft": "2026-11-08 Opus"
+  "claude_draft": "2026-11-08 Opus (장면 중복 재작성)"
  },
  "turns": [
   {
    "num": 1,
-   "speaker": "B",
-   "es": "Spoko. Kajak to nic takiego.",
-   "rd": "스포코. 카약 토 니츠 타키에고.",
-   "ko": "걱정 마. 카약은 별거 아니야.",
-   "note": "nic takiego = 별거 아니다",
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "cheerful"
-  },
-  {
-   "num": 2,
    "speaker": "A",
-   "es": "Kubo, ja pierwszy raz.",
-   "rd": "쿠보, 야 피에르프시 라스.",
-   "ko": "쿠바, 나 처음이야.",
+   "es": "Kubo, daleko jeszcze do jeziora? Idę i idę.",
+   "rd": "쿠보, 달레코 예슈체 도 예지오라? 이데 이 이데.",
+   "ko": "쿠바, 호수까지 아직 멀었어? 걷고 또 걷는 중이야.",
    "note": null,
    "tags": [],
    "twist": false,
@@ -56,47 +62,71 @@
    "emotion": "worried"
   },
   {
-   "num": 3,
+   "num": 2,
    "speaker": "B",
-   "es": "Ja też. Ale co może pójść źle?",
-   "rd": "야 테슈. 알레 초 모제 푸이시치 즈레?",
-   "ko": "나도. 근데 뭐가 잘못되겠어?",
-   "note": "Co może pójść źle? = 뭐가 잘못되겠어?",
+   "es": "Spoko. Jezioro jest tuż za rogiem.",
+   "rd": "스포코. 예지오로 예스트 투슈 자 로기엠.",
+   "ko": "괜찮아. 호수는 바로 저 모퉁이야.",
+   "note": "tuż za rogiem = 바로 코앞",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Mówiłeś to godzinę temu.",
+   "rd": "무비웨시 토 고지네 테무.",
+   "ko": "한 시간 전에도 그 말 했잖아.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Bo jezioro się rusza. Chcesz bułkę?",
+   "rd": "보 예지오로 시엥 루샤. 흐체슈 부우케?",
+   "ko": "호수가 움직이니까. 빵 먹을래?",
+   "note": null,
    "tags": [],
    "twist": false,
    "flags": [],
    "emotion": "teasing"
   },
   {
-   "num": 4,
-   "speaker": "A",
-   "es": "Kubo... gdzie twoje wiosło?",
-   "rd": "쿠보... 그지에 트포예 비오스워?",
-   "ko": "쿠바… 네 노 어디 갔어?",
-   "note": null,
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "surprised"
-  },
-  {
    "num": 5,
-   "speaker": "B",
-   "es": "No... w wodzie.",
-   "rd": "노... 브 보지에.",
-   "ko": "음… 물속에.",
+   "speaker": "A",
+   "es": "Nie. Ale ten koń chyba chce.",
+   "rd": "니에. 알레 텐 콘 히바 흐체.",
+   "ko": "아니. 근데 저 말이 먹고 싶은가 봐.",
    "note": null,
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "amused"
   },
   {
    "num": 6,
+   "speaker": "B",
+   "es": "Proszę, koniku. Smacznego!",
+   "rd": "프로셰, 코니쿠. 스마치네고!",
+   "ko": "자, 말아. 맛있게 먹어!",
+   "note": "koniku = 호격(애칭)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 7,
    "speaker": "A",
-   "es": "W wodzie?! A jak teraz?",
-   "rd": "브 보지에?! 아 약 테라스?",
-   "ko": "물속?! 그럼 이제 어떡해?",
+   "es": "Kubo... on idzie za tobą.",
+   "rd": "쿠보... 온 이지에 자 토봉.",
+   "ko": "쿠바… 쟤 너 따라온다.",
    "note": null,
    "tags": [],
    "twist": false,
@@ -104,23 +134,47 @@
    "emotion": "surprised"
   },
   {
-   "num": 7,
+   "num": 8,
    "speaker": "B",
-   "es": "Spoko. Mam ręce.",
-   "rd": "스포코. 맘 렝체.",
-   "ko": "괜찮아. 손 있잖아.",
+   "es": "Bo mnie lubi. Każdy mnie lubi.",
+   "rd": "보 므니에 루비. 카즈디 므니에 루비.",
+   "ko": "날 좋아하니까. 다들 날 좋아해.",
    "note": null,
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "cheerful"
   },
   {
-   "num": 8,
+   "num": 9,
    "speaker": "A",
-   "es": "Kubo, kajak idzie sam!",
-   "rd": "쿠보, 카약 이지에 삼!",
-   "ko": "쿠바, 카약이 혼자 가!",
+   "es": "Za koniem jedzie wóz! I turyści! I facet z batem krzyczy!",
+   "rd": "자 코니엠 예지에 부스! 이 투리시치! 이 파체트 즈 바템 크시치!",
+   "ko": "말 뒤에 마차도 따라와! 관광객들도! 채찍 든 아저씨는 소리 지르고!",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Spoko, mam jeszcze bułki!",
+   "rd": "스포코, 맘 예슈체 부우키!",
+   "ko": "괜찮아, 빵 아직 있어!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Nie dawaj! Teraz idzie drugi koń!",
+   "rd": "니에 다바이! 테라스 이지에 드루기 콘!",
+   "ko": "주지 마! 이제 다른 말도 온다!",
    "note": null,
    "tags": [],
    "twist": false,
@@ -128,61 +182,16 @@
    "emotion": "shout"
   },
   {
-   "num": 9,
-   "speaker": "B",
-   "es": "To nie problem. To też droga.",
-   "rd": "토 니에 프로블렘. 토 테슈 드로가.",
-   "ko": "문제없어. 이것도 길이야.",
-   "note": null,
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "stiff"
-  },
-  {
-   "num": 10,
-   "speaker": "A",
-   "es": "Kubo... ten łabędź jest zły.",
-   "rd": "쿠보... 텐 와벵치 예스트 즈위.",
-   "ko": "쿠바… 저 백조 화났어.",
-   "note": null,
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "worried"
-  },
-  {
-   "num": 11,
-   "speaker": "B",
-   "es": "Spoko, on chce tylko... ej! To moje!",
-   "rd": "스포코, 온 흐체 틸코... 에이! 토 모예!",
-   "ko": "괜찮아, 쟤는 그냥… 야! 그거 내 거야!",
-   "note": null,
-   "tags": [],
-   "twist": true,
-   "flags": [],
-   "segs": [
-    [
-     "stiff",
-     "Spoko, on chce tylko..."
-    ],
-    [
-     "shout",
-     "ej! To moje!"
-    ]
-   ]
-  },
-  {
    "num": 12,
-   "speaker": "A",
-   "es": "Kubo... on teraz tu jest. Ze mną.",
-   "rd": "쿠보... 온 테라스 투 예스트. 제 므농.",
-   "ko": "쿠바… 쟤 지금 여기 있어. 내 옆에.",
+   "speaker": "B",
+   "es": "Patrz, jezioro! Mówiłem, tuż za rogiem. I nawet jest transport.",
+   "rd": "파트슈, 예지오로! 무비웸, 투슈 자 로기엠. 이 나베트 예스트 트란스포르트.",
+   "ko": "봐, 호수! 바로 저 모퉁이라고 했지. 교통편까지 생겼네.",
    "note": null,
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "cheerful"
   }
  ]
 }

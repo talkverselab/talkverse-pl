@@ -7,48 +7,48 @@
   "1": {
    "segs": [
     [
-     "flustered",
-     "Pomożesz? Jak się robi pierogi?"
+     "teasing",
+     "Gdzie jesteś? Parapetówka bez ciebie to nie to."
     ]
    ]
   },
   "2": {
    "segs": [
     [
-     "teasing",
-     "Ty? Pierogi? Serio?"
+     "cheerful",
+     "W tramwaju. Mam dla ciebie prezent."
     ]
    ]
   },
   "3": {
    "segs": [
     [
-     "worried",
-     "Dla ciebie. Za godzinę tu jesteś!"
+     "excited",
+     "Prezent? Jaki? Nie lubię czekać na prezenty."
     ]
    ]
   },
   "4": {
    "segs": [
     [
-     "cheerful",
-     "Spoko. Mąka, ręce i trochę czasu."
+     "amused",
+     "Zielony. Duży. Bardzo duży."
     ]
    ]
   },
   "5": {
    "segs": [
     [
-     "amused",
-     "Mąka jest tu, tam, na mnie..."
+     "flustered",
+     "Kwiatek siedzi. Babcia obok stoi."
     ]
    ]
   },
   "6": {
    "segs": [
     [
-     "amused",
-     "Haha. A pierogi?"
+     "teasing",
+     "Serio? Kup mu bilet."
     ]
    ]
   },
@@ -56,7 +56,7 @@
    "segs": [
     [
      "worried",
-     "Czekaj. Coś jest nie tak."
+     "Za późno. Jest kontrola."
     ]
    ]
   },
@@ -64,7 +64,7 @@
    "segs": [
     [
      "shout",
-     "Coś się pali! Sąsiad tu jest! Jego pies ma pierogi! Mama wszystko widzi!"
+     "Kontroler robi zdjęcia kwiatka. Pies je liście. Tramwaj stoi!"
     ]
    ]
   },
@@ -72,7 +72,7 @@
    "segs": [
     [
      "surprised",
-     "O matko. Ile zostało?"
+     "O matko. A ty?"
     ]
    ]
   },
@@ -80,7 +80,7 @@
    "segs": [
     [
      "sad",
-     "Jeden. Mały i trochę czarny."
+     "Ja wysiadam. Kwiatek jedzie dalej. Kontroler go nie oddaje."
     ]
    ]
   },
@@ -88,7 +88,7 @@
    "segs": [
     [
      "amused",
-     "Daj spokój. Jestem pod twoim domem. Mam pierogi od mamy."
+     "Kasia już wrzuciła film. Cały Kraków widzi mój prezent."
     ]
    ]
   },
@@ -96,9 +96,17 @@
    "segs": [
     [
      "gentle",
-     "Ale ten czarny jest mój. Bo twój."
+     "Bez prezentu też przyjdź. Ty jesteś ważniejszy niż kwiatek."
     ]
-   ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "gentle",
+      "Bez prezentu też przyjdź. Ty jesteś ważniejsza niż kwiatek."
+     ]
+    ]
+   }
   }
  }
 }

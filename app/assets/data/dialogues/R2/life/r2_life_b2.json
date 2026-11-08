@@ -3,9 +3,9 @@
  "level": "R2",
  "island": "life",
  "kind": "long",
- "title": "나 뜨거워",
- "emoji": "🛋️",
- "scene": "엘리베이터 없는 건물로 이사하는 날. 소파를 나르다 지친 A 가 '덥다'를 잘못 말한다",
+ "title": "초 말고 자두",
+ "emoji": "🕯️",
+ "scene": "저녁에 아파트 전기가 나갔다. 깜깜한 부엌에서 A 가 쿠바에게 초(świeczka)를 달라는데 자두(śliwka)라고 말한다",
  "speakers": {
   "A": "{name}",
   "B": "Kuba"
@@ -19,36 +19,52 @@
  "domain": [
   "life"
  ],
- "goal": "Gorąco mi(덥다) vs Jestem gorący(섹시하다)",
+ "goal": "świeczka(초) vs śliwka(자두) · 격 변화 śliwka/śliwkę/śliwek · światło/światła",
  "expressions": [
-  "czekaj",
-  "chwila",
-  "jasne"
+  "spoko",
+  "serio?",
+  "dobra",
+  "masakra"
  ],
+ "inflect": [
+  [
+   "śliwka",
+   "śliwkę",
+   "śliwka",
+   "śliwek"
+  ],
+  [
+   "światło",
+   "światło",
+   "światła"
+  ]
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus (장면 중복 재작성)"
+ },
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "es": "Gotowy? Do góry!",
-   "rd": "고토비? 도 구리!",
-   "ko": "준비됐지? 위로!",
+   "es": "Ej! Kto zgasił światło?",
+   "rd": "에이! 크토 즈가시우 시피아트워?",
+   "ko": "야! 누가 불 껐어?",
    "note": null,
-   "tags": [
-    "gender_m"
-   ],
+   "tags": [],
    "twist": false,
    "flags": [],
-   "es_f": "Gotowa? Do góry!",
-   "emotion": "excited",
-   "rd_f": "고토바? 도 구리!"
+   "emotion": "surprised"
   },
   {
    "num": 2,
    "speaker": "A",
-   "es": "Kubo, ile jeszcze?",
-   "rd": "쿠보, 일레 예슈체?",
-   "ko": "쿠바, 얼마나 더 가?",
-   "note": "Kubo = 쿠바(부르는 꼴)",
+   "es": "Nie ja! Nigdzie nie ma światła.",
+   "rd": "니에 야! 니그지에 니에 마 시피아트와.",
+   "ko": "나 아니야! 어디에도 불이 없어.",
+   "note": null,
    "tags": [],
    "twist": false,
    "flags": [],
@@ -57,89 +73,9 @@
   {
    "num": 3,
    "speaker": "B",
-   "es": "Jeszcze trochę. Zaraz koniec.",
-   "rd": "예슈체 트로헤. 자라스 코니에츠.",
-   "ko": "조금만 더. 곧 끝이야.",
-   "note": null,
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "cheerful"
-  },
-  {
-   "num": 4,
-   "speaker": "A",
-   "es": "Tu nie ma windy?!",
-   "rd": "투 니에 마 빈디?!",
-   "ko": "여기 엘리베이터 없어?!",
-   "note": null,
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "shout"
-  },
-  {
-   "num": 5,
-   "speaker": "B",
-   "es": "Nie ma. Ale to dobre dla ciebie.",
-   "rd": "니에 마. 알레 토 도브레 들라 치에비에.",
-   "ko": "없어. 근데 너한테 좋은 거야.",
-   "note": null,
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "teasing"
-  },
-  {
-   "num": 6,
-   "speaker": "A",
-   "es": "Czekaj, chwila. Nie mogę.",
-   "rd": "체카이, 흐필라. 니에 모게.",
-   "ko": "잠깐, 잠깐만. 못 하겠어.",
-   "note": null,
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "worried"
-  },
-  {
-   "num": 7,
-   "speaker": "B",
-   "es": "Co jest? Zmęczony?",
-   "rd": "초 예스트? 즈멩초니?",
-   "ko": "왜? 지쳤어?",
-   "note": null,
-   "tags": [
-    "gender_m"
-   ],
-   "twist": false,
-   "flags": [],
-   "es_f": "Co jest? Zmęczona?",
-   "emotion": "teasing",
-   "rd_f": "초 예스트? 즈멩초나?"
-  },
-  {
-   "num": 8,
-   "speaker": "A",
-   "es": "Nie. Jestem gorący. Bardzo gorący.",
-   "rd": "니에. 예스템 고롱치. 바르조 고롱치.",
-   "ko": "아니. 나 섹시해. 엄청 섹시해.",
-   "note": "Jestem gorący = 나 섹시해(오해) / Gorąco mi = 더워",
-   "tags": [
-    "gender_m"
-   ],
-   "twist": true,
-   "flags": [],
-   "es_f": "Nie. Jestem gorąca. Bardzo gorąca.",
-   "emotion": "annoyed",
-   "rd_f": "니에. 예스템 고롱차. 바르조 고롱차."
-  },
-  {
-   "num": 9,
-   "speaker": "B",
-   "es": "No jasne! Wiem, wiem.",
-   "rd": "노 야스네! 비엠, 비엠.",
-   "ko": "당연하지! 알아, 알아.",
+   "es": "Spoko. Ale lodówka nie działa. Trzeba wszystko zjeść.",
+   "rd": "스포코. 알레 로두프카 니에 지아와. 트셰바 프시스트코 즈예시치.",
+   "ko": "괜찮아. 근데 냉장고가 안 돌아가네. 다 먹어 치워야겠다.",
    "note": null,
    "tags": [],
    "twist": false,
@@ -147,54 +83,130 @@
    "emotion": "amused"
   },
   {
-   "num": 10,
+   "num": 4,
    "speaker": "A",
-   "es": "Co? Co ja powiedziałem?",
-   "rd": "초? 초 야 포비에지아웸?",
-   "ko": "뭐? 내가 뭐라고 했는데?",
-   "note": null,
-   "tags": [
-    "gender_m"
-   ],
+   "es": "Kubo, serio? Najpierw światło!",
+   "rd": "쿠보, 세리오? 나이피에르프 시피아트워!",
+   "ko": "쿠바, 진짜? 불부터 켜야지!",
+   "note": "Kubo = Kuba 의 호격",
+   "tags": [],
    "twist": false,
    "flags": [],
-   "es_f": "Co? Co ja powiedziałam?",
-   "emotion": "surprised",
-   "rd_f": "초? 초 야 포비에지아왐?"
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Dobra, dobra. Masz telefon?",
+   "rd": "도브라, 도브라. 마슈 텔레폰?",
+   "ko": "알았어, 알았어. 폰 있어?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Bateria pusta. Masakra.",
+   "rd": "바테리아 푸스타. 마사크라.",
+   "ko": "배터리 없어. 최악이야.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Kubo, masz śliwkę? Szybko, daj śliwkę!",
+   "rd": "쿠보, 마슈 시리프케? 시프코, 다이 시리프케!",
+   "ko": "쿠바, 자두 있어? 빨리, 자두 줘!",
+   "note": "śliwka = 자두 (A 가 말하려던 것: świeczka = 초)",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Śliwkę? Teraz? No... masz, trzymaj.",
+   "rd": "시리프케? 테라스? 노... 마슈, 트시마이.",
+   "ko": "자두? 지금? 음… 자, 받아.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Co to jest? Mokre! Nie śliwka! Świeczka!",
+   "rd": "초 토 예스트? 모크레! 니에 시리프카! 시피에치카!",
+   "ko": "이거 뭐야? 축축해! 자두 말고! 초!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "segs": [
+    [
+     "surprised",
+     "Co to jest? Mokre!"
+    ],
+    [
+     "shout",
+     "Nie śliwka! Świeczka!"
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Aaa, świeczka. Szkoda. W ciemności wszystko smakuje lepiej.",
+   "rd": "아아아, 시피에치카. 슈코다. 프 치엠노시치 프시스트코 스마쿠예 레피에이.",
+   "ko": "아아, 초. 아쉽다. 어둠 속에선 뭐든 더 맛있는데.",
+   "note": "W ciemności wszystko smakuje lepiej = 어둠 속에선 다 더 맛있다",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
   },
   {
    "num": 11,
-   "speaker": "B",
-   "es": "Mówi się: gorąco mi. A ty powiedziałeś coś innego.",
-   "rd": "무비 시엥 고롱초 미. 아 티 포비에지아웨시 초시 인네고.",
-   "ko": "'gorąco mi(더워)'라고 하는 거야. 넌 다른 말 했어.",
+   "speaker": "A",
+   "es": "O, jest światło! Kubo... ile śliwek zjadłeś?",
+   "rd": "오, 예스트 시피아트워! 쿠보... 일레 시리벡 즈야드웨시?",
+   "ko": "오, 불 들어왔다! 쿠바… 자두 몇 개 먹었어?",
    "note": null,
-   "tags": [
-    "gender_m"
-   ],
+   "tags": [],
    "twist": false,
    "flags": [],
-   "es_f": "Mówi się: gorąco mi. A ty powiedziałaś coś innego.",
-   "emotion": "amused",
-   "rd_f": "무비 시엥 고롱초 미. 아 티 포비에지아와시 초시 인네고."
+   "segs": [
+    [
+     "excited",
+     "O, jest światło!"
+    ],
+    [
+     "tsukkomi",
+     "Kubo... ile śliwek zjadłeś?"
+    ]
+   ]
   },
   {
    "num": 12,
    "speaker": "B",
-   "es": "Patrz. Ta dziewczyna z góry chyba też tak myśli.",
-   "rd": "파트슈. 타 지에프치나 즈 구리 히바 테슈 탁 미시리.",
-   "ko": "봐. 위층 저 여자도 그렇게 생각하나 봐.",
-   "note": "patrz = 봐",
+   "es": "Wszystkie.",
+   "rd": "프시스트키에.",
+   "ko": "전부.",
+   "note": null,
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "shy"
   }
- ],
- "region": "Kraków",
- "variant": "pl_PL",
- "status": "draft",
- "review": {
-  "claude_draft": "2026-11-08 Opus"
- }
+ ]
 }

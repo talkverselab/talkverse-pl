@@ -8,140 +8,144 @@
   "1": {
    "segs": [
     [
-     "excited",
-     "Szybko, tort pod stół! Dzisiaj szef ma imieniny."
+     "cheerful",
+     "Proszę Państwa, losujemy! Każdy kupuje prezent jednej osobie. W tajemnicy."
     ]
    ]
   },
   "2": {
    "segs": [
     [
-     "surprised",
-     "Imieniny? Ale szef już miał urodziny."
+     "teasing",
+     "W tajemnicy. Jasne."
     ]
    ]
   },
   "3": {
    "segs": [
     [
-     "amused",
-     "Urodziny to urodziny, a imieniny to imieniny. W Polsce masz dwa takie dni w roku."
+     "worried",
+     "Magdo, wylosowałem pana Krzysztofa. Co mu się kupuje?"
     ]
-   ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "worried",
+      "Magdo, wylosowałam pana Krzysztofa. Co mu się kupuje?"
+     ]
+    ]
+   }
   },
   "4": {
    "segs": [
     [
-     "cheerful",
-     "Dwa razy tort? Kocham ten kraj."
+     "stiff",
+     "Kubek. Szef zbiera kubki. Zaufaj mi."
     ]
    ]
   },
   "5": {
    "segs": [
     [
-     "stiff",
-     "Ty masz świeczki, ja światło, a wszyscy śpiewają. Jasne?"
+     "surprised",
+     "Skąd wiesz, kogo mam?"
     ]
    ]
   },
   "6": {
    "segs": [
     [
-     "cheerful",
-     "Jasne. Ile świeczek?"
+     "teasing",
+     "Magda wie wszystko."
     ]
    ]
   },
   "7": {
    "segs": [
     [
-     "teasing",
-     "Nie wiem, ile szef ma lat. Daj wszystkie."
+     "cheerful",
+     "Dziękuję Państwu! To otwieram. Pierwsze pudełko... kubek. Piękny."
     ]
    ]
   },
   "8": {
    "segs": [
     [
-     "worried",
-     "Dlaczego tu nie ma światła? Halo? Państwo jeszcze tu są?"
+     "amused",
+     "Widzisz? Mówiłam."
     ]
    ]
   },
   "9": {
    "segs": [
     [
-     "shout",
-     "Teraz! Sto lat, sto lat!"
+     "surprised",
+     "Drugie... kubek. Trzecie... też kubek. Czy Państwo się umówili?"
     ]
    ]
   },
   "10": {
    "segs": [
     [
-     "excited",
-     "Wszystkiego najlepszego, panie Krzysztofie!"
-    ],
-    [
-     "worried",
-     "Magdo, czemu tu tyle dymu?"
+     "tsukkomi",
+     "Magdo, serio? Ilu osobom to powiedziałaś?"
     ]
    ]
   },
   "11": {
    "segs": [
     [
-     "shout",
-     "Bo dałeś pięćdziesiąt świeczek!"
+     "flustered",
+     "Wszystkim. Ale to była dobra rada!"
     ]
-   ],
-   "f": {
-    "segs": [
-     [
-      "shout",
-      "Bo dałaś pięćdziesiąt świeczek!"
-     ]
-    ]
-   }
+   ]
   },
   "12": {
    "segs": [
     [
-     "surprised",
-     "Co to jest?"
-    ],
-    [
      "shout",
-     "Woda! Z sufitu leci woda!"
+     "Dziewiąty kubek... dziesiąty! Dziesięć kubków! A ja w ogóle nie piję kawy!"
     ]
    ]
   },
   "13": {
    "segs": [
     [
-     "shout",
-     "Ratujcie tort!"
+     "annoyed",
+     "A Pan? Pan też kupił mi kubek?"
     ]
-   ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "annoyed",
+      "A Pani? Pani też kupiła mi kubek?"
+     ]
+    ]
+   }
   },
   "14": {
    "segs": [
     [
-     "tsukkomi",
-     "Tort przeżył. Szef trochę mniej."
+     "flustered",
+     "Nie! Ja kupiłem... podstawkę pod kubek."
     ]
-   ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "flustered",
+      "Nie! Ja kupiłam... podstawkę pod kubek."
+     ]
+    ]
+   }
   },
   "15": {
    "segs": [
     [
-     "gentle",
-     "Pierwsze imieniny w tej firmie, o których ktoś pamiętał."
-    ],
-    [
      "amused",
-     "Następne proszę zrobić na zewnątrz."
+     "Panie Krzysztofie, to teraz ma Pan komplet!"
     ]
    ]
   },
@@ -149,7 +153,7 @@
    "segs": [
     [
      "teasing",
-     "Magdo... to ile szef w końcu ma lat?"
+     "Dobrze. W przyszłym roku losuję ja. A pani Magda dostanie wszystkie te kubki. Co roku jeden."
     ]
    ]
   }

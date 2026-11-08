@@ -3,9 +3,9 @@
  "level": "R3",
  "island": "work",
  "kind": "long",
- "title": "팀장님의 영명축일",
- "emoji": "🎂",
- "scene": "팀장의 영명축일(imieniny). 마그다가 깜짝 파티를 꾸미는데 A 는 영명축일이 뭔지 모른다",
+ "title": "비밀 산타의 비밀",
+ "emoji": "🎁",
+ "scene": "12월 사무실 비밀 산타 추첨. 마그다가 모두에게 「팀장은 머그컵을 모은다」고 귀띔해 버렸다",
  "speakers": {
   "A": "{name}",
   "B": "Krzysztof",
@@ -19,66 +19,83 @@
  "domain": [
   "work"
  ],
- "goal": "imieniny 문화와 복수 명령(ratujcie)·Państwo, 동료 반말",
+ "goal": "losujemy/losuję · Państwo(복수 존칭) · 격 변화 kubek/kubki/kubków",
  "expressions": [
   "jasne",
-  "wszystkiego najlepszego"
+  "serio?"
  ],
+ "inflect": [
+  [
+   "kubek",
+   "kubek",
+   "kubki",
+   "kubków"
+  ],
+  [
+   "kupić",
+   "kupuje",
+   "kupił",
+   "kupiłem"
+  ],
+  [
+   "losować",
+   "losujemy",
+   "losuję"
+  ]
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus (장면 중복 재작성)"
+ },
  "turns": [
   {
    "num": 1,
-   "speaker": "C",
-   "es": "Szybko, tort pod stół! Dzisiaj szef ma imieniny.",
-   "rd": "시프코, 토르트 포트 스투우! 지시아이 셰프 마 이미에니니.",
-   "ko": "빨리, 케이크 숨겨! 오늘 팀장님 영명축일이야.",
-   "note": "imieniny = 영명축일(자기 이름의 성인 축일)",
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "excited"
-  },
-  {
-   "num": 2,
-   "speaker": "A",
-   "es": "Imieniny? Ale szef już miał urodziny.",
-   "rd": "이미에니니? 알레 셰프 유슈 미아우 우로지니.",
-   "ko": "영명축일? 근데 팀장님 생일 벌써 지났잖아.",
-   "note": null,
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "surprised"
-  },
-  {
-   "num": 3,
-   "speaker": "C",
-   "es": "Urodziny to urodziny, a imieniny to imieniny. W Polsce masz dwa takie dni w roku.",
-   "rd": "우로지니 토 우로지니, 아 이미에니니 토 이미에니니. 프 폴스체 마슈 드바 타키에 드니 브 로쿠.",
-   "ko": "생일은 생일이고 영명축일은 영명축일이야. 폴란드에선 그런 날이 1년에 두 번이야.",
-   "note": null,
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "amused"
-  },
-  {
-   "num": 4,
-   "speaker": "A",
-   "es": "Dwa razy tort? Kocham ten kraj.",
-   "rd": "드바 라지 토르트? 코함 텐 크라이.",
-   "ko": "케이크가 두 번? 이 나라 사랑해.",
-   "note": null,
+   "speaker": "B",
+   "es": "Proszę Państwa, losujemy! Każdy kupuje prezent jednej osobie. W tajemnicy.",
+   "rd": "프로셰 판스트파, 로수예미! 카즈디 쿠푸예 프레젠트 예드네이 오소비에. 프 타옘니치.",
+   "ko": "여러분, 추첨합니다! 각자 한 사람에게 선물을 사는 겁니다. 비밀로요.",
+   "note": "Proszę Państwa = 여러분(존칭 복수)",
    "tags": [],
    "twist": false,
    "flags": [],
    "emotion": "cheerful"
   },
   {
-   "num": 5,
+   "num": 2,
    "speaker": "C",
-   "es": "Ty masz świeczki, ja światło, a wszyscy śpiewają. Jasne?",
-   "rd": "티 마슈 시피에치키, 야 시피아트워, 아 프시스치 시피에바용. 야스네?",
-   "ko": "넌 초 담당, 난 불 담당, 나머지는 노래. 알겠지?",
+   "es": "W tajemnicy. Jasne.",
+   "rd": "프 타옘니치. 야스네.",
+   "ko": "비밀로요. 물론이죠.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Magdo, wylosowałem pana Krzysztofa. Co mu się kupuje?",
+   "rd": "마그도, 빌로소바웸 파나 크시슈토파. 초 무 시엥 쿠푸예?",
+   "ko": "마그다, 나 팀장님 뽑았어. 뭘 사 드려야 해?",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "es_f": "Magdo, wylosowałam pana Krzysztofa. Co mu się kupuje?",
+   "rd_f": "마그도, 빌로소바왐 파나 크시슈토파. 초 무 시엥 쿠푸예?"
+  },
+  {
+   "num": 4,
+   "speaker": "C",
+   "es": "Kubek. Szef zbiera kubki. Zaufaj mi.",
+   "rd": "쿠벡. 셰프 즈비에라 쿠프키. 자우파이 미.",
+   "ko": "머그컵. 팀장님 머그컵 모으셔. 나만 믿어.",
    "note": null,
    "tags": [],
    "twist": false,
@@ -86,11 +103,35 @@
    "emotion": "stiff"
   },
   {
-   "num": 6,
+   "num": 5,
    "speaker": "A",
-   "es": "Jasne. Ile świeczek?",
-   "rd": "야스네. 일레 시피에첵?",
-   "ko": "알았어. 초 몇 개?",
+   "es": "Skąd wiesz, kogo mam?",
+   "rd": "스콩트 비에슈, 코고 맘?",
+   "ko": "내가 누구 뽑은 줄 어떻게 알아?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "es": "Magda wie wszystko.",
+   "rd": "마그다 비에 프시스트코.",
+   "ko": "마그다는 다 알아.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Dziękuję Państwu! To otwieram. Pierwsze pudełko... kubek. Piękny.",
+   "rd": "지엥쿠예 판스트푸! 토 오트피에람. 피에르프셰 푸데우코... 쿠벡. 피엥크니.",
+   "ko": "여러분 고맙습니다! 그럼 열어 볼게요. 첫 번째 상자는… 머그컵. 예쁘네요.",
    "note": null,
    "tags": [],
    "twist": false,
@@ -98,117 +139,35 @@
    "emotion": "cheerful"
   },
   {
-   "num": 7,
-   "speaker": "C",
-   "es": "Nie wiem, ile szef ma lat. Daj wszystkie.",
-   "rd": "니에 비엠, 일레 셰프 마 라트. 다이 프시스트키에.",
-   "ko": "팀장님이 몇 살인지 몰라. 다 꽂아.",
-   "note": null,
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "teasing"
-  },
-  {
    "num": 8,
-   "speaker": "B",
-   "es": "Dlaczego tu nie ma światła? Halo? Państwo jeszcze tu są?",
-   "rd": "들라체고 투 니에 마 시피아트와? 할로? 판스트포 예슈체 투 송?",
-   "ko": "왜 이렇게 어두워요? 여보세요? 아직 다들 있어요?",
+   "speaker": "C",
+   "es": "Widzisz? Mówiłam.",
+   "rd": "비지슈? 무비왐.",
+   "ko": "봤지? 내가 말했잖아.",
    "note": null,
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "amused"
   },
   {
    "num": 9,
-   "speaker": "C",
-   "es": "Teraz! Sto lat, sto lat!",
-   "rd": "테라스! 스토 라트, 스토 라트!",
-   "ko": "지금! 백 년, 백 년!",
-   "note": "Sto lat = 축하 노래(백 년 사세요)",
+   "speaker": "B",
+   "es": "Drugie... kubek. Trzecie... też kubek. Czy Państwo się umówili?",
+   "rd": "드루기에... 쿠벡. 트셰치에... 테슈 쿠벡. 치 판스트포 시엥 우무빌리?",
+   "ko": "두 번째는… 머그컵. 세 번째도… 머그컵. 다들 짠 겁니까?",
+   "note": null,
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "surprised"
   },
   {
    "num": 10,
    "speaker": "A",
-   "es": "Wszystkiego najlepszego, panie Krzysztofie! Magdo, czemu tu tyle dymu?",
-   "rd": "프시스트키에고 나이레프셰고, 파니에 크시슈토피에! 마그도, 체무 투 틸레 디무?",
-   "ko": "축하드려요, 팀장님! 마그다, 왜 이렇게 연기가 많아?",
-   "note": null,
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "segs": [
-    [
-     "excited",
-     "Wszystkiego najlepszego, panie Krzysztofie!"
-    ],
-    [
-     "worried",
-     "Magdo, czemu tu tyle dymu?"
-    ]
-   ]
-  },
-  {
-   "num": 11,
-   "speaker": "C",
-   "es": "Bo dałeś pięćdziesiąt świeczek!",
-   "rd": "보 다웨시 피엥치지에시옹트 시피에첵!",
-   "ko": "네가 초를 쉰 개나 꽂았으니까!",
-   "note": null,
-   "tags": [
-    "gender_m"
-   ],
-   "twist": false,
-   "flags": [],
-   "es_f": "Bo dałaś pięćdziesiąt świeczek!",
-   "emotion": "shout",
-   "rd_f": "보 다와시 피엥치지에시옹트 시피에첵!"
-  },
-  {
-   "num": 12,
-   "speaker": "B",
-   "es": "Co to jest? Woda! Z sufitu leci woda!",
-   "rd": "초 토 예스트? 보다! 스 수피투 레치 보다!",
-   "ko": "이게 뭐지? 물! 천장에서 물이 쏟아져!",
-   "note": null,
-   "tags": [],
-   "twist": true,
-   "flags": [],
-   "segs": [
-    [
-     "surprised",
-     "Co to jest?"
-    ],
-    [
-     "shout",
-     "Woda! Z sufitu leci woda!"
-    ]
-   ]
-  },
-  {
-   "num": 13,
-   "speaker": "A",
-   "es": "Ratujcie tort!",
-   "rd": "라투이치에 토르트!",
-   "ko": "케이크 구해!",
-   "note": null,
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "shout"
-  },
-  {
-   "num": 14,
-   "speaker": "C",
-   "es": "Tort przeżył. Szef trochę mniej.",
-   "rd": "토르트 프셰지우. 셰프 트로헤 므니에이.",
-   "ko": "케이크는 살았어. 팀장님은 좀 덜 살았고.",
+   "es": "Magdo, serio? Ilu osobom to powiedziałaś?",
+   "rd": "마그도, 세리오? 일루 오소봄 토 포비에지아와시?",
+   "ko": "마그다, 진짜? 몇 명한테 그 말 했어?",
    "note": null,
    "tags": [],
    "twist": false,
@@ -216,43 +175,86 @@
    "emotion": "tsukkomi"
   },
   {
-   "num": 15,
-   "speaker": "B",
-   "es": "Pierwsze imieniny w tej firmie, o których ktoś pamiętał. Następne proszę zrobić na zewnątrz.",
-   "rd": "피에르프셰 이미에니니 프 테이 피르미에, 오 크투리흐 크토시 파미엥타우. 나스템프네 프로셰 즈로비치 나 제브농트슈.",
-   "ko": "이 회사에서 누가 기억해 준 첫 영명축일이네요. 다음엔 밖에서 해 주세요.",
+   "num": 11,
+   "speaker": "C",
+   "es": "Wszystkim. Ale to była dobra rada!",
+   "rd": "프시스트킴. 알레 토 비와 도브라 라다!",
+   "ko": "전부. 그래도 좋은 조언이었잖아!",
    "note": null,
    "tags": [],
    "twist": false,
    "flags": [],
-   "segs": [
-    [
-     "gentle",
-     "Pierwsze imieniny w tej firmie, o których ktoś pamiętał."
-    ],
-    [
-     "amused",
-     "Następne proszę zrobić na zewnątrz."
-    ]
-   ]
+   "emotion": "flustered"
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Dziewiąty kubek... dziesiąty! Dziesięć kubków! A ja w ogóle nie piję kawy!",
+   "rd": "지에비옹티 쿠벡... 지에시옹티! 지에시엥치 쿠프쿠프! 아 야 브 오굴레 니에 피예 카비!",
+   "ko": "아홉 번째 머그컵… 열 번째! 머그컵 열 개! 저는 커피를 아예 안 마시는데요!",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "A Pan? Pan też kupił mi kubek?",
+   "rd": "아 판? 판 테슈 쿠피우 미 쿠벡?",
+   "ko": "그럼 당신은요? 당신도 머그컵 샀어요?",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "annoyed",
+   "es_f": "A Pani? Pani też kupiła mi kubek?",
+   "rd_f": "아 파니? 파니 테슈 쿠피와 미 쿠벡?"
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Nie! Ja kupiłem... podstawkę pod kubek.",
+   "rd": "니에! 야 쿠피웸... 포트스타프케 포트 쿠벡.",
+   "ko": "아니요! 저는… 컵 받침을 샀어요.",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "es_f": "Nie! Ja kupiłam... podstawkę pod kubek.",
+   "rd_f": "니에! 야 쿠피왐... 포트스타프케 포트 쿠벡."
+  },
+  {
+   "num": 15,
+   "speaker": "C",
+   "es": "Panie Krzysztofie, to teraz ma Pan komplet!",
+   "rd": "파니에 크시슈토피에, 토 테라스 마 판 콤플레트!",
+   "ko": "팀장님, 이제 세트 완성이네요!",
+   "note": null,
+   "tags": [
+    "gender_none"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
   },
   {
    "num": 16,
-   "speaker": "A",
-   "es": "Magdo... to ile szef w końcu ma lat?",
-   "rd": "마그도... 토 일레 셰프 프 콘추 마 라트?",
-   "ko": "마그다… 그래서 팀장님 결국 몇 살이야?",
+   "speaker": "B",
+   "es": "Dobrze. W przyszłym roku losuję ja. A pani Magda dostanie wszystkie te kubki. Co roku jeden.",
+   "rd": "도브제. 프 프시슈윔 로쿠 로수예 야. 아 파니 마그다 도스타니에 프시스트키에 테 쿠프키. 초 로쿠 예덴.",
+   "ko": "좋습니다. 내년엔 제가 추첨합니다. 그리고 마그다 씨는 이 머그컵 전부 받을 거예요. 해마다 하나씩.",
    "note": null,
    "tags": [],
    "twist": false,
    "flags": [],
    "emotion": "teasing"
   }
- ],
- "region": "Kraków",
- "variant": "pl_PL",
- "status": "draft",
- "review": {
-  "claude_draft": "2026-11-08 Opus"
- }
+ ]
 }

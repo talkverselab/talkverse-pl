@@ -3,9 +3,9 @@
  "level": "R2",
  "island": "love",
  "kind": "long",
- "title": "한 시간만 더",
- "emoji": "💐",
- "scene": "올라의 이름의 날(imieniny). A 가 카시아에게 듣고 선물을 들고 찾아온다",
+ "title": "불이 다시 켜지면",
+ "emoji": "🛗",
+ "scene": "카시아·올라네 건물 엘리베이터. 둘이 타자마자 층 사이에서 멈추고 불이 꺼진다",
  "speakers": {
   "A": "{name}",
   "B": "Ola"
@@ -18,67 +18,112 @@
  "domain": [
   "love"
  ],
- "goal": "축하·쑥스러움: Wszystkiego najlepszego · Dobra · Głupek",
+ "goal": "어둠 속 말 걸기 · lubię/lubisz · winda/windy · światło/światła",
  "expressions": [
-  "wszystkiego najlepszego",
+  "jasne",
+  "spoko",
   "głupek",
-  "dobra"
+  "wiesz co?"
  ],
+ "inflect": [
+  [
+   "lubić",
+   "lubię",
+   "lubisz"
+  ],
+  [
+   "winda",
+   "winda",
+   "windy"
+  ],
+  [
+   "światło",
+   "światła",
+   "światło"
+  ]
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus (장면 중복 재작성)"
+ },
  "turns": [
   {
    "num": 1,
-   "speaker": "A",
-   "es": "Wszystkiego najlepszego!",
-   "rd": "프시스트키에고 나이레프셰고!",
-   "ko": "축하해!",
-   "note": "wszystkiego najlepszego = 축하해",
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "excited"
-  },
-  {
-   "num": 2,
    "speaker": "B",
-   "es": "Co? Dlaczego?",
-   "rd": "초? 들라체고?",
-   "ko": "뭐? 왜?",
+   "es": "Naciśnij szóste. Mam pełne ręce.",
+   "rd": "나치시니 슈스테. 맘 페우네 렝체.",
+   "ko": "6층 눌러 줘. 손이 꽉 찼어.",
    "note": null,
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "surprised"
-  },
-  {
-   "num": 3,
-   "speaker": "A",
-   "es": "Masz dziś imieniny. Kasia mi powiedziała.",
-   "rd": "마슈 지시 이미에니니. 카샤 미 포비에지아와.",
-   "ko": "오늘 너 이름의 날이잖아. 카시아가 말해 줬어.",
-   "note": "imieniny = 이름의 날",
    "tags": [],
    "twist": false,
    "flags": [],
    "emotion": "cheerful"
   },
   {
-   "num": 4,
-   "speaker": "B",
-   "es": "Kasia... No dobra. Nikt o tym nie pamięta.",
-   "rd": "카샤... 노 도브라. 니크트 오 팀 니에 파미엥타.",
-   "ko": "카시아… 뭐, 그래. 그거 아무도 기억 안 해.",
+   "num": 2,
+   "speaker": "A",
+   "es": "Jasne. Co tam masz?",
+   "rd": "야스네. 초 탐 마슈?",
+   "ko": "알았어. 뭐 들고 있어?",
    "note": null,
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Klisze. Nie pytaj.",
+   "rd": "클리셰. 니에 피타이.",
+   "ko": "필름. 묻지 마.",
+   "note": "klisza = 필름",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Co to było? Winda stoi!",
+   "rd": "초 토 비워? 빈다 스토이!",
+   "ko": "방금 뭐야? 엘리베이터가 멈췄어!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "segs": [
+    [
+     "surprised",
+     "Co to było?"
+    ],
+    [
+     "worried",
+     "Winda stoi!"
+    ]
+   ]
   },
   {
    "num": 5,
+   "speaker": "B",
+   "es": "Super. I jeszcze nie ma światła.",
+   "rd": "수페르. 이 예슈체 니에 마 시피아트와.",
+   "ko": "잘됐네. 불까지 나갔어.",
+   "note": "Super = 반어(비꼼)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 6,
    "speaker": "A",
-   "es": "Ja pamiętam. To dla ciebie.",
-   "rd": "야 파미엥탐. 토 들라 치에비에.",
-   "ko": "난 기억해. 이거 너 줄 거야.",
+   "es": "Spoko, zaraz ktoś przyjdzie.",
+   "rd": "스포코, 자라스 크토시 프시이지에.",
+   "ko": "괜찮아, 곧 누가 올 거야.",
    "note": null,
    "tags": [],
    "twist": false,
@@ -86,51 +131,11 @@
    "emotion": "gentle"
   },
   {
-   "num": 6,
-   "speaker": "B",
-   "es": "Film? Do mojego aparatu?",
-   "rd": "필름? 도 모예고 아파라투?",
-   "ko": "필름? 내 카메라에 넣는?",
-   "note": null,
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "surprised"
-  },
-  {
    "num": 7,
-   "speaker": "A",
-   "es": "Nie wiedziałem, jaki. Więc mam każdy.",
-   "rd": "니에 비에지아웸, 야키. 비엥츠 맘 카즈디.",
-   "ko": "어떤 건지 몰라서. 그래서 종류별로 다 샀어.",
-   "note": null,
-   "tags": [
-    "gender_m"
-   ],
-   "twist": false,
-   "flags": [],
-   "es_f": "Nie wiedziałam, jaki. Więc mam każdy.",
-   "emotion": "amused",
-   "rd_f": "니에 비에지아왐, 야키. 비엥츠 맘 카즈디."
-  },
-  {
-   "num": 8,
    "speaker": "B",
-   "es": "Każdy? Głupek.",
-   "rd": "카즈디? 그우펙.",
-   "ko": "종류별로? 바보.",
-   "note": "głupek = 바보(애칭)",
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "teasing"
-  },
-  {
-   "num": 9,
-   "speaker": "A",
-   "es": "Za dużo?",
-   "rd": "자 두조?",
-   "ko": "너무 많아?",
+   "es": "Nie lubię małych miejsc. Mów coś. Cokolwiek.",
+   "rd": "니에 루비에 마위흐 미에이스츠. 무프 초시. 초콜비엑.",
+   "ko": "좁은 데 싫어. 아무 말이나 해. 뭐든.",
    "note": null,
    "tags": [],
    "twist": false,
@@ -138,27 +143,35 @@
    "emotion": "worried"
   },
   {
-   "num": 10,
-   "speaker": "B",
-   "es": "Nie. Wiesz, co jest najlepsze? Że pamiętałeś.",
-   "rd": "니에. 비에슈, 초 예스트 나이레프셰? 제 파미엥타웨시.",
-   "ko": "아니. 제일 좋은 게 뭔지 알아? 네가 기억했다는 거.",
+   "num": 8,
+   "speaker": "A",
+   "es": "Dobra... eee... lubię windy?",
+   "rd": "도브라... 에에에... 루비에 빈디?",
+   "ko": "알았어… 어… 나 엘리베이터 좋아해?",
    "note": null,
-   "tags": [
-    "gender_m"
-   ],
-   "twist": true,
+   "tags": [],
+   "twist": false,
    "flags": [],
-   "es_f": "Nie. Wiesz, co jest najlepsze? Że pamiętałaś.",
-   "emotion": "shy",
-   "rd_f": "니에. 비에슈, 초 예스트 나이레프셰? 제 파미엥타와시."
+   "emotion": "flustered"
   },
   {
-   "num": 11,
+   "num": 9,
+   "speaker": "B",
+   "es": "Głupek. Lubisz windy? Jeszcze coś.",
+   "rd": "그우펙. 루비슈 빈디? 예슈체 초시.",
+   "ko": "바보. 엘리베이터가 좋다고? 하나 더.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 10,
    "speaker": "A",
-   "es": "Olu, ja...",
-   "rd": "올루, 야...",
-   "ko": "올라, 나…",
+   "es": "Lubię, jak się śmiejesz. Właśnie tak.",
+   "rd": "루비에, 약 시엥 시미에예슈. 브와시니에 탁.",
+   "ko": "네가 웃는 거 좋아. 딱 지금처럼.",
    "note": null,
    "tags": [],
    "twist": false,
@@ -166,22 +179,37 @@
    "emotion": "shy"
   },
   {
+   "num": 11,
+   "speaker": "B",
+   "es": "Wiesz co? Dobrze, że utknęłam tu z tobą.",
+   "rd": "비에슈 초? 도브제, 제 우트크넹왐 투 스 토봉.",
+   "ko": "있잖아. 너랑 같이 갇혀서 다행이야.",
+   "note": "utknąć = 갇히다·꼼짝 못 하다",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "gentle"
+  },
+  {
    "num": 12,
    "speaker": "B",
-   "es": "Nic nie mów. Zostań jeszcze godzinę.",
-   "rd": "니츠 니에 무프. 조스탄 예슈체 고지네.",
-   "ko": "아무 말 하지 마. 한 시간만 더 있어.",
-   "note": "zostań = 있어 줘",
+   "es": "O. Światło. Nic nie mówiłam.",
+   "rd": "오. 시피아트워. 니츠 니에 무비왐.",
+   "ko": "아. 불 들어왔다. 나 아무 말 안 했어.",
+   "note": null,
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "gentle"
+   "segs": [
+    [
+     "surprised",
+     "O. Światło."
+    ],
+    [
+     "stiff",
+     "Nic nie mówiłam."
+    ]
+   ]
   }
- ],
- "region": "Kraków",
- "variant": "pl_PL",
- "status": "draft",
- "review": {
-  "claude_draft": "2026-11-08 Opus"
- }
+ ]
 }

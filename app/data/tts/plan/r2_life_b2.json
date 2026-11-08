@@ -7,136 +7,104 @@
   "1": {
    "segs": [
     [
-     "excited",
-     "Gotowy? Do góry!"
+     "surprised",
+     "Ej! Kto zgasił światło?"
     ]
-   ],
-   "f": {
-    "segs": [
-     [
-      "excited",
-      "Gotowa? Do góry!"
-     ]
-    ]
-   }
+   ]
   },
   "2": {
    "segs": [
     [
      "worried",
-     "Kubo, ile jeszcze?"
+     "Nie ja! Nigdzie nie ma światła."
     ]
    ]
   },
   "3": {
    "segs": [
     [
-     "cheerful",
-     "Jeszcze trochę. Zaraz koniec."
+     "amused",
+     "Spoko. Ale lodówka nie działa. Trzeba wszystko zjeść."
     ]
    ]
   },
   "4": {
    "segs": [
     [
-     "shout",
-     "Tu nie ma windy?!"
+     "tsukkomi",
+     "Kubo, serio? Najpierw światło!"
     ]
    ]
   },
   "5": {
    "segs": [
     [
-     "teasing",
-     "Nie ma. Ale to dobre dla ciebie."
+     "stiff",
+     "Dobra, dobra. Masz telefon?"
     ]
    ]
   },
   "6": {
    "segs": [
     [
-     "worried",
-     "Czekaj, chwila. Nie mogę."
+     "sad",
+     "Bateria pusta. Masakra."
     ]
    ]
   },
   "7": {
    "segs": [
     [
-     "teasing",
-     "Co jest? Zmęczony?"
+     "worried",
+     "Kubo, masz śliwkę? Szybko, daj śliwkę!"
     ]
-   ],
-   "f": {
-    "segs": [
-     [
-      "teasing",
-      "Co jest? Zmęczona?"
-     ]
-    ]
-   }
+   ]
   },
   "8": {
    "segs": [
     [
-     "annoyed",
-     "Nie. Jestem gorący. Bardzo gorący."
+     "surprised",
+     "Śliwkę? Teraz? No... masz, trzymaj."
     ]
-   ],
-   "f": {
-    "segs": [
-     [
-      "annoyed",
-      "Nie. Jestem gorąca. Bardzo gorąca."
-     ]
-    ]
-   }
+   ]
   },
   "9": {
    "segs": [
     [
-     "amused",
-     "No jasne! Wiem, wiem."
+     "surprised",
+     "Co to jest? Mokre!"
+    ],
+    [
+     "shout",
+     "Nie śliwka! Świeczka!"
     ]
    ]
   },
   "10": {
    "segs": [
     [
-     "surprised",
-     "Co? Co ja powiedziałem?"
+     "amused",
+     "Aaa, świeczka. Szkoda. W ciemności wszystko smakuje lepiej."
     ]
-   ],
-   "f": {
-    "segs": [
-     [
-      "surprised",
-      "Co? Co ja powiedziałam?"
-     ]
-    ]
-   }
+   ]
   },
   "11": {
    "segs": [
     [
-     "amused",
-     "Mówi się: gorąco mi. A ty powiedziałeś coś innego."
+     "excited",
+     "O, jest światło!"
+    ],
+    [
+     "tsukkomi",
+     "Kubo... ile śliwek zjadłeś?"
     ]
-   ],
-   "f": {
-    "segs": [
-     [
-      "amused",
-      "Mówi się: gorąco mi. A ty powiedziałaś coś innego."
-     ]
-    ]
-   }
+   ]
   },
   "12": {
    "segs": [
     [
-     "teasing",
-     "Patrz. Ta dziewczyna z góry chyba też tak myśli."
+     "shy",
+     "Wszystkie."
     ]
    ]
   }

@@ -7,80 +7,76 @@
   "1": {
    "segs": [
     [
-     "excited",
-     "Wszystkiego najlepszego!"
+     "cheerful",
+     "Naciśnij szóste. Mam pełne ręce."
     ]
    ]
   },
   "2": {
    "segs": [
     [
-     "surprised",
-     "Co? Dlaczego?"
+     "cheerful",
+     "Jasne. Co tam masz?"
     ]
    ]
   },
   "3": {
    "segs": [
     [
-     "cheerful",
-     "Masz dziś imieniny. Kasia mi powiedziała."
+     "teasing",
+     "Klisze. Nie pytaj."
     ]
    ]
   },
   "4": {
    "segs": [
     [
-     "stiff",
-     "Kasia... No dobra. Nikt o tym nie pamięta."
+     "surprised",
+     "Co to było?"
+    ],
+    [
+     "worried",
+     "Winda stoi!"
     ]
    ]
   },
   "5": {
    "segs": [
     [
-     "gentle",
-     "Ja pamiętam. To dla ciebie."
+     "annoyed",
+     "Super. I jeszcze nie ma światła."
     ]
    ]
   },
   "6": {
    "segs": [
     [
-     "surprised",
-     "Film? Do mojego aparatu?"
+     "gentle",
+     "Spoko, zaraz ktoś przyjdzie."
     ]
    ]
   },
   "7": {
    "segs": [
     [
-     "amused",
-     "Nie wiedziałem, jaki. Więc mam każdy."
+     "worried",
+     "Nie lubię małych miejsc. Mów coś. Cokolwiek."
     ]
-   ],
-   "f": {
-    "segs": [
-     [
-      "amused",
-      "Nie wiedziałam, jaki. Więc mam każdy."
-     ]
-    ]
-   }
+   ]
   },
   "8": {
    "segs": [
     [
-     "teasing",
-     "Każdy? Głupek."
+     "flustered",
+     "Dobra... eee... lubię windy?"
     ]
    ]
   },
   "9": {
    "segs": [
     [
-     "worried",
-     "Za dużo?"
+     "amused",
+     "Głupek. Lubisz windy? Jeszcze coś."
     ]
    ]
   },
@@ -88,31 +84,27 @@
    "segs": [
     [
      "shy",
-     "Nie. Wiesz, co jest najlepsze? Że pamiętałeś."
+     "Lubię, jak się śmiejesz. Właśnie tak."
     ]
-   ],
-   "f": {
-    "segs": [
-     [
-      "shy",
-      "Nie. Wiesz, co jest najlepsze? Że pamiętałaś."
-     ]
-    ]
-   }
+   ]
   },
   "11": {
    "segs": [
     [
-     "shy",
-     "Olu, ja..."
+     "gentle",
+     "Wiesz co? Dobrze, że utknęłam tu z tobą."
     ]
    ]
   },
   "12": {
    "segs": [
     [
-     "gentle",
-     "Nic nie mów. Zostań jeszcze godzinę."
+     "surprised",
+     "O. Światło."
+    ],
+    [
+     "stiff",
+     "Nic nie mówiłam."
     ]
    ]
   }

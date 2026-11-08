@@ -3,9 +3,9 @@
  "level": "R2",
  "island": "friends",
  "kind": "long",
- "title": "여기도 네 집이야",
- "emoji": "☔",
- "scene": "비 오는 Planty. 우산 없는 A 가 카시아 우산 밑으로 들어간다. 오늘따라 집 생각이 난다",
+ "title": "카시아의 텃밭",
+ "emoji": "🌱",
+ "scene": "카시아 할아버지의 주말 텃밭(działka). 잡초를 뽑다가 구석에서 A 이름이 적힌 작은 팻말을 발견한다",
  "speakers": {
   "A": "{name}",
   "B": "Kasia"
@@ -13,43 +13,131 @@
  "register": "반말(친구)",
  "twist_type": "emotion",
  "purpose": [
-  "making_friends"
+  "making_friends",
+  "daily"
  ],
  "domain": [
   "friends",
   "life"
  ],
- "goal": "Tęsknię za… · Co się stało? · Wiesz co?",
+ "goal": "działka 문화 · 호격 marchewko · 격 변화 działce/działkę",
  "expressions": [
-  "o rany",
-  "tęsknię",
-  "wiesz co?"
+  "serio?",
+  "spoko",
+  "ojej",
+  "sorry"
+ ],
+ "inflect": [
+  [
+   "działka",
+   "działce",
+   "działkę"
+  ],
+  [
+   "marchewka",
+   "marchewka",
+   "marchewko"
+  ],
+  [
+   "robić",
+   "robi",
+   "robić"
+  ]
  ],
  "region": "Kraków",
  "variant": "pl_PL",
  "status": "draft",
  "review": {
-  "claude_draft": "2026-11-08 Opus"
+  "claude_draft": "2026-11-08 Opus (장면 중복 재작성)"
  },
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "es": "O rany, ale leje.",
-   "rd": "오 라니, 알레 레예.",
-   "ko": "세상에, 비 엄청 온다.",
-   "note": "ale leje = 비가 퍼붓는다",
+   "es": "Witaj na działce! Tu nie ma internetu.",
+   "rd": "비타이 나 지아우체! 투 니에 마 인테르네투.",
+   "ko": "텃밭에 온 걸 환영해! 여기 인터넷 없어.",
+   "note": "działka = 도시 근교 주말 텃밭",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Serio? Nic? To co się tu robi?",
+   "rd": "세리오? 니츠? 토 초 시엥 투 로비?",
+   "ko": "진짜? 하나도? 그럼 여기서 뭐 해?",
+   "note": null,
    "tags": [],
    "twist": false,
    "flags": [],
    "emotion": "surprised"
   },
   {
-   "num": 2,
+   "num": 3,
+   "speaker": "B",
+   "es": "Najpierw pracujesz. Potem leżysz pod drzewem.",
+   "rd": "나이피에르프 프라추예슈. 포템 레지슈 포트 드제벰.",
+   "ko": "먼저 일해. 그다음엔 나무 밑에 누워 있는 거야.",
+   "note": "najpierw … potem = 먼저 … 그다음",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 4,
    "speaker": "A",
-   "es": "A ja nie mam parasola.",
-   "rd": "아 야 니에 맘 파라솔라.",
-   "ko": "난 우산도 없는데.",
+   "es": "Dobra. Co mam robić?",
+   "rd": "도브라. 초 맘 로비치?",
+   "ko": "좋아. 뭐 하면 돼?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Wyrwij to zielone. Nie, nie to! To marchewka!",
+   "rd": "비르비 토 지엘로네. 니에, 니에 토! 토 마르헤프카!",
+   "ko": "이 초록색 뽑아. 아니, 그거 말고! 그거 당근이야!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "segs": [
+    [
+     "cheerful",
+     "Wyrwij to zielone."
+    ],
+    [
+     "shout",
+     "Nie, nie to! To marchewka!"
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Ojej. Sorry, marchewko.",
+   "rd": "오예이. 소르리, 마르헤프코.",
+   "ko": "어머. 미안해, 당근아.",
+   "note": "marchewko = 호격(부를 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Spoko. Dziadek kocha tę działkę, ale też tak zaczynał.",
+   "rd": "스포코. 지아덱 코하 테 지아우케, 알레 테슈 탁 자치나우.",
+   "ko": "괜찮아. 할아버지도 이 텃밭 엄청 아끼시지만, 처음엔 그러셨어.",
    "note": null,
    "tags": [],
    "twist": false,
@@ -57,95 +145,11 @@
    "emotion": "amused"
   },
   {
-   "num": 3,
-   "speaker": "B",
-   "es": "Chodź pod mój. Jest duży.",
-   "rd": "호치 포트 무이. 예스트 두지.",
-   "ko": "내 거 밑으로 와. 커.",
-   "note": null,
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "gentle"
-  },
-  {
-   "num": 4,
-   "speaker": "A",
-   "es": "Dzięki. Dziś nie mój dzień.",
-   "rd": "지엥키. 지시 니에 무이 지엔.",
-   "ko": "고마워. 오늘은 내 날이 아니야.",
-   "note": "nie mój dzień = 일진이 안 좋다",
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "sad"
-  },
-  {
-   "num": 5,
-   "speaker": "B",
-   "es": "Co się stało?",
-   "rd": "초 시엥 스타워?",
-   "ko": "무슨 일 있어?",
-   "note": null,
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "worried"
-  },
-  {
-   "num": 6,
-   "speaker": "A",
-   "es": "Nic. Tęsknię za domem. Za mamą.",
-   "rd": "니츠. 텡스크니에 자 도멤. 자 마몽.",
-   "ko": "아무것도. 집이 그리워. 엄마도.",
-   "note": "Tęsknię za… = ~가 그리워",
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "sad"
-  },
-  {
-   "num": 7,
-   "speaker": "B",
-   "es": "Rozumiem. Ja też tak miałam, jak byłam daleko.",
-   "rd": "로주미엠. 야 테슈 탁 미아왐, 약 비왐 달레코.",
-   "ko": "알아. 나도 멀리 있을 때 그랬어.",
-   "note": null,
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "gentle"
-  },
-  {
    "num": 8,
    "speaker": "A",
-   "es": "I co wtedy?",
-   "rd": "이 초 프테디?",
-   "ko": "그때 어떻게 했어?",
-   "note": null,
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "sad"
-  },
-  {
-   "num": 9,
-   "speaker": "B",
-   "es": "Wiesz co? Chodź do mnie. Mam zupę od babci.",
-   "rd": "비에슈 초? 호치 도 므니에. 맘 주페 오트 바프치.",
-   "ko": "있잖아? 우리 집 가자. 할머니 수프 있어.",
-   "note": null,
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "gentle"
-  },
-  {
-   "num": 10,
-   "speaker": "A",
-   "es": "Teraz? W taki deszcz?",
-   "rd": "테라스? 프 타키 데슈치?",
-   "ko": "지금? 이 비에?",
+   "es": "A to? Tu jest kartka z moim imieniem.",
+   "rd": "아 토? 투 예스트 카르트카 즈 모임 이미에니엠.",
+   "ko": "근데 이건? 여기 내 이름 적힌 팻말이 있어.",
    "note": null,
    "tags": [],
    "twist": false,
@@ -153,37 +157,56 @@
    "emotion": "surprised"
   },
   {
-   "num": 11,
+   "num": 9,
    "speaker": "B",
-   "es": "Tak. Tu też masz dom, wiesz?",
-   "rd": "탁. 투 테슈 마슈 돔, 비에슈?",
-   "ko": "응. 여기도 네 집이야, 알지?",
-   "note": null,
-   "tags": [],
-   "twist": true,
-   "flags": [],
-   "emotion": "gentle"
-  },
-  {
-   "num": 12,
-   "speaker": "A",
-   "es": "Wiem... Ale w domu nie ma babci.",
-   "rd": "비엠... 알레 브 도무 니에 마 바프치.",
-   "ko": "알아… 근데 우리 집엔 할머니가 없잖아.",
+   "es": "To nic. Nie patrz tam.",
+   "rd": "토 니츠. 니에 파트슈 탐.",
+   "ko": "아무것도 아니야. 거기 보지 마.",
    "note": null,
    "tags": [],
    "twist": false,
    "flags": [],
-   "segs": [
-    [
-     "shy",
-     "Wiem..."
-    ],
-    [
-     "amused",
-     "Ale w domu nie ma babci."
-    ]
-   ]
+   "emotion": "stiff"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Kasiu. Co tu rośnie?",
+   "rd": "카시우. 초 투 로시니에?",
+   "ko": "카시아. 여기 뭐가 자라?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Truskawki. Dla ciebie. Żebyś miał tu coś swojego.",
+   "rd": "트루스카프키. 들라 치에비에. 제비시 미아우 투 초시 스포예고.",
+   "ko": "딸기. 너 주려고. 여기에 네 것도 하나 있으라고.",
+   "note": null,
+   "tags": [
+    "gender_m"
+   ],
+   "twist": true,
+   "flags": [],
+   "emotion": "shy",
+   "es_f": "Truskawki. Dla ciebie. Żebyś miała tu coś swojego.",
+   "rd_f": "트루스카프키. 들라 치에비에. 제비시 미아와 투 초시 스포예고."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Tylko ich nie wyrywaj, dobra?",
+   "rd": "틸코 이흐 니에 비리바이, 도브라?",
+   "ko": "대신 뽑지는 마, 알았지?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
   }
  ]
 }

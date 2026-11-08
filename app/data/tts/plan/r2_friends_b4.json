@@ -7,100 +7,108 @@
   "1": {
    "segs": [
     [
-     "surprised",
-     "O rany, ale leje."
+     "cheerful",
+     "Witaj na działce! Tu nie ma internetu."
     ]
    ]
   },
   "2": {
    "segs": [
     [
-     "amused",
-     "A ja nie mam parasola."
+     "surprised",
+     "Serio? Nic? To co się tu robi?"
     ]
    ]
   },
   "3": {
    "segs": [
     [
-     "gentle",
-     "Chodź pod mój. Jest duży."
+     "teasing",
+     "Najpierw pracujesz. Potem leżysz pod drzewem."
     ]
    ]
   },
   "4": {
    "segs": [
     [
-     "sad",
-     "Dzięki. Dziś nie mój dzień."
+     "cheerful",
+     "Dobra. Co mam robić?"
     ]
    ]
   },
   "5": {
    "segs": [
     [
-     "worried",
-     "Co się stało?"
+     "cheerful",
+     "Wyrwij to zielone."
+    ],
+    [
+     "shout",
+     "Nie, nie to! To marchewka!"
     ]
    ]
   },
   "6": {
    "segs": [
     [
-     "sad",
-     "Nic. Tęsknię za domem. Za mamą."
+     "flustered",
+     "Ojej. Sorry, marchewko."
     ]
    ]
   },
   "7": {
    "segs": [
     [
-     "gentle",
-     "Rozumiem. Ja też tak miałam, jak byłam daleko."
+     "amused",
+     "Spoko. Dziadek kocha tę działkę, ale też tak zaczynał."
     ]
    ]
   },
   "8": {
    "segs": [
     [
-     "sad",
-     "I co wtedy?"
+     "surprised",
+     "A to? Tu jest kartka z moim imieniem."
     ]
    ]
   },
   "9": {
    "segs": [
     [
-     "gentle",
-     "Wiesz co? Chodź do mnie. Mam zupę od babci."
+     "stiff",
+     "To nic. Nie patrz tam."
     ]
    ]
   },
   "10": {
    "segs": [
     [
-     "surprised",
-     "Teraz? W taki deszcz?"
+     "teasing",
+     "Kasiu. Co tu rośnie?"
     ]
    ]
   },
   "11": {
    "segs": [
     [
-     "gentle",
-     "Tak. Tu też masz dom, wiesz?"
+     "shy",
+     "Truskawki. Dla ciebie. Żebyś miał tu coś swojego."
     ]
-   ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "shy",
+      "Truskawki. Dla ciebie. Żebyś miała tu coś swojego."
+     ]
+    ]
+   }
   },
   "12": {
    "segs": [
     [
-     "shy",
-     "Wiem..."
-    ],
-    [
-     "amused",
-     "Ale w domu nie ma babci."
+     "teasing",
+     "Tylko ich nie wyrywaj, dobra?"
     ]
    ]
   }

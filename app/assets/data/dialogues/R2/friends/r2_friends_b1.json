@@ -3,45 +3,63 @@
  "level": "R2",
  "island": "friends",
  "kind": "long",
- "title": "고마워요 = 됐어요",
- "emoji": "🍲",
- "scene": "일요일 카시아 할머니 댁. 수프를 더 먹고 싶어서 「고맙습니다!」 했는데 접시가 사라진다",
+ "title": "쿠르키를 찾아라",
+ "emoji": "🍄",
+ "scene": "토요일 아침 크라쿠프 근교 숲. 카시아가 할머니 점심용 kurki(꾀꼬리버섯)를 찾자는데 A 는 작은 닭을 찾는 줄 안다",
  "speakers": {
   "A": "{name}",
-  "B": "Kasia",
-  "C": "Babcia Zofia"
+  "B": "Kasia"
  },
  "register": "반말(친구)",
  "twist_type": "slip",
  "purpose": [
-  "making_friends"
+  "making_friends",
+  "daily"
  ],
  "domain": [
   "friends",
   "culture"
  ],
- "goal": "권할 때 Dziękuję = 사양 · Poproszę = 주세요",
+ "goal": "kurka 의 두 뜻 · 격 변화 kurek/kurki/kurkę · słyszę/słyszysz",
  "expressions": [
-  "poproszę",
-  "co?"
+  "serio?",
+  "jasne",
+  "czekaj",
+  "patrz"
+ ],
+ "inflect": [
+  [
+   "kurka",
+   "kurek",
+   "kurki",
+   "kurkę",
+   "kurka"
+  ],
+  [
+   "grzyb",
+   "grzyby",
+   "grzyba"
+  ],
+  [
+   "słyszeć",
+   "słyszę",
+   "słyszysz"
+  ]
  ],
  "region": "Kraków",
  "variant": "pl_PL",
  "status": "draft",
  "review": {
-  "claude_draft": "2026-11-08 Opus"
- },
- "cast": {
-  "C": "babcia"
+  "claude_draft": "2026-11-08 Opus (장면 중복 재작성)"
  },
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "es": "Uważaj. Babcia da ci dużo.",
-   "rd": "우바자이. 바프치아 다 치 두조.",
-   "ko": "조심해. 할머니가 엄청 많이 주실 거야.",
-   "note": null,
+   "es": "Cicho! Grzyby lubią ciszę.",
+   "rd": "치호! 그지비 루비옹 치셰.",
+   "ko": "쉿! 버섯은 조용한 걸 좋아해.",
+   "note": "Grzyby lubią ciszę = 버섯은 조용한 걸 좋아한다(버섯 따기 농담)",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -50,45 +68,45 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "Spoko. Ja dużo mogę.",
-   "rd": "스포코. 야 두조 모게.",
-   "ko": "괜찮아. 나 많이 먹을 수 있어.",
+   "es": "Serio? A czego ty szukasz?",
+   "rd": "세리오? 아 체고 티 슈카슈?",
+   "ko": "진짜? 근데 너 뭐 찾는 거야?",
    "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Kurek. Babcia chce kurki na obiad.",
+   "rd": "쿠렉. 바프치아 흐체 쿠르키 나 오비아트.",
+   "ko": "쿠르키. 할머니가 점심에 쿠르키 드시고 싶대.",
+   "note": "kurki = 꾀꼬리버섯 (작은 닭이라는 뜻도)",
    "tags": [],
    "twist": false,
    "flags": [],
    "emotion": "cheerful"
   },
   {
-   "num": 3,
-   "speaker": "C",
-   "es": "Proszę. To dla ciebie.",
-   "rd": "프로셰. 토 들라 치에비에.",
-   "ko": "자. 네 수프다.",
-   "note": null,
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "gentle"
-  },
-  {
    "num": 4,
    "speaker": "A",
-   "es": "O! To jest bardzo dobre!",
-   "rd": "오! 토 예스트 바르조 도브레!",
-   "ko": "음! 이거 진짜 맛있어요!",
+   "es": "Kurki? W lesie? Dobra, czemu nie.",
+   "rd": "쿠르키? 브 레시에? 도브라, 체무 니에.",
+   "ko": "쿠르키(꼬꼬닭)? 숲에서? 그래, 뭐 어때.",
    "note": null,
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "surprised"
   },
   {
    "num": 5,
    "speaker": "B",
-   "es": "Mówiłam. To jest najlepsze na świecie.",
-   "rd": "무비왐. 토 예스트 나이레프셰 나 시피에치에.",
-   "ko": "말했잖아. 세상에서 제일 맛있다니까.",
+   "es": "Patrz pod drzewa. Kurka jest mała i żółta.",
+   "rd": "파트슈 포트 드제바. 쿠르카 예스트 마와 이 주우타.",
+   "ko": "나무 밑을 봐. 쿠르카는 작고 노래.",
    "note": null,
    "tags": [],
    "twist": false,
@@ -97,91 +115,96 @@
   },
   {
    "num": 6,
-   "speaker": "C",
-   "es": "Dać ci jeszcze trochę?",
-   "rd": "다치 치 예슈체 트로헤?",
-   "ko": "좀 더 줄까?",
+   "speaker": "A",
+   "es": "Mała i żółta. Jasne, już wiem.",
+   "rd": "마와 이 주우타. 야스네, 유슈 비엠.",
+   "ko": "작고 노랗다. 알았어, 이제 알겠다.",
    "note": null,
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "gentle"
+   "emotion": "excited"
   },
   {
    "num": 7,
+   "speaker": "B",
+   "es": "Mam! O, tu jest jeszcze jedna!",
+   "rd": "맘! 오, 투 예스트 예슈체 예드나!",
+   "ko": "찾았다! 오, 여기 하나 더 있다!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 8,
    "speaker": "A",
-   "es": "Dziękuję! Bardzo dziękuję!",
-   "rd": "지엥쿠예! 바르조 지엥쿠예!",
-   "ko": "고맙습니다! 정말 고맙습니다!",
-   "note": "권할 때 Dziękuję = 괜찮아요(사양)",
+   "es": "Czekaj! Słyszę coś! Tam, za drzewem!",
+   "rd": "체카이! 스위셰 초시! 탐, 자 드제벰!",
+   "ko": "잠깐! 무슨 소리 들려! 저기, 나무 뒤에!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Słyszysz grzyba? Gratulacje.",
+   "rd": "스위시슈 그지바? 그라툴라츠예.",
+   "ko": "버섯 소리가 들린다고? 축하해.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi"
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Mam kurkę! Patrz, jaka duża!",
+   "rd": "맘 쿠르케! 파트슈, 야카 두자!",
+   "ko": "쿠르카 잡았다! 봐, 엄청 커!",
+   "note": "kurka = 꾀꼬리버섯 / 암탉",
    "tags": [],
    "twist": true,
    "flags": [],
    "emotion": "excited"
   },
   {
-   "num": 8,
-   "speaker": "C",
-   "es": "No... to nie.",
-   "rd": "노... 토 니에.",
-   "ko": "아… 그럼 안 먹는구나.",
-   "note": null,
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "sad"
-  },
-  {
-   "num": 9,
-   "speaker": "A",
-   "es": "Kasiu? Gdzie moja zupa?",
-   "rd": "카시우? 그지에 모야 주파?",
-   "ko": "카시아? 내 수프 어디 갔어?",
-   "note": null,
-   "tags": [],
-   "twist": false,
-   "flags": [],
-   "emotion": "surprised"
-  },
-  {
-   "num": 10,
-   "speaker": "B",
-   "es": "Powiedziałeś dziękuję. To znaczy nie.",
-   "rd": "포비에지아웨시 지엥쿠예. 토 즈나치 니에.",
-   "ko": "고맙다고 했잖아. 그건 됐다는 뜻이야.",
-   "note": "to znaczy = 그러니까 ~라는 뜻",
-   "tags": [
-    "gender_m"
-   ],
-   "twist": false,
-   "flags": [],
-   "emotion": "tsukkomi",
-   "es_f": "Powiedziałaś dziękuję. To znaczy nie.",
-   "rd_f": "포비에지아와시 지엥쿠예. 토 즈나치 니에."
-  },
-  {
    "num": 11,
-   "speaker": "A",
-   "es": "Co?! Dobra... Poproszę! Poproszę!",
-   "rd": "초?! 도브라... 포프로셰! 포프로셰!",
-   "ko": "뭐?! 알았어… 주세요! 주세요!",
-   "note": "Poproszę = 주세요",
+   "speaker": "B",
+   "es": "To jest kura! Żywa! Babcia chciała grzyby, nie rosół!",
+   "rd": "토 예스트 쿠라! 지바! 바프치아 흐치아와 그지비, 니에 로수우!",
+   "ko": "그거 닭이잖아! 살아 있는! 할머니는 버섯을 원하셨지, 닭국 말고!",
+   "note": "rosół = 닭고기 수프",
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "segs": [
+    [
+     "surprised",
+     "To jest kura! Żywa!"
+    ],
+    [
+     "tsukkomi",
+     "Babcia chciała grzyby, nie rosół!"
+    ]
+   ]
   },
   {
    "num": 12,
-   "speaker": "C",
-   "es": "Dobrze, dziecko. Cały garnek.",
-   "rd": "도브제, 지에츠코. 차위 가르넥.",
-   "ko": "그래, 얘야. 냄비째 주마.",
+   "speaker": "A",
+   "es": "Dobra, oddaję. Ale ona chyba mnie lubi.",
+   "rd": "도브라, 오드다예. 알레 오나 히바 므니에 루비.",
+   "ko": "알았어, 돌려줄게. 근데 얘가 나 좋아하는 것 같아.",
    "note": null,
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "amused"
   }
  ]
 }
