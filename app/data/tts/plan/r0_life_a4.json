@@ -1,0 +1,56 @@
+{
+ "ep": "r0_life_a4",
+ "cast": {
+  "B": "kuba"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Kubo, chcesz kiełbasę?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "stiff",
+     "Nie, dzięki."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "surprised",
+     "Ty? Nie chcesz? Serio?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "stiff",
+     "Chcę. Ale nie mięso."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Od kiedy?!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Od teraz. Jestem pełny."
+    ]
+   ]
+  }
+ }
+}

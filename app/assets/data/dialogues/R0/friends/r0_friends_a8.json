@@ -1,0 +1,108 @@
+{
+ "id": "r0_friends_a8",
+ "level": "R0",
+ "island": "friends",
+ "kind": "short",
+ "title": "마레크라는 이름",
+ "emoji": "🐶",
+ "scene": "마레크가 일하는 카페 테라스. 카시아가 새 강아지를 데려왔다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kasia",
+  "C": "Marek"
+ },
+ "register": "반말(친구)",
+ "twist_type": "slip",
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "이름 묻기: Jak ma na imię? · Chodź tu!",
+ "expressions": [
+  "patrz",
+  "fajny",
+  "co?"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Patrz, to mój pies!",
+   "rd": "파트슈, 토 무이 피에스!",
+   "ko": "봐, 우리 강아지야!",
+   "note": "mój pies = 내 개",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Ale fajny! Jak ma na imię?",
+   "rd": "알레 파이니! 약 마 나 이미에?",
+   "ko": "완전 귀엽다! 이름이 뭐야?",
+   "note": "Jak ma na imię? = 이름이 뭐야?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Marek. Super, co?",
+   "rd": "마렉. 수페르, 초?",
+   "ko": "마레크. 멋지지?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Marek! Chodź tu, Marek!",
+   "rd": "마렉! 호치 투, 마렉!",
+   "ko": "마레크! 이리 와, 마레크!",
+   "note": "Chodź tu! = 이리 와!",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "es": "Tak? Co? Coś chcesz?",
+   "rd": "탁? 초? 초시 흐체슈?",
+   "ko": "네? 왜요? 뭐 필요해?",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Nie! Mówię do psa!",
+   "rd": "니에! 무비에 도 프사!",
+   "ko": "아니! 강아지한테 한 말이야!",
+   "note": "do psa = 개에게",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

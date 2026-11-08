@@ -1,0 +1,57 @@
+{
+ "ep": "r0_friends_a2",
+ "cast": {
+  "B": "kasia",
+  "C": "babcia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "gentle",
+     "Ciasto? Jeszcze trochę?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Tak! Bardzo dobre, dziękuję."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Ej, nie mów tego przy babci."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Czemu? To prawda!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "excited",
+     "No to całe dla ciebie!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Witaj w rodzinie."
+    ]
+   ]
+  }
+ }
+}

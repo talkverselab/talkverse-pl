@@ -1,0 +1,112 @@
+{
+ "id": "r0_life_a3",
+ "level": "R0",
+ "island": "life",
+ "kind": "short",
+ "title": "입버릇",
+ "emoji": "🥟",
+ "scene": "쿠바가 A 의 냉장고를 열어 보더니 묘한 질문을 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuba"
+ },
+ "register": "반말(친구)",
+ "twist_type": "slip",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "입버릇 spoko · A co? · Czekaj",
+ "expressions": [
+  "spoko",
+  "czekaj",
+  "co?",
+  "ej"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Ej, masz pierogi w lodówce?",
+   "rd": "에이, 마슈 피에로기 브 로두프체?",
+   "ko": "야, 냉장고에 피에로기 있어?",
+   "note": "w lodówce = 냉장고에",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Tak, mam. A co?",
+   "rd": "탁, 맘. 아 초?",
+   "ko": "응, 있어. 왜?",
+   "note": "A co? = 왜?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Bo... już ich nie masz.",
+   "rd": "보... 유슈 이흐 니에 마슈.",
+   "ko": "그게... 이제 없어.",
+   "note": "już nie = 이제 없다",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Spoko.",
+   "rd": "스포코.",
+   "ko": "괜찮아.",
+   "note": "spoko = 괜찮아(쿠바 입버릇)",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Czekaj... Co?!",
+   "rd": "체카이... 초?!",
+   "ko": "잠깐... 뭐?!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Sam mówisz: spoko!",
+   "rd": "삼 무비슈 스포코!",
+   "ko": "네 입으로 괜찮다며!",
+   "note": "Sam mówisz = 네가 직접 말하잖아",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi",
+   "es_f": "Sama mówisz: spoko!",
+   "rd_f": "사마 무비슈 스포코!"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

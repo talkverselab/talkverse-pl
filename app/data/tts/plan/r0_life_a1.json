@@ -1,0 +1,56 @@
+{
+ "ep": "r0_life_a1",
+ "cast": {
+  "B": "kuba"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Kubo, co to jest?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Obwarzanek. Ostatni."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Mmm. Dobry?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Bardzo. Ale... masz. Dla ciebie."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Ty mi dajesz? Serio?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Spoko. Tylko nie mów nikomu."
+    ]
+   ]
+  }
+ }
+}

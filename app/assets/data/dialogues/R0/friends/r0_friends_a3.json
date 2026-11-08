@@ -1,0 +1,115 @@
+{
+ "id": "r0_friends_a3",
+ "level": "R0",
+ "island": "friends",
+ "kind": "short",
+ "title": "나는 차가운 사람",
+ "emoji": "⛸️",
+ "scene": "겨울 Rynek 스케이트장. 덜덜 떠는 A 에게 카시아가 모자를 내민다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kasia"
+ },
+ "register": "반말(친구)",
+ "twist_type": "slip",
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "추위 말하기: Zimno mi(나 추워) ↔ Jestem zimny(나는 차가운 사람)",
+ "expressions": [
+  "fajnie",
+  "dzięki",
+  "serio?"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Hej, {name}! Jak tam?",
+   "rd": "헤이, {name}! 약 탐?",
+   "ko": "안녕, {name}! 어때?",
+   "note": "Jak tam? = 어때?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Super! Bardzo tu fajnie.",
+   "rd": "수페르! 바르조 투 파이니에.",
+   "ko": "최고야! 여기 진짜 좋다.",
+   "note": "fajnie = 좋다, 재밌다",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Tak? Chcesz moją czapkę?",
+   "rd": "탁? 흐체슈 모용 차프케?",
+   "ko": "그래? 내 모자 쓸래?",
+   "note": "moją czapkę = 내 모자를",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Nie, dzięki. Ja jestem zimny.",
+   "rd": "니에, 지엥키. 야 예스템 짐니.",
+   "ko": "아니, 괜찮아. 난 차가운 사람이야.",
+   "note": "jestem zimny = 나는 (성격이) 차갑다",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": true,
+   "flags": [],
+   "emotion": "cheerful",
+   "es_f": "Nie, dzięki. Ja jestem zimna.",
+   "rd_f": "니에, 지엥키. 야 예스템 짐나."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Zimny? Ty? Serio?",
+   "rd": "짐니? 티? 세리오?",
+   "ko": "차갑다고? 네가? 진짜?",
+   "note": "Serio? = 진짜?",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "es_f": "Zimna? Ty? Serio?",
+   "rd_f": "짐나? 티? 세리오?"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Nie! Zimno mi! Daj czapkę!",
+   "rd": "니에! 짐노 미! 다이 차프케!",
+   "ko": "아니! 나 추워! 모자 줘!",
+   "note": "Zimno mi = 나 추워",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

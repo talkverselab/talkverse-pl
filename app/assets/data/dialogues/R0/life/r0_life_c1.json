@@ -1,0 +1,121 @@
+{
+ "id": "r0_life_c1",
+ "level": "R0",
+ "island": "life",
+ "kind": "chat",
+ "title": "답장 없음",
+ "emoji": "📵",
+ "scene": "이사 짐 옮길 사람이 필요한 A. 쿠바는 메시지를 읽지도 않는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuba"
+ },
+ "register": "반말(친구)",
+ "twist_type": "ignore",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "부탁 채팅: Co tam? · Możesz mi pomóc? · Już idę!",
+ "expressions": [
+  "co tam?",
+  "już idę"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Kubo, co tam?",
+   "rd": "쿠보, 초 탐?",
+   "ko": "쿠바, 뭐 해?",
+   "note": "Co tam? = 뭐 해?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "at": "18:02",
+   "ui": "bubble"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Nic. Spoko.",
+   "rd": "니츠. 스포코.",
+   "ko": "아무것도. 괜찮아.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff",
+   "at": "18:10",
+   "ui": "bubble"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Możesz mi teraz pomóc?",
+   "rd": "모제슈 미 테라스 포무츠?",
+   "ko": "지금 나 좀 도와줄 수 있어?",
+   "note": "Możesz mi pomóc? = 도와줄 수 있어?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "at": "18:11",
+   "ui": "bubble"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Kubo? Jesteś?",
+   "rd": "쿠보? 예스테시?",
+   "ko": "쿠바? 있어?",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "annoyed",
+   "at": "18:25",
+   "read": false,
+   "ui": "bubble"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Mam pizzę.",
+   "rd": "맘 피체.",
+   "ko": "피자 있는데.",
+   "note": "Mam = 나 ~ 있어",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff",
+   "at": "18:31",
+   "ui": "bubble",
+   "rd_manual": true
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Już idę!",
+   "rd": "유슈 이데!",
+   "ko": "지금 가!",
+   "note": "Już idę! = 지금 가!",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "at": "18:31",
+   "stamp": "🏃",
+   "ui": "bubble"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

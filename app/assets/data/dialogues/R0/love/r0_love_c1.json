@@ -1,0 +1,120 @@
+{
+ "id": "r0_love_c1",
+ "level": "R0",
+ "island": "love",
+ "kind": "chat",
+ "title": "둘이서 영화",
+ "emoji": "🎬",
+ "scene": "올라에게서 영화 보자는 메시지가 왔다. 둘만인 줄 알았는데",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ola"
+ },
+ "register": "반말(친구)",
+ "twist_type": "chaos",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "goal": "약속 잡기 채팅: Ty i ja? · … też",
+ "expressions": [
+  "spoko",
+  "serio"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Kino jutro?",
+   "rd": "키노 유트로?",
+   "ko": "내일 영화?",
+   "note": "kino = 영화관",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "at": "20:01",
+   "ui": "bubble"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Tak! Ty i ja?",
+   "rd": "탁! 티 이 야?",
+   "ko": "좋아! 너랑 나?",
+   "note": "Ty i ja = 너랑 나",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "at": "20:02",
+   "ui": "bubble"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Kuba też chce.",
+   "rd": "쿠바 테슈 흐체.",
+   "ko": "쿠바도 가고 싶대.",
+   "note": "też = ~도",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "at": "20:05",
+   "ui": "bubble"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Aha. Spoko.",
+   "rd": "아하. 스포코.",
+   "ko": "아. 괜찮아.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff",
+   "at": "20:06",
+   "ui": "bubble"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Kasia też. I jej babcia!",
+   "rd": "카샤 테슈. 이 예이 바프치아!",
+   "ko": "카시아도. 카시아 할머니도!",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "excited",
+   "at": "20:06",
+   "stamp": "👵",
+   "ui": "bubble"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Żart! Serio, tylko ty i ja.",
+   "rd": "자르트! 세리오, 틸코 티 이 야.",
+   "ko": "농담! 진짜로 너랑 나만.",
+   "note": "żart = 농담",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "at": "20:09",
+   "stamp": "😉",
+   "ui": "bubble"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

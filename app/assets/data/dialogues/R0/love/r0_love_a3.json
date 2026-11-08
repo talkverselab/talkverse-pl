@@ -1,0 +1,107 @@
+{
+ "id": "r0_love_a3",
+ "level": "R0",
+ "island": "love",
+ "kind": "short",
+ "title": "예쁜 귀",
+ "emoji": "👂",
+ "scene": "카페 창가. 계속 쳐다보던 A 에게 올라가 먼저 묻는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ola"
+ },
+ "register": "반말(친구)",
+ "twist_type": "slip",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "goal": "칭찬: Masz super… · Wiesz co? · No co?",
+ "expressions": [
+  "wiesz co?",
+  "dzięki",
+  "super"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Hej. Co jest?",
+   "rd": "헤이. 초 예스트?",
+   "ko": "야. 왜 그래?",
+   "note": "Co jest? = 왜 그래?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Nic. Tylko... wiesz co?",
+   "rd": "니츠. 틸코... 비에슈 초?",
+   "ko": "아무것도. 그냥... 있잖아.",
+   "note": "Wiesz co? = 있잖아",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "No co? Mów.",
+   "rd": "노 초? 무프.",
+   "ko": "뭔데? 말해.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Masz super uszy.",
+   "rd": "마슈 수페르 우시.",
+   "ko": "너 귀가 정말 멋져.",
+   "note": "uszy = 귀 / oczy = 눈",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Uszy? Dzięki. A oczy?",
+   "rd": "우시? 지엥키. 아 오치?",
+   "ko": "귀? 고마워. 눈은?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "W oczy... nie mogę patrzeć.",
+   "rd": "브 오치... 니에 모게 파트셰치.",
+   "ko": "눈은... 못 쳐다보겠어.",
+   "note": "nie mogę patrzeć = 못 쳐다보겠어",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

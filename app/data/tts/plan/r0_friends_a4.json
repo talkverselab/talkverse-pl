@@ -1,0 +1,56 @@
+{
+ "ep": "r0_friends_a4",
+ "cast": {
+  "B": "kasia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Dziś mam imieniny!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Imieniny? Co to jest?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "To mój dzień! Tylko mój!"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Super! Kto jeszcze idzie?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "excited",
+     "Każda Kasia z Krakowa!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "tsukkomi",
+     "O matko. Nie tylko twój dzień!"
+    ]
+   ]
+  }
+ }
+}

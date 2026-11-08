@@ -1,0 +1,108 @@
+{
+ "id": "r0_friends_a7",
+ "level": "R0",
+ "island": "friends",
+ "kind": "short",
+ "title": "비둘기 습격",
+ "emoji": "🐦",
+ "scene": "Planty 벤치. 카시아가 자피에칸카를 나눠 주려는 순간",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kasia"
+ },
+ "register": "반말(친구)",
+ "twist_type": "chaos",
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "나눠 먹기: Chcesz trochę? · No pewnie! · Patrz",
+ "expressions": [
+  "no pewnie",
+  "patrz",
+  "spoko",
+  "dobra"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Chcesz trochę zapiekanki?",
+   "rd": "흐체슈 트로헤 자피에칸키?",
+   "ko": "자피에칸카 좀 먹을래?",
+   "note": "Chcesz trochę? = 좀 먹을래?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "No pewnie! Dzięki.",
+   "rd": "노 페브니에! 지엥키.",
+   "ko": "당연하지! 고마워.",
+   "note": "No pewnie! = 당연하지!",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Czekaj. Patrz, gołąb.",
+   "rd": "체카이. 파트슈, 고웜프.",
+   "ko": "잠깐. 봐, 비둘기.",
+   "note": "Patrz = 봐",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Jeden gołąb? Spoko.",
+   "rd": "예덴 고웜프? 스포코.",
+   "ko": "비둘기 한 마리? 괜찮아.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Jeden? Patrz tam! I tam!",
+   "rd": "예덴? 파트슈 탐! 이 탐!",
+   "ko": "한 마리? 저기 봐! 저기도!",
+   "note": null,
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Dobra! Masz, wszystko twoje!",
+   "rd": "도브라! 마슈, 프시스트코 트포예!",
+   "ko": "알았어! 옛다, 다 가져!",
+   "note": "wszystko twoje = 다 네 거",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

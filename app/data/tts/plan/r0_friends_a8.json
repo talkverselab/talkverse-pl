@@ -1,0 +1,57 @@
+{
+ "ep": "r0_friends_a8",
+ "cast": {
+  "B": "kasia",
+  "C": "marek"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "excited",
+     "Patrz, to mój pies!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Ale fajny! Jak ma na imię?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Marek. Super, co?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Marek! Chodź tu, Marek!"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Tak? Co? Coś chcesz?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Nie! Mówię do psa!"
+    ]
+   ]
+  }
+ }
+}

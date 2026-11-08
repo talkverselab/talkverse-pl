@@ -1,0 +1,106 @@
+{
+ "id": "r0_life_a4",
+ "level": "R0",
+ "island": "life",
+ "kind": "short",
+ "title": "오늘부터 채식",
+ "emoji": "🌭",
+ "scene": "Wisła 강가 바비큐. 먹보 쿠바가 소시지를 거절한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuba"
+ },
+ "register": "반말(친구)",
+ "twist_type": "reveal",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "거절하기: Nie, dzięki · Od kiedy? · Od teraz",
+ "expressions": [
+  "dzięki",
+  "serio?"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Kubo, chcesz kiełbasę?",
+   "rd": "쿠보, 흐체슈 키에우바세?",
+   "ko": "쿠바, 소시지 먹을래?",
+   "note": "Kubo = 쿠바(부를 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Nie, dzięki.",
+   "rd": "니에, 지엥키.",
+   "ko": "아니, 괜찮아.",
+   "note": "Nie, dzięki = 아니, 괜찮아",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Ty? Nie chcesz? Serio?",
+   "rd": "티? 니에 흐체슈? 세리오?",
+   "ko": "네가? 안 먹는다고? 진짜?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Chcę. Ale nie mięso.",
+   "rd": "흐체. 알레 니에 미엥소.",
+   "ko": "먹고 싶지. 근데 고기는 안 돼.",
+   "note": "mięso = 고기",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Od kiedy?!",
+   "rd": "오트 키에디?!",
+   "ko": "언제부터?!",
+   "note": "Od kiedy? = 언제부터?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Od teraz. Jestem pełny.",
+   "rd": "오트 테라스. 예스템 페우니.",
+   "ko": "지금부터. 배불러.",
+   "note": "pełny = 배부른",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

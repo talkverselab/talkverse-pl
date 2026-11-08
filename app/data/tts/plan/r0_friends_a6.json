@@ -1,0 +1,64 @@
+{
+ "ep": "r0_friends_a6",
+ "cast": {
+  "B": "kasia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Hej. Co ci jest?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "Nie wiem. Jest źle."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Zupa od babci. Masz."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Dla mnie? Naprawdę?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Babcia mówi: teraz jesteś nasz."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "gentle",
+      "Babcia mówi: teraz jesteś nasza."
+     ]
+    ]
+   }
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Powiedz babci... kocham ją."
+    ]
+   ]
+  }
+ }
+}

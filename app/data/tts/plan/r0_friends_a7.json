@@ -1,0 +1,56 @@
+{
+ "ep": "r0_friends_a7",
+ "cast": {
+  "B": "kasia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Chcesz trochę zapiekanki?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "No pewnie! Dzięki."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Czekaj. Patrz, gołąb."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "stiff",
+     "Jeden gołąb? Spoko."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shout",
+     "Jeden? Patrz tam! I tam!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Dobra! Masz, wszystko twoje!"
+    ]
+   ]
+  }
+ }
+}

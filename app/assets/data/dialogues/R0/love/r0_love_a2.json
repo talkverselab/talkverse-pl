@@ -1,0 +1,106 @@
+{
+ "id": "r0_love_a2",
+ "level": "R0",
+ "island": "love",
+ "kind": "short",
+ "title": "작은 우산",
+ "emoji": "☔",
+ "scene": "비 오는 Planty. 우산 없이 서 있는 A 옆에 올라가 멈춘다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ola"
+ },
+ "register": "반말(친구)",
+ "twist_type": "emotion",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "goal": "다가가기: Chodź tu · Nie ma · I dobrze",
+ "expressions": [
+  "spoko",
+  "chwila"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Nie masz parasola?",
+   "rd": "니에 마슈 파라솔라?",
+   "ko": "우산 없어?",
+   "note": "parasol = 우산",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Nie mam. Ale spoko.",
+   "rd": "니에 맘. 알레 스포코.",
+   "ko": "없어. 근데 괜찮아.",
+   "note": "Nie mam = 없어",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Spoko? Chodź tu. Do mnie.",
+   "rd": "스포코? 호치 투. 도 므니에.",
+   "ko": "괜찮다고? 이리 와. 내 옆으로.",
+   "note": "Chodź tu = 이리 와",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Chwila. Jest tu miejsce?",
+   "rd": "흐필라. 예스트 투 미에이스체?",
+   "ko": "잠깐. 자리 있어?",
+   "note": "miejsce = 자리",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Nie ma. I dobrze.",
+   "rd": "니에 마. 이 도브제.",
+   "ko": "없어. 그래서 좋은 거야.",
+   "note": "I dobrze = 그래서 잘됐어",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "...Olu?",
+   "rd": "...올루?",
+   "ko": "...올라?",
+   "note": "Olu = 올라(부를 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

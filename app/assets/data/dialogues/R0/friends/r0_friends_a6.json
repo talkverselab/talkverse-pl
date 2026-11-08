@@ -1,0 +1,111 @@
+{
+ "id": "r0_friends_a6",
+ "level": "R0",
+ "island": "friends",
+ "kind": "short",
+ "title": "할머니 수프",
+ "emoji": "🍲",
+ "scene": "기숙사에서 앓아누운 A 에게 카시아가 냄비를 들고 온다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kasia"
+ },
+ "register": "반말(친구)",
+ "twist_type": "emotion",
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends",
+  "life"
+ ],
+ "goal": "아플 때: Co ci jest? · Dla mnie? · Masz",
+ "expressions": [
+  "naprawdę?",
+  "nie wiem"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Hej. Co ci jest?",
+   "rd": "헤이. 초 치 예스트?",
+   "ko": "야. 어디 아파?",
+   "note": "Co ci jest? = 너 왜 그래?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Nie wiem. Jest źle.",
+   "rd": "니에 비엠. 예스트 즈레.",
+   "ko": "모르겠어. 상태가 안 좋아.",
+   "note": "źle = 나쁘게",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Zupa od babci. Masz.",
+   "rd": "주파 오트 바프치. 마슈.",
+   "ko": "할머니가 보낸 수프. 자.",
+   "note": "od babci = 할머니한테서",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Dla mnie? Naprawdę?",
+   "rd": "들라 므니에? 나프라브데?",
+   "ko": "나한테? 정말?",
+   "note": "Dla mnie? = 나한테?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Babcia mówi: teraz jesteś nasz.",
+   "rd": "바프치아 무비 테라스 예스테시 나슈.",
+   "ko": "할머니가 그러셔. 이제 넌 우리 식구래.",
+   "note": "nasz = 우리의",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": true,
+   "flags": [],
+   "emotion": "gentle",
+   "es_f": "Babcia mówi: teraz jesteś nasza.",
+   "rd_f": "바프치아 무비 테라스 예스테시 나샤."
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Powiedz babci... kocham ją.",
+   "rd": "포비에츠 바프치... 코함 용.",
+   "ko": "할머니께 전해 줘... 사랑한다고.",
+   "note": "Powiedz = 전해 줘, 말해 줘",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

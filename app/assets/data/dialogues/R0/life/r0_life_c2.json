@@ -1,0 +1,121 @@
+{
+ "id": "r0_life_c2",
+ "level": "R0",
+ "island": "life",
+ "kind": "chat",
+ "title": "도넛 하나만",
+ "emoji": "🍩",
+ "scene": "아침, 빵집에 들른 쿠바가 A 에게 메시지를 보낸다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuba"
+ },
+ "register": "반말(친구)",
+ "twist_type": "chaos",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "주문 채팅: Chcesz…? · Weź więcej · jeszcze",
+ "expressions": [
+  "jasne",
+  "dzięki",
+  "spoko"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Ej, chcesz pączka?",
+   "rd": "에이, 흐체슈 퐁치카?",
+   "ko": "야, 퉁치키 먹을래?",
+   "note": "pączek = 폴란드 도넛",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "at": "07:40",
+   "ui": "bubble"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Jasne! Jednego, dzięki.",
+   "rd": "야스네! 예드네고, 지엥키.",
+   "ko": "좋지! 하나만, 고마워.",
+   "note": "Jasne! = 좋지!",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "at": "07:41",
+   "ui": "bubble"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Tylko jednego? Weź więcej!",
+   "rd": "틸코 예드네고? 베시 비엥체이!",
+   "ko": "하나만? 더 먹어!",
+   "note": "więcej = 더",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "at": "07:42",
+   "ui": "bubble"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Dobra, jeszcze jednego.",
+   "rd": "도브라, 예슈체 예드네고.",
+   "ko": "알았어, 하나 더.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "at": "07:43",
+   "ui": "bubble"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Spoko. Biorę wszystkie.",
+   "rd": "스포코. 비오레 프시스트키에.",
+   "ko": "오케이. 다 산다.",
+   "note": "wszystkie = 전부",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "excited",
+   "at": "07:45",
+   "stamp": "🛒",
+   "ui": "bubble"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Jeden jest twój. Reszta moja.",
+   "rd": "예덴 예스트 트푸이. 레슈타 모야.",
+   "ko": "하나는 네 거. 나머지는 내 거.",
+   "note": "reszta = 나머지",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "at": "07:45",
+   "stamp": "😋",
+   "ui": "bubble"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

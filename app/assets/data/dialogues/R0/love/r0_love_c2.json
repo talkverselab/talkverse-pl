@@ -1,0 +1,120 @@
+{
+ "id": "r0_love_c2",
+ "level": "R0",
+ "island": "love",
+ "kind": "chat",
+ "title": "매칭 상대",
+ "emoji": "📱",
+ "scene": "데이팅 앱에서 얼굴 없는 프로필과 매칭됐다. 사진은 전부 필름 사진",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ola"
+ },
+ "register": "반말(친구)",
+ "twist_type": "reveal",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "goal": "첫 메시지: Hej! · Gdzie jesteś? · Patrz",
+ "expressions": [
+  "hej",
+  "dzięki",
+  "super"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Hej! Super zdjęcia.",
+   "rd": "헤이! 수페르 즈드옝치아.",
+   "ko": "안녕! 사진 멋지다.",
+   "note": "zdjęcia = 사진들",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "at": "22:14",
+   "ui": "bubble"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Dzięki. To moje.",
+   "rd": "지엥키. 토 모예.",
+   "ko": "고마워. 내가 찍은 거야.",
+   "note": "To moje = 내 거야",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "at": "22:15",
+   "ui": "bubble"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Super. Gdzie jesteś teraz?",
+   "rd": "수페르. 그지에 예스테시 테라스?",
+   "ko": "좋다. 지금 어디야?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "at": "22:15",
+   "ui": "bubble"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Blisko. Bardzo blisko.",
+   "rd": "블리스코. 바르조 블리스코.",
+   "ko": "가까이. 아주 가까이.",
+   "note": "blisko = 가까이",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "at": "22:16",
+   "ui": "bubble"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Patrz za siebie.",
+   "rd": "파트슈 자 시에비에.",
+   "ko": "뒤돌아봐.",
+   "note": "za siebie = 뒤로",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "teasing",
+   "at": "22:16",
+   "ui": "bubble"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Ola?! To ty?!",
+   "rd": "올라?! 토 티?!",
+   "ko": "올라?! 너야?!",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "at": "22:17",
+   "stamp": "😳",
+   "ui": "bubble"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

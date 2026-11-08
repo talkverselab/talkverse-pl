@@ -1,0 +1,109 @@
+{
+ "id": "r0_friends_a5",
+ "level": "R0",
+ "island": "friends",
+ "kind": "short",
+ "title": "나 지금 가는 중",
+ "emoji": "⏰",
+ "scene": "Rynek 에서 만나기로 했는데 카시아가 또 늦는다. A 가 전화를 건다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kasia"
+ },
+ "register": "반말(친구)",
+ "twist_type": "reveal",
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "어디야?: Gdzie jesteś? · Już idę! · Ja też",
+ "expressions": [
+  "sorry",
+  "już idę",
+  "serio?",
+  "spoko"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Kasiu! Gdzie jesteś?",
+   "rd": "카시우! 그지에 예스테시?",
+   "ko": "카시아! 어디야?",
+   "note": "Kasiu = 카시아(부를 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "annoyed"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Sorry, sorry! Już idę!",
+   "rd": "소리, 소리! 유슈 이데!",
+   "ko": "미안, 미안! 지금 가!",
+   "note": "Już idę! = 지금 가!",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "rd_manual": true
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Serio? A gdzie teraz?",
+   "rd": "세리오? 아 그지에 테라스?",
+   "ko": "진짜? 지금 어딘데?",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "No... w domu. W łóżku.",
+   "rd": "노... 브 도무. 브 우슈쿠.",
+   "ko": "음... 집. 침대 속.",
+   "note": "w łóżku = 침대에",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Spoko. Ja też.",
+   "rd": "스포코. 야 테슈.",
+   "ko": "괜찮아. 나도야.",
+   "note": "Ja też = 나도",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "stiff"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Co?! To kto czeka na Rynku?",
+   "rd": "초?! 토 크토 체카 나 린쿠?",
+   "ko": "뭐?! 그럼 Rynek 에서 누가 기다려?",
+   "note": "czeka = 기다린다",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

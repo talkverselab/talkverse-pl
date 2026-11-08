@@ -1,0 +1,57 @@
+{
+ "ep": "r0_life_a2",
+ "cast": {
+  "B": "kuba",
+  "C": "man_o"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Kubo, patrz. Tu jest woda."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Spoko. Ja to zrobię."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Serio? Wiesz jak?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "No pewnie. To proste."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shout",
+     "Kubo! Wszędzie woda!"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "annoyed",
+     "Znowu ty, Kuba?"
+    ]
+   ]
+  }
+ }
+}

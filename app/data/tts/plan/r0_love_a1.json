@@ -1,0 +1,56 @@
+{
+ "ep": "r0_love_a1",
+ "cast": {
+  "B": "ola"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shy",
+     "O, mój przystanek."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Już? Mój też!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shy",
+     "Kłamiesz. No... jeszcze jeden."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Jeszcze jeden. Dobrze."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Czekaj... to ostatni przystanek?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Tak. I ostatni tramwaj."
+    ]
+   ]
+  }
+ }
+}

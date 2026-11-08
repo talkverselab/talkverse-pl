@@ -1,0 +1,72 @@
+{
+ "ep": "r0_friends_a3",
+ "cast": {
+  "B": "kasia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Hej, {name}! Jak tam?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Super! Bardzo tu fajnie."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Tak? Chcesz moją czapkę?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Nie, dzięki. Ja jestem zimny."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "cheerful",
+      "Nie, dzięki. Ja jestem zimna."
+     ]
+    ]
+   }
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Zimny? Ty? Serio?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "amused",
+      "Zimna? Ty? Serio?"
+     ]
+    ]
+   }
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Nie! Zimno mi! Daj czapkę!"
+    ]
+   ]
+  }
+ }
+}

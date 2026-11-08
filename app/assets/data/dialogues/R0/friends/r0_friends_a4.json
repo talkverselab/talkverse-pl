@@ -1,0 +1,107 @@
+{
+ "id": "r0_friends_a4",
+ "level": "R0",
+ "island": "friends",
+ "kind": "short",
+ "title": "카시아의 날",
+ "emoji": "🎉",
+ "scene": "카시아가 오늘 이름의 날이라며 들떠 있다. 손님이 몇 명 오느냐고 물었더니",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kasia"
+ },
+ "register": "반말(친구)",
+ "twist_type": "chaos",
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends",
+  "culture"
+ ],
+ "goal": "축일 imieniny · Co to jest? · Kto jeszcze…?",
+ "expressions": [
+  "o matko",
+  "super"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Dziś mam imieniny!",
+   "rd": "지시 맘 이미에니니!",
+   "ko": "오늘 내 이름의 날이야!",
+   "note": "imieniny = 이름의 날(축일)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Imieniny? Co to jest?",
+   "rd": "이미에니니? 초 토 예스트?",
+   "ko": "이름의 날? 그게 뭐야?",
+   "note": "Co to jest? = 그게 뭐야?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "To mój dzień! Tylko mój!",
+   "rd": "토 무이 지엔! 틸코 무이!",
+   "ko": "내 날이야! 나만의 날!",
+   "note": "Tylko mój = 나만의",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Super! Kto jeszcze idzie?",
+   "rd": "수페르! 크토 예슈체 이지에?",
+   "ko": "좋다! 또 누가 와?",
+   "note": "Kto jeszcze? = 또 누가?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Każda Kasia z Krakowa!",
+   "rd": "카즈다 카샤 스 크라코바!",
+   "ko": "크라쿠프의 카시아 전부!",
+   "note": "każda = 모든, 각각의",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "O matko. Nie tylko twój dzień!",
+   "rd": "오 마트코. 니에 틸코 트푸이 지엔!",
+   "ko": "맙소사. 너만의 날이 아니잖아!",
+   "note": "O matko = 맙소사",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "tsukkomi"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

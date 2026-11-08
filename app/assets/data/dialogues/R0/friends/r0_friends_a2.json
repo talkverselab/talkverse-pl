@@ -1,0 +1,110 @@
+{
+ "id": "r0_friends_a2",
+ "level": "R0",
+ "island": "friends",
+ "kind": "short",
+ "title": "케이크 한 조각만",
+ "emoji": "🍰",
+ "scene": "카시아 할머니 집. 케이크가 맛있다고 한마디 했을 뿐인데",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kasia",
+  "C": "babcia Zofia"
+ },
+ "register": "반말(친구)",
+ "twist_type": "chaos",
+ "purpose": [
+  "making_friends"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "칭찬과 권유: Jeszcze trochę? · Bardzo dobre · No to…",
+ "expressions": [
+  "ej",
+  "no to"
+ ],
+ "cast": {
+  "C": "babcia"
+ },
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "es": "Ciasto? Jeszcze trochę?",
+   "rd": "치아스토? 예슈체 트로헤?",
+   "ko": "케이크? 조금 더 먹을래?",
+   "note": "jeszcze trochę = 조금 더",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Tak! Bardzo dobre, dziękuję.",
+   "rd": "탁! 바르조 도브레, 지엥쿠예.",
+   "ko": "네! 정말 맛있어요, 감사합니다.",
+   "note": "bardzo dobre = 아주 맛있다",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Ej, nie mów tego przy babci.",
+   "rd": "에이, 니에 무프 테고 프시 바프치.",
+   "ko": "야, 할머니 앞에서 그 말 하지 마.",
+   "note": "przy babci = 할머니 앞에서",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Czemu? To prawda!",
+   "rd": "체무? 토 프라브다!",
+   "ko": "왜? 사실인데!",
+   "note": "Czemu? = 왜?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "es": "No to całe dla ciebie!",
+   "rd": "노 토 차웨 들라 치에비에!",
+   "ko": "그럼 통째로 다 너 먹어!",
+   "note": "całe = 전부, 통째로",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "excited"
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Witaj w rodzinie.",
+   "rd": "비타이 브 로지니에.",
+   "ko": "우리 집안에 온 걸 환영해.",
+   "note": "Witaj = 환영해",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

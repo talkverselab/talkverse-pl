@@ -1,0 +1,108 @@
+{
+ "id": "r0_life_a2",
+ "level": "R0",
+ "island": "life",
+ "kind": "short",
+ "title": "내가 고칠게",
+ "emoji": "🔧",
+ "scene": "A 의 하숙방 수도꼭지가 샌다. 쿠바가 자신 있게 나선다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuba",
+  "C": "Jerzy"
+ },
+ "register": "반말(친구)",
+ "twist_type": "chaos",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "도와주기: Ja to zrobię · Na pewno? · No pewnie",
+ "expressions": [
+  "no pewnie",
+  "spoko",
+  "serio?"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Kubo, patrz. Tu jest woda.",
+   "rd": "쿠보, 파트슈. 투 예스트 보다.",
+   "ko": "쿠바, 봐. 여기 물이 있어.",
+   "note": "Tu jest = 여기 있다",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Spoko. Ja to zrobię.",
+   "rd": "스포코. 야 토 즈로비에.",
+   "ko": "걱정 마. 내가 할게.",
+   "note": "Ja to zrobię = 내가 할게",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Serio? Wiesz jak?",
+   "rd": "세리오? 비에슈 약?",
+   "ko": "확실해? 어떻게 하는지 알아?",
+   "note": "Wiesz jak? = 어떻게 하는지 알아?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried"
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "No pewnie. To proste.",
+   "rd": "노 페브니에. 토 프로스테.",
+   "ko": "당연하지. 간단해.",
+   "note": "No pewnie = 당연하지",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Kubo! Wszędzie woda!",
+   "rd": "쿠보! 프솅지에 보다!",
+   "ko": "쿠바! 사방이 물이야!",
+   "note": "wszędzie = 어디에나",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "shout"
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "es": "Znowu ty, Kuba?",
+   "rd": "즈노부 티, 쿠바?",
+   "ko": "또 너냐, 쿠바?",
+   "note": "Znowu = 또",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "annoyed"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

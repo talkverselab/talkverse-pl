@@ -1,0 +1,106 @@
+{
+ "id": "r0_love_a1",
+ "level": "R0",
+ "island": "love",
+ "kind": "short",
+ "title": "막차",
+ "emoji": "🚋",
+ "scene": "밤 트램. 올라가 내릴 정류장이 다가오는데 둘 다 일어나지 않는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ola"
+ },
+ "register": "반말(친구)",
+ "twist_type": "chaos",
+ "purpose": [
+  "love"
+ ],
+ "domain": [
+  "love"
+ ],
+ "goal": "아쉬움: Już? · Jeszcze jeden · Mój też",
+ "expressions": [
+  "czekaj",
+  "no"
+ ],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "O, mój przystanek.",
+   "rd": "오, 무이 프시스타넥.",
+   "ko": "아, 내 정류장이다.",
+   "note": "przystanek = 정류장",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Już? Mój też!",
+   "rd": "유슈? 무이 테슈!",
+   "ko": "벌써? 내 정류장도야!",
+   "note": "Mój też = 내 것도",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered"
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Kłamiesz. No... jeszcze jeden.",
+   "rd": "크와미에슈. 노... 예슈체 예덴.",
+   "ko": "거짓말. 음... 한 정거장만 더.",
+   "note": "jeszcze jeden = 하나 더",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Jeszcze jeden. Dobrze.",
+   "rd": "예슈체 예덴. 도브제.",
+   "ko": "한 정거장만 더. 좋아.",
+   "note": null,
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Czekaj... to ostatni przystanek?",
+   "rd": "체카이... 토 오스타트니 프시스타넥?",
+   "ko": "잠깐... 여기 종점이야?",
+   "note": "ostatni = 마지막",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "surprised"
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Tak. I ostatni tramwaj.",
+   "rd": "탁. 이 오스타트니 트람바이.",
+   "ko": "응. 그리고 막차였어.",
+   "note": "tramwaj = 트램",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused"
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "status": "draft",
+ "review": {
+  "claude_draft": "2026-11-08 Opus"
+ }
+}

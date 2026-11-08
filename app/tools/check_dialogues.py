@@ -72,6 +72,7 @@ PLURAL_VERBS = set("jesteśmy jesteście są macie mają idziemy idziecie idą m
 POOL = [r["expr"] for r in csv.DictReader((ROOT / "data/expressions/top_expressions_pl.csv").open(encoding="utf-8"))]
 CAP = {"R0": 136, "R1": 136, "R2": 218, "R3": 594, "R4": 1939}
 _RANKS = {}
+_ALL = set()  # 순위표 밖이라도 소문자로 쓰인 적이 있는 낱말은 일반어로 본다(아래 band_warn 에서 채움)
 
 
 def band_warn(ep, turns):
@@ -81,7 +82,8 @@ def band_warn(ep, turns):
     cap = CAP.get(ep.get("level"), 1939)
     pool = {w.lower() for x in POOL for w in words(x)} | {w.lower() for x in ep.get("expressions", []) for w in words(x)}
     names = {w.lower() for v in ep.get("speakers", {}).values() for w in words(v)}
-    over = sorted({w for t in turns for w in words(VAR.sub("", t.get("es") or "")) if _RANKS.get(w.lower(), 99999) > cap and w.lower() not in pool | names and not w[0].isupper() or (w[0].isupper() and _RANKS.get(w.lower(), 99999) > cap and w.lower() not in pool | names and t["es"].find(w) not in (0,))})
+    # 대문자 낱말은 순위표에 있으면 일반어(줄 첫머리 Zupa 등), 없으면 고유명사로 보고 세지 않는다
+    over = sorted({w for t in turns for w in words(VAR.sub("", t.get("es") or "")) if _RANKS.get(w.lower(), 99999) > cap and w.lower() not in pool | names and (not w[0].isupper() or w.lower() in _RANKS or w.lower() in _ALL)})
     return [f"{ep['id']}: {ep.get('level')} 레마 {cap}위 밖 {len(over)}개 — {' '.join(over)}"] if over else []
 
 
