@@ -1,0 +1,146 @@
+id,level,island,kind,B,twist_type,group
+r0_friends_a2,R0,friends,short,Kasia,chaos,G1
+r0_friends_a3,R0,friends,short,Kasia,slip,G1
+r0_friends_a4,R0,friends,short,Kasia,chaos,G1
+r0_friends_a5,R0,friends,short,Kasia,reveal,G1
+r0_friends_a6,R0,friends,short,Kasia,emotion,G1
+r0_friends_a7,R0,friends,short,Kasia,chaos,G1
+r0_friends_a8,R0,friends,short,Kasia,slip,G1
+r0_love_a1,R0,love,short,Ola,chaos,G1
+r0_love_a2,R0,love,short,Ola,emotion,G1
+r0_love_a3,R0,love,short,Ola,slip,G1
+r0_love_c1,R0,love,chat,Ola,chaos,G1
+r0_love_c2,R0,love,chat,Ola,reveal,G1
+r0_love_c3,R0,love,chat,Ola,emotion,G1
+r0_life_a1,R0,life,short,Kuba,emotion,G1
+r0_life_a2,R0,life,short,Kuba,chaos,G1
+r0_life_a3,R0,life,short,Kuba,slip,G1
+r0_life_a4,R0,life,short,Kuba,reveal,G1
+r0_life_c1,R0,life,chat,Kuba,ignore,G1
+r0_life_c2,R0,life,chat,Kuba,chaos,G1
+r1_friends_a2,R1,friends,short,Kasia,slip,G2
+r1_friends_a3,R1,friends,short,Kasia,chaos,G2
+r1_friends_a4,R1,friends,short,Kasia,reveal,G2
+r1_friends_a5,R1,friends,short,Kasia,emotion,G2
+r1_friends_a6,R1,friends,short,Kasia,chaos,G2
+r1_friends_b1,R1,friends,long,Kasia,slip,G2
+r1_friends_b2,R1,friends,long,Kasia,reveal,G2
+r1_friends_b3,R1,friends,long,Kasia,chaos,G2
+r1_friends_b4,R1,friends,long,Kasia,chaos,G2
+r1_friends_b5,R1,friends,long,Kasia,slip,G2
+r1_friends_c1,R1,friends,chat,Kasia,chaos,G2
+r1_friends_c2,R1,friends,chat,Kasia,reveal,G2
+r1_friends_c3,R1,friends,chat,Kasia,ignore,G2
+r1_study_a1,R1,study,short,Wojtek,chaos,G2
+r1_study_a2,R1,study,short,Wojtek,slip,G2
+r1_study_b1,R1,study,long,Wojtek,reveal,G2
+r1_study_b2,R1,study,long,Wojtek,chaos,G2
+r1_study_c1,R1,study,chat,Wojtek,chaos,G2
+r1_study_c2,R1,study,chat,Wojtek,slip,G2
+r1_love_a1,R1,love,short,Ola,emotion,G3
+r1_love_a2,R1,love,short,Ola,slip,G3
+r1_love_a3,R1,love,short,Ola,chaos,G3
+r1_love_a4,R1,love,short,Ola,reveal,G3
+r1_love_b1,R1,love,long,Ola,emotion,G3
+r1_love_b2,R1,love,long,Ola,chaos,G3
+r1_love_b3,R1,love,long,Ola,emotion,G3
+r1_love_b4,R1,love,long,Ola,slip,G3
+r1_love_c1,R1,love,chat,Ola,chaos,G3
+r1_love_c2,R1,love,chat,Ola,reveal,G3
+r1_love_c3,R1,love,chat,Ola,emotion,G3
+r1_love_c4,R1,love,chat,Ola,chaos,G3
+r1_travel_a1,R1,travel,short,Kuba,chaos,G3
+r1_travel_a2,R1,travel,short,Kuba,slip,G3
+r1_travel_b1,R1,travel,long,Kuba,reveal,G3
+r1_travel_b2,R1,travel,long,Kuba,chaos,G3
+r1_travel_c1,R1,travel,chat,Kuba,chaos,G3
+r1_travel_c2,R1,travel,chat,Kuba,slip,G3
+r1_life_a1,R1,life,short,Kuba,chaos,G4
+r1_life_a2,R1,life,short,Kuba,reveal,G4
+r1_life_a3,R1,life,short,Kuba,emotion,G4
+r1_life_a4,R1,life,short,Kuba,chaos,G4
+r1_life_b1,R1,life,long,Kuba,slip,G4
+r1_life_b2,R1,life,long,Kuba,reveal,G4
+r1_life_b3,R1,life,long,Kuba,chaos,G4
+r1_life_b4,R1,life,long,Kuba,chaos,G4
+r1_life_c1,R1,life,chat,Kuba,slip,G4
+r1_life_c2,R1,life,chat,Kuba,chaos,G4
+r1_life_c3,R1,life,chat,Kuba,ignore,G4
+r1_life_c4,R1,life,chat,Kuba,emotion,G4
+r2_work_c1,R2,work,chat,Magda,chaos,G4
+r2_work_c2,R2,work,chat,Magda,slip,G4
+r2_work_c3,R2,work,chat,Magda,reveal,G4
+r2_work_c4,R2,work,chat,Magda,chaos,G4
+r2_work_b1,R2,work,long,Magda,chaos,G4
+r2_work_b2,R2,work,long,Magda,slip,G4
+r2_friends_c1,R2,friends,chat,Kasia,chaos,G5
+r2_friends_c2,R2,friends,chat,Kasia,reveal,G5
+r2_friends_c3,R2,friends,chat,Kasia,emotion,G5
+r2_friends_c4,R2,friends,chat,Kasia,chaos,G5
+r2_friends_c5,R2,friends,chat,Kasia,slip,G5
+r2_friends_c6,R2,friends,chat,Kasia,reveal,G5
+r2_friends_c7,R2,friends,chat,Kasia,ignore,G5
+r2_friends_c8,R2,friends,chat,Kasia,chaos,G5
+r2_friends_b1,R2,friends,long,Kasia,slip,G5
+r2_friends_b2,R2,friends,long,Kasia,chaos,G5
+r2_friends_b3,R2,friends,long,Kasia,reveal,G5
+r2_friends_b4,R2,friends,long,Kasia,emotion,G5
+r2_travel_c1,R2,travel,chat,Kuba,chaos,G5
+r2_travel_c2,R2,travel,chat,Kuba,ignore,G5
+r2_travel_c3,R2,travel,chat,Kuba,reveal,G5
+r2_travel_b1,R2,travel,long,Kuba,chaos,G5
+r2_travel_b2,R2,travel,long,Kuba,chaos,G5
+r2_travel_b3,R2,travel,long,Kuba,slip,G5
+r2_love_c1,R2,love,chat,Ola,emotion,G6
+r2_love_c2,R2,love,chat,Ola,slip,G6
+r2_love_c3,R2,love,chat,Ola,chaos,G6
+r2_love_c4,R2,love,chat,Ola,reveal,G6
+r2_love_c5,R2,love,chat,Ola,emotion,G6
+r2_love_c6,R2,love,chat,Ola,chaos,G6
+r2_love_c7,R2,love,chat,Ola,emotion,G6
+r2_love_b2,R2,love,long,Ola,slip,G6
+r2_love_b3,R2,love,long,Ola,chaos,G6
+r2_love_b4,R2,love,long,Ola,reveal,G6
+r2_love_b5,R2,love,long,Ola,emotion,G6
+r2_life_c1,R2,life,chat,Kuba,emotion,G6
+r2_life_c2,R2,life,chat,Kuba,chaos,G6
+r2_life_c3,R2,life,chat,Kuba,slip,G6
+r2_life_c4,R2,life,chat,Kuba,reveal,G6
+r2_life_c5,R2,life,chat,Kuba,chaos,G6
+r2_life_b1,R2,life,long,Kuba,chaos,G6
+r2_life_b2,R2,life,long,Kuba,slip,G6
+r2_life_b3,R2,life,long,Kuba,chaos,G6
+r2_life_b4,R2,life,long,Kuba,reveal,G6
+r3_survival_b1,R3,survival,long,(가게 사람: Halina·Tomasz·Marek 등),emotion,G7
+r3_survival_b2,R3,survival,long,(가게 사람: Halina·Tomasz·Marek 등),chaos,G7
+r3_survival_b3,R3,survival,long,(가게 사람: Halina·Tomasz·Marek 등),slip,G7
+r3_survival_b4,R3,survival,long,(가게 사람: Halina·Tomasz·Marek 등),reveal,G7
+r3_survival_b5,R3,survival,long,(가게 사람: Halina·Tomasz·Marek 등),chaos,G7
+r3_survival_b6,R3,survival,long,(가게 사람: Halina·Tomasz·Marek 등),chaos,G7
+r3_survival_b7,R3,survival,long,(가게 사람: Halina·Tomasz·Marek 등),slip,G7
+r3_survival_b8,R3,survival,long,(가게 사람: Halina·Tomasz·Marek 등),chaos,G7
+r3_survival_b9,R3,survival,long,(가게 사람: Halina·Tomasz·Marek 등),reveal,G7
+r3_survival_b10,R3,survival,long,(가게 사람: Halina·Tomasz·Marek 등),emotion,G7
+r3_life_b1,R3,life,long,(Jerzy·의사 등),chaos,G7
+r3_life_b2,R3,life,long,(Jerzy·의사 등),slip,G7
+r3_life_b3,R3,life,long,(Jerzy·의사 등),reveal,G7
+r3_life_b4,R3,life,long,(Jerzy·의사 등),chaos,G7
+r3_culture_b2,R3,culture,long,Kasia,chaos,G7
+r3_culture_b3,R3,culture,long,Kasia,slip,G7
+r3_culture_b4,R3,culture,long,Kasia,chaos,G7
+r3_culture_b5,R3,culture,long,Kasia,reveal,G7
+r3_culture_b6,R3,culture,long,Kasia,emotion,G7
+r3_travel_b1,R3,travel,long,Kuba,chaos,G8
+r3_travel_b2,R3,travel,long,Kuba,slip,G8
+r3_travel_b3,R3,travel,long,Kuba,reveal,G8
+r3_travel_b4,R3,travel,long,Kuba,chaos,G8
+r3_travel_b5,R3,travel,long,Kuba,chaos,G8
+r3_travel_b6,R3,travel,long,Kuba,slip,G8
+r3_travel_b7,R3,travel,long,Kuba,chaos,G8
+r3_work_b1,R3,work,long,Krzysztof·Magda,reveal,G8
+r3_work_b2,R3,work,long,Krzysztof·Magda,emotion,G8
+r3_work_b3,R3,work,long,Krzysztof·Magda,chaos,G8
+r3_work_b4,R3,work,long,Krzysztof·Magda,slip,G8
+r3_work_b5,R3,work,long,Krzysztof·Magda,reveal,G8
+r3_work_b6,R3,work,long,Krzysztof·Magda,chaos,G8
+r3_work_b7,R3,work,long,Krzysztof·Magda,chaos,G8

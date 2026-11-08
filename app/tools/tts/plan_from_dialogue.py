@@ -6,7 +6,8 @@
 --write-back: 이미 있는 계획의 감정을 회화 파일 쪽으로 옮긴다(기존 편 한 번)."""
 import json, os, sys
 import ttslib as L
-CAST = {'Kasia': 'kasia', 'Ola': 'ola', 'Kuba': 'kuba', 'Marek': 'marek', 'Babcia': 'babcia', 'Sprzedawczyni': 'woman_m', 'Kelner': 'man_m', 'Kelnerka': 'woman_y'}
+CAST = {'Kasia': 'kasia', 'Ola': 'ola', 'Kuba': 'kuba', 'Marek': 'marek', 'Babcia': 'babcia', 'Zofia': 'babcia', 'Halina': 'woman_o', 'Tomasz': 'man_m', 'Jerzy': 'man_o',
+        'Agnieszka': 'woman_m', 'Wojtek': 'man_y', 'Krzysztof': 'man_m', 'Magda': 'woman_y', 'Sprzedawczyni': 'woman_m', 'Kelner': 'man_m', 'Kelnerka': 'woman_y'}
 
 
 def cast(d):
