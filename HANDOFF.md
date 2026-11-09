@@ -18,6 +18,7 @@ _전체 다시 씀 2026-11-03, 상태 표 2026-11-06 갱신. 공통 절차 = `~/
 | GitHub `talkverselab/talkverse-pl` | 없음 — 사용자 결정 대기 |
 
 ## 2026-11-09 추가(uk 전달, 사용자 재요청)
+- **Grok 재개·한자 세션 대행 중단**(허브 공지 `~/logs/rc/RELAY_grok_20261109.md`): Grok 재작성은 이 세션이 직접 — 자기 크롬을 켜고 M4 에서 `ssh macmini4 /usr/bin/python3 ~/talkverse-uk/tools/grok_cookie_sync.py 9231 <자기 포트>`, 요청 도구는 `~/Hanja/tools/grok_req.py`·`grok_cdp.py` 복사. 한자 세션에 부탁하지 말 것, uk 의 Grok 방은 건드리지 말 것.
 - 가격 확정(uk 커밋 a19f9a0, 상품 lang_pl_1m·3m·1y·life·all_1y·all_life) — 원격 저장소가 없어 push 못 함(로컬 main).
 - 스토어 차별화 `app/docs/STORE_PRODUCTS.md`(지침 4.3: 설명 첫 줄·전용 도구·실측 숫자·심사 메모 문단·스크린샷 순서), 심사 메모 상품 ID 갱신.
 - **통합 앱 연결**(`~/talkverse/talkverse-app/EMBED_GUIDE.md`): `lib/embed.dart`(embedInit·embedApp), `lib/core/embed_env.dart`(assetPath `packages/polish_universe/`, 기기 폴더 `pl/`), `lib/core/prefs.dart`(설정 키 `pl_` 접두, 단독 앱 옛 키 한 번 이전), 계정 clientId 통합=talkverse/단독=pl, 로그아웃은 tv_* 만, 결제 `Purchase.ownStream`·`onPurchaseUpdates`, 설정 맨 위 「다른 언어 배우기」(통합 앱일 때만). drift 2.33·drift_flutter 0.3·sqlite3_flutter_libs 0.6. 콜백 스킴 talkverse.pl://auth. 단독 앱 시뮬레이터 실행 확인.
