@@ -1,7 +1,7 @@
 import 'package:drift/drift.dart';
 
 import '../data/db/app_database.dart';
-import '../main.dart';
+import '../embed.dart';
 
 /// 기본형(레마) → 단어장(빈도 단어 표) 항목 — 문장 레마 칩·낱말 해부용(사용자 지시 2026-11-04). 없으면 빠진다.
 class WordLookup {

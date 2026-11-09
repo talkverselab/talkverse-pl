@@ -1,5 +1,6 @@
 import 'dart:convert';
 
+import '../core/embed_env.dart';
 import 'package:csv/csv.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart' show rootBundle;
@@ -51,7 +52,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
   }
 
   Future<void> _load() async {
-    final raw = await rootBundle.loadString('assets/data/freq/cliff_words_pl.csv');
+    final raw = await rootBundle.loadString(assetPath('assets/data/freq/cliff_words_pl.csv'));
     final rows = const CsvToListConverter(eol: '\n', shouldParseNumbers: false).convert(raw);
     final entries = <WordEntry>[];
     for (var i = 1; i < rows.length; i++) {
@@ -61,7 +62,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
     }
     final conv = <WordEntry>[];
     try {
-      final j = json.decode(await rootBundle.loadString('assets/data/freq/conv_words_pl.json')) as Map<String, dynamic>;
+      final j = json.decode(await rootBundle.loadString(assetPath('assets/data/freq/conv_words_pl.json'))) as Map<String, dynamic>;
       var n = 0;
       for (final w in (j['words'] as List).cast<Map<String, dynamic>>()) {
         conv.add(WordEntry(rank: ++n, word: w['word'] as String, ko: (w['ko'] as String?) ?? '', region: 'C'));

@@ -7,7 +7,7 @@ import 'package:integration_test/integration_test.dart';
 import 'package:polish_universe/core/l10n.dart';
 import 'package:polish_universe/data/db/app_database.dart';
 import 'package:polish_universe/data/db/seed_loader.dart';
-import 'package:polish_universe/main.dart';
+import 'package:polish_universe/embed.dart';
 import 'package:polish_universe/services/achievement_service.dart';
 import 'package:polish_universe/services/learner_prefs.dart';
 
