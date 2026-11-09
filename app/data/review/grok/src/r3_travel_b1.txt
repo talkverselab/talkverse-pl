@@ -1,0 +1,27 @@
+=== r3_travel_b1
+kind: long
+title: 표 두 장… 아니 다섯 장
+emoji: 🚆
+scene: 크라쿠프 중앙역 매표소. A 와 쿠바가 그단스크행 표를 사는데 쿠바가 자꾸 일행을 늘린다
+b: Kuba
+register: 섞임(친구 반말·낯선 사람 존칭)
+twist: chaos
+goal: Państwo 존칭(Dokąd Państwo jadą?)과 복수 인칭(jedziemy·mamy)
+expressions: poproszę; czekaj; spoko; kartą czy gotówką?
+inflect: bilet → bilety → biletu / ciocia → ciocia → cioci / jechać → jadą → jedzie → jedziemy
+1 | C | Dzień dobry. Dokąd Państwo jadą? | - | 안녕하세요. 어디로 가세요? | Państwo = 두 분 이상에게 쓰는 존칭(동사는 3인칭 복수) | emotion=polite
+2 | A | Dzień dobry. Do Gdańska, jutro rano. Dwa bilety poproszę. | - | 안녕하세요. 그단스크요, 내일 아침. 표 두 장 주세요. |  | emotion=polite
+3 | C | Mają Państwo legitymacje studenckie? | - | 학생증 있으세요? | legitymacja studencka = 학생증(할인용) | emotion=polite
+4 | B | Ja mam! Proszę bardzo. | - | 나 있어! 여기요. |  | emotion=excited
+5 | C | Ta legitymacja jest z dwa tysiące dwunastego roku. | - | 이 학생증은 2012년 건데요. |  | emotion=stiff
+6 | B | Spoko, to były piękne czasy. | - | 괜찮아요, 좋은 시절이었죠. |  | emotion=amused
+7 | A | Czyli płacimy jak wszyscy. Dwa bilety. | - | 그러니까 남들처럼 다 내는 거죠. 두 장이요. |  | emotion=tsukkomi
+8 | B | Czekaj. Właściwie trzy. Moja ciocia jedzie z nami. | - | 잠깐. 사실 세 장. 우리 이모도 같이 가. |  | emotion=cheerful
+9 | A | Twoja ciocia? Od kiedy? | - | 너희 이모? 언제부터? |  | emotion=surprised
+10 | B | Od wczoraj. I ciocia ma psa. Duży, ale bardzo dobry. | - | 어제부터. 그리고 이모가 개를 키워. 큰데 엄청 착해. |  | emotion=cheerful
+11 | C | Pies też potrzebuje biletu. Coś jeszcze? | - | 개도 표가 필요합니다. 더 있으세요? |  | emotion=stiff
+12 | B | Rower cioci. I kot. Ale kot jest mały, więc się nie liczy, prawda? | - | 이모 자전거요. 그리고 고양이. 근데 고양이는 작으니까 안 세죠? |  | emotion=teasing
+13 | C | Liczy się. Czyli trzy bilety, pies, kot i rower do Gdańska. Kartą czy gotówką? | - | 셉니다. 그러니까 표 세 장, 개, 고양이, 자전거, 그단스크까지. 카드예요, 현금이에요? |  | emotion=neutral
+14 | B | Do Gdańska? Nie, nie. Ciocia mieszka w Zakopanem. | - | 그단스크요? 아뇨, 아뇨. 이모는 자코파네 사는데요. |  | emotion=surprised | TWIST
+15 | A | Kubo, my jedziemy nad morze, nie w góry! | - | 쿠바, 우리 바다 가는 거야, 산 말고! | nad morze = 바닷가로 · w góry = 산으로 | emotion=shout
+16 | C | Proszę Państwa, za Państwem stoi czterdzieści osób. | - | 손님들, 뒤에 마흔 명이 서 계세요. |  | emotion=annoyed

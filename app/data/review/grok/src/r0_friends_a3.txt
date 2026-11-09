@@ -1,0 +1,17 @@
+=== r0_friends_a3
+kind: short
+title: 나는 차가운 사람
+emoji: ⛸️
+scene: 겨울 Rynek 스케이트장. 덜덜 떠는 A 에게 카시아가 모자를 내민다
+b: Kasia
+register: 반말(친구)
+twist: slip
+goal: 추위 말하기: Zimno mi(나 추워) ↔ Jestem zimny(나는 차가운 사람)
+expressions: fajnie; dzięki; serio?
+inflect: czapka → czapkę → czapka
+1 | B | Hej, {name}! Jak tam? | - | 안녕, {name}! 어때? | Jak tam? = 어때? | emotion=cheerful
+2 | A | Super! Bardzo tu fajnie. | - | 최고야! 여기 진짜 좋다. | fajnie = 좋다, 재밌다 | emotion=excited
+3 | B | Tak? Chcesz moją czapkę? | - | 그래? 내 모자 쓸래? | moją czapkę = 내 모자를 | emotion=worried
+4 | A | Nie, dzięki. Ja jestem zimny. | Nie, dzięki. Ja jestem zimna. | 아니, 괜찮아. 난 차가운 사람이야. | jestem zimny = 나는 (성격이) 차갑다 | emotion=cheerful | TWIST
+5 | B | Zimny? Ty? Serio? | Zimna? Ty? Serio? | 차갑다고? 네가? 진짜? | Serio? = 진짜? | emotion=amused
+6 | A | Nie! Zimno mi! Gdzie czapka?! | - | 아니! 나 추워! 모자 어딨어?! | czapkę(대격) → czapka(주격) | emotion=flustered

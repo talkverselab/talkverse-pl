@@ -1,0 +1,20 @@
+=== r1_friends_a3
+kind: short
+title: 우리 동네 최고
+emoji: ⛸️
+scene: 얼음판 위. 동네에선 최고였다던 A 가 서지도 못하고, 붙잡은 사람이 줄줄이 늘어난다
+b: Kasia
+register: 반말(친구)
+twist: chaos
+goal: 격 골격: na łyżwach(처소격) · za tobą(조격) · 과거 byłem/byłam
+expressions: jasne; serio; no weź; czekaj; spoko
+inflect: być → byłem → byłeś / jeździć → jeździsz → jeździ / stać → stoi → stać
+fix: 스케이트 빌리기·잡아 달라는 부탁, 한 번 넘어짐
+1 | B | Jeździsz na łyżwach? | - | 너 스케이트 탈 줄 알아? | jeździć na łyżwach = 스케이트 타다(처소격) | emotion=cheerful
+2 | A | Jasne. W domu byłem najlepszy. | Jasne. W domu byłam najlepsza. | 당연하지. 우리 동네에선 내가 최고였어. | byłem/byłam najlepszy/najlepsza = 최고였어(남/여) | emotion=excited
+3 | B | Serio? No to chodź! | - | 진짜? 그럼 가 보자! |  | emotion=teasing
+4 | A | Czekaj... Jak się tu stoi? | - | 잠깐… 여기서 어떻게 서 있는 거야? |  | emotion=flustered
+5 | B | No weź! Byłeś najlepszy, tak? | No weź! Byłaś najlepsza, tak? | 아 좀! 최고였다며? |  | emotion=tsukkomi
+6 | A | Nie mogę stać! Trzymaj mnie! | - | 못 서겠어! 나 좀 잡아! |  | emotion=shout
+7 | B | Za tobą dziecko, jego mama i jej mama! | - | 네 뒤에 애, 걔 엄마, 그리고 걔 할머니까지! | za tobą = 네 뒤에(조격) | emotion=surprised | TWIST
+8 | A | Spoko. W domu tak się jeździ! | - | 괜찮아. 우리 동네에선 원래 이렇게 타! |  | emotion=amused

@@ -1,0 +1,26 @@
+=== r3_culture_b6
+kind: long
+title: 할머니라고 불러
+emoji: 🥟
+scene: 조피아 할머니 부엌. 카시아와 셋이서 피에로기를 빚는데 A 의 피에로기만 냄비 속에서 터진다
+b: Kasia
+register: 섞임(친구·어른)
+twist: emotion
+goal: 존칭에서 가족 호칭으로: Pani mi pokaże? · pani Zofio → babciu · lepimy · nic nie szkodzi
+expressions: nic nie szkodzi; o matko; patrz; jeszcze raz
+inflect: pieróg → pierogi → pierogów / babcia → babcia → babciu / lepić → lepimy → lepi
+1 | C | Dziś lepimy pierogi. Ręce umyte? To do roboty! | - | 오늘은 피에로기 빚자. 손 씻었니? 그럼 시작! | lepimy = 우리 빚는다 | emotion=cheerful
+2 | A | Umyte. Pani mi pokaże, jak to się robi? | - | 씻었어요. 어떻게 하는지 보여 주실래요? | Pani mi pokaże? = 보여 주시겠어요?(존칭 + 3인칭) | emotion=polite
+3 | C | Patrz. Kółko ciasta, łyżka farszu i zamykasz. Mocno, palcami. | - | 봐라. 반죽 한 장, 소 한 숟가락, 그리고 닫아. 손가락으로 꼭꼭. |  | emotion=gentle
+4 | B | Babcia robi sto pierogów na godzinę. Ja dziesięć. | - | 할머니는 한 시간에 백 개 빚으셔. 난 열 개. |  | emotion=teasing
+5 | A | Mój wygląda jak mała poduszka. | - | 내 건 작은 베개 같아. |  | emotion=flustered
+6 | C | Nic nie szkodzi. Pierwsze zawsze są brzydkie. Moje też były. | - | 괜찮아. 처음 건 늘 못생겼어. 내 것도 그랬단다. |  | emotion=amused
+7 | B | Tylko nie za dużo farszu, bo w wodzie się otworzą. | - | 소는 너무 많이 넣지 마, 물에서 터져. |  | emotion=worried
+8 | A | Za późno. Już są w garnku. | - | 늦었어. 벌써 냄비에 있어. |  | emotion=stiff
+9 | C | O matko. Ruskie zrobiły się zupą. | - | 맙소사. 루스키가 수프가 됐네. |  | emotion=surprised
+10 | B | Zrobiłeś nową potrawę. Zupa z pierogów. | Zrobiłaś nową potrawę. Zupa z pierogów. | 새 요리를 만들었네. 피에로기 수프. |  | emotion=tsukkomi
+11 | A | Przepraszam, pani Zofio. Zmarnowałem całe ciasto. | Przepraszam, pani Zofio. Zmarnowałam całe ciasto. | 죄송해요, 조피아 할머니. 반죽을 다 버렸어요. |  | emotion=sad
+12 | C | Nie mów do mnie pani. Kto lepi ze mną pierogi, mówi do mnie babciu. | - | '할머님'이라고 하지 마. 나랑 피에로기 빚는 사람은 날 '할머니'라고 부르는 거야. | babciu = 할머니(호격, 가족 호칭) | emotion=gentle | TWIST
+13 | A | Dobrze... babciu. | - | 네... 할머니. |  | emotion=shy
+14 | B | Serio? Mój kuzyn czekał na to pięć lat. | - | 진짜? 내 사촌은 그 말 듣는 데 5년 걸렸는데. |  | emotion=neutral
+15 | C | Bo twój kuzyn lepi gorzej. No, jeszcze raz. Babcia patrzy. | - | 네 사촌은 더 못 빚으니까. 자, 한 번 더. 할머니가 본다. |  | emotion=cheerful

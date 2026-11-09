@@ -1,0 +1,17 @@
+=== r0_life_a3
+kind: short
+title: 입버릇
+emoji: 🥟
+scene: 쿠바가 A 의 냉장고를 열어 보더니 묘한 질문을 한다
+b: Kuba
+register: 반말(친구)
+twist: slip
+goal: 입버릇 spoko · A co? · Czekaj
+expressions: spoko; czekaj; co?; ej
+inflect: mieć → masz → mam
+1 | B | Ej, masz pierogi w lodówce? | - | 야, 냉장고에 피에로기 있어? | w lodówce = 냉장고에 | emotion=teasing
+2 | A | Tak, mam. A co? | - | 응, 있어. 왜? | A co? = 왜? | emotion=cheerful
+3 | B | Bo... już ich nie masz. | - | 그게... 이제 없어. | już nie = 이제 없다 | emotion=flustered
+4 | A | Spoko. | - | 괜찮아. | spoko = 괜찮아(쿠바 입버릇) | emotion=stiff | TWIST
+5 | A | Czekaj... Co?! | - | 잠깐... 뭐?! |  | emotion=shout
+6 | B | Sam mówisz: spoko! | Sama mówisz: spoko! | 네 입으로 괜찮다며! | Sam mówisz = 네가 직접 말하잖아 | emotion=tsukkomi

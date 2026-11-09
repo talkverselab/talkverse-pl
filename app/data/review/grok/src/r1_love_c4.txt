@@ -1,0 +1,19 @@
+=== r1_love_c4
+kind: chat
+title: 카시아가 폰을 뺏었다
+emoji: 📲
+scene: 올라가 A 에게 내일 시간 있냐고 묻는 순간, 룸메이트 카시아가 올라 폰을 뺏어 들고 친다
+b: Ola
+register: 반말(썸)
+twist: chaos
+goal: o tobie(처소격) · 여격 mi · 주격 moja mama, mój ojciec
+expressions: hej; serio?; kurczę
+inflect: Ola → Ola → Olu / Kasia → Kasia → Kasiu / mieć → masz → mam
+1 | B | Hej. Masz jutro czas? | - | 안녕. 내일 시간 있어? |  | emotion=shy
+2 | A | Mam. A co? | - | 있어. 왜? |  | emotion=cheerful
+3 | C | Tu Kasia! Ola cię kocha! | - | 나 카시아야! 올라가 너 사랑한대! | Tu Kasia = (나) 카시아야 | emotion=excited
+4 | B | Kasiu, nie! Daj mi to! | - | 카시아, 안 돼! 이리 내! | Kasiu = 카시아(호격) | emotion=shout
+5 | C | Ola mówi o tobie cały czas! | - | 올라 맨날 네 얘기만 해! | o tobie = 너에 대해(처소격) | emotion=teasing
+6 | A | Serio? Olu, to prawda? | - | 진짜? 올라, 정말이야? | Olu = 올라(호격) | emotion=surprised
+7 | B | Kurczę. Teraz moja mama to wie. I mój ojciec! | - | 아 진짜. 이제 우리 엄마도 알아. 아빠도! |  | emotion=flustered | TWIST
+8 | B | Ale to prawda. To jak, jutro? | - | 근데… 그거 사실이야. 그래서, 내일? |  | emotion=shy

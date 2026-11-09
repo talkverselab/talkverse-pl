@@ -1,0 +1,19 @@
+=== r1_life_c4
+kind: chat
+title: 밤 열한 시
+emoji: 🌙
+scene: 밤늦게 A 가 집이 그리워 짧은 문자를 보낸다. 답은 옆방에서 온다
+b: Kuba
+register: 반말(룸메이트)
+twist: emotion
+goal: tęsknić za + 조격(za domem·za mamą·za wszystkimi) · ci(여격)
+expressions: co tam?; tęsknię; nie gadaj; już idę
+inflect: dom → domem → domu / mama → mamą → mama
+1 | A | Śpisz? | - | 자? |  | emotion=shy
+2 | B | Nie. Co tam? | - | 아니. 왜? |  | emotion=gentle
+3 | A | Nic. Tęsknię za domem. | - | 아무것도. 집이 그리워. | tęsknię za domem = 집이 그리워(조격) | emotion=sad
+4 | B | Za mamą? Mama dzwoniła? | - | 엄마가? 엄마한테 전화 왔어? | za mamą = 엄마가 그리워(조격) | emotion=gentle
+5 | A | Za wszystkimi. Głupie, nie? | - | 다들. 바보 같지? |  | emotion=sad
+6 | B | Nie gadaj. Każdy tak ma. | - | 그런 말 마. 다들 그래. |  | emotion=gentle
+7 | B | Chodź. Robię ci pierogi. Jak w domu. | - | 와. 피에로기 해 줄게. 집에서처럼. | w domu = 집에서(처소격) | emotion=gentle | TWIST
+8 | A | Już idę. W piżamie. | - | 지금 가. 잠옷 바람으로. | w piżamie = 잠옷 입고(처소격) | emotion=amused

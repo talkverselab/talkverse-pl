@@ -1,0 +1,17 @@
+=== r0_love_a3
+kind: short
+title: 예쁜 귀
+emoji: 👂
+scene: 카페 창가. 계속 쳐다보던 A 에게 올라가 먼저 묻는다
+b: Ola
+register: 반말(친구)
+twist: slip
+goal: 칭찬: Masz super… · Wiesz co? · No co?
+expressions: wiesz co?; dzięki; super
+inflect: patrzeć → patrzysz → patrzeć
+1 | B | Hej. Czemu tak patrzysz? | - | 야. 왜 그렇게 쳐다봐? | patrzysz = 너 쳐다본다 | emotion=teasing
+2 | A | Nic. Tylko... wiesz co? | - | 아무것도. 그냥... 있잖아. | Wiesz co? = 있잖아 | emotion=shy
+3 | B | No co? Mów. | - | 뭔데? 말해. |  | emotion=teasing
+4 | A | Masz super uszy. | - | 너 귀가 정말 멋져. | uszy = 귀 / oczy = 눈 | emotion=shy | TWIST
+5 | B | Uszy? Dzięki. A oczy? | - | 귀? 고마워. 눈은? |  | emotion=amused
+6 | A | W oczy... nie mogę patrzeć. | - | 눈은... 못 쳐다보겠어. | nie mogę patrzeć = 못 쳐다보겠어 | emotion=flustered

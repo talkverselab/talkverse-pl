@@ -1,0 +1,19 @@
+=== r1_love_c2
+kind: chat
+title: 카메라 프로필
+emoji: 📱
+scene: 데이팅앱 매칭. 상대 프로필 사진은 필름카메라뿐인데, A 를 너무 잘 안다
+b: Ola
+register: 반말(썸)
+twist: reveal
+goal: kim(조격) jesteś · z Kubą(조격) · za siebie(대격)
+expressions: cześć; dzięki; serio?
+inflect: być → jestem → jesteś / Kuba → Kubą → Kuba
+1 | B | Cześć. Dobre masz zdjęcia. | - | 안녕. 사진 잘 나왔네. |  | emotion=teasing
+2 | A | Dzięki! A ty masz tylko aparat. | - | 고마워! 근데 넌 카메라만 있네. |  | emotion=amused
+3 | B | Tak jest lepiej. Co robisz w życiu? | - | 그게 나아. 평소에 뭐 해? | w życiu = 살면서(처소격) | emotion=teasing
+4 | A | Nic. Zawsze jestem z Kubą. | - | 별거 없어. 맨날 쿠바랑 있어. | z Kubą = 쿠바와(조격) | emotion=cheerful
+5 | B | Wiem. Kuba jest teraz obok ciebie, prawda? | - | 알아. 지금도 쿠바가 네 옆에 있지? | obok ciebie = 네 옆에(생격) | emotion=teasing
+6 | A | Co?! Kim ty jesteś? | - | 뭐?! 너 누구야? | kim = 누구(조격) | emotion=surprised
+7 | B | Patrz za siebie. Ja czekam od roku. | - | 뒤돌아봐. 나 일 년째 기다렸어. | od roku = 일 년째(생격) | emotion=neutral | TWIST
+8 | A | Olu?! Serio?! To ty? | - | 올라?! 진짜?! 너야? | Olu = 올라(호격) | emotion=flustered

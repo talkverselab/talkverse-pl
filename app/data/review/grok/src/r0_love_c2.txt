@@ -1,0 +1,17 @@
+=== r0_love_c2
+kind: chat
+title: 빨간 장갑
+emoji: 🧤
+scene: 올라가 두고 간 빨간 장갑을 주운 A 가 메시지를 보낸다. 내일 돌려준다고 했는데
+b: Ola
+register: 반말(친구)
+twist: reveal
+goal: 격 변화 rękawiczkę(대격) → bez rękawiczki(생격)
+expressions: hej; serio?; dzięki
+inflect: rękawiczka → rękawiczkę → rękawiczki
+1 | A | Hej! Mam twoją rękawiczkę. | - | 안녕! 네 장갑 나한테 있어. | rękawiczkę = 장갑을(대격) | emotion=cheerful
+2 | B | Serio? Ojej, dzięki! | - | 진짜? 어머, 고마워! |  | emotion=surprised
+3 | A | Czerwona, mała. Jutro, okej? | - | 빨갛고 작은 거. 내일 줄게, 괜찮지? |  | emotion=cheerful
+4 | B | Jutro... albo teraz? | - | 내일… 아니면 지금? |  | emotion=shy
+5 | B | Jestem pod twoim oknem. | - | 나 너네 창문 밑이야. | pod oknem = 창문 밑에(조격) | emotion=teasing | TWIST
+6 | A | Ola?! Bez rękawiczki?! | - | 올라?! 장갑도 없이?! | bez rękawiczki = 장갑 없이(생격) | emotion=surprised

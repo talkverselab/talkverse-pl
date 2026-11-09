@@ -1,0 +1,23 @@
+=== r2_work_c1
+kind: chat
+title: 월요일 아침 실황
+emoji: 🖨️
+scene: 월요일 아침, 트램 안의 A 에게 마그다가 사무실 상황을 실시간으로 중계한다
+b: Magda
+register: 반말(동료)
+twist: chaos
+goal: 채팅 실황: Co się dzieje? · bez kawy(생격) · żebyś kupił/kupiła
+expressions: masakra; serio; czekaj; żartujesz?; wiesz co?; powoli
+inflect: drukarka → drukarka → drukarkę → drukarką / kawa → kawa → kawy → kawę
+1 | B | Gdzie jesteś? Tu jest masakra. | - | 어디야? 여기 난리 났어. | masakra = 난장판 | emotion=excited
+2 | A | W tramwaju. Co się dzieje? | - | 트램이야. 무슨 일인데? | Co się dzieje? = 무슨 일이야? | emotion=worried
+3 | B | Drukarka nie działa. A szef na nią krzyczy. | - | 프린터 고장. 부장이 프린터한테 소리 지르는 중. | krzyczeć na + 대격 = ~에게 소리치다 | emotion=amused
+4 | A | Serio? Krzyczy na drukarkę? | - | 진짜? 프린터한테 소리 질러? |  | emotion=amused
+5 | B | Serio. A teraz kawa też nie działa. | - | 진짜. 근데 이제 커피 머신도 안 돼. |  | emotion=annoyed
+6 | A | O nie. Bez kawy nie jestem człowiekiem. | - | 아 안 돼. 커피 없으면 난 사람이 아니야. | bez kawy = 커피 없이(생격) | emotion=worried
+7 | B | Czekaj. Internet też nie działa. | - | 잠깐. 인터넷도 안 돼. |  | emotion=surprised
+8 | A | To może dziś praca z domu? | - | 그럼 오늘 재택근무? |  | emotion=teasing
+9 | B | Za późno. A szef utknął w windzie. Z drukarką. | - | 늦었어. 부장 엘리베이터에 갇혔어. 프린터랑. | utknąć = 갇히다, 끼다 | emotion=shout | TWIST
+10 | A | Żartujesz?! | - | 농담이지?! |  | emotion=surprised
+11 | B | Nie. I chce, żebyś mu kupił kawę. | Nie. I chce, żebyś mu kupiła kawę. | 아니. 그리고 너보고 커피 사 오래. | żebyś kupił/kupiła = 네가 사 오라고(남/여) | emotion=teasing
+12 | A | Wiesz co? Jadę bardzo powoli. | - | 있잖아? 나 아주 천천히 갈게. |  | emotion=amused

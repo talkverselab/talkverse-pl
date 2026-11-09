@@ -1,0 +1,23 @@
+=== r2_travel_c1
+kind: chat
+title: 산은 어디 갔어
+emoji: 🚆
+scene: 산에서 만나기로 한 아침, 야간열차를 탄 쿠바의 메시지가 점점 이상해진다
+b: Kuba
+register: 반말(친구)
+twist: chaos
+goal: Wiadomo · Chwila · 호격 Kubo
+expressions: wiadomo; chwila; spoko
+inflect: góra → góry → gór / widzieć → widzisz → widzę / być → jesteś → jest
+1 | A | Hej! Jesteś już w drodze? | - | 안녕! 벌써 오는 중이야? | w drodze = 오는(가는) 길 | emotion=cheerful
+2 | B | Spoko. W pociągu. Mam pierogi. | - | 걱정 마. 기차 안. 피에로기 있어. |  | emotion=cheerful
+3 | A | Wiadomo. Ile jeszcze? | - | 그럴 줄 알았어. 얼마나 남았어? | Wiadomo = 뻔하지 | emotion=teasing
+4 | B | Chwila. Gdzie te góry? | - | 잠깐. 산이 어디 갔지? |  | emotion=surprised
+5 | A | Co? Nie widzisz gór? Gdzie jesteś? | - | 뭐? 산이 안 보여? 너 어디야? |  | emotion=worried
+6 | B | Nie wiem. Widzę dużo wody. | - | 몰라. 물이 엄청 많이 보여. |  | emotion=worried
+7 | A | Kubo, jak to dużo wody? | - | 쿠바, 물이 많다니 무슨 소리야? | Kubo = 쿠바(부를 때) | emotion=surprised
+8 | B | To chyba morze. | - | 이거 아마 바다야. |  | emotion=surprised | TWIST
+9 | A | Kubo! To jest bardzo, bardzo daleko! | - | 쿠바! 거긴 엄청, 엄청 멀어! |  | emotion=shout
+10 | B | Spoko. Pierogi tu też znajdę. | - | 괜찮아. 피에로기는 여기서도 찾을 거야. |  | emotion=stiff
+11 | A | Kubo... | - | 쿠바… |  | emotion=tsukkomi
+12 | B | Chodź tu! Tu jest super. | - | 너도 와! 여기 최고야. |  | emotion=cheerful

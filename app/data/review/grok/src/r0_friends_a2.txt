@@ -1,0 +1,17 @@
+=== r0_friends_a2
+kind: short
+title: 케이크 한 조각만
+emoji: 🍰
+scene: 카시아 할머니 집. 케이크가 맛있다고 한마디 했을 뿐인데
+b: Kasia
+register: 반말(친구)
+twist: chaos
+goal: 칭찬과 권유: Jeszcze trochę? · Bardzo dobre · No to…
+expressions: ej; no to
+inflect: babcia → babci → Babcia
+1 | C | Ciasto? Jeszcze trochę? | - | 케이크? 조금 더 먹을래? | jeszcze trochę = 조금 더 | emotion=gentle
+2 | A | Tak! Bardzo dobre, dziękuję. | - | 네! 정말 맛있어요, 감사합니다. | bardzo dobre = 아주 맛있다 | emotion=cheerful
+3 | B | Ej, nie mów tego przy babci. | - | 야, 할머니 앞에서 그 말 하지 마. | przy babci = 할머니 앞에서 | emotion=worried
+4 | A | Czemu? To prawda! | - | 왜? 사실인데! | Czemu? = 왜? | emotion=amused
+5 | C | No to całe dla ciebie! | - | 그럼 통째로 다 너 먹어! | całe = 전부, 통째로 | emotion=excited | TWIST
+6 | B | Babcia cię kocha. Witaj w rodzinie. | - | 할머니가 너 좋아하신다. 우리 집안에 온 걸 환영해. | przy babci → babcia(주격) | emotion=teasing

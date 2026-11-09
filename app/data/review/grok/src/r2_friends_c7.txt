@@ -1,0 +1,22 @@
+=== r2_friends_c7
+kind: chat
+title: 솔직하게 말해 줘
+emoji: 💇
+scene: 새로 한 머리 사진을 보낸 A. 카시아는 읽고 답이 없다
+b: Kasia
+register: 반말(친구)
+twist: ignore
+goal: Szczerze? · Czekaj · 읽씹 뒤의 한마디
+expressions: szczerze?; czekaj; jasne
+inflect: fryzura → fryzurę → fryzura / myśleć → myślisz → myśli
+1 | A | Kasiu! Mam nową fryzurę. Co myślisz? | - | 카시아! 나 머리 새로 했어. 어때? |  | emotion=excited
+2 | B | O! Czekaj, zaraz zobaczę. | - | 오! 잠깐, 바로 볼게. |  | emotion=cheerful
+3 | A | Tylko szczerze. | - | 솔직하게만. |  | emotion=shy
+4 | B | Jasne. Zawsze jestem szczera. | - | 당연하지. 난 늘 솔직해. |  | emotion=teasing
+5 | A | Dobra. Już masz. | - | 좋아. 보냈어. |  | emotion=cheerful
+6 | A | I co? | - | 어때? |  | emotion=worried
+7 | A | Kasiu? Widzę, że przeczytałaś... | - | 카시아? 읽은 거 다 보여… |  | emotion=worried | TWIST
+8 | A | Ta fryzura jest aż tak zła? | - | 이 머리 그렇게 별로야? |  | emotion=sad
+9 | B | Sorry! Mama myśli, że jest fajna. | - | 미안! 엄마는 괜찮은 것 같대. |  | emotion=flustered
+10 | A | Cały dzień i tylko fajna? | - | 하루 종일 걸려서 겨우 '괜찮다'? |  | emotion=tsukkomi
+11 | B | No. Tata mówi, że nie. | - | 응. 아빠는 아니래. |  | emotion=amused

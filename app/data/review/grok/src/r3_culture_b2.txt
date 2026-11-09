@@ -1,0 +1,27 @@
+=== r3_culture_b2
+kind: long
+title: 장미 다섯 송이, 조피아 다섯 명
+emoji: 🌹
+scene: 조피아 할머니의 이름의 날. 꽃집에서 배운 대로 장미 다섯 송이를 들고 갔는데 조피아가 계속 늘어난다
+b: Kasia
+register: 섞임(친구·어른)
+twist: chaos
+goal: 이름의 날 축하와 복수: Wszystkiego najlepszego z okazji imienin · mają imieniny · śpiewamy · Sto lat
+expressions: wszystkiego najlepszego; ej; patrz
+inflect: róża → róż → róże → różę / Zofia → Zofia → Zofie → Zofiach / mieć → masz → mam → mają
+fix: 꽃집에서 꽃 고르기·송이 수 관습
+1 | B | Pamiętasz? Dzisiaj imieniny babci. Masz kwiaty? | - | 기억하지? 오늘 할머니 이름의 날이야. 꽃 샀어? |  | emotion=cheerful
+2 | A | Mam. Pięć róż, nie cztery. Nauczyłem się. | Mam. Pięć róż, nie cztery. Nauczyłam się. | 샀지. 장미 다섯 송이, 네 송이 말고. 배웠거든. |  | emotion=amused
+3 | C | Dziecko, wejdź, wejdź! Jakie piękne róże! | - | 얘야, 들어와, 들어와! 장미 참 예쁘구나! |  | emotion=cheerful
+4 | A | Wszystkiego najlepszego z okazji imienin! To dla pani. | - | 이름의 날 축하드려요! 할머니께 드리는 거예요. | Wszystkiego najlepszego z okazji imienin = 이름의 날 축하해요 | emotion=polite
+5 | C | Dziękuję, kochanie. Siadaj, zaraz będzie tort. | - | 고맙다, 얘야. 앉아, 곧 케이크 나온다. |  | emotion=gentle
+6 | D | Zosiu, sto lat! O, róże! Dla mnie? Ja też jestem Zofia! | - | 조시아, 축하해! 어, 장미네! 내 거야? 나도 조피아잖아! | Zosia = Zofia 의 애칭 | emotion=excited
+7 | B | To ciocia Zofia. U nas w rodzinie są trzy Zofie. | - | 조피아 이모야. 우리 집안엔 조피아가 셋이야. |  | emotion=amused
+8 | A | Trzy? I wszystkie mają dzisiaj imieniny? | - | 셋이나? 다들 오늘 이름의 날이야? | mają = 그들은 갖고 있다(복수 3인칭) | emotion=surprised
+9 | B | Wszystkie. I jeszcze sąsiadka z dołu. I jej córka. | - | 전부. 아래층 아주머니도. 그 딸도. |  | emotion=teasing
+10 | D | Już są! Zofie, chodźcie, śpiewamy sto lat! | - | 왔다! 조피아들, 와, 생일 노래 부르자! | śpiewamy = 우리 부르자 | emotion=cheerful
+11 | B | Ej, patrz! Każda Zofia bierze jedną różę! | - | 야, 봐 봐! 조피아마다 장미를 한 송이씩 가져가! |  | emotion=surprised | TWIST
+12 | A | Dobrze, że kupiłem pięć, a nie cztery. | Dobrze, że kupiłam pięć, a nie cztery. | 네 송이 말고 다섯 송이 사길 잘했다. |  | emotion=tsukkomi
+13 | D | A teraz gość! Niech gość zaśpiewa sto lat po polsku. Sam! | A teraz gość! Niech pani zaśpiewa sto lat po polsku. Sama! | 이제 손님 차례! 손님이 폴란드어로 축하 노래 불러요. 혼자서! |  | emotion=excited
+14 | A | Sam? Przy pięciu Zofiach? | Sama? Przy pięciu Zofiach? | 혼자요? 조피아 다섯 분 앞에서요? |  | emotion=flustered
+15 | C | Śpiewaj, dziecko. Zofie są cierpliwe. | - | 불러, 얘야. 조피아들은 참을성이 많단다. |  | emotion=gentle

@@ -1,0 +1,20 @@
+=== r1_study_b2
+kind: long
+title: 둘이서만 공부
+emoji: 📚
+scene: 시험 기간 기숙사. 둘이서 조용히 공부하기로 했는데 사람이 끝없이 몰려온다
+b: Wojtek
+register: 반말(친구)
+twist: chaos
+goal: 격 골격: z testem(조격) · bez ludzi(생격) · za mną(조격)
+expressions: jasne; no pewnie; spoko; smacznego
+inflect: test → testem → test / ja → mi → mnie → mną
+fix: 조용히 공부하자 → 친구 한 명이 합류
+1 | A | Wojtek, pomożesz mi z testem? | - | 보이텍, 시험공부 좀 도와줄래? | z testem = 시험(조격) 좀 | emotion=worried
+2 | B | Jasne. Chodź do mnie. | - | 그럼. 우리 방으로 와. |  | emotion=cheerful
+3 | A | Tylko ty i ja, dobrze? Bez ludzi. | - | 너랑 나만이다, 알았지? 딴 사람 없이. | bez + 생격 = ~ 없이 | emotion=stiff
+4 | B | No pewnie. Tylko ty, ja i... Kuba. | - | 당연하지. 너, 나 그리고… 쿠바. |  | emotion=amused
+5 | C | Cześć! Mam pierogi! Spoko, spoko. | - | 안녕! 피에로기 가져왔어! 괜찮아, 괜찮아. |  | emotion=excited
+6 | A | Kuba? Co ty tu robisz? | - | 쿠바? 너 여기서 뭐 해? |  | emotion=surprised
+7 | C | Spoko. Za mną jest jeszcze cały pierwszy rok. | - | 괜찮아. 내 뒤에 1학년 전체가 더 와. | za mną = 내 뒤에(조격) | emotion=cheerful | TWIST
+8 | B | No to smacznego! A test? Jaki test? | - | 그럼 맛있게 먹자! 근데 시험? 무슨 시험? |  | emotion=amused

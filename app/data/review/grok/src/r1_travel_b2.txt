@@ -1,0 +1,19 @@
+=== r1_travel_b2
+kind: long
+title: 호숫가 캠핑
+emoji: ⛺
+scene: 호숫가 캠핑. 텐트를 다 친 쿠바는 소시지 생각뿐인데 하늘이 시커메진다
+b: Kuba
+register: 반말(친구)
+twist: chaos
+goal: 명령 trzymaj + 대격 · 부정 생격 nie ma domu · moje rzeczy
+expressions: spoko; kurczę; no i co?; super; nieważne
+inflect: namiot → namiot → namiotu / kiełbasa → kiełbasę → kiełbasa
+1 | B | Namiot stoi! Teraz robię kiełbasę. | - | 텐트 섰다! 이제 소시지 굽는다. | kiełbasę = 소시지를(대격) | emotion=excited
+2 | A | Kubo, patrz tam! To nie jest dobre. | - | 쿠바, 저기 봐! 저거 안 좋아. |  | emotion=worried
+3 | B | Spoko. Nic nie będzie. | - | 괜찮아. 아무 일 없을 거야. |  | emotion=stiff
+4 | A | No i co? Już pada! | - | 그래서? 벌써 비 오잖아! |  | emotion=tsukkomi
+5 | B | Kurczę! Trzymaj namiot! | - | 아 이런! 텐트 잡아! | trzymaj + 대격 = ~를 잡아 | emotion=shout
+6 | A | Nie mogę! Sam idzie! I moje rzeczy też! | - | 못 잡아! 혼자 날아가! 내 짐도! |  | emotion=shout | TWIST
+7 | B | Nieważne! Gdzie jest kiełbasa?! | - | 그게 중요해?! 소시지 어디 있어?! |  | emotion=shout
+8 | A | Super. Jest kiełbasa. Nie ma namiotu. | - | 최고네. 소시지는 있어. 텐트가 없어. | nie ma namiotu = 텐트가 없어(부정 생격) | emotion=tsukkomi

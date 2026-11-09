@@ -1,0 +1,19 @@
+=== r1_love_b3
+kind: long
+title: 새벽 두 시 자피에칸카
+emoji: 🌙
+scene: 시험 기간 새벽, 기숙사에서 공부하던 A 에게 올라가 자피에칸카를 들고 나타난다
+b: Ola
+register: 반말(썸)
+twist: emotion
+goal: dla + 생격(dla mnie·dla siebie) · 과거 chciałam
+expressions: masakra; o rany; jasne; dam radę
+inflect: mieć → mam → masz / zapiekanka → zapiekanka → zapiekanką / ty → ciebie → cię
+1 | B | Hej. Ty jeszcze tu? | - | 안녕. 아직 여기 있어? |  | emotion=gentle
+2 | A | Mam egzamin. Masakra. | - | 시험 있어. 끔찍해. | Masakra = 끔찍해 | emotion=sad
+3 | B | Wiem. Masz. Zapiekanka. | - | 알아. 자. 자피에칸카. |  | emotion=cheerful
+4 | A | O rany! Teraz? Dla mnie? | - | 세상에! 지금? 나 주려고? | dla mnie = 나를 위해(생격) | emotion=surprised
+5 | B | Nie dla ciebie. Dla siebie. | - | 너 주려고 아니야. 내 거야. | dla siebie = 자기 거 | emotion=stiff
+6 | A | Jasne. To dlaczego jesteś tu? | - | 그렇겠지. 그럼 왜 여기 있어? |  | emotion=teasing
+7 | B | Dobra. Chciałam cię zobaczyć. Masz. | - | 그래. 너 보고 싶었어. 자. | chciałam cię zobaczyć = 너 보고 싶었어 | emotion=neutral | TWIST
+8 | A | Z zapiekanką chyba dam radę. | - | 자피에칸카 있으면 해낼 수 있을 것 같아. | z zapiekanką = 자피에칸카랑(조격) | emotion=gentle

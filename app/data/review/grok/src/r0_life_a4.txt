@@ -1,0 +1,17 @@
+=== r0_life_a4
+kind: short
+title: 오늘부터 채식
+emoji: 🌭
+scene: Wisła 강가 바비큐. 먹보 쿠바가 소시지를 거절한다
+b: Kuba
+register: 반말(친구)
+twist: reveal
+goal: 거절하기: Nie, dzięki · Od kiedy? · Od teraz
+expressions: dzięki; serio?
+inflect: chcieć → chcesz → Chcę
+1 | A | Kubo, chcesz kiełbasę? | - | 쿠바, 소시지 먹을래? | Kubo = 쿠바(부를 때) | emotion=cheerful
+2 | B | Nie, dzięki. | - | 아니, 괜찮아. | Nie, dzięki = 아니, 괜찮아 | emotion=stiff
+3 | A | Ty? Nie chcesz? Serio? | - | 네가? 안 먹는다고? 진짜? |  | emotion=surprised
+4 | B | Chcę. Ale nie mięso. | - | 먹고 싶지. 근데 고기는 안 돼. | mięso = 고기 | emotion=stiff | TWIST
+5 | A | Od kiedy?! | - | 언제부터?! | Od kiedy? = 언제부터? | emotion=surprised
+6 | B | Od teraz. Jestem pełny. | - | 지금부터. 배불러. | pełny = 배부른 | emotion=amused

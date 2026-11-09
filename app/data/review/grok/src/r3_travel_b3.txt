@@ -1,0 +1,25 @@
+=== r3_travel_b3
+kind: long
+title: 바다 전망 객실
+emoji: 🌊
+scene: 그단스크 호텔 프런트. 쿠바가 싸게 잡은 "바다 전망 객실"의 정체
+b: Kuba
+register: 섞임(친구 반말·낯선 사람 존칭)
+twist: reveal
+goal: Państwo 존칭(Mają Państwo…?)과 복수 1인칭(mamy)
+expressions: spoko; w sumie; chwila
+inflect: widok → widokiem → widok / pokój → pokój → pokoju
+1 | C | Dobry wieczór, witamy w Gdańsku. Mają Państwo rezerwację? | - | 안녕하세요, 그단스크에 오신 걸 환영합니다. 예약하셨어요? |  | emotion=polite
+2 | B | Tak, na nazwisko Nowak. Pokój z widokiem na morze. | - | 네, 노바크로요. 바다 전망 방이요. |  | emotion=cheerful
+3 | C | Chwila... Tak, jest. Pokój dla dwóch osób, dwie noce. | - | 잠시만요… 네, 있네요. 2인실, 2박이요. |  | emotion=polite
+4 | A | Z widokiem na morze? Za te pieniądze? Kubo, jak ty to robisz? | - | 바다 전망? 그 돈에? 쿠바, 너 어떻게 한 거야? |  | emotion=surprised
+5 | B | Spoko, mam swoje sposoby. | - | 걱정 마, 나만의 방법이 있지. |  | emotion=amused
+6 | C | To pokój sto dwa, na parterze. Proszę, to dla pana. | To pokój sto dwa, na parterze. Proszę, to dla pani. | 102호, 1층입니다. 여기요, 열쇠. | parter = 1층(지면 층) | emotion=polite
+7 | A | Na parterze? A morze jest daleko? | - | 1층이요? 바다는 멀어요? |  | emotion=worried
+8 | C | Morze jest piętnaście minut tramwajem. | - | 바다는 트램으로 15분이에요. |  | emotion=polite
+9 | B | Tramwajem? Ale było napisane, że widok na morze jest w pokoju. | - | 트램이요? 근데 분명 방에 바다 전망이 있다고 했는데요. |  | emotion=flustered
+10 | C | Tak, oczywiście. Nad łóżkiem jest bardzo ładny obraz. Morze w nocy. | - | 네, 물론이죠. 침대 위에 아주 예쁜 그림이 있어요. 밤바다요. |  | emotion=neutral | TWIST
+11 | A | Obraz. W sumie mamy widok na obraz. | - | 그림. 결국 우리는 그림 전망이네. |  | emotion=tsukkomi
+12 | B | No... to też jest widok na morze. | - | 음… 이것도 바다 전망은 맞지. |  | emotion=flustered
+13 | C | Jeśli Państwo chcą, za sto złotych więcej mamy pokój na czwartym piętrze. Tam jest okno. | - | 원하시면 100즐로티 더 내고 5층 방이 있어요. 거긴 창문이 있어요. |  | emotion=neutral
+14 | A | Kubo, płacisz ty. | - | 쿠바, 네가 내. |  | emotion=annoyed

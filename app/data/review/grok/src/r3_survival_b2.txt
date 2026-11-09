@@ -1,0 +1,27 @@
+=== r3_survival_b2
+kind: long
+title: 피에로기 예순세 개
+emoji: 🥟
+scene: 구시가 전통 식당. 쿠바·올라와 셋이 피에로기를 시키는데 주문이 자꾸 불어난다
+b: Tomasz
+register: 섞임(친구·식당)
+twist: chaos
+goal: 식당 주문과 복수 인칭: Co podać państwu? · Państwo są pewni? · spróbujemy · umiecie
+expressions: poproszę; to wszystko; spoko; czekaj
+inflect: pieróg → pierogów → pierogi / porcja → porcje → porcji / umieć → umieją → umiem
+fix: 주문하기, 개수 착각 한 번(12 ↔ 20)
+1 | B | Dobry wieczór. Co podać państwu? | - | 안녕하세요. 뭘 드릴까요? | państwu = 여러분께(존칭 복수) | emotion=polite
+2 | A | Dobry wieczór. Poproszę trzy porcje pierogów. Dla nas wszystkich. | - | 안녕하세요. 피에로기 3인분 주세요. 우리 셋 먹을 거요. |  | emotion=polite
+3 | C | Czekaj. Jakie pierogi? Ruskie, z mięsem czy z kapustą? | - | 잠깐. 무슨 피에로기? 감자치즈, 고기, 양배추 중에? |  | emotion=excited
+4 | D | Weź wszystkie. Spróbujemy każdych. | - | 다 시켜. 하나씩 다 먹어 보자. | spróbujemy = 우리 먹어 보자(복수 1인칭) | emotion=teasing
+5 | A | Dobra. To ruskie, z mięsem i z kapustą. Po trzy porcje. | - | 좋아. 그럼 감자치즈, 고기, 양배추. 각각 3인분이요. |  | emotion=cheerful
+6 | B | Po trzy porcje każdych? To dziewięć porcji. Sześćdziesiąt trzy pierogi. Państwo są pewni? | - | 각각 3인분이요? 그럼 9인분, 피에로기 예순세 개입니다. 확실하세요? | Państwo są pewni? = 확실하세요?(복수 존칭) | emotion=stiff
+7 | C | Spoko, jesteśmy głodni. I jeszcze barszcz dla każdego. | - | 괜찮아요, 우리 배고파요. 그리고 다들 바르슈치 하나씩. |  | emotion=cheerful
+8 | D | I placki. Kuba, zawsze mówisz, że nie jesteś głodny, a potem jesz moje. | - | 감자전도. 쿠바, 너 맨날 배 안 고프다면서 내 거 먹잖아. |  | emotion=teasing
+9 | B | Coś jeszcze? Może od razu całą kuchnię? | - | 더 필요하신 거? 아예 주방을 통째로 드릴까요? |  | emotion=stiff
+10 | A | Nie, nie, to wszystko. Chyba. | - | 아뇨, 아뇨, 이게 다예요. 아마도. | to wszystko = 이게 다예요 | emotion=flustered
+11 | B | Mam złą wiadomość. Zabrakło ciasta. Kucharz pyta, czy państwo umieją lepić pierogi. | - | 안 좋은 소식이 있습니다. 반죽이 떨어졌어요. 주방장이 여러분 피에로기 빚을 줄 아시냐고 묻는데요. |  | emotion=polite | TWIST
+12 | D | My? Mamy lepić własne pierogi? | - | 우리가요? 우리 피에로기를 직접 빚으라고요? |  | emotion=surprised
+13 | C | Ja umiem! Babcia mnie uczyła. Chodźcie, idziemy! | - | 나 할 줄 알아! 할머니한테 배웠어. 가자, 가자! |  | emotion=excited
+14 | B | Fartuchy są przy drzwiach. Rachunek będzie mniejszy. | - | 앞치마는 문 옆에 있습니다. 계산서는 줄어들 겁니다. |  | emotion=stiff
+15 | A | Przyszliśmy na kolację, a teraz pracujemy w kuchni. | - | 저녁 먹으러 왔는데 지금 주방에서 일하고 있네. |  | emotion=tsukkomi

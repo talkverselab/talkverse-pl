@@ -1,0 +1,17 @@
+=== r0_life_c1
+kind: chat
+title: 답장 없음
+emoji: 📵
+scene: 이사 짐 옮길 사람이 필요한 A. 쿠바는 메시지를 읽지도 않는다
+b: Kuba
+register: 반말(친구)
+twist: ignore
+goal: 부탁 채팅: Co tam? · Możesz mi pomóc? · Już idę!
+expressions: co tam?; już idę
+inflect: móc → Możesz → Mogę
+1 | A | Kubo, co tam? | - | 쿠바, 뭐 해? | Co tam? = 뭐 해? | emotion=cheerful
+2 | B | Nic. Spoko. | - | 아무것도. 괜찮아. |  | emotion=stiff
+3 | A | Możesz mi teraz pomóc? | - | 지금 나 좀 도와줄 수 있어? | Możesz mi pomóc? = 도와줄 수 있어? | emotion=worried
+4 | A | Kubo? Jesteś? | - | 쿠바? 있어? |  | emotion=annoyed | TWIST
+5 | A | Mam pizzę. | - | 피자 있는데. | Mam = 나 ~ 있어 | emotion=stiff
+6 | B | Mogę! Już idę! | - | 돼! 지금 가! | możesz → Mogę! = 나 할 수 있어! | emotion=excited

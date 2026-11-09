@@ -1,0 +1,23 @@
+=== r2_work_c4
+kind: chat
+title: 깜짝 생일
+emoji: 🎂
+scene: 부장 깜짝 생일 파티. 케이크 담당 A 는 아직 트램 안이다
+b: Magda
+register: 반말(동료)
+twist: chaos
+goal: 채팅 실황: cały i zdrowy · za późno · z całym działem(조격)
+expressions: super; no nie; spoko; wszystkiego najlepszego
+inflect: tort → tort → tortu / szef → szef → szefie / facet → facet → faceta
+1 | B | Masz tort? A szef będzie za godzinę. | - | 케이크 있지? 부장 한 시간 뒤에 와. | za godzinę = 한 시간 뒤에 | emotion=worried
+2 | A | Mam! Z napisem: Wszystkiego najlepszego, szefie! | - | 있지! 글씨도 있어: 「생신 축하드려요, 부장님!」 | z napisem = 글씨가 있는(조격) | emotion=excited
+3 | B | Super. Gdzie jesteś? | - | 좋아. 어디야? |  | emotion=cheerful
+4 | A | W tramwaju. Tort jest cały i zdrowy. | - | 트램. 케이크 멀쩡해. | cały i zdrowy = 무사한, 멀쩡한 | emotion=cheerful
+5 | A | Był cały. | - | 멀쩡했었어. |  | emotion=sad
+6 | B | Co?! Co się stało? | - | 뭐?! 무슨 일이야? |  | emotion=surprised
+7 | A | Tramwaj stanął. Facet obok usiadł na nim. | - | 트램이 급정거했어. 옆에 남자가 그 위에 앉았어. | usiadł na nim = 그 위에 앉았다(처소격) | emotion=flustered
+8 | B | No nie... Dobra, kupię coś innego. | - | 아 진짜… 알았어, 내가 다른 거 살게. |  | emotion=worried
+9 | B | Za późno! A szef już jest. Wcześniej! | - | 늦었어! 부장 벌써 왔어. 일찍! |  | emotion=shout | TWIST
+10 | A | A ty gdzie jesteś? | - | 너는 어디 있는데? |  | emotion=worried
+11 | B | Pod biurkiem. Z balonem. Cały dział też. | - | 책상 밑. 풍선 들고. 부서 전체가 다. | pod biurkiem = 책상 밑(조격) | emotion=worried
+12 | A | Spoko. Wiozę resztę tortu. I tego faceta. | - | 괜찮아. 남은 케이크 가져가. 그 남자도 같이. | resztę tortu = 케이크의 나머지(생격) | emotion=amused

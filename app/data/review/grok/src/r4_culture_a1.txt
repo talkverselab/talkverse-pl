@@ -1,0 +1,26 @@
+=== r4_culture_a1
+kind: long
+title: 욕조의 제네크
+emoji: 🎄
+scene: 크리스마스이브 카시아 할머니 댁. 요리 열두 가지 앞에서 A 는 욕조에서 사귄 친구가 안 보여 걱정이다
+b: Kasia
+register: 섞임(친구·어른)
+twist: reveal
+goal: 이브 전통과 놀람 표현: dam radę · Smacznego · O nie · Pani żartuje
+expressions: dam radę; Pani żartuje; O nie; Jaki Zenek
+inflect: Zenek → Zenek → Zenka → Zenku / rozmawiać → rozmawiałem → rozmawiałeś
+1 | C | Siadaj, siadaj, dziecko! Dwanaście potraw, musisz spróbować każdej. | - | 앉아, 앉아! 요리가 열두 가지야, 전부 맛봐야 해. |  | emotion=cheerful
+2 | A | Wszystkich dwunastu? Pani żartuje. | - | 열두 가지 전부요? 농담이시죠. |  | emotion=surprised
+3 | B | Babcia nigdy nie żartuje. Taka tradycja. | - | 할머니는 농담 안 하셔. 전통이야. |  | emotion=amused
+4 | A | Dobrze, dam radę. A czemu przy stole jest jedno puste miejsce? | - | 좋아, 할 수 있어. 근데 왜 식탁에 빈자리가 하나 있어? | dam radę = 해낼 수 있어 | emotion=neutral
+5 | B | Dla niespodziewanego gościa. Zawsze zostawiamy jedno nakrycie więcej. | - | 뜻밖의 손님 자리야. 늘 한 자리 더 차려 둬. |  | emotion=gentle
+6 | A | Ładnie. Aha, a gdzie jest Zenek? Od rana go nie widziałem. | Ładnie. Aha, a gdzie jest Zenek? Od rana go nie widziałam. | 멋지다. 아, 근데 제네크는 어디 있어? 아침부터 안 보이네. |  | emotion=neutral
+7 | B | Jaki Zenek? Nie mamy żadnego Zenka. | - | 무슨 제네크? 우리 집에 제네크 없는데. |  | emotion=surprised
+8 | A | No ten w wannie. Wczoraj długo z nim rozmawiałem, świetnie słucha. | No ten w wannie. Wczoraj długo z nim rozmawiałam, świetnie słucha. | 그 욕조에 있는 애. 어제 오래 얘기했는데, 진짜 잘 들어 줘. |  | emotion=cheerful
+9 | C | Z kim ty rozmawiałeś, dziecko? | Z kim ty rozmawiałaś, dziecko? | 누구랑 얘기를 했다고, 얘야? |  | emotion=worried
+10 | A | Z tą dużą rybą. Dałem mu imię i uczę go polskiego. | Z tą dużą rybą. Dałam mu imię i uczę go polskiego. | 그 큰 물고기요. 이름도 지어 주고 폴란드어도 가르치고 있어요. |  | emotion=excited
+11 | B | O nie. Babciu, nie mów mu. | O nie. Babciu, nie mów jej. | 안 돼. 할머니, 말하지 마세요. |  | emotion=flustered
+12 | C | Zenek leży przed tobą, dziecko. W galarecie. | - | 제네크는 네 앞에 있단다, 얘야. 젤리 속에. | karp w galarecie = 잉어 젤리(이브 요리) | emotion=gentle | TWIST
+13 | A | Zenek? | - | 제네크? |  | emotion=sad
+14 | C | Jedz, jedz. Zostało jeszcze jedenaście potraw. | - | 먹어, 먹어. 아직 열한 가지 남았어. |  | emotion=cheerful
+15 | A | Przepraszam, Zenku. Jesteś pyszny. | - | 미안해, 제네크. 너 맛있다. | Zenku = 제네크야(호격) | emotion=neutral

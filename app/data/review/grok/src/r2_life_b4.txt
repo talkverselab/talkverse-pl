@@ -1,0 +1,23 @@
+=== r2_life_b4
+kind: long
+title: 할머니의 케이크
+emoji: 🍰
+scene: 카시아 할머니 댁에 다녀온 A 가 쿠바에게 자랑하는데, 쿠바가 이상하게 다 안다
+b: Kuba
+register: 반말(친구)
+twist: reveal
+goal: 경험 전하기: Masakra · Wiadomo · Czekaj
+expressions: masakra; wiadomo; czekaj; jeszcze raz
+inflect: babcia → babci → babcia / znać → znasz → zna / ciasto → ciasto → ciasta
+1 | A | Byłem u babci Kasi. Masakra. | Byłam u babci Kasi. Masakra. | 카시아 할머니 댁에 갔다 왔어. 장난 아니야. | masakra = 대박(좋음·나쁨) | emotion=excited
+2 | B | Masakra? Co się stało? | - | 장난 아니라고? 무슨 일인데? |  | emotion=surprised
+3 | A | No i ciasto, ciasto, jeszcze raz ciasto. | - | 그리고 케이크, 케이크, 또 케이크. |  | emotion=amused
+4 | B | Wiadomo. Jeszcze ciasta? Jeszcze jeden kawałek! | - | 당연하지. '케이크 더 줄까? 한 조각만 더!' | wiadomo = 뻔하지 | emotion=amused
+5 | A | Tak! Ty też to znasz? | - | 맞아! 너도 알아? |  | emotion=surprised
+6 | B | Każdy to zna. I co jeszcze? | - | 다들 알지. 또 뭐? |  | emotion=stiff
+7 | A | I zawsze: masz już dziewczynę? | I zawsze: masz już chłopaka? | 그리고 맨날 '여자친구 생겼니?' |  | emotion=amused
+8 | B | Wiem. Mnie też. Zawsze. | - | 알아. 나한테도 물어봐. 맨날. |  | emotion=stiff
+9 | A | Ciebie? Czekaj... skąd ty ją znasz? | - | 너한테? 잠깐… 너 할머니를 어떻게 알아? |  | emotion=surprised
+10 | B | Bo to też moja babcia. | - | 우리 할머니이기도 하거든. |  | emotion=teasing | TWIST
+11 | A | Co?! Ty i Kasia...? | - | 뭐?! 너랑 카시아가…? |  | emotion=shout
+12 | B | No. A teraz ty też jesteś trochę rodzina. | - | 응. 그리고 이제 너도 좀 가족이야. |  | emotion=gentle

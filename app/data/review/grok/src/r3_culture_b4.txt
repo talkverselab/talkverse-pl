@@ -1,0 +1,27 @@
+=== r3_culture_b4
+kind: long
+title: 젖은 월요일
+emoji: 💦
+scene: 부활절 다음 월요일(시미구스 딩구스). 카시아가 산책하자고 꾀어낸 날, 동네 전체가 물을 들고 기다린다
+b: Kasia
+register: 섞임(친구·아이·어른)
+twist: chaos
+goal: 명절 놀이와 복수 2인칭·존칭: Co wy robicie? · Przepraszamy, proszę pana · Wesołych Świąt
+expressions: proszę pana; o rany
+inflect: lać → leją → leje → leję / wszyscy → wszyscy → wszystkich
+fix: 시미구스 딩구스 풍습 설명, 물 한 번 맞기
+1 | A | Dlaczego ci chłopcy mają pistolety na wodę? Wojna? | - | 저 남자애들은 왜 물총을 들고 있어? 전쟁이야? |  | emotion=surprised
+2 | B | Nie, nic. Zwykły poniedziałek. Idziemy na spacer? | - | 아니, 아무것도. 그냥 월요일이야. 산책 갈까? |  | emotion=stiff
+3 | D | Śmigus-dyngus! | - | 시미구스 딩구스! | Śmigus-dyngus = 부활절 다음 월요일 물놀이 풍습 | emotion=shout
+4 | A | Hej! Co wy robicie?! | - | 야! 너희 뭐 하는 거야?! | wy robicie = 너희가 하다(복수 2인칭) | emotion=shout
+5 | D | Przepraszamy! Taka tradycja, proszę pana! | Przepraszamy! Taka tradycja, proszę pani! | 죄송해요! 전통이에요, 아저씨! | proszę pana/pani = 아저씨/아주머니(부를 때) | emotion=teasing
+6 | A | Tradycja? Kasia, wiedziałaś? | - | 전통? 카시아, 너 알았어? |  | emotion=annoyed
+7 | B | No... może trochę. W lany poniedziałek wszyscy leją wszystkich. | - | 음... 조금? 물 붓는 월요일엔 다들 서로한테 물을 부어. |  | emotion=amused
+8 | A | Wszyscy? Starsi ludzie też? | - | 다들? 어르신들도? |  | emotion=worried
+9 | B | Starsi najbardziej. Spokojnie, tutaj już nikogo nie ma. | - | 어르신들이 제일 심해. 걱정 마, 여긴 이제 아무도 없어. |  | emotion=gentle
+10 | A | Dzień dobry, pani Zofio! Wesołych Świąt! | - | 안녕하세요, 조피아 할머니! 즐거운 부활절 보내세요! | pani Zofio = 호격 | emotion=polite
+11 | C | Wesołych Świąt, dziecko! Poczekaj, mam coś dla ciebie. | - | 즐거운 부활절, 얘야! 기다려, 줄 게 있어. |  | emotion=gentle
+12 | C | Śmigus-dyngus! | - | 시미구스 딩구스! |  | emotion=shout | TWIST
+13 | A | O rany! Pani też leje?! | - | 세상에! 할머니도 물 부으세요?! |  | emotion=shout
+14 | B | A teraz ja leję. Wesołych Świąt! | - | 자, 이제 내가 부을 차례. 즐거운 부활절! |  | emotion=neutral
+15 | A | Kasia! Miałaś mnie chronić! | - | 카시아! 날 지켜 준다며! |  | emotion=tsukkomi

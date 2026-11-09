@@ -1,0 +1,23 @@
+=== r2_life_b2
+kind: long
+title: 초 말고 자두
+emoji: 🕯️
+scene: 저녁에 아파트 전기가 나갔다. 깜깜한 부엌에서 A 가 쿠바에게 초(świeczka)를 달라는데 자두(śliwka)라고 말한다
+b: Kuba
+register: 반말(친구)
+twist: slip
+goal: świeczka(초) vs śliwka(자두) · 격 변화 śliwka/śliwkę/śliwek · światło/światła
+expressions: spoko; serio?; dobra; masakra
+inflect: śliwka → śliwkę → śliwka → śliwek / światło → światło → światła
+1 | B | Ej! Kto zgasił światło? | - | 야! 누가 불 껐어? |  | emotion=surprised
+2 | A | Nie ja! Nigdzie nie ma światła. | - | 나 아니야! 어디에도 불이 없어. |  | emotion=worried
+3 | B | Spoko. Ale lodówka nie działa. Trzeba wszystko zjeść. | - | 괜찮아. 근데 냉장고가 안 돌아가네. 다 먹어 치워야겠다. |  | emotion=amused
+4 | A | Kubo, serio? Najpierw światło! | - | 쿠바, 진짜? 불부터 켜야지! | Kubo = Kuba 의 호격 | emotion=tsukkomi
+5 | B | Dobra, dobra. Masz telefon? | - | 알았어, 알았어. 폰 있어? |  | emotion=stiff
+6 | A | Bateria pusta. Masakra. | - | 배터리 없어. 최악이야. |  | emotion=sad
+7 | A | Kubo, masz śliwkę? Szybko, daj śliwkę! | - | 쿠바, 자두 있어? 빨리, 자두 줘! | śliwka = 자두 (A 가 말하려던 것: świeczka = 초) | emotion=worried | TWIST
+8 | B | Śliwkę? Teraz? No... masz, trzymaj. | - | 자두? 지금? 음… 자, 받아. |  | emotion=surprised
+9 | A | Co to jest? Mokre! Nie śliwka! Świeczka! | - | 이거 뭐야? 축축해! 자두 말고! 초! |  | emotion=neutral
+10 | B | Aaa, świeczka. Szkoda. W ciemności wszystko smakuje lepiej. | - | 아아, 초. 아쉽다. 어둠 속에선 뭐든 더 맛있는데. | W ciemności wszystko smakuje lepiej = 어둠 속에선 다 더 맛있다 | emotion=amused
+11 | A | O, jest światło! Kubo... ile śliwek zjadłeś? | - | 오, 불 들어왔다! 쿠바… 자두 몇 개 먹었어? |  | emotion=neutral
+12 | B | Wszystkie. | - | 전부. |  | emotion=shy

@@ -1,0 +1,17 @@
+=== r0_life_a1
+kind: short
+title: 마지막 한 입
+emoji: 🥨
+scene: Rynek 수레 앞. 먹보 쿠바가 마지막 오브바자넥을 들고 있다
+b: Kuba
+register: 반말(친구)
+twist: emotion
+goal: 나눠 주기: Masz · Dla ciebie · Serio?
+expressions: serio?; spoko
+inflect: obwarzanek → Obwarzanek → obwarzanka
+1 | A | Kubo, co to jest? | - | 쿠바, 그거 뭐야? | Kubo = 쿠바(부를 때) | emotion=cheerful
+2 | B | Obwarzanek. Ostatni. | - | 오브바자넥. 마지막 거. | ostatni = 마지막 | emotion=cheerful
+3 | A | Mmm. Dobry? | - | 음. 맛있어? |  | emotion=teasing
+4 | B | Bardzo. Ale... masz. Dla ciebie. | - | 엄청. 근데... 자. 너 먹어. | Dla ciebie = 너를 위해 | emotion=gentle | TWIST
+5 | A | Ty mi dajesz obwarzanka? Serio? | - | 네가 나한테 오브바자넥을 준다고? 진짜? | obwarzanek → obwarzanka(대격) | emotion=surprised
+6 | B | Spoko. Tylko nie mów nikomu. | - | 괜찮아. 대신 아무한테도 말하지 마. | nikomu = 아무에게도 | emotion=shy

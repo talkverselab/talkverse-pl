@@ -1,0 +1,22 @@
+=== r2_love_c5
+kind: chat
+title: 지루한 얘기 해 줘
+emoji: 🌙
+scene: 새벽에 잠이 안 온다는 올라가 A 에게 지루한 얘기를 해 달라고 한다
+b: Ola
+register: 반말(썸·채팅)
+twist: emotion
+goal: 밤 채팅: Co jest? · Dobra · Masakra · Nic z tego
+expressions: masakra; dobra; co jest
+inflect: spać → spać → śpię → śpij / nudny → nudnego → nudne
+1 | B | Nie mogę spać. | - | 잠이 안 와. |  | emotion=sad
+2 | A | Ja też nie śpię. Co jest? | - | 나도 안 자. 무슨 일 있어? | co jest? = 무슨 일이야? | emotion=gentle
+3 | B | Nic. Powiedz mi coś nudnego. | - | 아무것도. 지루한 얘기 좀 해 줘. | nudny = 지루한 | emotion=stiff
+4 | A | Nudnego? Dobra. Dziś cały dzień nic. | - | 지루한 거? 좋아. 오늘 하루 종일 아무것도 안 했어. |  | emotion=amused
+5 | B | I co jeszcze? | - | 그리고 또? |  | emotion=teasing
+6 | A | Potem jeszcze trochę nic. | - | 그다음엔 아무것도 조금 더. |  | emotion=amused
+7 | B | Masakra. Nudne. Mów, mów. | - | 최악이다. 지루해. 계속해, 계속. | masakra = 끔찍해 | emotion=amused
+8 | A | Potem noc. I nic. Koniec. | - | 그다음엔 밤. 그리고 아무것도. 끝. |  | emotion=teasing
+9 | B | Nic z tego. Teraz myślę o tobie. Jeszcze bardziej. | - | 소용없어. 이제 네 생각 나. 더 많이. | nic z tego = 소용없어 | emotion=shy | TWIST
+10 | A | Olu... to ja też nie mogę spać. | - | 올라… 그럼 나도 잠 못 자. | Olu = 올라(부르는 꼴) | emotion=gentle
+11 | B | To dobrze. Dobranoc. Nie śpij. | - | 잘됐네. 잘 자. 자지 마. |  | emotion=teasing

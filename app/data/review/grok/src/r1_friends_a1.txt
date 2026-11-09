@@ -1,0 +1,20 @@
+=== r1_friends_a1
+kind: short
+title: 누구랑 같이 와
+emoji: 🎂
+scene: 카시아 생일. 「누구랑 같이 와도 돼」라는 말에 A 가 동네 사람을 줄줄이 데려온다
+b: Kasia
+register: 반말(친구)
+twist: chaos
+goal: 격 골격: z kimś(조격) · mój/jego(소유) · 과거 przyszedłem/przyszłam
+expressions: Jasne; Wszystkiego najlepszego; Czekaj; fajnie
+inflect: mama → mamą → mamy / przyjść → przyjść → przyszedłem
+fix: 친구 한 명을 데려와도 되는지 묻기, 인원 착각 한 번
+1 | B | W sobotę mam urodziny. Będziesz? | - | 토요일에 내 생일이야. 올 거지? | Będziesz? = 올 거야?(있을 거야?) | emotion=cheerful
+2 | A | Jasne! Co mam przynieść? | - | 당연하지! 뭐 가져갈까? |  | emotion=cheerful
+3 | B | Nic. Możesz przyjść z kimś. | - | 아무것도. 누구랑 같이 와도 돼. | z kimś = 누군가와(조격) | emotion=gentle
+4 | A | Hej! Wszystkiego najlepszego! Przyszedłem z kimś. | Hej! Wszystkiego najlepszego! Przyszłam z kimś. | 안녕! 생일 축하해! 누구랑 같이 왔어. | przyszedłem/przyszłam = 왔어(남/여) | emotion=excited
+5 | B | O, fajnie! Z kim? | - | 오, 좋다! 누구랑? | Z kim? = 누구랑?(kto 의 조격) | emotion=cheerful
+6 | A | Z sąsiadem. I jego psem. I jego mamą. | - | 옆집 사람이랑. 그리고 그 사람 개랑. 그리고 그 사람 엄마랑. | z + 조격: sąsiadem · psem · mamą | emotion=cheerful | TWIST
+7 | B | Czekaj... A ten autobus? | - | 잠깐… 그럼 저 버스는? |  | emotion=surprised
+8 | A | To chór jego mamy. Sama mówiłaś: z kimś! | - | 그 엄마네 합창단이야. 네가 그랬잖아, 누구랑 같이 오라고! | jego mamy = 그 사람 엄마의(생격) — 앞의 z mamą(조격)와 비교 | emotion=tsukkomi

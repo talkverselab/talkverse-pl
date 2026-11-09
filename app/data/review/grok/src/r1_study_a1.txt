@@ -1,0 +1,20 @@
+=== r1_study_a1
+kind: short
+title: 한 장만
+emoji: 🖨️
+scene: 어학원. 보이텍이 A 의 숙제를 한 장 뽑아 준다더니 프린터가 멈추지 않는다
+b: Wojtek
+register: 반말(친구)
+twist: chaos
+goal: 격 골격: ci(여격) · jedną(대격) · cała szkoła
+expressions: dzięki; jasne; czekaj; o matko; spoko
+inflect: jeden → jedną → jedna / szkoła → szkoły → szkoła / cały → całej → cała
+fix: 프린터 쓰는 법·몇 장 뽑을지, 한 장 더 나옴
+1 | B | Daj, wydrukuję ci to. | - | 줘, 내가 뽑아 줄게. | ci = 너에게(여격) | emotion=cheerful
+2 | A | Dzięki! Tylko jedną, dobrze? | - | 고마워! 한 장만, 알았지? |  | emotion=cheerful
+3 | B | Jasne, jasne. Już. | - | 그럼, 그럼. 됐다. |  | emotion=amused
+4 | A | Czekaj... Co to jest? | - | 잠깐… 프린터 왜 저래? |  | emotion=worried
+5 | B | Nic. Tylko jeszcze jedna. | - | 아무것도. 한 장 더 나온 것뿐이야. |  | emotion=stiff
+6 | A | I jeszcze jedna! I jeszcze! | - | 또 한 장! 또! |  | emotion=shout
+7 | B | O matko. Drukuje dla całej szkoły! | - | 맙소사. 학교 전체 걸 뽑고 있어! | dla całej szkoły = 학교 전체를 위해(생격) | emotion=surprised | TWIST
+8 | B | Spoko. Teraz cała szkoła ma twoje zadanie. | - | 괜찮아. 이제 학교 전체가 네 숙제 갖고 있어. |  | emotion=amused

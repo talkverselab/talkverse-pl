@@ -1,0 +1,19 @@
+=== r1_friends_c3
+kind: chat
+title: 엘리베이터 안에서
+emoji: 🛗
+scene: 밤 열 시 반, 아파트 엘리베이터가 층 사이에 멈췄다. A 가 위층 카시아에게 SOS 를 보낸다
+b: Kasia
+register: 반말(친구)
+twist: ignore
+goal: 처소격 w windzie · 조격 pod windą · 호격 Kasiu · 과거형 biegłam
+expressions: serio?; już idę; sorry
+inflect: winda → windzie → windą / Kasia → Kasia → Kasiu
+1 | A | Kasia! Jestem w windzie. Stoi! | - | 카시아! 나 엘리베이터 안이야. 멈췄어! | w windzie = 엘리베이터 안에(처소격) | emotion=worried
+2 | B | Serio? Między piętrami? | - | 진짜? 층 사이에? |  | emotion=surprised
+3 | A | Tak. Nie ma światła. Boję się. | - | 응. 불도 꺼졌어. 무서워. | Boję się = 무서워 | emotion=worried
+4 | B | Spokojnie. Już idę! | - | 진정해. 지금 갈게! |  | emotion=gentle
+5 | A | Kasiu? Jesteś? | - | 카시아? 있어? | Kasiu = 카시아(호격) | emotion=worried | TWIST
+6 | A | Halo? Tu jest ciemno! | - | 여보세요? 여기 깜깜해! |  | emotion=worried
+7 | A | Kasiu, odpisz! Proszę! | - | 카시아, 답장 좀 해! 제발! | odpisz = 답장해 | emotion=shout
+8 | B | Sorry! Biegłam. Jestem pod windą. Z sąsiadem i pizzą! | - | 미안! 뛰어왔어. 엘리베이터 앞에 아저씨랑 있어. 피자도! | pod windą = 엘리베이터 앞에(조격) | emotion=amused

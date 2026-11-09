@@ -1,0 +1,19 @@
+=== r1_study_c1
+kind: chat
+title: 나만 볼게
+emoji: 📸
+scene: 어학원 단톡방. 보이텍이 숙제 사진을 「나만 볼게」라며 달라는데 다들 달라고 한다
+b: Wojtek
+register: 반말(친구)
+twist: chaos
+goal: 격 골격: dla mnie · dla wszystkich(생격) · nikogo(부정 생격)
+expressions: dobra; spoko; poproszę; no to
+inflect: zdjęcie → zdjęcie → zdjęciu / mieć → ma → mam
+1 | B | Ej, ktoś ma zadanie? | - | 야, 숙제 한 사람? |  | emotion=worried
+2 | A | Ja mam. A co? | - | 나 했어. 왜? |  | emotion=neutral
+3 | B | Daj zdjęcie! Tylko dla mnie! | - | 사진 줘! 나만 볼게! | dla mnie = 나를 위해(생격) | emotion=excited
+4 | A | Dobra... ale to jest grupa. | - | 알았어… 근데 여기 단톡방이야. |  | emotion=worried
+5 | B | Spoko, tu nikogo nie ma. | - | 괜찮아, 여기 아무도 없어. | nikogo = 아무도(부정 생격) | emotion=stiff
+6 | A | Wojtek... teraz każdy pisze o zdjęciu. | - | 보이텍… 이제 다들 사진 얘기만 해. | o zdjęciu = 사진에 대해(처소격) | emotion=surprised
+7 | B | No to jedno zdjęcie dla wszystkich! | - | 그럼 모두한테 사진 한 장! | dla wszystkich = 모두를 위해(생격) | emotion=excited
+8 | C | Dzień dobry. Ja też poproszę. | - | 안녕하세요. 저도 부탁해요. |  | emotion=polite | TWIST

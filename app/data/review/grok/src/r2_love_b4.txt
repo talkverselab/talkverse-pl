@@ -1,0 +1,23 @@
+=== r2_love_b4
+kind: long
+title: 종점까지
+emoji: 🚋
+scene: 밤 트램. 올라는 늘 종점 근처에 산다며 A 보다 늦게 내린다
+b: Ola
+register: 반말(썸)
+twist: reveal
+goal: 밤 트램 대화: Spoko · Czekaj · prawda?
+expressions: spoko; czekaj
+inflect: mieszkać → mieszkam → mieszkasz / tramwaj → tramwaju → tramwaj
+1 | B | Twój przystanek zaraz. | - | 네 정류장 곧이야. |  | emotion=neutral
+2 | A | A twój? | - | 네 건? |  | emotion=gentle
+3 | B | Mój? Daleko. Mieszkam na samym końcu. | - | 내 거? 멀어. 맨 끝에 살아. |  | emotion=stiff
+4 | A | Zawsze tak daleko? Sama, w tramwaju? | - | 맨날 그렇게 멀리? 트램에서 혼자? |  | emotion=worried
+5 | B | Spoko. Lubię tramwaj w nocy. | - | 괜찮아. 밤 트램 좋아해. |  | emotion=stiff
+6 | A | Czekaj... Ty mieszkasz z Kasią, prawda? | - | 잠깐… 너 카시아랑 살지, 그치? |  | emotion=surprised
+7 | B | No... tak. A co? | - | 응… 그런데. 왜? |  | emotion=flustered
+8 | A | A twój dom jest przy Rynku. Tam, gdzie wsiadłaś. | - | 근데 카시아는 리넥 옆에 살잖아. 네가 탄 데. | wsiadłaś = 네가 탔다(여성) | emotion=surprised | TWIST
+9 | B | Nie patrz tak na mnie. | - | 그렇게 보지 마. |  | emotion=flustered
+10 | A | Olu. Zawsze? | - | 올라. 맨날? | Olu = 올라(부르는 꼴) | emotion=gentle
+11 | B | Nie zawsze. Tylko z tobą. | - | 맨날은 아니고. 너랑 탈 때만. |  | emotion=shy
+12 | B | Twój przystanek. Chcesz iść? ...Nie musisz. | - | 네 정류장이야. 내릴 거야? …안 내려도 돼. |  | emotion=shy

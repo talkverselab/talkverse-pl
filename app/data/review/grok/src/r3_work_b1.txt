@@ -1,0 +1,27 @@
+=== r3_work_b1
+kind: long
+title: 목요일의 도넛
+emoji: 🍩
+scene: 크라쿠프 사무실. 1년째 목요일마다 놓이는 도넛의 주인을 마그다가 캐는데
+b: Krzysztof
+register: 섞임(동료 반말·상사 존칭)
+twist: reveal
+goal: 동료 반말 ↔ 상사 존칭(Pan już jadł…?) 전환, Państwo 3인칭 복수
+expressions: patrz; czekaj
+inflect: pączek → pączki → pączka → pączków / tajemnica → tajemnica → tajemnice / wiedzieć → wie → wiem → wiesz
+1 | C | Patrz, znowu pączki. Co czwartek, od roku. I nikt nie wie, od kogo. | - | 봐, 또 도넛이야. 1년째 목요일마다. 근데 누가 놓는지 아무도 몰라. | pączek = 폴란드식 도넛 | emotion=excited
+2 | A | Może od kogoś z dołu? | - | 아래층 사람 아닐까? |  | emotion=cheerful
+3 | C | Sprawdziłam. To nie oni. Ja wiem wszystko o wszystkich, a tego nie wiem. | - | 확인했어. 걔네 아니야. 난 모든 사람에 대해 다 아는데 이것만 몰라. |  | emotion=annoyed
+4 | A | Wszystko? To kto dostanie podwyżkę? | - | 다 알아? 그럼 누가 연봉 올라? |  | emotion=teasing
+5 | C | Ty. Ale jeszcze o tym nie wiesz. | - | 너. 근데 넌 아직 모르는 걸로 해. |  | emotion=amused
+6 | B | Dzień dobry Państwu. Pani Magdo, raport jest gotowy? | - | 안녕하세요, 여러분. 마그다 씨, 보고서 다 됐어요? |  | emotion=stiff
+7 | C | Prawie, panie Krzysztofie! Jeszcze tylko jedna tabelka. | - | 거의요, 팀장님! 표 하나만 더요. |  | emotion=flustered
+8 | B | A pan już jadł pączka? | A pani już jadła pączka? | 그리고, 도넛은 먹었어요? |  | emotion=stiff
+9 | A | Jeszcze nie, panie Krzysztofie. Magda mówi, że to tajemnica firmy. | - | 아직이요, 팀장님. 마그다 씨가 회사 비밀이래요. |  | emotion=polite
+10 | B | Tajemnica. No tak. Proszę jeść, zanim wystygną. | - | 비밀이라. 그렇군요. 식기 전에 들어요. |  | emotion=stiff
+11 | C | Zanim wystygną? Skąd szef wie, że są ciepłe? | - | 식기 전에? 팀장님은 따뜻한 걸 어떻게 알아? |  | emotion=surprised
+12 | A | Czekaj... dziś rano widziałem jego samochód pod biurem. O szóstej. | Czekaj... dziś rano widziałam jego samochód pod biurem. O szóstej. | 잠깐… 오늘 아침에 회사 앞에서 팀장님 차 봤어. 6시에. |  | emotion=surprised
+13 | B | Dobrze. Powiem Państwu prawdę. Moja żona robi je co tydzień. Czterdzieści pączków. Dla nas dwojga. | - | 좋아요. 사실대로 말하죠. 제 아내가 매주 만들어요. 도넛 마흔 개. 우리 둘 먹으라고. |  | emotion=neutral | TWIST
+14 | C | Pańska żona? I ja o tym nie wiedziałam? | - | 사모님이요? 그걸 제가 몰랐다고요? |  | emotion=shout
+15 | B | Pani Magdo, pani nie wie wszystkiego. Ja też mam swoje tajemnice. | - | 마그다 씨, 모든 걸 알진 못하죠. 나도 비밀은 있어요. |  | emotion=amused
+16 | A | Magdo... to kto w końcu dostanie podwyżkę? | - | 마그다… 그래서 결국 누가 연봉 올라? |  | emotion=teasing

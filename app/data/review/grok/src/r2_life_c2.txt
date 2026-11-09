@@ -1,0 +1,23 @@
+=== r2_life_c2
+kind: chat
+title: 종점 다음
+emoji: 🚋
+scene: 새벽 1시, 밤 트램에서 잠든 쿠바가 문자를 보낸다. 깨어 보니 트램이 어딘가에 서 있다
+b: Kuba
+register: 반말(친구·채팅)
+twist: chaos
+goal: 상황 보고 채팅: Co jest? · I co teraz? · Spoko
+expressions: spoko; i co teraz?; co jest
+inflect: pies → pies → psa / mieć → masz → mam / tramwaj → tramwaj → tramwaju
+1 | B | Hej. Masz chwilę? | - | 야. 잠깐 시간 돼? |  | emotion=stiff
+2 | A | Mam. Co jest? | - | 응. 무슨 일이야? | co jest? = 무슨 일이야? | emotion=neutral
+3 | B | Tramwaj stoi. Ja tu jestem sam. | - | 트램이 서 있어. 나는 안에 있고. 혼자. |  | emotion=stiff
+4 | A | Gdzie stoi? | - | 어디 서 있는데? |  | emotion=worried
+5 | B | Nie wiem. Nic nie widzę. | - | 몰라. 아무것도 안 보여. |  | emotion=worried
+6 | A | Kubo... to chyba zajezdnia. | - | 쿠바… 거기 차고지 같은데. | Kubo = 쿠바(부르는 꼴) · zajezdnia = 차고지 | emotion=tsukkomi
+7 | B | No. I nie mogę wyjść. | - | 아하. 그리고 못 나가. |  | emotion=stiff
+8 | A | Ktoś jest w tramwaju? | - | 트램에 누구 있어? |  | emotion=worried
+9 | B | Jest. Duży pies. I facet. I chyba policja. | - | 있어. 큰 개. 그리고 아저씨. 그리고 경찰도 온 것 같아. |  | emotion=shout | TWIST
+10 | A | Kubo! Uważaj na psa! I co teraz?! | - | 쿠바! 개 조심해! 이제 어떡해?! | i co teraz? = 이제 어떡해? | emotion=shout
+11 | B | Spoko. Mam pierogi. A pies już mnie lubi. | - | 괜찮아. 나 피에로기 있어. 개는 벌써 나 좋아해. |  | emotion=amused
+12 | B | A policja też chce. | - | 경찰도 먹고 싶대. |  | emotion=amused

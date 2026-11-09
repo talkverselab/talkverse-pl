@@ -1,0 +1,28 @@
+=== r3_travel_b4
+kind: long
+title: 산장의 밤
+emoji: ⛰️
+scene: 타트리 산장. 비에 젖어 늦게 도착한 A 와 쿠바, 침대는 없고 사람은 자꾸 늘어난다
+b: Kuba
+register: 섞임(친구 반말·낯선 사람 존칭)
+twist: chaos
+goal: 복수 인칭(oni będą·zostajemy)과 존칭 질문(Państwo są głodni?)
+expressions: spoko; czekaj
+inflect: podłoga → podłoga → podłodze / pies → psy → psami / spać → śpi → spać → śpią
+fix: 산장 침대 묻기·예약 확인, 남은 자리 하나
+1 | B | Dobry wieczór! Są jeszcze wolne miejsca? | - | 안녕하세요! 아직 빈자리 있어요? |  | emotion=worried
+2 | C | Wolne łóżka? Nie ma. Ale podłoga jest wolna. | - | 빈 침대요? 없어요. 근데 바닥은 비어 있지. |  | emotion=amused
+3 | A | Na podłodze? Jesteśmy cali mokrzy... | - | 바닥에서요? 저희 완전 다 젖었는데… |  | emotion=sad
+4 | C | Na podłodze też się dobrze śpi. Państwo są głodni? | - | 바닥에서도 잘 자요. 배고프세요? |  | emotion=gentle
+5 | B | Bardzo. Dwa razy żurek i szarlotka. Spoko, podłoga też jest super. | - | 엄청요. 주레크 두 개랑 사과 파이요. 괜찮아, 바닥도 최고지. | żurek = 시큼한 호밀 수프 | emotion=cheerful
+6 | C | Proszę. Tylko szybko, bo zaraz przyjdzie grupa z Warszawy. Dwanaście osób. | - | 여기요. 근데 빨리 드세요, 곧 바르샤바에서 단체가 와요. 열두 명. |  | emotion=polite
+7 | A | Dwanaście? A gdzie oni będą spać? | - | 열두 명이요? 그 사람들은 어디서 자요? |  | emotion=worried
+8 | C | Też na podłodze. Pan się chyba nie boi ludzi, prawda? | Też na podłodze. Pani się chyba nie boi ludzi, prawda? | 그 사람들도 바닥이지. 사람 무서워하진 않죠? |  | emotion=teasing
+9 | A | Nie... ale ile jeszcze osób przyjdzie? | - | 아뇨… 근데 몇 명이나 더 와요? |  | emotion=worried
+10 | C | Jeszcze harcerze. Trzydzieścioro dzieci i dwa psy. | - | 스카우트도 와요. 애들 서른 명이랑 개 두 마리. | harcerze = 스카우트 대원들 | emotion=amused
+11 | B | Czekaj, to te dzieci, co nie śpią całą noc? | - | 잠깐, 밤새 안 자는 그 애들이요? |  | emotion=worried
+12 | C | Te same. I jeszcze jedno. Przez burzę zamknęli drogę. Zostajemy tu wszyscy do niedzieli. | - | 바로 그 애들. 그리고 하나 더. 폭풍 때문에 등산로가 닫혔어요. 일요일까지 다 같이 여기 있는 거예요. |  | emotion=neutral | TWIST
+13 | A | Do niedzieli? Na podłodze, z trzydzieściorgiem dzieci? | - | 일요일까지요? 바닥에서, 애들 서른 명이랑? |  | emotion=shout
+14 | B | Spoko. Szarlotka jest dobra, a w niedzielę będziemy znać wszystkie dzieci po imieniu. | - | 괜찮아. 사과 파이 맛있고, 일요일엔 애들 이름 다 외우겠지. |  | emotion=cheerful
+15 | C | Dobra wiadomość: dla pana mam jeszcze miejsce przy ogniu. Między psami. | Dobra wiadomość: dla pani mam jeszcze miejsce przy ogniu. Między psami. | 좋은 소식은, 손님 자리는 난롯불 옆에 하나 있어요. 개들 사이에. |  | emotion=teasing
+16 | A | Dziękuję. Chyba. | - | 감사합니다. 아마도요. |  | emotion=stiff

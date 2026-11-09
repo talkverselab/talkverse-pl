@@ -1,0 +1,17 @@
+=== r0_love_c1
+kind: chat
+title: 둘이서 영화
+emoji: 🎬
+scene: 올라에게서 영화 보자는 메시지가 왔다. 둘만인 줄 알았는데
+b: Ola
+register: 반말(친구)
+twist: chaos
+goal: 약속 잡기 채팅: Ty i ja? · … też
+expressions: spoko; serio
+inflect: chcieć → Chcesz → chce
+1 | B | Chcesz jutro do kina? | - | 내일 영화 보러 갈래? | do kina = 영화관에 / chcesz → chce | emotion=cheerful
+2 | A | Tak! Ty i ja? | - | 좋아! 너랑 나? | Ty i ja = 너랑 나 | emotion=excited
+3 | B | Kuba też chce. | - | 쿠바도 가고 싶대. | też = ~도 | emotion=neutral
+4 | A | Aha. Spoko. | - | 아. 괜찮아. |  | emotion=stiff
+5 | B | Kasia też. I jej babcia! | - | 카시아도. 카시아 할머니도! |  | emotion=excited | TWIST
+6 | B | Żart! Serio, tylko ty i ja. | - | 농담! 진짜로 너랑 나만. | żart = 농담 | emotion=teasing

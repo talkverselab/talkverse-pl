@@ -1,0 +1,23 @@
+=== r2_life_c5
+kind: chat
+title: 첫눈 눈사람
+emoji: ⛄
+scene: A 가 처음 보는 눈 오는 아침. 쿠바가 플란티에서 눈사람을 만드는데 일이 점점 커진다
+b: Kuba
+register: 반말(친구·채팅)
+twist: chaos
+goal: 들뜬 채팅: Serio? · Szybko · Spoko
+expressions: serio?; spoko
+inflect: śnieg → śnieg → śniegu / dom → domu → dom
+fix: 첫눈 아침 대화, 장갑·옷 챙기기
+1 | B | Hej! Wyjdź z domu! Szybko! | - | 야! 집 밖으로 나와! 빨리! |  | emotion=excited
+2 | A | Śnieg! Pierwszy raz go widzę! | - | 눈이다! 나 눈 처음 봐! |  | emotion=excited
+3 | B | Serio? To chodź na Planty. | - | 진짜? 그럼 플란티로 와. |  | emotion=cheerful
+4 | A | Jestem. Ile tu śniegu! Gdzie ty? | - | 왔어. 눈 진짜 많다! 너 어디야? |  | emotion=cheerful
+5 | B | Tu. Ten wielki bałwan to mój. | - | 여기. 저 큰 눈사람 내 거야. | bałwan = 눈사람 | emotion=excited
+6 | A | Wielki? On jest wielki jak dom! | - | 크다고? 집채만 한데! |  | emotion=tsukkomi
+7 | B | Jakieś dziecko, jego mama, jakiś facet... Każdy chce pomóc. | - | 웬 애, 걔 엄마, 웬 남자… 다들 돕고 싶대. |  | emotion=cheerful
+8 | A | Kubo! Tu jest cały Kraków! Każdy robi zdjęcie! Nawet telewizja! | - | 쿠바! 크라쿠프 사람 다 왔어! 다들 사진 찍어! 방송국까지! |  | emotion=shout | TWIST
+9 | B | Wiem. Dlatego potrzebuje szalika. Daj swój. | - | 알아. 그래서 목도리가 필요해. 네 거 줘. |  | emotion=teasing
+10 | A | Mój? A ja? | - | 내 거? 그럼 나는? |  | emotion=tsukkomi
+11 | B | Spoko. Chodź tu. Jestem duży. | - | 괜찮아. 이리 와. 나 덩치 크잖아. |  | emotion=gentle

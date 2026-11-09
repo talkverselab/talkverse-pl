@@ -1,0 +1,25 @@
+=== r3_survival_s1
+kind: survival
+title: 네, 네, 네
+emoji: 🥐
+scene: 빵집 계산대. 커피 한 잔만 사러 왔는데 뭘 물어도 반사적으로 tak 이 나온다
+b: None
+register: 존칭(가게)
+twist: chaos
+goal: 가게 존칭: Co dla pana? · Pan jest sam? · Duża czy mała? · Tak, proszę / Nie, dziękuję
+expressions: Dzień dobry; Tak, proszę; coś jeszcze; Ja chciałem tylko
+inflect: kawa → kawę → kawa → kawy / chcieć → chce → chciałem
+1 | C | Dzień dobry! Co dla pana? | Dzień dobry! Co dla pani? | 안녕하세요! 뭐 드릴까요? | Co dla pana/pani? = 뭐 드릴까요? | emotion=polite
+2 | A | Dzień dobry. Kawę, proszę. | - | 안녕하세요. 커피요. | ~, proszę = ~ 주세요 | emotion=stiff
+3 | C | Duża czy mała kawa? Dzisiaj mamy promocję. | - | 큰 커피요, 작은 커피요? 오늘 할인 중이에요. | Duża czy mała? = 큰 거요 작은 거요? | emotion=polite
+4 | A | Tak, proszę. | - | 네, 주세요. | 둘 중 고르라는데 tak | emotion=stiff
+5 | C | Może coś do kawy? Sernik? | - | 커피랑 같이 뭐 더 드릴까요? 치즈케이크는요? | coś jeszcze = 또 다른 것 | emotion=polite
+6 | A | Tak, proszę. | - | 네, 주세요. |  | emotion=stiff
+7 | C | I szarlotkę? Pączki też są dobre. | - | 사과파이도요? 도넛도 맛있어요. | pączki = 폴란드식 도넛 | emotion=cheerful
+8 | A | No... tak, proszę. | - | 음… 네, 주세요. | no = 음, 그게(머뭇거림) | emotion=flustered
+9 | C | Pączki mamy z różą i z budyniem. Chce pan oba? | Pączki mamy z różą i z budyniem. Chce pani oba? | 도넛은 장미잼이랑 커스터드가 있어요. 둘 다 드릴까요? | z różą = 장미잼(폴란드 도넛 단골 속) | emotion=cheerful
+10 | A | Tak, tak. | - | 네, 네. |  | emotion=flustered
+11 | C | Świetnie. Pan jest sam? Może dla kolegów też? | Świetnie. Pani jest sama? Może dla kolegów też? | 좋아요. 혼자세요? 동료분들 것도요? | Pan/Pani + 3인칭 단수 = 존칭 | emotion=polite
+12 | A | Eee... tak? | - | 어… 네? |  | emotion=flustered
+13 | C | Super! Razem sto złotych. Torbę też? | - | 좋아요! 전부 100즈워티요. 봉투도요? | razem = 합해서 | emotion=neutral | TWIST
+14 | A | Tak... Nie! Ja chciałem tylko kawę! | Tak... Nie! Ja chciałam tylko kawę! | 네… 아니요! 전 커피만 사려고 했다고요! | chciałem/chciałam = 원했다(남/여) | emotion=neutral

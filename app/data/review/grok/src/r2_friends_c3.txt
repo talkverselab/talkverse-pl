@@ -1,0 +1,23 @@
+=== r2_friends_c3
+kind: chat
+title: 새벽 두 시, 자니?
+emoji: 🌙
+scene: 시험 전날 새벽, 공부하다 지친 A 에게 카시아가 「자?」 하고 보낸다
+b: Kasia
+register: 반말(친구)
+twist: emotion
+goal: 응원 표현: Dasz radę · dam radę · Patrz
+expressions: dasz radę; dam radę; patrz
+inflect: dać → dam → dasz → daj / zapiekanka → zapiekankę → zapiekanka / być → jestem → jesteś
+1 | B | Śpisz? | - | 자? | Śpisz? = 자? | emotion=gentle
+2 | A | Nie. Mam egzamin. Nic nie wiem. | - | 아니. 시험 있어. 아무것도 모르겠어. |  | emotion=worried
+3 | B | Ja też nie. Mam to samo. | - | 나도 못 자. 나도 똑같아. |  | emotion=gentle
+4 | A | Myślę, że nie dam rady. | - | 나 못 할 것 같아. | nie dam rady = 못 해내겠어 | emotion=sad
+5 | B | Dasz radę. Co jeszcze zostało? | - | 넌 할 수 있어. 뭐 남았는데? | Dasz radę = 넌 할 수 있어 | emotion=gentle
+6 | A | Wszystko. I jestem głodny. Chcę zapiekankę. | Wszystko. I jestem głodna. Chcę zapiekankę. | 전부. 그리고 배고파. 자피에칸카 먹고 싶다. |  | emotion=sad
+7 | B | Czekaj. Daj mi chwilę. | - | 기다려. 잠깐만. |  | emotion=teasing
+8 | A | Kasiu? Gdzie jesteś? | - | 카시아? 어디야? |  | emotion=worried
+9 | B | Patrz przez okno. | - | 창밖 봐. |  | emotion=gentle | TWIST
+10 | A | Co?! Ty tu jesteś? | - | 뭐?! 너 여기 있어? |  | emotion=surprised
+11 | B | Zapiekanka dla ciebie. I druga też dla ciebie. | - | 자피에칸카 네 거. 그리고 하나 더도 네 거. | zapiekanka = 바게트 피자(밤참 단골) | emotion=teasing
+12 | A | Kasiu... kocham cię. Naprawdę. | - | 카시아… 사랑해. 진짜로. |  | emotion=shy

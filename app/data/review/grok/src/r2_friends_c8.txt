@@ -1,0 +1,23 @@
+=== r2_friends_c8
+kind: chat
+title: 조금 탈 줄 알아
+emoji: ⛸️
+scene: 아이스링크에서 만나기로 한 날. 「조금 탈 줄 안다」던 카시아가 얼음 위에서 실시간으로 보고한다
+b: Kasia
+register: 반말(친구)
+twist: chaos
+goal: Trochę znaczy dobrze · Za późno · Wiesz co?
+expressions: sorry; wiesz co?; spoko
+inflect: mówić → mówiłam → mówiłaś / leżeć → leżę → leżysz → leży
+1 | A | Gdzie jesteś? Ja już na miejscu. | - | 어디야? 나 벌써 도착했어. |  | emotion=cheerful
+2 | B | Na lodzie! Mówiłam, że to proste! | - | 얼음 위! 쉽다고 했잖아! |  | emotion=excited
+3 | A | Ty? Mówiłaś, że trochę. | - | 네가? 조금 탄다며. |  | emotion=teasing
+4 | B | Trochę znaczy dobrze. | - | 조금이 잘한다는 뜻이야. |  | emotion=teasing
+5 | B | Ok. Sorry. Leżę. | - | 오케이. 미안. 누워 있어. |  | emotion=flustered
+6 | A | Serio? Leżysz? Wszystko dobrze? | - | 진짜? 누워 있어? 괜찮아? |  | emotion=worried
+7 | B | Tak! Ale Kuba chciał pomóc i teraz on też. | - | 응! 근데 쿠바가 도와주려다가 지금 걔도 누웠어. |  | emotion=amused
+8 | C | Spoko. Tu jest fajnie. | - | 괜찮아. 여기 좋아. |  | emotion=stiff
+9 | B | Teraz też jakieś dzieci. I ich tata. | - | 이제 웬 애들도. 그리고 걔네 아빠도. |  | emotion=surprised
+10 | B | Każdy myśli, że to gra. Teraz leży każdy. | - | 다들 게임인 줄 알아. 이제 다 누워 있어. |  | emotion=excited | TWIST
+11 | A | Wiesz co? Ja tu zostanę. | - | 있잖아? 난 여기 있을게. |  | emotion=amused
+12 | B | Za późno. Kuba już idzie po ciebie. | - | 늦었어. 쿠바가 벌써 너 데리러 가. |  | emotion=teasing

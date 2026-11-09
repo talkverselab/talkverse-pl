@@ -1,0 +1,26 @@
+=== r3_culture_b3
+kind: long
+title: 고맙다는 말의 함정
+emoji: 🥚
+scene: 부활절 아침 카시아네 식탁. 어머니가 음식을 권할 때마다 A 는 정중하게 dziękuję 라고 답한다
+b: Kasia
+register: 섞임(친구·어른)
+twist: slip
+goal: 부활절 인사와 권유 응답: Wesołych Świąt · Dziękuję(= 사양) · Poproszę(= 주세요) · siadajcie · dzielimy się
+expressions: poproszę; smacznego
+inflect: jajko → jajkiem → jajka / chcieć → chcesz → chcę
+1 | C | Wesołych Świąt! Siadajcie. Najpierw dzielimy się jajkiem. | - | 즐거운 부활절! 앉으렴. 먼저 달걀을 나누자. | siadajcie = (너희) 앉아 · dzielimy się = 나눈다 | emotion=cheerful
+2 | B | Każdy bierze kawałek jajka i składa życzenia. | - | 각자 달걀 한 조각을 들고 덕담을 해. |  | emotion=gentle
+3 | A | Zdrowia i szczęścia dla pani! I dużo słońca. | - | 어머님, 건강하시고 행복하세요! 햇살도 가득하시고요. |  | emotion=polite
+4 | C | Dziękuję, kochanie. Żurku? Mamy biały barszcz z jajkiem i kiełbasą. | - | 고맙다. 주레크 먹을래? 달걀이랑 소시지 넣은 흰 수프 있어. |  | emotion=gentle
+5 | A | Dziękuję, bardzo dziękuję! | - | 감사합니다, 정말 감사합니다! |  | emotion=polite
+6 | C | Aha. Nie chcesz. Dobrze. Kasiu, a ty? | - | 아. 싫구나. 그래. 카시아, 너는? |  | emotion=stiff
+7 | B | Chcę, mamo. Dużo. | - | 먹을래요, 엄마. 많이. |  | emotion=cheerful
+8 | A | Kasia... dlaczego ja nic nie dostałem? | Kasia... dlaczego ja nic nie dostałam? | 카시아... 왜 난 아무것도 안 줘? |  | emotion=worried
+9 | B | Bo powiedziałeś dziękuję. U nas przy stole dziękuję znaczy nie, dziękuję. | Bo powiedziałaś dziękuję. U nas przy stole dziękuję znaczy nie, dziękuję. | 네가 '감사합니다'라고 했잖아. 우리는 식탁에서 '감사합니다'가 '괜찮아요'라는 뜻이야. | dziękuję = 사양(괜찮습니다), poproszę = 주세요 | emotion=amused
+10 | C | A może sernik? Babka? Mazurek? | - | 그럼 치즈케이크는? 바브카? 마주레크? |  | emotion=cheerful
+11 | A | Dziękuję! | - | 감사합니다! |  | emotion=polite | TWIST
+12 | B | Znowu?! | - | 또?! |  | emotion=tsukkomi
+13 | A | Nie! To znaczy... poproszę! Wszystko poproszę! | - | 아뇨! 그러니까... 주세요! 전부 주세요! |  | emotion=flustered
+14 | C | No nareszcie! Kasiu, przynieś jeszcze dwa talerze! | - | 이제야! 카시아, 접시 두 개 더 가져와! |  | emotion=excited
+15 | A | Dziękuję... To znaczy, nie dziękuję. To znaczy... smacznego. | - | 감사합... 아니, 안 감사해요. 그러니까... 잘 먹겠습니다. |  | emotion=neutral

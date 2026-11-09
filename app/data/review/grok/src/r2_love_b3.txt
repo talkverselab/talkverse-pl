@@ -1,0 +1,22 @@
+=== r2_love_b3
+kind: long
+title: 열 셀 동안
+emoji: 🌅
+scene: 해 질 녘 비스와 강변. 올라가 처음으로 둘이 같이 찍겠다며 셀프타이머를 맞춘다
+b: Ola
+register: 반말(썸)
+twist: chaos
+goal: 급한 반말 명령: Stań · Patrz · Nie ruszaj się · O matko
+expressions: patrz; o matko; dobra
+inflect: iść → idę → idzie / woda → wody → wodzie
+1 | B | Chodź tu. Światło jest dobre. | - | 이리 와. 빛이 좋아. | callback: 빛이 좋아서 | emotion=teasing
+2 | A | Zawsze ja. A ty, Olu? | - | 맨날 나야. 넌, 올라? | Olu = 올라(부르는 꼴) | emotion=amused
+3 | B | Dobra. Dziś ja i ty. Razem. | - | 좋아. 오늘은 너랑 나. 같이. |  | emotion=shy
+4 | B | Już! Idę, idę! Patrz tu! | - | 됐다! 간다, 간다! 여기 봐! | patrz = 봐 | emotion=excited
+5 | A | Olu, aparat idzie sam! | - | 올라, 카메라가 혼자 가! |  | emotion=worried
+6 | B | Co? Nie, nie! Nie do wody! | - | 뭐? 안 돼, 안 돼! 물에 빠진다! |  | emotion=shout
+7 | A | Czekaj, czekaj! Już go mam... | - | 잠깐, 잠깐! 거의 잡았… |  | emotion=shout
+8 | A | Mam go! Ale jestem w wodzie! Facet robi mi zdjęcie! I drugi! | - | 잡았다! 근데 나 물속이야! 어떤 남자가 날 찍어! 또 한 명도! |  | emotion=shout | TWIST
+9 | B | O matko! Ty jesteś cały w wodzie! | O matko! Ty jesteś cała w wodzie! | 세상에! 너 홀딱 젖었어! |  | emotion=neutral
+10 | A | A twoje zdjęcie? Jest? | - | 네 사진은? 찍혔어? |  | emotion=worried
+11 | B | Jest. Najlepsze w moim życiu. Nie ruszaj się, jeszcze jedno. | - | 찍혔어. 내 인생 최고야. 움직이지 마, 한 장 더. | nie ruszaj się = 움직이지 마 | emotion=gentle

@@ -1,0 +1,17 @@
+=== r0_love_c3
+kind: chat
+title: 같은 달
+emoji: 🌙
+scene: 새벽 한 시, 잠 못 드는 A 에게 올라의 메시지가 온다
+b: Ola
+register: 반말(친구)
+twist: emotion
+goal: 밤 채팅: Jeszcze nie śpisz? · Ja też nie · No i co teraz?
+expressions: no i co teraz?; patrz
+inflect: spać → śpisz → śpię / patrzeć → Patrz → Patrzę
+1 | B | Jeszcze nie śpisz? | - | 아직 안 자? | nie śpisz = 안 자 | emotion=gentle
+2 | A | Nie. A ty? | - | 응. 너는? | A ty? = 너는? | emotion=cheerful
+3 | B | Też nie śpię. Patrz w górę. | - | 나도 안 자. 위를 봐. | śpisz → śpię = 나 자 | emotion=gentle
+4 | A | O... księżyc. | - | 아... 달이다. | księżyc = 달 | emotion=surprised
+5 | B | Patrzę teraz na to samo. | - | 나도 지금 같은 걸 보고 있어. | to samo = 같은 것 | emotion=shy | TWIST
+6 | A | No i co teraz? | - | 이제 어떡하라고. | No i co teraz? = 이제 어쩌라고? | emotion=flustered
