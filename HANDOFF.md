@@ -9,21 +9,27 @@ _전체 다시 씀 2026-11-03, 상태 표 2026-11-06 갱신. 공통 절차 = `~/
 | ① 캐릭터 시트 | ✅ v4 사용자 통과 — `CHARACTERS.md`, `data/review/art/chars_pl_v4.jpg`, 그림 저장소 `chars/pl_sheet.jpg`(talkversehanja `8082287`) |
 | ② UX/UI 시안 | ✅ pl-01 사용자 통과 — `data/review/uxui/sian_pl_01.md|.jpg`(시안 02 + 낱말 해부 시트 + 「나라면?」 성별 칩), 적용 전 태그 `pre-grok-uxui` |
 | ③ 아이패드 빌드 | ✅ 코드 `817a10b`·`b23703d` — 두 화면·시안 02 리더·낱말 해부(7격 칩, 사전형 데이터는 준비 중)·성별 칩(-łem→-łam 규칙 치환)·그림 카드·성과·학습자 프로필. 아이패드 스크린샷 9장 넘침 0·예외 0(`integration_test/dialogue_pane_test.dart`, 시뮬레이터 `pl-shots iPad Air 11` 912018B3…, 끔) |
-| Zealot | **빌드 7** https://apps.talkverse.uk/PIaqQ/366 (커밋 `709b3a4`, 문자와 발음 화면 + 절벽 단어 3,000). PC 백업 완료 |
-| TestFlight | **업로드 성공 빌드 2611081703**(커밋 `709b3a4`, PC 백업 `ios\`). ⚠ App ID 에 Sign in with Apple 설정 남음. |
+| Zealot | **빌드 8** https://apps.talkverse.uk/PIaqQ/415 (커밋 `7627943`·`836f85a`, 가격 확정 결제 시트 + 통합 앱 연결). PC 백업 완료 |
+| TestFlight | 마지막 업로드 2611081703(문자와 발음). ⚠ **가격·통합 앱 연결판(빌드 8 과 같은 코드)은 iOS 미업로드** — 2026-11-09 M6 메모리 부족으로 빌드가 시스템에 의해 멈춤. 다음 세션 첫 일: `bash tools/ios_release.sh`. App ID Sign in with Apple 설정 남음 |
 | Talkverse ID 로그인·평생 이용권 | ✅ 코드 — 유료 범위 미정이라 잠금 끔(`Entitlement.lockEnabled=false`) |
 | 단어 그림 | ✅ `/art/pl/manifest` 1,040단어 공유 그림, 새 그림 117+음식 50 은 uk 대기열 |
 | 회화 | **150편 Claude 초안(Opus, 2026-11-08)** — 레벨 0 20·1 50·2 45·3 34·4 1, 1,5xx턴, 감정 열·성별판·굴절 반복(inflect), 검사 오류 0. 다음: Grok 완전 재작성(11/10 뒤) → Gemini 감수 → DB 반영. 옛 L1.json 7편은 앱에 그대로 |
 | 일본어앱 공통 변경 8건(2026-11-04, `LANG_APP_REPLICATE_PROMPT.md` §5-1) | ✅ 코드 `aa2ed77` — ① 말풍선 대신 그림 아래 대사 띠(재생 컷엔 없음) ② 카드 앞면 한국어 뜻 ③ 턴 `lemmas` + 레마 칩(단어장 있으면 뜻, 누르면 낱말 해부에 사전형) — 없는 65개 `data/review/write/missing_lemmas.csv` uk 세션에 보냄 ④ `ContentSync`·`SyncScreen`(단어 그림 562장(단어 항목 1,554개가 공유) + 장면 컷 0장, 장면 매니페스트 실패해도 진행) ⑤ `assets/data/version.json` db=3 ⑥ 이름 없으면 묻기(지금 데이터엔 `{name}` 없음 — 민수 고정) ⑦ `_f` 장면 컷 우선(코드만) / ⑧ 조연 시트·⑦ 여자판 컷 그림은 **Grok 대기라 안 함** |
 | GitHub `talkverselab/talkverse-pl` | 없음 — 사용자 결정 대기 |
 
+## 2026-11-09 추가(uk 전달, 사용자 재요청)
+- 가격 확정(uk 커밋 a19f9a0, 상품 lang_pl_1m·3m·1y·life·all_1y·all_life) — 원격 저장소가 없어 push 못 함(로컬 main).
+- 스토어 차별화 `app/docs/STORE_PRODUCTS.md`(지침 4.3: 설명 첫 줄·전용 도구·실측 숫자·심사 메모 문단·스크린샷 순서), 심사 메모 상품 ID 갱신.
+- **통합 앱 연결**(`~/talkverse/talkverse-app/EMBED_GUIDE.md`): `lib/embed.dart`(embedInit·embedApp), `lib/core/embed_env.dart`(assetPath `packages/polish_universe/`, 기기 폴더 `pl/`), `lib/core/prefs.dart`(설정 키 `pl_` 접두, 단독 앱 옛 키 한 번 이전), 계정 clientId 통합=talkverse/단독=pl, 로그아웃은 tv_* 만, 결제 `Purchase.ownStream`·`onPurchaseUpdates`, 설정 맨 위 「다른 언어 배우기」(통합 앱일 때만). drift 2.33·drift_flutter 0.3·sqlite3_flutter_libs 0.6. 콜백 스킴 talkverse.pl://auth. 단독 앱 시뮬레이터 실행 확인.
+
 ## 다음 할 일(순서) — 2026-11-08 세션 종료 시점(사용자 지시로 굴절어 세션 종료)
+0. **iOS 업로드**(빌드 8 과 같은 코드) — `bash tools/ios_release.sh`(11-09 메모리 부족으로 중단됨).
 1. **회화 Grok 완전 재작성**(11/9 13:30 Grok 재개 뒤, 사용자 지시가 있으면): 150편 초안 `app/assets/data/dialogues/R0~R4/` → 편마다 Grok 「모든 줄 새로 쓰기」(공통 프롬프터 §12, 일본어앱 `tools/prompts/rewrite_grok*.md`) → **Gemini 3.1 Pro 감수**(`~/talkverse/GEMINI_REVIEW_GUIDE.md`, 도구는 `~/talkverse/vi/tools/` 복사, Chrome 포트 배정 먼저) → 검사기 `app/tools/check_dialogues.py --fix-rd` 오류 0 → 리뷰 페이지(`app/tools/review_html.py` → `data/review/REVIEW_pl.html` → uk 에 "REVIEW_pl 갱신").
 2. **DB 반영**: 새 편 형식(R 폴더별 편 JSON)을 앱이 읽게 — 지금 앱은 `dialogues/L1.json`(옛 7편)만 읽는다. 레벨 0~4 화면·`version.json` db 번호(올리면 진행 기록 초기화 주의), 턴 `lemmas`(레마 분석기 venv 다시 만들어야 함, `.local_tools/add_lemmas.py`).
 3. **전편 음성**: 재작성 확정 뒤 `app/tools/tts/plan_from_dialogue.py` → `run_all.py ~/tts_work/pl 12`(uk 의 "지금 시작" 뒤, PC 한 세션만). 시험 음성 3편은 옛 id(r1_survival_s1·r3_culture_a1) 로 남아 있음 — 전편 때 다시.
 4. **그림**: 한자 세션이 PL-CAST-01 조연 시트를 받아 오면 사용자 전달 → `req_scene_ep1_f.md` 샘플 → `req_cast_school.md` → 여자판 24컷(HANDOFF 메모 ⑦⑧).
 5. 사용자가 유료 범위를 정하면 `Entitlement.lockEnabled=true`·`freeEpisodes`. GitHub 저장소가 생기면 push(지금은 원격 없음 — 커밋만 로컬 main).
-6. 다음 빌드 번호 Android 8 이상(Zealot 7 까지 사용), iOS 는 시각 기반 자동. 빌드할 때마다 Android·iOS 함께.
+6. 다음 빌드 번호 Android 9 이상(Zealot 8 까지 사용), iOS 는 시각 기반 자동. 빌드할 때마다 Android·iOS 함께.
 
 ## 사용자 결정·작업 대기
 - GitHub 저장소 생성 여부 · 유료 범위·가격 · App ID `com.talkverse.pl` Sign in with Apple capability(빌드 2611030137 에 applesignin 없음) · 인앱 상품 등록(`com.talkverse.pl.lifetime`, Play `lang_pl`). (App Store Connect 앱 레코드는 생겨서 업로드 성공.)
