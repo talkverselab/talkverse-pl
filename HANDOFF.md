@@ -18,6 +18,7 @@ _전체 다시 씀 2026-11-03, 상태 표 2026-11-06 갱신. 공통 절차 = `~/
 | GitHub `talkverselab/talkverse-pl` | 없음 — 사용자 결정 대기 |
 
 ## 2026-11-09 추가(uk 전달, 사용자 재요청)
+- **Grok 재작성 진행(2026-11-10 00:25 사용자 지시로 대기)**: PC 크롬 9249(작업 `Grok-Chrome-pl-9249`, 전문가) — 도구 `app/tools/grok/`(grok_rooms.sh = 방당 3편, 답 3분 제한), 결과 `app/data/review/grok/out/`. 받은 것 16편(R0 앞쪽), 다음 = R0 남은 `r0_love_a3 r0_love_c1 r0_love_c2 r0_love_c3` → R1~. 이어서 Gemini 검수 → JSON 반영(아직 도구 없음: out → es/es_f/ko/note/emotion, rd 는 rd_pl 로 다시). 재개 = M6 터널 `ssh -fN -L 9249:127.0.0.1:9249 pc` 후 `zsh app/tools/grok/grok_rooms.sh <id>...`.
 - **Grok 은 PC 에서**(사용자 지시 11-09 "소수언어들에게 pc에서 그록 켜서 집필 그림 작업"): PC 크롬(포트 9244 예정, 프로필 `D:\chrome-grok-pl`)을 작업 스케줄러로 띄우려 했으나 자동 모드가 작업 등록을 차단(지속 실행 등록). PC 에는 아직 Grok 크롬이 하나도 없음. 사용자가 PC 크롬을 `--remote-debugging-port=9244 --remote-debugging-address=127.0.0.1 --user-data-dir=D:\chrome-grok-pl https://grok.com` 로 켜 주거나 작업 등록을 허락하면 → M4 `ssh -N -L 9244:127.0.0.1:9244 Administrator@100.127.143.37` 터널 + `grok_cookie_sync.py 9231 9244` → `~/talkverse-uk/docs/GROK_CHROME_PORTS.md` 에 등록 → **모델 전문가 확인**(사용자 지시 11-09: `ssh macmini4 /usr/bin/python3 ~/talkverse-uk/tools/grok_mode.py 9244`, 보기만은 `--check`) → 회차 작게, 채팅 한 줄.
 - **Grok 프롬프트 최소화**(사용자 지시, uk 전달 11-09): 규칙은 문서에 한 번만 두고, 방 첫 메시지에서 "이후엔 파일 이름 한 줄만 보낸다"고 약속한 뒤 채팅은 한 줄만 보낸다. 그림이 처음과 달라지면 최초 통과 그림을 기준으로 삼는다(이미 만든 것은 그대로).
 - **회화 감정 열**(사용자 지시): 회화를 만들 때 줄마다 음성을 고려한 감정 열을 넣는다(초안 150편에는 이미 있음 — Grok 재작성 때도 유지).

@@ -1,0 +1,1 @@
+첨부한 rewrite_grok_pl.md 가 이 방의 규칙이다. 앞으로는 파일 이름 한 줄만 보낸다. 첫 편: r0_life_c2.txt
