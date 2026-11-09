@@ -12,10 +12,6 @@ import '../screens/paywall_screen.dart';
 class Entitlement {
   Entitlement._();
   static const lang = 'pl';
-  static const iosProduct = 'com.talkverse.pl.lifetime';
-  static const androidProduct = 'lang_pl';
-  /// 스토어 가격을 못 받았을 때 보여 주는 참고가(원).
-  static const lifetimePriceKrw = 14900;
   static const freeEpisodes = 3;
   static const lockEnabled = false;
 

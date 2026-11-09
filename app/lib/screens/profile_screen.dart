@@ -319,7 +319,7 @@ class _AccountSection extends StatelessWidget {
           if (Entitlement.lockEnabled)
             _SettingItem(
               icon: Entitlement.premium ? Icons.verified : Icons.lock_open,
-              title: tk('평생 이용권', 'Lifetime Pass'),
+              title: tr('이용권'),
               subtitle: Entitlement.premium
                   ? tk(
                       '이용 중 — 모든 회화가 열려 있습니다',
