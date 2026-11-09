@@ -38,7 +38,7 @@ def main():
         text, out, atts = opt['-m'], a[0], a[1:]
     else:
         text, out, atts = open(a[0], encoding='utf-8').read().strip(), a[1], a[2:]
-    wait = int(opt.get('--wait', 400))
+    wait = int(opt.get('--wait', 180))  # 사용자 지시 11-10: Grok 답은 3분까지만
     remote = []
     if atts:
         subprocess.run(['ssh', 'pc', 'cmd /c if not exist D:\\grok_att\\pl mkdir D:\\grok_att\\pl'], check=False, capture_output=True)
@@ -80,9 +80,9 @@ def main():
         time.sleep(3)
         left = c.ev("(()=>{const e=%s;return e?(e.value||e.innerText||'').trim().length:-1})()" % G.FIND)
         if left and left > 0:
-            c.ev("(()=>{const b=[...document.querySelectorAll('button')].find(x=>/제출|Submit/.test(x.getAttribute('aria-label')||''));if(b){b.click();return 1}return 0})()")
+            c.ev("(()=>{const b=[...document.querySelectorAll('button')].find(x=>/제출|보내기|Submit|Send/.test(x.getAttribute('aria-label')||''));if(b){b.click();return 1}return 0})()")
             time.sleep(3)
-        t0 = time.time(); last = ''; same = 0
+        t0 = time.time(); last = ''; same = 0; done = False
         while time.time() - t0 < wait:
             time.sleep(8)
             if (c.ev("(document.body.innerText.match(/한도에 도달|limit reached/g)||[]).length") or 0) > lim0:
@@ -93,10 +93,15 @@ def main():
             if n >= n0 + 2 and len(cur) > 60 and cur == last and not busy:
                 same += 1
                 if same >= 2:
-                    break
+                    done = True; break
             else:
                 same = 0
             last = cur
+        if not done:
+            c.ev("""(()=>{const b=[...document.querySelectorAll('button')].find(e=>/중지|stop/i.test((e.getAttribute('aria-label')||'')+' '+e.innerText));if(b){b.click();return 1}return 0})()""")
+            for typ in ('keyDown', 'keyUp'):
+                c.call('Input.dispatchKeyEvent', type=typ, key='Escape', code='Escape', windowsVirtualKeyCode=27, nativeVirtualKeyCode=27)
+            print('TIMEOUT 3분 — 생성 중지, 저장 안 함'); print('CHAT', c.ev('location.href')); sys.exit(4)
         reply = c.ev(REPLY) or ''
         href = c.ev('location.href')
         open(out, 'w', encoding='utf-8').write(reply + '\n')

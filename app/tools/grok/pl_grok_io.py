@@ -46,6 +46,7 @@ def check(i):
         if len(r) < 7: err.append(f'{t["num"]}: 칸 {len(r)}'); continue
         if r[1] != t['speaker']: err.append(f'{t["num"]}: 화자 {r[1]}≠{t["speaker"]}')
         if r[2] == t['es']: err.append(f'{t["num"]}: 그대로')
+        if t.get('es_f') and r[3] in ('-',''): err.append(f'{t["num"]}: es_f 빠짐')
         if not r[6].startswith('emotion='): err.append(f'{t["num"]}: emotion 없음')
     print(i, 'OK' if not err else '; '.join(err)); return not err
 
