@@ -17,6 +17,11 @@ _전체 다시 씀 2026-11-03, 상태 표 2026-11-06 갱신. 공통 절차 = `~/
 | 일본어앱 공통 변경 8건(2026-11-04, `LANG_APP_REPLICATE_PROMPT.md` §5-1) | ✅ 코드 `aa2ed77` — ① 말풍선 대신 그림 아래 대사 띠(재생 컷엔 없음) ② 카드 앞면 한국어 뜻 ③ 턴 `lemmas` + 레마 칩(단어장 있으면 뜻, 누르면 낱말 해부에 사전형) — 없는 65개 `data/review/write/missing_lemmas.csv` uk 세션에 보냄 ④ `ContentSync`·`SyncScreen`(단어 그림 562장(단어 항목 1,554개가 공유) + 장면 컷 0장, 장면 매니페스트 실패해도 진행) ⑤ `assets/data/version.json` db=3 ⑥ 이름 없으면 묻기(지금 데이터엔 `{name}` 없음 — 민수 고정) ⑦ `_f` 장면 컷 우선(코드만) / ⑧ 조연 시트·⑦ 여자판 컷 그림은 **Grok 대기라 안 함** |
 | GitHub `talkverselab/talkverse-pl` | 없음 — 사용자 결정 대기 |
 
+## 2026-11-10 정리 후 종료(사용자 지시 "m6 꽉찼네 … 세션 닫아줘")
+- 지운 것: app/build·.dart_tool·android/.gradle(약 3.1GB, 다시 만들 수 있음 — 다음 빌드 전 `flutter pub get`). APK 빌드 8 은 Zealot·PC 백업됨.
+- **자산 DB 올리기(uk 전달 11-10)**: 확인 결과 D1 `audio_lines` pl 3편 68줄은 이미 올라가 있고(로컬 음성도 이 3편뿐), 장면 컷 0장(만든 것 없음). 회화·문장은 D1 에 넣을 표가 없음(art_*·audio_lines·학습 기록 표뿐) — 어디에 올릴지(D1 새 표 / R2 JSON) uk·사용자 결정 대기. `art_words` pl 들어가 있는지는 디스크가 차서 확인 못 함 → 다음 세션 첫 확인.
+- 지울 후보(프로젝트 밖이라 안 지움): `~/tts_work/pl`(8.5MB, 시험 음성 wav 원본 — 완성 mp4 는 R2 에 있음).
+
 ## 2026-11-09 추가(uk 전달, 사용자 재요청)
 - **Grok 재작성 진행(2026-11-10 00:25 사용자 지시로 대기)**: PC 크롬 9249(작업 `Grok-Chrome-pl-9249`, 전문가) — 도구 `app/tools/grok/`(grok_rooms.sh = 방당 3편, 답 3분 제한), 결과 `app/data/review/grok/out/`. 받은 것 16편(R0 앞쪽), 다음 = 화자 뒤바뀜으로 다시 할 `r0_life_a4 r0_life_c1`(out_v1 로 옮기고) + R0 남은 `r0_love_a3 r0_love_c1 r0_love_c2 r0_love_c3` → R1~. 이어서 Gemini 검수 → JSON 반영(아직 도구 없음: out → es/es_f/ko/note/emotion, rd 는 rd_pl 로 다시). 재개 = M6 터널 `ssh -fN -L 9249:127.0.0.1:9249 pc` 후 `zsh app/tools/grok/grok_rooms.sh <id>...`.
 - **Grok 은 PC 에서**(사용자 지시 11-09 "소수언어들에게 pc에서 그록 켜서 집필 그림 작업"): PC 크롬(포트 9244 예정, 프로필 `D:\chrome-grok-pl`)을 작업 스케줄러로 띄우려 했으나 자동 모드가 작업 등록을 차단(지속 실행 등록). PC 에는 아직 Grok 크롬이 하나도 없음. 사용자가 PC 크롬을 `--remote-debugging-port=9244 --remote-debugging-address=127.0.0.1 --user-data-dir=D:\chrome-grok-pl https://grok.com` 로 켜 주거나 작업 등록을 허락하면 → M4 `ssh -N -L 9244:127.0.0.1:9244 Administrator@100.127.143.37` 터널 + `grok_cookie_sync.py 9231 9244` → `~/talkverse-uk/docs/GROK_CHROME_PORTS.md` 에 등록 → **모델 전문가 확인**(사용자 지시 11-09: `ssh macmini4 /usr/bin/python3 ~/talkverse-uk/tools/grok_mode.py 9244`, 보기만은 `--check`) → 회차 작게, 채팅 한 줄.
