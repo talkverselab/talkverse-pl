@@ -17,6 +17,14 @@ _전체 다시 씀 2026-11-03, 상태 표 2026-11-06 갱신. 공통 절차 = `~/
 | 일본어앱 공통 변경 8건(2026-11-04, `LANG_APP_REPLICATE_PROMPT.md` §5-1) | ✅ 코드 `aa2ed77` — ① 말풍선 대신 그림 아래 대사 띠(재생 컷엔 없음) ② 카드 앞면 한국어 뜻 ③ 턴 `lemmas` + 레마 칩(단어장 있으면 뜻, 누르면 낱말 해부에 사전형) — 없는 65개 `data/review/write/missing_lemmas.csv` uk 세션에 보냄 ④ `ContentSync`·`SyncScreen`(단어 그림 562장(단어 항목 1,554개가 공유) + 장면 컷 0장, 장면 매니페스트 실패해도 진행) ⑤ `assets/data/version.json` db=3 ⑥ 이름 없으면 묻기(지금 데이터엔 `{name}` 없음 — 민수 고정) ⑦ `_f` 장면 컷 우선(코드만) / ⑧ 조연 시트·⑦ 여자판 컷 그림은 **Grok 대기라 안 함** |
 | GitHub `talkverselab/talkverse-pl` | 없음 — 사용자 결정 대기 |
 
+## 2026-11-18 일본어앱 맞춤(일본어앱 세션 전달, 사용자 지시 「통합앱으로 iOS 심사」)
+- 커밋 `b4918e3` — 앱이 회화 150편(R0 20·R1 50·R2 45·R3 34·R4 1, `dialogues/R*/주제/*.json`)을 읽는다(옛 L1.json 7편은 안 읽음). 여자판 `es_f`·`rd_f` 가 있으면 성별 칩·여자판 글. 장면 설명 「A」→ 이름.
+- **서버 원고 받기** `lib/services/script_sync.dart`(R2 `talkverse-art/script/pl/`, 읽기 https://auth.talkverse.uk/art/script/pl/index.json) — embedInit 에서 켤 때마다 15초까지. 지금 **rev 2**. 원고를 고치면 `python3 tools/script_publish.py --publish` → `assets/data/script_rev.json` 커밋. 편 id·턴 번호 잠금 `tools/turn_lock.py`(`data/review/turn_lock_pl.json`).
+- 언어감각 과정 L1~L10(격·인칭·과거 성별·장소·상·높임·명령·이유·조건·수, 급마다 외울 대화 10줄 + 참고) `assets/data/grammar/sense_course.json`·`sense_course_screen.dart`(영상 칸은 비어 「영상 준비 중」). 단어 퀴즈 `word_quiz_screen.dart`(3단계, 4지선다 10문제, 틀린 것 먼저). 새 의존성 `video_player`.
+- 빌드: Zealot **빌드 9** https://apps.talkverse.uk/PIaqQ/495 (PC 백업), TestFlight **2611181437** 업로드. 폰 확인 아직.
+- ⚠ 회화 150편은 전부 Claude 초안(Grok 안 거침) — uk 원칙(11-18)상 다시 쓸지 사용자 결정 대기. Grok 재작성 16편(R0)은 `app/data/review/grok/out/` 에 있고 아직 반영 안 함.
+- 심사 준비 기준 중 남은 것: 회화 그림(장면 컷) 10장 — 0장.
+
 ## 2026-11-10 정리 후 종료(사용자 지시 "m6 꽉찼네 … 세션 닫아줘")
 - 지운 것: app/build·.dart_tool·android/.gradle(약 3.1GB, 다시 만들 수 있음 — 다음 빌드 전 `flutter pub get`). APK 빌드 8 은 Zealot·PC 백업됨.
 - **자산 DB 올리기(uk 전달 11-10)**: 확인 결과 D1 `audio_lines` pl 3편 68줄은 이미 올라가 있고(로컬 음성도 이 3편뿐), 장면 컷 0장(만든 것 없음). 회화·문장은 D1 에 넣을 표가 없음(art_*·audio_lines·학습 기록 표뿐) — 어디에 올릴지(D1 새 표 / R2 JSON) uk·사용자 결정 대기. `art_words` pl 들어가 있는지는 디스크가 차서 확인 못 함 → 다음 세션 첫 확인.
