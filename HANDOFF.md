@@ -22,7 +22,7 @@ _전체 다시 씀 2026-11-03, 상태 표 2026-11-06 갱신. 공통 절차 = `~/
 - **서버 원고 받기** `lib/services/script_sync.dart`(R2 `talkverse-art/script/pl/`, 읽기 https://auth.talkverse.uk/art/script/pl/index.json) — embedInit 에서 켤 때마다 15초까지. 지금 **rev 2**. 원고를 고치면 `python3 tools/script_publish.py --publish` → `assets/data/script_rev.json` 커밋. 편 id·턴 번호 잠금 `tools/turn_lock.py`(`data/review/turn_lock_pl.json`).
 - 언어감각 과정 L1~L10(격·인칭·과거 성별·장소·상·높임·명령·이유·조건·수, 급마다 외울 대화 10줄 + 참고) `assets/data/grammar/sense_course.json`·`sense_course_screen.dart`(영상 칸은 비어 「영상 준비 중」). 단어 퀴즈 `word_quiz_screen.dart`(3단계, 4지선다 10문제, 틀린 것 먼저). 새 의존성 `video_player`.
 - 빌드: Zealot **빌드 9** https://apps.talkverse.uk/PIaqQ/495 (PC 백업), TestFlight **2611181437** 업로드. 폰 확인 아직.
-- ⚠ 회화 150편은 전부 Claude 초안(Grok 안 거침) — uk 원칙(11-18)상 다시 쓸지 사용자 결정 대기. Grok 재작성 16편(R0)은 `app/data/review/grok/out/` 에 있고 아직 반영 안 함.
+- ⚠ 회화: Grok 재작성 R0 14편 반영(`5b0b00e`, 받은 답 그대로, 서버 rev 3, status `grok`). 나머지 136편은 Claude 초안 — 다시 쓸지 사용자 결정 대기(uk 가 물음). 화자 뒤바뀐 `r0_life_a4`·`r0_life_c1` 은 다시 받을 것. 14편 Gemini 검수 아직(크롬은 사용자 지시 때만).
 - 심사 준비 기준 중 남은 것: 회화 그림(장면 컷) 10장 — 0장.
 
 ## 2026-11-10 정리 후 종료(사용자 지시 "m6 꽉찼네 … 세션 닫아줘")
