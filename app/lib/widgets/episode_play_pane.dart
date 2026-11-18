@@ -123,7 +123,7 @@ class _EpisodePlayPaneState extends State<EpisodePlayPane> {
   }
 
   String _ttsText(DialogueTurn t) {
-    return GenderForm.pl(t.tl, female: _female(t)).replaceAll(RegExp(r'\([^)]*\)'), '').replaceAll(RegExp(r'\{[a-z_]+\}'), '').trim();
+    return t.textFor(_female(t)).replaceAll(RegExp(r'\([^)]*\)'), '').replaceAll(RegExp(r'\{[a-z_]+\}'), '').trim();
   }
 
   String _gender(String sp) => d.voiceGender(sp); // 지금 회화는 화자 성별이 데이터에 정해져 있다(A Mark 남 · B Sari 여)
@@ -262,9 +262,9 @@ class _Script extends StatelessWidget {
                     const SizedBox(width: 8),
                     Expanded(
                       child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                        _GenderText(LearnerPrefs.fill(GenderForm.pl(t.tl, female: female(t))), style: TextStyle(fontSize: on ? 16.5 : 15, fontWeight: FontWeight.w800, color: AppColors.sumi, height: 1.35)),
+                        _GenderText(LearnerPrefs.fill(t.textFor(female(t))), style: TextStyle(fontSize: on ? 16.5 : 15, fontWeight: FontWeight.w800, color: AppColors.sumi, height: 1.35)),
                         if (showGloss && t.gloss.isNotEmpty && t.gloss != t.tl) Text(t.gloss, style: const TextStyle(fontSize: 11, color: AppColors.ai, fontWeight: FontWeight.w600)),
-                        if (showRd && t.rd.isNotEmpty) Text(LearnerPrefs.fill(GenderForm.rd(t.rd, female: female(t)), ko: true), style: const TextStyle(fontSize: 11.5, color: AppColors.muted)),
+                        if (showRd && t.rd.isNotEmpty) Text(LearnerPrefs.fill(t.rdFor(female(t)), ko: true), style: const TextStyle(fontSize: 11.5, color: AppColors.muted)),
                         if (showKo) Text(LearnerPrefs.fill(t.ko, ko: true), style: const TextStyle(fontSize: 12.5, color: AppColors.sumiLight, height: 1.35)),
                         if (on && t.note.isNotEmpty) Padding(padding: const EdgeInsets.only(top: 4), child: Text('💡 ${t.note}', style: const TextStyle(fontSize: 11, color: AppColors.beniDeep, height: 1.35))),
                       ]),
@@ -357,9 +357,9 @@ class _Caption extends StatelessWidget {
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               // 낱말을 누르면 「낱말 해부」 시트(UX 시안 pl-01 §2-A)
-              _TappableWords(LearnerPrefs.fill(GenderForm.pl(turn.tl, female: female)), turn: turn, style: TextStyle(fontSize: wide ? 20 : 17, fontWeight: FontWeight.w800, color: AppColors.sumi, height: 1.35)),
+              _TappableWords(LearnerPrefs.fill(turn.textFor(female)), turn: turn, style: TextStyle(fontSize: wide ? 20 : 17, fontWeight: FontWeight.w800, color: AppColors.sumi, height: 1.35)),
               if (showGloss && turn.gloss.isNotEmpty && turn.gloss != turn.tl) Text(turn.gloss, style: const TextStyle(fontSize: 12, color: AppColors.ai, fontWeight: FontWeight.w600)),
-              if (showRd && turn.rd.isNotEmpty) Text(LearnerPrefs.fill(GenderForm.rd(turn.rd, female: female), ko: true), style: const TextStyle(fontSize: 12.5, color: AppColors.muted)),
+              if (showRd && turn.rd.isNotEmpty) Text(LearnerPrefs.fill(turn.rdFor(female), ko: true), style: const TextStyle(fontSize: 12.5, color: AppColors.muted)),
               if (showKo) Padding(padding: const EdgeInsets.only(top: 2), child: Text(LearnerPrefs.fill(turn.ko, ko: true), style: const TextStyle(fontSize: 13.5, color: AppColors.sumiLight, height: 1.35))),
               if (turn.lemmas.isNotEmpty) Padding(padding: const EdgeInsets.only(top: 8), child: LemmaChips(turn: turn, compact: !wide)),
             ]),
@@ -580,7 +580,7 @@ class _SceneCard extends StatelessWidget {
         child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
           Text(dialogue.emoji, style: TextStyle(fontSize: small ? 34 : 56)),
           SizedBox(height: small ? 4 : 10),
-          Flexible(child: Text(dialogue.scene, textAlign: TextAlign.center, maxLines: small ? 2 : 3, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: small ? 11 : 13, color: AppColors.sumiLight, height: 1.4))),
+          Flexible(child: Text(dialogue.sceneShown, textAlign: TextAlign.center, maxLines: small ? 2 : 3, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: small ? 11 : 13, color: AppColors.sumiLight, height: 1.4))),
           if (!small) ...[
             const SizedBox(height: 6),
             Text(dialogue.speakerName(turn.speaker), style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w800, color: AppColors.beni)),

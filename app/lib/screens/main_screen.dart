@@ -9,6 +9,8 @@ import 'about_screen.dart';
 import 'alphabet_screen.dart';
 import 'chunk_search_screen.dart';
 import 'conversation_screen.dart';
+import 'sense_course_screen.dart';
+import 'word_quiz_screen.dart';
 import 'dialogue_screen.dart';
 import 'episode_screen.dart';
 import 'grammar_lesson_screen.dart';
@@ -396,6 +398,8 @@ class _MenuGrid extends StatelessWidget {
       (tr('문법'), [
         _MenuItem(label: tr('문법'), sub: 'Gramatyka', badge: 'G', color: AppColors.rojoDeep,
           builder: (_) => const GrammarHubScreen()),
+        _MenuItem(label: tr('언어감각 익히기'), sub: tr('L1~L10 · 대화 통째로 외우기'), badge: '感', color: AppColors.ai,
+          builder: (_) => const SenseCourseScreen()),
       ]),
       (tr('회화'), [
         _MenuItem(label: tr('회화'), sub: 'Rozmowa', badge: 'Ch', color: AppColors.rojo,
@@ -416,6 +420,8 @@ class _MenuGrid extends StatelessWidget {
               asset: 'assets/data/vocab/travel_expressions.json')),
         _MenuItem(label: tr('단어 카드'), sub: 'Fiszki', badge: 'R', color: AppColors.gualdaDeep,
           builder: (_) => const WordFlashcardScreen()),
+        _MenuItem(label: tr('단어 퀴즈'), sub: tr('3단계 · 4지선다'), badge: 'Q', color: AppColors.lusa,
+          builder: (_) => const WordQuizScreen()),
       ]),
       (tr('참고'), [
         _MenuItem(label: tr('청크 검색'), sub: 'Szukaj', badge: '🔍', color: AppColors.gualdaDeep,

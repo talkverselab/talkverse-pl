@@ -1,0 +1,1301 @@
+{
+ "title": "언어감각 익히기",
+ "subtitle": "정규과정 · 영상 → 대화 통째로 외우기 → 참고",
+ "levels": [
+  {
+   "id": "L1",
+   "title": "「을/를」과 「없다」 (대격·생격)",
+   "lessons": [
+    {
+     "id": "L1-talk",
+     "title": "파티 장보기",
+     "kind": "memorize",
+     "video": "",
+     "note": "일부러 규칙을 설명하지 않았어요. 대화를 통째로 외우면 끝이 바뀌는 자리가 저절로 귀에 붙어요.",
+     "sentences": [
+      {
+       "who": "Kasia",
+       "tl": "Kupisz pizz{ę|1}?",
+       "rd": "쿠피슈 피체?",
+       "ko": "피자{를|1} 사 올래?"
+      },
+      {
+       "who": "나",
+       "tl": "Jasne. I col{ę|1} też?",
+       "rd": "야스네. 이 콜레 테슈?",
+       "ko": "물론. 콜라{도|1} 살까?"
+      },
+      {
+       "who": "Kasia",
+       "tl": "Nie, col{i|2} nie kupuj. Mam sok.",
+       "rd": "니에, 콜리 니에 쿠푸이. 맘 속.",
+       "ko": "아니, 콜라{는|2} 사지 마. 주스 있어."
+      },
+      {
+       "who": "나",
+       "tl": "A chleb? Nie mamy chleb{a|2}.",
+       "rd": "아 흐렙? 니에 마미 흐레바.",
+       "ko": "빵은? 빵{이|2} 없잖아."
+      },
+      {
+       "who": "Kasia",
+       "tl": "Kup chleb i ser.",
+       "rd": "쿱 흐렙 이 세르.",
+       "ko": "빵이랑 치즈 사 와."
+      },
+      {
+       "who": "나",
+       "tl": "Ser{a|2} nie lubię.",
+       "rd": "세라 니에 루비에.",
+       "ko": "치즈{는|2} 안 좋아해."
+      },
+      {
+       "who": "Kasia",
+       "tl": "Serio? To kup szynk{ę|1}.",
+       "rd": "세리오? 토 쿱 신케.",
+       "ko": "진짜? 그럼 햄{을|1} 사."
+      },
+      {
+       "who": "나",
+       "tl": "Dobrze. Napiszesz list{ę|1}?",
+       "rd": "도브제. 나피셰슈 리스테?",
+       "ko": "좋아. 목록{을|1} 써 줄래?"
+      },
+      {
+       "who": "Kasia",
+       "tl": "Nie mam długopis{u|2}.",
+       "rd": "니에 맘 드우고피수.",
+       "ko": "볼펜{이|2} 없어."
+      },
+      {
+       "who": "나",
+       "tl": "Dobra, zapamiętam. Pizza, chleb, szynka!",
+       "rd": "도브라, 자파미엥탐. 피차, 흐렙, 신카!",
+       "ko": "알았어, 외울게. 피자, 빵, 햄!"
+      }
+     ],
+     "footnotes": [
+      "-ę — -a 로 끝나는 여성 명사가 「~을/를」 자리에 오면 -a → -ę (pizza → pizzę, lista → listę).",
+      "남성 사물 명사(chleb, ser)는 「~을/를」 자리에서도 모양이 그대로예요.",
+      "「없다·안 ~해」(nie …) 문장이면 그 자리가 생격으로 바뀌어요: 여성 -y/-i (cola → coli), 남성 -a/-u (ser → sera, długopis → długopisu)."
+     ]
+    },
+    {
+     "id": "L1-ref",
+     "kind": "ref",
+     "title": "격 한눈에 (주격·대격·생격)",
+     "points": [
+      {
+       "head": "주격  ~이/가",
+       "tip": "문장의 주어. 사전에 실린 모양 그대로.",
+       "sentences": [
+        {
+         "tl": "Kawa jest gorąca.",
+         "rd": "카바 예스트 고롱차.",
+         "ko": "커피가 뜨거워요."
+        },
+        {
+         "tl": "Kasia jest w domu.",
+         "rd": "카샤 예스트 브 도무.",
+         "ko": "카시아는 집에 있어요."
+        }
+       ]
+      },
+      {
+       "head": "대격  ~을/를",
+       "tip": "여성 -a → -ę. 남성 사물·중성은 그대로. 남성 사람·동물은 -a (brat → brata).",
+       "sentences": [
+        {
+         "tl": "Piję kawę.",
+         "rd": "피예 카베.",
+         "ko": "커피를 마셔요."
+        },
+        {
+         "tl": "Mam brata.",
+         "rd": "맘 브라타.",
+         "ko": "형(오빠)이 있어요."
+        }
+       ]
+      },
+      {
+       "head": "생격  ~이 없다 / ~의",
+       "tip": "부정문의 목적어·「없다」·수량(dużo)·「~의」. 여성 -y/-i, 남성 -a/-u.",
+       "sentences": [
+        {
+         "tl": "Nie mam czasu.",
+         "rd": "니에 맘 차수.",
+         "ko": "시간이 없어요."
+        },
+        {
+         "tl": "To dom Kasi.",
+         "rd": "토 돔 카시.",
+         "ko": "이건 카시아의 집이에요."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L2",
+   "title": "누가 하느냐로 바뀌는 동사 (현재형)",
+   "lessons": [
+    {
+     "id": "L2-talk",
+     "title": "피에로기 만들기",
+     "kind": "memorize",
+     "video": "",
+     "note": "일부러 규칙을 설명하지 않았어요. 대화를 통째로 외우면 끝이 바뀌는 자리가 저절로 귀에 붙어요.",
+     "sentences": [
+      {
+       "who": "Kuba",
+       "tl": "Co rob{isz|1}?",
+       "rd": "초 로비슈?",
+       "ko": "{너|1} 뭐 해?"
+      },
+      {
+       "who": "나",
+       "tl": "Czyt{am|2}. A ty?",
+       "rd": "치탐. 아 티?",
+       "ko": "{나|2} 책 읽어. 너는?"
+      },
+      {
+       "who": "Kuba",
+       "tl": "Gotuj{ę|2} obiad. Jest{eś|1} głodny?",
+       "rd": "고투예 오비아트. 예스테시 그워드니?",
+       "ko": "{나|2} 점심 만들어. {너|1} 배고파?"
+      },
+      {
+       "who": "나",
+       "tl": "Bardzo! Co gotuj{esz|1}?",
+       "rd": "바르조! 초 고투예슈?",
+       "ko": "엄청! {너|1} 뭐 만드는데?"
+      },
+      {
+       "who": "Kuba",
+       "tl": "Pierogi. Kasia i Ola też przychodz{ą|3}.",
+       "rd": "피에로기. 카샤 이 올라 테슈 프시호종.",
+       "ko": "피에로기. 카시아랑 올라, {걔네|3}도 와."
+      },
+      {
+       "who": "나",
+       "tl": "Super. Mog{ę|2} pomóc?",
+       "rd": "수페르. 모게 포무츠?",
+       "ko": "좋다. {내가|2} 도와줘도 돼?"
+      },
+      {
+       "who": "Kuba",
+       "tl": "Tak. Ty kroi{sz|1} cebulę, ja lepi{ę|2}.",
+       "rd": "탁. 티 크로이슈 체불레, 야 레피에.",
+       "ko": "응. {너는|1} 양파 썰고, {나는|2} 빚을게."
+      },
+      {
+       "who": "나",
+       "tl": "Płacz{ę|2}! Ta cebula jest straszna!",
+       "rd": "프와체! 타 체불라 예스트 스트라슈나!",
+       "ko": "{나|2} 운다! 이 양파 무서워!"
+      },
+      {
+       "who": "Kuba",
+       "tl": "Wszyscy płacz{emy|4}. To tradycja.",
+       "rd": "프시스치 프와체미. 토 트라디츠야.",
+       "ko": "{우리|4} 다 울어. 전통이야."
+      },
+      {
+       "who": "나",
+       "tl": "Dziewczyny już {są|3}! Otworzy{sz|1}?",
+       "rd": "지에프치니 유슈 송! 오트포지슈?",
+       "ko": "여자애들 벌써 {왔어|3}! {너가|1} 열래?"
+      }
+     ],
+     "footnotes": [
+      "한국어는 「나·너·우리」가 바뀌어도 동사가 그대로지만, 폴란드어는 동사 끝이 주어를 알려 줘요: -ę/-am(나) · -esz/-isz/-asz(너) · -emy/-imy/-amy(우리) · -ą/-ają(그들).",
+      "그래서 ja(나)·ty(너)를 자주 빼요 (Czytam = 나는 읽어).",
+      "być(이다·있다): jestem · jesteś · jest · jesteśmy · jesteście · są."
+     ]
+    },
+    {
+     "id": "L2-ref",
+     "kind": "ref",
+     "title": "현재형 끝 한눈에",
+     "points": [
+      {
+       "head": "-am 꼴 (czytać 읽다)",
+       "tip": "czytam · czytasz · czyta · czytamy · czytacie · czytają",
+       "sentences": [
+        {
+         "tl": "Czytam książkę.",
+         "rd": "치탐 크시옹슈케.",
+         "ko": "책을 읽어요."
+        },
+        {
+         "tl": "Czytają gazetę.",
+         "rd": "치타용 가제테.",
+         "ko": "그들은 신문을 읽어요."
+        }
+       ]
+      },
+      {
+       "head": "-ę / -esz 꼴 (pisać 쓰다)",
+       "tip": "piszę · piszesz · pisze · piszemy · piszecie · piszą — 어간 소리가 바뀌기도 해요(s → sz).",
+       "sentences": [
+        {
+         "tl": "Piszę list.",
+         "rd": "피셰 리스트.",
+         "ko": "편지를 써요."
+        },
+        {
+         "tl": "Co piszesz?",
+         "rd": "초 피셰슈?",
+         "ko": "뭐 써?"
+        }
+       ]
+      },
+      {
+       "head": "-ę / -isz 꼴 (mówić 말하다)",
+       "tip": "mówię · mówisz · mówi · mówimy · mówicie · mówią",
+       "sentences": [
+        {
+         "tl": "Mówię po polsku.",
+         "rd": "무비에 포 폴스쿠.",
+         "ko": "폴란드어로 말해요."
+        },
+        {
+         "tl": "Mówisz po koreańsku?",
+         "rd": "무비슈 포 코레안스쿠?",
+         "ko": "한국어 할 줄 알아?"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L3",
+   "title": "남자냐 여자냐로 바뀌는 과거형",
+   "lessons": [
+    {
+     "id": "L3-talk",
+     "title": "어제 어디 있었어?",
+     "kind": "memorize",
+     "video": "",
+     "note": "일부러 규칙을 설명하지 않았어요. 대화를 통째로 외우면 끝이 바뀌는 자리가 저절로 귀에 붙어요.",
+     "sentences": [
+      {
+       "who": "Ola",
+       "tl": "Kuba, gdzie by{łeś|1} wczoraj?",
+       "rd": "쿠바, 그지에 비웨시 프초라이?",
+       "ko": "쿠바, 어제 어디 {있었어|1}?"
+      },
+      {
+       "who": "Kuba",
+       "tl": "By{łem|2} w kinie.",
+       "rd": "비웸 프 키니에.",
+       "ko": "영화관에 {있었어|2}."
+      },
+      {
+       "who": "Ola",
+       "tl": "Sam?",
+       "rd": "삼?",
+       "ko": "혼자?"
+      },
+      {
+       "who": "Kuba",
+       "tl": "Nie. By{łem|2} z Kasią.",
+       "rd": "니에. 비웸 스 카시옹.",
+       "ko": "아니. 카시아랑 {갔었어|2}."
+      },
+      {
+       "who": "Ola",
+       "tl": "Z Kasią? Kasia mówi{ła|3}, że by{ła|3} chora!",
+       "rd": "스 카시옹? 카샤 무비와, 제 비와 호라!",
+       "ko": "카시아랑? 카시아가 아프다고 {했는데|3}!"
+      },
+      {
+       "who": "Kuba",
+       "tl": "No… by{ła|3} chora. Potem wyzdrowia{ła|3}.",
+       "rd": "노… 비와 호라. 포템 비즈드로비아와.",
+       "ko": "음… 아{팠|3}지. 그다음에 {나았어|3}."
+      },
+      {
+       "who": "Ola",
+       "tl": "W dwie godziny?",
+       "rd": "브 드비에 고지니?",
+       "ko": "두 시간 만에?"
+      },
+      {
+       "who": "Kuba",
+       "tl": "Film by{ł|4} bardzo dobry.",
+       "rd": "필름 비우 바르조 도브리.",
+       "ko": "영화가 아주 좋{았|4}거든."
+      },
+      {
+       "who": "Ola",
+       "tl": "A ja czeka{łam|5} na was w kawiarni!",
+       "rd": "아 야 체카왐 나 바스 프 카비아르니!",
+       "ko": "나는 카페에서 너희를 {기다렸는데|5}!"
+      },
+      {
+       "who": "Kuba",
+       "tl": "Przepraszam… Zapomnia{łem|2}.",
+       "rd": "프셰프라샴… 자폼니아웸.",
+       "ko": "미안… {깜빡했어|2}."
+      }
+     ],
+     "footnotes": [
+      "과거형은 말하는 사람의 성별로 끝이 달라요: 남자 「나」 -łem, 여자 「나」 -łam (byłem / byłam).",
+      "그·그녀·그것: 남 -ł (był) · 여 -ła (była) · 중성 -ło (było).",
+      "「너」에게 물을 때: 남 -łeś, 여 -łaś (Gdzie byłeś? / Gdzie byłaś?).",
+      "앱의 회화도 이 규칙대로 학습자 성별에 맞춰 바꿔 보여 줘요(「나라면?」 칩)."
+     ]
+    },
+    {
+     "id": "L3-ref",
+     "kind": "ref",
+     "title": "과거형 한눈에",
+     "points": [
+      {
+       "head": "나 (남·여)",
+       "tip": "남 -łem · 여 -łam",
+       "sentences": [
+        {
+         "tl": "Byłem zmęczony.",
+         "rd": "비웸 즈멩초니.",
+         "ko": "(남) 피곤했어요."
+        },
+        {
+         "tl": "Byłam zmęczona.",
+         "rd": "비왐 즈멩초나.",
+         "ko": "(여) 피곤했어요."
+        }
+       ]
+      },
+      {
+       "head": "그 · 그녀 · 그것",
+       "tip": "남 -ł · 여 -ła · 중성 -ło",
+       "sentences": [
+        {
+         "tl": "On spał.",
+         "rd": "온 스파우.",
+         "ko": "그는 잤어요."
+        },
+        {
+         "tl": "Ona spała.",
+         "rd": "오나 스파와.",
+         "ko": "그녀는 잤어요."
+        },
+        {
+         "tl": "To było łatwe.",
+         "rd": "토 비워 와트페.",
+         "ko": "그건 쉬웠어요."
+        }
+       ]
+      },
+      {
+       "head": "우리 · 그들",
+       "tip": "남자가 한 명이라도 있으면 -liśmy/-li, 여자들만이면 -łyśmy/-ły",
+       "sentences": [
+        {
+         "tl": "Byliśmy w Krakowie.",
+         "rd": "빌리시미 프 크라코비에.",
+         "ko": "우리는 크라쿠프에 있었어요."
+        },
+        {
+         "tl": "Dziewczyny były w domu.",
+         "rd": "지에프치니 비위 브 도무.",
+         "ko": "여자애들은 집에 있었어요."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L4",
+   "title": "「~에 있다」와 「~로 가다」 (w·na·do)",
+   "lessons": [
+    {
+     "id": "L4-talk",
+     "title": "크라쿠프에서 만나기",
+     "kind": "memorize",
+     "video": "",
+     "note": "일부러 규칙을 설명하지 않았어요. 대화를 통째로 외우면 끝이 바뀌는 자리가 저절로 귀에 붙어요.",
+     "sentences": [
+      {
+       "who": "Kasia",
+       "tl": "Gdzie jesteś?",
+       "rd": "그지에 예스테시?",
+       "ko": "너 어디야?"
+      },
+      {
+       "who": "나",
+       "tl": "Jestem na Rynk{u|1}.",
+       "rd": "예스템 나 린쿠.",
+       "ko": "중앙 광장{에|1} 있어."
+      },
+      {
+       "who": "Kasia",
+       "tl": "Super! Idź do kawiarn{i|2} obok kościoła.",
+       "rd": "수페르! 이치 도 카비아르니 오복 코시치오와.",
+       "ko": "좋아! 성당 옆 카페{로|2} 가."
+      },
+      {
+       "who": "나",
+       "tl": "Już jestem w kawiarn{i|1}.",
+       "rd": "유슈 예스템 프 카비아르니.",
+       "ko": "벌써 카페{에|1} 있어."
+      },
+      {
+       "who": "Kasia",
+       "tl": "Serio? Ja jestem w dom{u|1}.",
+       "rd": "세리오? 야 예스템 브 도무.",
+       "ko": "진짜? 나는 집{에|1} 있어."
+      },
+      {
+       "who": "나",
+       "tl": "To przyjdź do kawiarn{i|2}!",
+       "rd": "토 프시이치 도 카비아르니!",
+       "ko": "그럼 카페{로|2} 와!"
+      },
+      {
+       "who": "Kasia",
+       "tl": "Dobrze, jadę tramwaj{em|3}.",
+       "rd": "도브제, 야데 트람바옘.",
+       "ko": "알았어, 트램{으로|3} 갈게."
+      },
+      {
+       "who": "나",
+       "tl": "Czekam przy okn{ie|1}.",
+       "rd": "체캄 프시 오크니에.",
+       "ko": "창가{에서|1} 기다릴게."
+      },
+      {
+       "who": "Kasia",
+       "tl": "Jestem już na przystank{u|1}!",
+       "rd": "예스템 유슈 나 프시스탄쿠!",
+       "ko": "벌써 정류장{에|1} 있어!"
+      },
+      {
+       "who": "나",
+       "tl": "A ja idę do toalet{y|2}. Zaraz wracam!",
+       "rd": "아 야 이데 도 토알레티. 자라스 브라참!",
+       "ko": "나는 화장실{에|2} 갈게. 금방 올게!"
+      }
+     ],
+     "footnotes": [
+      "「~에 있다」 = w/na + 처소격: 끝이 -e/-u/-i 로 바뀌어요 (dom → w domu, okno → przy oknie, kawiarnia → w kawiarni).",
+      "「~로 가다」 = do + 생격 (do kawiarni, do toalety). 같은 장소라도 「있다」와 「가다」의 끝이 달라요.",
+      "w = 안에(건물·도시), na = 열린 곳·위(광장·정류장·행사).",
+      "「~(으)로(수단)」 = 기구격 -em/-ą (tramwajem, taksówką)."
+     ]
+    },
+    {
+     "id": "L4-ref",
+     "kind": "ref",
+     "title": "w · na · do 한눈에",
+     "points": [
+      {
+       "head": "w + 처소격  ~안에",
+       "tip": "건물·도시·나라 안.",
+       "sentences": [
+        {
+         "tl": "Mieszkam w Krakowie.",
+         "rd": "미에슈캄 프 크라코비에.",
+         "ko": "크라쿠프에 살아요."
+        },
+        {
+         "tl": "Jestem w pracy.",
+         "rd": "예스템 프 프라치.",
+         "ko": "회사에 있어요."
+        }
+       ]
+      },
+      {
+       "head": "na + 처소격  ~에(열린 곳)",
+       "tip": "광장·역·정류장·행사.",
+       "sentences": [
+        {
+         "tl": "Jestem na dworcu.",
+         "rd": "예스템 나 드보르추.",
+         "ko": "역에 있어요."
+        },
+        {
+         "tl": "Spotkajmy się na rynku.",
+         "rd": "스포트카이미 시엥 나 린쿠.",
+         "ko": "광장에서 만나요."
+        }
+       ]
+      },
+      {
+       "head": "do + 생격  ~로",
+       "tip": "어디로 가는지.",
+       "sentences": [
+        {
+         "tl": "Jadę do Warszawy.",
+         "rd": "야데 도 바르샤비.",
+         "ko": "바르샤바에 가요."
+        },
+        {
+         "tl": "Idę do sklepu.",
+         "rd": "이데 도 스클레푸.",
+         "ko": "가게에 가요."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L5",
+   "title": "한국어 「썼어」 하나, 폴란드어 둘 (동사의 상)",
+   "lessons": [
+    {
+     "id": "L5-talk",
+     "title": "사장님께 메일",
+     "kind": "memorize",
+     "video": "",
+     "note": "일부러 규칙을 설명하지 않았어요. 대화를 통째로 외우면 끝이 바뀌는 자리가 저절로 귀에 붙어요.",
+     "sentences": [
+      {
+       "who": "Ola",
+       "tl": "Co robisz?",
+       "rd": "초 로비슈?",
+       "ko": "뭐 해?"
+      },
+      {
+       "who": "나",
+       "tl": "{Piszę|1} e-mail do szefa.",
+       "rd": "피셰 이메일 도 셰파.",
+       "ko": "사장님한테 이메일 {쓰는 중이야|1}."
+      },
+      {
+       "who": "Ola",
+       "tl": "Długo?",
+       "rd": "드우고?",
+       "ko": "오래 걸려?"
+      },
+      {
+       "who": "나",
+       "tl": "{Pisałem|1} cały dzień…",
+       "rd": "피사웸 차위 지엔…",
+       "ko": "하루 종일 {썼어|1}…"
+      },
+      {
+       "who": "Ola",
+       "tl": "I {napisałeś|2}?",
+       "rd": "이 나피사웨시?",
+       "ko": "그래서 {다 썼어|2}?"
+      },
+      {
+       "who": "나",
+       "tl": "Nie. Ciągle {piszę|1}.",
+       "rd": "니에. 치옹글레 피셰.",
+       "ko": "아니. 아직 {쓰고 있어|1}."
+      },
+      {
+       "who": "Ola",
+       "tl": "Daj, ja {napiszę|2}. Dwie minuty.",
+       "rd": "다이, 야 나피셰. 드비에 미누티.",
+       "ko": "줘 봐, 내가 {써 줄게|2}. 2분이면 돼."
+      },
+      {
+       "who": "나",
+       "tl": "Serio? Dobra… {Wysłałaś|2}?",
+       "rd": "세리오? 도브라… 비스와와시?",
+       "ko": "진짜? 알았어… {보냈어|2}?"
+      },
+      {
+       "who": "Ola",
+       "tl": "Tak, {wysłałam|2}. Napisałam, że jutro masz wolne.",
+       "rd": "탁, 비스와왐. 나피사왐, 제 유트로 마슈 볼네.",
+       "ko": "응, {보냈어|2}. 너 내일 쉰다고 썼어."
+      },
+      {
+       "who": "나",
+       "tl": "Co?! Ja nie {wysyłam|1} takich maili!",
+       "rd": "초?! 야 니에 비시왐 타키흐 메일리!",
+       "ko": "뭐?! 나는 그런 메일 안 {보내|1}!"
+      }
+     ],
+     "footnotes": [
+      "폴란드어 동사는 대개 짝이 있어요: 불완료상 = 하는 중·여러 번(pisać, wysyłać), 완료상 = 한 번에 끝냄(napisać, wysłać).",
+      "한국어 「썼어」 하나가 pisałem(쓰긴 썼어, 계속) / napisałem(다 썼어) 둘로 나뉘어요.",
+      "완료상의 현재 모양은 미래 뜻이에요: napiszę = 다 써 줄게."
+     ]
+    },
+    {
+     "id": "L5-ref",
+     "kind": "ref",
+     "title": "상(相) 짝 한눈에",
+     "points": [
+      {
+       "head": "앞에 붙여 완료상",
+       "tip": "많은 짝은 앞에 붙여요: pisać → napisać, robić → zrobić, czytać → przeczytać.",
+       "sentences": [
+        {
+         "tl": "Zrobiłem zadanie.",
+         "rd": "즈로비웸 자다니에.",
+         "ko": "(남) 숙제를 다 했어요."
+        },
+        {
+         "tl": "Przeczytałam tę książkę.",
+         "rd": "프셰치타왐 테 크시옹슈케.",
+         "ko": "(여) 이 책을 다 읽었어요."
+        }
+       ]
+      },
+      {
+       "head": "모양이 다른 짝",
+       "tip": "brać → wziąć(챙기다) · mówić → powiedzieć(말하다) · oglądać → obejrzeć(보다)",
+       "sentences": [
+        {
+         "tl": "Powiedz prawdę!",
+         "rd": "포비에츠 프라브데!",
+         "ko": "사실대로 말해!"
+        },
+        {
+         "tl": "Wziąłem parasol.",
+         "rd": "브지옹웸 파라솔.",
+         "ko": "(남) 우산 챙겼어요."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L6",
+   "title": "높임말 익히기 (pan·pani)",
+   "lessons": [
+    {
+     "id": "L6-talk",
+     "title": "약국에서",
+     "kind": "memorize",
+     "video": "",
+     "note": "일부러 규칙을 설명하지 않았어요. 대화를 통째로 외우면 끝이 바뀌는 자리가 저절로 귀에 붙어요.",
+     "sentences": [
+      {
+       "who": "나",
+       "tl": "Dzień dobry. Czy {pani|1} {ma|2} coś na ból głowy?",
+       "rd": "지엔 도브리. 치 파니 마 초시 나 불 그워비?",
+       "ko": "안녕하세요. 두통약 {있으세요|2}?"
+      },
+      {
+       "who": "Farmaceutka",
+       "tl": "Tak. Czy {pan|1} {jest|2} na coś uczulony?",
+       "rd": "탁. 치 판 예스트 나 초시 우출로니?",
+       "ko": "네. 혹시 알레르기 {있으세요|2}?"
+      },
+      {
+       "who": "나",
+       "tl": "Nie, nie jestem.",
+       "rd": "니에, 니에 예스템.",
+       "ko": "아니요, 없어요."
+      },
+      {
+       "who": "Farmaceutka",
+       "tl": "{Proszę|3} brać jedną tabletkę rano.",
+       "rd": "프로셰 브라치 예드농 타블레트케 라노.",
+       "ko": "아침에 한 알씩 {드세요|3}."
+      },
+      {
+       "who": "나",
+       "tl": "Dziękuję. Ile płacę?",
+       "rd": "지엥쿠예. 일레 프와체?",
+       "ko": "감사합니다. 얼마예요?"
+      },
+      {
+       "who": "Farmaceutka",
+       "tl": "Dwanaście złotych. {Płaci|2} {pan|1} kartą?",
+       "rd": "드바나시치에 즈워티흐. 프와치 판 카르통?",
+       "ko": "12즐로티예요. 카드로 하{시|2}나요?"
+      },
+      {
+       "who": "나",
+       "tl": "Tak. Przepraszam, czy {pani|1} {wie|2}, gdzie jest poczta?",
+       "rd": "탁. 프셰프라샴, 치 파니 비에, 그지에 예스트 포치타?",
+       "ko": "네. 실례지만, 우체국이 어디 있는지 {아세요|2}?"
+      },
+      {
+       "who": "Farmaceutka",
+       "tl": "Za rogiem. A, {pan|1} {jest|2} z Korei?",
+       "rd": "자 로기엠. 아, 판 예스트 스 코레이?",
+       "ko": "모퉁이 돌면 있어요. 아, 한국에서 {오셨어요|2}?"
+      },
+      {
+       "who": "나",
+       "tl": "Tak! Skąd {pani|1} {wie|2}?",
+       "rd": "탁! 스콩트 파니 비에?",
+       "ko": "네! 어떻게 {아셨어요|2}?"
+      },
+      {
+       "who": "Farmaceutka",
+       "tl": "Mój syn ogląda koreańskie seriale. Całe dnie!",
+       "rd": "무이 신 오글롱다 코레안스키에 세리알레. 차웨 드니에!",
+       "ko": "우리 아들이 한국 드라마를 봐요. 하루 종일요!"
+      }
+     ],
+     "footnotes": [
+      "처음 보는 어른·직원에게는 ty(너) 대신 pan(남)·pani(여) — 동사는 그/그녀 모양(ma, jest, wie)을 써요.",
+      "한국어 「-(으)세요」가 하는 일을 「pan/pani + 3인칭」이 해요.",
+      "「Proszę + 동사원형」 = 정중한 부탁 (Proszę usiąść = 앉으세요).",
+      "여럿이면 państwo (Czy państwo mają rezerwację? = 예약하셨어요?)."
+     ]
+    },
+    {
+     "id": "L6-ref",
+     "kind": "ref",
+     "title": "높임말 한눈에",
+     "points": [
+      {
+       "head": "pan · pani · państwo",
+       "tip": "남 pan · 여 pani · 여럿 państwo. 동사는 그/그녀/그들 모양.",
+       "sentences": [
+        {
+         "tl": "Czy pan jest głodny?",
+         "rd": "치 판 예스트 그워드니?",
+         "ko": "(남자분께) 시장하세요?"
+        },
+        {
+         "tl": "Czy pani mówi po angielsku?",
+         "rd": "치 파니 무비 포 안기엘스쿠?",
+         "ko": "(여자분께) 영어 하세요?"
+        }
+       ]
+      },
+      {
+       "head": "Proszę + 동사원형",
+       "tip": "정중하게 권하거나 부탁할 때.",
+       "sentences": [
+        {
+         "tl": "Proszę wejść.",
+         "rd": "프로셰 베이시치.",
+         "ko": "들어오세요."
+        },
+        {
+         "tl": "Proszę poczekać chwilę.",
+         "rd": "프로셰 포체카치 흐필레.",
+         "ko": "잠깐 기다려 주세요."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L7",
+   "title": "부탁하고 허락받기 (명령형)",
+   "lessons": [
+    {
+     "id": "L7-talk",
+     "title": "카페 창가 자리",
+     "kind": "memorize",
+     "video": "",
+     "note": "일부러 규칙을 설명하지 않았어요. 대화를 통째로 외우면 끝이 바뀌는 자리가 저절로 귀에 붙어요.",
+     "sentences": [
+      {
+       "who": "나",
+       "tl": "Przepraszam, {czy mogę|1} tu usiąść?",
+       "rd": "프셰프라샴, 치 모게 투 우시옹시치?",
+       "ko": "실례합니다, 여기 앉아{도 돼요|1}?"
+      },
+      {
+       "who": "Pani",
+       "tl": "Tak, {proszę|2}.",
+       "rd": "탁, 프로셰.",
+       "ko": "네, {앉으세요|2}."
+      },
+      {
+       "who": "나",
+       "tl": "{Można|1} otworzyć okno?",
+       "rd": "모즈나 오트포지치 오크노?",
+       "ko": "창문 열어{도 될까요|1}?"
+      },
+      {
+       "who": "Pani",
+       "tl": "Lepiej nie. Jest zimno.",
+       "rd": "레피에이 니에. 예스트 짐노.",
+       "ko": "안 여는 게 좋겠어요. 추워요."
+      },
+      {
+       "who": "Kasia",
+       "tl": "Hej! {Daj|3} mi swój telefon!",
+       "rd": "헤이! 다이 미 스푸이 텔레폰!",
+       "ko": "야! 휴대폰 좀 {줘|3}!"
+      },
+      {
+       "who": "나",
+       "tl": "Po co?",
+       "rd": "포 초?",
+       "ko": "왜?"
+      },
+      {
+       "who": "Kasia",
+       "tl": "{Zrób|3} mi zdjęcie przy oknie.",
+       "rd": "즈룹 미 즈디엥치에 프시 오크니에.",
+       "ko": "창가에서 내 사진 {찍어 줘|3}."
+      },
+      {
+       "who": "나",
+       "tl": "{Możesz|1} się nie ruszać?",
+       "rd": "모제슈 시엥 니에 루샤치?",
+       "ko": "좀 가만히 있어 {줄래|1}?"
+      },
+      {
+       "who": "Kasia",
+       "tl": "{Pokaż|3}! … O nie. {Zrób|3} jeszcze raz.",
+       "rd": "포카슈! … 오 니에. 즈룹 예슈체 라스.",
+       "ko": "{보여 줘|3}! … 아 안 돼. 한 번 더 {찍어|3}."
+      },
+      {
+       "who": "Pani",
+       "tl": "{Proszę|2} dać mi telefon. Ja zrobię wam zdjęcie.",
+       "rd": "프로셰 다치 미 텔레폰. 야 즈로비에 밤 즈디엥치에.",
+       "ko": "휴대폰 {주세요|2}. 제가 두 분 찍어 드릴게요."
+      }
+     ],
+     "footnotes": [
+      "「~해도 돼요?」 = Czy mogę + 동사원형? / Można + 동사원형? (아무나 해도 되는지).",
+      "「~해 줄래?」 = Możesz + 동사원형? — 친구 사이 부드러운 부탁.",
+      "친구에게 명령: daj(줘), zrób(해), pokaż(보여 줘). 정중하게는 Proszę + 동사원형.",
+      "「~하지 마」는 보통 불완료상 명령: nie ruszaj się(움직이지 마)."
+     ]
+    },
+    {
+     "id": "L7-ref",
+     "kind": "ref",
+     "title": "명령과 허락 한눈에",
+     "points": [
+      {
+       "head": "명령형 만들기",
+       "tip": "현재 3인칭에서 끝을 떼요: robi → rób, pisze → pisz, czyta → czytaj. 「같이 ~하자」 = -my (chodźmy).",
+       "sentences": [
+        {
+         "tl": "Czytaj głośno.",
+         "rd": "치타이 그워시노.",
+         "ko": "크게 읽어."
+        },
+        {
+         "tl": "Chodźmy na kawę!",
+         "rd": "호지미 나 카베!",
+         "ko": "커피 마시러 가자!"
+        }
+       ]
+      },
+      {
+       "head": "허락 묻기",
+       "tip": "Czy mogę …? / Można …?",
+       "sentences": [
+        {
+         "tl": "Czy mogę zapłacić kartą?",
+         "rd": "치 모게 자프와치치 카르통?",
+         "ko": "카드로 계산해도 돼요?"
+        },
+        {
+         "tl": "Można tu robić zdjęcia?",
+         "rd": "모즈나 투 로비치 즈드옝치아?",
+         "ko": "여기서 사진 찍어도 돼요?"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L8",
+   "title": "이유와 경험 말하기",
+   "lessons": [
+    {
+     "id": "L8-talk",
+     "title": "산에 가자고?",
+     "kind": "memorize",
+     "video": "",
+     "note": "일부러 규칙을 설명하지 않았어요. 대화를 통째로 외우면 끝이 바뀌는 자리가 저절로 귀에 붙어요.",
+     "sentences": [
+      {
+       "who": "Kuba",
+       "tl": "Byłeś {kiedyś|1} w Zakopanem?",
+       "rd": "비웨시 키에디시 브 자코파넴?",
+       "ko": "자코파네 가 본 {적 있어|1}?"
+      },
+      {
+       "who": "나",
+       "tl": "Nie, {nigdy|1} nie byłem.",
+       "rd": "니에, 니그디 니에 비웸.",
+       "ko": "아니, 한 번{도|1} 안 가 봤어."
+      },
+      {
+       "who": "Kuba",
+       "tl": "Musisz pojechać, {bo|2} tam są góry!",
+       "rd": "무시슈 포예하치, 보 탐 송 구리!",
+       "ko": "꼭 가 봐, 거기 산이 있{거든|2}!"
+      },
+      {
+       "who": "나",
+       "tl": "Nie lubię gór, {bo|2} boję się wysokości.",
+       "rd": "니에 루비에 구르, 보 보예 시엥 비소코시치.",
+       "ko": "나 산 안 좋아해, 높은 데가 무섭{거든|2}."
+      },
+      {
+       "who": "Kuba",
+       "tl": "Serio? {Dlatego|3} nie jeździsz na nartach?",
+       "rd": "세리오? 들라테고 니에 예즈지슈 나 나르타흐?",
+       "ko": "진짜? {그래서|3} 스키 안 타?"
+      },
+      {
+       "who": "나",
+       "tl": "Nie jeżdżę, {bo|2} nie umiem.",
+       "rd": "니에 예즈지에, 보 니에 우미엠.",
+       "ko": "못 타{서|2} 안 타."
+      },
+      {
+       "who": "Kuba",
+       "tl": "Ja też {kiedyś|1} nie umiałem.",
+       "rd": "야 테슈 키에디시 니에 우미아웸.",
+       "ko": "나도 {예전엔|1} 못 탔어."
+      },
+      {
+       "who": "나",
+       "tl": "I co?",
+       "rd": "이 초?",
+       "ko": "그래서?"
+      },
+      {
+       "who": "Kuba",
+       "tl": "Spadłem trzy razy i złamałem nogę. {Dlatego|3} teraz tylko jem ser z grilla.",
+       "rd": "스파드웸 치 라지 이 즈와마웸 노게. 들라테고 테라스 틸코 옘 세르 즈 그릴라.",
+       "ko": "세 번 넘어지고 다리가 부러졌어. {그래서|3} 이제는 구운 치즈만 먹어."
+      },
+      {
+       "who": "나",
+       "tl": "To jest plan! Jedziemy do Zakopanego!",
+       "rd": "토 예스트 플란! 예지에미 도 자코파네고!",
+       "ko": "그거 좋은 계획이다! 자코파네 가자!"
+      }
+     ],
+     "footnotes": [
+      "bo = 「~거든 / ~니까」 (뒤에 이유). dlatego = 「그래서」 (앞이 이유).",
+      "「~해 본 적 있어?」 = 과거형 + kiedyś. 「한 번도 없어」 = nigdy nie + 과거형 — 부정이 두 번 들어가도 돼요.",
+      "ponieważ(왜냐하면)는 글말, bo 는 입말."
+     ]
+    },
+    {
+     "id": "L8-ref",
+     "kind": "ref",
+     "title": "이유와 경험 한눈에",
+     "points": [
+      {
+       "head": "bo · ponieważ · dlatego",
+       "tip": "bo/ponieważ 뒤에 이유, dlatego 앞에 이유.",
+       "sentences": [
+        {
+         "tl": "Nie przyszłam, bo byłam chora.",
+         "rd": "니에 프시슈왐, 보 비왐 호라.",
+         "ko": "(여) 아파서 못 왔어."
+        },
+        {
+         "tl": "Pada deszcz, dlatego zostaję w domu.",
+         "rd": "파다 데슈치, 들라테고 조스타예 브 도무.",
+         "ko": "비가 와서 집에 있을게."
+        }
+       ]
+      },
+      {
+       "head": "경험 묻기",
+       "tip": "과거형 + kiedyś? / nigdy nie + 과거형",
+       "sentences": [
+        {
+         "tl": "Jadłeś kiedyś pierogi?",
+         "rd": "야드웨시 키에디시 피에로기?",
+         "ko": "(남자에게) 피에로기 먹어 본 적 있어?"
+        },
+        {
+         "tl": "Nigdy nie byłam w Polsce.",
+         "rd": "니그디 니에 비왐 프 폴스체.",
+         "ko": "(여) 폴란드에 한 번도 안 가 봤어."
+        }
+       ]
+      },
+      {
+       "head": "Dlaczego? 왜?",
+       "tip": "대답은 보통 bo 로 시작해요.",
+       "sentences": [
+        {
+         "tl": "Dlaczego się śmiejesz?",
+         "rd": "들라체고 시엥 시미에예슈?",
+         "ko": "왜 웃어?"
+        },
+        {
+         "tl": "Bo jesteś śmieszny.",
+         "rd": "보 예스테시 시미에슈니.",
+         "ko": "네가 웃기니까."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L9",
+   "title": "생각과 조건 말하기",
+   "lessons": [
+    {
+     "id": "L9-talk",
+     "title": "마지막 피자 조각",
+     "kind": "memorize",
+     "video": "",
+     "note": "일부러 규칙을 설명하지 않았어요. 대화를 통째로 외우면 끝이 바뀌는 자리가 저절로 귀에 붙어요.",
+     "sentences": [
+      {
+       "who": "Ola",
+       "tl": "{Myślę, że|1} Kuba cię lubi.",
+       "rd": "미시레, 제 쿠바 치에 루비.",
+       "ko": "쿠바가 너 좋아하는 {것 같아|1}."
+      },
+      {
+       "who": "나",
+       "tl": "Co? Dlaczego tak myślisz?",
+       "rd": "초? 들라체고 탁 미시리슈?",
+       "ko": "뭐? 왜 그렇게 생각해?"
+      },
+      {
+       "who": "Ola",
+       "tl": "Bo zawsze daje ci ostatni kawałek pizzy.",
+       "rd": "보 자프셰 다예 치 오스타트니 카바웩 피치.",
+       "ko": "맨날 너한테 피자 마지막 조각을 주잖아."
+      },
+      {
+       "who": "나",
+       "tl": "{Jeśli|2} to prawda, to jestem w szoku.",
+       "rd": "예시리 토 프라브다, 토 예스템 프 쇼쿠.",
+       "ko": "그게 사실{이면|2}, 나 충격이야."
+      },
+      {
+       "who": "Ola",
+       "tl": "{Jeśli|2} chcesz, zapytam go.",
+       "rd": "예시리 흐체슈, 자피탐 고.",
+       "ko": "원하{면|2} 내가 물어볼게."
+      },
+      {
+       "who": "나",
+       "tl": "Nie! {Gdybym|3} wiedział, nie jadłbym tej pizzy!",
+       "rd": "니에! 그디빔 비에자우, 니에 야드우빔 테이 피치!",
+       "ko": "안 돼! 알았{더라면|3} 그 피자 안 먹었을 거야!"
+      },
+      {
+       "who": "Ola",
+       "tl": "{Myślę, że|1} on też jest w szoku. Patrzy na nas.",
+       "rd": "미시레, 제 온 테슈 예스트 프 쇼쿠. 파트시 나 나스.",
+       "ko": "쟤도 충격받은 {것 같아|1}. 우리 쳐다봐."
+      },
+      {
+       "who": "나",
+       "tl": "Co robić?",
+       "rd": "초 로비치?",
+       "ko": "어떡해?"
+      },
+      {
+       "who": "Ola",
+       "tl": "{Gdybym|3} była tobą, poszłabym do niego.",
+       "rd": "그디빔 비와 토봉, 포슈와빔 도 니에고.",
+       "ko": "내가 너{라면|3}, 쟤한테 가겠어."
+      },
+      {
+       "who": "나",
+       "tl": "Dobra… Idę. {Jeśli|2} zacznę uciekać, nie patrz!",
+       "rd": "도브라… 이데. 예시리 자치네 우치에카치, 니에 파트슈!",
+       "ko": "알았어… 간다. 내가 도망치기 시작하{면|2}, 보지 마!"
+      }
+     ],
+     "footnotes": [
+      "Myślę, że … = 「~인 것 같아 / ~라고 생각해」. że 뒤는 보통 문장 그대로.",
+      "jeśli(입말 jak) = 「~면」 — 정말 일어날 수 있는 일.",
+      "gdyby + -bym = 「~였다면 / ~라면(가정)」. 뒤 동사도 -łbym(남) / -łabym(여) 꼴로 바뀌어요."
+     ]
+    },
+    {
+     "id": "L9-ref",
+     "kind": "ref",
+     "title": "생각과 조건 한눈에",
+     "points": [
+      {
+       "head": "jeśli  ~면",
+       "tip": "일어날 수 있는 일.",
+       "sentences": [
+        {
+         "tl": "Jeśli będzie ładnie, pójdziemy na spacer.",
+         "rd": "예시리 벵지에 와드니에, 푸이지에미 나 스파체르.",
+         "ko": "날씨가 좋으면 산책 가자."
+        },
+        {
+         "tl": "Jak chcesz, to chodź.",
+         "rd": "약 흐체슈, 토 호치.",
+         "ko": "원하면 와."
+        }
+       ]
+      },
+      {
+       "head": "gdyby  ~라면(가정)",
+       "tip": "사실이 아닌 일. 동사 -łbym(남)·-łabym(여).",
+       "sentences": [
+        {
+         "tl": "Gdybym miał czas, uczyłbym się więcej.",
+         "rd": "그디빔 미아우 차스, 우치우빔 시엥 비엥체이.",
+         "ko": "(남) 시간이 있으면 더 공부할 텐데."
+        },
+        {
+         "tl": "Gdybym była bogata, kupiłabym dom.",
+         "rd": "그디빔 비와 보가타, 쿠피와빔 돔.",
+         "ko": "(여) 부자라면 집을 살 텐데."
+        }
+       ]
+      },
+      {
+       "head": "chyba · może  아마",
+       "tip": "짐작할 때.",
+       "sentences": [
+        {
+         "tl": "Chyba pada.",
+         "rd": "히바 파다.",
+         "ko": "비 오나 봐."
+        },
+        {
+         "tl": "Może jutro?",
+         "rd": "모제 유트로?",
+         "ko": "내일은 어때?"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "L10",
+   "title": "숫자 뒤에서 바뀌는 끝",
+   "lessons": [
+    {
+     "id": "L10-talk",
+     "title": "맥주 다섯 잔",
+     "kind": "memorize",
+     "video": "",
+     "note": "일부러 규칙을 설명하지 않았어요. 대화를 통째로 외우면 끝이 바뀌는 자리가 저절로 귀에 붙어요.",
+     "sentences": [
+      {
+       "who": "Kelner",
+       "tl": "Co podać?",
+       "rd": "초 포다치?",
+       "ko": "뭐 드릴까요?"
+      },
+      {
+       "who": "나",
+       "tl": "Dwa piw{a|1}, proszę.",
+       "rd": "드바 피바, 프로셰.",
+       "ko": "맥주 두 {잔|1} 주세요."
+      },
+      {
+       "who": "Kasia",
+       "tl": "Poczekaj. Przyjdą jeszcze Ola, Kuba i Marek.",
+       "rd": "포체카이. 프시이동 예슈체 올라, 쿠바 이 마렉.",
+       "ko": "잠깐. 올라, 쿠바, 마레크도 올 거야."
+      },
+      {
+       "who": "나",
+       "tl": "To pięć {piw|2}?",
+       "rd": "토 피엥치 피프?",
+       "ko": "그럼 맥주 다섯 {잔|2}?"
+      },
+      {
+       "who": "Kelner",
+       "tl": "Pięć piw i…?",
+       "rd": "피엥치 피프 이…?",
+       "ko": "맥주 다섯 잔이랑…?"
+      },
+      {
+       "who": "Kasia",
+       "tl": "I trzy porcj{e|1} pierogów.",
+       "rd": "이 치 포르츠예 피에로구프.",
+       "ko": "그리고 피에로기 세 {접시|1}."
+      },
+      {
+       "who": "Kelner",
+       "tl": "Trzy porcje. Coś jeszcze?",
+       "rd": "치 포르츠예. 초시 예슈체?",
+       "ko": "세 접시요. 더 필요하신 건요?"
+      },
+      {
+       "who": "나",
+       "tl": "I pięć {kaw|2} na koniec.",
+       "rd": "이 피엥치 카프 나 코니에츠.",
+       "ko": "그리고 마지막에 커피 다섯 {잔|2}."
+      },
+      {
+       "who": "Kelner",
+       "tl": "Jedno piw{o|3}, dwa piw{a|1}, pięć {piw|2}. Pan dobrze liczy!",
+       "rd": "예드노 피보, 드바 피바, 피엥치 피프. 판 도브제 리치!",
+       "ko": "맥주 한 {잔|3}, 두 {잔|1}, 다섯 {잔|2}. 셈을 잘하시네요!"
+      },
+      {
+       "who": "나",
+       "tl": "Liczę tylko piwa i pierogi.",
+       "rd": "리체 틸코 피바 이 피에로기.",
+       "ko": "맥주랑 피에로기만 셀 줄 알아요."
+      }
+     ],
+     "footnotes": [
+      "1 = 사전 모양 (jedno piwo) · 2·3·4 = 복수 주격 (dwa piwa, trzy kawy) · 5 이상 = 복수 생격 (pięć piw, pięć kaw).",
+      "22·23·24 는 2·3·4 처럼, 12·13·14 는 5 이상처럼 (dwanaście piw).",
+      "「몇 개?」 Ile? 뒤도 생격 (Ile kaw? = 커피 몇 잔?)."
+     ]
+    },
+    {
+     "id": "L10-ref",
+     "kind": "ref",
+     "title": "숫자와 끝 한눈에",
+     "points": [
+      {
+       "head": "1 · 2~4 · 5~",
+       "tip": "한국어는 단위만 붙지만 폴란드어는 숫자에 따라 명사 끝이 바뀌어요.",
+       "sentences": [
+        {
+         "tl": "jeden bilet · dwa bilety · pięć biletów",
+         "rd": "예덴 빌레트  드바 빌레티  피엥치 빌레투프",
+         "ko": "표 한 장 · 두 장 · 다섯 장"
+        },
+        {
+         "tl": "jedna kawa · trzy kawy · sześć kaw",
+         "rd": "예드나 카바  치 카비  셰시치 카프",
+         "ko": "커피 한 잔 · 세 잔 · 여섯 잔"
+        }
+       ]
+      },
+      {
+       "head": "Ile?  얼마나·몇",
+       "tip": "값·나이·개수.",
+       "sentences": [
+        {
+         "tl": "Ile kosztuje bilet?",
+         "rd": "일레 코슈투예 빌레트?",
+         "ko": "표가 얼마예요?"
+        },
+        {
+         "tl": "Ile masz lat?",
+         "rd": "일레 마슈 라트?",
+         "ko": "몇 살이야?"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

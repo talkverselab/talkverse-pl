@@ -1,14 +1,19 @@
 import 'dart:convert';
 
-import '../core/embed_env.dart';
-import 'package:flutter/services.dart' show rootBundle;
-import '../core/prefs.dart';
+import 'package:flutter/foundation.dart';
+import 'package:flutter/services.dart' show AssetManifest, rootBundle;
 
+import '../core/embed_env.dart';
+import '../core/prefs.dart';
+import 'gender_form.dart';
 import 'learner_prefs.dart';
+import 'script_sync.dart';
 
 /// 회화 리더(일본어앱 시안 02 「만화책 읽기형」)용 회화 모델 — 2026-11-02, 일본어앱 `dialogue_service.dart` 를 옮김.
 ///
-/// 폴란드어앱 복제(2026-11-02) — 지금 데이터는 `assets/data/dialogues/L1.json`(R1 7편, 편 메타 domain[]·scene) 하나뿐이라
+/// 2026-11-18 일본어앱 빌드 113·114 맞춤: 회화는 `assets/data/dialogues/R<레벨>/<주제>/<편id>.json`(150편)을 읽고,
+/// 각 파일은 서버에서 받은 판이 있으면 그것([ScriptSync]). 옛 `L1.json` 7편은 더 읽지 않는다.
+/// (옛 설명) 폴란드어앱 복제(2026-11-02) — 지금 데이터는 `assets/data/dialogues/L1.json`(R1 7편, 편 메타 domain[]·scene) 하나뿐이라
 /// 그것을 그대로 읽어 이 모양으로 바꾼다. 회화 콘텐츠는 바꾸지 않는다(사용자 지시 2026-11-02 "회화는 아직 하지마").
 /// 칸: tl = 폴란드어(템플릿 칸 이름 `es`), gloss = 단어별 뜻(없음), rd = 한글 독음, ko = 한국어.
 /// 문장 내용어 한 개: 표면형(문장 속)·기본형(사전형)·읽기(아직 비움) — 단어장 연결(사용자 지시 2026-11-04).
@@ -28,6 +33,11 @@ class DialogueTurn {
   final List<String> tags;
   final String? art; // 장면 그림 URL(나중에 채움)
   final List<Lemma> lemmas; // 문장 내용어(저장소 밖 .local_tools/add_lemmas.py 가 채움)
+  final String? tlF, rdF; // 학습자가 여자일 때의 판(원고 es_f·rd_f)
+  final String? at; // 채팅 시각
+  final String? stamp; // 채팅 스탬프
+  final bool bubble; // 채팅 말풍선
+  final String emotion; // 음성용 감정 열
   const DialogueTurn({
     required this.num,
     required this.speaker,
@@ -39,7 +49,42 @@ class DialogueTurn {
     required this.tags,
     this.art,
     this.lemmas = const [],
+    this.tlF,
+    this.rdF,
+    this.at,
+    this.stamp,
+    this.bubble = false,
+    this.emotion = '',
   });
+
+  /// 새 원고(R0~R4 편 JSON) 한 줄. 여자판(es_f)이 있으면 성별 칩이 뜨도록 `gender_m` 태그를 붙인다.
+  factory DialogueTurn.fromJson(Map<String, dynamic> j) {
+    final tags = (j['tags'] as List?)?.map((e) => '$e').toList() ?? <String>[];
+    final f = j['es_f'] as String?;
+    if (f != null && f.isNotEmpty && !tags.contains('gender_m')) tags.add('gender_m');
+    return DialogueTurn(
+      num: j['num'] as int? ?? 0,
+      speaker: j['speaker'] as String? ?? 'A',
+      tl: (j['es'] ?? j['tl']) as String? ?? '',
+      gloss: j['gloss'] as String? ?? '',
+      rd: j['rd'] as String? ?? '',
+      ko: j['ko'] as String? ?? '',
+      note: j['note'] as String? ?? '',
+      tags: tags,
+      art: j['art'] as String?,
+      lemmas: [for (final l in (j['lemmas'] as List? ?? const [])) if (l is List && l.length >= 2) Lemma('${l[0]}', '${l[1]}', l.length > 2 ? '${l[2]}' : '')],
+      tlF: f,
+      rdF: j['rd_f'] as String?,
+      at: j['at'] as String?,
+      stamp: j['stamp'] as String?,
+      bubble: j['ui'] == 'bubble',
+      emotion: j['emotion'] as String? ?? '',
+    );
+  }
+
+  /// 학습자 성별에 맞는 본문·독음 — 원고에 여자판이 있으면 그것, 없으면 규칙 치환(-łem→-łam).
+  String textFor(bool female) => female ? (tlF ?? GenderForm.pl(tl, female: true)) : tl;
+  String rdFor(bool female) => female ? (rdF ?? GenderForm.rd(rd, female: true)) : rd;
 
   factory DialogueTurn.fromL1(Map<String, dynamic> j) => DialogueTurn(
         num: j['num'] as int? ?? 0,
@@ -73,7 +118,7 @@ class DialogueTurn {
 
 class Dialogue {
   final String id;
-  final String region; // 지금은 옛 레벨 이름(L1) 그대로 — R 재태그는 회화 작업 때
+  final String region; // 레벨 R0..R4
   final String island; // 주제
   final String title;
   final String emoji;
@@ -83,6 +128,7 @@ class Dialogue {
   final List<String> expressions;
   final List<DialogueTurn> turns;
   final String? art;
+  final String kind; // survival short long chat
   const Dialogue({
     required this.id,
     required this.region,
@@ -95,7 +141,45 @@ class Dialogue {
     required this.expressions,
     required this.turns,
     this.art,
+    this.kind = 'long',
   });
+
+  /// 남자 이름·남자 직업(그 밖은 여자 목소리).
+  static const _male = {'kuba', 'krzysztof', 'wojtek', 'jerzy', 'tomasz', 'marek', 'zbigniew', 'chłopiec', 'policjant', 'kontroler', 'gospodarz', 'dziadek', 'tata', 'pan'};
+
+  factory Dialogue.fromJson(Map<String, dynamic> j) {
+    final sp = ((j['speakers'] as Map?) ?? const {}).map((k, v) => MapEntry('$k', '$v'));
+    return Dialogue(
+      id: j['id'] as String,
+      region: (j['level'] as String?) ?? 'R1',
+      island: j['island'] as String? ?? 'life',
+      kind: j['kind'] as String? ?? 'long',
+      title: j['title'] as String? ?? j['id'] as String,
+      emoji: j['emoji'] as String? ?? '💬',
+      scene: j['scene'] as String? ?? '',
+      speakers: sp,
+      genders: {for (final e in sp.entries) e.key: _male.contains(e.value.toLowerCase().split(' ').first) ? 'male' : 'female'},
+      expressions: (j['expressions'] as List?)?.map((e) => '$e').toList() ?? const [],
+      turns: ((j['turns'] as List?) ?? const []).map((t) => DialogueTurn.fromJson(t as Map<String, dynamic>)).toList(),
+      art: j['art'] as String?,
+    );
+  }
+
+  bool get isChat => kind == 'chat';
+
+  /// 화면에 보일 턴 — 일본어앱 빌드 111(생성 음성 본문 우선). 폴란드어는 음성 색인이 아직 없어 원고 그대로.
+  DialogueTurn view(DialogueTurn t) => t;
+
+  /// 장면 설명의 「A」(학습자)를 이름(없으면 「나」)으로(일본어앱 빌드 111, 사용자 지시 2026-11-17).
+  String get sceneShown => scene.replaceAllMapped(RegExp(r'(?<![A-Za-z])A(?![A-Za-z]) ?(?=[가-힣])'), (_) => speakerName('A'));
+
+  /// 편 순서 키: survival → a → b → c, 번호 순.
+  String get orderKey {
+    final m = RegExp(r'_([abcs])(\d+)$').firstMatch(id);
+    if (m == null) return id;
+    const o = {'s': 0, 'a': 1, 'b': 2, 'c': 3};
+    return '${o[m.group(1)]}${m.group(2)!.padLeft(2, '0')}';
+  }
 
   /// 화자 표시 이름. `{name}` 자리는 학습자 이름(없으면 「나」).
   String speakerName(String sp) {
@@ -137,10 +221,11 @@ class DialogueService {
     'work': '💼',
     'study': '🎓',
   };
-  static const levelKo = {'L1': '이야기', 'R0': '왕초보', 'R1': '초보', 'R2': '중급', 'R3': '고급', 'R4': '최상급'};
+  static const levels = ['R0', 'R1', 'R2', 'R3', 'R4'];
+  static const levelKo = {'R0': '왕초보', 'R1': '초보', 'R2': '중급', 'R3': '고급', 'R4': '최상급'};
   static const _prefLast = 'dialogue_last';
 
-  final List<Dialogue> _all = [];
+  final Map<String, Dialogue> _byId = {};
   Future<void>? _loading;
   String? _lastOpened;
   String? get lastOpenedId => _lastOpened;
@@ -149,54 +234,66 @@ class DialogueService {
     (await Prefs.getInstance()).setString(_prefLast, id);
   }
 
-  /// 넓은 화면에서 탭이 동시에 떠 두 번 불려도 한 번만 읽는다(`_loaded` 플래그는 경쟁으로 목록이 두 번 찬다).
+  /// 원고가 서버 판으로 바뀌어 다시 읽힐 때마다 오른다.
+  final ValueNotifier<int> revision = ValueNotifier(0);
+
+  /// 넓은 화면에서 탭이 동시에 떠 두 번 불려도 한 번만 읽는다.
   Future<void> ensureLoaded() => _loading ??= _load();
 
   Future<void> _load() async {
     _lastOpened = (await Prefs.getInstance()).getString(_prefLast);
+    await _readAll();
+    // 서버에 더 새 원고가 있으면 뒤에서 받아 다시 읽는다(없거나 실패하면 그대로)
+    ScriptSync.instance.refresh().then((changed) async {
+      if (!changed) return;
+      await _readAll();
+      revision.value++;
+    });
+  }
+
+  /// 앱 안 편 + 서버에서 받은 새 편. 각 파일은 덮어쓴 판이 있으면 그것.
+  Future<void> _readAll() async {
+    final sync = ScriptSync.instance;
+    await sync.init();
+    final pat = RegExp(r'^assets/data/dialogues/R[0-4]/[^/]+/[^/]+\.json$');
+    final rels = <String>{};
     try {
-      final j = json.decode(await rootBundle.loadString(assetPath('assets/data/dialogues/L1.json'))) as Map<String, dynamic>;
-      final chars = (j['characters'] as Map<String, dynamic>? ?? const {});
-      final names = chars.map((k, v) => MapEntry(k, ((v as Map)['name'] ?? k).toString()));
-      final genders = chars.map((k, v) => MapEntry(k, ((v as Map)['gender'] ?? 'female').toString()));
-      final level = j['level'] as String? ?? 'L1';
-      for (final e in (j['episodes'] as List? ?? const [])) {
-        final m = e as Map<String, dynamic>;
-        final turns = ((m['turns'] as List?) ?? const []).map((t) => DialogueTurn.fromL1(t as Map<String, dynamic>)).toList();
-        if (turns.isEmpty) continue;
-        _all.add(Dialogue(
-          id: '${level}_${m['id']}',
-          region: level,
-          island: _topic(m),
-          title: m['title'] as String? ?? m['id'] as String,
-          emoji: m['emoji'] as String? ?? '💬',
-          scene: m['scene'] as String? ?? m['scenario'] as String? ?? '',
-          speakers: names,
-          genders: genders,
-          expressions: const [],
-          turns: turns,
-        ));
-      }
+      final manifest = await AssetManifest.loadFromAssetBundle(rootBundle);
+      rels.addAll(manifest.listAssets().map(stripAssetPrefix).where(pat.hasMatch).map((p) => p.substring('assets/data/'.length)));
     } catch (_) {}
+    rels
+      ..addAll(sync.added.where((p) => pat.hasMatch('assets/data/$p')))
+      ..removeAll(sync.removed);
+    final next = <String, Dialogue>{};
+    for (final rel in rels) {
+      try {
+        final d = Dialogue.fromJson(json.decode(await sync.load(rel)) as Map<String, dynamic>);
+        if (d.turns.isNotEmpty) next[d.id] = d;
+      } catch (_) {}
+    }
+    _byId
+      ..clear()
+      ..addAll(next);
   }
 
-  /// 편 메타 domain[] 의 첫 값(공통 원칙 도메인 → 주제). 없으면 생활.
-  static String _topic(Map<String, dynamic> m) {
-    final d = (m['domain'] as List?)?.cast<String>() ?? const [];
-    return d.firstWhere(islands.contains, orElse: () => 'life');
+  Dialogue? byId(String id) => _byId[id];
+  List<Dialogue> get all {
+    final out = _byId.values.toList()..sort((a, b) => '${a.region}${a.orderKey}'.compareTo('${b.region}${b.orderKey}'));
+    return out;
   }
 
-  Dialogue? byId(String id) => _all.where((d) => d.id == id).firstOrNull;
-  List<Dialogue> get all => List.unmodifiable(_all);
-  List<String> get regions => _all.map((d) => d.region).toSet().toList();
+  List<String> get regions => levels.where((r) => _byId.values.any((d) => d.region == r)).toList();
 
-  List<Dialogue> list({String? region, String? island}) =>
-      _all.where((d) => (region == null || d.region == region) && (island == null || d.island == island)).toList();
+  List<Dialogue> list({String? region, String? island}) {
+    final out = _byId.values.where((d) => (region == null || d.region == region) && (island == null || d.island == island)).toList();
+    out.sort((a, b) => a.orderKey.compareTo(b.orderKey));
+    return out;
+  }
 
   List<String> islandsOf(String region) {
-    final has = _all.where((d) => d.region == region).map((d) => d.island).toSet();
+    final has = _byId.values.where((d) => d.region == region).map((d) => d.island).toSet();
     return islands.where(has.contains).toList();
   }
 
-  int count(String region) => _all.where((d) => d.region == region).length;
+  int count(String region) => _byId.values.where((d) => d.region == region).length;
 }
