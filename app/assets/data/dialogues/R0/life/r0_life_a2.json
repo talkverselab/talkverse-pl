@@ -35,9 +35,9 @@
   {
    "num": 1,
    "speaker": "B",
-   "es": "Ojej! Nie ma prądu!",
-   "rd": "오예이! 니에 마 프롱두!",
-   "ko": "어! 전기 나갔어!",
+   "es": "Ojej, nie ma prądu!",
+   "rd": "오예이, 니에 마 프롱두!",
+   "ko": "어, 전기 나갔어!",
    "note": "Nie ma prądu = 전기가 없다(생격)",
    "tags": [],
    "twist": false,
@@ -47,10 +47,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "Lodówka nie działa. Lody!",
-   "rd": "로두프카 니에 지아와. 로디!",
-   "ko": "냉장고가 안 돼. 아이스크림!",
-   "note": "nie działa = 작동 안 한다",
+   "es": "Lodówka padła. Lody!",
+   "rd": "로두프카 파드와. 로디!",
+   "ko": "냉장고 꺼졌어. 아이스크림!",
+   "note": "padła = 고장 났다",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -59,9 +59,9 @@
   {
    "num": 3,
    "speaker": "B",
-   "es": "Spoko. Ja ratuję lody!",
-   "rd": "스포코. 야 라투예 로디!",
-   "ko": "걱정 마. 내가 아이스크림을 구한다!",
+   "es": "Spoko. Ratuję lody!",
+   "rd": "스포코. 라투예 로디!",
+   "ko": "걱정 마. 아이스크림 구한다!",
    "note": "ratuję = 구한다",
    "tags": [],
    "twist": false,
@@ -78,14 +78,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "tsukkomi"
+   "emotion": "annoyed"
   },
   {
    "num": 5,
    "speaker": "C",
-   "es": "Kuba! Cały blok ma lody. Pomocy!",
-   "rd": "쿠바! 차위 블록 마 로디. 포모치!",
-   "ko": "쿠바! 건물 전체가 아이스크림 녹고 있어. 도와줘!",
+   "es": "Kuba! Cały blok topnieje. Pomocy!",
+   "rd": "쿠바! 차위 블록 토프니에예. 포모치!",
+   "ko": "쿠바! 건물 전체가 녹고 있어. 도와줘!",
    "note": "Pomocy! = 도와줘!",
    "tags": [],
    "twist": true,
@@ -97,7 +97,7 @@
    "speaker": "B",
    "es": "Już idę! Jem wszystko!",
    "rd": "유슈 이데! 옘 프시스트코!",
-   "ko": "지금 가요! 다 먹을게요!",
+   "ko": "지금 가! 다 먹는다!",
    "note": "jem = 나는 먹는다",
    "tags": [],
    "twist": false,
@@ -107,8 +107,9 @@
  ],
  "region": "Kraków",
  "variant": "pl_PL",
- "status": "draft",
+ "status": "grok",
  "review": {
-  "claude_draft": "2026-11-08 Opus"
+  "claude_draft": "2026-11-08 Opus",
+  "grok_rewrite": "2026-11-10 Grok(받은 답 그대로)"
  }
 }

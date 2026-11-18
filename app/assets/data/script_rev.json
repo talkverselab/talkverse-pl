@@ -1,21 +1,21 @@
 {
 "files": {
-"dialogues/R0/friends/r0_friends_a1.json": "fa77a8ffb1aa",
-"dialogues/R0/friends/r0_friends_a2.json": "55fb3d2b7897",
-"dialogues/R0/friends/r0_friends_a3.json": "6f2178fba576",
-"dialogues/R0/friends/r0_friends_a4.json": "6bb03fb1d7a1",
-"dialogues/R0/friends/r0_friends_a5.json": "45ba3cd2a915",
-"dialogues/R0/friends/r0_friends_a6.json": "0c1eab0c92ba",
-"dialogues/R0/friends/r0_friends_a7.json": "5bff469a1902",
-"dialogues/R0/friends/r0_friends_a8.json": "5348fe33a26f",
-"dialogues/R0/life/r0_life_a1.json": "1ec950ee7444",
-"dialogues/R0/life/r0_life_a2.json": "971bca7b086e",
-"dialogues/R0/life/r0_life_a3.json": "25b674437689",
+"dialogues/R0/friends/r0_friends_a1.json": "620aab4aa815",
+"dialogues/R0/friends/r0_friends_a2.json": "d44f3f2294aa",
+"dialogues/R0/friends/r0_friends_a3.json": "2e31b15dffc7",
+"dialogues/R0/friends/r0_friends_a4.json": "c74afe20b4ae",
+"dialogues/R0/friends/r0_friends_a5.json": "cd0125b25b91",
+"dialogues/R0/friends/r0_friends_a6.json": "7fa5636dbab9",
+"dialogues/R0/friends/r0_friends_a7.json": "fc6dfe1bcfb4",
+"dialogues/R0/friends/r0_friends_a8.json": "9735a64ec811",
+"dialogues/R0/life/r0_life_a1.json": "e6f33b4c251e",
+"dialogues/R0/life/r0_life_a2.json": "d2d6b2983560",
+"dialogues/R0/life/r0_life_a3.json": "56552c78c7d6",
 "dialogues/R0/life/r0_life_a4.json": "034b63febdf0",
 "dialogues/R0/life/r0_life_c1.json": "bf8e4e4d8dd9",
-"dialogues/R0/life/r0_life_c2.json": "9bb6ce56bad1",
-"dialogues/R0/love/r0_love_a1.json": "714dbfcfad96",
-"dialogues/R0/love/r0_love_a2.json": "ae0a48acea99",
+"dialogues/R0/life/r0_life_c2.json": "87f534840422",
+"dialogues/R0/love/r0_love_a1.json": "bda68f9459cf",
+"dialogues/R0/love/r0_love_a2.json": "2a03361f2347",
 "dialogues/R0/love/r0_love_a3.json": "9ef1ac5a8af3",
 "dialogues/R0/love/r0_love_c1.json": "05696be1ce21",
 "dialogues/R0/love/r0_love_c2.json": "6ccd2c3e62c3",
@@ -152,5 +152,5 @@
 "dialogues/R4/culture/r4_culture_a1.json": "ff5cc3a7fc80",
 "grammar/sense_course.json": "3c18e88e88ac"
 },
-"rev": 2
+"rev": 3
 }

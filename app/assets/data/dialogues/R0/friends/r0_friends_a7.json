@@ -36,9 +36,9 @@
   {
    "num": 1,
    "speaker": "B",
-   "es": "Chcesz trochę zapiekanki?",
-   "rd": "흐체슈 트로헤 자피에칸키?",
-   "ko": "자피에칸카 좀 먹을래?",
+   "es": "Ej, chcesz trochę zapiekanki?",
+   "rd": "에이, 흐체슈 트로헤 자피에칸키?",
+   "ko": "야, 자피에칸카 좀 먹을래?",
    "note": "Chcesz trochę? = 좀 먹을래?",
    "tags": [],
    "twist": false,
@@ -48,9 +48,9 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "No pewnie! Dzięki.",
-   "rd": "노 페브니에! 지엥키.",
-   "ko": "당연하지! 고마워.",
+   "es": "No pewnie! Super.",
+   "rd": "노 페브니에! 수페르.",
+   "ko": "당연하지! 최고.",
    "note": "No pewnie! = 당연하지!",
    "tags": [],
    "twist": false,
@@ -72,10 +72,10 @@
   {
    "num": 4,
    "speaker": "A",
-   "es": "Jeden gołąb? Spoko.",
-   "rd": "예덴 고웜프? 스포코.",
-   "ko": "비둘기 한 마리? 괜찮아.",
-   "note": null,
+   "es": "Jeden? Spoko.",
+   "rd": "예덴? 스포코.",
+   "ko": "한 마리? 괜찮아.",
+   "note": "Spoko = 괜찮아",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -87,7 +87,7 @@
    "es": "Jeden? Patrz tam! I tam!",
    "rd": "예덴? 파트슈 탐! 이 탐!",
    "ko": "한 마리? 저기 봐! 저기도!",
-   "note": null,
+   "note": "Patrz = 봐",
    "tags": [],
    "twist": true,
    "flags": [],
@@ -96,10 +96,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "es": "Dobra! Masz! Cała zapiekanka twoja!",
-   "rd": "도브라! 마슈! 차와 자피에칸카 트포야!",
-   "ko": "알았어! 옛다! 자피에칸카 통째로 다 가져!",
-   "note": "zapiekanki → zapiekanka(주격)",
+   "es": "Dobra! Weź! Cała zapiekanka twoja!",
+   "rd": "도브라! 베시! 차와 자피에칸카 트포야!",
+   "ko": "알았어! 옛다! 자피에칸카 통째로 가져!",
+   "note": "zapiekanka = 자피에칸카 (주격)",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -108,8 +108,9 @@
  ],
  "region": "Kraków",
  "variant": "pl_PL",
- "status": "draft",
+ "status": "grok",
  "review": {
-  "claude_draft": "2026-11-08 Opus"
+  "claude_draft": "2026-11-08 Opus",
+  "grok_rewrite": "2026-11-10 Grok(받은 답 그대로)"
  }
 }

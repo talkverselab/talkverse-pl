@@ -5,7 +5,7 @@
  "kind": "short",
  "title": "할머니 수프",
  "emoji": "🍲",
- "scene": "기숙사에서 앓아누운 A 에게 카시아가 냄비를 들고 온다",
+ "scene": "기숙사에서 앓아누운 A에게 카시아가 냄비를 들고 온다",
  "speakers": {
   "A": "{name}",
   "B": "Kasia"
@@ -35,9 +35,9 @@
   {
    "num": 1,
    "speaker": "B",
-   "es": "Hej. Co ci jest?",
-   "rd": "헤이. 초 치 예스트?",
-   "ko": "야. 어디 아파?",
+   "es": "Ej, co ci jest?",
+   "rd": "에이, 초 치 예스트?",
+   "ko": "야, 어디 아파?",
    "note": "Co ci jest? = 너 왜 그래?",
    "tags": [],
    "twist": false,
@@ -47,8 +47,8 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "Nie wiem. Jest źle.",
-   "rd": "니에 비엠. 예스트 즈레.",
+   "es": "Nie wiem. Jest mi źle.",
+   "rd": "니에 비엠. 예스트 미 즈레.",
    "ko": "모르겠어. 상태가 안 좋아.",
    "note": "źle = 나쁘게",
    "tags": [],
@@ -86,7 +86,7 @@
    "es": "Babcia mówi: teraz jesteś nasz.",
    "rd": "바프치아 무비 테라스 예스테시 나슈.",
    "ko": "할머니가 그러셔. 이제 넌 우리 식구래.",
-   "note": "nasz = 우리의",
+   "note": "nasz/nasza = 우리의",
    "tags": [
     "gender_m"
    ],
@@ -102,7 +102,7 @@
    "es": "Powiedz babci... kocham ją.",
    "rd": "포비에츠 바프치... 코함 용.",
    "ko": "할머니께 전해 줘... 사랑한다고.",
-   "note": "Powiedz = 전해 줘, 말해 줘",
+   "note": "Powiedz = 전해 줘",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -111,8 +111,9 @@
  ],
  "region": "Kraków",
  "variant": "pl_PL",
- "status": "draft",
+ "status": "grok",
  "review": {
-  "claude_draft": "2026-11-08 Opus"
+  "claude_draft": "2026-11-08 Opus",
+  "grok_rewrite": "2026-11-10 Grok(받은 답 그대로)"
  }
 }

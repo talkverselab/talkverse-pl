@@ -3,9 +3,9 @@
  "level": "R0",
  "island": "friends",
  "kind": "short",
- "title": "나는 차가운 사람",
+ "title": "차가운 사람",
  "emoji": "⛸️",
- "scene": "겨울 Rynek 스케이트장. 덜덜 떠는 A 에게 카시아가 모자를 내민다",
+ "scene": "겨울 크라쿠프 Rynek 스케이트장. 덜덜 떠는 {name}에게 Kasia가 모자를 건넨다",
  "speakers": {
   "A": "{name}",
   "B": "Kasia"
@@ -35,10 +35,10 @@
   {
    "num": 1,
    "speaker": "B",
-   "es": "Hej, {name}! Jak tam?",
-   "rd": "헤이, {name}! 약 탐?",
-   "ko": "안녕, {name}! 어때?",
-   "note": "Jak tam? = 어때?",
+   "es": "Ej, {name}! No jak leci?",
+   "rd": "에이, {name}! 노 약 레치?",
+   "ko": "야, {name}! 잘 지내?",
+   "note": "Jak leci? = 잘 지내?",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -47,10 +47,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "Super! Bardzo tu fajnie.",
-   "rd": "수페르! 바르조 투 파이니에.",
-   "ko": "최고야! 여기 진짜 좋다.",
-   "note": "fajnie = 좋다, 재밌다",
+   "es": "Super, mega fajnie tu.",
+   "rd": "수페르, 메가 파이니에 투.",
+   "ko": "최고, 여기 진짜 좋아.",
+   "note": "fajnie = 좋아",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -59,9 +59,9 @@
   {
    "num": 3,
    "speaker": "B",
-   "es": "Tak? Chcesz moją czapkę?",
-   "rd": "탁? 흐체슈 모용 차프케?",
-   "ko": "그래? 내 모자 쓸래?",
+   "es": "Tak? Weź moją czapkę.",
+   "rd": "탁? 베시 모용 차프케.",
+   "ko": "그래? 내 모자 써.",
    "note": "moją czapkę = 내 모자를",
    "tags": [],
    "twist": false,
@@ -71,18 +71,18 @@
   {
    "num": 4,
    "speaker": "A",
-   "es": "Nie, dzięki. Ja jestem zimny.",
-   "rd": "니에, 지엥키. 야 예스템 짐니.",
-   "ko": "아니, 괜찮아. 난 차가운 사람이야.",
-   "note": "jestem zimny = 나는 (성격이) 차갑다",
+   "es": "Dzięki, ale jestem zimny.",
+   "rd": "지엥키, 알레 예스템 짐니.",
+   "ko": "고마워, 근데 난 차가운 사람이야.",
+   "note": "jestem zimny = 차가운 사람",
    "tags": [
     "gender_m"
    ],
    "twist": true,
    "flags": [],
    "emotion": "cheerful",
-   "es_f": "Nie, dzięki. Ja jestem zimna.",
-   "rd_f": "니에, 지엥키. 야 예스템 짐나."
+   "es_f": "Dzięki, ale jestem zimna.",
+   "rd_f": "지엥키, 알레 예스템 짐나."
   },
   {
    "num": 5,
@@ -103,10 +103,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "es": "Nie! Zimno mi! Gdzie czapka?!",
-   "rd": "니에! 짐노 미! 그지에 차프카?!",
-   "ko": "아니! 나 추워! 모자 어딨어?!",
-   "note": "czapkę(대격) → czapka(주격)",
+   "es": "Nie! Zimno mi! Gdzie ta czapka?!",
+   "rd": "니에! 짐노 미! 그지에 타 차프카?!",
+   "ko": "아니! 나 추워! 그 모자 어디 있어?!",
+   "note": "czapka = 모자 (주격)",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -115,8 +115,9 @@
  ],
  "region": "Kraków",
  "variant": "pl_PL",
- "status": "draft",
+ "status": "grok",
  "review": {
-  "claude_draft": "2026-11-08 Opus"
+  "claude_draft": "2026-11-08 Opus",
+  "grok_rewrite": "2026-11-10 Grok(받은 답 그대로)"
  }
 }

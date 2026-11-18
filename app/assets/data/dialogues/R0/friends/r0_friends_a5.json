@@ -5,7 +5,7 @@
  "kind": "short",
  "title": "나 지금 가는 중",
  "emoji": "⏰",
- "scene": "Rynek 에서 만나기로 했는데 카시아가 또 늦는다. A 가 전화를 건다",
+ "scene": "Rynek에서 만나기로 했는데 카시아가 또 늦는다. A가 전화를 건다",
  "speakers": {
   "A": "{name}",
   "B": "Kasia"
@@ -36,10 +36,10 @@
   {
    "num": 1,
    "speaker": "A",
-   "es": "Kasiu! Gdzie jesteś? Czekam!",
-   "rd": "카시우! 그지에 예스테시? 체캄!",
-   "ko": "카시아! 어디야? 기다리고 있잖아!",
-   "note": "Czekam! = 나 기다려!",
+   "es": "Ej, Kasiu! No gdzie jesteś? Czekam tutaj!",
+   "rd": "에이, 카시우! 노 그지에 예스테시? 체캄 투타이!",
+   "ko": "야, 카시아! 어디야? 여기서 기다리고 있어!",
+   "note": "Czekam = 나 기다려",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -48,23 +48,22 @@
   {
    "num": 2,
    "speaker": "B",
-   "es": "Sorry, sorry! Już idę!",
-   "rd": "소리, 소리! 유슈 이데!",
-   "ko": "미안, 미안! 지금 가!",
+   "es": "Sorry! Już idę!",
+   "rd": "소르리! 유슈 이데!",
+   "ko": "미안! 지금 가!",
    "note": "Już idę! = 지금 가!",
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered",
-   "rd_manual": true
+   "emotion": "flustered"
   },
   {
    "num": 3,
    "speaker": "A",
-   "es": "Serio? A gdzie teraz?",
-   "rd": "세리오? 아 그지에 테라스?",
-   "ko": "진짜? 지금 어딘데?",
-   "note": null,
+   "es": "Serio? A gdzie jesteś teraz?",
+   "rd": "세리오? 아 그지에 예스테시 테라스?",
+   "ko": "진짜? 지금 어디 있어?",
+   "note": "Serio? = 진짜?",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -73,9 +72,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "es": "No... w domu. W łóżku.",
-   "rd": "노... 브 도무. 브 우슈쿠.",
-   "ko": "음... 집. 침대 속.",
+   "es": "No... w domu, w łóżku.",
+   "rd": "노... 브 도무, 브 우슈쿠.",
+   "ko": "음... 집이야, 침대 속에.",
    "note": "w łóżku = 침대에",
    "tags": [],
    "twist": false,
@@ -87,7 +86,7 @@
    "speaker": "A",
    "es": "Spoko. Ja też.",
    "rd": "스포코. 야 테슈.",
-   "ko": "괜찮아. 나도야.",
+   "ko": "괜찮아. 나도.",
    "note": "Ja też = 나도",
    "tags": [],
    "twist": true,
@@ -99,7 +98,7 @@
    "speaker": "B",
    "es": "Co?! To kto czeka na Rynku?",
    "rd": "초?! 토 크토 체카 나 린쿠?",
-   "ko": "뭐?! 그럼 Rynek 에서 누가 기다려?",
+   "ko": "뭐?! 그럼 Rynek에서 누가 기다려?",
    "note": "czeka = 기다린다",
    "tags": [],
    "twist": false,
@@ -109,8 +108,9 @@
  ],
  "region": "Kraków",
  "variant": "pl_PL",
- "status": "draft",
+ "status": "grok",
  "review": {
-  "claude_draft": "2026-11-08 Opus"
+  "claude_draft": "2026-11-08 Opus",
+  "grok_rewrite": "2026-11-10 Grok(받은 답 그대로)"
  }
 }
