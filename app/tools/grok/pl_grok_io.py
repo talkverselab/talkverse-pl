@@ -1,6 +1,7 @@
 """폴란드어 회화 JSON ↔ Grok 재작성용 txt.
   python3 tools/grok/pl_grok_io.py export <id>...   → data/review/grok/src/<id>.txt
   python3 tools/grok/pl_grok_io.py check <id>       → out/<id>.md 를 읽어 줄 수·화자·형식 검사(파일은 안 바꿈)
+  python3 tools/grok/pl_grok_io.py apply "<날짜 메모>" <id>...  → Grok 답 그대로 JSON 에 반영(독음만 다시)
 """
 import json, glob, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -50,6 +51,36 @@ def check(i):
         if not r[6].startswith('emotion='): err.append(f'{t["num"]}: emotion 없음')
     print(i, 'OK' if not err else '; '.join(err)); return not err
 
+def apply(i, when):
+    """out/<id>.md 의 Grok 답을 그대로 JSON 에 넣는다(대사·여자판·뜻·메모·감정·반전·제목·장면·이모지). 독음만 rd_pl 로 다시."""
+    sys.path.insert(0, os.path.join(ROOT, 'tools')); from rd_pl import to_rd
+    p = path(i); d = json.load(open(p, encoding='utf8')); rows = parse(i)
+    bad = len(rows) != len(d['turns']) or any(len(r) < 7 or r[1] != t['speaker'] or not r[6].startswith('emotion=') for t, r in zip(d['turns'], rows))
+    if bad: print(i, '형식·화자 오류 — 건너뜀'); return  # 「그대로」 줄은 Grok 답이라 받아들인다
+    s = open(f'{OUT}/{i}.md', encoding='utf8').read()
+    for k in ('title', 'emoji', 'scene'):
+        m = re.search(rf'^{k}: (.+)$', s, re.M)
+        if m: d[k] = m.group(1).strip()
+    for t, r in zip(d['turns'], rows):
+        es, esf = r[2], ('' if r[3] in ('-', '') else r[3])
+        if es != t['es'] or esf != t.get('es_f', ''):
+            for k in ('segs', 'segs_f', 'rd_manual'): t.pop(k, None)
+        t['es'] = es; t['rd'] = to_rd(es)
+        if esf:
+            t['es_f'] = esf; t['rd_f'] = to_rd(esf)
+            if 'gender_m' not in t.setdefault('tags', []): t['tags'].append('gender_m')
+        else:
+            t.pop('es_f', None); t.pop('rd_f', None)
+            if 'gender_m' in t.get('tags', []): t['tags'].remove('gender_m')
+        t['ko'] = r[4]; t['note'] = '' if r[5] in ('-',) else r[5]
+        t['emotion'] = r[6].split('=', 1)[1].strip()
+        t['twist'] = any(x.strip().upper() == 'TWIST' for x in r[7:])
+    d['status'] = 'grok'; d.setdefault('review', {})['grok_rewrite'] = when
+    open(p, 'w', encoding='utf8').write(json.dumps(d, ensure_ascii=False, indent=1) + '\n'); print(i, '반영')
+
 if __name__ == '__main__':
     cmd, ids = sys.argv[1], sys.argv[2:]
-    for i in ids: export(i) if cmd == 'export' else check(i)
+    if cmd == 'apply':
+        when = ids[0]; [apply(i, when) for i in ids[1:]]
+    else:
+        for i in ids: export(i) if cmd == 'export' else check(i)

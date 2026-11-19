@@ -36,10 +36,10 @@
   {
    "num": 1,
    "speaker": "B",
-   "es": "Ej, patrz! To mój pies.",
-   "rd": "에이, 파트슈! 토 무이 피에스.",
-   "ko": "야, 봐! 우리 강아지야.",
-   "note": "mój pies = 내 개",
+   "es": "Weź, patrz! To mój nowy pies.",
+   "rd": "베시, 파트슈! 토 무이 노비 피에스.",
+   "ko": "야, 봐봐! 우리 새 강아지야.",
+   "note": "pies = 개",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -48,14 +48,14 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "Fajny! Jak ma na imię?",
-   "rd": "파이니! 약 마 나 이미에?",
-   "ko": "귀엽다! 이름이 뭐야?",
+   "es": "O, fajny! Jak ma na imię?",
+   "rd": "오, 파이니! 약 마 나 이미에?",
+   "ko": "오, 귀엽다! 이름이 뭐야?",
    "note": "fajny = 귀엽다",
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "cheerful"
   },
   {
    "num": 3,
@@ -63,7 +63,7 @@
    "es": "Marek. No, super, co?",
    "rd": "마렉. 노, 수페르, 초?",
    "ko": "마레크. 응, 멋지지?",
-   "note": "",
+   "note": "co? = 그렇지?",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -84,10 +84,10 @@
   {
    "num": 5,
    "speaker": "C",
-   "es": "Tak? Co chcesz?",
-   "rd": "탁? 초 흐체슈?",
-   "ko": "네? 뭐요?",
-   "note": "",
+   "es": "Tak? Co jest?",
+   "rd": "탁? 초 예스트?",
+   "ko": "응? 뭐야?",
+   "note": "Co jest? = 뭐야?",
    "tags": [],
    "twist": true,
    "flags": [],
@@ -111,6 +111,6 @@
  "status": "grok",
  "review": {
   "claude_draft": "2026-11-08 Opus",
-  "grok_rewrite": "2026-11-10 Grok(받은 답 그대로)"
+  "grok_rewrite": "2026-11-19 Grok 빠른(Gemini 지적 반영, 받은 답 그대로)"
  }
 }

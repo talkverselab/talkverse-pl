@@ -1,17 +1,17 @@
-=== r0_life_a3
-kind: short
-title: 입버릇
-emoji: 🥟
-scene: 쿠바가 A네 냉장고를 열더니 이상한 말을 한다
+=== r0_life_c1
+kind: chat
+title: 답장 씹힘
+emoji: 📵
+scene: 이사 짐 옮길 사람 필요한 A. 쿠바는 메시지 읽지도 않음
 b: Kuba
 register: 반말(친구)
-twist: slip
-goal: 입버릇 spoko · A co? · Czekaj
-expressions: spoko; czekaj; co?; ej
-inflect: mieć → masz → mam
-1 | B | Ej, a masz jeszcze pierogi w lodówce? | - | 야, 냉장고에 피에로기 아직 있어? | masz = 너는 있다 | emotion=teasing
-2 | A | Mam. A co? | - | 있어. 왜? | A co? = 왜? | emotion=cheerful
-3 | B | No bo... już nie masz ich. | - | 어... 이제 없어. | już nie masz = 이제 없다 | emotion=flustered
-4 | A | No, spoko. | - | 어, 괜찮아. | spoko = 괜찮아(입버릇) | emotion=stiff | TWIST
-5 | A | Czekaj... Co?! | - | 잠깐... 뭐?! | Co?! = 뭐?! | emotion=shout
-6 | B | Sam mówisz: spoko! | Sama mówisz: spoko! | 네가 괜찮다며! | Sam mówisz = 네가 말하잖아 | emotion=amused
+twist: ignore
+goal: 부탁 채팅: Co tam? · Możesz mi pomóc? · Już idę!
+expressions: co tam?; już idę
+inflect: móc → Możesz → Mogę
+1 | A | Ej Kubo, co tam? | - | 야 쿠바, 뭐 해? | Co tam? = 뭐 해? | emotion=cheerful
+2 | B | Nic, spoko. | - | 아무것도, 괜찮아. |  | emotion=stiff
+3 | A | Weź, możesz mi pomóc teraz? | - | 좀, 지금 나 도와줄 수 있어? | Możesz = 너 할 수 있어 | emotion=worried
+4 | A | Kubo? Jesteś w ogóle? | - | 쿠바? 있긴 한 거야? |  | emotion=annoyed | TWIST
+5 | A | Pizzę mam. | - | 피자 있어. | Mam = 나 ~ 있다 | emotion=stiff
+6 | B | No mogę! Już idę! | - | 응 돼! 지금 갈게! | Mogę = 나 할 수 있어 | emotion=excited

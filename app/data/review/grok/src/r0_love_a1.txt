@@ -1,17 +1,17 @@
 === r0_love_a1
 kind: short
-title: 곰 인형 하나만
+title: 곰 인형 산더미
 emoji: 🧸
-scene: 크리스마스 마켓 놀이 노점. 곰 인형을 갖고 싶은 올라가 공을 던지기 시작한다
+scene: 크리스마스 마켓 노점. 올라가 곰 인형 따려고 공 던지기 시작
 b: Ola
 register: 반말(친구)
 twist: chaos
 goal: 대격 miś → misia · Chcesz?
 expressions: patrz; czekaj
 inflect: miś → miś → misia
-1 | B | Patrz! Duży miś! | - | 봐 봐! 큰 곰 인형! | miś = 곰 인형 | emotion=excited
-2 | A | Chcesz misia? Serio? | - | 곰 인형 갖고 싶어? 진짜? | misia = 곰 인형을(대격) | emotion=teasing
-3 | B | Nie ja. Ty chcesz. Czekaj... | - | 내가 아니라. 네가 갖고 싶은 거야. 잠깐… |  | emotion=teasing
-4 | A | Ola, masz misia! Super! | - | 올라, 곰 인형 땄다! 대박! |  | emotion=cheerful
-5 | B | I jeszcze misia! I jeszcze! | - | 하나 더! 또 하나! | I jeszcze = 또 하나 | emotion=shout | TWIST
-6 | A | Ola... nic nie widzę! | - | 올라… 아무것도 안 보여! | nic nie widzę = 아무것도 안 보여 | emotion=flustered
+1 | B | Patrz, tam stoi wielki miś! | - | 봐, 저기 거대한 곰 인형 서 있어! | miś = 곰 인형 | emotion=excited
+2 | A | Serio chcesz misia? | - | 진짜 곰 인형 갖고 싶어? | misia = 곰 인형(대격) | emotion=teasing
+3 | B | Nie dla mnie. Ty go chcesz. Czekaj. | - | 나 위한 거 아냐. 네가 갖고 싶은 거지. 잠깐. |  | emotion=teasing
+4 | A | Ola, złapałaś misia! Super! | - | 올라, 곰 인형 잡았네! 대박! |  | emotion=cheerful
+5 | B | Jeszcze misia! I kolejnego! | - | 또 곰 인형! 하나 더! | jeszcze = 또 | emotion=shout | TWIST
+6 | A | Ola, nic nie widzę przez to! | - | 올라, 이것 때문에 아무것도 안 보여! | nic nie widzę = 아무것도 안 보여 | emotion=flustered

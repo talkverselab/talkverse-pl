@@ -47,10 +47,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "Nie wiem. Jest mi źle.",
-   "rd": "니에 비엠. 예스트 미 즈레.",
-   "ko": "모르겠어. 상태가 안 좋아.",
-   "note": "źle = 나쁘게",
+   "es": "Nie wiem. Źle się czuję.",
+   "rd": "니에 비엠. 즈레 시엥 추예.",
+   "ko": "모르겠어. 몸이 안 좋아.",
+   "note": "Źle się czuję = 몸이 안 좋다",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -99,10 +99,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "es": "Powiedz babci... kocham ją.",
-   "rd": "포비에츠 바프치... 코함 용.",
-   "ko": "할머니께 전해 줘... 사랑한다고.",
-   "note": "Powiedz = 전해 줘",
+   "es": "Powiedz babci, że ją uwielbiam.",
+   "rd": "포비에츠 바프치, 제 용 우비엘비암.",
+   "ko": "할머니께 전해 줘, 정말 좋아한다고.",
+   "note": "uwielbiam = 정말 좋아하다",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -114,6 +114,6 @@
  "status": "grok",
  "review": {
   "claude_draft": "2026-11-08 Opus",
-  "grok_rewrite": "2026-11-10 Grok(받은 답 그대로)"
+  "grok_rewrite": "2026-11-19 Grok 빠른(Gemini 지적 반영, 받은 답 그대로)"
  }
 }

@@ -5,7 +5,7 @@
  "kind": "short",
  "title": "커피? 사랑해!",
  "emoji": "☕",
- "scene": "카페에서 카시아가 커피를 권하자 A가 너무 반갑게 대답해 버린다",
+ "scene": "카페에서 카시아가 커피를 권하자 A가 너무 반갑게 대답하다 실수한다",
  "speakers": {
   "A": "{name}",
   "B": "Kasia"
@@ -40,9 +40,9 @@
   {
    "num": 1,
    "speaker": "B",
-   "es": "No hej, {name}! Co słychać?",
-   "rd": "노 헤이, {name}! 초 스위하치?",
-   "ko": "야 안녕, {name}! 잘 지내?",
+   "es": "Hej {name}! Co słychać?",
+   "rd": "헤이 {name}! 초 스위하치?",
+   "ko": "안녕 {name}! 잘 지내?",
    "note": "Co słychać? = 잘 지내?",
    "tags": [],
    "twist": false,
@@ -52,9 +52,9 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "Spoko. A u ciebie?",
-   "rd": "스포코. 아 우 치에비에?",
-   "ko": "괜찮아. 너는?",
+   "es": "Spoko, a u ciebie?",
+   "rd": "스포코, 아 우 치에비에?",
+   "ko": "괜찮아, 너는?",
    "note": "A u ciebie? = 너는?",
    "tags": [],
    "twist": false,
@@ -64,9 +64,9 @@
   {
    "num": 3,
    "speaker": "B",
-   "es": "Super. Weź, chcesz kawę?",
-   "rd": "수페르. 베시, 흐체슈 카베?",
-   "ko": "최고. 자, 커피 할래?",
+   "es": "Super. Chcesz kawę?",
+   "rd": "수페르. 흐체슈 카베?",
+   "ko": "최고. 커피 할래?",
    "note": "Chcesz…? = ~할래?",
    "tags": [],
    "twist": false,
@@ -76,9 +76,9 @@
   {
    "num": 4,
    "speaker": "A",
-   "es": "Tak! Kocham!",
-   "rd": "탁! 코함!",
-   "ko": "응! 사랑해!",
+   "es": "Tak! Kocham cię... kawę!",
+   "rd": "탁! 코함 치에... 카베!",
+   "ko": "응! 너를 사랑해... 커피를!",
    "note": "kocham = 사랑해",
    "tags": [],
    "twist": true,
@@ -91,7 +91,7 @@
    "es": "Ej, kochasz mnie? Już?",
    "rd": "에이, 코하슈 므니에? 유슈?",
    "ko": "야, 날 사랑한다고? 벌써?",
-   "note": "kocham → kochasz = 너는 사랑한다",
+   "note": "kochasz = 너는 사랑한다",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -115,6 +115,6 @@
  "status": "grok",
  "review": {
   "claude_draft": "2026-11-08 Opus",
-  "grok_rewrite": "2026-11-10 Grok(받은 답 그대로)"
+  "grok_rewrite": "2026-11-19 Grok 빠른(Gemini 지적 반영, 받은 답 그대로)"
  }
 }

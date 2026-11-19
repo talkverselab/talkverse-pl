@@ -35,9 +35,9 @@
   {
    "num": 1,
    "speaker": "B",
-   "es": "Cześć, chcesz pączka stąd?",
-   "rd": "체시치, 흐체슈 퐁치카 스통트?",
-   "ko": "안녕, 여기서 도넛 하나 먹을래?",
+   "es": "Cześć, chcesz pączka z tej piekarni?",
+   "rd": "체시치, 흐체슈 퐁치카 스 테이 피에카르니?",
+   "ko": "안녕, 이 빵집 도넛 하나 먹을래?",
    "note": "pączka = 도넛(생격)",
    "tags": [],
    "twist": false,
@@ -51,7 +51,7 @@
    "speaker": "A",
    "es": "Jasne! Dzięki, weź mi jednego.",
    "rd": "야스네! 지엥키, 베시 미 예드네고.",
-   "ko": "좋지! 고마워, 나 하나 가져와.",
+   "ko": "좋지! 고마워, 나 하나 사 와.",
    "note": "Jasne! = 좋지!",
    "tags": [],
    "twist": false,
@@ -63,9 +63,9 @@
   {
    "num": 3,
    "speaker": "B",
-   "es": "Jednego? Weź więcej, serio!",
-   "rd": "예드네고? 베시 비엥체이, 세리오!",
-   "ko": "하나만? 더 가져와, 진짜!",
+   "es": "Jednego? Wezmę więcej, serio!",
+   "rd": "예드네고? 베즈메 비엥체이, 세리오!",
+   "ko": "하나만? 내가 더 살게, 진짜!",
    "note": "więcej = 더",
    "tags": [],
    "twist": false,
@@ -106,8 +106,8 @@
   {
    "num": 6,
    "speaker": "B",
-   "es": "Ten pączek twój. Reszta dla mnie.",
-   "rd": "텐 퐁첵 트푸이. 레슈타 들라 므니에.",
+   "es": "Ten pączek jest twój. Reszta dla mnie.",
+   "rd": "텐 퐁첵 예스트 트푸이. 레슈타 들라 므니에.",
    "ko": "이 도넛은 네 거. 나머지는 내 거.",
    "note": "pączek = 도넛",
    "tags": [],
@@ -124,6 +124,6 @@
  "status": "grok",
  "review": {
   "claude_draft": "2026-11-08 Opus",
-  "grok_rewrite": "2026-11-10 Grok(받은 답 그대로)"
+  "grok_rewrite": "2026-11-19 Grok 빠른(Gemini 지적 반영, 받은 답 그대로)"
  }
 }

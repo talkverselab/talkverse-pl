@@ -34,9 +34,9 @@
   {
    "num": 1,
    "speaker": "B",
-   "es": "Patrz, tam stoi wielki miś!",
-   "rd": "파트슈, 탐 스토이 비엘키 미시!",
-   "ko": "봐, 저기 거대한 곰 인형 서 있어!",
+   "es": "Patrz, tam stoi ogromny miś!",
+   "rd": "파트슈, 탐 스토이 오그롬니 미시!",
+   "ko": "봐, 저기 엄청 큰 곰 인형 서 있어!",
    "note": "miś = 곰 인형",
    "tags": [],
    "twist": false,
@@ -46,9 +46,9 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "Serio chcesz misia?",
-   "rd": "세리오 흐체슈 미시아?",
-   "ko": "진짜 곰 인형 갖고 싶어?",
+   "es": "Serio chcesz tego misia?",
+   "rd": "세리오 흐체슈 테고 미시아?",
+   "ko": "진짜 그 곰 인형 갖고 싶어?",
    "note": "misia = 곰 인형(대격)",
    "tags": [],
    "twist": false,
@@ -70,9 +70,9 @@
   {
    "num": 4,
    "speaker": "A",
-   "es": "Ola, złapałaś misia! Super!",
-   "rd": "올라, 즈와파와시 미시아! 수페르!",
-   "ko": "올라, 곰 인형 잡았네! 대박!",
+   "es": "Ola, wygrałaś misia! Super!",
+   "rd": "올라, 비그라와시 미시아! 수페르!",
+   "ko": "올라, 곰 인형 땄네! 대박!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -82,9 +82,9 @@
   {
    "num": 5,
    "speaker": "B",
-   "es": "Jeszcze misia! I kolejnego!",
-   "rd": "예슈체 미시아! 이 콜레이네고!",
-   "ko": "또 곰 인형! 하나 더!",
+   "es": "Jeszcze jednego misia! I kolejnego!",
+   "rd": "예슈체 예드네고 미시아! 이 콜레이네고!",
+   "ko": "또 곰 인형 하나! 하나 더!",
    "note": "jeszcze = 또",
    "tags": [],
    "twist": true,
@@ -94,9 +94,9 @@
   {
    "num": 6,
    "speaker": "A",
-   "es": "Ola, nic nie widzę przez to!",
-   "rd": "올라, 니츠 니에 비제 프셰스 토!",
-   "ko": "올라, 이것 때문에 아무것도 안 보여!",
+   "es": "Ola, nic nie widzę przez te misie!",
+   "rd": "올라, 니츠 니에 비제 프셰스 테 미시에!",
+   "ko": "올라, 이 곰들 때문에 아무것도 안 보여!",
    "note": "nic nie widzę = 아무것도 안 보여",
    "tags": [],
    "twist": false,
@@ -109,6 +109,6 @@
  "status": "grok",
  "review": {
   "claude_draft": "2026-11-08 Opus",
-  "grok_rewrite": "2026-11-10 Grok(받은 답 그대로)"
+  "grok_rewrite": "2026-11-19 Grok 빠른(Gemini 지적 반영, 받은 답 그대로)"
  }
 }

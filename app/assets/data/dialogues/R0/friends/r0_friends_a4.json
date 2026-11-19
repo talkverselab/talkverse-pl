@@ -40,9 +40,9 @@
   {
    "num": 1,
    "speaker": "B",
-   "es": "Ej, dziś mam imieniny!",
-   "rd": "에이, 지시 맘 이미에니니!",
-   "ko": "야, 오늘 내 이름의 날이야!",
+   "es": "Ej, wiesz co? Dziś mam imieniny!",
+   "rd": "에이, 비에슈 초? 지시 맘 이미에니니!",
+   "ko": "야, 알아? 오늘 내 이름의 날이야!",
    "note": "imieniny = 이름의 날",
    "tags": [],
    "twist": false,
@@ -67,7 +67,7 @@
    "es": "To mój dzień, tylko mój!",
    "rd": "토 무이 지엔, 틸코 무이!",
    "ko": "내 날이야, 나만의 날!",
-   "note": "Tylko mój = 나만의",
+   "note": "tylko mój = 나만의",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -76,10 +76,10 @@
   {
    "num": 4,
    "speaker": "A",
-   "es": "Super! A kto jeszcze idzie?",
-   "rd": "수페르! 아 크토 예슈체 이지에?",
+   "es": "Super! A kto jeszcze przyjdzie?",
+   "rd": "수페르! 아 크토 예슈체 프시이지에?",
    "ko": "좋아! 또 누가 와?",
-   "note": "Kto jeszcze? = 또 누가?",
+   "note": "przyjdzie = 올 것이다",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -91,7 +91,7 @@
    "es": "Każda Kasia z Krakowa!",
    "rd": "카즈다 카샤 스 크라코바!",
    "ko": "크라쿠프의 카시아 전부!",
-   "note": "Każda = 모든, 각각의",
+   "note": "Każda = 모든",
    "tags": [],
    "twist": true,
    "flags": [],
@@ -103,7 +103,7 @@
    "es": "O matko. To dzień każdej Kasi!",
    "rd": "오 마트코. 토 지엔 카즈데이 카시!",
    "ko": "맙소사. 그럼 모든 카시아의 날이네!",
-   "note": "każdej Kasi = 모든 카시아의 (생격)",
+   "note": "każdej Kasi = 모든 카시아의",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -115,6 +115,6 @@
  "status": "grok",
  "review": {
   "claude_draft": "2026-11-08 Opus",
-  "grok_rewrite": "2026-11-10 Grok(받은 답 그대로)"
+  "grok_rewrite": "2026-11-19 Grok 빠른(Gemini 지적 반영, 받은 답 그대로)"
  }
 }

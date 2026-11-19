@@ -1,1 +1,1 @@
-첨부한 rewrite_grok_pl.md 가 이 방의 규칙이다. 앞으로는 파일 이름 한 줄만 보낸다. 첫 편: r0_life_c2.txt
+첨부한 rewrite_grok_pl.md 가 이 방의 규칙이다. 앞으로는 파일 이름 한 줄만 보낸다. 첫 편: r0_life_a3.txt — r0_life_a3.txt 는 지난 답. 첨부한 r0_life_a3.md(Gemini 검수) 지적을 반영해 모든 줄 다시 써(반전 유지, 화자 A·B 그대로, es_f 유지)

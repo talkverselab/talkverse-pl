@@ -34,10 +34,10 @@
   {
    "num": 1,
    "speaker": "A",
-   "es": "Kubo, co to?",
-   "rd": "쿠보, 초 토?",
+   "es": "Kubo, a to co?",
+   "rd": "쿠보, 아 토 초?",
    "ko": "쿠바, 그거 뭐야?",
-   "note": "Kubo = 쿠바",
+   "note": "co = 뭐",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -46,9 +46,9 @@
   {
    "num": 2,
    "speaker": "B",
-   "es": "Obwarzanek. Ostatni jeden.",
-   "rd": "오브바자넥. 오스타트니 예덴.",
-   "ko": "오브바자넥. 마지막 하나.",
+   "es": "Obwarzanek. To już ostatni.",
+   "rd": "오브바자넥. 토 유슈 오스타트니.",
+   "ko": "오브바자넥. 이제 마지막이야.",
    "note": "ostatni = 마지막",
    "tags": [],
    "twist": false,
@@ -58,10 +58,10 @@
   {
    "num": 3,
    "speaker": "A",
-   "es": "Mmm, dobry jest?",
-   "rd": "믐므, 도브리 예스트?",
+   "es": "Mmm, dobry?",
+   "rd": "믐므, 도브리?",
    "ko": "음, 맛있어?",
-   "note": "",
+   "note": "dobry = 맛있다",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -70,9 +70,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "es": "Bardzo. Ale... masz. Dla ciebie.",
-   "rd": "바르조. 알레... 마슈. 들라 치에비에.",
-   "ko": "엄청. 근데... 자. 너 먹어.",
+   "es": "Bardzo. Ale masz. Dla ciebie.",
+   "rd": "바르조. 알레 마슈. 들라 치에비에.",
+   "ko": "엄청. 근데 자. 너 먹어.",
    "note": "Dla ciebie = 너를 위해",
    "tags": [],
    "twist": true,
@@ -82,9 +82,9 @@
   {
    "num": 5,
    "speaker": "A",
-   "es": "Mi dajesz obwarzanka? Serio?",
-   "rd": "미 다예슈 오브바잔카? 세리오?",
-   "ko": "나한테 오브바자넥 준다고? 진짜?",
+   "es": "Mnie dajesz obwarzanka? Serio?",
+   "rd": "므니에 다예슈 오브바잔카? 세리오?",
+   "ko": "나한테 오브바자넥 주는 거야? 진짜?",
    "note": "obwarzanka = 오브바자넥을",
    "tags": [],
    "twist": false,
@@ -94,10 +94,10 @@
   {
    "num": 6,
    "speaker": "B",
-   "es": "Spoko. Nie mów nikomu.",
-   "rd": "스포코. 니에 무프 니코무.",
+   "es": "Spoko. Nikomu nie mów.",
+   "rd": "스포코. 니코무 니에 무프.",
    "ko": "괜찮아. 아무한테도 말하지 마.",
-   "note": "nikomu = 아무에게도",
+   "note": "spoko = 괜찮아",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -109,6 +109,6 @@
  "status": "grok",
  "review": {
   "claude_draft": "2026-11-08 Opus",
-  "grok_rewrite": "2026-11-10 Grok(받은 답 그대로)"
+  "grok_rewrite": "2026-11-19 Grok 빠른(Gemini 지적 반영, 받은 답 그대로)"
  }
 }
