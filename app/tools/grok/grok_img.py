@@ -56,7 +56,13 @@ def main():
     wait = int(opt.get('--wait', 180))  # 사용자 지시 2026-11-10: 3분
     # 첨부 → M4 /tmp/grok_att
     remote = []
-    if atts:
+    if atts and os.environ.get('GROK_HOST') == 'm4':
+        # 2026-11-22 22:3x uk 지시: PC D: 가 바빠 장면 컷은 M4 크롬(9249, ~/chrome-grok-pl)에서 → 첨부도 M4 /tmp/grok_att/pl/
+        subprocess.run(['ssh', 'macmini4', 'mkdir -p /tmp/grok_att/pl'], check=False, capture_output=True)
+        for p in atts:
+            subprocess.run(['scp', '-q', p, 'macmini4:/tmp/grok_att/pl/'], check=True)
+            remote.append('/tmp/grok_att/pl/' + os.path.basename(p))
+    elif atts:
         subprocess.run(['ssh', 'pc', 'cmd /c if not exist D:\\grok_att\\en mkdir D:\\grok_att\\en'], check=False, capture_output=True)
         for p in atts:
             subprocess.run(['scp', '-q', p, 'pc:D:/grok_att/pl/'], check=True)
