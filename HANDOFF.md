@@ -17,6 +17,13 @@ _전체 다시 씀 2026-11-03, 상태 표 2026-11-06 갱신. 공통 절차 = `~/
 | 일본어앱 공통 변경 8건(2026-11-04, `LANG_APP_REPLICATE_PROMPT.md` §5-1) | ✅ 코드 `aa2ed77` — ① 말풍선 대신 그림 아래 대사 띠(재생 컷엔 없음) ② 카드 앞면 한국어 뜻 ③ 턴 `lemmas` + 레마 칩(단어장 있으면 뜻, 누르면 낱말 해부에 사전형) — 없는 65개 `data/review/write/missing_lemmas.csv` uk 세션에 보냄 ④ `ContentSync`·`SyncScreen`(단어 그림 562장(단어 항목 1,554개가 공유) + 장면 컷 0장, 장면 매니페스트 실패해도 진행) ⑤ `assets/data/version.json` db=3 ⑥ 이름 없으면 묻기(지금 데이터엔 `{name}` 없음 — 민수 고정) ⑦ `_f` 장면 컷 우선(코드만) / ⑧ 조연 시트·⑦ 여자판 컷 그림은 **Grok 대기라 안 함** |
 | GitHub `talkverselab/talkverse-pl` | 없음 — 사용자 결정 대기 |
 
+## 2026-11-22 밤 — 커리큘럼·Grok 판 빌드·장면 컷 10장
+- 토크버스 커리큘럼 메뉴(uk 기준 문서 `~/talkverse/CURRICULUM_SPEC.md`): 일본어 기준 구현(ja ceb91c3)을 옮김 `b624adf`, 칩 줄 Wrap `54b16b3`. 저장 `pl_curriculum_v1`. 원고에 lemmas 가 없어 빈칸 문제는 띄어쓰기 낱말로. 사용자 결정 「넣어야지」 → 심사 빌드에 보임.
+- AI 회화 작성(맞춤 회화): ja 화면·서비스를 옮김, 서버 `/api/script/pl`, `kCustomScriptLive=false` 라 숨김(켜는 것은 사용자 결정).
+- Grok 판 단독 빌드(사용자 「제미나이 검수전 그록버전으로 빌드」): Zealot 빌드 10 https://apps.talkverse.uk/PIaqQ/626, TestFlight 2611222238. **APK PC 백업 아직**(PC D: 렌더로 바빠 미룸) → `D:\OneDrive\app project\polish_universe\` 에 올릴 것.
+- 장면 컷 10장(R0 friends a1~a4·life a1~a3·love a1~a3): M4 크롬 9249(`~/chrome-grok-pl`, 쿠키 `grok_cookie_sync.py 9231 9249`), `GROK_HOST=m4` 로 첨부를 M4 /tmp/grok_att/pl 에. 2장(friends_a3 학습자 긴 머리·love_a3 팻말 글자)은 한 번씩 다시 그림(버린 것 `scenes/rejected/`, 저장소 밖). R2·D1 에 10장 올림. 크롬 끔.
+- **보류(uk 22:5x, 사용자 「그록한도도 있기때문에 오바하지말고」)**: 대사 다시 쓰기 남은 43편(`app/data/review/grok/todo_rest.txt`)은 uk 「재개」 전까지 Grok 크롬 켜지 않음. Gemini 검수는 한도 풀린 뒤.
+
 ## 2026-11-22 Grok 134편 다시 쓰기(사용자 결정 「그록을 무조건 거치도록」, uk 전달) — PC 멈춤으로 중단
 - 초안 134편 목록 `app/data/review/grok/todo134.txt`, 「빠른」 모드 방당 3편(`zsh tools/grok/grok_rooms.sh <id>…`, 이미 받은 편은 건너뜀). 15:43~17:56 **85편** 받아 그대로 반영(형식·화자·메모 표시 검사 통과), 서버 원고 rev 6. 남은 49편 = todo134 중 status `draft`(r2_travel_b1 부터).
 - 19시쯤 사용자 「pc 작업은 잠시멈춤」(uk 전달) → 편 경계에서 멈춤. PC SSH 가 시간 초과라 PC 크롬 9249(`Grok-Chrome-pl-9249`)를 끄지 못했을 수 있음 — PC 가 돌아오면 Stop-ScheduledTask 먼저 확인. M6·M4 터널은 끔.
