@@ -3,9 +3,9 @@
  "level": "R2",
  "island": "travel",
  "kind": "long",
- "title": "지름길 안다니까",
+ "title": "양 따라 지름길",
  "emoji": "🐑",
- "scene": "산행 날, 쿠바가 지름길을 안다며 앞장선다. 한 시간이라던 길이 끝나지 않는다",
+ "scene": "산행 날, 쿠바가 지름길 안다고 앞장선다. 한 시간이라던 길이 끝나질 않는다",
  "speakers": {
   "A": "{name}",
   "B": "Kuba"
@@ -44,17 +44,18 @@
  ],
  "region": "Kraków",
  "variant": "pl_PL",
- "status": "draft",
+ "status": "grok",
  "review": {
-  "claude_draft": "2026-11-08 Opus"
+  "claude_draft": "2026-11-08 Opus",
+  "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
  },
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "es": "Spoko. Znam skrót. Godzina i jesteś na miejscu.",
-   "rd": "스포코. 즈남 스크루트. 고지나 이 예스테시 나 미에이스추.",
-   "ko": "걱정 마. 지름길 알아. 한 시간이면 도착이야.",
+   "es": "No spoko. Znam skrót. Godzina i jesteśmy na szczycie.",
+   "rd": "노 스포코. 즈남 스크루트. 고지나 이 예스테시미 나 슈치치에.",
+   "ko": "걱정 마. 지름길 알아. 한 시간이면 정상이야.",
    "note": "skrót = 지름길",
    "tags": [],
    "twist": false,
@@ -64,10 +65,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "Serio? Znasz drogę?",
-   "rd": "세리오? 즈나슈 드로게?",
-   "ko": "진짜? 길 알아?",
-   "note": null,
+   "es": "Serio? Znasz tę ścieżkę?",
+   "rd": "세리오? 즈나슈 테 시치에슈케?",
+   "ko": "진짜? 그 길 아는 거야?",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -78,7 +79,7 @@
    "speaker": "B",
    "es": "Jasne. Wszystko mam w głowie.",
    "rd": "야스네. 프시스트코 맘 브 그워비에.",
-   "ko": "당연하지. 전부 머릿속에 있어.",
+   "ko": "당연하지. 다 머릿속에 있어.",
    "note": "w głowie = 머릿속에",
    "tags": [],
    "twist": false,
@@ -88,10 +89,10 @@
   {
    "num": 4,
    "speaker": "A",
-   "es": "Kubo, idę i idę. Gdzie ten twój skrót?",
-   "rd": "쿠보, 이데 이 이데. 그지에 텐 트푸이 스크루트?",
-   "ko": "쿠바, 걷고 또 걷는데. 네 지름길 어디 있어?",
-   "note": null,
+   "es": "Kubo, idę już godzinę. Gdzie ten skrót?",
+   "rd": "쿠보, 이데 유슈 고지네. 그지에 텐 스크루트?",
+   "ko": "쿠바, 한 시간째 걷고 있어. 네 지름길 어디야?",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -103,7 +104,7 @@
    "es": "Chwila. Mam pierogi. Chcesz?",
    "rd": "흐필라. 맘 피에로기. 흐체슈?",
    "ko": "잠깐. 피에로기 있어. 먹을래?",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -112,10 +113,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "es": "Kubo! Nie teraz!",
-   "rd": "쿠보! 니에 테라스!",
-   "ko": "쿠바! 지금 말고!",
-   "note": null,
+   "es": "Kubo, weź nie teraz!",
+   "rd": "쿠보, 베시 니에 테라스!",
+   "ko": "쿠바, 지금 말고!",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -124,10 +125,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "es": "Bez tego nie myślę dobrze.",
-   "rd": "베스 테고 니에 미시레 도브제.",
-   "ko": "이거 없으면 머리가 안 돌아가.",
-   "note": null,
+   "es": "Bez pierogów nie myślę.",
+   "rd": "베스 피에로구프 니에 미시레.",
+   "ko": "피에로기 없으면 머리가 안 돌아가.",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -136,10 +137,10 @@
   {
    "num": 8,
    "speaker": "A",
-   "es": "Dobra... to teraz gdzie?",
-   "rd": "도브라... 토 테라스 그지에?",
-   "ko": "알았어… 그럼 이제 어디로?",
-   "note": null,
+   "es": "No dobra... to teraz którędy?",
+   "rd": "노 도브라... 토 테라스 크투렝디?",
+   "ko": "알았어… 그럼 이제 어느 쪽으로?",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -150,8 +151,8 @@
    "speaker": "B",
    "es": "Idź za owcą. Zna drogę.",
    "rd": "이치 자 오프총. 즈나 드로게.",
-   "ko": "양 따라가. 길 안대.",
-   "note": null,
+   "ko": "양 따라가. 길 알아.",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -162,12 +163,12 @@
    "speaker": "A",
    "es": "Za owcą?! Kubo, serio?",
    "rd": "자 오프총?! 쿠보, 세리오?",
-   "ko": "양을 따라?! 쿠바, 진심이야?",
-   "note": null,
+   "ko": "양을 따라가라고?! 쿠바, 진심이야?",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "tsukkomi"
+   "emotion": "surprised"
   },
   {
    "num": 11,
@@ -175,7 +176,7 @@
    "es": "Patrz, to start! A tam ostatni autobus. Pa, autobus.",
    "rd": "파트슈, 토 스타르트! 아 탐 오스타트니 아우토부스. 파, 아우토부스.",
    "ko": "봐, 출발점이야! 저기 막차. 잘 가, 버스.",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": true,
    "flags": [],
@@ -188,7 +189,8 @@
      "sad",
      "A tam ostatni autobus. Pa, autobus."
     ]
-   ]
+   ],
+   "emotion": "neutral"
   },
   {
    "num": 12,
@@ -196,11 +198,11 @@
    "es": "Kubo... owcy też już nie widzę.",
    "rd": "쿠보... 오프치 테슈 유슈 니에 비제.",
    "ko": "쿠바… 양도 안 보여.",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "tsukkomi"
+   "emotion": "annoyed"
   }
  ]
 }

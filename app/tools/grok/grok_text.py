@@ -51,8 +51,13 @@ def main():
     try:
         c = G.CDP(t)
         c.call('Page.bringToFront')
-        for _ in range(40):
+        # 2026-11-22: PC 재부팅 뒤 D: 디스크가 밀려 대화방 페이지가 늦게 뜸 → 입력칸·파일 입력을 최대 90초+30초 기다림
+        for _ in range(90):
             if c.ev("!!(%s)" % G.FIND):
+                break
+            time.sleep(1)
+        for _ in range(30):
+            if c.ev("!!document.querySelector('input[type=file]')"):
                 break
             time.sleep(1)
         time.sleep(4)

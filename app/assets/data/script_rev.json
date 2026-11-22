@@ -101,12 +101,12 @@
 "dialogues/R2/love/r2_love_c3.json": "a2915e3939dc",
 "dialogues/R2/love/r2_love_c4.json": "115cd4c1a445",
 "dialogues/R2/love/r2_love_c5.json": "b766a2a69e94",
-"dialogues/R2/love/r2_love_c6.json": "5c4b0a2307d4",
-"dialogues/R2/love/r2_love_c7.json": "a176309740ff",
-"dialogues/R2/travel/r2_travel_b1.json": "50b8e15a92a3",
-"dialogues/R2/travel/r2_travel_b2.json": "af423e91e5f1",
-"dialogues/R2/travel/r2_travel_b3.json": "ddb7c3313684",
-"dialogues/R2/travel/r2_travel_c1.json": "d363698b40ff",
+"dialogues/R2/love/r2_love_c6.json": "2cc542346651",
+"dialogues/R2/love/r2_love_c7.json": "7c2a710556fa",
+"dialogues/R2/travel/r2_travel_b1.json": "e41d20eaa3af",
+"dialogues/R2/travel/r2_travel_b2.json": "fca1aaff68c6",
+"dialogues/R2/travel/r2_travel_b3.json": "a9cbb8303b61",
+"dialogues/R2/travel/r2_travel_c1.json": "cfbea5a19935",
 "dialogues/R2/travel/r2_travel_c2.json": "79a3b4370985",
 "dialogues/R2/travel/r2_travel_c3.json": "e61365ad46fe",
 "dialogues/R2/work/r2_work_b1.json": "3f1d159b3a47",
@@ -152,5 +152,5 @@
 "dialogues/R4/culture/r4_culture_a1.json": "ff5cc3a7fc80",
 "grammar/sense_course.json": "3c18e88e88ac"
 },
-"rev": 6
+"rev": 7
 }
