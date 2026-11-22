@@ -17,7 +17,8 @@ def main():
         i = d['id']
         if (only and i not in only) or (not only and d.get('status') != 'grok'): continue
         dst = os.path.join(OUT, i + '.md')
-        if os.path.exists(dst): continue
+        # 검수 뒤 대사가 다시 쓰였으면(편 파일이 더 새로우면) 다시 검수(2026-11-22)
+        if os.path.exists(dst) and os.path.getmtime(dst) > os.path.getmtime(f): continue
         lines = []
         for t in d['turns']:
             lines.append(f"{t['num']} {t['speaker']}: {t['es']} / {t.get('ko', '')}")
