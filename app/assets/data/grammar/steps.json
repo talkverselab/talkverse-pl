@@ -1,0 +1,65 @@
+{
+ "note": "문법 스텝 목록(순서·파일). 서버 원고로 바꿀 수 있다 — 파일이 없거나 패턴이 0 이면 앱에서 숨김(2026-11-23).",
+ "steps": [
+  {
+   "step": 1,
+   "file": "grammar/lesson1.json"
+  },
+  {
+   "step": 2,
+   "file": "grammar/lesson2.json"
+  },
+  {
+   "step": 3,
+   "file": "grammar/lesson3.json"
+  },
+  {
+   "step": 4,
+   "file": "grammar/lesson4.json"
+  },
+  {
+   "step": 5,
+   "file": "grammar/lesson5.json"
+  },
+  {
+   "step": 6,
+   "file": "grammar/lesson6.json"
+  },
+  {
+   "step": 7,
+   "file": "grammar/lesson7.json"
+  },
+  {
+   "step": 8,
+   "file": "grammar/lesson8.json"
+  },
+  {
+   "step": 9,
+   "file": "grammar/lesson9.json"
+  },
+  {
+   "step": 10,
+   "file": "grammar/lesson10.json"
+  },
+  {
+   "step": 11,
+   "file": "grammar/lesson11.json"
+  },
+  {
+   "step": 12,
+   "file": "grammar/lesson12.json"
+  },
+  {
+   "step": 13,
+   "file": "grammar/lesson13.json"
+  },
+  {
+   "step": 14,
+   "file": "grammar/lesson14.json"
+  },
+  {
+   "step": 15,
+   "file": "grammar/lesson15.json"
+  }
+ ]
+}

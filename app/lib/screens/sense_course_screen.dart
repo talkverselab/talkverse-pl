@@ -1,6 +1,7 @@
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
+import '../services/grammar_content.dart';
 import '../services/script_sync.dart';
 import 'package:video_player/video_player.dart';
 
@@ -21,9 +22,18 @@ const _kAsset = 'assets/data/grammar/sense_course.json';
 
 class SenseCourse {
   static Map<String, dynamic>? _cache;
-  static Future<Map<String, dynamic>> load() async =>
-      // loadString 은 큰 파일을 다른 isolate 에서 풀어 위젯 테스트가 멈춘다 — 바이트로 읽어 여기서 푼다.
-      _cache ??= json.decode(await ScriptSync.instance.load(_kAsset.substring('assets/data/'.length))) as Map<String, dynamic>;
+  static int _cacheRev = -1;
+  /// 서버 원고 판이 바뀌면 다시 읽고, 내용 없는 레벨은 숨긴다(2026-11-23 문법 서버 받기).
+  static Future<Map<String, dynamic>> load() async {
+    // loadString 은 큰 파일을 다른 isolate 에서 풀어 위젯 테스트가 멈춘다 — 바이트로 읽어 여기서 푼다.
+    final sync = ScriptSync.instance;
+    await sync.init();
+    if (_cache == null || _cacheRev != sync.shownRev) {
+      _cache = GrammarContent.visibleSense(json.decode(await sync.load(_kAsset.substring('assets/data/'.length))) as Map<String, dynamic>);
+      _cacheRev = sync.shownRev;
+    }
+    return _cache!;
+  }
 
   static Future<Set<String>> done() async => ((await Prefs.getInstance()).getStringList(_kDoneKey) ?? const []).toSet();
 

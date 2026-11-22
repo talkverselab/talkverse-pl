@@ -1,10 +1,8 @@
-import 'dart:convert';
 
-import '../core/embed_env.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart' show rootBundle;
 
 import '../core/theme.dart';
+import '../services/grammar_content.dart';
 import '../services/ko_reading.dart';
 import '../services/tts_service.dart';
 import '../widgets/spanish_decor.dart';
@@ -26,25 +24,11 @@ class GrammarLesson {
   int get exampleCount =>
       patterns.fold(0, (n, p) => n + ((p['examples'] as List?)?.length ?? 0));
 
-  static Future<List<GrammarLesson>> loadAll() async {
-    final out = <GrammarLesson>[];
-    for (var i = 1; i <= 20; i++) {
-      try {
-        final raw = await rootBundle.loadString(assetPath('assets/data/grammar/lesson$i.json'));
-        final d = json.decode(raw) as Map<String, dynamic>;
-        out.add(GrammarLesson(
-          (d['lesson'] as num?)?.toInt() ?? i,
-          d['title'] as String? ?? trf('문법 {0}', [i]),
-          d['subtitle'] as String? ?? '',
-          [for (final s in (d['stages'] as List? ?? const [])) Map<String, dynamic>.from(s as Map)],
-          [for (final p in (d['patterns'] as List? ?? const [])) Map<String, dynamic>.from(p as Map)],
-        ));
-      } catch (_) {
-        break;
-      }
-    }
-    return out;
-  }
+  /// 스텝 1~10 틀 + 서버 원고(2026-11-23) — [GrammarContent] 가 내용 있는 스텝만 준다.
+  static Future<List<GrammarLesson>> loadAll() async => [
+        for (final st in await GrammarContent.load())
+          GrammarLesson(st.number, st.title.isEmpty ? trf('문법 {0}', [st.number]) : st.title, st.subtitle, st.stages, st.patterns),
+      ];
 }
 
 /// 문법 — 강의 목록.

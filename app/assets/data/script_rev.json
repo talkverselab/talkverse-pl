@@ -150,7 +150,9 @@
 "dialogues/R3/work/r3_work_b6.json": "7566dc3d0050",
 "dialogues/R3/work/r3_work_b7.json": "fd352702dfbb",
 "dialogues/R4/culture/r4_culture_a1.json": "ff5cc3a7fc80",
-"grammar/sense_course.json": "3c18e88e88ac"
+"grammar/lesson1.json": "e96c5a151048",
+"grammar/sense_course.json": "3c18e88e88ac",
+"grammar/steps.json": "f5374d35225b"
 },
-"rev": 7
+"rev": 8
 }
