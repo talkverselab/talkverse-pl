@@ -9,6 +9,7 @@ import 'about_screen.dart';
 import 'alphabet_screen.dart';
 import 'chunk_search_screen.dart';
 import 'conversation_screen.dart';
+import 'curriculum_screen.dart';
 import 'sense_course_screen.dart';
 import 'word_quiz_screen.dart';
 import 'dialogue_screen.dart';
@@ -229,6 +230,8 @@ class HomeScreen extends StatelessWidget {
                 ),
                 const SizedBox(height: 8),
                 const _TodayMission(),
+                const SizedBox(height: 12),
+                const CurriculumHomeCard(), // 토크버스 커리큘럼(2026-11-22, 전 언어 공통) — 회화 메뉴 위
                 const SizedBox(height: 22),
                 Row(
                   children: [
