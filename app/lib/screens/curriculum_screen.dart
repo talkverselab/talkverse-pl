@@ -333,7 +333,8 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
         ),
       ],
       const SizedBox(height: 10),
-      Row(children: [
+      // 좁은 칸(아이패드 분할 왼쪽 300)에서 넘치지 않게 Wrap(일본어앱은 Row — mn c774c05 발견, 11-22)
+      Wrap(runSpacing: 4, crossAxisAlignment: WrapCrossAlignment.center, children: [
         for (final n in const [3, 5, 10])
           Padding(
             padding: const EdgeInsets.only(right: 6),
@@ -348,7 +349,6 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
               }),
             ),
           ),
-        const Spacer(),
         TextButton.icon(
           onPressed: () => setState(() => _picked.addAll(recommend(list, passed, _picked, _pickCount))),
           icon: const Icon(Icons.auto_awesome, size: 16),
