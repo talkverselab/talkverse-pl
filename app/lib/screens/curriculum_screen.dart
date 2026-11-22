@@ -1,500 +1,518 @@
-import 'dart:async';
-import 'dart:math';
-
 import 'package:flutter/material.dart';
 
 import '../core/l10n.dart';
 import '../core/pane.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
-import '../services/curriculum.dart';
+import '../services/curriculum_service.dart';
 import '../services/dialogue_service.dart';
 import '../services/learner_prefs.dart';
 import '../services/tts_service.dart';
+import '../widgets/spanish_decor.dart';
 
-/// 토크버스 커리큘럼 메뉴(2026-11-22, 전 언어 공통 기준 `~/talkverse/CURRICULUM_SPEC.md`).
-/// 레벨 고르기 → 다이얼로그 3·5·10편 고르기(코스) → 편마다 듣기·따라 말하기·확인 문제 → 복습(1·3·7일) →
-/// 코스 시험 80% 이상 통과 → 다음 코스. 기존 화면은 건드리지 않는 새 메뉴.
+/// 토크버스 커리큘럼 — 전 언어 공통 기준(`~/talkverse/CURRICULUM_SPEC.md`, 2026-11-22). 일본어앱이 기준 구현.
+/// 레벨 고르기 → 다이얼로그 고르기(3·5·10) → 편마다 듣기·확인 문제 → 코스 시험(80% 이상 통과) → 다음 코스. 하루 분량·복습.
 class CurriculumScreen extends StatefulWidget {
   const CurriculumScreen({super.key});
-
   @override
   State<CurriculumScreen> createState() => _CurriculumScreenState();
 }
 
 class _CurriculumScreenState extends State<CurriculumScreen> {
-  CurriculumState? _s;
-  bool _pickLevel = false;
-  bool _confirmNew = false;
-  int _size = 5;
+  final _svc = CurriculumService.instance;
+  bool _loading = true;
+  bool _picking = false; // 다이얼로그 고르는 중
+  bool _confirmNew = false; // 「지금 코스를 버릴까요?」 칸
+  bool _levelPick = false;
+  int _pickCount = 5;
   final Set<String> _picked = {};
 
-  String get _today => Curriculum.day(DateTime.now());
-  DialogueService get _ds => DialogueService.instance;
+  CurriculumState get _st => _svc.state;
 
   @override
   void initState() {
     super.initState();
-    _load();
-  }
-
-  Future<void> _load() async {
-    await _ds.ensureLoaded();
-    final s = await Curriculum.load();
-    Curriculum.rollDay(s, _today);
-    if (!mounted) return;
-    setState(() {
-      _s = s;
-      _pickLevel = s.level == null;
+    _svc.ensureLoaded().then((_) {
+      if (!mounted) return;
+      setState(() {
+        _loading = false;
+        _levelPick = _st.level == null;
+        _picking = _st.level != null && _st.course == null;
+      });
     });
   }
 
-  Future<void> _save() async {
-    final s = _s!;
-    final review = Curriculum.dueReviews(s.review, _today).length;
-    if (review == 0 && s.newDone >= Curriculum.newTarget(s)) Curriculum.markDayDone(s, _today);
-    await Curriculum.save(s);
-    if (mounted) setState(() {});
+  Future<void> _setLevel(String lv) async {
+    _st.level = lv;
+    await _svc.save();
+    setState(() {
+      _levelPick = false;
+      _picked.clear();
+      _picking = _st.course == null;
+    });
   }
 
-  List<Dialogue> _levelDialogues(String level) => _ds.list(region: level);
-
-  // ── 동작 ──
-
-  void _chooseLevel(String level) {
-    final s = _s!;
+  Future<void> _startCourse() async {
+    await _svc.startCourse(_picked.toList());
     setState(() {
-      if (s.level != level && s.course != null && s.course!.passedAt == null) {
-        _confirmNew = false;
-      }
-      s.level = level;
-      _pickLevel = false;
+      _picking = false;
       _picked.clear();
     });
-    _save();
-  }
-
-  void _recommend() {
-    final s = _s!;
-    setState(() {
-      final ids = Curriculum.recommend(_levelDialogues(s.level!), s.passedDialogues.toSet(), _size);
-      _picked
-        ..clear()
-        ..addAll(ids);
-    });
-  }
-
-  void _startCourse() {
-    final s = _s!;
-    final order = {for (final (i, d) in _levelDialogues(s.level!).indexed) d.id: i};
-    final ids = _picked.toList()..sort((a, b) => (order[a] ?? 0).compareTo(order[b] ?? 0));
-    s.course = CurriculumCourse(id: '${s.level}-${DateTime.now().millisecondsSinceEpoch}', dialogueIds: ids);
-    _picked.clear();
-    _confirmNew = false;
-    _save();
-  }
-
-  void _dropCourse() {
-    setState(() {
-      _s!.course = null;
-      _confirmNew = false;
-    });
-    _save();
   }
 
   Future<void> _practice(Dialogue d) async {
-    final s = _s!;
-    final res = await openFull<List<(CurriculumQuestion, bool)>>(context, (_) => _PracticeScreen(dialogue: d, pool: _levelDialogues(d.region)));
-    if (res == null || !mounted) return;
-    final c = s.course;
-    if (c != null && !c.practiced.contains(d.id)) {
-      c.practiced.add(d.id);
-      s.newDone++;
-    }
-    for (final t in d.turns) {
-      if (t.tl.trim().isNotEmpty && t.ko.trim().isNotEmpty) Curriculum.addToQueue(s.review, Curriculum.lineId(d, t), _today);
-    }
-    for (final (q, ok) in res) {
-      if (!ok) Curriculum.addToQueue(s.review, q.lineId, _today, wrong: true);
-    }
-    await _save();
-  }
-
-  Future<void> _review() async {
-    final s = _s!;
-    final due = Curriculum.dueReviews(s.review, _today)..sort((a, b) => a.due.compareTo(b.due));
-    final female = LearnerPrefs.isFemale;
-    final rnd = Random();
-    final qs = <CurriculumQuestion>[];
-    for (final r in due) {
-      if (qs.length >= Curriculum.maxReviewPerSession) break;
-      final parts = r.lineId.split('#');
-      final d = _ds.byId(parts.first);
-      final t = d?.turns.where((t) => '${t.num}' == parts.last).firstOrNull;
-      if (d == null || t == null) {
-        s.review.removeWhere((x) => x.lineId == r.lineId); // 원고에서 빠진 줄
-        continue;
-      }
-      final q = Curriculum.questionForLine(d, t, female: female, pool: _levelDialogues(d.region), rnd: rnd);
-      if (q != null) qs.add(q);
-    }
-    if (qs.isEmpty) {
-      await _save();
-      return;
-    }
-    final res = await openFull<List<(CurriculumQuestion, bool)>>(context, (_) => _QuizScreen(title: tr('오늘 복습'), questions: qs));
-    if (res == null || !mounted) return;
-    for (final (q, ok) in res) {
-      final i = s.review.indexWhere((x) => x.lineId == q.lineId);
-      if (i < 0) continue;
-      final next = Curriculum.answerReview(s.review[i], ok, _today);
-      if (next == null) {
-        s.review.removeAt(i);
-      } else {
-        s.review[i] = next;
-      }
-      s.reviewDone++;
-    }
-    await _save();
+    await openFull(context, (_) => CurriculumPracticeScreen(dialogue: d));
+    if (mounted) setState(() {});
   }
 
   Future<void> _exam() async {
-    final s = _s!;
-    final c = s.course!;
-    final female = LearnerPrefs.isFemale;
-    final rnd = Random();
-    final per = Curriculum.examPerDialogue(c.dialogueIds.length);
-    final qs = <CurriculumQuestion>[];
-    for (final id in c.dialogueIds) {
-      final d = _ds.byId(id);
-      if (d == null) continue;
-      qs.addAll(Curriculum.questionsFor(d, female: female, pool: _levelDialogues(d.region), limit: per, rnd: rnd));
-    }
-    qs.shuffle(rnd);
-    if (qs.length > Curriculum.maxExamQuestions) qs.removeRange(Curriculum.maxExamQuestions, qs.length);
-    final res = await openFull<List<(CurriculumQuestion, bool)>>(context, (_) => _QuizScreen(title: tr('코스 시험'), questions: qs, exam: true));
+    final c = _st.course!;
+    final ds = [for (final id in c.dialogueIds) DialogueService.instance.byId(id)].whereType<Dialogue>().toList();
+    final per = examPerDialogue(ds.length);
+    final seed = DateTime.now().millisecondsSinceEpoch;
+    final qs = [for (final d in ds) ...buildQuestions(d, limit: per, pool: ds, seed: seed, female: LearnerPrefs.isFemale)]..shuffle();
+    final res = await openFull<QuizResult>(context, (_) => CurriculumQuizScreen(title: tr('코스 시험'), questions: qs.take(30).toList(), mode: QuizMode.exam));
     if (res == null || !mounted) return;
-    final correct = res.where((e) => e.$2).length;
-    final score = Curriculum.score(correct, res.length);
-    c.examScores.add(score);
-    if (Curriculum.passed(score)) {
-      c.passedAt = _today;
-      for (final id in c.dialogueIds) {
-        if (!s.passedDialogues.contains(id)) s.passedDialogues.add(id);
-      }
-      // 레벨의 편을 모두 통과하면 다음 레벨
-      final lv = s.level!;
-      if (_levelDialogues(lv).every((d) => s.passedDialogues.contains(d.id))) {
-        final regions = _ds.regions;
-        final i = regions.indexOf(lv);
-        if (i >= 0 && i + 1 < regions.length) s.level = regions[i + 1];
-      }
-    } else {
-      // 틀린 편만 다시 연습
-      final wrongDs = res.where((e) => !e.$2).map((e) => e.$1.dialogueId).toSet();
-      c.practiced.removeWhere(wrongDs.contains);
+    final passed = _st.recordExam(res.correct, res.total, res.wrongDialogues, _svc.today);
+    await _svc.save();
+    if (!mounted) return;
+    setState(() {});
+    await showDialog<void>(
+      context: context,
+      builder: (ctx) => AlertDialog(
+        title: Text(passed ? tr('코스 통과!') : tr('조금만 더')),
+        content: Text(passed
+            ? trf('{0}점 — 80점을 넘었어요. 다음 코스를 골라요.', [scorePercent(res.correct, res.total)])
+            : trf('{0}점 — 80점이 넘어야 통과예요. 틀린 편만 다시 연습하고 시험을 봐요.', [scorePercent(res.correct, res.total)])),
+        actions: [TextButton(onPressed: () => Navigator.pop(ctx), child: Text(tr('확인')))],
+      ),
+    );
+    if (passed && mounted) {
+      setState(() {
+        _st.course = null;
+        _picking = true;
+      });
+      await _svc.save();
     }
-    for (final (q, ok) in res) {
-      if (!ok) Curriculum.addToQueue(s.review, q.lineId, _today, wrong: true);
-    }
-    await _save();
   }
 
-  // ── 화면 ──
+  Future<void> _review() async {
+    final due = _st.dueReview(_svc.today).take(20).toList();
+    final qs = <CurQuestion>[];
+    final seed = DateTime.now().millisecondsSinceEpoch;
+    for (final r in due) {
+      final d = DialogueService.instance.byId(r.dialogueId);
+      if (d == null) continue;
+      qs.addAll(buildQuestions(d, limit: 1, pool: _svc.levelList(d.region), seed: seed, onlyTurns: {r.turn}, female: LearnerPrefs.isFemale));
+    }
+    if (qs.isEmpty) {
+      // 원고가 바뀌어 줄이 없어진 항목은 대기열에서 뺀다
+      _st.review.removeWhere((r) => due.contains(r));
+      await _svc.save();
+      setState(() {});
+      return;
+    }
+    await openFull<QuizResult>(context, (_) => CurriculumQuizScreen(title: tr('오늘 복습'), questions: qs, mode: QuizMode.review));
+    if (mounted) setState(() {});
+  }
 
   @override
   Widget build(BuildContext context) {
-    final s = _s;
     return Scaffold(
-      backgroundColor: AppColors.calDeep,
-      appBar: AppBar(title: Text(tr('토크버스 커리큘럼')), backgroundColor: AppColors.cal, foregroundColor: AppColors.tinta, elevation: 0),
-      body: s == null
+      backgroundColor: AppColors.washi,
+      appBar: AppBar(
+        title: Text(tr('토크버스 커리큘럼'), style: const TextStyle(color: AppColors.sumi, fontWeight: FontWeight.w800, fontSize: 16)),
+        actions: [
+          if (!_loading && _st.level != null && !_levelPick)
+            TextButton(
+              onPressed: () => setState(() => _levelPick = true),
+              child: Text('${_st.level} ${tr(DialogueService.levelKo[_st.level] ?? '')}', style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.beni)),
+            ),
+        ],
+      ),
+      body: _loading
           ? const Center(child: CircularProgressIndicator())
           : ListView(
-              padding: EdgeInsets.fromLTRB(16, 12, 16, 24 + bottomInset(context)),
-              children: _pickLevel || s.level == null ? _levelPicker(s) : _courseHome(s),
+              padding: EdgeInsets.fromLTRB(16, 8, 16, 24 + bottomInset(context)),
+              children: _levelPick ? _levelPicker() : [_todayCard(), const SizedBox(height: 12), ..._courseBody()],
             ),
     );
   }
 
-  List<Widget> _levelPicker(CurriculumState s) {
-    final regions = _ds.regions;
+  // ── 레벨 고르기 ──
+  List<Widget> _levelPicker() {
+    final lowest = DialogueService.levels.firstWhere((l) => DialogueService.instance.count(l) > 0, orElse: () => 'R1');
     return [
-      Text(tr('회화 레벨을 고르세요'), style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: AppColors.tinta)),
+      Text(tr('회화 레벨을 골라요'), style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: AppColors.sumi)),
       const SizedBox(height: 4),
-      Text(tr('처음이면 가장 낮은 레벨부터 권해요'), style: const TextStyle(fontSize: 13, color: AppColors.tintaLight)),
+      Text(tr('처음이면 가장 낮은 레벨부터 권해요. 문법 레벨과는 따로예요.'), style: const TextStyle(fontSize: 12.5, color: AppColors.gualdaDeep)),
       const SizedBox(height: 12),
-      for (final (i, r) in regions.indexed)
-        Card(
-          color: AppColors.cal,
-          elevation: 0,
-          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12), side: BorderSide(color: s.level == r ? AppColors.rojo : AppColors.gualda)),
-          child: ListTile(
-            title: Text('$r · ${tr(DialogueService.levelKo[r] ?? r)}', style: const TextStyle(fontWeight: FontWeight.w700)),
-            subtitle: Text(trf('{0}편 · 통과 {1}', [_ds.count(r), _levelDialogues(r).where((d) => s.passedDialogues.contains(d.id)).length])),
-            trailing: (s.level == null && i == 0) ? Chip(label: Text(tr('추천'))) : const Icon(Icons.chevron_right),
-            onTap: () => _chooseLevel(r),
-          ),
-        ),
-    ];
-  }
-
-  Widget _box({required Widget child}) => Container(
-        padding: const EdgeInsets.all(14),
-        margin: const EdgeInsets.only(bottom: 12),
-        decoration: BoxDecoration(color: AppColors.cal, borderRadius: BorderRadius.circular(14), border: Border.all(color: AppColors.gualda)),
-        child: child,
-      );
-
-  List<Widget> _courseHome(CurriculumState s) {
-    final lv = s.level!;
-    final due = Curriculum.dueReviews(s.review, _today).length;
-    final target = Curriculum.newTarget(s);
-    final newLeft = max(0, target - s.newDone);
-    final total = s.reviewDone + due + target;
-    final done = s.reviewDone + min(s.newDone, target);
-    final finished = due == 0 && newLeft == 0;
-    return [
-      _box(
-        child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-          Row(children: [
-            Expanded(child: Text(trf('{0} · {1}', [lv, tr(DialogueService.levelKo[lv] ?? lv)]), style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800, color: AppColors.tinta))),
-            TextButton(onPressed: () => setState(() => _pickLevel = true), child: Text(tr('레벨 바꾸기'))),
-          ]),
-          Text(finished ? tr('오늘 분량 끝') : trf('오늘: 복습 {0} · 새 편 {1}', [due, newLeft]),
-              style: TextStyle(fontSize: 14, fontWeight: FontWeight.w700, color: finished ? AppColors.oliva : AppColors.rojo)),
-          const SizedBox(height: 8),
-          ClipRRect(borderRadius: BorderRadius.circular(3), child: LinearProgressIndicator(value: total == 0 ? 1 : done / total, minHeight: 6, color: AppColors.rojo, backgroundColor: AppColors.gualda)),
-          const SizedBox(height: 6),
-          Text(trf('연속 {0}일', [s.streakCount]), style: const TextStyle(fontSize: 12, color: AppColors.tintaLight)),
-          const SizedBox(height: 8),
-          Wrap(spacing: 6, children: [
-            for (final (k, label) in [('light', tr('가볍게')), ('normal', tr('보통')), ('focus', tr('집중'))])
-              ChoiceChip(
-                label: Text('$label · ${trf('새 편 {0}', [Curriculum.goals[k]])}'),
-                selected: s.dailyGoal == k,
-                onSelected: (_) {
-                  s.dailyGoal = k;
-                  _save();
-                },
+      for (final lv in DialogueService.levels)
+        if (DialogueService.instance.count(lv) > 0)
+          _card(
+            onTap: () => _setLevel(lv),
+            selected: _st.level == lv,
+            child: Row(children: [
+              TileBadge(text: lv, size: 40, color: AppColors.beni),
+              const SizedBox(width: 12),
+              Expanded(
+                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  Text(tr(DialogueService.levelKo[lv] ?? lv), style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.sumi)),
+                  Text(
+                    trf('{0}편 · 통과 {1}', [DialogueService.instance.count(lv), _svc.levelList(lv).where((d) => _st.passedDialogues.contains(d.id)).length]),
+                    style: const TextStyle(fontSize: 12, color: AppColors.gualdaDeep),
+                  ),
+                ]),
               ),
-          ]),
-          if (due > 0) ...[
-            const SizedBox(height: 10),
-            SizedBox(width: double.infinity, child: FilledButton.icon(onPressed: _review, icon: const Icon(Icons.replay), label: Text(trf('복습 시작 ({0})', [min(due, Curriculum.maxReviewPerSession)])))),
-          ],
-        ]),
-      ),
-      if (s.course == null) ..._coursePicker(s) else ..._courseView(s),
-    ];
-  }
-
-  List<Widget> _coursePicker(CurriculumState s) {
-    final list = _levelDialogues(s.level!);
-    final passed = s.passedDialogues.toSet();
-    return [
-      Text(tr('코스 만들기 — 연습할 다이얼로그를 고르세요'), style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.tinta)),
-      const SizedBox(height: 8),
-      Row(children: [
-        for (final n in Curriculum.courseSizes)
-          Padding(
-            padding: const EdgeInsets.only(right: 6),
-            child: ChoiceChip(label: Text(trf('{0}편', [n])), selected: _size == n, onSelected: (_) => setState(() {
-                  _size = n;
-                  if (_picked.length > n) _picked.removeAll(_picked.skip(n).toList());
-                })),
-          ),
-        const Spacer(),
-        TextButton(onPressed: _recommend, child: Text(tr('추천으로 채우기'))),
-      ]),
-      const SizedBox(height: 4),
-      for (final d in list)
-        CheckboxListTile(
-          dense: true,
-          value: _picked.contains(d.id),
-          onChanged: (v) => setState(() {
-            if (v == true && _picked.length < _size) {
-              _picked.add(d.id);
-            } else {
-              _picked.remove(d.id);
-            }
-          }),
-          title: Text('${d.emoji} ${d.title}', style: const TextStyle(fontSize: 14)),
-          subtitle: Text('${tr(DialogueService.islandKo[d.island] ?? d.island)}${passed.contains(d.id) ? ' · ✓ ${tr('통과')}' : ''}', style: const TextStyle(fontSize: 12)),
-        ),
-      const SizedBox(height: 8),
-      FilledButton(
-        onPressed: _picked.length == _size ? _startCourse : null,
-        child: Text(trf('코스 시작 ({0}/{1})', [_picked.length, _size])),
-      ),
-    ];
-  }
-
-  List<Widget> _courseView(CurriculumState s) {
-    final c = s.course!;
-    final passedNow = c.passedAt != null;
-    return [
-      Row(children: [
-        Expanded(child: Text(tr('지금 코스'), style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.tinta))),
-        Text(trf('연습 {0}/{1}', [c.practiced.where(c.dialogueIds.contains).length, c.dialogueIds.length]), style: const TextStyle(fontSize: 12, color: AppColors.tintaLight)),
-      ]),
-      const SizedBox(height: 6),
-      for (final id in c.dialogueIds)
-        if (_ds.byId(id) case final d?)
-          Card(
-            elevation: 0,
-            color: AppColors.cal,
-            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12), side: const BorderSide(color: AppColors.gualda)),
-            child: ListTile(
-              leading: Text(d.emoji, style: const TextStyle(fontSize: 22)),
-              title: Text(d.title, style: const TextStyle(fontWeight: FontWeight.w600)),
-              subtitle: Text(c.practiced.contains(id) ? '✓ ${tr('연습 끝')}' : tr('연습하기')),
-              trailing: Icon(c.practiced.contains(id) ? Icons.check_circle : Icons.play_circle, color: c.practiced.contains(id) ? AppColors.oliva : AppColors.rojo),
-              onTap: () => _practice(d),
-            ),
-          ),
-      const SizedBox(height: 8),
-      if (c.examScores.isNotEmpty)
-        Padding(
-          padding: const EdgeInsets.only(bottom: 8),
-          child: Text(trf('시험 점수: {0}', [c.examScores.map((e) => '$e%').join(' · ')]), style: const TextStyle(fontSize: 13, color: AppColors.tintaLight)),
-        ),
-      if (passedNow)
-        _box(
-          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-            Text('🎉 ${tr('코스 통과!')}', style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w800, color: AppColors.oliva)),
-            const SizedBox(height: 8),
-            FilledButton(onPressed: _dropCourse, child: Text(tr('다음 코스 고르기'))),
-          ]),
-        )
-      else if (c.allPracticed)
-        FilledButton.icon(onPressed: _exam, icon: const Icon(Icons.flag), label: Text(trf('코스 시험 (통과 {0}%)', [Curriculum.passPercent])))
-      else
-        Text(tr('모든 편을 연습하면 코스 시험이 열려요'), style: const TextStyle(fontSize: 13, color: AppColors.tintaLight)),
-      if (!passedNow) ...[
-        const SizedBox(height: 16),
-        if (!_confirmNew)
-          OutlinedButton(onPressed: () => setState(() => _confirmNew = true), child: Text(tr('새 코스 시작')))
-        else
-          _box(
-            child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Text(tr('지금 코스를 그만두고 새로 고를까요? 연습 기록과 복습은 남아요.'), style: const TextStyle(fontSize: 14)),
-              const SizedBox(height: 8),
-              Row(children: [
-                TextButton(onPressed: () => setState(() => _confirmNew = false), child: Text(tr('계속하기'))),
-                const Spacer(),
-                FilledButton(onPressed: _dropCourse, child: Text(tr('그만두고 새로'))),
-              ]),
+              if (_st.level == null && lv == lowest) _pill(tr('추천'), AppColors.oliva),
             ]),
           ),
+    ];
+  }
+
+  // ── 오늘 분량 ──
+  Widget _todayCard() {
+    final today = _svc.today;
+    final due = _st.dueReview(today).length;
+    final newLeft = _st.newLeft(today);
+    final doneNew = _st.todayDay == today ? _st.todayNew : 0;
+    final doneRev = _st.todayDay == today ? _st.todayReview : 0;
+    final total = doneNew + doneRev + due + newLeft;
+    final done = _st.dayDone(today);
+    final streak = _st.streakShown(today);
+    return _card(
+      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        Row(children: [
+          Text(done ? tr('오늘 분량 끝') : tr('오늘 분량'), style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.sumi, fontSize: 15)),
+          const Spacer(),
+          if (streak > 0) _pill(trf('🔥 {0}일 연속', [streak]), AppColors.beni),
+        ]),
+        const SizedBox(height: 6),
+        Text(trf('오늘: 복습 {0} · 새 편 {1}', [due, newLeft]), style: const TextStyle(fontSize: 13, color: AppColors.sumiLight)),
+        const SizedBox(height: 8),
+        ClipRRect(
+          borderRadius: BorderRadius.circular(4),
+          child: LinearProgressIndicator(
+            value: total == 0 ? 1 : (doneNew + doneRev) / total,
+            minHeight: 6,
+            backgroundColor: AppColors.gualda,
+            color: AppColors.beni,
+          ),
+        ),
+        const SizedBox(height: 10),
+        Row(children: [
+          Text(tr('하루 목표'), style: const TextStyle(fontSize: 12, color: AppColors.gualdaDeep)),
+          const SizedBox(width: 8),
+          Expanded(
+            child: SegmentedButton<int>(
+              showSelectedIcon: false,
+              style: SegmentedButton.styleFrom(visualDensity: VisualDensity.compact, textStyle: const TextStyle(fontSize: 11.5, fontWeight: FontWeight.w700)),
+              segments: [
+                ButtonSegment(value: 1, label: Text(tr('가볍게'))),
+                ButtonSegment(value: 2, label: Text(tr('보통'))),
+                ButtonSegment(value: 3, label: Text(tr('집중'))),
+              ],
+              selected: {_st.dailyGoal},
+              onSelectionChanged: (s) async {
+                _st.dailyGoal = s.first;
+                await _svc.save();
+                setState(() {});
+              },
+            ),
+          ),
+        ]),
+        if (due > 0) ...[
+          const SizedBox(height: 10),
+          SizedBox(
+            width: double.infinity,
+            child: FilledButton.icon(
+              style: FilledButton.styleFrom(backgroundColor: AppColors.beni),
+              onPressed: _review,
+              icon: const Icon(Icons.replay, size: 18),
+              label: Text(trf('복습 {0}줄 시작', [due])),
+            ),
+          ),
+        ],
+      ]),
+    );
+  }
+
+  // ── 코스 ──
+  List<Widget> _courseBody() {
+    final c = _st.course;
+    if (_confirmNew) {
+      return [
+        _card(
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Text(tr('지금 코스를 그만두고 새로 고를까요?'), style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.sumi)),
+            const SizedBox(height: 4),
+            Text(tr('연습한 표시와 시험 점수는 사라져요. 통과한 편과 복습 줄은 남아요.'), style: const TextStyle(fontSize: 12.5, color: AppColors.gualdaDeep)),
+            const SizedBox(height: 10),
+            Row(children: [
+              OutlinedButton(onPressed: () => setState(() => _confirmNew = false), child: Text(tr('계속하기'))),
+              const SizedBox(width: 8),
+              FilledButton(
+                style: FilledButton.styleFrom(backgroundColor: AppColors.beni),
+                onPressed: () async {
+                  _st.course = null;
+                  await _svc.save();
+                  setState(() {
+                    _confirmNew = false;
+                    _picking = true;
+                  });
+                },
+                child: Text(tr('새로 고르기')),
+              ),
+            ]),
+          ]),
+        ),
+      ];
+    }
+    if (_picking || c == null) return _picker();
+    final ds = [for (final id in c.dialogueIds) DialogueService.instance.byId(id)].whereType<Dialogue>().toList();
+    final lv = _st.level!;
+    return [
+      Row(children: [
+        Text(trf('지금 코스 · {0}편', [ds.length]), style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.sumi, fontSize: 15)),
+        const Spacer(),
+        TextButton(onPressed: () => setState(() => _confirmNew = true), child: Text(tr('새 코스'))),
+      ]),
+      Text(trf('연습 {0}/{1}{2}', [c.practiced.length, ds.length, c.examScores.isEmpty ? '' : ' · ${trf('지난 시험 {0}점', [c.examScores.last])}']),
+          style: const TextStyle(fontSize: 12, color: AppColors.gualdaDeep)),
+      const SizedBox(height: 8),
+      for (final d in ds)
+        _card(
+          onTap: () => _practice(d),
+          child: Row(children: [
+            Text(d.emoji, style: const TextStyle(fontSize: 22)),
+            const SizedBox(width: 10),
+            Expanded(
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Text(d.title, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700, color: AppColors.sumi)),
+                Text('${tr(DialogueService.islandKo[d.island] ?? d.island)} · ${trf('{0}줄', [d.turns.length])}', style: const TextStyle(fontSize: 12, color: AppColors.gualdaDeep)),
+              ]),
+            ),
+            if (c.practiced.contains(d.id)) const Icon(Icons.check_circle, color: AppColors.oliva) else _pill(tr('연습'), AppColors.beni),
+          ]),
+        ),
+      const SizedBox(height: 8),
+      SizedBox(
+        width: double.infinity,
+        child: FilledButton.icon(
+          style: FilledButton.styleFrom(backgroundColor: AppColors.sumi, padding: const EdgeInsets.symmetric(vertical: 12)),
+          onPressed: c.allPracticed && ds.isNotEmpty ? _exam : null,
+          icon: const Icon(Icons.flag, size: 18),
+          label: Text(c.allPracticed ? tr('코스 시험 보기 (80% 이상 통과)') : tr('모든 편을 연습하면 시험이 열려요')),
+        ),
+      ),
+      if (_svc.levelDone(lv) && _svc.nextLevel(lv) != null) ...[
+        const SizedBox(height: 12),
+        _card(
+          onTap: () => _setLevel(_svc.nextLevel(lv)!),
+          child: Text(trf('{0} 편을 모두 통과했어요 → {1} 로', [lv, _svc.nextLevel(lv)!]), style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.oliva)),
+        ),
       ],
     ];
   }
+
+  List<Widget> _picker() {
+    final lv = _st.level!;
+    final list = _svc.levelList(lv);
+    final passed = _st.passedDialogues.toSet();
+    final doneLevel = _svc.levelDone(lv);
+    final next = _svc.nextLevel(lv);
+    return [
+      Text(tr('다이얼로그 고르기'), style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.sumi, fontSize: 15)),
+      const SizedBox(height: 2),
+      Text(tr('이 편들로 연습하고, 코스 시험에서 80% 이상이면 다음 코스로 넘어가요.'), style: const TextStyle(fontSize: 12.5, color: AppColors.gualdaDeep)),
+      if (doneLevel && next != null) ...[
+        const SizedBox(height: 8),
+        _card(
+          onTap: () => _setLevel(next),
+          child: Text(trf('{0} 편을 모두 통과했어요 → {1} 로', [lv, next]), style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.oliva)),
+        ),
+      ],
+      const SizedBox(height: 10),
+      Row(children: [
+        for (final n in const [3, 5, 10])
+          Padding(
+            padding: const EdgeInsets.only(right: 6),
+            child: ChoiceChip(
+              label: Text(trf('{0}편', [n])),
+              selected: _pickCount == n,
+              onSelected: (_) => setState(() {
+                _pickCount = n;
+                while (_picked.length > n) {
+                  _picked.remove(_picked.last);
+                }
+              }),
+            ),
+          ),
+        const Spacer(),
+        TextButton.icon(
+          onPressed: () => setState(() => _picked.addAll(recommend(list, passed, _picked, _pickCount))),
+          icon: const Icon(Icons.auto_awesome, size: 16),
+          label: Text(tr('추천으로 채우기')),
+        ),
+      ]),
+      const SizedBox(height: 6),
+      SizedBox(
+        width: double.infinity,
+        child: FilledButton(
+          style: FilledButton.styleFrom(backgroundColor: AppColors.beni, padding: const EdgeInsets.symmetric(vertical: 12)),
+          onPressed: _picked.isEmpty ? null : _startCourse,
+          child: Text(trf('{0}/{1}편으로 코스 시작', [_picked.length, _pickCount])),
+        ),
+      ),
+      const SizedBox(height: 10),
+      for (final d in list)
+        _card(
+          selected: _picked.contains(d.id),
+          onTap: () => setState(() {
+            if (_picked.contains(d.id)) {
+              _picked.remove(d.id);
+            } else if (_picked.length < _pickCount) {
+              _picked.add(d.id);
+            }
+          }),
+          child: Row(children: [
+            Icon(_picked.contains(d.id) ? Icons.check_box : Icons.check_box_outline_blank, color: _picked.contains(d.id) ? AppColors.beni : AppColors.gualdaDeep),
+            const SizedBox(width: 8),
+            Text(d.emoji, style: const TextStyle(fontSize: 20)),
+            const SizedBox(width: 8),
+            Expanded(
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Text(d.title, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontWeight: FontWeight.w700, color: AppColors.sumi)),
+                Text('${tr(DialogueService.islandKo[d.island] ?? d.island)} · ${trf('{0}줄', [d.turns.length])}', style: const TextStyle(fontSize: 12, color: AppColors.gualdaDeep)),
+              ]),
+            ),
+            if (passed.contains(d.id)) _pill(tr('통과'), AppColors.oliva),
+          ]),
+        ),
+    ];
+  }
 }
 
-/// 편 연습: 1 듣기·읽기(줄마다 뜻) → 2 따라 말하기(선택, 줄 반복) → 3 확인 문제.
-class _PracticeScreen extends StatefulWidget {
+Widget _card({required Widget child, VoidCallback? onTap, bool selected = false}) => Padding(
+      padding: const EdgeInsets.only(bottom: 8),
+      child: Material(
+        color: selected ? AppColors.calDeep : AppColors.washi,
+        borderRadius: BorderRadius.circular(12),
+        child: InkWell(
+          borderRadius: BorderRadius.circular(12),
+          onTap: onTap,
+          child: Container(
+            padding: const EdgeInsets.all(12),
+            decoration: BoxDecoration(
+              borderRadius: BorderRadius.circular(12),
+              border: Border.all(color: selected ? AppColors.beni : AppColors.gualda, width: selected ? 1.5 : 1),
+            ),
+            child: child,
+          ),
+        ),
+      ),
+    );
+
+Widget _pill(String text, Color color) => Container(
+      padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+      decoration: BoxDecoration(color: color.withValues(alpha: 0.1), borderRadius: BorderRadius.circular(20)),
+      child: Text(text, style: TextStyle(fontSize: 11, fontWeight: FontWeight.w800, color: color)),
+    );
+
+/// 편 하나 연습: ① 듣기·읽기(전체 재생·줄마다 뜻) ② 따라 말하기(줄을 눌러 반복 듣기, 채점 없음) ③ 확인 문제.
+class CurriculumPracticeScreen extends StatefulWidget {
   final Dialogue dialogue;
-  final List<Dialogue> pool;
-  const _PracticeScreen({required this.dialogue, required this.pool});
-
+  const CurriculumPracticeScreen({super.key, required this.dialogue});
   @override
-  State<_PracticeScreen> createState() => _PracticeScreenState();
+  State<CurriculumPracticeScreen> createState() => _CurriculumPracticeScreenState();
 }
 
-class _PracticeScreenState extends State<_PracticeScreen> {
+class _CurriculumPracticeScreenState extends State<CurriculumPracticeScreen> {
   bool _showKo = true;
-  int _playing = -1;
-  int _session = 0;
+  int? _playing;
+  bool _stop = false;
 
-  bool get _female => LearnerPrefs.isFemale;
+  Dialogue get d => widget.dialogue;
 
   @override
   void dispose() {
-    _session++;
+    _stop = true;
     TtsService.instance.stop();
     super.dispose();
   }
 
-  Future<void> _say(DialogueTurn t) async {
-    final text = LearnerPrefs.fill(t.textFor(_female));
-    await TtsService.instance.speakAs(text, gender: widget.dialogue.voiceGender(t.speaker));
-    // 녹음이 없는 줄 = 기기 TTS(11-22 전 언어 지시). 끝날 때까지 기다림(최대 20초)
-    for (var i = 0; i < 100 && TtsService.instance.isSpeaking(text); i++) {
-      await Future.delayed(const Duration(milliseconds: 200));
+  Future<void> _playAll() async {
+    _stop = false;
+    for (final t in d.turns) {
+      if (_stop || !mounted) break;
+      setState(() => _playing = t.num);
+      await _speakTurn(d, t);
     }
+    if (mounted) setState(() => _playing = null);
   }
 
-  Future<void> _playFrom(int start, {int repeat = 1, bool single = false}) async {
-    final my = ++_session;
-    final turns = widget.dialogue.turns;
-    for (var i = start; i < turns.length; i++) {
-      for (var k = 0; k < repeat; k++) {
-        if (!mounted || my != _session) return;
-        setState(() => _playing = i);
-        await _say(turns[i]);
-        await Future.delayed(const Duration(milliseconds: 600));
-      }
-      if (single) break;
-    }
-    if (mounted && my == _session) setState(() => _playing = -1);
-  }
-
-  void _stop() {
-    _session++;
-    TtsService.instance.stop();
-    setState(() => _playing = -1);
+  Future<void> _playOne(int i) async {
+    _stop = true;
+    await TtsService.instance.stop();
+    _stop = false;
+    final t = d.turns[i];
+    setState(() => _playing = t.num);
+    await _speakTurn(d, t);
+    if (mounted && _playing == t.num) setState(() => _playing = null);
   }
 
   Future<void> _quiz() async {
-    _stop();
-    final qs = Curriculum.questionsFor(widget.dialogue, female: _female, pool: widget.pool);
-    final res = await openFull<List<(CurriculumQuestion, bool)>>(context, (_) => _QuizScreen(title: tr('확인 문제'), questions: qs));
-    if (res != null && mounted) Navigator.of(context).pop(res);
+    _stop = true;
+    await TtsService.instance.stop();
+    final svc = CurriculumService.instance;
+    final qs = buildQuestions(d, limit: 10, pool: svc.levelList(d.region), seed: DateTime.now().millisecondsSinceEpoch, female: LearnerPrefs.isFemale);
+    if (!mounted) return;
+    final res = await openFull<QuizResult>(context, (_) => CurriculumQuizScreen(title: d.title, questions: qs, mode: QuizMode.practice));
+    if (res == null || !mounted) return;
+    svc.state.markPracticed(d.id, d.turns.map((t) => t.num), svc.today);
+    await svc.save();
+    if (mounted) Navigator.pop(context);
   }
 
   @override
   Widget build(BuildContext context) {
-    final d = widget.dialogue;
     return Scaffold(
-      backgroundColor: AppColors.calDeep,
+      backgroundColor: AppColors.washi,
       appBar: AppBar(
-        title: Text('${d.emoji} ${d.title}'),
-        backgroundColor: AppColors.cal,
-        foregroundColor: AppColors.tinta,
-        elevation: 0,
+        title: Text('${d.emoji} ${d.title}', style: const TextStyle(color: AppColors.sumi, fontWeight: FontWeight.w800, fontSize: 15)),
         actions: [
-          IconButton(tooltip: tr('뜻 보기'), icon: Icon(_showKo ? Icons.translate : Icons.translate_outlined, color: _showKo ? AppColors.rojo : AppColors.tintaLight), onPressed: () => setState(() => _showKo = !_showKo)),
+          TextButton(onPressed: () => setState(() => _showKo = !_showKo), child: Text(_showKo ? tr('뜻 숨기기') : tr('뜻 보기'))),
         ],
       ),
       body: ListView(
-        padding: const EdgeInsets.fromLTRB(16, 12, 16, 16),
+        padding: const EdgeInsets.fromLTRB(16, 8, 16, 16),
         children: [
-          if (d.sceneShown.isNotEmpty) Text(d.sceneShown, style: const TextStyle(fontSize: 13, color: AppColors.tintaLight)),
+          if (d.sceneShown.isNotEmpty) Text(d.sceneShown, style: const TextStyle(fontSize: 12.5, color: AppColors.gualdaDeep)),
+          const SizedBox(height: 4),
+          Text(tr('① 전체 듣기 ② 줄을 눌러 따라 말하기 ③ 확인 문제'), style: const TextStyle(fontSize: 12, color: AppColors.sumiLight, fontWeight: FontWeight.w600)),
           const SizedBox(height: 8),
-          Text(tr('1 듣기·읽기 → 2 따라 말하기(줄 옆 🔁, 선택) → 3 확인 문제'), style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w700, color: AppColors.rojo)),
-          const SizedBox(height: 8),
-          for (final (i, t) in d.turns.indexed)
-            Container(
-              margin: const EdgeInsets.only(bottom: 6),
-              padding: const EdgeInsets.fromLTRB(12, 8, 4, 8),
-              decoration: BoxDecoration(
-                color: _playing == i ? AppColors.kinBright.withValues(alpha: 0.35) : AppColors.cal,
-                borderRadius: BorderRadius.circular(10),
-                border: Border.all(color: _playing == i ? AppColors.beni : AppColors.gualda),
-              ),
-              child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                Expanded(
-                  child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                    Text(d.speakerName(t.speaker), style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w700, color: AppColors.tintaLight)),
-                    Text(LearnerPrefs.fill(t.textFor(_female)), style: const TextStyle(fontSize: 16, color: AppColors.tinta)),
-                    if (_showKo && t.ko.isNotEmpty) Text(LearnerPrefs.fill(t.ko, ko: true), style: const TextStyle(fontSize: 13, color: AppColors.tintaLight)),
-                  ]),
-                ),
-                IconButton(icon: const Icon(Icons.volume_up, size: 20), onPressed: () => _playFrom(i, single: true)),
-                IconButton(tooltip: tr('3번 따라 말하기'), icon: const Icon(Icons.repeat, size: 20), onPressed: () => _playFrom(i, repeat: 3, single: true)),
-              ]),
-            ),
+          for (var i = 0; i < d.turns.length; i++)
+            Builder(builder: (_) {
+              final t = d.view(d.turns[i]);
+              final on = _playing == t.num;
+              return _card(
+                selected: on,
+                onTap: () => _playOne(i),
+                child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                  SizedBox(
+                    width: 52,
+                    child: Text(d.speakerName(t.speaker), maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 11.5, fontWeight: FontWeight.w800, color: AppColors.beni)),
+                  ),
+                  Expanded(
+                    child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                      Text(LearnerPrefs.fill(t.textFor(LearnerPrefs.isFemale)), style: const TextStyle(fontSize: 16, color: AppColors.sumi, height: 1.4)),
+                      if (_showKo && t.ko.isNotEmpty) Text(LearnerPrefs.fill(t.ko, ko: true), style: const TextStyle(fontSize: 12.5, color: AppColors.gualdaDeep)),
+                    ]),
+                  ),
+                  Icon(on ? Icons.volume_up : Icons.replay, size: 18, color: on ? AppColors.beni : AppColors.gualda),
+                ]),
+              );
+            }),
         ],
       ),
       bottomNavigationBar: Padding(
@@ -502,184 +520,220 @@ class _PracticeScreenState extends State<_PracticeScreen> {
         child: Row(children: [
           Expanded(
             child: OutlinedButton.icon(
-              onPressed: _playing >= 0 ? _stop : () => _playFrom(0),
-              icon: Icon(_playing >= 0 ? Icons.stop : Icons.play_arrow),
-              label: Text(_playing >= 0 ? tr('멈춤') : tr('전체 듣기')),
+              onPressed: _playing == null ? _playAll : () async {
+                _stop = true;
+                await TtsService.instance.stop();
+                if (mounted) setState(() => _playing = null);
+              },
+              icon: Icon(_playing == null ? Icons.play_arrow : Icons.stop),
+              label: Text(_playing == null ? tr('전체 듣기') : tr('멈추기')),
             ),
           ),
-          const SizedBox(width: 10),
-          Expanded(child: FilledButton(onPressed: _quiz, child: Text(tr('확인 문제')))),
+          const SizedBox(width: 8),
+          Expanded(
+            child: FilledButton.icon(
+              style: FilledButton.styleFrom(backgroundColor: AppColors.beni),
+              onPressed: _quiz,
+              icon: const Icon(Icons.quiz, size: 18),
+              label: Text(tr('확인 문제')),
+            ),
+          ),
         ]),
       ),
     );
   }
 }
 
-/// 문제 풀이(확인 문제·복습·코스 시험 공용). 끝나면 (문제, 맞힘) 목록을 돌려준다.
-class _QuizScreen extends StatefulWidget {
-  final String title;
-  final List<CurriculumQuestion> questions;
-  final bool exam;
-  const _QuizScreen({required this.title, required this.questions, this.exam = false});
+enum QuizMode { practice, review, exam }
 
-  @override
-  State<_QuizScreen> createState() => _QuizScreenState();
+class QuizResult {
+  final int correct, total;
+  final Set<String> wrongDialogues;
+  const QuizResult(this.correct, this.total, this.wrongDialogues);
 }
 
-class _QuizScreenState extends State<_QuizScreen> {
-  int _i = 0;
-  int? _chosen;
-  final List<(CurriculumQuestion, bool)> _res = [];
+/// 확인 문제·복습·코스 시험 공용. 한 문제씩 4지선다, 고르면 바로 정답 표시 → 다음.
+/// 연습·복습은 문제마다 간격 반복에 반영, 시험은 점수만(끝에 부르는 쪽이 기록).
+class CurriculumQuizScreen extends StatefulWidget {
+  final String title;
+  final List<CurQuestion> questions;
+  final QuizMode mode;
+  const CurriculumQuizScreen({super.key, required this.title, required this.questions, required this.mode});
+  @override
+  State<CurriculumQuizScreen> createState() => _CurriculumQuizScreenState();
+}
 
-  void _choose(int k) {
+class _CurriculumQuizScreenState extends State<CurriculumQuizScreen> {
+  int _i = 0, _correct = 0;
+  int? _chosen;
+  final Set<String> _wrong = {};
+
+  List<CurQuestion> get qs => widget.questions;
+
+  Future<void> _choose(int k) async {
     if (_chosen != null) return;
-    final q = widget.questions[_i];
+    final q = qs[_i];
+    final ok = k == q.answer;
     setState(() {
       _chosen = k;
-      _res.add((q, k == q.answer));
+      if (ok) {
+        _correct++;
+      } else {
+        _wrong.add(q.dialogueId);
+      }
+    });
+    if (widget.mode != QuizMode.exam) {
+      final svc = CurriculumService.instance;
+      svc.state.grade(q.lineId, ok, svc.today, countReview: widget.mode == QuizMode.review);
+      await svc.save();
+    }
+  }
+
+  void _next() {
+    if (_i + 1 >= qs.length) {
+      setState(() => _i = qs.length);
+      return;
+    }
+    setState(() {
+      _i++;
+      _chosen = null;
     });
   }
 
-  void _next() => setState(() {
-        _i++;
-        _chosen = null;
-      });
-
   @override
   Widget build(BuildContext context) {
-    final qs = widget.questions;
     final done = _i >= qs.length;
     return Scaffold(
-      backgroundColor: AppColors.calDeep,
-      appBar: AppBar(title: Text(widget.title), backgroundColor: AppColors.cal, foregroundColor: AppColors.tinta, elevation: 0),
+      backgroundColor: AppColors.washi,
+      appBar: AppBar(title: Text(widget.title, style: const TextStyle(color: AppColors.sumi, fontWeight: FontWeight.w800, fontSize: 15))),
       body: Padding(
-        padding: EdgeInsets.fromLTRB(16, 12, 16, 16 + bottomInset(context)),
+        padding: EdgeInsets.fromLTRB(16, 8, 16, 16 + bottomInset(context)),
         child: qs.isEmpty
-            ? Center(child: TextButton(onPressed: () => Navigator.of(context).pop(_res), child: Text(tr('문제를 만들 줄이 없어요 · 돌아가기'))))
+            ? _end(tr('이 편은 만들 문제가 없어요.'))
             : done
-                ? _result()
+                ? _end(trf('{0}문제 중 {1}개 맞힘 · {2}점', [qs.length, _correct, scorePercent(_correct, qs.length)]))
                 : _question(qs[_i]),
       ),
     );
   }
 
-  Widget _result() {
-    final correct = _res.where((e) => e.$2).length;
-    final score = Curriculum.score(correct, _res.length);
-    final pass = Curriculum.passed(score);
-    return Column(mainAxisAlignment: MainAxisAlignment.center, crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-      Text('$score%', textAlign: TextAlign.center, style: TextStyle(fontSize: 48, fontWeight: FontWeight.w900, color: pass ? AppColors.oliva : AppColors.beni)),
-      Text(trf('{0} / {1} 정답', [correct, _res.length]), textAlign: TextAlign.center),
-      if (widget.exam) ...[
-        const SizedBox(height: 8),
-        Text(pass ? tr('통과! 다음 코스로 넘어가요') : trf('{0}% 이상이면 통과 — 틀린 편만 다시 연습해요', [Curriculum.passPercent]), textAlign: TextAlign.center, style: const TextStyle(fontWeight: FontWeight.w700)),
-      ],
-      const SizedBox(height: 20),
-      FilledButton(onPressed: () => Navigator.of(context).pop(_res), child: Text(tr('끝'))),
-    ]);
-  }
-
-  Widget _question(CurriculumQuestion q) {
-    final chosen = _chosen;
-    return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-      LinearProgressIndicator(value: _i / widget.questions.length, color: AppColors.rojo, backgroundColor: AppColors.gualda),
-      const SizedBox(height: 14),
-      Text(q.kind == 'meaning' ? tr('뜻을 고르세요') : tr('빈칸에 들어갈 낱말을 고르세요'), style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: AppColors.rojo)),
-      const SizedBox(height: 8),
-      Text(LearnerPrefs.fill(q.prompt), style: const TextStyle(fontSize: 20, fontWeight: FontWeight.w600, color: AppColors.tinta)),
-      if (q.hint.isNotEmpty) ...[
-        const SizedBox(height: 4),
-        Text(LearnerPrefs.fill(q.hint, ko: true), style: const TextStyle(fontSize: 14, color: AppColors.tintaLight)),
-      ],
-      const SizedBox(height: 16),
-      for (final (k, o) in q.options.indexed)
-        Padding(
-          padding: const EdgeInsets.only(bottom: 8),
-          child: OutlinedButton(
-            style: OutlinedButton.styleFrom(
-              alignment: Alignment.centerLeft,
-              padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 14),
-              backgroundColor: chosen == null
-                  ? AppColors.cal
-                  : k == q.answer
-                      ? AppColors.oliva.withValues(alpha: 0.15)
-                      : (k == chosen ? AppColors.beni.withValues(alpha: 0.15) : AppColors.cal),
-            ),
-            onPressed: () => _choose(k),
-            child: Text(LearnerPrefs.fill(o, ko: true), style: const TextStyle(fontSize: 15, color: AppColors.tinta)),
-          ),
+  Widget _end(String msg) => Column(mainAxisAlignment: MainAxisAlignment.center, crossAxisAlignment: CrossAxisAlignment.stretch, children: [
+        Text(msg, textAlign: TextAlign.center, style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+        const SizedBox(height: 20),
+        FilledButton(
+          style: FilledButton.styleFrom(backgroundColor: AppColors.beni, padding: const EdgeInsets.symmetric(vertical: 12)),
+          onPressed: () => Navigator.pop(context, QuizResult(_correct, qs.length, _wrong)),
+          child: Text(tr('마침')),
         ),
-      const Spacer(),
-      if (chosen != null) FilledButton(onPressed: _next, child: Text(_i + 1 >= widget.questions.length ? tr('결과 보기') : tr('다음'))),
+      ]);
+
+  Widget _question(CurQuestion q) {
+    return ListView(children: [
+      LinearProgressIndicator(value: _i / qs.length, minHeight: 4, backgroundColor: AppColors.gualda, color: AppColors.beni),
+      const SizedBox(height: 8),
+      Text('${_i + 1} / ${qs.length}', style: const TextStyle(fontSize: 12, color: AppColors.gualdaDeep)),
+      const SizedBox(height: 12),
+      Text(q.kind == 'blank' ? tr('빈칸에 들어갈 말은?') : tr('뜻으로 맞는 것을 고르세요.'), style: const TextStyle(fontSize: 13, color: AppColors.sumiLight, fontWeight: FontWeight.w600)),
+      const SizedBox(height: 8),
+      Text(LearnerPrefs.fill(q.prompt), style: const TextStyle(fontSize: 20, color: AppColors.sumi, height: 1.4, fontWeight: FontWeight.w600)),
+      if (q.hint.isNotEmpty) ...[const SizedBox(height: 4), Text(LearnerPrefs.fill(q.hint, ko: true), style: const TextStyle(fontSize: 13, color: AppColors.gualdaDeep))],
+      const SizedBox(height: 16),
+      for (var k = 0; k < q.choices.length; k++)
+        _card(
+          onTap: _chosen == null ? () => _choose(k) : null,
+          selected: _chosen != null && (k == q.answer || k == _chosen),
+          child: Row(children: [
+            Expanded(child: Text(LearnerPrefs.fill(q.choices[k], ko: true), style: const TextStyle(fontSize: 15, color: AppColors.sumi))),
+            if (_chosen != null && k == q.answer) const Icon(Icons.check_circle, color: AppColors.oliva),
+            if (_chosen != null && k == _chosen && k != q.answer) const Icon(Icons.cancel, color: AppColors.beniDeep),
+          ]),
+        ),
+      if (_chosen != null) ...[
+        const SizedBox(height: 8),
+        FilledButton(
+          style: FilledButton.styleFrom(backgroundColor: AppColors.sumi, padding: const EdgeInsets.symmetric(vertical: 12)),
+          onPressed: _next,
+          child: Text(_i + 1 >= qs.length ? tr('결과 보기') : tr('다음')),
+        ),
+      ],
     ]);
   }
 }
 
-/// 홈 카드: 「오늘: 복습 N · 새 편 N」·진행 막대·연속 일수. 누르면 커리큘럼.
+/// 홈 카드 — 「오늘: 복습 N · 새 편 N」 + 진행 막대 + 연속 일수.
 class CurriculumHomeCard extends StatefulWidget {
   const CurriculumHomeCard({super.key});
-
   @override
   State<CurriculumHomeCard> createState() => _CurriculumHomeCardState();
 }
 
 class _CurriculumHomeCardState extends State<CurriculumHomeCard> {
-  CurriculumState? _s;
+  final _svc = CurriculumService.instance;
+  bool _ready = false;
 
   @override
   void initState() {
     super.initState();
-    _load();
+    _svc.changed.addListener(_refresh);
+    _svc.ensureLoaded().then((_) => _refresh());
   }
 
-  Future<void> _load() async {
-    final s = await Curriculum.load();
-    Curriculum.rollDay(s, Curriculum.day(DateTime.now()));
-    if (mounted) setState(() => _s = s);
+  @override
+  void dispose() {
+    _svc.changed.removeListener(_refresh);
+    super.dispose();
+  }
+
+  void _refresh() {
+    if (mounted) setState(() => _ready = true);
   }
 
   @override
   Widget build(BuildContext context) {
-    final s = _s;
-    final today = Curriculum.day(DateTime.now());
-    String line;
-    double ratio = 0;
-    if (s == null || s.level == null) {
-      line = tr('레벨을 고르고 다이얼로그 코스를 시작해요');
-    } else {
-      final due = Curriculum.dueReviews(s.review, today).length;
-      final target = Curriculum.newTarget(s);
-      final newLeft = max(0, target - s.newDone);
-      final total = s.reviewDone + due + target;
-      ratio = total == 0 ? 1 : (s.reviewDone + min(s.newDone, target)) / total;
-      line = (due == 0 && newLeft == 0) ? '${tr('오늘 분량 끝')} · ${trf('연속 {0}일', [s.streakCount])}' : trf('오늘: 복습 {0} · 새 편 {1}', [due, newLeft]);
-    }
-    return InkWell(
-      borderRadius: BorderRadius.circular(14),
-      onTap: () async {
-        await openPane(context, (_) => const CurriculumScreen());
-        _load();
-      },
-      child: Container(
-        padding: const EdgeInsets.all(14),
-        decoration: BoxDecoration(color: AppColors.cal, borderRadius: BorderRadius.circular(14), border: Border.all(color: AppColors.rojo.withValues(alpha: 0.5))),
-        child: Row(children: [
-          const Icon(Icons.school, color: AppColors.rojo, size: 30),
+    final st = _svc.state;
+    final today = _svc.today;
+    final due = _ready ? st.dueReview(today).length : 0;
+    final newLeft = _ready ? st.newLeft(today) : 0;
+    final doneN = _ready && st.todayDay == today ? st.todayNew + st.todayReview : 0;
+    final total = doneN + due + newLeft;
+    final streak = _ready ? st.streakShown(today) : 0;
+    final sub = !_ready || st.level == null
+        ? tr('레벨에서 다이얼로그를 골라 연습 · 80% 넘으면 다음 코스')
+        : st.dayDone(today)
+            ? (streak > 0 ? trf('오늘 분량 끝 · 🔥 {0}일 연속', [streak]) : tr('오늘 분량 끝'))
+            : trf('오늘: 복습 {0} · 새 편 {1}', [due, newLeft]);
+    return _card(
+      onTap: () => openPane(context, (_) => const CurriculumScreen()),
+      child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+        Row(children: [
+          const TileBadge(text: 'K', size: 40, color: AppColors.beni),
           const SizedBox(width: 12),
           Expanded(
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-              Text('${tr('토크버스 커리큘럼')}${s?.level != null ? ' · ${s!.level}' : ''}', style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.tinta)),
+              Text(tr('토크버스 커리큘럼'), style: const TextStyle(fontSize: 14.5, fontWeight: FontWeight.w700, color: AppColors.sumi)),
               const SizedBox(height: 2),
-              Text(line, style: const TextStyle(fontSize: 12, color: AppColors.tintaLight)),
-              if (s?.level != null) ...[
-                const SizedBox(height: 6),
-                ClipRRect(borderRadius: BorderRadius.circular(3), child: LinearProgressIndicator(value: ratio, minHeight: 5, color: AppColors.rojo, backgroundColor: AppColors.gualda)),
-              ],
+              Text(sub, maxLines: 1, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 11.5, color: AppColors.gualdaDeep)),
             ]),
           ),
-          const Icon(Icons.chevron_right, color: AppColors.tintaLight),
+          const Icon(Icons.chevron_right, color: AppColors.gualdaDeep),
         ]),
-      ),
+        if (_ready && st.level != null) ...[
+          const SizedBox(height: 8),
+          ClipRRect(
+            borderRadius: BorderRadius.circular(4),
+            child: LinearProgressIndicator(value: total == 0 ? 1 : doneN / total, minHeight: 5, backgroundColor: AppColors.gualda, color: AppColors.beni),
+          ),
+        ],
+      ]),
     );
+  }
+}
+
+/// 줄 하나 읽기 — 폴란드어앱은 녹음 음성이 없어 기기 TTS(11-22 전 언어 지시). 끝날 때까지 기다림(최대 20초).
+Future<void> _speakTurn(Dialogue d, DialogueTurn t) async {
+  final text = LearnerPrefs.fill(t.textFor(LearnerPrefs.isFemale)).replaceAll('○○', '');
+  await TtsService.instance.speakAs(text, gender: d.voiceGender(t.speaker));
+  for (var i = 0; i < 100 && TtsService.instance.isSpeaking(text); i++) {
+    await Future.delayed(const Duration(milliseconds: 200));
   }
 }

@@ -10,6 +10,7 @@ import 'alphabet_screen.dart';
 import 'chunk_search_screen.dart';
 import 'conversation_screen.dart';
 import 'curriculum_screen.dart';
+import 'custom_script_screen.dart';
 import 'sense_course_screen.dart';
 import 'word_quiz_screen.dart';
 import 'dialogue_screen.dart';
@@ -407,6 +408,10 @@ class _MenuGrid extends StatelessWidget {
       (tr('회화'), [
         _MenuItem(label: tr('회화'), sub: 'Rozmowa', badge: 'Ch', color: AppColors.rojo,
           builder: (_) => const DialogueHomeScreen()),
+        // AI 회화 작성(맞춤 회화, 일본어앱과 같게) — 작성기가 켜지고 사용자가 정할 때까지 숨김(kCustomScriptLive=false, 2026-11-22)
+        if (kCustomScriptLive)
+          _MenuItem(label: tr('맞춤 회화 만들기'), sub: tr('주제·상황·레벨 → 나만의 1편 · 첫 편 무료'), badge: '✨', color: AppColors.rojo,
+            builder: (_) => const CustomScriptScreen()),
         _MenuItem(label: tr('문장 말하기'), sub: tr('한글 보고 폴란드어로 · 7초/4초/2초'), badge: '🎙', color: AppColors.rojo,
           builder: (_) => const SpeakingPracticeScreen()),
         _MenuItem(label: tr('문장 카드'), sub: 'Zdania', badge: 'S', color: AppColors.tinta,
