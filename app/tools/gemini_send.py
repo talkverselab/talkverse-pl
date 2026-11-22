@@ -14,7 +14,7 @@ ANS = "[...document.querySelectorAll('model-response')].map(e=>e.innerText)"
 BOX = "document.querySelector('rich-textarea .ql-editor, div[contenteditable=true]')"
 BUSY = "!!document.querySelector('button[aria-label*=\"중지\"], button[aria-label*=\"Stop\"]')"
 SEND = "(()=>{const b=document.querySelector('button.send-button, button[aria-label*=\"보내기\"], button[aria-label*=\"Send\"]');if(b)b.click()})()"
-MODEL = "[...document.querySelectorAll('button')].map(b=>b.innerText.trim()).filter(t=>/Flash|Pro|Argon/.test(t))[0]||''"
+MODEL = "[...document.querySelectorAll('button')].map(b=>(b.getAttribute('aria-label')||'').includes('모드 선택')?(b.getAttribute('aria-label')||''):b.innerText.trim()).filter(t=>/Flash|Pro|Argon|모드 선택/.test(t))[0]||''"  # 2026-11-23 새 화면은 「모드 선택 … 현재 심층 분석 모드」(hu b4445a6)
 
 
 def browser(method, **params):
@@ -34,7 +34,7 @@ def run(c):
         if model and c.ev("!!" + BOX): break
     else:
         return 'BLOCKED' if 'google.com/sorry' in (c.ev('location.href') or '') else 'NOINPUT'
-    if 'Lite' in model: return 'BADMODEL ' + model
+    if 'Lite' in model or '자동' in model: return 'BADMODEL ' + model  # 자동 모드 = 심층 분석 한도(uk 11-22) → 보내지 않음
     c.ev(BOX + ".focus()")
     c.call('Input.insertText', text=open(src, encoding='utf-8').read().strip()); time.sleep(1)
     for _ in range(5):
