@@ -51,7 +51,8 @@ class _ConversationScreenState extends State<ConversationScreen> {
           : ListView(
               padding: const EdgeInsets.all(16),
               children: [
-                for (final level in EpisodeCatalog.levels) ...[
+                // 심사 정리(2026-11-22): 편이 없는 급은 통째로 숨김(데이터가 들어오면 보임)
+                for (final level in EpisodeCatalog.levels) if (catalog.forLevel(level).isNotEmpty) ...[
                   Row(
                     children: [
                       TileBadge(text: level, size: 28),
@@ -68,16 +69,7 @@ class _ConversationScreenState extends State<ConversationScreen> {
                     ],
                   ),
                   const SizedBox(height: 8),
-                  if (catalog.forLevel(level).isEmpty)
-                    Padding(
-                      padding: const EdgeInsets.only(left: 36, bottom: 16),
-                      child: Text(
-                        tr('준비 중'),
-                        style: TextStyle(color: AppColors.tintaLight, fontSize: 12),
-                      ),
-                    )
-                  else
-                    for (final meta in catalog.forLevel(level))
+                  for (final meta in catalog.forLevel(level))
                       _EpisodeTile(
                         meta: meta,
                         progress: _progress['${meta.level}/${meta.id}'] ?? (0, 0),

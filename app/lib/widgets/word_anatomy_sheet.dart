@@ -47,8 +47,8 @@ class WordAnatomySheet extends StatelessWidget {
             IconButton(onPressed: () => TtsService.instance.speak(word), icon: const Icon(Icons.volume_up, color: AppColors.beni)),
           ]),
           const SizedBox(height: 6),
-          _row(tr('사전형'), lemma == null ? tr('준비 중 — 단어 데이터가 들어오면 여기에') : (meaning == null || meaning!.isEmpty ? '$lemma' : '$lemma · $meaning')),
-          _row(tr('지금 격'), tr('준비 중')),
+          // 심사 정리(2026-11-22): 데이터가 없는 칸은 숨김(사전형은 레마가 있을 때만, 「지금 격」은 격 데이터가 들어올 때까지 뺌)
+          if (lemma != null) _row(tr('사전형'), meaning == null || meaning!.isEmpty ? '$lemma' : '$lemma · $meaning'),
           const SizedBox(height: 12),
           Text(tr('폴란드어 7격 — 한국어 조사로'), style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.muted)),
           const SizedBox(height: 8),

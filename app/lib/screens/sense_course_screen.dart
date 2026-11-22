@@ -376,7 +376,7 @@ class _Memorize extends StatelessWidget {
   }
 }
 
-/// 회차 영상 — 주소가 비었으면 「영상 준비 중」 칸, 있으면 서버에서 바로 틀기(앱에 넣지 않는다). 탭 = 재생/멈춤.
+/// 회차 영상 — 주소가 비었으면 숨김, 있으면 서버에서 바로 틀기(앱에 넣지 않는다). 탭 = 재생/멈춤.
 class LessonVideo extends StatefulWidget {
   final String url;
   const LessonVideo({super.key, required this.url});
@@ -422,7 +422,9 @@ class _LessonVideoState extends State<LessonVideo> {
   @override
   Widget build(BuildContext context) {
     final c = _c;
-    if (c == null || _failed) {
+    // 심사 정리(2026-11-22): 영상 주소가 없으면 칸 자체를 숨김(주소가 들어오면 보임)
+    if (c == null) return const SizedBox.shrink();
+    if (_failed) {
       return AspectRatio(
         aspectRatio: 16 / 9,
         child: _box(Column(mainAxisSize: MainAxisSize.min, children: [
