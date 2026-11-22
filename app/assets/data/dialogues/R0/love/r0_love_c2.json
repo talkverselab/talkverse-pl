@@ -5,7 +5,7 @@
  "kind": "chat",
  "title": "빨간 장갑",
  "emoji": "🧤",
- "scene": "올라가 두고 간 빨간 장갑을 주운 A 가 메시지를 보낸다. 내일 돌려준다고 했는데",
+ "scene": "올라가 두고 간 빨간 장갑을 주운 A가 메시지를 보낸다. 내일 돌려준다고 했는데 올라 가 창가에 나타난다",
  "speakers": {
   "A": "{name}",
   "B": "Ola"
@@ -35,9 +35,9 @@
   {
    "num": 1,
    "speaker": "A",
-   "es": "Hej! Mam twoją rękawiczkę.",
-   "rd": "헤이! 맘 트포용 렝카비치케.",
-   "ko": "안녕! 네 장갑 나한테 있어.",
+   "es": "Hej, trzymam twoją rękawiczkę.",
+   "rd": "헤이, 트시맘 트포용 렝카비치케.",
+   "ko": "안녕, 네 장갑 갖고 있어.",
    "note": "rękawiczkę = 장갑을(대격)",
    "tags": [],
    "twist": false,
@@ -49,10 +49,10 @@
   {
    "num": 2,
    "speaker": "B",
-   "es": "Serio? Ojej, dzięki!",
-   "rd": "세리오? 오예이, 지엥키!",
-   "ko": "진짜? 어머, 고마워!",
-   "note": null,
+   "es": "Serio? Ojej, dzięki bardzo!",
+   "rd": "세리오? 오예이, 지엥키 바르조!",
+   "ko": "진짜? 어머, 진짜 고마워!",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -63,10 +63,10 @@
   {
    "num": 3,
    "speaker": "A",
-   "es": "Czerwona, mała. Jutro, okej?",
-   "rd": "체르보나, 마와. 유트로, 오케이?",
-   "ko": "빨갛고 작은 거. 내일 줄게, 괜찮지?",
-   "note": null,
+   "es": "Ta czerwona, mała. Oddam jutro, okej?",
+   "rd": "타 체르보나, 마와. 오드담 유트로, 오케이?",
+   "ko": "그 빨간 작은 거. 내일 돌려줄게, 괜찮지?",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -77,10 +77,10 @@
   {
    "num": 4,
    "speaker": "B",
-   "es": "Jutro... albo teraz?",
-   "rd": "유트로... 알보 테라스?",
+   "es": "Jutro... czy może teraz?",
+   "rd": "유트로... 치 모제 테라스?",
    "ko": "내일… 아니면 지금?",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -91,9 +91,9 @@
   {
    "num": 5,
    "speaker": "B",
-   "es": "Jestem pod twoim oknem.",
-   "rd": "예스템 포트 트포임 오크넴.",
-   "ko": "나 너네 창문 밑이야.",
+   "es": "Stoję pod twoim oknem.",
+   "rd": "스토예 포트 트포임 오크넴.",
+   "ko": "나 너네 창문 밑에 서 있어.",
    "note": "pod oknem = 창문 밑에(조격)",
    "tags": [],
    "twist": true,
@@ -105,9 +105,9 @@
   {
    "num": 6,
    "speaker": "A",
-   "es": "Ola?! Bez rękawiczki?!",
-   "rd": "올라?! 베스 렝카비치키?!",
-   "ko": "올라?! 장갑도 없이?!",
+   "es": "Ola?! Bez rękawiczki na dworze?!",
+   "rd": "올라?! 베스 렝카비치키 나 드보제?!",
+   "ko": "올라?! 밖에 장갑도 없이?!",
    "note": "bez rękawiczki = 장갑 없이(생격)",
    "tags": [],
    "twist": false,
@@ -120,8 +120,9 @@
  ],
  "region": "Kraków",
  "variant": "pl_PL",
- "status": "draft",
+ "status": "grok",
  "review": {
-  "claude_draft": "2026-11-08 Opus"
+  "claude_draft": "2026-11-08 Opus",
+  "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
  }
 }

@@ -5,7 +5,7 @@
  "kind": "chat",
  "title": "카메라 프로필",
  "emoji": "📱",
- "scene": "데이팅앱 매칭. 상대 프로필 사진은 필름카메라뿐인데, A 를 너무 잘 안다",
+ "scene": "데이팅앱 매칭. 상대 프로필은 필름카메라뿐인데 A를 너무 잘 안다",
  "speakers": {
   "A": "{name}",
   "B": "Ola"
@@ -26,18 +26,19 @@
  ],
  "region": "Kraków",
  "variant": "pl_PL",
- "status": "draft",
+ "status": "grok",
  "review": {
-  "claude_draft": "2026-11-08 Opus"
+  "claude_draft": "2026-11-08 Opus",
+  "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
  },
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "es": "Cześć. Dobre masz zdjęcia.",
-   "rd": "체시치. 도브레 마슈 즈드옝치아.",
-   "ko": "안녕. 사진 잘 나왔네.",
-   "note": null,
+   "es": "Cześć. Masz naprawdę spoko zdjęcia.",
+   "rd": "체시치. 마슈 나프라브데 스포코 즈드옝치아.",
+   "ko": "안녕. 사진 진짜 괜찮은데.",
+   "note": "spoko = 괜찮은",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -48,10 +49,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "Dzięki! A ty masz tylko aparat.",
-   "rd": "지엥키! 아 티 마슈 틸코 아파라트.",
-   "ko": "고마워! 근데 넌 카메라만 있네.",
-   "note": null,
+   "es": "Dzięki! A u ciebie sam aparat?",
+   "rd": "지엥키! 아 우 치에비에 삼 아파라트?",
+   "ko": "고마워! 근데 넌 카메라만?",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -62,10 +63,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "es": "Tak jest lepiej. Co robisz w życiu?",
-   "rd": "탁 예스트 레피에이. 초 로비슈 브 지치우?",
-   "ko": "그게 나아. 평소에 뭐 해?",
-   "note": "w życiu = 살면서(처소격)",
+   "es": "No, lepiej tak. Czym się zajmujesz?",
+   "rd": "노, 레피에이 탁. 침 시엥 자이무예슈?",
+   "ko": "응, 그게 나아. 뭐 하고 살아?",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -76,9 +77,9 @@
   {
    "num": 4,
    "speaker": "A",
-   "es": "Nic. Zawsze jestem z Kubą.",
-   "rd": "니츠. 자프셰 예스템 스 쿠봉.",
-   "ko": "별거 없어. 맨날 쿠바랑 있어.",
+   "es": "Nic wielkiego. Zawsze jestem z Kubą.",
+   "rd": "니츠 비엘키에고. 자프셰 예스템 스 쿠봉.",
+   "ko": "대단한 거 없어. 맨날 쿠바랑 있어.",
    "note": "z Kubą = 쿠바와(조격)",
    "tags": [],
    "twist": false,
@@ -90,10 +91,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "es": "Wiem. Kuba jest teraz obok ciebie, prawda?",
-   "rd": "비엠. 쿠바 예스트 테라스 오복 치에비에, 프라브다?",
-   "ko": "알아. 지금도 쿠바가 네 옆에 있지?",
-   "note": "obok ciebie = 네 옆에(생격)",
+   "es": "Wiem. Kuba jest teraz przy tobie, co?",
+   "rd": "비엠. 쿠바 예스트 테라스 프시 토비에, 초?",
+   "ko": "알아. 지금 쿠바가 네 옆에 있지?",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -104,9 +105,9 @@
   {
    "num": 6,
    "speaker": "A",
-   "es": "Co?! Kim ty jesteś?",
-   "rd": "초?! 킴 티 예스테시?",
-   "ko": "뭐?! 너 누구야?",
+   "es": "Kurczę, kim ty jesteś?",
+   "rd": "쿠르체, 킴 티 예스테시?",
+   "ko": "헐, 너 누구야?",
    "note": "kim = 누구(조격)",
    "tags": [],
    "twist": false,
@@ -118,28 +119,19 @@
   {
    "num": 7,
    "speaker": "B",
-   "es": "Patrz za siebie. Ja czekam od roku.",
-   "rd": "파트슈 자 시에비에. 야 체캄 오트 로쿠.",
-   "ko": "뒤돌아봐. 나 일 년째 기다렸어.",
-   "note": "od roku = 일 년째(생격)",
+   "es": "Weź spójrz za siebie. Czekam od roku.",
+   "rd": "베시 스푸이슈 자 시에비에. 체캄 오트 로쿠.",
+   "ko": "좀 뒤로 봐. 일 년째 기다려.",
+   "note": "za siebie = 자기 뒤로(대격)",
    "tags": [],
    "twist": true,
    "flags": [
     "romance"
    ],
-   "segs": [
-    [
-     "teasing",
-     "Patrz za siebie."
-    ],
-    [
-     "shy",
-     "Ja czekam od roku."
-    ]
-   ],
    "ui": "bubble",
    "at": "21:15",
-   "stamp": "📷"
+   "stamp": "📷",
+   "emotion": "neutral"
   },
   {
    "num": 8,

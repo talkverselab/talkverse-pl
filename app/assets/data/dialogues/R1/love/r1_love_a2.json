@@ -27,17 +27,18 @@
  ],
  "region": "Kraków",
  "variant": "pl_PL",
- "status": "draft",
+ "status": "grok",
  "review": {
-  "claude_draft": "2026-11-08 Opus"
+  "claude_draft": "2026-11-08 Opus",
+  "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
  },
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "es": "Moje pierogi. Pierwszy raz w życiu.",
-   "rd": "모예 피에로기. 피에르프시 라스 브 지치우.",
-   "ko": "내가 만든 피에로기. 태어나서 처음이야.",
+   "es": "No weź, moje pierogi. W życiu pierwszy raz.",
+   "rd": "노 베시, 모예 피에로기. 브 지치우 피에르프시 라스.",
+   "ko": "자, 내가 만든 피에로기. 평생 처음이야.",
    "note": "w życiu = 평생(처소격)",
    "tags": [],
    "twist": false,
@@ -47,10 +48,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "Serio? Ten jest jak serce.",
-   "rd": "세리오? 텐 예스트 약 세르체.",
-   "ko": "진짜? 이건 하트 같다.",
-   "note": "jak = ~ 같은",
+   "es": "Serio? Ten wygląda jak serce.",
+   "rd": "세리오? 텐 비글롱다 약 세르체.",
+   "ko": "진짜? 이건 하트처럼 보이네.",
+   "note": "jak = ~처럼",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -59,10 +60,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "es": "To nic. Nie gadaj.",
-   "rd": "토 니츠. 니에 가다이.",
+   "es": "Nic takiego. Nie gadaj.",
+   "rd": "니츠 타키에고. 니에 가다이.",
    "ko": "아무것도 아냐. 말하지 마.",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -71,10 +72,10 @@
   {
    "num": 4,
    "speaker": "A",
-   "es": "O rany. Dobre! Naprawdę dobre.",
-   "rd": "오 라니. 도브레! 나프라브데 도브레.",
-   "ko": "세상에. 맛있어! 진짜 맛있어.",
-   "note": null,
+   "es": "O rany. Naprawdę pyszne!",
+   "rd": "오 라니. 나프라브데 피슈네!",
+   "ko": "세상에. 진짜 맛있어!",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -113,14 +114,15 @@
      "flustered",
      "Nie! Lubię je!"
     ]
-   ]
+   ],
+   "emotion": "flustered"
   },
   {
    "num": 7,
    "speaker": "B",
    "es": "Już wiem. Ten z sercem jest twój.",
    "rd": "유슈 비엠. 텐 스 세르쳄 예스트 트푸이.",
-   "ko": "이미 들었어. 하트 있는 건 네 거야.",
+   "ko": "이미 알았어. 하트 있는 건 네 거야.",
    "note": "z sercem = 하트 달린(조격)",
    "tags": [],
    "twist": false,
@@ -136,7 +138,8 @@
      "gentle",
      "Ten z sercem jest twój."
     ]
-   ]
+   ],
+   "emotion": "gentle"
   }
  ],
  "inflect": [

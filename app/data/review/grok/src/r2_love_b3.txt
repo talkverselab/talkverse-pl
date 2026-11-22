@@ -9,7 +9,7 @@ twist: chaos
 goal: 급한 반말 명령: Stań · Patrz · Nie ruszaj się · O matko
 expressions: patrz; o matko; dobra
 inflect: iść → idę → idzie / woda → wody → wodzie
-1 | B | Chodź tu. Światło jest dobre. | - | 이리 와. 빛이 좋아. | callback: 빛이 좋아서 | emotion=teasing
+1 | B | Chodź tu. Światło jest dobre. | - | 이리 와. 빛이 좋아. |  | emotion=teasing
 2 | A | Zawsze ja. A ty, Olu? | - | 맨날 나야. 넌, 올라? | Olu = 올라(부르는 꼴) | emotion=amused
 3 | B | Dobra. Dziś ja i ty. Razem. | - | 좋아. 오늘은 너랑 나. 같이. |  | emotion=shy
 4 | B | Już! Idę, idę! Patrz tu! | - | 됐다! 간다, 간다! 여기 봐! | patrz = 봐 | emotion=excited

@@ -44,16 +44,17 @@
  ],
  "region": "Kraków",
  "variant": "pl_PL",
- "status": "draft",
+ "status": "grok",
  "review": {
-  "claude_draft": "2026-11-08 Opus"
+  "claude_draft": "2026-11-08 Opus",
+  "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
  },
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "es": "Jesteś w sklepie? Kup chleb.",
-   "rd": "예스테시 프 스클레피에? 쿱 흐렙.",
+   "es": "Jesteś w sklepie? Weź chleb.",
+   "rd": "예스테시 프 스클레피에? 베시 흐렙.",
    "ko": "마트야? 빵 사 와.",
    "note": "w sklepie = 가게에(처소격)",
    "tags": [],
@@ -66,10 +67,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "Jasne. Coś jeszcze?",
-   "rd": "야스네. 초시 예슈체?",
-   "ko": "응. 또 뭐?",
-   "note": null,
+   "es": "Jasne. Coś jeszcze chcesz?",
+   "rd": "야스네. 초시 예슈체 흐체슈?",
+   "ko": "응. 또 뭐 필요해?",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -80,10 +81,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "es": "Nic. Tylko chleb. Bez chleba nie wracaj!",
-   "rd": "니츠. 틸코 흐렙. 베스 흐레바 니에 브라차이!",
-   "ko": "없어. 빵만. 빵 없이는 들어오지 마!",
-   "note": "bez chleba = 빵 없이(생격)",
+   "es": "Nic więcej. Bez chleba nie wracaj.",
+   "rd": "니츠 비엥체이. 베스 흐레바 니에 브라차이.",
+   "ko": "더 없어. 빵 없이는 들어오지 마.",
+   "note": "chleba = 빵(생격)",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -97,7 +98,7 @@
    "es": "Mam chleb. I coś dla ciebie.",
    "rd": "맘 흐렙. 이 초시 들라 치에비에.",
    "ko": "빵 샀어. 그리고 너 줄 것도.",
-   "note": null,
+   "note": "coś dla ciebie = 너를 위한 것",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -112,7 +113,7 @@
    "es": "Super!",
    "rd": "수페르!",
    "ko": "최고!",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -138,25 +139,16 @@
   {
    "num": 7,
    "speaker": "B",
-   "es": "Ee... ja ciebie też. Ale chleb masz?",
-   "rd": "에에... 야 치에비에 테슈. 알레 흐렙 마슈?",
+   "es": "No... ja ciebie też. Ale chleb masz?",
+   "rd": "노... 야 치에비에 테슈. 알레 흐렙 마슈?",
    "ko": "어… 나도. 근데 빵은 샀지?",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
-   "segs": [
-    [
-     "flustered",
-     "Ee... ja ciebie też."
-    ],
-    [
-     "amused",
-     "Ale chleb masz?"
-    ]
-   ],
    "ui": "bubble",
-   "at": "18:08"
+   "at": "18:08",
+   "emotion": "neutral"
   },
   {
    "num": 8,
@@ -164,7 +156,7 @@
    "es": "Sorry! To do mamy!",
    "rd": "소르리! 토 도 마미!",
    "ko": "미안! 엄마한테 보낼 거였어!",
-   "note": "do mamy = 엄마에게(생격)",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],

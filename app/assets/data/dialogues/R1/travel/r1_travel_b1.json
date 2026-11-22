@@ -5,7 +5,7 @@
  "kind": "long",
  "title": "스포코 인간",
  "emoji": "📒",
- "scene": "여행 전날 밤. 계획이 하나도 없다는 느긋한 쿠바의 가방에서 공책이 떨어진다",
+ "scene": "여행 전날 밤. 계획이 하나도 없다던 느긋한 쿠바의 가방에서 공책이 떨어진다",
  "speakers": {
   "A": "{name}",
   "B": "Kuba"
@@ -26,16 +26,17 @@
  ],
  "region": "Kraków",
  "variant": "pl_PL",
- "status": "draft",
+ "status": "grok",
  "review": {
-  "claude_draft": "2026-11-08 Opus"
+  "claude_draft": "2026-11-08 Opus",
+  "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
  },
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "es": "Kubo, masz plan?",
-   "rd": "쿠보, 마슈 플란?",
+   "es": "Kubo, masz jakiś plan?",
+   "rd": "쿠보, 마슈 야키시 플란?",
    "ko": "쿠바, 계획 있어?",
    "note": "Kubo = 쿠바(호격)",
    "tags": [],
@@ -53,14 +54,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "cheerful"
   },
   {
    "num": 3,
    "speaker": "A",
-   "es": "Nie masz planu? Nic a nic?",
-   "rd": "니에 마슈 플라누? 니츠 아 니츠?",
-   "ko": "계획 없어? 진짜 하나도?",
+   "es": "Nie masz planu? Wcale?",
+   "rd": "니에 마슈 플라누? 프찰레?",
+   "ko": "계획 없어? 정말 하나도?",
    "note": "nie masz planu = 계획이 없어(부정 생격)",
    "tags": [],
    "twist": false,
@@ -72,7 +73,7 @@
    "speaker": "B",
    "es": "Nic nie mam. Jestem człowiek spoko.",
    "rd": "니츠 니에 맘. 예스템 치워비엑 스포코.",
-   "ko": "하나도 없어. 난 「스포코」 인간이야.",
+   "ko": "하나도 없어. 난 스포코 인간이야.",
    "note": "nic nie mam = 아무것도 없어",
    "tags": [],
    "twist": false,
@@ -82,10 +83,10 @@
   {
    "num": 5,
    "speaker": "A",
-   "es": "Czekaj. A co to jest?",
-   "rd": "체카이. 아 초 토 예스트?",
-   "ko": "잠깐. 이건 뭐야?",
-   "note": null,
+   "es": "Czekaj. Co to za notes?",
+   "rd": "체카이. 초 토 자 노테스?",
+   "ko": "잠깐. 이 공책은 뭐야?",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -94,10 +95,10 @@
   {
    "num": 6,
    "speaker": "B",
-   "es": "Nic! Nie patrz! Daj mi to!",
-   "rd": "니츠! 니에 파트슈! 다이 미 토!",
+   "es": "Nic! Nie patrz! Oddaj mi to!",
+   "rd": "니츠! 니에 파트슈! 오드다이 미 토!",
    "ko": "아무것도 아냐! 보지 마! 이리 줘!",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -107,8 +108,8 @@
    "num": 7,
    "speaker": "A",
    "es": "Plan na każdy dzień! I plan B!",
-   "rd": "플란 나 카즈디 지엔! 이 플란 베!",
-   "ko": "날마다 계획이 있어! 플랜 B 까지!",
+   "rd": "플란 나 카즈디 지엔! 이 플란 프!",
+   "ko": "날마다 계획이 있어! 플랜 B까지!",
    "note": "na każdy dzień = 하루하루(대격)",
    "tags": [],
    "twist": true,
@@ -126,7 +127,7 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "tsukkomi"
+   "emotion": "annoyed"
   }
  ],
  "inflect": [

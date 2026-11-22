@@ -3,9 +3,9 @@
  "level": "R1",
  "island": "friends",
  "kind": "short",
- "title": "누구랑 같이 와",
+ "title": "한 명만 데려와",
  "emoji": "🎂",
- "scene": "카시아 생일. 「누구랑 같이 와도 돼」라는 말에 A 가 동네 사람을 줄줄이 데려온다",
+ "scene": "카시아 생일. A가 친구 한 명 데려와도 되냐고 묻고, 인원 착각으로 조금 더 온다",
  "speakers": {
   "A": "{name}",
   "B": "Kasia"
@@ -41,10 +41,10 @@
   {
    "num": 1,
    "speaker": "B",
-   "es": "W sobotę mam urodziny. Będziesz?",
-   "rd": "프 소보테 맘 우로지니. 벵지에슈?",
-   "ko": "토요일에 내 생일이야. 올 거지?",
-   "note": "Będziesz? = 올 거야?(있을 거야?)",
+   "es": "Hej, w sobotę urodziny. Przyjdziesz?",
+   "rd": "헤이, 프 소보테 우로지니. 프시이지에슈?",
+   "ko": "야, 토요일에 생일이야. 올 거야?",
+   "note": "Przyjdziesz? = 올 거야",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -53,10 +53,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "Jasne! Co mam przynieść?",
-   "rd": "야스네! 초 맘 프시니에시치?",
-   "ko": "당연하지! 뭐 가져갈까?",
-   "note": null,
+   "es": "Jasne! Mogę z kimś przyjść?",
+   "rd": "야스네! 모게 스 킴시 프시이시치?",
+   "ko": "당연하지! 누구랑 같이 가도 돼?",
+   "note": "Jasne = 당연",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -65,10 +65,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "es": "Nic. Możesz przyjść z kimś.",
-   "rd": "니츠. 모제슈 프시이시치 스 킴시.",
-   "ko": "아무것도. 누구랑 같이 와도 돼.",
-   "note": "z kimś = 누군가와(조격)",
+   "es": "Spoko. Z kimś jednym.",
+   "rd": "스포코. 스 킴시 예드님.",
+   "ko": "괜찮아. 한 명이랑.",
+   "note": "z kimś = 누군가와",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -80,7 +80,7 @@
    "es": "Hej! Wszystkiego najlepszego! Przyszedłem z kimś.",
    "rd": "헤이! 프시스트키에고 나이레프셰고! 프시셰드웸 스 킴시.",
    "ko": "안녕! 생일 축하해! 누구랑 같이 왔어.",
-   "note": "przyszedłem/przyszłam = 왔어(남/여)",
+   "note": "przyszedłem/przyszłam = 왔어",
    "tags": [
     "gender_m"
    ],
@@ -96,7 +96,7 @@
    "es": "O, fajnie! Z kim?",
    "rd": "오, 파이니에! 스 킴?",
    "ko": "오, 좋다! 누구랑?",
-   "note": "Z kim? = 누구랑?(kto 의 조격)",
+   "note": "Z kim? = 누구랑",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -105,10 +105,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "es": "Z sąsiadem. I jego psem. I jego mamą.",
-   "rd": "스 송시아뎀. 이 예고 프셈. 이 예고 마몽.",
-   "ko": "옆집 사람이랑. 그리고 그 사람 개랑. 그리고 그 사람 엄마랑.",
-   "note": "z + 조격: sąsiadem · psem · mamą",
+   "es": "Z kumplem. I jego mamą.",
+   "rd": "스 쿰플렘. 이 예고 마몽.",
+   "ko": "친구랑. 그리고 그 친구 엄마랑.",
+   "note": "z mamą = 엄마와",
    "tags": [],
    "twist": true,
    "flags": [],
@@ -117,10 +117,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "es": "Czekaj... A ten autobus?",
-   "rd": "체카이... 아 텐 아우토부스?",
-   "ko": "잠깐… 그럼 저 버스는?",
-   "note": null,
+   "es": "Czekaj... To dwie osoby?",
+   "rd": "체카이... 토 드비에 오소비?",
+   "ko": "잠깐… 두 명이야?",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -129,20 +129,21 @@
   {
    "num": 8,
    "speaker": "A",
-   "es": "To chór jego mamy. Sama mówiłaś: z kimś!",
-   "rd": "토 후르 예고 마미. 사마 무비와시 스 킴시!",
-   "ko": "그 엄마네 합창단이야. 네가 그랬잖아, 누구랑 같이 오라고!",
-   "note": "jego mamy = 그 사람 엄마의(생격) — 앞의 z mamą(조격)와 비교",
+   "es": "No, jego mamy też. Mówiłaś z kimś!",
+   "rd": "노, 예고 마미 테슈. 무비와시 스 킴시!",
+   "ko": "응, 그 엄마도. 네가 누구랑 같이 오라고 했잖아!",
+   "note": "jego mamy = 그 사람 엄마의",
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "tsukkomi"
+   "emotion": "amused"
   }
  ],
  "region": "Kraków",
  "variant": "pl_PL",
- "status": "draft",
+ "status": "grok",
  "review": {
-  "claude_draft": "2026-11-08 Opus"
+  "claude_draft": "2026-11-08 Opus",
+  "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
  }
 }

@@ -28,10 +28,10 @@
   {
    "num": 1,
    "speaker": "B",
-   "es": "Hej. Wyglądasz tak sobie. Co jest?",
-   "rd": "헤이. 비글롱다슈 탁 소비에. 초 예스트?",
-   "ko": "야. 너 상태 별로다. 무슨 일이야?",
-   "note": null,
+   "es": "Ej, wyglądasz tak sobie. Co u ciebie?",
+   "rd": "에이, 비글롱다슈 탁 소비에. 초 우 치에비에?",
+   "ko": "야, 너 상태 별로야. 어떻게 된 거야?",
+   "note": "tak sobie = 그저 그래",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -40,10 +40,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "Nic nie wiem. Nic!",
-   "rd": "니츠 니에 비엠. 니츠!",
-   "ko": "아무것도 몰라. 하나도!",
-   "note": null,
+   "es": "Nic, no nic nie wiem!",
+   "rd": "니츠, 노 니츠 니에 비엠!",
+   "ko": "아무것도, 진짜 하나도 몰라!",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -55,7 +55,7 @@
    "es": "Spoko, dasz radę. Byłeś w domu?",
    "rd": "스포코, 다슈 라데. 비웨시 브 도무?",
    "ko": "괜찮아, 넌 할 수 있어. 집에 있었어?",
-   "note": null,
+   "note": "byłeś/byłaś = 있었어(남/여)",
    "tags": [
     "gender_m"
    ],
@@ -68,26 +68,26 @@
   {
    "num": 4,
    "speaker": "A",
-   "es": "Tak. Byłem w domu cały dzień.",
-   "rd": "탁. 비웸 브 도무 차위 지엔.",
-   "ko": "응. 하루 종일 집에 있었어.",
-   "note": "byłem/byłam = 있었어(남/여)",
+   "es": "Tak, byłem cały dzień w domu.",
+   "rd": "탁, 비웸 차위 지엔 브 도무.",
+   "ko": "응, 하루 종일 집에 있었어.",
+   "note": "byłem/byłam = 있었어",
    "tags": [
     "gender_m"
    ],
    "twist": false,
    "flags": [],
    "emotion": "neutral",
-   "es_f": "Tak. Byłam w domu cały dzień.",
-   "rd_f": "탁. 비왐 브 도무 차위 지엔."
+   "es_f": "Tak, byłam cały dzień w domu.",
+   "rd_f": "탁, 비왐 차위 지엔 브 도무."
   },
   {
    "num": 5,
    "speaker": "B",
-   "es": "I co tam w domu?",
-   "rd": "이 초 탐 브 도무?",
-   "ko": "그래서 집에서 뭐 했는데?",
-   "note": null,
+   "es": "No i co się tam działo?",
+   "rd": "노 이 초 시엥 탐 지아워?",
+   "ko": "그래서 거기서 뭐 했어?",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -96,10 +96,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "es": "Bardzo dużo piłem!",
-   "rd": "바르조 두조 피웸!",
-   "ko": "엄청 많이 마셨어!",
-   "note": "piłem = 마셨다 / pisałem = 썼다",
+   "es": "Kurczę, bardzo dużo piłem!",
+   "rd": "쿠르체, 바르조 두조 피웸!",
+   "ko": "젠장, 엄청 많이 마셨어!",
+   "note": "piłem/piłam = 마셨다",
    "tags": [
     "gender_m"
    ],
@@ -108,8 +108,8 @@
     "alcohol"
    ],
    "emotion": "excited",
-   "es_f": "Bardzo dużo piłam!",
-   "rd_f": "바르조 두조 피왐!"
+   "es_f": "Kurczę, bardzo dużo piłam!",
+   "rd_f": "쿠르체, 바르조 두조 피왐!"
   },
   {
    "num": 7,
@@ -117,7 +117,7 @@
    "es": "Piłeś? Teraz? Zwariowałeś?",
    "rd": "피웨시? 테라스? 즈바리오바웨시?",
    "ko": "마셨다고? 지금? 너 미쳤어?",
-   "note": null,
+   "note": "piłeś/piłaś = 마셨어",
    "tags": [
     "gender_m"
    ],
@@ -130,25 +130,26 @@
   {
    "num": 8,
    "speaker": "A",
-   "es": "Nie! Nie piłem! Pisałem!",
-   "rd": "니에! 니에 피웸! 피사웸!",
-   "ko": "아니! 안 마셨어! 썼다고!",
-   "note": null,
+   "es": "Nie! Nie piłem, pisałem!",
+   "rd": "니에! 니에 피웸, 피사웸!",
+   "ko": "아니! 안 마셨어, 썼어!",
+   "note": "pisałem/pisałam = 썼다",
    "tags": [
     "gender_m"
    ],
    "twist": false,
    "flags": [],
-   "emotion": "tsukkomi",
-   "es_f": "Nie! Nie piłam! Pisałam!",
-   "rd_f": "니에! 니에 피왐! 피사왐!"
+   "emotion": "flustered",
+   "es_f": "Nie! Nie piłam, pisałam!",
+   "rd_f": "니에! 니에 피왐, 피사왐!"
   }
  ],
  "region": "Kraków",
  "variant": "pl_PL",
- "status": "draft",
+ "status": "grok",
  "review": {
-  "claude_draft": "2026-11-08 Opus"
+  "claude_draft": "2026-11-08 Opus",
+  "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
  },
  "inflect": [
   [

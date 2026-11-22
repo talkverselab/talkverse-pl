@@ -3,9 +3,9 @@
  "level": "R2",
  "island": "life",
  "kind": "long",
- "title": "초 말고 자두",
+ "title": "자두 말고 초",
  "emoji": "🕯️",
- "scene": "저녁에 아파트 전기가 나갔다. 깜깜한 부엌에서 A 가 쿠바에게 초(świeczka)를 달라는데 자두(śliwka)라고 말한다",
+ "scene": "저녁에 아파트 전기가 나갔다. 깜깜한 부엌에서 A가 쿠바에게 초를 달라는데 실수로 자두라고 말한다",
  "speakers": {
   "A": "{name}",
   "B": "Kuba"
@@ -41,18 +41,19 @@
  ],
  "region": "Kraków",
  "variant": "pl_PL",
- "status": "draft",
+ "status": "grok",
  "review": {
-  "claude_draft": "2026-11-08 Opus (장면 중복 재작성)"
+  "claude_draft": "2026-11-08 Opus (장면 중복 재작성)",
+  "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
  },
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "es": "Ej! Kto zgasił światło?",
-   "rd": "에이! 크토 즈가시우 시피아트워?",
+   "es": "Ej! Kto wyłączył światło?",
+   "rd": "에이! 크토 비웡치우 시피아트워?",
    "ko": "야! 누가 불 껐어?",
-   "note": null,
+   "note": "światło = 불, 빛",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -61,10 +62,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "Nie ja! Nigdzie nie ma światła.",
-   "rd": "니에 야! 니그지에 니에 마 시피아트와.",
-   "ko": "나 아니야! 어디에도 불이 없어.",
-   "note": null,
+   "es": "Nie ja! W ogóle nie ma światła nigdzie.",
+   "rd": "니에 야! 브 오굴레 니에 마 시피아트와 니그지에.",
+   "ko": "나 아니야! 어디에도 불이 하나도 없어.",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -73,10 +74,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "es": "Spoko. Ale lodówka nie działa. Trzeba wszystko zjeść.",
-   "rd": "스포코. 알레 로두프카 니에 지아와. 트셰바 프시스트코 즈예시치.",
-   "ko": "괜찮아. 근데 냉장고가 안 돌아가네. 다 먹어 치워야겠다.",
-   "note": null,
+   "es": "Spoko. Ale lodówka padła. Trzeba wszystko zjeść.",
+   "rd": "스포코. 알레 로두프카 파드와. 트셰바 프시스트코 즈예시치.",
+   "ko": "괜찮아. 근데 냉장고가 멈췄네. 다 먹어 치워야겠다.",
+   "note": "spoko = 괜찮아",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -85,22 +86,22 @@
   {
    "num": 4,
    "speaker": "A",
-   "es": "Kubo, serio? Najpierw światło!",
-   "rd": "쿠보, 세리오? 나이피에르프 시피아트워!",
-   "ko": "쿠바, 진짜? 불부터 켜야지!",
-   "note": "Kubo = Kuba 의 호격",
+   "es": "Kubo, serio? Najpierw daj światło!",
+   "rd": "쿠보, 세리오? 나이피에르프 다이 시피아트워!",
+   "ko": "쿠바, 진짜? 불부터 켜 줘!",
+   "note": "serio? = 진짜?",
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "tsukkomi"
+   "emotion": "annoyed"
   },
   {
    "num": 5,
    "speaker": "B",
-   "es": "Dobra, dobra. Masz telefon?",
-   "rd": "도브라, 도브라. 마슈 텔레폰?",
+   "es": "Dobra, dobra. Masz komórkę?",
+   "rd": "도브라, 도브라. 마슈 코무르케?",
    "ko": "알았어, 알았어. 폰 있어?",
-   "note": null,
+   "note": "dobra = 좋아",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -109,10 +110,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "es": "Bateria pusta. Masakra.",
-   "rd": "바테리아 푸스타. 마사크라.",
-   "ko": "배터리 없어. 최악이야.",
-   "note": null,
+   "es": "Bateria na zero. Masakra.",
+   "rd": "바테리아 나 제로. 마사크라.",
+   "ko": "배터리 바닥났어. 최악이야.",
+   "note": "masakra = 최악",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -121,10 +122,10 @@
   {
    "num": 7,
    "speaker": "A",
-   "es": "Kubo, masz śliwkę? Szybko, daj śliwkę!",
-   "rd": "쿠보, 마슈 시리프케? 시프코, 다이 시리프케!",
+   "es": "Kubo, masz śliwkę? Szybko, daj mi śliwkę!",
+   "rd": "쿠보, 마슈 시리프케? 시프코, 다이 미 시리프케!",
    "ko": "쿠바, 자두 있어? 빨리, 자두 줘!",
-   "note": "śliwka = 자두 (A 가 말하려던 것: świeczka = 초)",
+   "note": "śliwka = 자두 (말하려던 것: świeczka = 초)",
    "tags": [],
    "twist": true,
    "flags": [],
@@ -133,10 +134,10 @@
   {
    "num": 8,
    "speaker": "B",
-   "es": "Śliwkę? Teraz? No... masz, trzymaj.",
-   "rd": "시리프케? 테라스? 노... 마슈, 트시마이.",
+   "es": "Śliwkę? Teraz? No... trzymaj.",
+   "rd": "시리프케? 테라스? 노... 트시마이.",
    "ko": "자두? 지금? 음… 자, 받아.",
-   "note": null,
+   "note": "śliwkę = 자두를 (대격)",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -145,31 +146,22 @@
   {
    "num": 9,
    "speaker": "A",
-   "es": "Co to jest? Mokre! Nie śliwka! Świeczka!",
-   "rd": "초 토 예스트? 모크레! 니에 시리프카! 시피에치카!",
-   "ko": "이거 뭐야? 축축해! 자두 말고! 초!",
-   "note": null,
+   "es": "Co to? Mokre! Nie śliwka, tylko świeczka!",
+   "rd": "초 토? 모크레! 니에 시리프카, 틸코 시피에치카!",
+   "ko": "이거 뭐야? 축축해! 자두 말고 초야!",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
-   "segs": [
-    [
-     "surprised",
-     "Co to jest? Mokre!"
-    ],
-    [
-     "shout",
-     "Nie śliwka! Świeczka!"
-    ]
-   ]
+   "emotion": "flustered"
   },
   {
    "num": 10,
    "speaker": "B",
-   "es": "Aaa, świeczka. Szkoda. W ciemności wszystko smakuje lepiej.",
-   "rd": "아아아, 시피에치카. 슈코다. 프 치엠노시치 프시스트코 스마쿠예 레피에이.",
-   "ko": "아아, 초. 아쉽다. 어둠 속에선 뭐든 더 맛있는데.",
-   "note": "W ciemności wszystko smakuje lepiej = 어둠 속에선 다 더 맛있다",
+   "es": "Aaa, świeczka. Szkoda. W ciemności wszystko lepsze.",
+   "rd": "아아아, 시피에치카. 슈코다. 프 치엠노시치 프시스트코 레프셰.",
+   "ko": "아아, 초. 아쉽다. 어둠 속에선 뭐든 더 나아.",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -181,7 +173,7 @@
    "es": "O, jest światło! Kubo... ile śliwek zjadłeś?",
    "rd": "오, 예스트 시피아트워! 쿠보... 일레 시리벡 즈야드웨시?",
    "ko": "오, 불 들어왔다! 쿠바… 자두 몇 개 먹었어?",
-   "note": null,
+   "note": "śliwek = 자두들의 (생격)",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -194,7 +186,8 @@
      "tsukkomi",
      "Kubo... ile śliwek zjadłeś?"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   },
   {
    "num": 12,
@@ -202,7 +195,7 @@
    "es": "Wszystkie.",
    "rd": "프시스트키에.",
    "ko": "전부.",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],

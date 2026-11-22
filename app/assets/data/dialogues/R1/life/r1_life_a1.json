@@ -5,7 +5,7 @@
  "kind": "short",
  "title": "조금만 만든다며",
  "emoji": "🥟",
- "scene": "쿠바가 피에로기를 「조금만」 만든다더니, 저녁에 돌아온 A 앞에 부엌이 온통 하얗다",
+ "scene": "쿠바가 피에로기 「조금만」 만든다더니, 저녁에 돌아온 A 앞에 부엌이 온통 하얗다",
  "speakers": {
   "A": "{name}",
   "B": "Kuba"
@@ -38,18 +38,19 @@
  ],
  "region": "Kraków",
  "variant": "pl_PL",
- "status": "draft",
+ "status": "grok",
  "review": {
-  "claude_draft": "2026-11-08 Opus"
+  "claude_draft": "2026-11-08 Opus",
+  "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
  },
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "es": "Słuchaj, robię teraz pierogi. Chcesz?",
-   "rd": "스우하이, 로비에 테라스 피에로기. 흐체슈?",
-   "ko": "있잖아, 나 지금 피에로기 만들어. 먹을래?",
-   "note": "robię = (내가) 만들어",
+   "es": "Słuchaj, akurat robię pierogi na kolację. Bierzesz?",
+   "rd": "스우하이, 아쿠라트 로비에 피에로기 나 콜라츠예. 비에제슈?",
+   "ko": "있잖아, 방금 저녁용 피에로기 만들고 있어. 먹을래?",
+   "note": "robię = (내가) 만들고 있어",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -58,10 +59,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "Jasne! Dużo robisz?",
-   "rd": "야스네! 두조 로비슈?",
-   "ko": "당연하지! 많이 만들어?",
-   "note": null,
+   "es": "Jasne! A ile robisz?",
+   "rd": "야스네! 아 일레 로비슈?",
+   "ko": "당연하지! 얼마나 만들어?",
+   "note": "robisz = (네가) 만들어",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -70,9 +71,9 @@
   {
    "num": 3,
    "speaker": "B",
-   "es": "Nie, trochę. Dla ciebie i dla mnie.",
-   "rd": "니에, 트로헤. 들라 치에비에 이 들라 므니에.",
-   "ko": "아니, 조금. 너랑 나 먹을 만큼.",
+   "es": "Nie, mało. Tylko dla ciebie i dla mnie.",
+   "rd": "니에, 마워. 틸코 들라 치에비에 이 들라 므니에.",
+   "ko": "아니, 적게. 너랑 나만을 위해서.",
    "note": "dla ciebie / dla mnie = 너를 위해 / 나를 위해(생격)",
    "tags": [],
    "twist": false,
@@ -82,9 +83,9 @@
   {
    "num": 4,
    "speaker": "A",
-   "es": "Kubo? Co tu się stało?",
-   "rd": "쿠보? 초 투 시엥 스타워?",
-   "ko": "쿠바? 여기 무슨 일이야?",
+   "es": "Kubo, co tu się dzieje?",
+   "rd": "쿠보, 초 투 시엥 지에예?",
+   "ko": "쿠바, 여기 무슨 일이야?",
    "note": "Kubo = 쿠바야(호격)",
    "tags": [],
    "twist": false,
@@ -106,10 +107,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "es": "No dobra. Ile jest pierogów?",
-   "rd": "노 도브라. 일레 예스트 피에로구프?",
-   "ko": "그래, 알았어. 피에로기가 몇 개야?",
-   "note": "ile + 생격 복수: pierogów",
+   "es": "No dobra. Ile pierogów jest?",
+   "rd": "노 도브라. 일레 피에로구프 예스트?",
+   "ko": "그래 알았어. 피에로기 몇 개야?",
+   "note": "pierogów = 피에로기들의(생격)",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -118,9 +119,9 @@
   {
    "num": 7,
    "speaker": "B",
-   "es": "Nie wiem. Cały dom już tu idzie. Z dziećmi.",
-   "rd": "니에 비엠. 차위 돔 유슈 투 이지에. 즈 지에치미.",
-   "ko": "몰라. 건물 사람 다 지금 오는 중이야. 애들까지 데리고.",
+   "es": "Nie wiem. Cała klatka już schodzi. Z dziećmi.",
+   "rd": "니에 비엠. 차와 클라트카 유슈 스호지. 즈 지에치미.",
+   "ko": "몰라. 계단 전체가 내려오는 중이야. 애들까지.",
    "note": "z dziećmi = 아이들과 같이(조격)",
    "tags": [],
    "twist": true,
@@ -130,14 +131,14 @@
   {
    "num": 8,
    "speaker": "A",
-   "es": "To jest trochę?!",
-   "rd": "토 예스트 트로헤?!",
-   "ko": "이게 조금이야?!",
-   "note": null,
+   "es": "To ma być trochę?!",
+   "rd": "토 마 비치 트로헤?!",
+   "ko": "이게 조금이라고?!",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "tsukkomi"
+   "emotion": "shout"
   }
  ]
 }

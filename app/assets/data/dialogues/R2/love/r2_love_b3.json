@@ -43,9 +43,9 @@
   {
    "num": 1,
    "speaker": "B",
-   "es": "Chodź tu. Światło jest dobre.",
-   "rd": "호치 투. 시피아트워 예스트 도브레.",
-   "ko": "이리 와. 빛이 좋아.",
+   "es": "Chodź bliżej. Światło teraz super.",
+   "rd": "호치 블리제이. 시피아트워 테라스 수페르.",
+   "ko": "더 가까이 와. 지금 빛 완전 좋아.",
    "note": "",
    "tags": [
     "callback:r2_love_b1"
@@ -57,9 +57,9 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "Zawsze ja. A ty, Olu?",
-   "rd": "자프셰 야. 아 티, 올루?",
-   "ko": "맨날 나야. 넌, 올라?",
+   "es": "Zawsze tylko ja. A ty, Olu?",
+   "rd": "자프셰 틸코 야. 아 티, 올루?",
+   "ko": "맨날 나만. 넌, 올라?",
    "note": "Olu = 올라(부르는 꼴)",
    "tags": [],
    "twist": false,
@@ -69,10 +69,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "es": "Dobra. Dziś ja i ty. Razem.",
-   "rd": "도브라. 지시 야 이 티. 라젬.",
-   "ko": "좋아. 오늘은 너랑 나. 같이.",
-   "note": null,
+   "es": "Dobra. Dziś razem. Ja i ty.",
+   "rd": "도브라. 지시 라젬. 야 이 티.",
+   "ko": "좋아. 오늘은 같이. 너랑 나.",
+   "note": "dobra = 좋아",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -81,9 +81,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "es": "Już! Idę, idę! Patrz tu!",
-   "rd": "유슈! 이데, 이데! 파트슈 투!",
-   "ko": "됐다! 간다, 간다! 여기 봐!",
+   "es": "Już! Idę, idę! Patrz w obiektyw!",
+   "rd": "유슈! 이데, 이데! 파트슈 브 오비에크티프!",
+   "ko": "됐다! 간다, 간다! 렌즈 봐!",
    "note": "patrz = 봐",
    "tags": [],
    "twist": false,
@@ -93,10 +93,10 @@
   {
    "num": 5,
    "speaker": "A",
-   "es": "Olu, aparat idzie sam!",
-   "rd": "올루, 아파라트 이지에 삼!",
-   "ko": "올라, 카메라가 혼자 가!",
-   "note": null,
+   "es": "Olu, on sam idzie!",
+   "rd": "올루, 온 삼 이지에!",
+   "ko": "올라, 그게 혼자 가!",
+   "note": "idzie = 간다",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -105,10 +105,10 @@
   {
    "num": 6,
    "speaker": "B",
-   "es": "Co? Nie, nie! Nie do wody!",
-   "rd": "초? 니에, 니에! 니에 도 보디!",
-   "ko": "뭐? 안 돼, 안 돼! 물에 빠진다!",
-   "note": null,
+   "es": "Co? Nie! Nie do wody!",
+   "rd": "초? 니에! 니에 도 보디!",
+   "ko": "뭐? 안 돼! 물에 안 돼!",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -117,10 +117,10 @@
   {
    "num": 7,
    "speaker": "A",
-   "es": "Czekaj, czekaj! Już go mam...",
-   "rd": "체카이, 체카이! 유슈 고 맘...",
-   "ko": "잠깐, 잠깐! 거의 잡았…",
-   "note": null,
+   "es": "Czekaj! Już prawie...",
+   "rd": "체카이! 유슈 프라비에...",
+   "ko": "잠깐! 거의…",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -129,10 +129,10 @@
   {
    "num": 8,
    "speaker": "A",
-   "es": "Mam go! Ale jestem w wodzie! Facet robi mi zdjęcie! I drugi!",
-   "rd": "맘 고! 알레 예스템 브 보지에! 파체트 로비 미 즈디엥치에! 이 드루기!",
-   "ko": "잡았다! 근데 나 물속이야! 어떤 남자가 날 찍어! 또 한 명도!",
-   "note": null,
+   "es": "Mam! Ale w wodzie jestem! I ten facet robi zdjęcie! I jeszcze jeden!",
+   "rd": "맘! 알레 브 보지에 예스템! 이 텐 파체트 로비 즈디엥치에! 이 예슈체 예덴!",
+   "ko": "잡았다! 근데 물속이야! 저 남자가 찍어! 또 한 명도!",
+   "note": "",
    "tags": [],
    "twist": true,
    "flags": [],
@@ -144,7 +144,7 @@
    "es": "O matko! Ty jesteś cały w wodzie!",
    "rd": "오 마트코! 티 예스테시 차위 브 보지에!",
    "ko": "세상에! 너 홀딱 젖었어!",
-   "note": null,
+   "note": "",
    "tags": [
     "gender_m"
    ],
@@ -171,15 +171,16 @@
      "Ty jesteś cała w wodzie!"
     ]
    ],
-   "rd_f": "오 마트코! 티 예스테시 차와 브 보지에!"
+   "rd_f": "오 마트코! 티 예스테시 차와 브 보지에!",
+   "emotion": "neutral"
   },
   {
    "num": 10,
    "speaker": "A",
-   "es": "A twoje zdjęcie? Jest?",
-   "rd": "아 트포예 즈디엥치에? 예스트?",
-   "ko": "네 사진은? 찍혔어?",
-   "note": null,
+   "es": "A zdjęcie? Wyszło?",
+   "rd": "아 즈디엥치에? 비슈워?",
+   "ko": "사진은? 찍혔어?",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -188,10 +189,10 @@
   {
    "num": 11,
    "speaker": "B",
-   "es": "Jest. Najlepsze w moim życiu. Nie ruszaj się, jeszcze jedno.",
-   "rd": "예스트. 나이레프셰 브 모임 지치우. 니에 루샤이 시엥, 예슈체 예드노.",
-   "ko": "찍혔어. 내 인생 최고야. 움직이지 마, 한 장 더.",
-   "note": "nie ruszaj się = 움직이지 마",
+   "es": "Wyszło. Najlepsze ever. Nie ruszaj się, jeszcze jedno.",
+   "rd": "비슈워. 나이레프셰 에베르. 니에 루샤이 시엥, 예슈체 예드노.",
+   "ko": "찍혔어. 인생 최고야. 움직이지 마, 한 장 더.",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -200,8 +201,9 @@
  ],
  "region": "Kraków",
  "variant": "pl_PL",
- "status": "draft",
+ "status": "grok",
  "review": {
-  "claude_draft": "2026-11-08 Opus"
+  "claude_draft": "2026-11-08 Opus",
+  "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
  }
 }

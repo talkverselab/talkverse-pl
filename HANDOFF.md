@@ -17,6 +17,15 @@ _전체 다시 씀 2026-11-03, 상태 표 2026-11-06 갱신. 공통 절차 = `~/
 | 일본어앱 공통 변경 8건(2026-11-04, `LANG_APP_REPLICATE_PROMPT.md` §5-1) | ✅ 코드 `aa2ed77` — ① 말풍선 대신 그림 아래 대사 띠(재생 컷엔 없음) ② 카드 앞면 한국어 뜻 ③ 턴 `lemmas` + 레마 칩(단어장 있으면 뜻, 누르면 낱말 해부에 사전형) — 없는 65개 `data/review/write/missing_lemmas.csv` uk 세션에 보냄 ④ `ContentSync`·`SyncScreen`(단어 그림 562장(단어 항목 1,554개가 공유) + 장면 컷 0장, 장면 매니페스트 실패해도 진행) ⑤ `assets/data/version.json` db=3 ⑥ 이름 없으면 묻기(지금 데이터엔 `{name}` 없음 — 민수 고정) ⑦ `_f` 장면 컷 우선(코드만) / ⑧ 조연 시트·⑦ 여자판 컷 그림은 **Grok 대기라 안 함** |
 | GitHub `talkverselab/talkverse-pl` | 없음 — 사용자 결정 대기 |
 
+## 2026-11-22 Grok 134편 다시 쓰기(사용자 결정 「그록을 무조건 거치도록」, uk 전달) — PC 멈춤으로 중단
+- 초안 134편 목록 `app/data/review/grok/todo134.txt`, 「빠른」 모드 방당 3편(`zsh tools/grok/grok_rooms.sh <id>…`, 이미 받은 편은 건너뜀). 15:43~17:56 **85편** 받아 그대로 반영(형식·화자·메모 표시 검사 통과), 서버 원고 rev 6. 남은 49편 = todo134 중 status `draft`(r2_travel_b1 부터).
+- 19시쯤 사용자 「pc 작업은 잠시멈춤」(uk 전달) → 편 경계에서 멈춤. PC SSH 가 시간 초과라 PC 크롬 9249(`Grok-Chrome-pl-9249`)를 끄지 못했을 수 있음 — PC 가 돌아오면 Stop-ScheduledTask 먼저 확인. M6·M4 터널은 끔.
+- 다시 시작 = uk 의 PC 재개 전달 뒤: 크롬 규칙(메모리 chrome-usage-rule) → 쿠키 동기화 → `grok_rooms.sh $(남은 draft)` → `pl_grok_io.py apply` → `script_publish.py --publish`.
+- 막힌 항목의 세션 판단(「막힌거 각자 판단대로 일단 완료」, uk 전달 11-22):
+  - 장면 컷 10장 = 대사가 끝난 뒤 같은 크롬으로 R0 남자판 10편 컷 1장씩(`tools/grok/scene_cut.py` → `~/.venvs/img/bin/python tools/scene_upload.py`, 영어앱 도구를 옮김, 시트 `data/review/art/chars_pl_v4.jpg`). PC 멈춤이라 아직 0장.
+  - 새로 쓴 편의 Gemini 검수 = 대사가 끝난 뒤 차례로, 지적된 편만 Grok 한 번 더.
+  - iOS = 폴란드어 단독 앱 업로드는 하지 않고 통합 앱 심사(11-23, 22개 언어 전체)로 대신. App ID Sign in with Apple 은 사용자 몫.
+
 ## 2026-11-18 일본어앱 맞춤(일본어앱 세션 전달, 사용자 지시 「통합앱으로 iOS 심사」)
 - 커밋 `b4918e3` — 앱이 회화 150편(R0 20·R1 50·R2 45·R3 34·R4 1, `dialogues/R*/주제/*.json`)을 읽는다(옛 L1.json 7편은 안 읽음). 여자판 `es_f`·`rd_f` 가 있으면 성별 칩·여자판 글. 장면 설명 「A」→ 이름.
 - **서버 원고 받기** `lib/services/script_sync.dart`(R2 `talkverse-art/script/pl/`, 읽기 https://auth.talkverse.uk/art/script/pl/index.json) — embedInit 에서 켤 때마다 15초까지. 지금 **rev 2**. 원고를 고치면 `python3 tools/script_publish.py --publish` → `assets/data/script_rev.json` 커밋. 편 id·턴 번호 잠금 `tools/turn_lock.py`(`data/review/turn_lock_pl.json`).

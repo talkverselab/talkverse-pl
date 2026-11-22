@@ -39,9 +39,9 @@
   {
    "num": 1,
    "speaker": "B",
-   "es": "Masz! Ciasteczko z wróżbą. Otwórz!",
-   "rd": "마슈! 치아스테치코 즈 브루즈봉. 오트푸슈!",
-   "ko": "자! 포춘쿠키야. 열어 봐!",
+   "es": "Weź, ciasteczko. Z wróżbą w środku. No otwórz!",
+   "rd": "베시, 치아스테치코. 즈 브루즈봉 프 시로트쿠. 노 오트푸슈!",
+   "ko": "자, 포춘쿠키. 안에 운세 있어. 빨리 열어!",
    "note": "z wróżbą = 운세가 든",
    "tags": [],
    "twist": false,
@@ -51,9 +51,9 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "Ktoś blisko ciebie myśli o tobie. O rany.",
-   "rd": "크토시 블리스코 치에비에 미시리 오 토비에. 오 라니.",
-   "ko": "'네 가까이 있는 누군가가 너를 생각한다.' 세상에.",
+   "es": "Blisko ciebie ktoś o tobie myśli. O rany.",
+   "rd": "블리스코 치에비에 크토시 오 토비에 미시리. 오 라니.",
+   "ko": "네 가까이 있는 누군가가 너를 생각하네. 세상에.",
    "note": "blisko ciebie(생격) · o tobie(처소격)",
    "tags": [],
    "twist": false,
@@ -63,9 +63,9 @@
   {
    "num": 3,
    "speaker": "B",
-   "es": "Ciekawe kto. A w moim ciasteczku nic!",
-   "rd": "치에카베 크토. 아 브 모임 치아스테치쿠 니츠!",
-   "ko": "누굴까. 근데 내 쿠키엔 아무것도 없어!",
+   "es": "Ciekawe, kto to. A w moim ciasteczku pusto!",
+   "rd": "치에카베, 크토 토. 아 브 모임 치아스테치쿠 푸스토!",
+   "ko": "누구일까. 근데 내 쿠키 안엔 아무것도 없어!",
    "note": "w moim ciasteczku = 내 쿠키 안에(처소격)",
    "tags": [],
    "twist": false,
@@ -75,9 +75,9 @@
   {
    "num": 4,
    "speaker": "A",
-   "es": "Czekaj... to jest pisane ręcznie.",
-   "rd": "체카이... 토 예스트 피사네 렝치니에.",
-   "ko": "잠깐… 이거 손으로 쓴 거잖아.",
+   "es": "Czekaj... ktoś to ręcznie napisał.",
+   "rd": "체카이... 크토시 토 렝치니에 나피사우.",
+   "ko": "잠깐… 이거 손으로 쓴 거네.",
    "note": "ręcznie = 손으로",
    "tags": [],
    "twist": false,
@@ -87,10 +87,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "es": "Serio? Pokaż. Hm, ładne litery.",
-   "rd": "세리오? 포카슈. 흠, 와드네 리테리.",
-   "ko": "진짜? 보여 줘. 흠, 글씨 예쁘네.",
-   "note": null,
+   "es": "Serio? Daj, zobaczę. Hm, ładne litery.",
+   "rd": "세리오? 다이, 조바체. 흠, 와드네 리테리.",
+   "ko": "진짜? 보여 줘. 흠, 글씨 예쁘다.",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -99,10 +99,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "es": "Ola. Kto to napisał?",
-   "rd": "올라. 크토 토 나피사우?",
-   "ko": "올라. 이거 누가 썼어?",
-   "note": null,
+   "es": "Ola, kto to pisał?",
+   "rd": "올라, 크토 토 피사우?",
+   "ko": "올라, 누가 쓴 거야?",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -111,10 +111,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "es": "Nie wiem. Ktoś... blisko ciebie.",
-   "rd": "니에 비엠. 크토시... 블리스코 치에비에.",
+   "es": "Nie wiem. Ktoś blisko ciebie...",
+   "rd": "니에 비엠. 크토시 블리스코 치에비에...",
    "ko": "몰라. 누군가… 네 가까이 있는 사람.",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": true,
    "flags": [
@@ -125,10 +125,10 @@
   {
    "num": 8,
    "speaker": "A",
-   "es": "Jak blisko?",
-   "rd": "약 블리스코?",
+   "es": "Jak bardzo blisko?",
+   "rd": "약 바르조 블리스코?",
    "ko": "얼마나 가까이?",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [
@@ -139,8 +139,9 @@
  ],
  "region": "Kraków",
  "variant": "pl_PL",
- "status": "draft",
+ "status": "grok",
  "review": {
-  "claude_draft": "2026-11-08 Opus"
+  "claude_draft": "2026-11-08 Opus",
+  "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
  }
 }

@@ -42,10 +42,10 @@
   {
    "num": 1,
    "speaker": "B",
-   "es": "Pomożesz? Która? Pierwsza czy druga?",
-   "rd": "포모제슈? 크투라? 피에르프샤 치 드루가?",
-   "ko": "도와줘. 어느 거? 첫 번째 아니면 두 번째?",
-   "note": "która? = 어느 거?(여성)",
+   "es": "Pomóż. Która lepsza? Ta czy ta druga?",
+   "rd": "포무슈. 크투라 레프샤? 타 치 타 드루가?",
+   "ko": "도와줘. 어느 게 나아? 이거 아니면 저 두 번째?",
+   "note": "która = 어느 거(여성)",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -56,10 +56,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "A na co?",
-   "rd": "아 나 초?",
-   "ko": "뭐 하는데?",
-   "note": null,
+   "es": "A na co to?",
+   "rd": "아 나 초 토?",
+   "ko": "뭐 하려고?",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -70,10 +70,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "es": "Mam randkę. W piątek.",
-   "rd": "맘 란트케. 프 피옹텍.",
-   "ko": "데이트 있어. 금요일에.",
-   "note": null,
+   "es": "Randka. W piątek.",
+   "rd": "란트카. 프 피옹텍.",
+   "ko": "데이트야. 금요일에.",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -84,10 +84,10 @@
   {
    "num": 4,
    "speaker": "A",
-   "es": "A... z kim?",
-   "rd": "아... 스 킴?",
-   "ko": "아… 누구랑?",
-   "note": null,
+   "es": "Z kim?",
+   "rd": "스 킴?",
+   "ko": "누구랑?",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [
@@ -100,10 +100,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "es": "Z facetem. Fajny. Trochę głupek.",
-   "rd": "스 파체템. 파이니. 트로헤 그우펙.",
-   "ko": "남자랑. 괜찮은 애야. 좀 바보고.",
-   "note": "fajny = 멋진/괜찮은",
+   "es": "Z takim facetem. Fajny. Trochę głupek.",
+   "rd": "스 타킴 파체템. 파이니. 트로헤 그우펙.",
+   "ko": "그런 남자랑. 괜찮은 애. 좀 바보고.",
+   "note": "fajny = 괜찮은 / głupek = 바보",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -114,10 +114,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "es": "No. Super.",
-   "rd": "노. 수페르.",
-   "ko": "아. 좋겠네.",
-   "note": null,
+   "es": "Aha. Super.",
+   "rd": "아하. 수페르.",
+   "ko": "아. 좋네.",
+   "note": "super = 좋네",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -131,7 +131,7 @@
    "es": "Co, jesteś zły?",
    "rd": "초, 예스테시 즈위?",
    "ko": "뭐야, 삐졌어?",
-   "note": null,
+   "note": "",
    "tags": [
     "gender_m"
    ],
@@ -146,10 +146,10 @@
   {
    "num": 8,
    "speaker": "A",
-   "es": "Nie. Druga. W drugiej wyglądasz bardzo dobrze.",
-   "rd": "니에. 드루가. 브 드루기에이 비글롱다슈 바르조 도브제.",
-   "ko": "아니. 두 번째. 두 번째가 잘 어울려.",
-   "note": null,
+   "es": "Nie. Druga. W drugiej wyglądasz lepiej.",
+   "rd": "니에. 드루가. 브 드루기에이 비글롱다슈 레피에이.",
+   "ko": "아니. 두 번째. 두 번째가 더 잘 어울려.",
+   "note": "druga = 두 번째(여성)",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -160,10 +160,10 @@
   {
    "num": 9,
    "speaker": "B",
-   "es": "Tylko dobrze?",
-   "rd": "틸코 도브제?",
-   "ko": "잘 어울리기만 해?",
-   "note": null,
+   "es": "Tylko lepiej?",
+   "rd": "틸코 레피에이?",
+   "ko": "더 잘 어울리기만 해?",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -174,10 +174,10 @@
   {
    "num": 10,
    "speaker": "A",
-   "es": "Bardzo dobrze. Ten facet ma szczęście.",
-   "rd": "바르조 도브제. 텐 파체트 마 슈쳉시치에.",
-   "ko": "엄청. 그 남자 운 좋네.",
-   "note": null,
+   "es": "Znacznie. Temu facetowi się udało.",
+   "rd": "즈나치니에. 테무 파체토비 시엥 우다워.",
+   "ko": "훨씬. 그 남자 운 좋네.",
+   "note": "facetowi = facet 의 여격",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -188,25 +188,16 @@
   {
    "num": 11,
    "speaker": "B",
-   "es": "Wiem. Ten głupek to ty. W piątek o siódmej.",
-   "rd": "비엠. 텐 그우펙 토 티. 프 피옹텍 오 시우드메이.",
-   "ko": "알아. 그 바보가 너야. 금요일 7시.",
+   "es": "Wiem. Ten głupek to ty. Piątek, siódma.",
+   "rd": "비엠. 텐 그우펙 토 티. 피옹텍, 시우드마.",
+   "ko": "알아. 그 바보가 너야. 금요일 일곱 시.",
    "note": "głupek = 바보(애칭)",
    "tags": [],
    "twist": true,
    "flags": [],
-   "segs": [
-    [
-     "teasing",
-     "Wiem."
-    ],
-    [
-     "shy",
-     "Ten głupek to ty. W piątek o siódmej."
-    ]
-   ],
    "ui": "bubble",
-   "at": "20:23"
+   "at": "20:23",
+   "emotion": "neutral"
   },
   {
    "num": 12,
@@ -214,7 +205,7 @@
    "es": "Czekaj. Serio? Ja?",
    "rd": "체카이. 세리오? 야?",
    "ko": "잠깐. 진짜? 나?",
-   "note": null,
+   "note": "czekaj = 잠깐 / serio? = 진짜?",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -225,8 +216,9 @@
  ],
  "region": "Kraków",
  "variant": "pl_PL",
- "status": "draft",
+ "status": "grok",
  "review": {
-  "claude_draft": "2026-11-08 Opus"
+  "claude_draft": "2026-11-08 Opus",
+  "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
  }
 }

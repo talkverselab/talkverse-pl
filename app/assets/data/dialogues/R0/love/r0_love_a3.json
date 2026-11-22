@@ -5,7 +5,7 @@
  "kind": "short",
  "title": "예쁜 귀",
  "emoji": "👂",
- "scene": "카페 창가. 계속 쳐다보던 A 에게 올라가 먼저 묻는다",
+ "scene": "카페 창가 자리. A가 계속 쳐다보고 있어서 B가 다가가 먼저 말을 건다",
  "speakers": {
   "A": "{name}",
   "B": "Ola"
@@ -35,9 +35,9 @@
   {
    "num": 1,
    "speaker": "B",
-   "es": "Hej. Czemu tak patrzysz?",
-   "rd": "헤이. 체무 탁 파트시슈?",
-   "ko": "야. 왜 그렇게 쳐다봐?",
+   "es": "Ej, no czemu tak na mnie patrzysz?",
+   "rd": "에이, 노 체무 탁 나 므니에 파트시슈?",
+   "ko": "야, 왜 그렇게 나 쳐다보는 거야?",
    "note": "patrzysz = 너 쳐다본다",
    "tags": [],
    "twist": false,
@@ -47,10 +47,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "Nic. Tylko... wiesz co?",
-   "rd": "니츠. 틸코... 비에슈 초?",
-   "ko": "아무것도. 그냥... 있잖아.",
-   "note": "Wiesz co? = 있잖아",
+   "es": "Nic takiego. Tylko... wiesz co?",
+   "rd": "니츠 타키에고. 틸코... 비에슈 초?",
+   "ko": "별거 아냐. 그냥... 있잖아.",
+   "note": "wiesz co? = 있잖아",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -59,10 +59,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "es": "No co? Mów.",
-   "rd": "노 초? 무프.",
-   "ko": "뭔데? 말해.",
-   "note": null,
+   "es": "No co? No mów.",
+   "rd": "노 초? 노 무프.",
+   "ko": "뭔데? 말해 봐.",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -71,10 +71,10 @@
   {
    "num": 4,
    "speaker": "A",
-   "es": "Masz super uszy.",
-   "rd": "마슈 수페르 우시.",
-   "ko": "너 귀가 정말 멋져.",
-   "note": "uszy = 귀 / oczy = 눈",
+   "es": "Super uszy masz.",
+   "rd": "수페르 우시 마슈.",
+   "ko": "귀가 진짜 멋져.",
+   "note": "super uszy = 멋진 귀",
    "tags": [],
    "twist": true,
    "flags": [],
@@ -86,7 +86,7 @@
    "es": "Uszy? Dzięki. A oczy?",
    "rd": "우시? 지엥키. 아 오치?",
    "ko": "귀? 고마워. 눈은?",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -95,10 +95,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "es": "W oczy... nie mogę patrzeć.",
-   "rd": "브 오치... 니에 모게 파트셰치.",
-   "ko": "눈은... 못 쳐다보겠어.",
-   "note": "nie mogę patrzeć = 못 쳐다보겠어",
+   "es": "Na oczy nie mogę patrzeć.",
+   "rd": "나 오치 니에 모게 파트셰치.",
+   "ko": "눈은 못 쳐다보겠어.",
+   "note": "patrzeć = 쳐다보다",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -107,8 +107,9 @@
  ],
  "region": "Kraków",
  "variant": "pl_PL",
- "status": "draft",
+ "status": "grok",
  "review": {
-  "claude_draft": "2026-11-08 Opus"
+  "claude_draft": "2026-11-08 Opus",
+  "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
  }
 }

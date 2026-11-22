@@ -3,9 +3,9 @@
  "level": "R1",
  "island": "friends",
  "kind": "long",
- "title": "눈싸움",
+ "title": "눈덩이 맞고 사과",
  "emoji": "❄️",
- "scene": "눈 오는 Planty. 카시아가 던진 눈덩이 하나가 공원 전체 눈싸움이 된다",
+ "scene": "눈 오는 Planty. 카시아와 둘이 눈싸움하다 지나가던 사람에게 맞아서 사과한다",
  "speakers": {
   "A": "{name}",
   "B": "Kasia",
@@ -41,10 +41,10 @@
   {
    "num": 1,
    "speaker": "B",
-   "es": "Patrz, jaki śnieg! Chodź na Planty!",
-   "rd": "파트슈, 야키 시니엑! 호치 나 플란티!",
+   "es": "Patrz, ile śniegu! Idziemy na Planty!",
+   "rd": "파트슈, 일레 시니에구! 이지에미 나 플란티!",
    "ko": "봐, 눈 엄청 와! 플란티 가자!",
-   "note": "jaki śnieg! = 눈 대박!(감탄)",
+   "note": "na Planty = 플란티로(대격)",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -53,10 +53,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "Dobra. Ale ja nic nie robię.",
-   "rd": "도브라. 알레 야 니츠 니에 로비에.",
-   "ko": "알았어. 근데 난 아무것도 안 한다.",
-   "note": null,
+   "es": "Dobra. Ale ja nic nie rzucam.",
+   "rd": "도브라. 알레 야 니츠 니에 주참.",
+   "ko": "알았어. 근데 난 아무것도 안 던져.",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -65,10 +65,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "es": "Masz! To za wszystko!",
-   "rd": "마슈! 토 자 프시스트코!",
-   "ko": "받아라! 그동안 쌓인 거야!",
-   "note": "Masz! = 받아!(던질 때)",
+   "es": "Łap! To za wszystko!",
+   "rd": "왑! 토 자 프시스트코!",
+   "ko": "받아! 그동안 쌓인 거!",
+   "note": "za wszystko = 그동안 쌓인 거",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -77,10 +77,10 @@
   {
    "num": 4,
    "speaker": "A",
-   "es": "Ej! No to ty też masz!",
-   "rd": "에이! 노 토 티 테슈 마슈!",
+   "es": "Ej! No to ty też łap!",
+   "rd": "에이! 노 토 티 테슈 왑!",
    "ko": "야! 그럼 너도 받아!",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -89,10 +89,10 @@
   {
    "num": 5,
    "speaker": "C",
-   "es": "Au! Kto to był?",
-   "rd": "아우! 크토 토 비우?",
+   "es": "Auć! Kto to był?",
+   "rd": "아우치! 크토 토 비우?",
    "ko": "아야! 누구야?",
-   "note": null,
+   "note": "był = 였다(남)",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -101,10 +101,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "es": "Nie ja! To była Kasia!",
-   "rd": "니에 야! 토 비와 카샤!",
-   "ko": "나 아니야! 카시아였어!",
-   "note": "był(남) → była(여): Kasia 에 맞춤",
+   "es": "Przepraszam! To była Kasia!",
+   "rd": "프셰프라샴! 토 비와 카샤!",
+   "ko": "미안해! 카시아였어!",
+   "note": "była = 였다(여)",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -113,10 +113,10 @@
   {
    "num": 7,
    "speaker": "C",
-   "es": "Dobra. Ludzie! Wszyscy na Kasię!",
-   "rd": "도브라. 루지에! 프시스치 나 카셰!",
-   "ko": "좋아. 여러분! 다 같이 카시아 공격!",
-   "note": "na Kasię = 카시아를 향해(대격)",
+   "es": "Dobra. Wszyscy na Kasię!",
+   "rd": "도브라. 프시스치 나 카셰!",
+   "ko": "좋아. 다 같이 카시아 공격!",
+   "note": "na Kasię = 카시아를(대격)",
    "tags": [],
    "twist": true,
    "flags": [],
@@ -128,7 +128,7 @@
    "es": "Czekaj! Ja ich nie znam! Mama?!",
    "rd": "체카이! 야 이흐 니에 즈남! 마마?!",
    "ko": "잠깐! 나 저 사람들 몰라! 엄마?!",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -141,13 +141,15 @@
      "surprised",
      "Mama?!"
     ]
-   ]
+   ],
+   "emotion": "surprised"
   }
  ],
  "region": "Kraków",
  "variant": "pl_PL",
- "status": "draft",
+ "status": "grok",
  "review": {
-  "claude_draft": "2026-11-08 Opus"
+  "claude_draft": "2026-11-08 Opus",
+  "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
  }
 }

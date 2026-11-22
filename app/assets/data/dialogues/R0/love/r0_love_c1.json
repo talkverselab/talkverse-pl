@@ -5,7 +5,7 @@
  "kind": "chat",
  "title": "둘이서 영화",
  "emoji": "🎬",
- "scene": "올라에게서 영화 보자는 메시지가 왔다. 둘만인 줄 알았는데",
+ "scene": "올라에게서 영화 보자는 메시지가 왔다. 둘만인 줄 알았는데 점점 사람이 늘어난다",
  "speakers": {
   "A": "{name}",
   "B": "Ola"
@@ -34,10 +34,10 @@
   {
    "num": 1,
    "speaker": "B",
-   "es": "Chcesz jutro do kina?",
-   "rd": "흐체슈 유트로 도 키나?",
-   "ko": "내일 영화 보러 갈래?",
-   "note": "do kina = 영화관에 / chcesz → chce",
+   "es": "Ej, chcesz jutro iść do kina?",
+   "rd": "에이, 흐체슈 유트로 이시치 도 키나?",
+   "ko": "야, 내일 영화 보러 갈래?",
+   "note": "chcesz = 너 원하다",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -48,9 +48,9 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "Tak! Ty i ja?",
-   "rd": "탁! 티 이 야?",
-   "ko": "좋아! 너랑 나?",
+   "es": "Tak, jasne! Ty i ja?",
+   "rd": "탁, 야스네! 티 이 야?",
+   "ko": "응, 당연하지! 너랑 나?",
    "note": "Ty i ja = 너랑 나",
    "tags": [],
    "twist": false,
@@ -62,10 +62,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "es": "Kuba też chce.",
-   "rd": "쿠바 테슈 흐체.",
+   "es": "Kuba też chce iść.",
+   "rd": "쿠바 테슈 흐체 이시치.",
    "ko": "쿠바도 가고 싶대.",
-   "note": "też = ~도",
+   "note": "chce = 원하다",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -76,10 +76,10 @@
   {
    "num": 4,
    "speaker": "A",
-   "es": "Aha. Spoko.",
-   "rd": "아하. 스포코.",
-   "ko": "아. 괜찮아.",
-   "note": null,
+   "es": "Aha. No spoko.",
+   "rd": "아하. 노 스포코.",
+   "ko": "아. 응 괜찮아.",
+   "note": "spoko = 괜찮아",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -90,10 +90,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "es": "Kasia też. I jej babcia!",
-   "rd": "카샤 테슈. 이 예이 바프치아!",
-   "ko": "카시아도. 카시아 할머니도!",
-   "note": null,
+   "es": "Kasia też chce. I jej babcia!",
+   "rd": "카샤 테슈 흐체. 이 예이 바프치아!",
+   "ko": "카시아도 간대. 카시아 할머니까지!",
+   "note": "",
    "tags": [],
    "twist": true,
    "flags": [],
@@ -105,10 +105,10 @@
   {
    "num": 6,
    "speaker": "B",
-   "es": "Żart! Serio, tylko ty i ja.",
-   "rd": "자르트! 세리오, 틸코 티 이 야.",
-   "ko": "농담! 진짜로 너랑 나만.",
-   "note": "żart = 농담",
+   "es": "Żartuję! Serio, tylko my dwoje.",
+   "rd": "자르투예! 세리오, 틸코 미 드보예.",
+   "ko": "농담이야! 진짜로 우리 둘만.",
+   "note": "serio = 진짜로",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -120,8 +120,9 @@
  ],
  "region": "Kraków",
  "variant": "pl_PL",
- "status": "draft",
+ "status": "grok",
  "review": {
-  "claude_draft": "2026-11-08 Opus"
+  "claude_draft": "2026-11-08 Opus",
+  "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
  }
 }

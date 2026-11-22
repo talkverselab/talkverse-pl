@@ -42,17 +42,18 @@
  ],
  "region": "Kraków",
  "variant": "pl_PL",
- "status": "draft",
+ "status": "grok",
  "review": {
-  "claude_draft": "2026-11-08 Opus"
+  "claude_draft": "2026-11-08 Opus",
+  "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
  },
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "es": "Hej, z kim ty mówisz w nocy?",
-   "rd": "헤이, 스 킴 티 무비슈 브 노치?",
-   "ko": "야, 너 밤에 누구랑 얘기해?",
+   "es": "Ej, z kim ty mówisz po nocach?",
+   "rd": "에이, 스 킴 티 무비슈 포 노차흐?",
+   "ko": "야, 너 밤에 누구랑 말하는 거야?",
    "note": "z kim = 누구와(조격)",
    "tags": [],
    "twist": false,
@@ -62,8 +63,8 @@
   {
    "num": 2,
    "speaker": "B",
-   "es": "Ja? Z nikim. Nic nie mówię.",
-   "rd": "야? 즈 니킴. 니츠 니에 무비에.",
+   "es": "Ja? Z nikim. Nic nie mówię w ogóle.",
+   "rd": "야? 즈 니킴. 니츠 니에 무비에 브 오굴레.",
    "ko": "나? 아무하고도. 아무 말도 안 해.",
    "note": "Nic nie mówię = 아무 말도 안 해(이중 부정)",
    "tags": [],
@@ -74,10 +75,10 @@
   {
    "num": 3,
    "speaker": "A",
-   "es": "Słyszałem: kocham cię. I jeszcze raz.",
-   "es_f": "Słyszałam: kocham cię. I jeszcze raz.",
+   "es": "Słyszałem „kocham cię”. I jeszcze raz.",
+   "es_f": "Słyszałam „kocham cię”. I jeszcze raz.",
    "rd": "스위샤웸 코함 치에. 이 예슈체 라스.",
-   "ko": "들었어. 「사랑해」. 그리고 한 번 더.",
+   "ko": "들었어. 「사랑해」. 그리고 또 한 번.",
    "note": "słyszałem/słyszałam = 들었어(과거)",
    "tags": [
     "gender_m"
@@ -90,9 +91,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "es": "Nikt. Nie twoja sprawa.",
-   "rd": "니크트. 니에 트포야 스프라바.",
-   "ko": "아무도 아니야. 네가 알 거 없어.",
+   "es": "Nikt. To nie twoja sprawa.",
+   "rd": "니크트. 토 니에 트포야 스프라바.",
+   "ko": "아무도 아니야. 네 알 바 아니야.",
    "note": "Nie twoja sprawa = 네 알 바 아니야",
    "tags": [],
    "twist": false,
@@ -105,7 +106,7 @@
    "es": "No weź! Kto to jest?",
    "rd": "노 베시! 크토 토 예스트?",
    "ko": "아 좀! 누군데?",
-   "note": null,
+   "note": "kto = 누구(주격)",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -114,9 +115,9 @@
   {
    "num": 6,
    "speaker": "B",
-   "es": "Nie. Mówię tak do chleba.",
-   "rd": "니에. 무비에 탁 도 흐레바.",
-   "ko": "아니. 빵한테 그렇게 말하는 거야.",
+   "es": "Nie no. Mówię do chleba.",
+   "rd": "니에 노. 무비에 도 흐레바.",
+   "ko": "아니야. 빵한테 말하는 거야.",
    "note": "do chleba = 빵에게(생격)",
    "tags": [],
    "twist": true,
@@ -129,11 +130,11 @@
    "es": "Do chleba? Serio?",
    "rd": "도 흐레바? 세리오?",
    "ko": "빵한테? 진짜로?",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "tsukkomi"
+   "emotion": "surprised"
   },
   {
    "num": 8,

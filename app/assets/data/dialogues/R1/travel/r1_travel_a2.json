@@ -3,9 +3,9 @@
  "level": "R1",
  "island": "travel",
  "kind": "short",
- "title": "잠금장치 말고",
+ "title": "지퍼 말고 성",
  "emoji": "🏰",
- "scene": "당일치기로 바위 위 옛 성에 온 날. 바람 부는데 A 의 점퍼 지퍼가 고장 난다",
+ "scene": "당일치기 바위 위 옛 성. 바람 부는데 A의 점퍼 지퍼가 고장 난다",
  "speakers": {
   "A": "{name}",
   "B": "Kuba"
@@ -39,9 +39,9 @@
   {
    "num": 1,
    "speaker": "B",
-   "es": "Patrz! Zamek na skale!",
-   "rd": "파트슈! 자멕 나 스칼레!",
-   "ko": "봐 봐! 바위 위에 성이다!",
+   "es": "Patrz! Ten zamek na skale!",
+   "rd": "파트슈! 텐 자멕 나 스칼레!",
+   "ko": "봐 봐! 저 바위 위 성!",
    "note": "zamek = 성(그리고 지퍼)",
    "tags": [],
    "twist": false,
@@ -51,10 +51,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "Super. Ale czekaj... moja kurtka.",
-   "rd": "수페르. 알레 체카이... 모야 쿠르트카.",
-   "ko": "멋지다. 근데 잠깐… 내 점퍼가.",
-   "note": null,
+   "es": "Ładny. Ale czekaj... moja kurtka.",
+   "rd": "와드니. 알레 체카이... 모야 쿠르트카.",
+   "ko": "멋지다. 근데 잠깐… 내 점퍼.",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -79,8 +79,8 @@
   {
    "num": 4,
    "speaker": "A",
-   "es": "Nie! Zamek nie działa!",
-   "rd": "니에! 자멕 니에 지아와!",
+   "es": "Nie! Zamek się zepsuł!",
+   "rd": "니에! 자멕 시엥 제프수우!",
    "ko": "아니! 지퍼가 고장 났어!",
    "note": "zamek = 지퍼",
    "tags": [],
@@ -91,10 +91,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "es": "Zamek? Stoi tu od zawsze!",
-   "rd": "자멕? 스토이 투 오트 자프셰!",
-   "ko": "성이? 옛날부터 멀쩡히 서 있는데!",
-   "note": "od zawsze = 옛날부터",
+   "es": "Zamek? Stoi tu od lat!",
+   "rd": "자멕? 스토이 투 오트 라트!",
+   "ko": "성이? 여기 오래전부터 멀쩡한데!",
+   "note": "od lat = 오래전부터",
    "tags": [],
    "twist": true,
    "flags": [],
@@ -103,22 +103,22 @@
   {
    "num": 6,
    "speaker": "A",
-   "es": "Nie ten zamek! Ten w kurtce!",
-   "rd": "니에 텐 자멕! 텐 프 쿠르트체!",
-   "ko": "그 '자메크' 말고! 점퍼에 있는 거!",
+   "es": "Nie ten! Ten w kurtce!",
+   "rd": "니에 텐! 텐 프 쿠르트체!",
+   "ko": "그거 말고! 점퍼에 있는 거!",
    "note": "w kurtce = 점퍼에(처소격)",
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "tsukkomi"
+   "emotion": "annoyed"
   },
   {
    "num": 7,
    "speaker": "B",
-   "es": "Aha. To może kanapka pomoże?",
-   "rd": "아하. 토 모제 카나프카 포모제?",
-   "ko": "아하. 그럼 샌드위치가 도움이 될까?",
-   "note": null,
+   "es": "Aha. To może kanapka?",
+   "rd": "아하. 토 모제 카나프카?",
+   "ko": "아하. 그럼 샌드위치는?",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -129,22 +129,23 @@
    "speaker": "A",
    "es": "Kuba! Zimno mi, nie jestem głodny!",
    "rd": "쿠바! 짐노 미, 니에 예스템 그워드니!",
-   "ko": "쿠바! 나 추운 거지, 배고픈 게 아니야!",
+   "ko": "쿠바! 나 추운 거지 배고픈 게 아니야!",
    "note": "Zimno mi = 나 추워(여격)",
    "tags": [
     "gender_m"
    ],
    "twist": false,
    "flags": [],
-   "emotion": "tsukkomi",
+   "emotion": "annoyed",
    "es_f": "Kuba! Zimno mi, nie jestem głodna!",
    "rd_f": "쿠바! 짐노 미, 니에 예스템 그워드나!"
   }
  ],
  "region": "Kraków",
  "variant": "pl_PL",
- "status": "draft",
+ "status": "grok",
  "review": {
-  "claude_draft": "2026-11-08 Opus"
+  "claude_draft": "2026-11-08 Opus",
+  "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
  }
 }

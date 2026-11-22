@@ -3,9 +3,9 @@
  "level": "R2",
  "island": "life",
  "kind": "long",
- "title": "설명서는 필요 없어",
+ "title": "설명서는 필요 없다",
  "emoji": "🔩",
- "scene": "A 가 새로 산 조립식 옷장. 쿠바가 설명서는 필요 없다며 눈대중으로 조립을 시작한다",
+ "scene": "A가 새로 산 조립식 옷장. 쿠바가 설명서는 필요 없다며 눈대중으로 조립을 시작한다",
  "speakers": {
   "A": "{name}",
   "B": "Kuba"
@@ -45,18 +45,19 @@
  ],
  "region": "Kraków",
  "variant": "pl_PL",
- "status": "draft",
+ "status": "grok",
  "review": {
-  "claude_draft": "2026-11-08 Opus (장면 중복 재작성)"
+  "claude_draft": "2026-11-08 Opus (장면 중복 재작성)",
+  "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
  },
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "es": "Kubo, to jest instrukcja. Przeczytasz?",
-   "rd": "쿠보, 토 예스트 인스트루크츠야. 프셰치타슈?",
-   "ko": "쿠바, 이게 설명서야. 읽어 볼래?",
-   "note": null,
+   "es": "Kubo, tu jest instrukcja. Przeczytasz chociaż raz?",
+   "rd": "쿠보, 투 예스트 인스트루크츠야. 프셰치타슈 호치아슈 라스?",
+   "ko": "쿠바, 여기 설명서 있어. 한 번이라도 읽어 볼래?",
+   "note": "instrukcja = 설명서",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -65,8 +66,8 @@
   {
    "num": 2,
    "speaker": "B",
-   "es": "Nie potrzebuję instrukcji. Ja wszystko robię na oko.",
-   "rd": "니에 포트셰부예 인스트루크츠이. 야 프시스트코 로비에 나 오코.",
+   "es": "Nie potrzebuję instrukcji. Robię wszystko na oko.",
+   "rd": "니에 포트셰부예 인스트루크츠이. 로비에 프시스트코 나 오코.",
    "ko": "설명서 필요 없어. 난 다 눈대중으로 해.",
    "note": "na oko = 눈대중으로",
    "tags": [],
@@ -77,22 +78,22 @@
   {
    "num": 3,
    "speaker": "A",
-   "es": "Na oko? To szafa, nie kanapka.",
-   "rd": "나 오코? 토 샤파, 니에 카나프카.",
-   "ko": "눈대중? 이건 옷장이야, 샌드위치가 아니라.",
-   "note": null,
+   "es": "Na oko? To jest szafa, nie kanapka.",
+   "rd": "나 오코? 토 예스트 샤파, 니에 카나프카.",
+   "ko": "눈대중? 이건 옷장이야, 샌드위치가 아니라고.",
+   "note": "szafa = 옷장",
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "tsukkomi"
+   "emotion": "annoyed"
   },
   {
    "num": 4,
    "speaker": "B",
-   "es": "Szafa, kanapka... spoko, to prawie to samo.",
-   "rd": "샤파, 카나프카... 스포코, 토 프라비에 토 사모.",
+   "es": "Szafa, kanapka... spoko, prawie to samo.",
+   "rd": "샤파, 카나프카... 스포코, 프라비에 토 사모.",
    "ko": "옷장이나 샌드위치나… 괜찮아, 거의 똑같아.",
-   "note": null,
+   "note": "spoko = 괜찮아",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -101,9 +102,9 @@
   {
    "num": 5,
    "speaker": "A",
-   "es": "Dlaczego ta półka jest do góry nogami?",
-   "rd": "들라체고 타 푸우카 예스트 도 구리 노가미?",
-   "ko": "근데 왜 이 선반이 거꾸로야?",
+   "es": "Czemu ta półka jest do góry nogami?",
+   "rd": "체무 타 푸우카 예스트 도 구리 노가미?",
+   "ko": "왜 이 선반이 거꾸로야?",
    "note": "do góry nogami = 거꾸로",
    "tags": [],
    "twist": false,
@@ -113,10 +114,10 @@
   {
    "num": 6,
    "speaker": "B",
-   "es": "Bo tak jest lepiej. Nowy styl.",
-   "rd": "보 탁 예스트 레피에이. 노비 스틸.",
-   "ko": "그게 더 나으니까. 새 스타일이야.",
-   "note": null,
+   "es": "Bo tak lepiej wygląda. Nowy styl.",
+   "rd": "보 탁 레피에이 비글롱다. 노비 스틸.",
+   "ko": "그게 더 나아 보여서. 새 스타일이야.",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -125,10 +126,10 @@
   {
    "num": 7,
    "speaker": "A",
-   "es": "A ta śrubka? I ta? I te śrubki tutaj?",
-   "rd": "아 타 시루프카? 이 타? 이 테 시루프키 투타이?",
-   "ko": "그럼 이 나사는? 이것도? 여기 이 나사들은?",
-   "note": null,
+   "es": "A ta śrubka? I ta druga? I te śrubki obok?",
+   "rd": "아 타 시루프카? 이 타 드루가? 이 테 시루프키 오복?",
+   "ko": "그럼 이 나사는? 이것도? 옆에 이 나사들은?",
+   "note": "śrubka = 나사 / śrubki = 나사들",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -140,7 +141,7 @@
    "es": "To zapas. W każdej szafie jest zapas.",
    "rd": "토 자파스. 프 카즈데이 샤피에 예스트 자파스.",
    "ko": "그건 여분이야. 옷장엔 다 여분이 있어.",
-   "note": null,
+   "note": "szafie = 옷장에 (처격)",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -152,7 +153,7 @@
    "es": "Czekaj... Kubo! Szafa leci na ciebie!",
    "rd": "체카이... 쿠보! 샤파 레치 나 치에비에!",
    "ko": "잠깐… 쿠바! 옷장이 너한테 쓰러진다!",
-   "note": null,
+   "note": "czekaj = 잠깐",
    "tags": [],
    "twist": true,
    "flags": [],
@@ -165,28 +166,20 @@
      "shout",
      "Kubo! Szafa leci na ciebie!"
     ]
-   ]
+   ],
+   "emotion": "shout"
   },
   {
    "num": 10,
    "speaker": "B",
-   "es": "Spoko, trzymam szafę! Nie trzymam jej!",
-   "rd": "스포코, 트시맘 샤페! 니에 트시맘 예이!",
-   "ko": "괜찮아, 옷장 잡았어! 아니 못 잡았어!",
-   "note": null,
+   "es": "Spoko, trzymam szafę! Nie, nie trzymam!",
+   "rd": "스포코, 트시맘 샤페! 니에, 니에 트시맘!",
+   "ko": "괜찮아, 옷장 잡았어! 아니, 못 잡았어!",
+   "note": "szafę = 옷장을 (대격)",
    "tags": [],
    "twist": false,
    "flags": [],
-   "segs": [
-    [
-     "cheerful",
-     "Spoko, trzymam szafę!"
-    ],
-    [
-     "shout",
-     "Nie trzymam jej!"
-    ]
-   ]
+   "emotion": "flustered"
   },
   {
    "num": 11,
@@ -194,7 +187,7 @@
    "es": "Kubo? Gdzie jesteś? Czemu szafa mówi?",
    "rd": "쿠보? 그지에 예스테시? 체무 샤파 무비?",
    "ko": "쿠바? 어디 있어? 왜 옷장이 말을 해?",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -206,7 +199,7 @@
    "es": "W szafie. Tu jest całkiem fajnie. Podaj kanapkę.",
    "rd": "프 샤피에. 투 예스트 차우키엠 파이니에. 포다이 카나프케.",
    "ko": "옷장 안. 여기 꽤 괜찮아. 샌드위치 좀 줘.",
-   "note": null,
+   "note": "fajnie = 괜찮아, 좋아",
    "tags": [],
    "twist": false,
    "flags": [],

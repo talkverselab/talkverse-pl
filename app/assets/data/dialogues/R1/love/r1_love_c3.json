@@ -5,7 +5,7 @@
  "kind": "chat",
  "title": "정전된 밤",
  "emoji": "🕯️",
- "scene": "밤, 길 하나를 사이에 둔 동네 전체가 정전된다. 맞은편 건물에 사는 올라에게서 메시지가 온다",
+ "scene": "밤, 길 건너 동네 전체가 정전. 맞은편 건물에 사는 올라에게서 메시지가 온다",
  "speakers": {
   "A": "{name}",
   "B": "Ola"
@@ -39,9 +39,9 @@
   {
    "num": 1,
    "speaker": "B",
-   "es": "Hej. U ciebie też nie ma światła?",
-   "rd": "헤이. 우 치에비에 테슈 니에 마 시피아트와?",
-   "ko": "야. 너네도 불 나갔어?",
+   "es": "Hej. Światła u ciebie też nie ma?",
+   "rd": "헤이. 시피아트와 우 치에비에 테슈 니에 마?",
+   "ko": "야. 너네도 불 없어?",
    "note": "nie ma światła = 불이 없다(생격)",
    "tags": [],
    "twist": false,
@@ -53,10 +53,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "Nie ma. Cała ulica ciemna.",
-   "rd": "니에 마. 차와 울리차 치엠나.",
-   "ko": "응, 없어. 거리 전체가 깜깜해.",
-   "note": null,
+   "es": "No, nie ma. Cała ulica zgasła.",
+   "rd": "노, 니에 마. 차와 울리차 즈가스와.",
+   "ko": "응, 없어. 거리 전체가 꺼졌어.",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -67,10 +67,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "es": "Mam tylko świeczkę i zimną herbatę.",
-   "rd": "맘 틸코 시피에치케 이 짐농 헤르바테.",
-   "ko": "나 초 하나랑 식은 차밖에 없어.",
-   "note": "świeczkę·zimną herbatę = 대격",
+   "es": "Została mi tylko świeczka i herbata, już zimna.",
+   "rd": "조스타와 미 틸코 시피에치카 이 헤르바타, 유슈 짐나.",
+   "ko": "나 초 하나랑 이미 식은 차밖에 안 남았어.",
+   "note": "świeczkę = 대격",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -81,9 +81,9 @@
   {
    "num": 4,
    "speaker": "A",
-   "es": "Ola... boisz się?",
-   "rd": "올라... 보이슈 시엥?",
-   "ko": "올라… 무서워?",
+   "es": "Olu, boisz się?",
+   "rd": "올루, 보이슈 시엥?",
+   "ko": "올라, 무서워?",
    "note": "boisz się = 너는 무서워한다",
    "tags": [],
    "twist": false,
@@ -95,10 +95,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "es": "Trochę. Boję się ciemności. Nie śmiej się.",
-   "rd": "트로헤. 보예 시엥 치엠노시치. 니에 시미에이 시엥.",
-   "ko": "조금. 어둠이 무서워. 웃지 마.",
-   "note": "boję się + 생격 = ~이 무섭다",
+   "es": "Trochę. Boję się tej ciemności. Nie śmiej się.",
+   "rd": "트로헤. 보예 시엥 테이 치엠노시치. 니에 시미에이 시엥.",
+   "ko": "조금. 이 어둠이 무서워. 웃지 마.",
+   "note": "boję się = 나는 무서워한다",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -111,8 +111,8 @@
    "speaker": "A",
    "es": "Nie śmieję się. Patrz w moje okno.",
    "rd": "니에 시미에예 시엥. 파트슈 브 모예 오크노.",
-   "ko": "안 웃어. 우리 집 창문 봐.",
-   "note": null,
+   "ko": "안 웃어. 내 창문 봐.",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -123,9 +123,9 @@
   {
    "num": 7,
    "speaker": "B",
-   "es": "Widzę światło... To ty? Już się nie boję.",
-   "rd": "비제 시피아트워... 토 티? 유슈 시엥 니에 보예.",
-   "ko": "불빛이 보여… 너야? 이제 안 무서워.",
+   "es": "Widzę światło w twoim oknie. To ty? Teraz się nie boję.",
+   "rd": "비제 시피아트워 프 트포임 오크니에. 토 티? 테라스 시엥 니에 보예.",
+   "ko": "네 창문에 불빛이 보여. 너야? 이제 안 무서워.",
    "note": "światło = 빛을(대격)",
    "tags": [],
    "twist": true,
@@ -133,24 +133,14 @@
     "romance"
    ],
    "emotion": "gentle",
-   "segs": [
-    [
-     "surprised",
-     "Widzę światło... To ty?"
-    ],
-    [
-     "gentle",
-     "Już się nie boję."
-    ]
-   ],
    "ui": "bubble",
    "at": "21:36"
   },
   {
    "num": 8,
    "speaker": "A",
-   "es": "Świecę dla ciebie. Do rana.",
-   "rd": "시피에체 들라 치에비에. 도 라나.",
+   "es": "Świecę dla ciebie. Aż do rana.",
+   "rd": "시피에체 들라 치에비에. 아슈 도 라나.",
    "ko": "너를 위해 비출게. 아침까지.",
    "note": "świecę = 비춘다",
    "tags": [],
@@ -165,8 +155,9 @@
  ],
  "region": "Kraków",
  "variant": "pl_PL",
- "status": "draft",
+ "status": "grok",
  "review": {
-  "claude_draft": "2026-11-08 Opus"
+  "claude_draft": "2026-11-08 Opus",
+  "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
  }
 }

@@ -27,18 +27,19 @@
  ],
  "region": "Kraków",
  "variant": "pl_PL",
- "status": "draft",
+ "status": "grok",
  "review": {
-  "claude_draft": "2026-11-08 Opus"
+  "claude_draft": "2026-11-08 Opus",
+  "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
  },
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "es": "Hej. Ty jeszcze tu?",
-   "rd": "헤이. 티 예슈체 투?",
-   "ko": "안녕. 아직 여기 있어?",
-   "note": null,
+   "es": "No hej. Ty wciąż tu siedzisz?",
+   "rd": "노 헤이. 티 프치옹슈 투 시에지슈?",
+   "ko": "야 안녕. 너 아직도 여기 앉아 있어?",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -47,9 +48,9 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "Mam egzamin. Masakra.",
-   "rd": "맘 에그자민. 마사크라.",
-   "ko": "시험 있어. 끔찍해.",
+   "es": "Kurczę, mam egzamin. Masakra.",
+   "rd": "쿠르체, 맘 에그자민. 마사크라.",
+   "ko": "아 진짜, 시험 있어. 끔찍해.",
    "note": "Masakra = 끔찍해",
    "tags": [],
    "twist": false,
@@ -59,10 +60,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "es": "Wiem. Masz. Zapiekanka.",
-   "rd": "비엠. 마슈. 자피에칸카.",
-   "ko": "알아. 자. 자피에칸카.",
-   "note": null,
+   "es": "Wiem. Weź, masz. Zapiekanka.",
+   "rd": "비엠. 베시, 마슈. 자피에칸카.",
+   "ko": "알아. 자, 받아. 자피에칸카.",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -71,9 +72,9 @@
   {
    "num": 4,
    "speaker": "A",
-   "es": "O rany! Teraz? Dla mnie?",
-   "rd": "오 라니! 테라스? 들라 므니에?",
-   "ko": "세상에! 지금? 나 주려고?",
+   "es": "O rany! O tej porze? Dla mnie?",
+   "rd": "오 라니! 오 테이 포제? 들라 므니에?",
+   "ko": "세상에! 이 시간에? 나 주려고?",
    "note": "dla mnie = 나를 위해(생격)",
    "tags": [],
    "twist": false,
@@ -83,8 +84,8 @@
   {
    "num": 5,
    "speaker": "B",
-   "es": "Nie dla ciebie. Dla siebie.",
-   "rd": "니에 들라 치에비에. 들라 시에비에.",
+   "es": "Nie dla ciebie. Dla siebie raczej.",
+   "rd": "니에 들라 치에비에. 들라 시에비에 라체이.",
    "ko": "너 주려고 아니야. 내 거야.",
    "note": "dla siebie = 자기 거",
    "tags": [],
@@ -95,10 +96,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "es": "Jasne. To dlaczego jesteś tu?",
-   "rd": "야스네. 토 들라체고 예스테시 투?",
+   "es": "Jasne. To czemu tu jesteś?",
+   "rd": "야스네. 토 체무 투 예스테시?",
    "ko": "그렇겠지. 그럼 왜 여기 있어?",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -107,33 +108,24 @@
   {
    "num": 7,
    "speaker": "B",
-   "es": "Dobra. Chciałam cię zobaczyć. Masz.",
-   "rd": "도브라. 흐치아왐 치에 조바치치. 마슈.",
-   "ko": "그래. 너 보고 싶었어. 자.",
+   "es": "No dobra. Chciałam cię zobaczyć. Trzymaj.",
+   "rd": "노 도브라. 흐치아왐 치에 조바치치. 트시마이.",
+   "ko": "그래. 보고 싶었어. 자.",
    "note": "chciałam cię zobaczyć = 너 보고 싶었어",
    "tags": [],
    "twist": true,
    "flags": [
     "romance"
    ],
-   "segs": [
-    [
-     "shy",
-     "Dobra. Chciałam cię zobaczyć."
-    ],
-    [
-     "flustered",
-     "Masz."
-    ]
-   ]
+   "emotion": "neutral"
   },
   {
    "num": 8,
    "speaker": "A",
-   "es": "Z zapiekanką chyba dam radę.",
-   "rd": "즈 자피에칸콩 히바 담 라데.",
-   "ko": "자피에칸카 있으면 해낼 수 있을 것 같아.",
-   "note": "z zapiekanką = 자피에칸카랑(조격)",
+   "es": "Z zapiekanką jakoś dam radę.",
+   "rd": "즈 자피에칸콩 야코시 담 라데.",
+   "ko": "자피에칸카랑 있으면 어떻게든 해낼 수 있을 것 같아.",
+   "note": "z zapiekanką = 자피에칸카와(조격)",
    "tags": [],
    "twist": false,
    "flags": [

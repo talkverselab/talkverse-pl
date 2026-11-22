@@ -44,18 +44,19 @@
  ],
  "region": "Kraków",
  "variant": "pl_PL",
- "status": "draft",
+ "status": "grok",
  "review": {
-  "claude_draft": "2026-11-08 Opus (장면 중복 재작성)"
+  "claude_draft": "2026-11-08 Opus (장면 중복 재작성)",
+  "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
  },
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "es": "Naciśnij szóste. Mam pełne ręce.",
-   "rd": "나치시니 슈스테. 맘 페우네 렝체.",
+   "es": "Wciśnij szóstkę. Ręce mam pełne.",
+   "rd": "프치시니 슈스트케. 렝체 맘 페우네.",
    "ko": "6층 눌러 줘. 손이 꽉 찼어.",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -64,10 +65,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "Jasne. Co tam masz?",
-   "rd": "야스네. 초 탐 마슈?",
+   "es": "Jasne. Co tam niosiesz?",
+   "rd": "야스네. 초 탐 니오시에슈?",
    "ko": "알았어. 뭐 들고 있어?",
-   "note": null,
+   "note": "jasne = 알았어",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -76,10 +77,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "es": "Klisze. Nie pytaj.",
-   "rd": "클리셰. 니에 피타이.",
-   "ko": "필름. 묻지 마.",
-   "note": "klisza = 필름",
+   "es": "Negatywy. Nie pytaj.",
+   "rd": "네가티비. 니에 피타이.",
+   "ko": "네거티브야. 묻지 마.",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -88,31 +89,22 @@
   {
    "num": 4,
    "speaker": "A",
-   "es": "Co to było? Winda stoi!",
-   "rd": "초 토 비워? 빈다 스토이!",
-   "ko": "방금 뭐야? 엘리베이터가 멈췄어!",
-   "note": null,
+   "es": "Ej, co to? Winda stanęła!",
+   "rd": "에이, 초 토? 빈다 스타넹와!",
+   "ko": "어, 뭐야? 엘리베이터가 멈췄어!",
+   "note": "winda = 엘리베이터",
    "tags": [],
    "twist": false,
    "flags": [],
-   "segs": [
-    [
-     "surprised",
-     "Co to było?"
-    ],
-    [
-     "worried",
-     "Winda stoi!"
-    ]
-   ]
+   "emotion": "surprised"
   },
   {
    "num": 5,
    "speaker": "B",
-   "es": "Super. I jeszcze nie ma światła.",
-   "rd": "수페르. 이 예슈체 니에 마 시피아트와.",
-   "ko": "잘됐네. 불까지 나갔어.",
-   "note": "Super = 반어(비꼼)",
+   "es": "Super. I światła zgasły.",
+   "rd": "수페르. 이 시피아트와 즈가스위.",
+   "ko": "잘됐네. 불까지 꺼졌어.",
+   "note": "światła = 불들",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -124,7 +116,7 @@
    "es": "Spoko, zaraz ktoś przyjdzie.",
    "rd": "스포코, 자라스 크토시 프시이지에.",
    "ko": "괜찮아, 곧 누가 올 거야.",
-   "note": null,
+   "note": "spoko = 괜찮아",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -133,10 +125,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "es": "Nie lubię małych miejsc. Mów coś. Cokolwiek.",
-   "rd": "니에 루비에 마위흐 미에이스츠. 무프 초시. 초콜비엑.",
-   "ko": "좁은 데 싫어. 아무 말이나 해. 뭐든.",
-   "note": null,
+   "es": "Nie lubię ciasnych miejsc. Powiedz coś. Cokolwiek.",
+   "rd": "니에 루비에 치아스니흐 미에이스츠. 포비에츠 초시. 초콜비엑.",
+   "ko": "좁은 데 싫어. 뭐라도 말해. 아무거나.",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -145,10 +137,10 @@
   {
    "num": 8,
    "speaker": "A",
-   "es": "Dobra... eee... lubię windy?",
-   "rd": "도브라... 에에에... 루비에 빈디?",
+   "es": "Dobra... yyy... lubię windy?",
+   "rd": "도브라... 이이이... 루비에 빈디?",
    "ko": "알았어… 어… 나 엘리베이터 좋아해?",
-   "note": null,
+   "note": "lubię = 좋아해",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -157,10 +149,10 @@
   {
    "num": 9,
    "speaker": "B",
-   "es": "Głupek. Lubisz windy? Jeszcze coś.",
-   "rd": "그우펙. 루비슈 빈디? 예슈체 초시.",
-   "ko": "바보. 엘리베이터가 좋다고? 하나 더.",
-   "note": null,
+   "es": "Głupek. Lubisz windy? Powiedz coś jeszcze.",
+   "rd": "그우펙. 루비슈 빈디? 포비에츠 초시 예슈체.",
+   "ko": "바보. 엘리베이터 좋다고? 하나 더.",
+   "note": "głupek = 바보",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -169,10 +161,10 @@
   {
    "num": 10,
    "speaker": "A",
-   "es": "Lubię, jak się śmiejesz. Właśnie tak.",
-   "rd": "루비에, 약 시엥 시미에예슈. 브와시니에 탁.",
-   "ko": "네가 웃는 거 좋아. 딱 지금처럼.",
-   "note": null,
+   "es": "Lubię, kiedy się śmiejesz. Tak jak teraz.",
+   "rd": "루비에, 키에디 시엥 시미에예슈. 탁 약 테라스.",
+   "ko": "네가 웃는 거 좋아. 지금처럼.",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -184,7 +176,7 @@
    "es": "Wiesz co? Dobrze, że utknęłam tu z tobą.",
    "rd": "비에슈 초? 도브제, 제 우트크넹왐 투 스 토봉.",
    "ko": "있잖아. 너랑 같이 갇혀서 다행이야.",
-   "note": "utknąć = 갇히다·꼼짝 못 하다",
+   "note": "wiesz co? = 있잖아",
    "tags": [],
    "twist": true,
    "flags": [],
@@ -193,23 +185,14 @@
   {
    "num": 12,
    "speaker": "B",
-   "es": "O. Światło. Nic nie mówiłam.",
-   "rd": "오. 시피아트워. 니츠 니에 무비왐.",
-   "ko": "아. 불 들어왔다. 나 아무 말 안 했어.",
-   "note": null,
+   "es": "O, światło wróciło. Nic nie powiedziałam.",
+   "rd": "오, 시피아트워 브루치워. 니츠 니에 포비에지아왐.",
+   "ko": "아, 불 들어왔다. 나 아무 말 안 했어.",
+   "note": "światło = 불",
    "tags": [],
    "twist": false,
    "flags": [],
-   "segs": [
-    [
-     "surprised",
-     "O. Światło."
-    ],
-    [
-     "stiff",
-     "Nic nie mówiłam."
-    ]
-   ]
+   "emotion": "neutral"
   }
  ]
 }

@@ -43,10 +43,10 @@
   {
    "num": 1,
    "speaker": "C",
-   "es": "Masz! Truskawka prosto z działki.",
-   "rd": "마슈! 트루스카프카 프로스토 즈 지아우키.",
-   "ko": "자! 밭에서 바로 딴 딸기야.",
-   "note": "prosto z działki = 밭에서 바로",
+   "es": "Masz! Świeża truskawka prosto z krzaka.",
+   "rd": "마슈! 시피에자 트루스카프카 프로스토 스 크샤카.",
+   "ko": "자! 나무에서 바로 딴 딸기야.",
+   "note": "truskawka = 딸기",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -55,23 +55,22 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "Mmm! Słodka! Dziękuję!",
-   "rd": "음! 스워트카! 지엥쿠예!",
-   "ko": "음! 달아요! 감사합니다!",
-   "note": null,
+   "es": "Mmm, słodka! Dzięki bardzo!",
+   "rd": "믐므, 스워트카! 지엥키 바르조!",
+   "ko": "음, 달아요! 정말 고마워요!",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful",
-   "rd_manual": true
+   "emotion": "cheerful"
   },
   {
    "num": 3,
    "speaker": "B",
-   "es": "Uważaj. Babcia nie przestanie.",
-   "rd": "우바자이. 바프치아 니에 프셰스타니에.",
-   "ko": "조심해. 할머니 안 멈추셔.",
-   "note": "Uważaj = 조심해",
+   "es": "Uważaj, babcia nie przestanie.",
+   "rd": "우바자이, 바프치아 니에 프셰스타니에.",
+   "ko": "조심해, 할머니 안 멈추셔.",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -80,9 +79,9 @@
   {
    "num": 4,
    "speaker": "C",
-   "es": "No, jeszcze jedną truskawkę?",
-   "rd": "노, 예슈체 예드농 트루스카프케?",
-   "ko": "자, 딸기 하나 더?",
+   "es": "No, weź jeszcze jedną truskawkę?",
+   "rd": "노, 베시 예슈체 예드농 트루스카프케?",
+   "ko": "자, 딸기 하나 더 먹을래?",
    "note": "truskawkę = 딸기를(대격)",
    "tags": [],
    "twist": false,
@@ -92,10 +91,10 @@
   {
    "num": 5,
    "speaker": "A",
-   "es": "Nie, dziękuję. Mam dość!",
-   "rd": "니에, 지엥쿠예. 맘 도시치!",
-   "ko": "아니요, 괜찮아요. 지긋지긋해요!(=배불러요 하려다)",
-   "note": "Mam dość = 질렸다, 지긋지긋하다",
+   "es": "Nie, dziękuję. Mam już dość!",
+   "rd": "니에, 지엥쿠예. 맘 유슈 도시치!",
+   "ko": "아니요, 괜찮아요. 이미 지긋지긋해요!",
+   "note": "Mam dość = 질렸다",
    "tags": [],
    "twist": true,
    "flags": [],
@@ -106,8 +105,8 @@
    "speaker": "C",
    "es": "Dość? Mnie masz dość?!",
    "rd": "도시치? 므니에 마슈 도시치?!",
-   "ko": "지긋지긋해? 내가 지긋지긋하다고?!",
-   "note": "Mnie masz dość = 나한테 질렸다(생격)",
+   "ko": "지긋지긋해? 나한테 질렸다고?!",
+   "note": "masz = 가지고 있다(2인칭)",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -116,40 +115,41 @@
   {
    "num": 7,
    "speaker": "B",
-   "es": "O matko! Mówi się: najadłem się!",
-   "rd": "오 마트코! 무비 시엥 나야드웸 시엥!",
-   "ko": "맙소사! '배불러요'라고 해야지!",
+   "es": "O matko! Mów: najadłem się!",
+   "rd": "오 마트코! 무프 나야드웸 시엥!",
+   "ko": "맙소사! '배불러요'라고 해!",
    "note": "najadłem się = 배부르게 먹었다",
    "tags": [
     "gender_m"
    ],
    "twist": false,
    "flags": [],
-   "emotion": "tsukkomi",
-   "es_f": "O matko! Mówi się: najadłam się!",
-   "rd_f": "오 마트코! 무비 시엥 나야드왐 시엥!"
+   "emotion": "surprised",
+   "es_f": "O matko! Mów: najadłam się!",
+   "rd_f": "오 마트코! 무프 나야드왐 시엥!"
   },
   {
    "num": 8,
    "speaker": "C",
-   "es": "Najadłeś się? To teraz łopata. Tam.",
-   "rd": "나야드웨시 시엥? 토 테라스 워파타. 탐.",
-   "ko": "배부르다고? 그럼 이제 삽이다. 저기.",
-   "note": "łopata = 삽",
+   "es": "Najadłeś się? To bierz łopatę. Tam.",
+   "rd": "나야드웨시 시엥? 토 비에슈 워파테. 탐.",
+   "ko": "배부르다고? 그럼 삽 들어. 저기.",
+   "note": "",
    "tags": [
     "gender_m"
    ],
    "twist": false,
    "flags": [],
    "emotion": "teasing",
-   "es_f": "Najadłaś się? To teraz łopata. Tam.",
-   "rd_f": "나야드와시 시엥? 토 테라스 워파타. 탐."
+   "es_f": "Najadłaś się? To bierz łopatę. Tam.",
+   "rd_f": "나야드와시 시엥? 토 비에슈 워파테. 탐."
   }
  ],
  "region": "Kraków",
  "variant": "pl_PL",
- "status": "draft",
+ "status": "grok",
  "review": {
-  "claude_draft": "2026-11-08 Opus"
+  "claude_draft": "2026-11-08 Opus",
+  "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
  }
 }

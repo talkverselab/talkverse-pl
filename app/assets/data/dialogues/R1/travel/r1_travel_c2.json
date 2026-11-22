@@ -5,7 +5,7 @@
  "kind": "chat",
  "title": "담요 말고",
  "emoji": "🧺",
- "scene": "비스와 강가 피크닉 전날. 깔고 앉을 걸 가져간다던 A 의 문자에 쿠바가 놀란다",
+ "scene": "비스와 강가 피크닉 전날. 깔고 앉을 걸 가져간다던 A의 문자에 쿠바가 놀란다",
  "speakers": {
   "A": "{name}",
   "B": "Kuba"
@@ -27,18 +27,19 @@
  ],
  "region": "Kraków",
  "variant": "pl_PL",
- "status": "draft",
+ "status": "grok",
  "review": {
-  "claude_draft": "2026-11-08 Opus"
+  "claude_draft": "2026-11-08 Opus",
+  "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
  },
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "es": "Piknik! Ty, ja i Wisła!",
-   "rd": "피크닉! 티, 야 이 비스와!",
-   "ko": "피크닉! 너, 나, 그리고 비스와!",
-   "note": null,
+   "es": "Piknik nad Wisłą! Ty i ja!",
+   "rd": "피크닉 나트 비스웡! 티 이 야!",
+   "ko": "비스와 강가 피크닉! 너랑 나!",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -49,10 +50,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "Super! A co ja mam mieć?",
-   "rd": "수페르! 아 초 야 맘 미에치?",
-   "ko": "좋아! 나는 뭐 챙겨?",
-   "note": null,
+   "es": "Super! A co ja mam wziąć?",
+   "rd": "수페르! 아 초 야 맘 브지옹치?",
+   "ko": "좋아! 나는 뭐 가져와?",
+   "note": "mam = 내가 가져(1인칭)",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -63,10 +64,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "es": "Jedzenie mam ja, wiadomo.",
-   "rd": "예제니에 맘 야, 비아도모.",
-   "ko": "먹을 건 나지, 당연히.",
-   "note": null,
+   "es": "Jedzenie biorę ja, wiadomo.",
+   "rd": "예제니에 비오레 야, 비아도모.",
+   "ko": "먹을 건 내가 가져, 당연히.",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -91,10 +92,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "es": "Spoko. Ale co masz?",
-   "rd": "스포코. 알레 초 마슈?",
-   "ko": "오케이. 근데 뭐 가져와?",
-   "note": "masz = 너 가졌어(2인칭)",
+   "es": "Spoko. Ale co konkretnie masz?",
+   "rd": "스포코. 알레 초 콘크레트니에 마슈?",
+   "ko": "오케이. 근데 정확히 뭐 가져와?",
+   "note": "masz = 너 가져(2인칭)",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -108,7 +109,7 @@
    "es": "Mojego kota. Jest super!",
    "rd": "모예고 코타. 예스트 수페르!",
    "ko": "우리 고양이. 최고야!",
-   "note": "koc = 담요 / kot(kota) = 고양이",
+   "note": "kota = 고양이를(대격)",
    "tags": [],
    "twist": true,
    "flags": [],
@@ -141,7 +142,7 @@
    "es": "Koc! Koc! Nie kot! Ale kot też chce iść.",
    "rd": "코츠! 코츠! 니에 코트! 알레 코트 테슈 흐체 이시치.",
    "ko": "담요! 담요! 고양이 말고! 근데 고양이도 가고 싶대.",
-   "note": null,
+   "note": "kot = 고양이(주격)",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -156,7 +157,8 @@
     ]
    ],
    "ui": "bubble",
-   "at": "10:07"
+   "at": "10:07",
+   "emotion": "neutral"
   }
  ],
  "inflect": [

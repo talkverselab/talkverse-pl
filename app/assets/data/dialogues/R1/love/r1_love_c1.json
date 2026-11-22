@@ -40,8 +40,8 @@
   {
    "num": 1,
    "speaker": "B",
-   "es": "Jadę do ciebie rowerem!",
-   "rd": "야데 도 치에비에 로베렘!",
+   "es": "No jadę do ciebie rowerem!",
+   "rd": "노 야데 도 치에비에 로베렘!",
    "ko": "너한테 자전거 타고 간다!",
    "note": "rowerem = 자전거로(조격)",
    "tags": [],
@@ -54,10 +54,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "Super! Gdzie jesteś?",
-   "rd": "수페르! 그지에 예스테시?",
-   "ko": "좋아! 어디야?",
-   "note": null,
+   "es": "Super! Gdzie ty teraz jesteś?",
+   "rd": "수페르! 그지에 티 테라스 예스테시?",
+   "ko": "좋아! 지금 어디야?",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -68,9 +68,9 @@
   {
    "num": 3,
    "speaker": "B",
-   "es": "Przy Wiśle. Chyba.",
-   "rd": "프시 비시레. 히바.",
-   "ko": "비스와 강가. 아마도.",
+   "es": "Chyba przy Wiśle.",
+   "rd": "히바 프시 비시레.",
+   "ko": "비스와 강가인 것 같아.",
    "note": "przy Wiśle = 강가에(처소격)",
    "tags": [],
    "twist": false,
@@ -82,24 +82,24 @@
   {
    "num": 4,
    "speaker": "A",
-   "es": "Chyba? Jak ty jedziesz?",
-   "rd": "히바? 약 티 예지에슈?",
-   "ko": "아마도? 너 어떻게 가는 거야?",
-   "note": "jedziesz = 너는 (타고) 간다",
+   "es": "Chyba? Jak jedziesz?",
+   "rd": "히바? 약 예지에슈?",
+   "ko": "아마도? 어떻게 가는 거야?",
+   "note": "jedziesz = 너는 간다",
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "tsukkomi",
+   "emotion": "surprised",
    "ui": "bubble",
    "at": "17:16"
   },
   {
    "num": 5,
    "speaker": "B",
-   "es": "Telefon mówi: w lewo. Rower jedzie w prawo.",
-   "rd": "텔레폰 무비 브 레보. 로베르 예지에 프 프라보.",
+   "es": "Telefon: w lewo. Rower jedzie w prawo.",
+   "rd": "텔레폰 브 레보. 로베르 예지에 프 프라보.",
    "ko": "폰은 왼쪽이래. 자전거는 오른쪽으로 가.",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -110,8 +110,8 @@
   {
    "num": 6,
    "speaker": "B",
-   "es": "Jestem na promie. Z rowerem. I z wycieczką.",
-   "rd": "예스템 나 프로미에. 즈 로베렘. 이 즈 비치에치콩.",
+   "es": "Na promie jestem. Z rowerem. I z wycieczką.",
+   "rd": "나 프로미에 예스템. 즈 로베렘. 이 즈 비치에치콩.",
    "ko": "나 배 위야. 자전거랑. 관광객 단체랑.",
    "note": "na promie = 배 위에(처소격)",
    "tags": [],
@@ -124,8 +124,8 @@
   {
    "num": 7,
    "speaker": "A",
-   "es": "Ola! Gdzie ty płyniesz?!",
-   "rd": "올라! 그지에 티 프위니에슈?!",
+   "es": "Ola! Dokąd ty płyniesz?!",
+   "rd": "올라! 도콩트 티 프위니에슈?!",
    "ko": "올라! 너 어디로 떠내려가?!",
    "note": "płyniesz = (배로) 간다",
    "tags": [],
@@ -138,8 +138,8 @@
   {
    "num": 8,
    "speaker": "B",
-   "es": "Nie wiem. Kapitan dał mi kawę... Brakuje mi ciebie.",
-   "rd": "니에 비엠. 카피탄 다우 미 카베... 브라쿠예 미 치에비에.",
+   "es": "Nie wiem. Kapitan dał kawę... Brakuje mi ciebie.",
+   "rd": "니에 비엠. 카피탄 다우 카베... 브라쿠예 미 치에비에.",
    "ko": "몰라. 선장님이 커피 줬어… 네가 없어서 아쉽다.",
    "note": "Brakuje mi ciebie = 네가 그리워(생격)",
    "tags": [],
@@ -148,24 +148,15 @@
     "romance"
    ],
    "emotion": "gentle",
-   "segs": [
-    [
-     "amused",
-     "Nie wiem. Kapitan dał mi kawę..."
-    ],
-    [
-     "gentle",
-     "Brakuje mi ciebie."
-    ]
-   ],
    "ui": "bubble",
    "at": "17:45"
   }
  ],
  "region": "Kraków",
  "variant": "pl_PL",
- "status": "draft",
+ "status": "grok",
  "review": {
-  "claude_draft": "2026-11-08 Opus"
+  "claude_draft": "2026-11-08 Opus",
+  "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
  }
 }

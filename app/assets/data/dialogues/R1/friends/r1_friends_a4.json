@@ -3,9 +3,9 @@
  "level": "R1",
  "island": "friends",
  "kind": "short",
- "title": "새 카시아",
+ "title": "어제 약속",
  "emoji": "⏰",
- "scene": "늘 늦던 카시아가 웬일로 광장에 먼저 와 있다. 그런데 약속은 어제였다",
+ "scene": "광장 벤치. 늘 늦던 카시아가 먼저 와 앉아 있다. 약속은 어제였다",
  "speakers": {
   "A": "{name}",
   "B": "Kasia"
@@ -42,9 +42,9 @@
   {
    "num": 1,
    "speaker": "A",
-   "es": "Kasiu? Już jesteś? Naprawdę?",
-   "rd": "카시우? 유슈 예스테시? 나프라브데?",
-   "ko": "카시아? 벌써 왔어? 진짜로?",
+   "es": "Kasiu? Już tu jesteś, naprawdę?",
+   "rd": "카시우? 유슈 투 예스테시, 나프라브데?",
+   "ko": "카시아? 벌써 여기 있어, 진짜로?",
    "note": "Kasiu = 카시아야(호격)",
    "tags": [],
    "twist": false,
@@ -54,10 +54,10 @@
   {
    "num": 2,
    "speaker": "B",
-   "es": "No pewnie. Jestem tu pierwsza.",
-   "rd": "노 페브니에. 예스템 투 피에르프샤.",
+   "es": "No pewnie. Jestem pierwsza, no.",
+   "rd": "노 페브니에. 예스템 피에르프샤, 노.",
    "ko": "당연하지. 내가 먼저 왔지.",
-   "note": null,
+   "note": "jestem = 내가 있다",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -66,10 +66,10 @@
   {
    "num": 3,
    "speaker": "A",
-   "es": "Ty? Pierwsza? Ty nigdy nie jesteś pierwsza!",
-   "rd": "티? 피에르프샤? 티 니그디 니에 예스테시 피에르프샤!",
-   "ko": "네가? 먼저? 넌 한 번도 먼저 온 적 없잖아!",
-   "note": "nigdy nie = 한 번도 ~ 않다(이중 부정)",
+   "es": "Co ty? Pierwsza? Ty nigdy nie jesteś pierwsza!",
+   "rd": "초 티? 피에르프샤? 티 니그디 니에 예스테시 피에르프샤!",
+   "ko": "뭐? 네가 먼저? 넌 한 번도 먼저 온 적 없잖아!",
+   "note": "nigdy nie = 한 번도 ~ 않다",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -78,10 +78,10 @@
   {
    "num": 4,
    "speaker": "B",
-   "es": "Wiem. Ale teraz jest nowa Kasia.",
-   "rd": "비엠. 알레 테라스 예스트 노바 카샤.",
-   "ko": "알아. 근데 이제 새 카시아야.",
-   "note": null,
+   "es": "Wiem. Ale jest nowa Kasia.",
+   "rd": "비엠. 알레 예스트 노바 카샤.",
+   "ko": "알아. 근데 새 카시아야.",
+   "note": "jest = 있다",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -90,9 +90,9 @@
   {
    "num": 5,
    "speaker": "A",
-   "es": "Super! I od kiedy tu jesteś?",
-   "rd": "수페르! 이 오트 키에디 투 예스테시?",
-   "ko": "대박! 근데 언제부터 와 있었어?",
+   "es": "Super! Od kiedy tu jesteś?",
+   "rd": "수페르! 오트 키에디 투 예스테시?",
+   "ko": "대박! 언제부터 여기 있어?",
    "note": "od kiedy = 언제부터",
    "tags": [],
    "twist": false,
@@ -105,7 +105,7 @@
    "es": "Od wczoraj. Bo to było wczoraj.",
    "rd": "오트 프초라이. 보 토 비워 프초라이.",
    "ko": "어제부터. 약속이 어제였거든.",
-   "note": null,
+   "note": "było = 였다",
    "tags": [],
    "twist": true,
    "flags": [],
@@ -118,7 +118,8 @@
      "annoyed",
      "Bo to było wczoraj."
     ]
-   ]
+   ],
+   "emotion": "neutral"
   },
   {
    "num": 7,
@@ -126,7 +127,7 @@
    "es": "Co?! Czekaj... To ja się spóźniłem?",
    "rd": "초?! 체카이... 토 야 시엥 스푸즈니웸?",
    "ko": "뭐?! 잠깐… 그럼 내가 늦은 거야?",
-   "note": "spóźniłem/spóźniłam się = 늦었어(남/여)",
+   "note": "spóźniłem/spóźniłam się = 늦었어",
    "tags": [
     "gender_m"
    ],
@@ -139,10 +140,10 @@
   {
    "num": 8,
    "speaker": "B",
-   "es": "Tak. Jeden dzień. Teraz wiesz, jak to jest.",
-   "rd": "탁. 예덴 지엔. 테라스 비에슈, 약 토 예스트.",
-   "ko": "응. 딱 하루. 이제 그게 어떤 기분인지 알겠지.",
-   "note": null,
+   "es": "Tak. O jeden dzień. Teraz wiesz, jak to jest.",
+   "rd": "탁. 오 예덴 지엔. 테라스 비에슈, 약 토 예스트.",
+   "ko": "응. 딱 하루. 이제 그게 어떤 건지 알겠지.",
+   "note": "jest = 있다",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -151,8 +152,9 @@
  ],
  "region": "Kraków",
  "variant": "pl_PL",
- "status": "draft",
+ "status": "grok",
  "review": {
-  "claude_draft": "2026-11-08 Opus"
+  "claude_draft": "2026-11-08 Opus",
+  "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
  }
 }
