@@ -20,6 +20,7 @@ _전체 다시 씀 2026-11-03, 상태 표 2026-11-06 갱신. 공통 절차 = `~/
 ## 2026-11-22 Grok 134편 다시 쓰기(사용자 결정 「그록을 무조건 거치도록」, uk 전달) — PC 멈춤으로 중단
 - 초안 134편 목록 `app/data/review/grok/todo134.txt`, 「빠른」 모드 방당 3편(`zsh tools/grok/grok_rooms.sh <id>…`, 이미 받은 편은 건너뜀). 15:43~17:56 **85편** 받아 그대로 반영(형식·화자·메모 표시 검사 통과), 서버 원고 rev 6. 남은 49편 = todo134 중 status `draft`(r2_travel_b1 부터).
 - 19시쯤 사용자 「pc 작업은 잠시멈춤」(uk 전달) → 편 경계에서 멈춤. PC SSH 가 시간 초과라 PC 크롬 9249(`Grok-Chrome-pl-9249`)를 끄지 못했을 수 있음 — PC 가 돌아오면 Stop-ScheduledTask 먼저 확인. M6·M4 터널은 끔.
+- 18:38 PC 재가동 뒤 재개 시도 → PC 크롬이 시작 단계에서 멈춤(pl·hu·kk·mn 모두 같은 증상, uk 추정 = 비정상 종료 뒤 D: 하드디스크 색인으로 밀림). r2_love_c6 rc=1 한 번, 크롬은 끔. **uk 가 「PC 크롬 풀림」을 보낼 때까지 켜지 말 것**(그 뒤 pl → hu → kk → mn 순). 남은 편 목록 `app/data/review/grok/todo_rest.txt`(49편). 이 재시도 때 프로필 폴더 이름 바꾸기를 시도했으나 접근 거부로 바뀌지 않았음(D:\chrome-grok-pl 그대로).
 - 다시 시작 = uk 의 PC 재개 전달 뒤: 크롬 규칙(메모리 chrome-usage-rule) → 쿠키 동기화 → `grok_rooms.sh $(남은 draft)` → `pl_grok_io.py apply` → `script_publish.py --publish`.
 - 막힌 항목의 세션 판단(「막힌거 각자 판단대로 일단 완료」, uk 전달 11-22):
   - 장면 컷 10장 = 대사가 끝난 뒤 같은 크롬으로 R0 남자판 10편 컷 1장씩(`tools/grok/scene_cut.py` → `~/.venvs/img/bin/python tools/scene_upload.py`, 영어앱 도구를 옮김, 시트 `data/review/art/chars_pl_v4.jpg`). PC 멈춤이라 아직 0장.
