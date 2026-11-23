@@ -1,0 +1,26 @@
+[r3_work_b5] 아래는 한국인 학습자용 폴란드어 회화 1편입니다(크라쿠프 젊은 층 일상 구어, 표준 폴란드어 기준). 인물: A=학습자 민수(남), B=Krzysztof, C=Magda. 장면: 마그다가 정리해고 소문을 퍼뜨리자 팀장이 팀 전체를 회의실로 부른다. 말투: 섞임(동료 반말·상사 존칭). 각 줄은 「줄번호 화자: 폴란드어 / 한국어 번역」입니다. 「♀」 줄은 학습자(A)가 여성일 때 바로 위 줄 대신 쓰는 판입니다. 반전(reveal)은 일부러 넣은 것입니다. 초급(R0) 회화라 짧고 쉬운 문장은 의도한 것입니다.
+당신은 폴란드어 원어민 검수자입니다. **문장을 고쳐 쓰지 말고 지적만** 해 주세요. 항목마다 개수를 먼저 쓰고, 해당 줄 번호와 이유를 짧게:
+① 문법 오류(격 변화, 성·수 일치, 동사 활용·상, ♀ 판의 과거형·형용사 성별 어미, 철자·폴란드 문자) — 개수·줄·틀린 부분→맞는 형태.
+② 폴란드 사람이 실제로 이렇게 말하지 않는 줄(교과서체·번역투·어색한 표현) — 개수·줄·이유.
+③ ty/pan·pani 존대와 호칭이 인물 관계에 맞지 않는 줄 — 개수·줄·이유.
+④ 한국어 번역이 뜻·어감과 어긋나는 줄 — 개수·줄·이유.
+⑤ 외국인이 그대로 쓰면 무례하거나 오해를 살 줄 — 개수·줄·이유.
+없으면 "0개". 답은 한국어로, 간결하게.
+
+1 C: Słuchaj, ej, coś jest nie tak. Szef właśnie zapowiedział ważne spotkanie dla całego zespołu. / 들어 봐, 야, 뭔가 이상해. 팀장님이 방금 팀 전체 중요 회의를 공지했어.
+2 A: No i co? Spotkania to u nas codzienność. / 그래서 뭐? 회의는 우리한테 일상이야.
+3 C: No ale tym razem na cały dzień. I dwa razy był u dyrektora w tym tygodniu. / 근데 이번엔 하루 종일이야. 그리고 이번 주에 사장실에 두 번이나 갔대.
+4 A: Myślisz, że szykują zwolnienia? / 정리해고 준비하는 거라고 생각해?
+5 C: Nie myślę, wiem na pewno. Zawsze mam rację. / 생각하는 게 아니라 확실히 알아. 난 항상 맞아.
+6 B: Dzień dobry Państwu. Proszę wszystkich do sali. Jest ważna sprawa. / 안녕하세요, 여러분. 모두 회의실로 오십시오. 중요한 사안이 있습니다.
+7 A: Magdo, dopiero co znalazłem mieszkanie... / 마그다, 이제 막 집을 구했는데…
+   ♀: Magdo, dopiero co znalazłam mieszkanie...
+8 C: Spoko, weź spokojnie. Jak nas zwolnią, otworzymy razem budkę z zapiekankami. / 진정해, 야 진정. 우리 잘리면 같이 자피에칸카 가게 열자.
+9 B: Proszę Państwa, od jutra nie będzie mnie w biurze. / 여러분, 내일부터 저는 사무실에 없습니다.
+10 C: No proszę, szefa zwalniają na samym początku! / 봐, 팀장님을 제일 먼저 자르는 거야!
+11 A: Panie Krzysztofie, wszystko w porządku? / 팀장님, 괜찮으세요?
+12 B: Wszystko w porządku. Zostaję dziadkiem. Biorę dwa tygodnie urlopu – pierwszy raz od dwunastu lat. / 괜찮습니다. 할아버지가 됩니다. 2주 휴가를 씁니다 – 12년 만에 처음입니다.
+13 A: Gratulacje! To fantastyczna wiadomość! / 축하드려요! 정말 환상적인 소식이네요!
+14 B: Dziękuję. Dyrektor ma pięcioro wnuków i podzielił się radami. / 감사합니다. 사장님은 손주가 다섯 명이고 조언을 나눠주셨어요.
+15 C: Dziadkiem... Pierwszy raz w życiu się pomyliłam. / 할아버지라니… 태어나서 처음으로 틀렸어.
+16 A: Ech, szkoda. Budka z zapiekankami to był całkiem dobry pomysł. / 에휴, 아쉽다. 자피에칸카 가게 꽤 좋은 아이디어였는데.

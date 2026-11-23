@@ -1,0 +1,29 @@
+[r3_survival_b3] 아래는 한국인 학습자용 폴란드어 회화 1편입니다(크라쿠프 젊은 층 일상 구어, 표준 폴란드어 기준). 인물: A=학습자 민수(남), B=Marek, C=Szefowa. 장면: 단골 카페. 어제 같이 카드놀이한 바리스타 마레크가 오늘따라 A 에게 존댓말을 쓴다. 뒤에 사장님이 서 있다. 말투: 섞임(친구·카페). 각 줄은 「줄번호 화자: 폴란드어 / 한국어 번역」입니다. 「♀」 줄은 학습자(A)가 여성일 때 바로 위 줄 대신 쓰는 판입니다. 반전(slip)은 일부러 넣은 것입니다. 초급(R0) 회화라 짧고 쉬운 문장은 의도한 것입니다.
+당신은 폴란드어 원어민 검수자입니다. **문장을 고쳐 쓰지 말고 지적만** 해 주세요. 항목마다 개수를 먼저 쓰고, 해당 줄 번호와 이유를 짧게:
+① 문법 오류(격 변화, 성·수 일치, 동사 활용·상, ♀ 판의 과거형·형용사 성별 어미, 철자·폴란드 문자) — 개수·줄·틀린 부분→맞는 형태.
+② 폴란드 사람이 실제로 이렇게 말하지 않는 줄(교과서체·번역투·어색한 표현) — 개수·줄·이유.
+③ ty/pan·pani 존대와 호칭이 인물 관계에 맞지 않는 줄 — 개수·줄·이유.
+④ 한국어 번역이 뜻·어감과 어긋나는 줄 — 개수·줄·이유.
+⑤ 외국인이 그대로 쓰면 무례하거나 오해를 살 줄 — 개수·줄·이유.
+없으면 "0개". 답은 한국어로, 간결하게.
+
+1 A: Hej Marek! Co tam? Dużą czarną jak zawsze. / 안녕 마레크! 잘 지내? 늘 먹던 큰 블랙으로.
+2 B: Dzień dobry. Co podać? Czy pan chce coś do kawy? / 안녕하세요. 뭘 드릴까요? 커피랑 같이 드실 거 있으세요?
+   ♀: Dzień dobry. Co podać? Czy pani chce coś do kawy?
+3 A: Pan? Marek, co ty? Wczoraj graliśmy w karty. / '손님'? 마레크, 무슨 소리야? 어제 같이 카드 했잖아.
+   ♀: Pani? Marek, co ty? Wczoraj graliśmy w karty.
+4 B: Cicho. Szefowa stoi z tyłu. W pracy nie mówię po imieniu. / 쉿. 사장님이 뒤에 계셔. 일할 땐 이름 안 불러.
+5 A: Aha. To ja też będę oficjalny. / 아하. 그럼 나도 격식 차릴게.
+   ♀: Aha. To ja też będę oficjalna.
+6 A: Poproszę dużą czarną kawę i sernik. / 큰 블랙커피하고 치즈케이크 주세요.
+7 B: Oczywiście. Coś jeszcze podać? / 물론이죠. 더 드릴까요?
+8 A: Tak. A ile pan kosztuje? / 네. 당신은 얼마예요?
+   ♀: Tak. A ile pani kosztuje?
+9 B: Ja? Słucham? / 저요? 네?
+10 C: Marek nie jest na sprzedaż. Sernik kosztuje dwanaście złotych. / 마레크는 파는 거 아니에요. 치즈케이크는 12즐로티예요.
+11 A: Przepraszam! Chciałem zapytać, ile to kosztuje! / 죄송해요! 이거 얼마냐고 물어보려던 거예요!
+   ♀: Przepraszam! Chciałam zapytać, ile to kosztuje!
+12 C: Szkoda. Dużo klientek o to samo pyta. / 아쉽네. 똑같은 거 물어보는 여자 손님 많은데.
+13 B: Pani kierownik, proszę... / 사장님, 제발요...
+14 C: Dobra Marek, do kolegi możesz mówić po imieniu. Tylko nie sprzedawaj się tanio. / 됐어 마레크, 친구한테는 이름 불러도 돼. 대신 너무 싸게 팔리지는 마.
+15 A: Słyszysz? Jesteś drogi. / 들었지? 너 비싸대.

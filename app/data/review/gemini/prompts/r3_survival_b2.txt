@@ -1,0 +1,24 @@
+[r3_survival_b2] 아래는 한국인 학습자용 폴란드어 회화 1편입니다(크라쿠프 젊은 층 일상 구어, 표준 폴란드어 기준). 인물: A=학습자 민수(남), B=Tomasz, C=Kuba, D=Ola. 장면: 구시가 전통 식당. 쿠바·올라와 셋이 피에로기를 시키는데 주문이 자꾸 불어난다. 말투: 섞임(친구·식당). 각 줄은 「줄번호 화자: 폴란드어 / 한국어 번역」입니다. 「♀」 줄은 학습자(A)가 여성일 때 바로 위 줄 대신 쓰는 판입니다. 반전(chaos)은 일부러 넣은 것입니다. 초급(R0) 회화라 짧고 쉬운 문장은 의도한 것입니다.
+당신은 폴란드어 원어민 검수자입니다. **문장을 고쳐 쓰지 말고 지적만** 해 주세요. 항목마다 개수를 먼저 쓰고, 해당 줄 번호와 이유를 짧게:
+① 문법 오류(격 변화, 성·수 일치, 동사 활용·상, ♀ 판의 과거형·형용사 성별 어미, 철자·폴란드 문자) — 개수·줄·틀린 부분→맞는 형태.
+② 폴란드 사람이 실제로 이렇게 말하지 않는 줄(교과서체·번역투·어색한 표현) — 개수·줄·이유.
+③ ty/pan·pani 존대와 호칭이 인물 관계에 맞지 않는 줄 — 개수·줄·이유.
+④ 한국어 번역이 뜻·어감과 어긋나는 줄 — 개수·줄·이유.
+⑤ 외국인이 그대로 쓰면 무례하거나 오해를 살 줄 — 개수·줄·이유.
+없으면 "0개". 답은 한국어로, 간결하게.
+
+1 B: Wieczór dobry. Co dziś podać państwu? / 안녕하세요. 오늘 뭘 드릴까요?
+2 A: Dobry. Poproszę pierogi. Cztery porcje na nas troje. / 안녕하세요. 피에로기 부탁해요. 우리 셋에 네 인분이요.
+3 C: Czekaj no. Ruskie, z mięsem czy z kapustą? / 잠깐만. 러스키, 고기, 양배추 중에 뭐?
+4 D: Bierzcie wszystkie. Spróbujemy po trochu każdego. / 다 시켜. 종류마다 조금씩 먹어 보자.
+5 A: Dobra. Ruskie, mięsne i kapusta. Po cztery porcje. / 좋아. 러스키, 고기, 양배추. 각각 네 인분이요.
+6 B: Po cztery każdej? To dwanaście porcji. Czy dwadzieścia pierogów? Państwo są pewni? / 각각 네 인분이요? 그럼 열두 인분. 아니면 피에로기 스무 개? 확실하세요?
+7 C: Spoko, głodni jak wilki. I barszcz dla każdego. / 괜찮아요, 완전 배고파요. 바르슈치도 각자 하나씩.
+8 D: Placki też. Kuba, ty zawsze mówisz nie głodny, a potem moje zjadłeś. / 감자전도요. 쿠바, 너 맨날 배 안 고프다면서 내 거 먹었잖아.
+9 B: Jeszcze coś? A może całą kuchnię od razu? / 더 필요하신 거? 아예 주방을 통째로 드릴까요?
+10 A: Nie, to wszystko. Chyba tak. / 아뇨, 이게 다예요. 아마도요.
+11 B: Zła wiadomość. Ciasto się skończyło. Kucharz pyta, czy umiecie lepić pierogi. / 안 좋은 소식이에요. 반죽이 떨어졌어요. 주방장이 여러분 피에로기 빚을 줄 아시냐고 해요.
+12 D: My? Sami mamy te pierogi lepić? / 우리가요? 이 피에로기를 직접 빚으라고요?
+13 C: Ja umiem! Babcia mnie nauczyła. Chodźcie! / 나 할 줄 알아! 할머니가 가르쳐 줬어. 가자!
+14 B: Fartuchy przy drzwiach wiszą. Rachunek będzie mniejszy. / 앞치마는 문 옆에 걸려 있어요. 계산서는 줄어들 거예요.
+15 A: Na kolację przyszliśmy, a tu nagle w kuchni harujemy. / 저녁 먹으러 왔는데 갑자기 주방에서 일하고 있네.

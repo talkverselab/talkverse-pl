@@ -1,0 +1,28 @@
+[r3_culture_b2] 아래는 한국인 학습자용 폴란드어 회화 1편입니다(크라쿠프 젊은 층 일상 구어, 표준 폴란드어 기준). 인물: A=학습자 민수(남), B=Kasia, C=Babcia, D=Ciocia Zofia. 장면: 조피아 할머니의 이름의 날. 꽃집에서 배운 대로 장미 다섯 송이를 들고 갔는데 조피아가 몇 명이나 있다. 말투: 섞임(친구·어른). 각 줄은 「줄번호 화자: 폴란드어 / 한국어 번역」입니다. 「♀」 줄은 학습자(A)가 여성일 때 바로 위 줄 대신 쓰는 판입니다. 반전(chaos)은 일부러 넣은 것입니다. 초급(R0) 회화라 짧고 쉬운 문장은 의도한 것입니다.
+당신은 폴란드어 원어민 검수자입니다. **문장을 고쳐 쓰지 말고 지적만** 해 주세요. 항목마다 개수를 먼저 쓰고, 해당 줄 번호와 이유를 짧게:
+① 문법 오류(격 변화, 성·수 일치, 동사 활용·상, ♀ 판의 과거형·형용사 성별 어미, 철자·폴란드 문자) — 개수·줄·틀린 부분→맞는 형태.
+② 폴란드 사람이 실제로 이렇게 말하지 않는 줄(교과서체·번역투·어색한 표현) — 개수·줄·이유.
+③ ty/pan·pani 존대와 호칭이 인물 관계에 맞지 않는 줄 — 개수·줄·이유.
+④ 한국어 번역이 뜻·어감과 어긋나는 줄 — 개수·줄·이유.
+⑤ 외국인이 그대로 쓰면 무례하거나 오해를 살 줄 — 개수·줄·이유.
+없으면 "0개". 답은 한국어로, 간결하게.
+
+1 B: Pamiętasz o imieninach babci? Kwiaty masz? / 할머니 이름의 날 기억하지? 꽃 샀어?
+2 A: Mam. Pięć róż, nie cztery. Nauczyłem się w kwiaciarni. / 샀지. 장미 다섯, 네 개 말고. 꽃집에서 배웠어.
+   ♀: Mam. Pięć róż, nie cztery. Nauczyłam się w kwiaciarni.
+3 C: Wejdź, dziecko! Jakie piękne róże! / 들어와, 얘야! 장미 참 예쁘구나!
+4 A: Wszystkiego najlepszego z okazji imienin! Dla pani. / 이름의 날 축하드려요! 할머니께.
+5 C: Dziękuję, skarbie. Siadaj, tort już idzie. / 고맙다, 얘야. 앉아, 케이크 곧 나온다.
+6 D: Zosiu, sto lat! O, róże! Dla mnie też? Ja Zofia! / 조시아, 축하해! 어, 장미! 나도? 나도 조피아야!
+7 B: To ciocia. U nas są trzy Zofie. / 이모야. 우리 집에 조피아 셋이야.
+8 A: Trzy? Wszystkie mają dzisiaj imieniny? / 셋? 다들 오늘 이름의 날이야?
+9 B: Tak. I sąsiadka, i jej córka. / 응. 이웃도, 그 딸도.
+10 D: Są! Zofie, chodźcie, śpiewamy sto lat! / 왔다! 조피아들, 와, 노래 부르자!
+11 B: Ej, patrz! Każda bierze jedną różę! / 야, 봐! 각자 장미 한 송이씩 가져가!
+12 A: Dobrze, że kupiłem pięć, nie cztery. / 네 개 말고 다섯 개 사길 잘했네.
+   ♀: Dobrze, że kupiłam pięć, nie cztery.
+13 D: Teraz gość! Niech gość zaśpiewa sto lat po polsku. Sam! / 이제 손님! 손님이 폴란드어로 축하 노래 불러요. 혼자!
+   ♀: Teraz gość! Niech pani zaśpiewa sto lat po polsku. Sama!
+14 A: Sam? Przy pięciu Zofiach? / 혼자요? 조피아 다섯 분 앞에서?
+   ♀: Sama? Przy pięciu Zofiach?
+15 C: Śpiewaj, dziecko. Zofie cierpliwe. / 불러, 얘야. 조피아들은 참을성 많아.

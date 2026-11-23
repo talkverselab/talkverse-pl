@@ -1,0 +1,29 @@
+[r3_work_b7] 아래는 한국인 학습자용 폴란드어 회화 1편입니다(크라쿠프 젊은 층 일상 구어, 표준 폴란드어 기준). 인물: A=학습자 민수(남), B=Krzysztof, C=Magda. 장면: 12월 사무실 비밀 산타 추첨. 마그다가 모두에게 「팀장은 머그컵을 모은다」고 귀띔해 버렸다. 말투: 섞임(동료 반말·상사 존칭). 각 줄은 「줄번호 화자: 폴란드어 / 한국어 번역」입니다. 「♀」 줄은 학습자(A)가 여성일 때 바로 위 줄 대신 쓰는 판입니다. 반전(chaos)은 일부러 넣은 것입니다. 초급(R0) 회화라 짧고 쉬운 문장은 의도한 것입니다.
+당신은 폴란드어 원어민 검수자입니다. **문장을 고쳐 쓰지 말고 지적만** 해 주세요. 항목마다 개수를 먼저 쓰고, 해당 줄 번호와 이유를 짧게:
+① 문법 오류(격 변화, 성·수 일치, 동사 활용·상, ♀ 판의 과거형·형용사 성별 어미, 철자·폴란드 문자) — 개수·줄·틀린 부분→맞는 형태.
+② 폴란드 사람이 실제로 이렇게 말하지 않는 줄(교과서체·번역투·어색한 표현) — 개수·줄·이유.
+③ ty/pan·pani 존대와 호칭이 인물 관계에 맞지 않는 줄 — 개수·줄·이유.
+④ 한국어 번역이 뜻·어감과 어긋나는 줄 — 개수·줄·이유.
+⑤ 외국인이 그대로 쓰면 무례하거나 오해를 살 줄 — 개수·줄·이유.
+없으면 "0개". 답은 한국어로, 간결하게.
+
+1 B: Proszę Państwa, zaczynamy losowanie! Każdy kupuje prezent jednej osobie. W tajemnicy. / 여러분, 추첨 시작합니다! 각자 한 사람에게 선물을 사는 겁니다. 비밀로요.
+2 C: W tajemnicy. Jasne. / 비밀로요. 물론이죠.
+3 A: Magdo, wylosowałem pana Krzysztofa. Co mu się kupuje? / 마그다, 나 팀장님 뽑았어. 뭘 사 드려야 해?
+   ♀: Magdo, wylosowałam pana Krzysztofa. Co mu się kupuje?
+4 C: Kubek. Szef zbiera kubki. Zaufaj mi. / 머그컵. 팀장님 머그컵 모으셔. 나만 믿어.
+5 A: Skąd wiesz, kogo wylosowałem? / 내가 누구 뽑은 줄 어떻게 알아?
+   ♀: Skąd wiesz, kogo wylosowałam?
+6 C: Magda wie wszystko. / 마그다는 다 알아.
+7 B: Dziękuję Państwu! Otwieram pierwsze pudełko… kubek. Ładny. / 여러분 고맙습니다! 첫 번째 상자 열어볼게요… 머그컵. 예쁘네요.
+8 C: Widzisz? Mówiłam. / 봤지? 내가 말했잖아.
+9 B: Drugie… kubek. Trzecie… też kubek. Czy Państwo się umówili? / 두 번째… 머그컵. 세 번째도… 머그컵. 다들 짠 겁니까?
+10 A: Magdo, serio? Ilu osobom to powiedziałaś? / 마그다, 진짜? 몇 명한테 그 말 했어?
+11 C: Wszystkim. Ale to była dobra rada! / 전부. 그래도 좋은 조언이었잖아!
+12 B: Dziewiąty kubek… dziesiąty! Dziesięć kubków! A ja w ogóle nie piję kawy! / 아홉 번째 머그컵… 열 번째! 머그컵 열 개! 저는 커피를 아예 안 마시는데요!
+13 B: A Pan? Pan też kupił mi kubek? / 그럼 당신은요? 당신도 머그컵 샀어요?
+   ♀: A Pani? Pani też kupiła mi kubek?
+14 A: Nie! Ja kupiłem… podstawkę pod kubek. / 아니요! 저는… 컵 받침을 샀어요.
+   ♀: Nie! Ja kupiłam… podstawkę pod kubek.
+15 C: Panie Krzysztofie, to teraz ma Pan komplet! / 팀장님, 이제 세트 완성이네요!
+16 B: Dobrze. W przyszłym roku losuję ja. A pani Magda dostanie wszystkie te kubki. Co roku jeden. / 좋습니다. 내년엔 제가 추첨합니다. 그리고 마그다 씨는 이 머그컵 전부 받을 거예요. 해마다 하나씩.

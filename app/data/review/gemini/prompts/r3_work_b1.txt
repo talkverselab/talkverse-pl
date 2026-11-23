@@ -1,0 +1,27 @@
+[r3_work_b1] 아래는 한국인 학습자용 폴란드어 회화 1편입니다(크라쿠프 젊은 층 일상 구어, 표준 폴란드어 기준). 인물: A=학습자 민수(남), B=Krzysztof, C=Magda. 장면: 크라쿠프 사무실. 1년째 목요일마다 놓이는 도넛의 주인을 마그다가 캐는데. 말투: 섞임(동료 반말·상사 존칭). 각 줄은 「줄번호 화자: 폴란드어 / 한국어 번역」입니다. 「♀」 줄은 학습자(A)가 여성일 때 바로 위 줄 대신 쓰는 판입니다. 반전(reveal)은 일부러 넣은 것입니다. 초급(R0) 회화라 짧고 쉬운 문장은 의도한 것입니다.
+당신은 폴란드어 원어민 검수자입니다. **문장을 고쳐 쓰지 말고 지적만** 해 주세요. 항목마다 개수를 먼저 쓰고, 해당 줄 번호와 이유를 짧게:
+① 문법 오류(격 변화, 성·수 일치, 동사 활용·상, ♀ 판의 과거형·형용사 성별 어미, 철자·폴란드 문자) — 개수·줄·틀린 부분→맞는 형태.
+② 폴란드 사람이 실제로 이렇게 말하지 않는 줄(교과서체·번역투·어색한 표현) — 개수·줄·이유.
+③ ty/pan·pani 존대와 호칭이 인물 관계에 맞지 않는 줄 — 개수·줄·이유.
+④ 한국어 번역이 뜻·어감과 어긋나는 줄 — 개수·줄·이유.
+⑤ 외국인이 그대로 쓰면 무례하거나 오해를 살 줄 — 개수·줄·이유.
+없으면 "0개". 답은 한국어로, 간결하게.
+
+1 C: Patrz, znowu te pączki. Co czwartek od roku. I nikt nie wie od kogo. / 봐, 또 그 도넛들이야. 1년째 목요일마다. 누가 놓는지 아무도 몰라.
+2 A: Może ktoś z dołu je zostawia? / 아래층 누가 놓고 가는 거 아닐까?
+3 C: Sprawdziłam już. To nie oni. Ja wiem wszystko, a tego nie wiem. / 이미 확인했어. 걔네 아니야. 난 다 아는데 이것만 몰라.
+4 A: Wszystko wiesz? To kto dostanie podwyżkę? / 다 안다고? 그럼 누가 연봉 올라?
+5 C: Ty. Ale jeszcze o tym nie wiesz. / 너. 근데 넌 아직 모르는 걸로.
+6 B: Dzień dobry Państwu. Pani Magdo, raport gotowy? / 안녕하세요 여러분. 마그다 씨, 보고서 다 됐어요?
+7 C: Prawie, panie Krzysztofie! Została jedna tabelka. / 거의요, 팀장님! 표 하나만 남았어요.
+8 B: A pan już jadł pączka? / 도넛은 드셨어요?
+   ♀: A pani już jadła pączka?
+9 A: Jeszcze nie, panie Krzysztofie. Magda mówi, że to tajemnica firmy. / 아직이요, 팀장님. 마그다 씨가 회사 비밀이래요.
+10 B: Tajemnica. Rozumiem. Proszę jeść, zanim wystygną. / 비밀이라. 알겠어요. 식기 전에 드세요.
+11 C: Zanim wystygną? Skąd pan wie, że są ciepłe? / 식기 전에? 팀장님은 따뜻한 걸 어떻게 아세요?
+12 A: Czekaj... dziś rano widziałem jego auto pod biurem. O szóstej. / 잠깐… 오늘 아침 회사 앞에서 팀장님 차 봤어. 6시에.
+   ♀: Czekaj... dziś rano widziałam jego auto pod biurem. O szóstej.
+13 B: Dobrze. Powiem Państwu prawdę. Moja żona piecze je co tydzień. Czterdzieści pączków. Dla nas dwojga. / 좋아요. 사실대로 말하죠. 제 아내가 매주 구워요. 도넛 마흔 개. 우리 둘 먹으라고.
+14 C: Pańska żona? I ja o tym nie wiedziałam? / 사모님이요? 그걸 제가 몰랐다고요?
+15 B: Pani Magdo, pani nie wie wszystkiego. Ja też mam swoje tajemnice. / 마그다 씨, 모든 걸 알진 못하죠. 나도 내 비밀은 있어요.
+16 A: Magdo... to kto w końcu dostanie podwyżkę? / 마그다… 그래서 결국 누가 연봉 올라?

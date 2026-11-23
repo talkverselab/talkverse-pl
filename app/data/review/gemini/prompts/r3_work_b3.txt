@@ -1,0 +1,26 @@
+[r3_work_b3] 아래는 한국인 학습자용 폴란드어 회화 1편입니다(크라쿠프 젊은 층 일상 구어, 표준 폴란드어 기준). 인물: A=학습자 민수(남), B=Krzysztof, C=Magda. 장면: 고객 미팅 10분 전, 사무실 커피 머신이 말을 안 듣는다. 말투: 섞임(동료 반말·상사 존칭). 각 줄은 「줄번호 화자: 폴란드어 / 한국어 번역」입니다. 「♀」 줄은 학습자(A)가 여성일 때 바로 위 줄 대신 쓰는 판입니다. 반전(chaos)은 일부러 넣은 것입니다. 초급(R0) 회화라 짧고 쉬운 문장은 의도한 것입니다.
+당신은 폴란드어 원어민 검수자입니다. **문장을 고쳐 쓰지 말고 지적만** 해 주세요. 항목마다 개수를 먼저 쓰고, 해당 줄 번호와 이유를 짧게:
+① 문법 오류(격 변화, 성·수 일치, 동사 활용·상, ♀ 판의 과거형·형용사 성별 어미, 철자·폴란드 문자) — 개수·줄·틀린 부분→맞는 형태.
+② 폴란드 사람이 실제로 이렇게 말하지 않는 줄(교과서체·번역투·어색한 표현) — 개수·줄·이유.
+③ ty/pan·pani 존대와 호칭이 인물 관계에 맞지 않는 줄 — 개수·줄·이유.
+④ 한국어 번역이 뜻·어감과 어긋나는 줄 — 개수·줄·이유.
+⑤ 외국인이 그대로 쓰면 무례하거나 오해를 살 줄 — 개수·줄·이유.
+없으면 "0개". 답은 한국어로, 간결하게.
+
+1 C: Ratunku! Ekspres znowu padł. Klienci za dziesięć minut. / 살려 줘! 커피 머신 또 뻗었어. 고객 10분 뒤에 와.
+2 A: Spokojnie, pokaż. Może go zrestartować? / 진정해, 보여 줘. 껐다 켜 볼까?
+3 C: Już trzy razy. On mnie nie trawi. / 벌써 세 번 했어. 얘가 나를 안 좋아해.
+4 A: Patrz, rusza się. Działa! / 봐, 움직인다. 된다!
+5 C: Działa... ale czemu tak dziwnie? / 되긴 하는데… 왜 이렇게 이상해?
+6 B: Proszę Państwa, zapraszam. To nasza kuchnia. Zaraz będzie kawa. / 여러분, 이쪽으로. 여기가 탕비실입니다. 커피 곧 나옵니다.
+7 C: Szef z klientami. Już tu są. / 팀장님이 고객이랑 왔어. 지금 바로.
+8 B: Pan zrobi nam cztery kawy, prawda? / 커피 네 잔 부탁해도 되죠?
+   ♀: Pani zrobi nam cztery kawy, prawda?
+9 A: Oczywiście, panie Krzysztofie. Z mlekiem? / 물론이죠, 팀장님. 우유 넣을까요?
+10 B: Z mlekiem. Goście lubią dużo piany. / 우유 넣어서. 손님들이 거품을 좋아하세요.
+11 A: Dobrze. Mleko tu... Magdo, co on wyprawia? / 네. 우유 여기… 마그다, 얘 뭐 하는 거야?
+12 C: Uwaga! Piana! Wszędzie piana! / 조심해! 거품! 사방에 거품!
+13 B: Proszę Państwa, to jest... nasza nowa kawa. / 여러분, 이건… 저희 신메뉴 커피입니다.
+14 C: Szefie, krawat! Piana na krawacie! / 팀장님, 넥타이! 넥타이에 거품!
+15 B: Klienci mówią, że u nas jak w cyrku. I chcą z nami pracować. / 고객분들이 우리 회사가 서커스 같대요. 그리고 같이 일하고 싶으시대요.
+16 A: Magdo, ekspres zasługuje na podwyżkę. / 마그다, 커피 머신 연봉 올려 주자.

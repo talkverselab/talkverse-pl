@@ -1,0 +1,27 @@
+[r3_culture_b6] 아래는 한국인 학습자용 폴란드어 회화 1편입니다(크라쿠프 젊은 층 일상 구어, 표준 폴란드어 기준). 인물: A=학습자 민수(남), B=Kasia, C=Babcia. 장면: 조피아 할머니 부엌. 카시아와 셋이서 피에로기를 빚는데 A 의 피에로기만 냄비 속에서 터진다. 말투: 섞임(친구·어른). 각 줄은 「줄번호 화자: 폴란드어 / 한국어 번역」입니다. 「♀」 줄은 학습자(A)가 여성일 때 바로 위 줄 대신 쓰는 판입니다. 반전(emotion)은 일부러 넣은 것입니다. 초급(R0) 회화라 짧고 쉬운 문장은 의도한 것입니다.
+당신은 폴란드어 원어민 검수자입니다. **문장을 고쳐 쓰지 말고 지적만** 해 주세요. 항목마다 개수를 먼저 쓰고, 해당 줄 번호와 이유를 짧게:
+① 문법 오류(격 변화, 성·수 일치, 동사 활용·상, ♀ 판의 과거형·형용사 성별 어미, 철자·폴란드 문자) — 개수·줄·틀린 부분→맞는 형태.
+② 폴란드 사람이 실제로 이렇게 말하지 않는 줄(교과서체·번역투·어색한 표현) — 개수·줄·이유.
+③ ty/pan·pani 존대와 호칭이 인물 관계에 맞지 않는 줄 — 개수·줄·이유.
+④ 한국어 번역이 뜻·어감과 어긋나는 줄 — 개수·줄·이유.
+⑤ 외국인이 그대로 쓰면 무례하거나 오해를 살 줄 — 개수·줄·이유.
+없으면 "0개". 답은 한국어로, 간결하게.
+
+1 C: No to co, lepimy pierogi. Ręce umyte? Zaczynamy! / 자 그럼, 피에로기 빚자. 손 씻었니? 시작하자!
+2 A: Tak. Pani mi pokaże, jak lepić te pierogi? / 네. 이 피에로기 어떻게 빚는지 보여 주실래요?
+3 C: Patrz. Bierzesz kółko, nakładasz farsz i mocno zamykasz. / 봐. 반죽 잡고, 소 넣고 꼭 닫아.
+4 B: Babcia lepi sto pierogów na godzinę, ja ledwo dziesięć. / 할머니는 한 시간에 백 개, 난 겨우 열 개.
+5 A: Mój pieróg wygląda jak poduszeczka. / 내 피에로기는 작은 베개 같아.
+6 C: Nic nie szkodzi. Pierwsze pierogi zawsze wychodzą krzywe. / 괜찮아. 처음 피에로기들은 항상 비뚤어.
+7 B: Nie dawaj za dużo farszu, bo pierogi pękną w wodzie. / 소 너무 많이 넣지 마, 피에로기 물에서 터져.
+8 A: Za późno. Już wrzuciłem je do garnka. / 늦었어. 이미 냄비에 넣었어.
+   ♀: Za późno. Już wrzuciłam je do garnka.
+9 C: O matko. Te pierogi zrobiły się zupą. / 맙소사. 이 피에로기들이 수프가 됐네.
+10 B: Wymyśliłeś nową zupę z pierogów. / 새로운 피에로기 수프를 만들었네.
+   ♀: Wymyśliłaś nową zupę z pierogów.
+11 A: Przepraszam, pani Zofio. Zmarnowałem wszystkie pierogi. / 죄송해요, 조피아 할머님. 피에로기를 다 망쳤어요.
+   ♀: Przepraszam, pani Zofio. Zmarnowałam wszystkie pierogi.
+12 C: Nie mów do mnie pani. Kto ze mną lepi, mówi babciu. / '할머님'이라고 하지 마. 나랑 같이 빚는 사람은 할머니라고 해.
+13 A: No dobrze... babciu. / 네... 할머니.
+14 B: Serio? Mój kuzyn czekał na to pięć lat. / 진짜? 내 사촌은 5년 기다렸는데.
+15 C: Bo gorzej lepi. Jeszcze raz. Babcia patrzy. / 더 못 빚으니까. 한 번 더. 할머니가 본다.

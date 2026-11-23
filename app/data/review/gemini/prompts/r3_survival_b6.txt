@@ -1,0 +1,28 @@
+[r3_survival_b6] 아래는 한국인 학습자용 폴란드어 회화 1편입니다(크라쿠프 젊은 층 일상 구어, 표준 폴란드어 기준). 인물: A=학습자 민수(남), B=Kontroler, C=Ola. 장면: 트램 정류장 발권기. 올라와 표 두 장을 사려다 스물두 장이 나오고, 바로 검표원이 탄다. 말투: 섞임(친구·검표원). 각 줄은 「줄번호 화자: 폴란드어 / 한국어 번역」입니다. 「♀」 줄은 학습자(A)가 여성일 때 바로 위 줄 대신 쓰는 판입니다. 반전(chaos)은 일부러 넣은 것입니다. 초급(R0) 회화라 짧고 쉬운 문장은 의도한 것입니다.
+당신은 폴란드어 원어민 검수자입니다. **문장을 고쳐 쓰지 말고 지적만** 해 주세요. 항목마다 개수를 먼저 쓰고, 해당 줄 번호와 이유를 짧게:
+① 문법 오류(격 변화, 성·수 일치, 동사 활용·상, ♀ 판의 과거형·형용사 성별 어미, 철자·폴란드 문자) — 개수·줄·틀린 부분→맞는 형태.
+② 폴란드 사람이 실제로 이렇게 말하지 않는 줄(교과서체·번역투·어색한 표현) — 개수·줄·이유.
+③ ty/pan·pani 존대와 호칭이 인물 관계에 맞지 않는 줄 — 개수·줄·이유.
+④ 한국어 번역이 뜻·어감과 어긋나는 줄 — 개수·줄·이유.
+⑤ 외국인이 그대로 쓰면 무례하거나 오해를 살 줄 — 개수·줄·이유.
+없으면 "0개". 답은 한국어로, 간결하게.
+
+1 C: Szybko, kup bilety w automacie. Tu non stop jest kontrola. / 빨리 발권기에서 표 사. 여기 맨날 검표해.
+2 A: Dobra, dobra. Ale wszystko po polsku. Ile biletów? / 알았어, 알았어. 근데 다 폴란드어야. 몇 장?
+3 C: Dwa. Naciśnij dwa i płać. / 두 장. 2 누르고 계산해.
+4 A: Nacisnąłem. Czekaj, czemu to ciągle leci? / 눌렀어. 잠깐, 왜 계속 나와?
+   ♀: Nacisnęłam. Czekaj, czemu to ciągle leci?
+5 C: Ile ty kupiłeś? Dwadzieścia dwa bilety? / 너 몇 장 산 거야? 스물두 장?
+   ♀: Ile ty kupiłaś? Dwadzieścia dwa bilety?
+6 B: Dzień dobry, kontrola. Proszę państwa, bilety do kontroli. / 안녕하세요, 검표입니다. 여러분, 표 보여 주세요.
+7 A: Proszę. Mamy dwa. I jeszcze dwadzieścia. / 여기요. 두 장 있어요. 그리고 스무 장 더.
+8 B: Dwadzieścia? Po co panu tyle biletów? / 스무 장이요? 표가 왜 그렇게 많이 필요하세요?
+   ♀: Dwadzieścia? Po co pani tyle biletów?
+9 A: Pomyłka. Może komuś się przydadzą? / 실수예요. 혹시 누구 필요할까요?
+10 B: Hm. Ta pani nie ma biletu. Tamci studenci też nie mają. Połowa jedzie na gapę. / 흠. 이 아주머니 표 없으시고. 저 대학생들도 없고. 사람 절반이 무임승차네.
+11 A: To proszę! Bilet dla pani, dla was, dla wszystkich! / 그럼 여기요! 아주머니 거, 너희 거, 다 드려요!
+12 C: Zwariowałeś? Rozdajesz bilety przy kontroli? / 미쳤어? 검표원 앞에서 표를 나눠 줘?
+   ♀: Zwariowałaś? Rozdajesz bilety przy kontroli?
+13 B: Proszę państwa, kontrola. Wszyscy mają bilety? / 여러분, 검표... 다들 표가 있어요?
+14 A: Wszyscy. Dzisiaj ja stawiam wszystkim. / 전부요. 오늘은 제가 다 쏩니다.
+15 B: Pierwszy raz widzę, żeby cały tramwaj miał bilety. Mogę zrobić zdjęcie? / 살면서 처음 봅니다, 트램 전체가 표가 있는 건. 사진 찍어도 될까요?

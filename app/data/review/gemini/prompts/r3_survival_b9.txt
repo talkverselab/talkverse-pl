@@ -1,0 +1,27 @@
+[r3_survival_b9] 아래는 한국인 학습자용 폴란드어 회화 1편입니다(크라쿠프 젊은 층 일상 구어, 표준 폴란드어 기준). 인물: A=학습자 민수(남), B=Kwiaciarka, C=Kuba. 장면: 꽃집. 조피아 할머니 이름의 날에 드릴 꽃을 고르는데 쿠바가 일부러 엉뚱한 꽃을 권한다. 말투: 섞임(친구·꽃집). 각 줄은 「줄번호 화자: 폴란드어 / 한국어 번역」입니다. 「♀」 줄은 학습자(A)가 여성일 때 바로 위 줄 대신 쓰는 판입니다. 반전(reveal)은 일부러 넣은 것입니다. 초급(R0) 회화라 짧고 쉬운 문장은 의도한 것입니다.
+당신은 폴란드어 원어민 검수자입니다. **문장을 고쳐 쓰지 말고 지적만** 해 주세요. 항목마다 개수를 먼저 쓰고, 해당 줄 번호와 이유를 짧게:
+① 문법 오류(격 변화, 성·수 일치, 동사 활용·상, ♀ 판의 과거형·형용사 성별 어미, 철자·폴란드 문자) — 개수·줄·틀린 부분→맞는 형태.
+② 폴란드 사람이 실제로 이렇게 말하지 않는 줄(교과서체·번역투·어색한 표현) — 개수·줄·이유.
+③ ty/pan·pani 존대와 호칭이 인물 관계에 맞지 않는 줄 — 개수·줄·이유.
+④ 한국어 번역이 뜻·어감과 어긋나는 줄 — 개수·줄·이유.
+⑤ 외국인이 그대로 쓰면 무례하거나 오해를 살 줄 — 개수·줄·이유.
+없으면 "0개". 답은 한국어로, 간결하게.
+
+1 A: Dzień dobry. Poproszę kwiaty na imieniny. Dla babci koleżanki. / 안녕하세요. 이름의 날 꽃 주세요. 친구 할머니께 드릴 거예요.
+2 B: Ładnie. Dla starszej pani? To może róże albo tulipany? / 좋네요. 어르신께요? 그럼 장미나 튤립 어때요?
+3 C: Weź te białe. Duże i tanie. / 저 흰 거 사. 크고 싸.
+4 A: Dobra. Poproszę te białe chryzantemy. Cztery. / 좋아. 저 흰 국화 네 송이 주세요.
+5 B: Chryzantemy na imieniny? Pan jest pewien? / 국화를 이름의 날에? 확실하세요?
+   ♀: Chryzantemy na imieniny? Pani jest pewna?
+6 A: A co? Ładne są no. / 왜요? 예쁜데요.
+7 C: No bardzo ładne. Serio. / 엄청 예뻐. 진짜로.
+8 B: Chryzantemy to na cmentarz. Na pierwszego listopada. / 국화는 묘지에 가져가는 거예요. 11월 1일에.
+9 A: Kuba! Ty wiedziałeś od początku! / 쿠바! 너 처음부터 알았잖아!
+10 C: Spoko, spoko. Weź lepiej róże. / 진정, 진정. 장미 사.
+11 A: Dobra. To poproszę cztery czerwone róże. / 네. 그럼 빨간 장미 네 송이 주세요.
+12 B: Cztery? Parzysta liczba to też na pogrzeb. U nas nieparzysta: trzy, pięć, siedem. / 네 송이요? 짝수도 장례식용이에요. 우리는 홀수로, 셋 다섯 일곱 송이 드려요.
+13 A: Czyli prawie przyniosłem babci pogrzeb. Dwa razy. / 그러니까 할머니께 장례식을 들고 갈 뻔했네. 두 번이나.
+   ♀: Czyli prawie przyniosłam babci pogrzeb. Dwa razy.
+14 C: Babcia Zofia lubi żarty. Ale nie takie. / 조피아 할머니 유머 있으셔. 근데 그 정도는 아니야.
+15 B: Pięć róż i zieleń. Gratis, żeby pan przeżył imieniny. / 장미 다섯 송이에 초록 잎. 덤이에요, 이름의 날 무사히 넘기시라고.
+   ♀: Pięć róż i zieleń. Gratis, żeby pani przeżyła imieniny.

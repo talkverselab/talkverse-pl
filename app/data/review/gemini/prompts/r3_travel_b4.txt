@@ -1,0 +1,27 @@
+[r3_travel_b4] 아래는 한국인 학습자용 폴란드어 회화 1편입니다(크라쿠프 젊은 층 일상 구어, 표준 폴란드어 기준). 인물: A=학습자 민수(남), B=Kuba, C=Gospodarz. 장면: 타트리 산장. 비에 젖어 늦게 도착한 A와 쿠바, 예약은 있는데 남은 자리는 바닥뿐. 말투: 섞임(친구 반말·낯선 사람 존칭). 각 줄은 「줄번호 화자: 폴란드어 / 한국어 번역」입니다. 「♀」 줄은 학습자(A)가 여성일 때 바로 위 줄 대신 쓰는 판입니다. 반전(chaos)은 일부러 넣은 것입니다. 초급(R0) 회화라 짧고 쉬운 문장은 의도한 것입니다.
+당신은 폴란드어 원어민 검수자입니다. **문장을 고쳐 쓰지 말고 지적만** 해 주세요. 항목마다 개수를 먼저 쓰고, 해당 줄 번호와 이유를 짧게:
+① 문법 오류(격 변화, 성·수 일치, 동사 활용·상, ♀ 판의 과거형·형용사 성별 어미, 철자·폴란드 문자) — 개수·줄·틀린 부분→맞는 형태.
+② 폴란드 사람이 실제로 이렇게 말하지 않는 줄(교과서체·번역투·어색한 표현) — 개수·줄·이유.
+③ ty/pan·pani 존대와 호칭이 인물 관계에 맞지 않는 줄 — 개수·줄·이유.
+④ 한국어 번역이 뜻·어감과 어긋나는 줄 — 개수·줄·이유.
+⑤ 외국인이 그대로 쓰면 무례하거나 오해를 살 줄 — 개수·줄·이유.
+없으면 "0개". 답은 한국어로, 간결하게.
+
+1 B: Dobry wieczór! Mamy rezerwację. Są jeszcze jakieś łóżka? / 안녕하세요! 예약했어요. 아직 침대 있나요?
+2 C: Łóżka? Nie ma. Została tylko podłoga. / 침대요? 없어요. 바닥만 남았어요.
+3 A: Na podłodze? Jesteśmy cali mokrzy po deszczu... / 바닥에서요? 비에 완전 다 젖었는데요…
+4 C: Na podłodze też się dobrze śpi. Państwo są głodni? / 바닥에서도 잘 자요. 배고프세요?
+5 B: Bardzo. Dwa żurki i szarlotkę. Spoko, podłoga też jest okej. / 엄청요. 주레크 두 개랑 사과파이요. 괜찮아, 바닥도 괜찮지.
+6 C: Proszę. Tylko szybko, bo zaraz przyjdzie grupa z Warszawy. / 여기요. 빨리 드세요, 곧 바르샤바 단체가 오거든요.
+7 A: Grupa? A gdzie oni będą spać? / 단체가 온다고요? 그 사람들은 어디서 자요?
+8 C: Też na podłodze. Pan się chyba nie boi tłumu, co? / 그 사람들도 바닥이에요. 사람 많은 거 무서워하진 않죠?
+   ♀: Też na podłodze. Pani się chyba nie boi tłumu, co?
+9 A: Nie... ale ile ich jeszcze przyjdzie? / 아뇨… 근데 몇 명이나 더 와요?
+10 C: Harcerze. Trzydzieścioro dzieci i dwa psy. / 스카우트예요. 애들 서른이랑 개 두 마리.
+11 B: Czekaj, to te dzieci, które całą noc nie śpią? / 잠깐, 밤새 안 자는 그 애들이요?
+12 C: Te same. I jeszcze jedno. Droga zamknięta przez burzę. Zostajemy tu wszyscy do niedzieli. / 바로 그 애들. 그리고 하나 더. 폭풍 때문에 길이 막혔어요. 일요일까지 다 같이 여기 있는 거예요.
+13 A: Do niedzieli? Na podłodze, z trzydzieściorgiem dzieci i psami? / 일요일까지요? 바닥에서, 애들 서른이랑 개들이랑?
+14 B: Spoko. Szarlotka jest pyszna, a do niedzieli poznamy wszystkie dzieci. / 괜찮아. 사과파이 맛있고, 일요일까지면 애들 다 알게 되겠지.
+15 C: Dobra wiadomość: dla pana mam jeszcze miejsce przy ogniu. Między psami. / 좋은 소식은, 손님 자리는 난로 옆에 하나 있어요. 개들 사이에.
+   ♀: Dobra wiadomość: dla pani mam jeszcze miejsce przy ogniu. Między psami.
+16 A: Dziękuję. Chyba. / 감사합니다. 아마도요.

@@ -1,0 +1,28 @@
+[r3_survival_b8] 아래는 한국인 학습자용 폴란드어 회화 1편입니다(크라쿠프 젊은 층 일상 구어, 표준 폴란드어 기준). 인물: A=학습자 민수(남), B=Kasjerka, C=Kuba, D=Starsza pani. 장면: 바르 믈레치니. 쿠바와 줄 서서 주문하는데 A가 남의 쟁반을 한번 집어 음식이 섞인다. 말투: 섞임(친구·식당). 각 줄은 「줄번호 화자: 폴란드어 / 한국어 번역」입니다. 「♀」 줄은 학습자(A)가 여성일 때 바로 위 줄 대신 쓰는 판입니다. 반전(chaos)은 일부러 넣은 것입니다. 초급(R0) 회화라 짧고 쉬운 문장은 의도한 것입니다.
+당신은 폴란드어 원어민 검수자입니다. **문장을 고쳐 쓰지 말고 지적만** 해 주세요. 항목마다 개수를 먼저 쓰고, 해당 줄 번호와 이유를 짧게:
+① 문법 오류(격 변화, 성·수 일치, 동사 활용·상, ♀ 판의 과거형·형용사 성별 어미, 철자·폴란드 문자) — 개수·줄·틀린 부분→맞는 형태.
+② 폴란드 사람이 실제로 이렇게 말하지 않는 줄(교과서체·번역투·어색한 표현) — 개수·줄·이유.
+③ ty/pan·pani 존대와 호칭이 인물 관계에 맞지 않는 줄 — 개수·줄·이유.
+④ 한국어 번역이 뜻·어감과 어긋나는 줄 — 개수·줄·이유.
+⑤ 외국인이 그대로 쓰면 무례하거나 오해를 살 줄 — 개수·줄·이유.
+없으면 "0개". 답은 한국어로, 간결하게.
+
+1 C: No, to klasyczny bar mleczny. Tanio i jak u babci. / 여기가 진짜 바르 믈레치니네. 싸고 할머니 집 밥 같아.
+2 B: Następny proszę! Co dla pana? / 다음 분! 뭐 드릴까요?
+   ♀: Następny proszę! Co dla pani?
+3 A: Dzień dobry. Poproszę żurek i ruskie. / 안녕하세요. 주레크랑 루스키 주세요.
+4 B: Dwadzieścia jeden. Proszę czekać, zawołam. / 21즐로티. 기다리세요, 부를게요.
+5 C: A ja to samo, podwójnie. Dwa żurki i kompot. / 난 같은 거 곱빼기로. 주레크 두 개랑 콤포트.
+6 B: Żurek i ruskie gotowe! / 주레크랑 루스키 나왔어요!
+7 A: To dla mnie! Dzięki. / 제 거예요! 감사해요.
+8 C: Czekaj, to chyba nie twoje. Ta pani z tyłu też brała żurek. / 잠깐, 그거 네 거 아닌데. 뒤에 아주머니도 주레크 시켰어.
+9 D: Proszę pana, to mój żurek! Pan wziął moje ruskie! / 이봐요, 그거 내 주레크예요! 내 루스키도 갖고 계시네요!
+   ♀: Proszę pani, to mój żurek! Pani wzięła moje ruskie!
+10 A: Przepraszam! Niech pani weźmie, proszę. / 죄송해요! 여기요, 가져가세요.
+11 B: Kto zabrał bigos ze stolika?! I naleśniki gdzie poszły?! / 테이블 비고스 누가 가져갔어요?! 팬케이크는 어디 갔고?!
+12 C: Patrz, wszyscy nie wiedzą co jeść. Przez ciebie. / 봐, 다들 뭘 먹어야 할지 모르겠대. 너 때문에.
+13 D: Wie pan co? Te naleśniki lepsze od żurku. Smacznego! / 있잖아요? 이 팬케이크가 주레크보다 맛있네. 맛있게 드세요!
+   ♀: Wie pani co? Te naleśniki lepsze od żurku. Smacznego!
+14 A: To ja w końcu co jem? / 그럼 저는 결국 뭘 먹어요?
+15 B: Pan je to, co pan ma. U nas zawsze tak. / 손님은 손에 든 걸 드세요. 여기선 늘 그래요.
+   ♀: Pani je to, co pani ma. U nas zawsze tak.

@@ -1,0 +1,25 @@
+[r3_life_b3] 아래는 한국인 학습자용 폴란드어 회화 1편입니다(크라쿠프 젊은 층 일상 구어, 표준 폴란드어 기준). 인물: A=학습자 민수(남), B=Jerzy, C=Kuba. 장면: 새벽 두 시, 하숙집 주인 예지 아저씨가 문을 두드린다. 밤마다 누가 노래를 부른다는데 A 와 쿠바는 억울하다. 말투: 섞임(친구·집주인). 각 줄은 「줄번호 화자: 폴란드어 / 한국어 번역」입니다. 「♀」 줄은 학습자(A)가 여성일 때 바로 위 줄 대신 쓰는 판입니다. 반전(reveal)은 일부러 넣은 것입니다. 초급(R0) 회화라 짧고 쉬운 문장은 의도한 것입니다.
+당신은 폴란드어 원어민 검수자입니다. **문장을 고쳐 쓰지 말고 지적만** 해 주세요. 항목마다 개수를 먼저 쓰고, 해당 줄 번호와 이유를 짧게:
+① 문법 오류(격 변화, 성·수 일치, 동사 활용·상, ♀ 판의 과거형·형용사 성별 어미, 철자·폴란드 문자) — 개수·줄·틀린 부분→맞는 형태.
+② 폴란드 사람이 실제로 이렇게 말하지 않는 줄(교과서체·번역투·어색한 표현) — 개수·줄·이유.
+③ ty/pan·pani 존대와 호칭이 인물 관계에 맞지 않는 줄 — 개수·줄·이유.
+④ 한국어 번역이 뜻·어감과 어긋나는 줄 — 개수·줄·이유.
+⑤ 외국인이 그대로 쓰면 무례하거나 오해를 살 줄 — 개수·줄·이유.
+없으면 "0개". 답은 한국어로, 간결하게.
+
+1 B: Wieczór, chłopaki. Coś nie tak. / 저녁입니다, 남자애들. 뭔가 이상해요.
+   ♀: Wieczór, proszę państwa. Coś nie tak.
+2 A: Dobry wieczór. Co tym razem? Znowu woda? / 안녕하세요. 이번엔 뭐예요? 또 물이요?
+3 B: Nie woda. Ktoś u was śpiewa w nocy. O drugiej, o trzeciej. / 물 아니야. 너희 집에서 누가 밤에 노래를 해. 두 시, 세 시에.
+4 C: My śpiewamy? No nie, Panie Jerzy, my śpimy jak kamienie. / 우리가 노래요? 아뇨, 예지 아저씨, 우린 밤에 돌처럼 자요.
+5 B: Przez ścianę słyszę. Głos piękny, stare piosenki. / 벽 너머로 들려. 목소리 좋고, 옛날 노래들.
+6 A: To nie my. Śpiewam tylko pod prysznicem, Kuba wcale nie umie. / 저희 아니에요. 전 샤워할 때만 부르고, 쿠바는 전혀 못 해요.
+7 C: Dzięki. Ale to fakt. / 고맙다. 근데 사실이야.
+8 B: No to kto? Macie tu kogoś? Dziewczynę? / 그럼 누구? 여기 누구 있어? 여자친구?
+9 A: Nikogo nie mamy! Wejdź pan i zobacz. / 아무도 없어요! 아저씨 들어와서 보세요.
+10 C: Czekaj... słyszycie? Ktoś śpiewa teraz. / 잠깐... 들려? 지금 누가 노래해.
+11 A: To z góry. Pani Zofia! / 위층이에요. 조피아 부인이요!
+12 B: Pani Zofia? Ta od sernika? Taki głos? / 조피아 부인이? 치즈케이크 하는 그분이? 그런 목소리?
+13 C: Panie Jerzy, co z twarzą? Czerwona jak burak. / 예지 아저씨, 얼굴이 왜요? 비트처럼 빨개요.
+14 B: Cicho. Mogę u was posiedzieć? Tylko jedną. / 쉿. 너희 집에 좀 앉아도 되나? 한 곡만.
+15 A: Dobra. Ale o czwartej wszyscy śpiewamy razem. / 좋아요. 대신 네 시엔 다 같이 노래해요.

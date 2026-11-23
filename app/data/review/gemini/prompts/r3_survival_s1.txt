@@ -1,0 +1,27 @@
+[r3_survival_s1] 아래는 한국인 학습자용 폴란드어 회화 1편입니다(크라쿠프 젊은 층 일상 구어, 표준 폴란드어 기준). 인물: A=학습자 민수(남), C=Sprzedawczyni. 장면: 빵집 계산대. 커피 한 잔만 사려다 직원 질문에 자꾸 반사적으로 'tak'이 나온다. 말투: 존칭(가게). 각 줄은 「줄번호 화자: 폴란드어 / 한국어 번역」입니다. 「♀」 줄은 학습자(A)가 여성일 때 바로 위 줄 대신 쓰는 판입니다. 반전(chaos)은 일부러 넣은 것입니다. 초급(R0) 회화라 짧고 쉬운 문장은 의도한 것입니다.
+당신은 폴란드어 원어민 검수자입니다. **문장을 고쳐 쓰지 말고 지적만** 해 주세요. 항목마다 개수를 먼저 쓰고, 해당 줄 번호와 이유를 짧게:
+① 문법 오류(격 변화, 성·수 일치, 동사 활용·상, ♀ 판의 과거형·형용사 성별 어미, 철자·폴란드 문자) — 개수·줄·틀린 부분→맞는 형태.
+② 폴란드 사람이 실제로 이렇게 말하지 않는 줄(교과서체·번역투·어색한 표현) — 개수·줄·이유.
+③ ty/pan·pani 존대와 호칭이 인물 관계에 맞지 않는 줄 — 개수·줄·이유.
+④ 한국어 번역이 뜻·어감과 어긋나는 줄 — 개수·줄·이유.
+⑤ 외국인이 그대로 쓰면 무례하거나 오해를 살 줄 — 개수·줄·이유.
+없으면 "0개". 답은 한국어로, 간결하게.
+
+1 C: Dzień dobry! Co dla pana dzisiaj? / 안녕하세요! 오늘은 뭐 드릴까요?
+   ♀: Dzień dobry! Co dla pani dzisiaj?
+2 A: Dzień dobry. Poproszę kawę. / 안녕하세요. 커피 하나 주세요.
+3 C: Duża czy mała kawa? Dziś duże są w promocji. / 큰 커피요 작은 커피요? 오늘은 큰 거 할인이에요.
+4 A: Tak, proszę. Dużą. / 네, 주세요. 큰 거요.
+5 C: Może coś jeszcze do tej kawy? Sernik? / 이 커피에 또 뭐 드릴까요? 치즈케이크는요?
+6 A: Tak, proszę, sernik. / 네, 주세요. 치즈케이크요.
+7 C: A szarlotkę pan weźmie? Pączki też świeże. / 사과파이도 드실까요? 도넛도 갓 나왔어요.
+8 A: No... tak, proszę. / 음… 네, 주세요.
+9 C: Pączki mamy z różą i z budyniem. Chce pan oba rodzaje? / 도넛은 장미잼이랑 커스터드 있어요. 둘 다 원하세요?
+   ♀: Pączki mamy z różą i z budyniem. Chce pani oba rodzaje?
+10 A: Tak, tak. Oba. / 네, 네. 둘 다요.
+11 C: Świetnie. Pan jest sam? Może kawy też dla kolegów? / 좋아요. 혼자세요? 동료분들 커피도 드릴까요?
+   ♀: Świetnie. Pani jest sama? Może kawy też dla kolegów?
+12 A: Eee... tak? / 어… 네?
+13 C: Super! Razem sto złotych. Torbę też pan chce? / 좋아요! 전부 100즈워티요. 봉투도 원하세요?
+14 A: Tak... Nie! Ja chciałem tylko kawę! / 네… 아니요! 전 커피만 사려고 했다고요!
+   ♀: Tak... Nie! Ja chciałam tylko kawę!

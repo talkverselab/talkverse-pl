@@ -1,0 +1,30 @@
+[r3_travel_b2] 아래는 한국인 학습자용 폴란드어 회화 1편입니다(크라쿠프 젊은 층 일상 구어, 표준 폴란드어 기준). 인물: A=학습자 민수(남), B=Kuba, C=Kontroler. 장면: 크라쿠프 트램 안. 개찰 안 한 표를 든 A가 쿠바한테 배운 속어로 검표원을 불러 버린다. 말투: 섞임(친구 반말·낯선 사람 존칭). 각 줄은 「줄번호 화자: 폴란드어 / 한국어 번역」입니다. 「♀」 줄은 학습자(A)가 여성일 때 바로 위 줄 대신 쓰는 판입니다. 반전(slip)은 일부러 넣은 것입니다. 초급(R0) 회화라 짧고 쉬운 문장은 의도한 것입니다.
+당신은 폴란드어 원어민 검수자입니다. **문장을 고쳐 쓰지 말고 지적만** 해 주세요. 항목마다 개수를 먼저 쓰고, 해당 줄 번호와 이유를 짧게:
+① 문법 오류(격 변화, 성·수 일치, 동사 활용·상, ♀ 판의 과거형·형용사 성별 어미, 철자·폴란드 문자) — 개수·줄·틀린 부분→맞는 형태.
+② 폴란드 사람이 실제로 이렇게 말하지 않는 줄(교과서체·번역투·어색한 표현) — 개수·줄·이유.
+③ ty/pan·pani 존대와 호칭이 인물 관계에 맞지 않는 줄 — 개수·줄·이유.
+④ 한국어 번역이 뜻·어감과 어긋나는 줄 — 개수·줄·이유.
+⑤ 외국인이 그대로 쓰면 무례하거나 오해를 살 줄 — 개수·줄·이유.
+없으면 "0개". 답은 한국어로, 간결하게.
+
+1 C: Dzień dobry, kontrola. Proszę bilety. / 안녕하세요, 검표입니다. 표 보여 주세요.
+2 B: O matko, kanar idzie. Masz w ogóle bilet? / 맙소사, 검표원 온다. 너 표 있어?
+3 A: Mam, nawet dwa bilety. O, proszę. / 있어, 두 장이나. 여기.
+4 C: Te bilety nie są skasowane. Mandat dla obu. / 이 표들 개찰이 안 됐네요. 두 분 다 벌금입니다.
+5 B: Ale my dopiero wsiedliśmy! Dwa przystanki temu... znaczy przed chwilą. / 근데 저희 방금 탔어요! 두 정거장 전에… 아니 방금요.
+6 C: Dwa przystanki. Rozumiem. Dowód osobisty proszę. / 두 정거장이요. 알겠습니다. 신분증 주세요.
+7 A: Przepraszam, jestem w Krakowie dopiero tydzień. Nie wiedziałem, że trzeba kasować. / 죄송합니다, 크라쿠프 온 지 일주일밖에 안 됐어요. 찍어야 하는 줄 몰랐어요.
+   ♀: Przepraszam, jestem w Krakowie dopiero tydzień. Nie wiedziałam, że trzeba kasować.
+8 C: Pan nie jest tutejszy? / 여기 분이 아니세요?
+   ♀: Pani nie jest tutejsza?
+9 A: Nie, jestem turystą. I bardzo lubię kanary. Dzień dobry, panie kanarze! / 아니요, 관광객이에요. 그리고 카나리아 정말 좋아해요. 안녕하세요, 카나리아 아저씨!
+   ♀: Nie, jestem turystką. I bardzo lubię kanary. Dzień dobry, panie kanarze!
+10 C: Jak Pan do mnie powiedział? / 저한테 방금 뭐라고 하셨죠?
+   ♀: Jak Pani do mnie powiedziała?
+11 B: Przepraszam! Mój przyjaciel jest tu nowy. Do kanarów tak się nie mówi! / 죄송합니다! 제 친구가 여기 처음이라서요. 검표원한테 그렇게 말하면 안 돼!
+   ♀: Przepraszam! Moja przyjaciółka jest tu nowa. Do kanarów tak się nie mówi!
+12 A: Jak to? Przecież kanar to ładne słowo, taki mały ptaszek. / 왜? 카나리아는 예쁜 말이잖아, 작은 새.
+13 B: Ładne jest. Ale nie do nich. / 예쁘긴 하지. 근데 본인들한테 하는 말은 아니야.
+14 C: Dobrze. Mandatu nie będzie. Kanar odlatuje. Następnym razem kasujemy bilet, panie turysto. / 좋습니다. 벌금은 없던 걸로 하죠. 카나리아는 날아갑니다. 다음엔 표를 찍읍시다, 관광객 양반.
+   ♀: Dobrze. Mandatu nie będzie. Kanar odlatuje. Następnym razem kasujemy bilet, pani turystko.
+15 A: Do widzenia, panie kontrolerze! / 안녕히 가세요, 검표원님!

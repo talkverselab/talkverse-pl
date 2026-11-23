@@ -1,0 +1,24 @@
+[r3_culture_b5] 아래는 한국인 학습자용 폴란드어 회화 1편입니다(크라쿠프 젊은 층 일상 구어, 표준 폴란드어 기준). 인물: A=학습자 민수(남), B=Kasia, C=Ola, D=Pani Krystyna. 장면: 11월 말 안드제이키 밤, 카시아네 집. 촛농을 열쇠 구멍으로 찬물에 부어 그림자로 점을 친다. 말투: 섞임(친구·이웃). 각 줄은 「줄번호 화자: 폴란드어 / 한국어 번역」입니다. 「♀」 줄은 학습자(A)가 여성일 때 바로 위 줄 대신 쓰는 판입니다. 반전(reveal)은 일부러 넣은 것입니다. 초급(R0) 회화라 짧고 쉬운 문장은 의도한 것입니다.
+당신은 폴란드어 원어민 검수자입니다. **문장을 고쳐 쓰지 말고 지적만** 해 주세요. 항목마다 개수를 먼저 쓰고, 해당 줄 번호와 이유를 짧게:
+① 문법 오류(격 변화, 성·수 일치, 동사 활용·상, ♀ 판의 과거형·형용사 성별 어미, 철자·폴란드 문자) — 개수·줄·틀린 부분→맞는 형태.
+② 폴란드 사람이 실제로 이렇게 말하지 않는 줄(교과서체·번역투·어색한 표현) — 개수·줄·이유.
+③ ty/pan·pani 존대와 호칭이 인물 관계에 맞지 않는 줄 — 개수·줄·이유.
+④ 한국어 번역이 뜻·어감과 어긋나는 줄 — 개수·줄·이유.
+⑤ 외국인이 그대로 쓰면 무례하거나 오해를 살 줄 — 개수·줄·이유.
+없으면 "0개". 답은 한국어로, 간결하게.
+
+1 C: Andrzejki! Dzisiaj lejemy wosk i wróżymy. Kto zaczyna? / 안드제이키야! 오늘은 촛농 붓고 점친다. 누가 먼저?
+2 A: A jak to się robi? / 그거 어떻게 하는 건데?
+3 B: Lejesz gorący wosk przez dziurkę od klucza do zimnej wody. Potem patrzymy na cień na ścianie. / 뜨거운 촛농을 열쇠 구멍으로 찬물에 부어. 그다음 벽에 비친 그림자를 봐.
+4 A: Dobra... Gotowe. Co widzicie? / 좋아... 됐다. 뭐가 보여?
+5 C: Hm. Wygląda jak pies. Albo kanapka. / 흠. 개처럼 보이네. 아니면 샌드위치.
+6 B: Znaczy, że poznasz miłość przy jedzeniu. Albo przy psie. / 그러니까 밥 먹다가 사랑을 만난다는 뜻이야. 아니면 개 옆에서.
+7 D: Dobry wieczór. Przepraszam, czy państwo mogą trochę ciszej? Już dziesiąta. / 안녕하세요. 미안한데 좀 조용히 해 주실 수 있어요? 벌써 열 시예요.
+8 B: Przepraszamy, pani Krystyno! To Andrzejki. Może pani też chce spróbować? / 죄송해요, 크리스티나 아주머니! 안드제이키라서요. 아주머니도 해 보실래요?
+9 D: No dobrze, ale tylko na chwilę. / 뭐, 좋아요. 잠깐만요.
+10 C: Kasia, teraz twoja kolej. / 카시아, 이제 네 차례.
+11 A: O! Patrzcie! To okulary. I chyba serce. / 오! 봐 봐! 안경이야. 그리고 하트 같은데.
+12 C: Okulary? Kto nosi okulary, Kasiu? Kto robi ci kawę co rano? / 안경? 누가 안경 쓰더라, 카시아? 누가 매일 아침 너한테 커피 타 주더라?
+13 B: Cicho! To nic nie znaczy! / 조용히 해! 그거 아무 뜻 없어!
+14 A: Marek? Serio? Dlatego codziennie pijesz trzy kawy? / 마레크? 진짜? 그래서 매일 커피를 세 잔씩 마셔?
+15 D: Ja z mężem też zaczęłam od kawy. Pięćdziesiąt lat temu. / 나도 남편이랑 커피로 시작했어요. 50년 전에.
