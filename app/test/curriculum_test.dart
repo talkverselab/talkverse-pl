@@ -188,6 +188,21 @@ void main() {
       expect(vis.single.dialogueIds, ['a']);
       expect(CurriculumCatalog.parse('not json'), isNull);
     });
+    test('단계 JSON 의 pick·pass·daily 를 읽고, 없으면 기본값', () {
+      final p = CurriculumCatalog.parse('{"rev":1,"stages":[{"n":1,"dialogueIds":["a"],"pick":[2,4],"pass":70,"daily":{"light":2,"normal":3,"focus":5}},{"n":2,"dialogueIds":["b"]}]}')!;
+      expect(p.$2[0].pick, [2, 4]);
+      expect(p.$2[0].pass, 70);
+      expect(p.$2[0].daily, {'light': 2, 'normal': 3, 'focus': 5});
+      expect(p.$2[1].pick, [3, 5, 10]);
+      expect(p.$2[1].pass, 80);
+      expect(p.$2[1].daily, {'light': 1, 'normal': 2, 'focus': 3});
+      // 통과 점수·하루 새 편이 상태에 쓰임
+      final st = CurriculumState(course: Course('c', ['a']))
+        ..passPercent = 70
+        ..dailyNew = {1: 2, 2: 3, 3: 5};
+      expect(st.newLeft('2026-11-23'), 3); // 보통 = 3
+      expect(st.recordExam(7, 10, {}, '2026-11-23'), isTrue); // 70점 통과
+    });
     test('옛 R 레벨 → 단계(R0·R1 → 1, R2 → 2 … R5 → 5)', () {
       expect(['R0', 'R1', 'R2', 'R3', 'R4', 'R5'].map(CurriculumCatalog.stageOfLegacy), ['1', '1', '2', '3', '4', '5']);
       expect(CurriculumCatalog.stageOfLegacy('3'), '3');
@@ -210,8 +225,8 @@ void main() {
         ..fetch = null
         ..reset();
     });
-    test('저장: 단계는 숫자로, 옛 R 은 글자로', () {
-      expect(CurriculumState(level: '2').toJson()['level'], 2);
+    test('저장: 단계는 문자열로(읽을 때는 숫자도 받음), 옛 R 도 글자로', () {
+      expect(CurriculumState(level: '2').toJson()['level'], '2');
       expect(CurriculumState.fromJson({'level': 2}).level, '2');
       expect(CurriculumState(level: 'R1').toJson()['level'], 'R1');
     });

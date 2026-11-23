@@ -78,6 +78,10 @@ class CurriculumState {
   String? todayDay;
   int todayNew, todayReview;
 
+  /// 지금 단계의 통과 점수·하루 새 편 수(§12 단계 JSON, 저장하지 않음 — [CurriculumService] 가 채움).
+  int passPercent = kPassPercent;
+  Map<int, int> dailyNew = const {1: 1, 2: 2, 3: 3};
+
   CurriculumState({
     this.level,
     this.dailyGoal = 2,
@@ -109,7 +113,7 @@ class CurriculumState {
     );
   }
   Map<String, dynamic> toJson() => {
-        'level': int.tryParse(level ?? '') ?? level, // 단계는 숫자로(§12)
+        'level': level, // 단계는 문자열 '1'..'5'(§12 끝줄, ja 기준) — 읽을 때는 숫자도 받음
         'dailyGoal': dailyGoal,
         'course': course?.toJson(),
         'passedDialogues': passedDialogues,
@@ -129,7 +133,7 @@ class CurriculumState {
   List<ReviewItem> dueReview(String today) => review.where((r) => r.due.compareTo(today) <= 0).toList();
 
   /// 오늘 남은 새 편 수.
-  int newLeft(String today) => max(0, dailyGoal - (todayDay == today ? todayNew : 0));
+  int newLeft(String today) => max(0, (dailyNew[dailyGoal] ?? dailyGoal) - (todayDay == today ? todayNew : 0));
 
   /// 오늘 분량을 다 했나(복습 0 + 새 편 목표 채움).
   bool dayDone(String today) => dueReview(today).isEmpty && newLeft(today) == 0;
@@ -188,7 +192,7 @@ class CurriculumState {
     if (c == null) return false;
     final s = scorePercent(correct, total);
     c.examScores.add(s);
-    if (s >= kPassPercent) {
+    if (s >= passPercent) {
       c.passedAt = today;
       for (final id in c.dialogueIds) {
         if (!passedDialogues.contains(id)) passedDialogues.add(id);
@@ -311,8 +315,27 @@ class CurriculumService {
     await CurriculumCatalog.instance.ensureLoaded();
     // 옛 진도(R 레벨)는 단계로 바꿔 읽음(§12 기본 대응)
     if (stageMode && state.level != null && state.level!.startsWith('R')) state.level = CurriculumCatalog.stageOfLegacy(state.level!);
+    applyStage();
     _loaded = true;
   }
+
+  CurriculumStage? get _stage {
+    for (final st in _stages) {
+      if ('${st.n}' == state.level) return st;
+    }
+    return null;
+  }
+
+  /// 지금 단계 값(통과 점수·하루 새 편)을 상태에 — 레벨을 바꿀 때마다 부른다. 단계 JSON 이 없으면 기본값.
+  void applyStage() {
+    final st = _stage;
+    state.passPercent = st?.pass ?? kPassPercent;
+    state.dailyNew = st == null ? const {1: 1, 2: 2, 3: 3} : {1: st.daily['light']!, 2: st.daily['normal']!, 3: st.daily['focus']!};
+  }
+
+  /// 고를 개수 칩(단계 JSON 의 pick, 없으면 3·5·10).
+  List<int> get pickSizes => _stage?.pick ?? const [3, 5, 10];
+  int get passPercent => state.passPercent;
 
   // ── 단계(§12): 서버·묶음 JSON 이 있으면 1~5단계, 없으면 옛 회화 레벨 R ──
   List<CurriculumStage> get _stages => CurriculumCatalog.instance.visible((id) => DialogueService.instance.byId(id) != null);
@@ -344,6 +367,7 @@ class CurriculumService {
   }
 
   Future<void> save() async {
+    applyStage();
     await (await Prefs.getInstance()).setString(key, json.encode(state.toJson()));
     changed.value++;
   }

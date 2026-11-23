@@ -17,7 +17,13 @@ class CurriculumStage {
   final String title;
   final String desc;
   final List<String> dialogueIds;
-  const CurriculumStage(this.n, this.title, this.desc, this.dialogueIds);
+  final List<int> pick; // 고를 개수(없으면 3·5·10)
+  final int pass; // 통과 점수(없으면 80)
+  final Map<String, int> daily; // 하루 새 편 light·normal·focus(없으면 1·2·3)
+  const CurriculumStage(this.n, this.title, this.desc, this.dialogueIds,
+      {this.pick = const [3, 5, 10], this.pass = 80, this.daily = const {'light': 1, 'normal': 2, 'focus': 3}});
+
+  CurriculumStage withIds(List<String> ids) => CurriculumStage(n, title, desc, ids, pick: pick, pass: pass, daily: daily);
 }
 
 class CurriculumCatalog {
@@ -53,7 +59,14 @@ class CurriculumCatalog {
         if (s is! Map) continue;
         final n = (s['n'] as num?)?.toInt();
         if (n == null) continue;
-        out.add(CurriculumStage(n, '${s['title'] ?? '$n단계'}', '${s['desc'] ?? ''}', [for (final i in (s['dialogueIds'] as List? ?? const [])) '$i']));
+        final pick = [for (final x in (s['pick'] as List? ?? const [])) if (x is num && x > 0) x.toInt()];
+        final dl = s['daily'] is Map ? (s['daily'] as Map) : const {};
+        final daily = {
+          for (final (k, v) in const [('light', 1), ('normal', 2), ('focus', 3)]) k: (dl[k] is num && (dl[k] as num) > 0) ? (dl[k] as num).toInt() : v,
+        };
+        final pass = s['pass'] is num && (s['pass'] as num) > 0 && (s['pass'] as num) <= 100 ? (s['pass'] as num).toInt() : 80;
+        out.add(CurriculumStage(n, '${s['title'] ?? '$n단계'}', '${s['desc'] ?? ''}', [for (final i in (s['dialogueIds'] as List? ?? const [])) '$i'],
+            pick: pick.isEmpty ? const [3, 5, 10] : pick, pass: pass, daily: daily));
       }
       out.sort((a, b) => a.n.compareTo(b.n));
       return ((d['rev'] as num?)?.toInt() ?? 0, out);
@@ -102,7 +115,7 @@ class CurriculumCatalog {
   /// 편이 하나라도 앱에 있는 단계만(앱에 없는 id 는 [known] 으로 거른다).
   List<CurriculumStage> visible(bool Function(String id) known) => [
         for (final s in stages)
-          if (s.dialogueIds.any(known)) CurriculumStage(s.n, s.title, s.desc, s.dialogueIds.where(known).toList()),
+          if (s.dialogueIds.any(known)) s.withIds(s.dialogueIds.where(known).toList()),
       ];
 
   @visibleForTesting
