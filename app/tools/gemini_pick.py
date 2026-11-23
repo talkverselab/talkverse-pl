@@ -21,7 +21,7 @@ try:
         for name in ('심층 분석', 'Neon', 'Argon', 'Pro'):
             st = c.ev("(()=>{const e=[...document.querySelectorAll('[role=menuitem],[role=menuitemradio],.mat-mdc-menu-item')].find(e=>e.innerText.includes('%s'));if(!e)return 'none';const t=e.innerText.replace(/\\s+/g,' ');if(/한도/.test(t))return 'LIMIT '+t;e.click();return 'PICKED '+t})()" % name)
             r = st
-            if st.startswith('PICKED'): break
+            if st.startswith(('PICKED', 'LIMIT')): break  # 한도면 다른 이름으로 넘어가 'none' 으로 덮지 않게(pl 11-23)
         time.sleep(2)
 finally:
     urllib.request.urlopen(g.BASE + '/json/close/' + tid).read()

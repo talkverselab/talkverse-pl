@@ -35,7 +35,8 @@ def run(c):
     else:
         return 'BLOCKED' if 'google.com/sorry' in (c.ev('location.href') or '') else 'NOINPUT'
     # 로그인 판정(uk 11-23): 「로그인」 단추가 하나라도 있으면 로그아웃 — 재시도 없이 물러남(쿠키 복사로는 안 풀림, 사용자가 M4 에서 직접 로그인)
-    if c.ev("[...document.querySelectorAll('a,button')].filter(b=>/^(로그인|Sign in)$/.test((b.innerText||'').trim())||/^(로그인|Sign in)$/.test((b.getAttribute('aria-label')||'').trim())).length"):
+    if c.ev("[...document.querySelectorAll('a,button')].filter(b=>/^(로그인|Sign in)$/.test((b.innerText||'').trim())||/^(로그인|Sign in)$/.test((b.getAttribute('aria-label')||'').trim())).length") \
+            or not c.ev("!!document.querySelector('a[aria-label*=\"Google 계정\"],a[aria-label*=\"Google Account\"],img.gb_P,img.gbii')"):  # 계정 단추도 있어야(hi 6c76090)
         return 'LOGGEDOUT'
     if 'Lite' in model or '자동' in model: return 'BADMODEL ' + model  # Lite 또는 심층 분석이 안 골라짐(자동 모드) → 보내지 않음
     c.ev(BOX + ".focus()")
