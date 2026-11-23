@@ -54,7 +54,7 @@
    "es": "Hej Marek! Co tam? Dużą czarną jak zawsze.",
    "rd": "헤이 마렉! 초 탐? 두종 차르농 약 자프셰.",
    "ko": "안녕 마레크! 잘 지내? 늘 먹던 큰 블랙으로.",
-   "note": "",
+   "note": "co tam? = 잘 지내?",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -63,18 +63,18 @@
   {
    "num": 2,
    "speaker": "B",
-   "es": "Dzień dobry. Co podać? Czy pan chce coś do kawy?",
-   "rd": "지엔 도브리. 초 포다치? 치 판 흐체 초시 도 카비?",
+   "es": "Dzień dobry. Co podać? Może coś do kawy?",
+   "rd": "지엔 도브리. 초 포다치? 모제 초시 도 카비?",
    "ko": "안녕하세요. 뭘 드릴까요? 커피랑 같이 드실 거 있으세요?",
-   "note": "Czy pan chce...? = ~ 원하세요?",
+   "note": "",
    "tags": [
     "gender_m"
    ],
    "twist": false,
    "flags": [],
-   "es_f": "Dzień dobry. Co podać? Czy pani chce coś do kawy?",
+   "es_f": "Dzień dobry. Co podać? Może coś do kawy?",
    "emotion": "stiff",
-   "rd_f": "지엔 도브리. 초 포다치? 치 파니 흐체 초시 도 카비?"
+   "rd_f": "지엔 도브리. 초 포다치? 모제 초시 도 카비?"
   },
   {
    "num": 3,
@@ -82,7 +82,7 @@
    "es": "Pan? Marek, co ty? Wczoraj graliśmy w karty.",
    "rd": "판? 마렉, 초 티? 프초라이 그랄리시미 프 카르티.",
    "ko": "'손님'? 마레크, 무슨 소리야? 어제 같이 카드 했잖아.",
-   "note": "graliśmy = 우리 했다",
+   "note": "co ty? = 무슨 소리야?",
    "tags": [
     "gender_m"
    ],
@@ -95,9 +95,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "es": "Cicho. Szefowa stoi z tyłu. W pracy nie mówię po imieniu.",
-   "rd": "치호. 셰포바 스토이 스 티우. 프 프라치 니에 무비에 포 이미에니우.",
-   "ko": "쉿. 사장님이 뒤에 계셔. 일할 땐 이름 안 불러.",
+   "es": "Cicho. Szefowa stoi z tyłu. W pracy nie mówię na ty.",
+   "rd": "치호. 셰포바 스토이 스 티우. 프 프라치 니에 무비에 나 티.",
+   "ko": "쉿. 사장님이 뒤에 계셔. 일할 땐 반말 안 해.",
    "note": "mówię = 말한다",
    "tags": [],
    "twist": false,
@@ -107,18 +107,18 @@
   {
    "num": 5,
    "speaker": "A",
-   "es": "Aha. To ja też będę oficjalny.",
-   "rd": "아하. 토 야 테슈 벵데 오피츠얄니.",
-   "ko": "아하. 그럼 나도 격식 차릴게.",
-   "note": "",
+   "es": "Aha. To ja też będę mówił pan.",
+   "rd": "아하. 토 야 테슈 벵데 무비우 판.",
+   "ko": "아하. 그럼 나도 존댓말 쓸게.",
+   "note": "mówić = 말하다",
    "tags": [
     "gender_m"
    ],
    "twist": false,
    "flags": [],
-   "es_f": "Aha. To ja też będę oficjalna.",
+   "es_f": "Aha. To ja też będę mówiła pani.",
    "emotion": "amused",
-   "rd_f": "아하. 토 야 테슈 벵데 오피츠얄나."
+   "rd_f": "아하. 토 야 테슈 벵데 무비와 파니."
   },
   {
    "num": 6,
@@ -126,7 +126,7 @@
    "es": "Poproszę dużą czarną kawę i sernik.",
    "rd": "포프로셰 두종 차르농 카베 이 세르닉.",
    "ko": "큰 블랙커피하고 치즈케이크 주세요.",
-   "note": "",
+   "note": "kawę = 커피를",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -135,8 +135,8 @@
   {
    "num": 7,
    "speaker": "B",
-   "es": "Oczywiście. Coś jeszcze podać?",
-   "rd": "오치비시치에. 초시 예슈체 포다치?",
+   "es": "Oczywiście. Coś jeszcze?",
+   "rd": "오치비시치에. 초시 예슈체?",
    "ko": "물론이죠. 더 드릴까요?",
    "note": "",
    "tags": [],
@@ -147,18 +147,18 @@
   {
    "num": 8,
    "speaker": "A",
-   "es": "Tak. A ile pan kosztuje?",
-   "rd": "탁. 아 일레 판 코슈투예?",
+   "es": "Tak. A ile pan bierze?",
+   "rd": "탁. 아 일레 판 비에제?",
    "ko": "네. 당신은 얼마예요?",
-   "note": "Ile to kosztuje? = 이거 얼마예요?",
+   "note": "",
    "tags": [
     "gender_m"
    ],
    "twist": true,
    "flags": [],
-   "es_f": "Tak. A ile pani kosztuje?",
+   "es_f": "Tak. A ile pan bierze?",
    "emotion": "polite",
-   "rd_f": "탁. 아 일레 파니 코슈투예?"
+   "rd_f": "탁. 아 일레 판 비에제?"
   },
   {
    "num": 9,
@@ -205,7 +205,7 @@
    "speaker": "C",
    "es": "Szkoda. Dużo klientek o to samo pyta.",
    "rd": "슈코다. 두조 클리엔텍 오 토 사모 피타.",
-   "ko": "아쉽네. 똑같은 거 물어보는 여자 손님 많은데.",
+   "ko": "아쉽네요. 똑같은 걸 물어보는 여자 손님이 많아요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -215,8 +215,8 @@
   {
    "num": 13,
    "speaker": "B",
-   "es": "Pani kierownik, proszę...",
-   "rd": "파니 키에로브닉, 프로셰...",
+   "es": "Pani szefowo, proszę...",
+   "rd": "파니 셰포보, 프로셰...",
    "ko": "사장님, 제발요...",
    "note": "",
    "tags": [],
@@ -231,17 +231,21 @@
    "rd": "도브라 마렉, 도 콜레기 모제슈 무비치 포 이미에니우. 틸코 니에 스프셰다바이 시엥 타니오.",
    "ko": "됐어 마레크, 친구한테는 이름 불러도 돼. 대신 너무 싸게 팔리지는 마.",
    "note": "",
-   "tags": [],
+   "tags": [
+    "gender_m"
+   ],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "es_f": "Dobra Marek, do koleżanki możesz mówić po imieniu. Tylko nie sprzedawaj się tanio.",
+   "rd_f": "도브라 마렉, 도 콜레잔키 모제슈 무비치 포 이미에니우. 틸코 니에 스프셰다바이 시엥 타니오."
   },
   {
    "num": 15,
    "speaker": "A",
    "es": "Słyszysz? Jesteś drogi.",
    "rd": "스위시슈? 예스테시 드로기.",
-   "ko": "들었지? 너 비싸대.",
+   "ko": "들었지? 너 비싸네.",
    "note": "",
    "tags": [],
    "twist": false,

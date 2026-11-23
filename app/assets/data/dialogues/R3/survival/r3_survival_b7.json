@@ -47,8 +47,8 @@
   {
    "num": 1,
    "speaker": "B",
-   "es": "No witam, proszę siadać. Pan pierwszy raz u nas?",
-   "rd": "노 비탐, 프로셰 시아다치. 판 피에르프시 라스 우 나스?",
+   "es": "Dzień dobry, proszę siadać. Pan pierwszy raz u nas?",
+   "rd": "지엔 도브리, 프로셰 시아다치. 판 피에르프시 라스 우 나스?",
    "ko": "안녕하세요, 앉으세요. 저희 가게 처음이세요?",
    "note": "Pan pierwszy raz? = 처음이세요?",
    "tags": [
@@ -56,15 +56,15 @@
    ],
    "twist": false,
    "flags": [],
-   "es_f": "No witam, proszę siadać. Pani pierwszy raz u nas?",
+   "es_f": "Dzień dobry, proszę siadać. Pani pierwszy raz u nas?",
    "emotion": "polite",
-   "rd_f": "노 비탐, 프로셰 시아다치. 파니 피에르프시 라스 우 나스?"
+   "rd_f": "지엔 도브리, 프로셰 시아다치. 파니 피에르프시 라스 우 나스?"
   },
   {
    "num": 2,
    "speaker": "A",
-   "es": "No tak, pierwszy. Szczerze? Trochę się stresuję.",
-   "rd": "노 탁, 피에르프시. 슈체제? 트로헤 시엥 스트레수예.",
+   "es": "No, pierwszy raz. Szczerze? Trochę się denerwuję.",
+   "rd": "노, 피에르프시 라스. 슈체제? 트로헤 시엥 데네르부예.",
    "ko": "네, 처음이에요. 솔직히요? 좀 긴장돼요.",
    "note": "szczerze? = 솔직히?",
    "tags": [],
@@ -75,10 +75,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "es": "Spoko, nic się nie bój. No to co robimy?",
-   "rd": "스포코, 니츠 시엥 니에 부이. 노 토 초 로비미?",
-   "ko": "괜찮아, 걱정 마. 자, 어떻게 할까?",
-   "note": "robimy = 우리 하다",
+   "es": "Spoko, proszę się nie stresować. No to co robimy?",
+   "rd": "스포코, 프로셰 시엥 니에 스트레소바치. 노 토 초 로비미?",
+   "ko": "괜찮아, 긴장하지 마세요. 자, 어떻게 할까요?",
+   "note": "spoko = 괜찮아",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -87,10 +87,10 @@
   {
    "num": 4,
    "speaker": "A",
-   "es": "Tylko o centymetr krócej. Z tyłu i po bokach.",
-   "rd": "틸코 오 첸티메트르 크루체이. 스 티우 이 포 보카흐.",
-   "ko": "센티 정도만 짧게요. 뒤랑 옆만.",
-   "note": "",
+   "es": "Tylko o jeden centymetr krócej. Z tyłu i po bokach.",
+   "rd": "틸코 오 예덴 첸티메트르 크루체이. 스 티우 이 포 보카흐.",
+   "ko": "센티미터 하나만 짧게요. 뒤랑 옆만.",
+   "note": "centymetr = 센티미터",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -99,10 +99,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "es": "Dobra. Ile? Dwa centymetry?",
-   "rd": "도브라. 일레? 드바 첸티메트리?",
-   "ko": "좋아요. 얼마나요? 2센티?",
-   "note": "",
+   "es": "Dobra. Ile dokładnie? Dwa centymetry?",
+   "rd": "도브라. 일레 도크와드니에? 드바 첸티메트리?",
+   "ko": "좋아요. 정확히 얼마나요? 2센티미터?",
+   "note": "centymetry = 센티미터들",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -113,8 +113,8 @@
    "speaker": "C",
    "es": "Ej, w sobotę idziemy na imprezę do Oli. Masz wyglądać dobrze.",
    "rd": "에이, 프 소보테 이지에미 나 임프레제 도 올리. 마슈 비글롱다치 도브제.",
-   "ko": "야, 토요일에 올라네 파티 가. 잘 보여야 해.",
-   "note": "",
+   "ko": "야, 토요일에 올라네 파티 가. 멋지게/예쁘게 보여야 해.",
+   "note": "imprezę = 파티에",
    "tags": [
     "gender_m"
    ],
@@ -127,10 +127,10 @@
   {
    "num": 7,
    "speaker": "A",
-   "es": "Spoko. Będę najładniejszy na imprezie.",
-   "rd": "스포코. 벵데 나이와드니에이시 나 임프레지에.",
-   "ko": "걱정 마. 파티에서 내가 제일 멋질 거야.",
-   "note": "",
+   "es": "Spoko. Będę najfajniejszy na imprezie.",
+   "rd": "스포코. 벵데 나이파이니에이시 나 임프레지에.",
+   "ko": "걱정 마. 파티에서 내가 제일 멋질/예쁠 거야.",
+   "note": "imprezie = 파티에서",
    "tags": [
     "gender_m"
    ],
@@ -170,7 +170,7 @@
    "es": "Patrz, Ola pisze, że impreza z chłopakami z jej pracy.",
    "rd": "파트슈, 올라 피셰, 제 임프레자 스 흐워파카미 즈 예이 프라치.",
    "ko": "봐, 올라가 회사 남자들이랑 파티한대.",
-   "note": "",
+   "note": "impreza = 파티",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -179,9 +179,9 @@
   {
    "num": 11,
    "speaker": "B",
-   "es": "Gotowe! No to spójrz w lustro.",
-   "rd": "고토베! 노 토 스푸이슈 브 루스트로.",
-   "ko": "다 됐어요! 거울 보세요.",
+   "es": "Gotowe! Proszę spojrzeć w lustro.",
+   "rd": "고토베! 프로셰 스포이제치 브 루스트로.",
+   "ko": "다 됐어요! 거울 봐주세요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -206,7 +206,7 @@
    "es": "Dwanaście centymetrów, tak jak pan chciał.",
    "rd": "드바나시치에 첸티메트루프, 탁 약 판 흐치아우.",
    "ko": "12센티요, 원하신 대로.",
-   "note": "",
+   "note": "centymetrów = 센티미터의",
    "tags": [
     "gender_m"
    ],
@@ -219,18 +219,18 @@
   {
    "num": 14,
    "speaker": "C",
-   "es": "Znowu powiedziałeś tak na wszystko? Serio?",
-   "rd": "즈노부 포비에지아웨시 탁 나 프시스트코? 세리오?",
-   "ko": "또 다 '네'라고 했어? 진짜?",
+   "es": "Znowu na wszystko tylko tak? Serio?",
+   "rd": "즈노부 나 프시스트코 틸코 탁? 세리오?",
+   "ko": "또 다 '네'라고만 했어? 진짜?",
    "note": "",
    "tags": [
     "gender_m"
    ],
    "twist": false,
    "flags": [],
-   "es_f": "Znowu powiedziałaś tak na wszystko? Serio?",
+   "es_f": "Znowu na wszystko tylko tak? Serio?",
    "emotion": "teasing",
-   "rd_f": "즈노부 포비에지아와시 탁 나 프시스트코? 세리오?"
+   "rd_f": "즈노부 나 프시스트코 틸코 탁? 세리오?"
   },
   {
    "num": 15,

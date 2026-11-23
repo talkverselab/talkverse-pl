@@ -99,3 +99,4 @@ _전체 다시 씀 2026-11-03, 상태 표 2026-11-06 갱신. 공통 절차 = `~/
 - 지적 802(① 61 · ② 352 · ③ 86 · ④ 233 · ⑤ 70). 요약 `app/data/review/gemini/_summary_all.md`.
 - Grok 초기화(11-24 13:32) 뒤 uk 의 「pl Grok 차례」를 받고 시작. 순서(uk 지시): ① `data/review/grok/todo_five2.txt`(새 23편 중 ⑤ 있는 19편·30건) → ② `todo_gemfix.txt` 에서 `todo_five.txt`(이미 반영 11d7f7c)·`todo_five2.txt` 를 뺀 나머지 94편. 끝나면 publish·커밋·uk 「Grok 끝」.
 - 남은 사용자 결정: Sign in with Apple(`com.talkverse.pl`), GitHub repo 생성 여부. APK 빌드 10 의 PC 백업도 아직.
+- **11-23 21:2x Grok 진행(uk 「pl Grok 차례」, 사용자 「그록 작업 지금해」)**: 새 ⑤ 19편 중 9편 받아 반영(서버 원고 rev 12), 21:37 `r3_work_b3` 에서 Grok 한도(LIMIT) → 멈춤, PC 크롬 9249·터널 끔. **이어서 할 것 = `app/data/review/grok/todo_left.txt`**(앞 10편 = 남은 ⑤, 뒤 94편 = 나머지 지적; out_v2 에 옛 답, src 는 내보내 둠) — 11-24 13:32 초기화 뒤 `pl_start.ps1` → 터널·쿠키 → `zsh tools/grok/grok_rooms.sh $(cat data/review/grok/todo_left.txt)` → `pl_grok_io.py apply` → `script_publish.py --publish`.

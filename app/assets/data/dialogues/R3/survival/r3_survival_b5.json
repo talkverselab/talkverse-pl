@@ -50,23 +50,31 @@
    "es": "Proszę, następny. Co państwo dziś wysyłają?",
    "rd": "프로셰, 나스템프니. 초 판스트포 지시 비시와용?",
    "ko": "다음 분 오세요. 오늘 뭘 보내세요?",
-   "note": "Co państwo wysyłają? = 두 분 뭘 보내세요?",
-   "tags": [],
+   "note": "Co państwo/panie wysyłają? = 두 분 뭘 보내세요?",
+   "tags": [
+    "gender_m"
+   ],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "es_f": "Proszę, następna. Co panie dziś wysyłają?",
+   "rd_f": "프로셰, 나스템프나. 초 파니에 지시 비시와용?"
   },
   {
    "num": 2,
    "speaker": "A",
-   "es": "Dzień dobry. Chcę wysłać paczkę do mamy.",
-   "rd": "지엔 도브리. 흐체 비스와치 파치케 도 마미.",
-   "ko": "안녕하세요. 엄마한테 소포 보내려고요.",
-   "note": "",
-   "tags": [],
+   "es": "Dzień dobry. Chciałbym wysłać paczkę do mamy.",
+   "rd": "지엔 도브리. 흐치아우빔 비스와치 파치케 도 마미.",
+   "ko": "안녕하세요. 엄마한테 소포 보내고 싶은데요.",
+   "note": "paczkę = 소포를",
+   "tags": [
+    "gender_m"
+   ],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "es_f": "Dzień dobry. Chciałabym wysłać paczkę do mamy.",
+   "rd_f": "지엔 도브리. 흐치아와빔 비스와치 파치케 도 마미."
   },
   {
    "num": 3,
@@ -74,7 +82,7 @@
    "es": "A co jest w tej paczce?",
    "rd": "아 초 예스트 프 테이 파치체?",
    "ko": "그 소포 안에 뭐가 있어요?",
-   "note": "",
+   "note": "paczce = 소포 안에",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -83,9 +91,9 @@
   {
    "num": 4,
    "speaker": "C",
-   "es": "Od babci prezenty. Ogórki kiszone, bigos i sernik.",
-   "rd": "오트 바프치 프레젠티. 오구르키 키쇼네, 비고스 이 세르닉.",
-   "ko": "할머니 선물이요. 오이 피클, 비고스, 치즈케이크.",
+   "es": "Prezenty od babci. Ogórki kiszone, bigos i sernik.",
+   "rd": "프레젠티 오트 바프치. 오구르키 키쇼네, 비고스 이 세르닉.",
+   "ko": "할머니 선물이요. 절인 오이, 비고스, 치즈케이크.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -95,14 +103,18 @@
   {
    "num": 5,
    "speaker": "B",
-   "es": "Bigos? Proszę pani, ta paczka waży dziewięć kilo.",
-   "rd": "비고스? 프로셰 파니, 타 파치카 바지 지에비엥치 킬로.",
-   "ko": "비고스요? 아가씨, 이 소포가 9킬로예요.",
-   "note": "",
-   "tags": [],
+   "es": "Bigos? Proszę pana, ta paczka waży dziewięć kilo.",
+   "rd": "비고스? 프로셰 파나, 타 파치카 바지 지에비엥치 킬로.",
+   "ko": "비고스요? 손님, 이 소포가 9킬로예요.",
+   "note": "paczka = 소포",
+   "tags": [
+    "gender_m"
+   ],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "es_f": "Bigos? Proszę pani, ta paczka waży dziewięć kilo.",
+   "rd_f": "비고스? 프로셰 파니, 타 파치카 바지 지에비엥치 킬로."
   },
   {
    "num": 6,
@@ -135,10 +147,14 @@
    "rd": "프셰프라샴. 도콩트 판스트포 토 비시와용? 무이 신 테슈 예스트 자 그라니총.",
    "ko": "실례합니다. 어디로 보내세요? 우리 아들도 외국에 살아서요.",
    "note": "Przepraszam = 실례합니다",
-   "tags": [],
+   "tags": [
+    "gender_m"
+   ],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "es_f": "Przepraszam. Dokąd panie to wysyłają? Mój syn też jest za granicą.",
+   "rd_f": "프셰프라샴. 도콩트 파니에 토 비시와용? 무이 신 테슈 예스트 자 그라니총."
   },
   {
    "num": 9,
@@ -167,9 +183,9 @@
   {
    "num": 11,
    "speaker": "C",
-   "es": "No dobra! Babcia ma jeszcze pełno w aucie.",
-   "rd": "노 도브라! 바프치아 마 예슈체 페우노 브 아우치에.",
-   "ko": "좋아요! 할머니 차에 더 많아요.",
+   "es": "No dobra! Babcia ma jeszcze pełno jedzenia w aucie.",
+   "rd": "노 도브라! 바프치아 마 예슈체 페우노 예제니아 브 아우치에.",
+   "ko": "좋아요! 할머니 차에 음식이 더 많아요.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -179,14 +195,18 @@
   {
    "num": 12,
    "speaker": "B",
-   "es": "Proszę państwa! Co wy wyprawiacie? Cała kolejka coś dorzuca!",
-   "rd": "프로셰 판스트파! 초 비 비프라비아치에? 차와 콜레이카 초시 도주차!",
+   "es": "Proszę państwa! Co państwo wyprawiają? Cała kolejka coś dorzuca!",
+   "rd": "프로셰 판스트파! 초 판스트포 비프라비아용? 차와 콜레이카 초시 도주차!",
    "ko": "여러분! 뭐 하시는 거예요? 줄 선 사람이 다 뭘 넣고 있잖아요!",
    "note": "",
-   "tags": [],
+   "tags": [
+    "gender_m"
+   ],
    "twist": true,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "es_f": "Proszę panie! Co panie wyprawiają? Cała kolejka coś dorzuca!",
+   "rd_f": "프로셰 파니에! 초 파니에 비프라비아용? 차와 콜레이카 초시 도주차!"
   },
   {
    "num": 13,
@@ -205,7 +225,7 @@
    "speaker": "D",
    "es": "Teraz już pan zna. Jestem Zbigniew, a to cała kolejka.",
    "rd": "테라스 유슈 판 즈나. 예스템 즈비그니에프, 아 토 차와 콜레이카.",
-   "ko": "이제 알잖아요. 나는 즈비그니에프, 이쪽은 줄 선 사람들 전부.",
+   "ko": "이제 아시잖아요. 저는 즈비그니에프고, 이쪽은 줄 선 사람들 전부예요.",
    "note": "zna = 알아요",
    "tags": [
     "gender_m"

@@ -1,27 +1,27 @@
 === r3_work_b5
 kind: long
-title: 마그다의 첫 오보
+title: 마그다의 첫 헛소문
 emoji: 👶
-scene: 마그다가 "정리해고" 소문을 들고 오고, 팀장이 팀 전체를 회의실로 부른다
+scene: 마그다가 정리해고 소문을 퍼뜨리자 팀장이 팀 전체를 회의실로 부른다
 b: Krzysztof
 register: 섞임(동료 반말·상사 존칭)
 twist: reveal
 goal: 복수 인칭(otworzymy·zwolnią)과 Państwo 공지(Proszę Państwa, od przyszłego tygodnia…)
 expressions: słuchaj; no i co?; gratulacje
 inflect: spotkanie → spotkanie → spotkania / dyrektor → dyrektora → dyrektor / myśleć → myślisz → myślę
-1 | C | Słuchaj, mam złą wiadomość. Szef dzisiaj ma ważne spotkanie ze wszystkimi. | - | 들어 봐, 나쁜 소식 있어. 팀장님이 오늘 팀 전체랑 중요한 회의를 한대. |  | emotion=worried
-2 | A | No i co? Mamy spotkania co tydzień. | - | 그래서 뭐? 회의는 매주 하잖아. |  | emotion=tsukkomi
-3 | C | Ale tym razem to cały dzień. I był u dyrektora. Dwa razy. | - | 근데 이번엔 하루 종일이래. 그리고 사장실에 갔대. 두 번이나. |  | emotion=worried
-4 | A | Myślisz, że będą zwolnienia? | - | 정리해고 있을 거라고 생각해? |  | emotion=worried
-5 | C | Ja nie myślę. Ja wiem. Ja zawsze wiem. | - | 생각하는 게 아니라 아는 거야. 난 늘 알아. |  | emotion=stiff
-6 | B | Dzień dobry Państwu. Proszę wszystkich do sali. Mamy ważną sprawę. | - | 안녕하세요, 여러분. 모두 회의실로 와 주세요. 중요한 일이 있습니다. |  | emotion=stiff
-7 | A | Magdo, ja dopiero znalazłem mieszkanie... | Magdo, ja dopiero znalazłam mieszkanie... | 마그다, 나 이제 막 집 구했는데… |  | emotion=sad
-8 | C | Spokojnie. Jak nas zwolnią, otworzymy razem budkę z zapiekankami. | - | 진정해. 우리 잘리면 같이 자피에칸카 가게 차리자. | zapiekanka = 바게트 피자(길거리 음식) | emotion=gentle
-9 | B | Proszę Państwa, od jutra nie będzie mnie w pracy. | - | 여러분, 내일부터 저는 회사에 나오지 않습니다. |  | emotion=stiff
-10 | C | Widzisz? Szefa zwalniają pierwszego! | - | 봤지? 팀장님을 제일 먼저 자르는 거야! |  | emotion=surprised
-11 | A | Panie Krzysztofie, czy wszystko w porządku? | - | 팀장님, 괜찮으세요? |  | emotion=worried
-12 | B | Wszystko w porządku. Zostanę dziadkiem. Biorę dwa tygodnie urlopu. Pierwszy raz od dwunastu lat. | - | 괜찮아요. 할아버지가 됩니다. 2주 휴가를 내요. 12년 만에 처음으로. |  | emotion=neutral | TWIST
-13 | A | Gratulacje! To wspaniała wiadomość! | - | 축하드려요! 정말 좋은 소식이네요! |  | emotion=excited
-14 | B | Dziękuję. Dyrektor ma pięcioro wnuków. Dawał mi rady. | - | 고마워요. 사장님은 손주가 다섯이라. 조언을 좀 들었죠. |  | emotion=amused
-15 | C | Dziadkiem... Pierwszy raz w życiu się pomyliłam. | - | 할아버지… 태어나서 처음으로 틀렸어. |  | emotion=sad
-16 | A | Szkoda. Budka z zapiekankami to był dobry plan. | - | 아쉽다. 자피에칸카 가게 좋은 계획이었는데. |  | emotion=teasing
+1 | C | Słuchaj, ej, coś jest nie tak. Szef właśnie zapowiedział ważne spotkanie dla całego zespołu. | - | 들어 봐, 야, 뭔가 이상해. 팀장님이 방금 팀 전체 중요 회의를 공지했어. |  | emotion=worried
+2 | A | No i co? Spotkania to u nas codzienność. | - | 그래서 뭐? 회의는 우리한테 일상이야. |  | emotion=neutral
+3 | C | No ale tym razem na cały dzień. I dwa razy był u dyrektora w tym tygodniu. | - | 근데 이번엔 하루 종일이야. 그리고 이번 주에 사장실에 두 번이나 갔대. | dyrektora = 사장(목적격) | emotion=worried
+4 | A | Myślisz, że szykują zwolnienia? | - | 정리해고 준비하는 거라고 생각해? |  | emotion=worried
+5 | C | Nie myślę, wiem na pewno. Zawsze mam rację. | - | 생각하는 게 아니라 확실히 알아. 난 항상 맞아. |  | emotion=stiff
+6 | B | Dzień dobry Państwu. Proszę wszystkich do sali. Jest ważna sprawa. | - | 안녕하세요, 여러분. 모두 회의실로 오십시오. 중요한 사안이 있습니다. |  | emotion=stiff
+7 | A | Magdo, dopiero co znalazłem mieszkanie... | Magdo, dopiero co znalazłam mieszkanie... | 마그다, 이제 막 집을 구했는데… |  | emotion=sad
+8 | C | Spoko, weź spokojnie. Jak nas zwolnią, otworzymy razem budkę z zapiekankami. | - | 진정해, 야 진정. 우리 잘리면 같이 자피에칸카 가게 열자. | zapiekanka = 바게트 피자(길거리 음식) | emotion=gentle
+9 | B | Proszę Państwa, od jutra nie będzie mnie w biurze. | - | 여러분, 내일부터 저는 사무실에 없습니다. |  | emotion=stiff
+10 | C | No proszę, szefa zwalniają na samym początku! | - | 봐, 팀장님을 제일 먼저 자르는 거야! |  | emotion=surprised
+11 | A | Panie Krzysztofie, wszystko w porządku? | - | 팀장님, 괜찮으세요? |  | emotion=worried
+12 | B | Wszystko w porządku. Zostaję dziadkiem. Biorę dwa tygodnie urlopu – pierwszy raz od dwunastu lat. | - | 괜찮습니다. 할아버지가 됩니다. 2주 휴가를 씁니다 – 12년 만에 처음입니다. |  | emotion=neutral | TWIST
+13 | A | Gratulacje! To fantastyczna wiadomość! | - | 축하드려요! 정말 환상적인 소식이네요! |  | emotion=excited
+14 | B | Dziękuję. Dyrektor ma pięcioro wnuków i podzielił się radami. | - | 감사합니다. 사장님은 손주가 다섯 명이고 조언을 나눠주셨어요. |  | emotion=amused
+15 | C | Dziadkiem... Pierwszy raz w życiu się pomyliłam. | - | 할아버지라니… 태어나서 처음으로 틀렸어. |  | emotion=sad
+16 | A | Ech, szkoda. Budka z zapiekankami to był całkiem dobry pomysł. | - | 에휴, 아쉽다. 자피에칸카 가게 꽤 좋은 아이디어였는데. |  | emotion=teasing

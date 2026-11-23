@@ -42,14 +42,18 @@
   {
    "num": 1,
    "speaker": "C",
-   "es": "Gofry świeżutkie! Co dla Państwa dzisiaj?",
-   "rd": "고프리 시피에주트키에! 초 들라 판스트파 지시아이?",
+   "es": "Gofry świeżutkie! Co dla Panów dzisiaj?",
+   "rd": "고프리 시피에주트키에! 초 들라 파누프 지시아이?",
    "ko": "갓 구운 와플이요! 오늘 뭐 드릴까요?",
-   "note": "Co dla Państwa = 손님들께 뭐",
-   "tags": [],
+   "note": "Co dla Panów/Państwa = 손님들께 뭐",
+   "tags": [
+    "gender_m"
+   ],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "es_f": "Co dla Państwa dzisiaj?",
+   "rd_f": "초 들라 판스트파 지시아이?"
   },
   {
    "num": 2,
@@ -82,8 +86,8 @@
   {
    "num": 4,
    "speaker": "B",
-   "es": "Spoko, ja się mew nie boję. Jestem od nich większy.",
-   "rd": "스포코, 야 시엥 메프 니에 보예. 예스템 오트 니흐 비엥크시.",
+   "es": "Nie ma sprawy, ja się mew nie boję. Jestem od nich większy.",
+   "rd": "니에 마 스프라비, 야 시엥 메프 니에 보예. 예스템 오트 니흐 비엥크시.",
    "ko": "괜찮아요, 갈매기들 안 무서워요. 제가 더 크거든요.",
    "note": "mew = 갈매기들(복수 소유격)",
    "tags": [],
@@ -94,8 +98,8 @@
   {
    "num": 5,
    "speaker": "A",
-   "es": "Kubo... za tobą coś jest...",
-   "rd": "쿠보... 자 토봉 초시 예스트...",
+   "es": "Kuba... za tobą coś jest...",
+   "rd": "쿠바... 자 토봉 초시 예스트...",
    "ko": "쿠바… 네 뒤에 뭔가…",
    "note": "",
    "tags": [],
@@ -140,9 +144,9 @@
   {
    "num": 8,
    "speaker": "B",
-   "es": "Dobra, jeszcze jeden. Tym razem wysoko trzymam.",
-   "rd": "도브라, 예슈체 예덴. 팀 라젬 비소코 트시맘.",
-   "ko": "좋아, 하나 더. 이번엔 높이 들고 있을게.",
+   "es": "Dobra, poproszę jeszcze jeden. Tym razem będę go wysoko trzymał.",
+   "rd": "도브라, 포프로셰 예슈체 예덴. 팀 라젬 벵데 고 비소코 트시마우.",
+   "ko": "좋아요, 하나 더 주세요. 이번엔 높이 들고 있을게요.",
    "note": "dobra",
    "tags": [],
    "twist": false,
@@ -176,8 +180,8 @@
   {
    "num": 11,
    "speaker": "A",
-   "es": "Kubo, one nas już znają. Wszystkie tu lecą!",
-   "rd": "쿠보, 오네 나스 유슈 즈나용. 프시스트키에 투 레총!",
+   "es": "Kuba, one nas już znają. Wszystkie tu lecą!",
+   "rd": "쿠바, 오네 나스 유슈 즈나용. 프시스트키에 투 레총!",
    "ko": "쿠바, 걔네 이제 우리 알아. 다 이리로 와!",
    "note": "",
    "tags": [],
@@ -188,20 +192,24 @@
   {
    "num": 12,
    "speaker": "C",
-   "es": "O nie, do mnie lecą! Państwo, uciekamy!",
-   "rd": "오 니에, 도 므니에 레총! 판스트포, 우치에카미!",
+   "es": "O nie, do mnie lecą! Panowie, uciekamy!",
+   "rd": "오 니에, 도 므니에 레총! 파노비에, 우치에카미!",
    "ko": "어머, 나한테 온다! 여러분, 도망가요!",
    "note": "uciekamy = 우리 도망",
-   "tags": [],
+   "tags": [
+    "gender_m"
+   ],
    "twist": true,
    "flags": [],
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "es_f": "Państwo, uciekamy!",
+   "rd_f": "판스트포, 우치에카미!"
   },
   {
    "num": 13,
    "speaker": "A",
-   "es": "Kubo, zostaw go! Daj im tego gofra!",
-   "rd": "쿠보, 조스타프 고! 다이 임 테고 고프라!",
+   "es": "Kuba, zostaw go! Daj im tego gofra!",
+   "rd": "쿠바, 조스타프 고! 다이 임 테고 고프라!",
    "ko": "쿠바, 놔! 걔네한테 그 와플 줘!",
    "note": "gofra = 와플을",
    "tags": [],
@@ -224,8 +232,8 @@
   {
    "num": 15,
    "speaker": "A",
-   "es": "Kubo... masz mewę na głowie.",
-   "rd": "쿠보... 마슈 메베 나 그워비에.",
+   "es": "Kuba... masz mewę na głowie.",
+   "rd": "쿠바... 마슈 메베 나 그워비에.",
    "ko": "쿠바… 머리에 갈매기 있어.",
    "note": "mewę = 갈매기를",
    "tags": [],

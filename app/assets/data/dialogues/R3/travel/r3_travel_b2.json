@@ -49,8 +49,8 @@
   {
    "num": 1,
    "speaker": "C",
-   "es": "Dzień dobry, kontrola. Proszę bilety.",
-   "rd": "지엔 도브리, 콘트롤라. 프로셰 빌레티.",
+   "es": "Dzień dobry, kontrola biletów. Proszę pokazać bilety.",
+   "rd": "지엔 도브리, 콘트롤라 빌레투프. 프로셰 포카자치 빌레티.",
    "ko": "안녕하세요, 검표입니다. 표 보여 주세요.",
    "note": "",
    "tags": [],
@@ -73,9 +73,9 @@
   {
    "num": 3,
    "speaker": "A",
-   "es": "Mam, nawet dwa bilety. O, proszę.",
-   "rd": "맘, 나베트 드바 빌레티. 오, 프로셰.",
-   "ko": "있어, 두 장이나. 여기.",
+   "es": "Mam, nawet dwa bilety. O, proszę bardzo.",
+   "rd": "맘, 나베트 드바 빌레티. 오, 프로셰 바르조.",
+   "ko": "있어, 두 장이나. 여기요.",
    "note": "bilety = 표들",
    "tags": [],
    "twist": false,
@@ -85,8 +85,8 @@
   {
    "num": 4,
    "speaker": "C",
-   "es": "Te bilety nie są skasowane. Mandat dla obu.",
-   "rd": "테 빌레티 니에 송 스카소바네. 만다트 들라 오부.",
+   "es": "Te bilety nie są skasowane. Mandat dla obojga.",
+   "rd": "테 빌레티 니에 송 스카소바네. 만다트 들라 오보이가.",
    "ko": "이 표들 개찰이 안 됐네요. 두 분 다 벌금입니다.",
    "note": "bilet = 표",
    "tags": [],
@@ -109,8 +109,8 @@
   {
    "num": 6,
    "speaker": "C",
-   "es": "Dwa przystanki. Rozumiem. Dowód osobisty proszę.",
-   "rd": "드바 프시스탄키. 로주미엠. 도부트 오소비스티 프로셰.",
+   "es": "Dwa przystanki. Rozumiem. Proszę dowód osobisty.",
+   "rd": "드바 프시스탄키. 로주미엠. 프로셰 도부트 오소비스티.",
    "ko": "두 정거장이요. 알겠습니다. 신분증 주세요.",
    "note": "",
    "tags": [],
@@ -185,8 +185,8 @@
   {
    "num": 11,
    "speaker": "B",
-   "es": "Przepraszam! Mój przyjaciel jest tu nowy. Do kanarów tak się nie mówi!",
-   "rd": "프셰프라샴! 무이 프시야치엘 예스트 투 노비. 도 카나루프 탁 시엥 니에 무비!",
+   "es": "Przepraszam! Mój kolega jest tu nowy. Do kontrolerów tak się nie mówi!",
+   "rd": "프셰프라샴! 무이 콜레가 예스트 투 노비. 도 콘트롤레루프 탁 시엥 니에 무비!",
    "ko": "죄송합니다! 제 친구가 여기 처음이라서요. 검표원한테 그렇게 말하면 안 돼!",
    "note": "",
    "tags": [
@@ -194,8 +194,8 @@
    ],
    "twist": false,
    "flags": [],
-   "es_f": "Przepraszam! Moja przyjaciółka jest tu nowa. Do kanarów tak się nie mówi!",
-   "rd_f": "프셰프라샴! 모야 프시야치우우카 예스트 투 노바. 도 카나루프 탁 시엥 니에 무비!",
+   "es_f": "Przepraszam! Moja koleżanka jest tu nowa. Do kontrolerów tak się nie mówi!",
+   "rd_f": "프셰프라샴! 모야 콜레잔카 예스트 투 노바. 도 콘트롤레루프 탁 시엥 니에 무비!",
    "emotion": "neutral"
   },
   {
@@ -227,7 +227,7 @@
    "speaker": "C",
    "es": "Dobrze. Mandatu nie będzie. Kanar odlatuje. Następnym razem kasujemy bilet, panie turysto.",
    "rd": "도브제. 만다투 니에 벵지에. 카나르 오들라투예. 나스템프님 라젬 카수예미 빌레트, 파니에 투리스토.",
-   "ko": "좋습니다. 벌금은 없던 걸로 하죠. 카나리아는 날아갑니다. 다음엔 표를 찍읍시다, 관광객 양반.",
+   "ko": "좋습니다. 벌금은 없던 걸로 하죠. 카나리아는 날아갑니다. 다음엔 표를 찍읍시다, 관광객 씨.",
    "note": "turysto = 관광객 씨(호격)",
    "tags": [
     "gender_m"

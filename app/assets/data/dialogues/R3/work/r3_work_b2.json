@@ -46,25 +46,25 @@
   {
    "num": 1,
    "speaker": "C",
-   "es": "Ej, szef cię wzywa do gabinetu. Coś ty znowu nawalił?",
-   "rd": "에이, 셰프 치에 브지바 도 가비네투. 초시 티 즈노부 나발리우?",
-   "ko": "야, 팀장 네가 부르래. 또 뭐 저지른 거야?",
+   "es": "Ej, szef cię wzywa do gabinetu. Coś ty znowu narobił?",
+   "rd": "에이, 셰프 치에 브지바 도 가비네투. 초시 티 즈노부 나로비우?",
+   "ko": "야, 팀장이 너 부르래. 또 뭐 한 거야?",
    "note": "",
    "tags": [
     "gender_m"
    ],
    "twist": false,
    "flags": [],
-   "es_f": "Ej, szef cię wzywa do gabinetu. Coś ty znowu nawaliła?",
+   "es_f": "Ej, szef cię wzywa do gabinetu. Coś ty znowu narobiła?",
    "emotion": "teasing",
-   "rd_f": "에이, 셰프 치에 브지바 도 가비네투. 초시 티 즈노부 나발리와?"
+   "rd_f": "에이, 셰프 치에 브지바 도 가비네투. 초시 티 즈노부 나로비와?"
   },
   {
    "num": 2,
    "speaker": "A",
    "es": "Nic a nic! Chyba naprawdę nic...",
    "rd": "니츠 아 니츠! 히바 나프라브데 니츠...",
-   "ko": "아무것도 아니야! 진짜 아무것도…",
+   "ko": "아무것도 안 했어! 진짜 아무것도…",
    "note": "",
    "tags": [],
    "twist": false,
@@ -76,7 +76,7 @@
    "speaker": "B",
    "es": "Proszę na moment. Niech pan usiądzie.",
    "rd": "프로셰 나 모멘트. 니에흐 판 우시옹지에.",
-   "ko": "잠깐만요. 앉으세요.",
+   "ko": "잠깐 들어와 주세요. 앉으세요.",
    "note": "",
    "tags": [
     "gender_m"
@@ -114,8 +114,8 @@
   {
    "num": 6,
    "speaker": "A",
-   "es": "Naprawdę? Ten wielki klient?",
-   "rd": "나프라브데? 텐 비엘키 클리엔트?",
+   "es": "Naprawdę? Ten duży klient?",
+   "rd": "나프라브데? 텐 두지 클리엔트?",
    "ko": "정말요? 그 큰 고객이요?",
    "note": "",
    "tags": [],
@@ -126,18 +126,18 @@
   {
    "num": 7,
    "speaker": "B",
-   "es": "Tak. Mówili, że pan gadał z nimi bardzo... po ludzku.",
-   "rd": "탁. 무빌리, 제 판 가다우 즈 니미 바르조... 포 루츠쿠.",
-   "ko": "네. 당신이 아주… 사람답게 얘기했다더군요.",
-   "note": "po ludzku = 사람답게",
+   "es": "Tak. Mówili, że pan rozmawiał z nimi bardzo... po ludzku.",
+   "rd": "탁. 무빌리, 제 판 로즈마비아우 즈 니미 바르조... 포 루츠쿠.",
+   "ko": "네. 당신이 아주… 편하게 얘기했다더군요.",
+   "note": "po ludzku = 편하게/인간적으로",
    "tags": [
     "gender_m"
    ],
    "twist": false,
    "flags": [],
-   "es_f": "Tak. Mówili, że pani gadała z nimi bardzo... po ludzku.",
+   "es_f": "Tak. Mówili, że pani rozmawiała z nimi bardzo... po ludzku.",
    "emotion": "gentle",
-   "rd_f": "탁. 무빌리, 제 파니 가다와 즈 니미 바르조... 포 루츠쿠."
+   "rd_f": "탁. 무빌리, 제 파니 로즈마비아와 즈 니미 바르조... 포 루츠쿠."
   },
   {
    "num": 8,
@@ -202,9 +202,9 @@
   {
    "num": 12,
    "speaker": "A",
-   "es": "Krzysztof... dziwnie brzmi. Ale miłe.",
-   "rd": "크시슈토프... 지브니에 브즈미. 알레 미웨.",
-   "ko": "크시슈토프… 이상하게 들려. 근데 좋네.",
+   "es": "Krzysztof... dziwnie brzmi. Ale to miłe. {name}.",
+   "rd": "크시슈토프... 지브니에 브즈미. 알레 토 미웨. {name}.",
+   "ko": "크시슈토프… 이상하게 들려. 근데 좋네. {name}.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -252,7 +252,7 @@
    "speaker": "B",
    "es": "Bo dzisiaj pani jeszcze nie oddała raportu.",
    "rd": "보 지시아이 파니 예슈체 니에 오드다와 라포르투.",
-   "ko": "오늘은 아직 보고서 안 냈으니까.",
+   "ko": "오늘은 아직 보고서 안 내셨으니까.",
    "note": "",
    "tags": [],
    "twist": false,
