@@ -94,3 +94,8 @@ _전체 다시 씀 2026-11-03, 상태 표 2026-11-06 갱신. 공통 절차 = `~/
 - **회화 시험 음성(2026-11-07 22:02)**: 3편 68줄 약 211초, R2 `audio/pl/`·D1 `audio_lines` 올림. 받아쓰기 유사도 평균 0.975, 기준 미달 1조각(r3_culture_a1 13턴 남성 「Zenek?」 0.57 — 이름 한 단어라 받아쓰기가 약함, 귀로 확인 필요). 작업 폴더 `~/tts_work/pl`, 진행기 `tools/tts/run_all.py <폴더> 3`. 리뷰 https://talkverse.uk/talkverse/review/pl/ . 앱 쪽 음성 재생(content_sync·dialogue_audio)은 아직 안 넣음 — 회화가 앱에 들어갈 때 함께.
 - **회화 150편 초안(2026-11-08)**: 작성 지침 `app/tools/prompts/dialogue_pl.md`, 계획표 `app/data/dialogue_plan_pl.csv`, 규칙 `app/docs/DIALOGUE_RULES_pl.md`·문법 배치 `app/docs/GRAMMAR_LEVELS_pl.md`(★ 사용자 결정 대기 Q1~Q4 + 앞선 4건). 검사기 `app/tools/check_dialogues.py`(레벨 0~2 숨은 복수·감정·inflect·표현 노출). 표현 풀 `app/data/expressions/top_expressions_pl.csv`. 리뷰 https://talkverse.uk/talkverse/review/pl/ . 앱에는 아직 안 들어감(하위 폴더는 pubspec 자산 밖) — DB 반영 때 L1.json 형식 변환·앱 레벨 화면 필요. 음성은 3편 시험분만(옛 id), 전편 음성은 Grok·Gemini 뒤.
 - **문자와 발음(2026-11-08, 공통 프롬프터 §5-3)**: `lib/screens/alphabet_screen.dart`·`lib/widgets/letter_sound_sheet.dart`·`lib/services/pl_phonetics.dart`(44글자 자료)·`lib/widgets/vowel_compare_chart.dart`. 조음 그림 `assets/images/ipa/places_of_articulation.png` 은 임시(출처 표기 없음 — 출시 전 uk 공용 Grok 그림으로 교체). 시뮬레이터 캡처 14~16 확인.
+
+## 2026-11-23 저녁 — Gemini 146/146 끝(d33da44), Grok 반영 순서
+- 지적 802(① 61 · ② 352 · ③ 86 · ④ 233 · ⑤ 70). 요약 `app/data/review/gemini/_summary_all.md`.
+- Grok 초기화(11-24 13:32) 뒤 uk 의 「pl Grok 차례」를 받고 시작. 순서(uk 지시): ① `data/review/grok/todo_five2.txt`(새 23편 중 ⑤ 있는 19편·30건) → ② `todo_gemfix.txt` 에서 `todo_five.txt`(이미 반영 11d7f7c)·`todo_five2.txt` 를 뺀 나머지 94편. 끝나면 publish·커밋·uk 「Grok 끝」.
+- 남은 사용자 결정: Sign in with Apple(`com.talkverse.pl`), GitHub repo 생성 여부. APK 빌드 10 의 PC 백업도 아직.
