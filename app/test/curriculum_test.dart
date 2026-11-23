@@ -3,6 +3,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:polish_universe/core/theme.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:polish_universe/screens/curriculum_screen.dart';
+import 'package:polish_universe/services/curriculum_catalog.dart';
 import 'package:polish_universe/services/curriculum_service.dart';
 import 'package:polish_universe/services/dialogue_service.dart';
 
@@ -157,8 +158,8 @@ void main() {
       await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 200)));
       await t.pump();
     }
-    expect(find.text('회화 레벨을 골라요'), findsOneWidget);
-    await t.tap(find.text('초보'));
+    expect(find.text('단계를 골라요'), findsOneWidget); // §12 단계 모드
+    await t.tap(find.text('1단계')); // §12: 단계(묶음 curriculum_pl.json)
     for (var i = 0; i < 3; i++) {
       await t.runAsync(() => Future<void>.delayed(const Duration(milliseconds: 100)));
       await t.pump();
@@ -171,5 +172,48 @@ void main() {
       await t.pump();
       expect(t.takeException(), isNull);
     }
+  });
+
+  group('단계 목록(§12)', () {
+    test('JSON 읽기 · 앱에 없는 편 건너뜀 · 편 0개 단계 숨김', () {
+      final raw = '{"rev":3,"stages":[{"n":2,"title":"2단계","dialogueIds":["x"]},{"n":1,"title":"1단계","dialogueIds":["a","zz"]}]}';
+      final p = CurriculumCatalog.parse(raw)!;
+      expect(p.$1, 3);
+      expect(p.$2.map((s) => s.n), [1, 2]);
+      final cat = CurriculumCatalog.instance
+        ..reset()
+        ..stages = p.$2;
+      final vis = cat.visible((id) => id == 'a');
+      expect(vis.map((s) => s.n), [1]);
+      expect(vis.single.dialogueIds, ['a']);
+      expect(CurriculumCatalog.parse('not json'), isNull);
+    });
+    test('옛 R 레벨 → 단계(R0·R1 → 1, R2 → 2 … R5 → 5)', () {
+      expect(['R0', 'R1', 'R2', 'R3', 'R4', 'R5'].map(CurriculumCatalog.stageOfLegacy), ['1', '1', '2', '3', '4', '5']);
+      expect(CurriculumCatalog.stageOfLegacy('3'), '3');
+    });
+    test('서버 rev 가 더 크면 바꿔 씀, 같거나 작으면 그대로', () async {
+      SharedPreferences.setMockInitialValues({});
+      final cat = CurriculumCatalog.instance
+        ..reset()
+        ..rev = 1
+        ..stages = CurriculumCatalog.parse('{"rev":1,"stages":[{"n":1,"dialogueIds":["a"]}]}')!.$2;
+      cat.fetch = (_) async => '{"rev":1,"stages":[{"n":1,"dialogueIds":["b"]}]}';
+      expect(await cat.refresh(), isFalse);
+      cat.fetch = (_) async => '{"rev":2,"stages":[{"n":1,"dialogueIds":["b"]},{"n":2,"dialogueIds":["c"]}]}';
+      expect(await cat.refresh(), isTrue);
+      expect(cat.stages.length, 2);
+      cat.fetch = (_) async => null; // 서버 못 받음
+      expect(await cat.refresh(), isFalse);
+      expect(cat.rev, 2);
+      cat
+        ..fetch = null
+        ..reset();
+    });
+    test('저장: 단계는 숫자로, 옛 R 은 글자로', () {
+      expect(CurriculumState(level: '2').toJson()['level'], 2);
+      expect(CurriculumState.fromJson({'level': 2}).level, '2');
+      expect(CurriculumState(level: 'R1').toJson()['level'], 'R1');
+    });
   });
 }

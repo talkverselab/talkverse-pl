@@ -126,7 +126,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
           if (!_loading && _st.level != null && !_levelPick)
             TextButton(
               onPressed: () => setState(() => _levelPick = true),
-              child: Text('${_st.level} ${tr(DialogueService.levelKo[_st.level] ?? '')}', style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.beni)),
+              child: Text(tr(_svc.levelTitle(_st.level!)), style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.beni)),
             ),
         ],
       ),
@@ -141,32 +141,33 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
 
   // ── 레벨 고르기 ──
   List<Widget> _levelPicker() {
-    final lowest = DialogueService.levels.firstWhere((l) => DialogueService.instance.count(l) > 0, orElse: () => 'R1');
+    final keys = _svc.levelKeys; // §12: 서버·묶음 JSON 의 단계(편 0개인 단계는 빠짐), 없으면 회화 레벨
+    final lowest = keys.isEmpty ? null : keys.first;
     return [
-      Text(tr('회화 레벨을 골라요'), style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+      Text(_svc.stageMode ? tr('단계를 골라요') : tr('회화 레벨을 골라요'), style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: AppColors.sumi)),
       const SizedBox(height: 4),
-      Text(tr('처음이면 가장 낮은 레벨부터 권해요. 문법 레벨과는 따로예요.'), style: const TextStyle(fontSize: 12.5, color: AppColors.gualdaDeep)),
+      Text(_svc.stageMode ? tr('처음이면 1단계부터 권해요. 문법 레벨과는 따로예요.') : tr('처음이면 가장 낮은 레벨부터 권해요. 문법 레벨과는 따로예요.'), style: const TextStyle(fontSize: 12.5, color: AppColors.gualdaDeep)),
       const SizedBox(height: 12),
-      for (final lv in DialogueService.levels)
-        if (DialogueService.instance.count(lv) > 0)
-          _card(
-            onTap: () => _setLevel(lv),
-            selected: _st.level == lv,
-            child: Row(children: [
-              TileBadge(text: lv, size: 40, color: AppColors.beni),
-              const SizedBox(width: 12),
-              Expanded(
-                child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
-                  Text(tr(DialogueService.levelKo[lv] ?? lv), style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.sumi)),
-                  Text(
-                    trf('{0}편 · 통과 {1}', [DialogueService.instance.count(lv), _svc.levelList(lv).where((d) => _st.passedDialogues.contains(d.id)).length]),
-                    style: const TextStyle(fontSize: 12, color: AppColors.gualdaDeep),
-                  ),
-                ]),
-              ),
-              if (_st.level == null && lv == lowest) _pill(tr('추천'), AppColors.oliva),
-            ]),
-          ),
+      for (final lv in keys)
+        _card(
+          onTap: () => _setLevel(lv),
+          selected: _st.level == lv,
+          child: Row(children: [
+            TileBadge(text: lv, size: 40, color: AppColors.beni),
+            const SizedBox(width: 12),
+            Expanded(
+              child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+                Text(_svc.stageMode ? tr(_svc.levelTitle(lv)) : tr(DialogueService.levelKo[lv] ?? lv), style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.sumi)),
+                if (_svc.levelDesc(lv).isNotEmpty) Text(_svc.levelDesc(lv), style: const TextStyle(fontSize: 12, color: AppColors.sumiLight)),
+                Text(
+                  trf('{0}편 · 통과 {1}', [_svc.levelList(lv).length, _svc.levelList(lv).where((d) => _st.passedDialogues.contains(d.id)).length]),
+                  style: const TextStyle(fontSize: 12, color: AppColors.gualdaDeep),
+                ),
+              ]),
+            ),
+            if (_st.level == null && lv == lowest) _pill(tr('추천'), AppColors.oliva),
+          ]),
+        ),
     ];
   }
 
@@ -309,7 +310,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
         const SizedBox(height: 12),
         _card(
           onTap: () => _setLevel(_svc.nextLevel(lv)!),
-          child: Text(trf('{0} 편을 모두 통과했어요 → {1} 로', [lv, _svc.nextLevel(lv)!]), style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.oliva)),
+          child: Text(trf('{0} 편을 모두 통과했어요 → {1} 로', [tr(_svc.levelTitle(lv)), tr(_svc.levelTitle(_svc.nextLevel(lv)!))]), style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.oliva)),
         ),
       ],
     ];
@@ -329,7 +330,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
         const SizedBox(height: 8),
         _card(
           onTap: () => _setLevel(next),
-          child: Text(trf('{0} 편을 모두 통과했어요 → {1} 로', [lv, next]), style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.oliva)),
+          child: Text(trf('{0} 편을 모두 통과했어요 → {1} 로', [tr(_svc.levelTitle(lv)), tr(_svc.levelTitle(next))]), style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.oliva)),
         ),
       ],
       const SizedBox(height: 10),

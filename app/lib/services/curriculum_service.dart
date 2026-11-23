@@ -4,6 +4,7 @@ import 'dart:math';
 import 'package:flutter/foundation.dart';
 
 import '../core/prefs.dart';
+import 'curriculum_catalog.dart';
 import 'dialogue_service.dart';
 
 /// 토크버스 커리큘럼 — 전 언어 공통 기준(`~/talkverse/CURRICULUM_SPEC.md`, 2026-11-22).
@@ -95,7 +96,7 @@ class CurriculumState {
     final st = (j['streak'] as Map?) ?? const {};
     final td = (j['today'] as Map?) ?? const {};
     return CurriculumState(
-      level: j['level'] as String?,
+      level: j['level'] == null ? null : '${j['level']}', // §12: 단계 번호(1~5, 숫자) 또는 옛 R 값
       dailyGoal: (j['dailyGoal'] as num?)?.toInt() ?? 2,
       course: j['course'] is Map ? Course.fromJson(j['course'] as Map) : null,
       passedDialogues: [for (final x in (j['passedDialogues'] as List? ?? const [])) '$x'],
@@ -108,7 +109,7 @@ class CurriculumState {
     );
   }
   Map<String, dynamic> toJson() => {
-        'level': level,
+        'level': int.tryParse(level ?? '') ?? level, // 단계는 숫자로(§12)
         'dailyGoal': dailyGoal,
         'course': course?.toJson(),
         'passedDialogues': passedDialogues,
@@ -307,7 +308,39 @@ class CurriculumService {
         state = CurriculumState.fromJson(json.decode(raw) as Map);
       } catch (_) {}
     }
+    await CurriculumCatalog.instance.ensureLoaded();
+    // 옛 진도(R 레벨)는 단계로 바꿔 읽음(§12 기본 대응)
+    if (stageMode && state.level != null && state.level!.startsWith('R')) state.level = CurriculumCatalog.stageOfLegacy(state.level!);
     _loaded = true;
+  }
+
+  // ── 단계(§12): 서버·묶음 JSON 이 있으면 1~5단계, 없으면 옛 회화 레벨 R ──
+  List<CurriculumStage> get _stages => CurriculumCatalog.instance.visible((id) => DialogueService.instance.byId(id) != null);
+
+  /// 단계 JSON 을 쓰는 중인가(없거나 실패하면 false → 옛 R 레벨 동작).
+  bool get stageMode => _stages.isNotEmpty;
+
+  /// 고를 수 있는 레벨 키(단계면 '1'~'5', 아니면 'R0'~).
+  List<String> get levelKeys => stageMode
+      ? [for (final st in _stages) '${st.n}']
+      : DialogueService.levels.where((l) => DialogueService.instance.count(l) > 0).toList();
+
+  /// 화면 이름(단계면 「1단계」, 아니면 「R1 초보」).
+  String levelTitle(String key) {
+    if (stageMode) {
+      for (final st in _stages) {
+        if ('${st.n}' == key) return st.title;
+      }
+      return '$key단계';
+    }
+    return '$key ${DialogueService.levelKo[key] ?? ''}'.trim();
+  }
+
+  String levelDesc(String key) {
+    for (final st in _stages) {
+      if ('${st.n}' == key) return st.desc;
+    }
+    return '';
   }
 
   Future<void> save() async {
@@ -315,7 +348,16 @@ class CurriculumService {
     changed.value++;
   }
 
-  List<Dialogue> levelList([String? level]) => DialogueService.instance.list(region: level ?? state.level);
+  List<Dialogue> levelList([String? level]) {
+    final key = level ?? state.level;
+    if (stageMode && key != null && !key.startsWith('R')) {
+      for (final st in _stages) {
+        if ('${st.n}' == key) return [for (final id in st.dialogueIds) DialogueService.instance.byId(id)!];
+      }
+      return const [];
+    }
+    return DialogueService.instance.list(region: key);
+  }
 
   /// 레벨의 편을 모두 통과했나.
   bool levelDone(String level) {
@@ -325,11 +367,9 @@ class CurriculumService {
 
   /// 다음 레벨(편이 있는 것), 없으면 null.
   String? nextLevel(String level) {
-    const lv = DialogueService.levels;
-    for (var i = lv.indexOf(level) + 1; i < lv.length; i++) {
-      if (DialogueService.instance.count(lv[i]) > 0) return lv[i];
-    }
-    return null;
+    final keys = levelKeys;
+    final i = keys.indexOf(level);
+    return i >= 0 && i + 1 < keys.length ? keys[i + 1] : null;
   }
 
   Future<void> startCourse(List<String> ids) async {

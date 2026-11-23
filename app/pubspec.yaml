@@ -58,6 +58,7 @@ flutter:
   uses-material-design: true
 
   assets:
+    - assets/curriculum_pl.json
     - assets/data/audio_manifest.json
     - assets/data/version.json
     - assets/data/dialogues/
