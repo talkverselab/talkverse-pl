@@ -10,10 +10,10 @@ goal: 격 골격: czego(부정 생격) · jej aparat(대격) · nic nie powiem
 expressions: słuchaj; masakra; spoko; co tam; wielkie dzięki
 inflect: aparat → aparat → aparacie / wiedzieć → wiedzieć → wie
 1 | B | Ej, słuchaj. Ola nie może o tym wiedzieć. | - | 야, 들어봐. 올라가 이거 알면 안 돼. |  | emotion=worried
-2 | A | No czego ona nie może wiedzieć? | - | 걔가 뭘 알면 안 되는데? | czego = 무엇을 (부정 생격) | emotion=surprised
-3 | B | Pożyczyłam jej aparat. Teraz w ogóle nie działa. | - | 걔 카메라 빌렸어. 지금 아예 안 돼. | jej aparat = 걔 카메라를 (대격) | emotion=worried
+2 | A | No a czego ona nie może wiedzieć? | - | 근데 걔가 뭘 알면 안 되는데? | czego = 무엇을 (부정 생격) | emotion=surprised
+3 | B | Pożyczyłam od niej aparat. Teraz w ogóle nie działa. | - | 걔 카메라 빌려 왔어. 지금 아예 안 돼. | jej aparat = 걔 카메라를 (대격) | emotion=worried
 4 | A | Masakra. Spoko, o aparacie nic nie powiem. | - | 망했다. 걱정 마, 카메라 얘기는 아무 말 안 할게. | o aparacie = 카메라에 대해 (처소격) | emotion=gentle
-5 | C | Cześć! Co tam u was? | - | 안녕! 너희 뭐 해? |  | emotion=cheerful
-6 | A | Nic! Twój aparat jest idealny, serio! | - | 아무것도! 네 카메라 완벽해, 진짜! |  | emotion=stiff | TWIST
-7 | C | Kasiu, co z moim aparatem? | - | 카시아, 내 카메라 왜? |  | emotion=annoyed
+5 | C | Cześć! Co tam u was? | - | 안녕! 너희 어떻게 지내? | co tam = 어떻게 지내 | emotion=cheerful
+6 | A | Nic! Twój aparat działa idealnie, serio! | - | 아무것도! 네 카메라 완벽하게 돼, 진짜! |  | emotion=stiff | TWIST
+7 | C | Kasiu, co z moim aparatem? | - | 카시아, 내 카메라 왜 그래? |  | emotion=annoyed
 8 | B | No to wielkie dzięki. Ola już wie. | - | 아주 고맙다. 올라가 이미 다 알아. | wie = 알다 (3인칭 단수) | emotion=annoyed

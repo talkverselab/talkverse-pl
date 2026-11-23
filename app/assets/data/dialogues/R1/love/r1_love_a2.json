@@ -31,9 +31,9 @@
   {
    "num": 1,
    "speaker": "B",
-   "es": "No weź, moje pierogi. W życiu pierwszy raz.",
-   "rd": "노 베시, 모예 피에로기. 브 지치우 피에르프시 라스.",
-   "ko": "자, 내가 만든 피에로기. 평생 처음이야.",
+   "es": "Spójrz, moje pierogi. Pierwszy raz w życiu.",
+   "rd": "스푸이슈, 모예 피에로기. 피에르프시 라스 브 지치우.",
+   "ko": "봐, 내가 만든 피에로기. 평생 처음이야.",
    "note": "w życiu = 평생(처소격)",
    "tags": [],
    "twist": false,
@@ -55,9 +55,9 @@
   {
    "num": 3,
    "speaker": "B",
-   "es": "Nic takiego. Nie gadaj.",
-   "rd": "니츠 타키에고. 니에 가다이.",
-   "ko": "아무것도 아냐. 말하지 마.",
+   "es": "To nic. Nie gadaj.",
+   "rd": "토 니츠. 니에 가다이.",
+   "ko": "별거 아냐. 그런 말 마.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -67,8 +67,8 @@
   {
    "num": 4,
    "speaker": "A",
-   "es": "O rany. Naprawdę pyszne!",
-   "rd": "오 라니. 나프라브데 피슈네!",
+   "es": "O rany. Ale pyszne!",
+   "rd": "오 라니. 알레 피슈네!",
    "ko": "세상에. 진짜 맛있어!",
    "note": "",
    "tags": [],
@@ -81,7 +81,7 @@
    "speaker": "B",
    "es": "No i co? Lubisz je?",
    "rd": "노 이 초? 루비슈 예?",
-   "ko": "그래서? 좋아?",
+   "ko": "그래서? 좋아해?",
    "note": "je = 그것들을(대격)",
    "tags": [],
    "twist": false,
@@ -115,24 +115,14 @@
   {
    "num": 7,
    "speaker": "B",
-   "es": "Już wiem. Ten z sercem jest twój.",
-   "rd": "유슈 비엠. 텐 스 세르쳄 예스트 트푸이.",
-   "ko": "이미 알았어. 하트 있는 건 네 거야.",
-   "note": "z sercem = 하트 달린(조격)",
+   "es": "Już wiem. Ten zrobiony sercem jest twój.",
+   "rd": "유슈 비엠. 텐 즈로비오니 세르쳄 예스트 트푸이.",
+   "ko": "이미 알았어. 진심으로 만든 건 네 거야.",
+   "note": "sercem = 마음으로(조격)",
    "tags": [],
    "twist": false,
    "flags": [
     "romance"
-   ],
-   "segs": [
-    [
-     "teasing",
-     "Już wiem."
-    ],
-    [
-     "gentle",
-     "Ten z sercem jest twój."
-    ]
    ],
    "emotion": "gentle"
   }

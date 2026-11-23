@@ -9,11 +9,11 @@ twist: slip
 goal: 격 골격: dla ciebie·do mnie(생격) · ile masz lat? · imieniny ≠ urodziny
 expressions: wiesz co; wszystkiego najlepszego; naprawdę; jasne; super
 inflect: mieć → mam → masz → ma / ja → mnie → ja
-1 | B | Hej! Wiesz co? Mam imieniny. | - | 안녕! 있잖아, 나 오늘 이름의 날이야. | imieniny = 이름의 날(같은 이름 성인 축일) | emotion=cheerful
-2 | A | Naprawdę? Wszystkiego najlepszego! | - | 진짜? 축하해! |  | emotion=excited
-3 | B | Dzięki! Masz czas? Chodź do mnie. | - | 고마워! 시간 있어? 우리 집에 와. | do mnie = 나한테(우리 집으로, 생격) | emotion=cheerful
-4 | A | Jasne! A kto jeszcze będzie? | - | 당연하지! 또 누가 와? |  | emotion=cheerful
-5 | B | Nikt. Tylko ty, ja i moja mama. | - | 아무도. 너랑 나랑 우리 엄마만. |  | emotion=amused
-6 | A | Super! To ile masz teraz lat? | - | 좋아! 그럼 이제 몇 살 된 거야? | ile masz lat? = 몇 살이야?(직역: 몇 해를 가졌어?) | emotion=excited | TWIST
-7 | B | Nie mam urodzin! Mam imieniny! | - | 생일 아니라니까! 이름의 날이라고! | nie mam urodzin = 생일이 없다(부정 생격) ↔ mam imieniny | emotion=tsukkomi
-8 | A | To... ile lat ma twoje imię? | - | 그럼… 네 이름은 몇 살인데? | twoje imię = 네 이름(중성) | emotion=flustered
+1 | B | Hej, wiesz co? Mam dziś imieniny. | - | 안녕, 있잖아? 나 오늘 이름의 날이야. | imieniny = 이름의 날 | emotion=cheerful
+2 | A | Naprawdę? Wszystkiego najlepszego! | - | 진짜? 축하해! | naprawdę = 진짜 | emotion=excited
+3 | B | Dzięki! Masz chwilę? Przyjdź do mnie. | - | 고마워! 시간 좀 있어? 우리 집에 와. | do mnie = 나한테 | emotion=cheerful
+4 | A | Jasne! A kto jeszcze przyjdzie? | - | 당연하지! 또 누가 와? | jasne = 당연 | emotion=cheerful
+5 | B | Nikt. Tylko ty, ja i mama. | - | 아무도. 너랑 나랑 엄마만. | ja = 나 | emotion=amused
+6 | A | Super! To ile masz lat? | - | 좋아! 그럼 몇 살이야? | ile masz lat? = 몇 살이야 | emotion=excited | TWIST
+7 | B | Nie mam urodzin! Mam imieniny! | - | 생일 아니라니까! 이름의 날이라고! | mam = 나 가져 | emotion=annoyed
+8 | A | To... ile lat ma twoje imię? | - | 그럼… 네 이름은 몇 살인데? | ma = 가져 | emotion=flustered

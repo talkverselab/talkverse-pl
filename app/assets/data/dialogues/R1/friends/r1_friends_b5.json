@@ -5,7 +5,7 @@
  "kind": "long",
  "title": "배불러 = 지긋지긋해",
  "emoji": "🍓",
- "scene": "카시아 할머니의 주말농장(działka). 할머니가 딴 딸기를 계속 입에 넣어 준다",
+ "scene": "카시아 할머니의 주말 텃밭(działka). 할머니가 딴 딸기를 계속 입에 넣어 준다",
  "speakers": {
   "A": "{name}",
   "B": "Kasia",
@@ -43,9 +43,9 @@
   {
    "num": 1,
    "speaker": "C",
-   "es": "Masz! Świeża truskawka prosto z krzaka.",
-   "rd": "마슈! 시피에자 트루스카프카 프로스토 스 크샤카.",
-   "ko": "자! 나무에서 바로 딴 딸기야.",
+   "es": "Bierz no, świeżutka truskawka prosto z krzaka.",
+   "rd": "비에슈 노, 시피에주트카 트루스카프카 프로스토 스 크샤카.",
+   "ko": "자, 받아. 덤불에서 바로 딴 싱싱한 딸기야.",
    "note": "truskawka = 딸기",
    "tags": [],
    "twist": false,
@@ -55,9 +55,9 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "Mmm, słodka! Dzięki bardzo!",
-   "rd": "믐므, 스워트카! 지엥키 바르조!",
-   "ko": "음, 달아요! 정말 고마워요!",
+   "es": "Mmm, pyszna jest! Dziękuję bardzo, babciu.",
+   "rd": "믐므, 피슈나 예스트! 지엥쿠예 바르조, 바프치우.",
+   "ko": "음, 정말 맛있어요! 대단히 감사합니다, 할머니.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -67,9 +67,9 @@
   {
    "num": 3,
    "speaker": "B",
-   "es": "Uważaj, babcia nie przestanie.",
-   "rd": "우바자이, 바프치아 니에 프셰스타니에.",
-   "ko": "조심해, 할머니 안 멈추셔.",
+   "es": "Ej, uważaj, babcia nie odpuści.",
+   "rd": "에이, 우바자이, 바프치아 니에 오트푸시치.",
+   "ko": "야, 조심해. 할머니 절대 안 멈추실 거야.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -79,9 +79,9 @@
   {
    "num": 4,
    "speaker": "C",
-   "es": "No, weź jeszcze jedną truskawkę?",
-   "rd": "노, 베시 예슈체 예드농 트루스카프케?",
-   "ko": "자, 딸기 하나 더 먹을래?",
+   "es": "No, weź jeszcze truskawkę.",
+   "rd": "노, 베시 예슈체 트루스카프케.",
+   "ko": "자, 딸기 하나 더 받아.",
    "note": "truskawkę = 딸기를(대격)",
    "tags": [],
    "twist": false,
@@ -93,7 +93,7 @@
    "speaker": "A",
    "es": "Nie, dziękuję. Mam już dość!",
    "rd": "니에, 지엥쿠예. 맘 유슈 도시치!",
-   "ko": "아니요, 괜찮아요. 이미 지긋지긋해요!",
+   "ko": "아니요, 괜찮습니다. 이미 지긋지긋해요!",
    "note": "Mam dość = 질렸다",
    "tags": [],
    "twist": true,
@@ -103,9 +103,9 @@
   {
    "num": 6,
    "speaker": "C",
-   "es": "Dość? Mnie masz dość?!",
-   "rd": "도시치? 므니에 마슈 도시치?!",
-   "ko": "지긋지긋해? 나한테 질렸다고?!",
+   "es": "Dość?! To mnie masz dość?!",
+   "rd": "도시치?! 토 므니에 마슈 도시치?!",
+   "ko": "지긋지긋해?! 나한테 질렸다고?!",
    "note": "masz = 가지고 있다(2인칭)",
    "tags": [],
    "twist": false,
@@ -115,9 +115,9 @@
   {
    "num": 7,
    "speaker": "B",
-   "es": "O matko! Mów: najadłem się!",
-   "rd": "오 마트코! 무프 나야드웸 시엥!",
-   "ko": "맙소사! '배불러요'라고 해!",
+   "es": "O matko! Powiedz: najadłem się!",
+   "rd": "오 마트코! 포비에츠 나야드웸 시엥!",
+   "ko": "맙소사! '배불러요'라고 말해!",
    "note": "najadłem się = 배부르게 먹었다",
    "tags": [
     "gender_m"
@@ -125,15 +125,15 @@
    "twist": false,
    "flags": [],
    "emotion": "surprised",
-   "es_f": "O matko! Mów: najadłam się!",
-   "rd_f": "오 마트코! 무프 나야드왐 시엥!"
+   "es_f": "O matko! Powiedz: najadłam się!",
+   "rd_f": "오 마트코! 포비에츠 나야드왐 시엥!"
   },
   {
    "num": 8,
    "speaker": "C",
-   "es": "Najadłeś się? To bierz łopatę. Tam.",
-   "rd": "나야드웨시 시엥? 토 비에슈 워파테. 탐.",
-   "ko": "배부르다고? 그럼 삽 들어. 저기.",
+   "es": "Najadłeś się? No to bierz łopatę i idź tam.",
+   "rd": "나야드웨시 시엥? 노 토 비에슈 워파테 이 이치 탐.",
+   "ko": "배부르다고? 그럼 삽 들고 저리 가.",
    "note": "",
    "tags": [
     "gender_m"
@@ -141,8 +141,8 @@
    "twist": false,
    "flags": [],
    "emotion": "teasing",
-   "es_f": "Najadłaś się? To bierz łopatę. Tam.",
-   "rd_f": "나야드와시 시엥? 토 비에슈 워파테. 탐."
+   "es_f": "Najadłaś się? No to bierz łopatę i idź tam.",
+   "rd_f": "나야드와시 시엥? 노 토 비에슈 워파테 이 이치 탐."
   }
  ],
  "region": "Kraków",

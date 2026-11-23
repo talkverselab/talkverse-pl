@@ -9,11 +9,11 @@ twist: reveal
 goal: 캐묻기 채팅: Znowu? · Takie tam · Mów
 expressions: dobra; co?
 inflect: mówić → mówisz → mów / dziecko → dziećmi → dzieci / uczyć → uczę → uczysz
-1 | A | Kubo, pierogi o tej porze? Serio? | - | 쿠바, 이 시간에 피에로기? 진짜? |  | emotion=cheerful
-2 | B | Nie dam rady. Mam swoje sprawy. | - | 못 가. 내 볼일 있어. |  | emotion=stiff
+1 | A | Ej, pierogi o tej porze? Serio? | - | 야, 이 시간에 피에로기? 진짜? |  | emotion=cheerful
+2 | B | Nie dam rady. Mam swoje sprawy. | - | 못 해. 내 볼일 있어. |  | emotion=stiff
 3 | A | Znowu to samo. Co ty właściwie robisz? | - | 또 똑같은 소리. 너 대체 뭐 하는데? | co? = 뭐? | emotion=annoyed
 4 | B | Nic specjalnego. Takie tam. | - | 특별한 거 없어. 그냥 이것저것. | takie tam = 그냥 이것저것 | emotion=stiff
-5 | A | Kubo. Od roku tak mówisz. | - | 쿠바. 1년째 그 말만 해. | mówisz = 말하고 있어 | emotion=annoyed
+5 | A | Od roku tak mówisz. | - | 1년째 그 말만 해. | mówisz = 말하고 있어 | emotion=annoyed
 6 | B | Dobra. Pracuję z dziećmi. | - | 알았어. 애들이랑 일해. | dobra = 알았어 | emotion=shy
 7 | A | Z dziećmi? Ty? I co tam robisz? | - | 애들이랑? 네가? 거기서 뭐 하는데? |  | emotion=surprised
 8 | B | Tylko nikomu nie mów. | - | 아무한테도 말하지 마. |  | emotion=stiff

@@ -39,7 +39,9 @@ def export(i):
 def parse(i):
     s = open(f'{OUT}/{i}.md', encoding='utf8').read()
     m = re.search(r'```[a-z]*\n(.*?)```', s, re.S); s = m.group(1) if m else s
-    return [[c.strip() for c in l.split('|')] for l in s.splitlines() if re.match(r'\s*\d+\s*\|', l)]
+    rows = [[c.strip() for c in l.split('|')] for l in s.splitlines() if re.match(r'\s*\d+\s*\|', l)]
+    # 형식만 고침(11-23): Grok 이 여자판 칸 뒤에 빈 칸 「-」 하나를 더 넣은 줄(8칸·「- | -」)은 그 빈 칸을 뺀다 — 내용은 그대로
+    return [r[:4] + r[5:] if len(r) >= 8 and r[3] == '-' and r[4] == '-' and r[7].startswith('emotion=') else r for r in rows]
 
 def check(i):
     d = json.load(open(path(i), encoding='utf8')); rows = parse(i); err = []

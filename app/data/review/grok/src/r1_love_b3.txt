@@ -9,11 +9,11 @@ twist: emotion
 goal: dla + 생격(dla mnie·dla siebie) · 과거 chciałam
 expressions: masakra; o rany; jasne; dam radę
 inflect: mieć → mam → masz / zapiekanka → zapiekanka → zapiekanką / ty → ciebie → cię
-1 | B | Hej. Ty jeszcze tu? | - | 안녕. 아직 여기 있어? |  | emotion=gentle
-2 | A | Mam egzamin. Masakra. | - | 시험 있어. 끔찍해. | Masakra = 끔찍해 | emotion=sad
-3 | B | Wiem. Masz. Zapiekanka. | - | 알아. 자. 자피에칸카. |  | emotion=cheerful
-4 | A | O rany! Teraz? Dla mnie? | - | 세상에! 지금? 나 주려고? | dla mnie = 나를 위해(생격) | emotion=surprised
-5 | B | Nie dla ciebie. Dla siebie. | - | 너 주려고 아니야. 내 거야. | dla siebie = 자기 거 | emotion=stiff
-6 | A | Jasne. To dlaczego jesteś tu? | - | 그렇겠지. 그럼 왜 여기 있어? |  | emotion=teasing
-7 | B | Dobra. Chciałam cię zobaczyć. Masz. | - | 그래. 너 보고 싶었어. 자. | chciałam cię zobaczyć = 너 보고 싶었어 | emotion=neutral | TWIST
-8 | A | Z zapiekanką chyba dam radę. | - | 자피에칸카 있으면 해낼 수 있을 것 같아. | z zapiekanką = 자피에칸카랑(조격) | emotion=gentle
+1 | B | No hej. Ty wciąż tu siedzisz? | - | 야 안녕. 너 아직도 여기 앉아 있어? |  | emotion=gentle
+2 | A | Kurczę, mam egzamin. Masakra. | - | 아 진짜, 시험 있어. 끔찍해. | Masakra = 끔찍해 | emotion=sad
+3 | B | Wiem. Weź, masz. Zapiekanka. | - | 알아. 자, 받아. 자피에칸카. |  | emotion=cheerful
+4 | A | O rany! O tej porze? Dla mnie? | - | 세상에! 이 시간에? 나 주려고? | dla mnie = 나를 위해(생격) | emotion=surprised
+5 | B | Nie dla ciebie. Dla siebie raczej. | - | 너 주려고 아니야. 내 거야. | dla siebie = 자기 거 | emotion=stiff
+6 | A | Jasne. To czemu tu jesteś? | - | 그렇겠지. 그럼 왜 여기 있어? |  | emotion=teasing
+7 | B | No dobra. Chciałam cię zobaczyć. Trzymaj. | - | 그래. 보고 싶었어. 자. | chciałam cię zobaczyć = 너 보고 싶었어 | emotion=neutral | TWIST
+8 | A | Z zapiekanką jakoś dam radę. | - | 자피에칸카랑 있으면 어떻게든 해낼 수 있을 것 같아. | z zapiekanką = 자피에칸카와(조격) | emotion=gentle

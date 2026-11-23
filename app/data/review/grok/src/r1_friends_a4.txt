@@ -1,19 +1,19 @@
 === r1_friends_a4
 kind: short
-title: 새 카시아
+title: 어제 약속
 emoji: ⏰
-scene: 늘 늦던 카시아가 웬일로 광장에 먼저 와 있다. 그런데 약속은 어제였다
+scene: 광장 벤치. 늘 늦던 카시아가 먼저 와 앉아 있다. 약속은 어제였다
 b: Kasia
 register: 반말(친구)
 twist: reveal
 goal: 격 골격: nigdy nie(이중 부정) · od + 생격 · 과거 spóźniłem/spóźniłam
 expressions: naprawdę; no pewnie; super
 inflect: być → jesteś → jestem → jest → było / Kasia → Kasiu → Kasia
-1 | A | Kasiu? Już jesteś? Naprawdę? | - | 카시아? 벌써 왔어? 진짜로? | Kasiu = 카시아야(호격) | emotion=surprised
-2 | B | No pewnie. Jestem tu pierwsza. | - | 당연하지. 내가 먼저 왔지. |  | emotion=cheerful
-3 | A | Ty? Pierwsza? Ty nigdy nie jesteś pierwsza! | - | 네가? 먼저? 넌 한 번도 먼저 온 적 없잖아! | nigdy nie = 한 번도 ~ 않다(이중 부정) | emotion=teasing
-4 | B | Wiem. Ale teraz jest nowa Kasia. | - | 알아. 근데 이제 새 카시아야. |  | emotion=amused
-5 | A | Super! I od kiedy tu jesteś? | - | 대박! 근데 언제부터 와 있었어? | od kiedy = 언제부터 | emotion=amused
-6 | B | Od wczoraj. Bo to było wczoraj. | - | 어제부터. 약속이 어제였거든. |  | emotion=neutral | TWIST
-7 | A | Co?! Czekaj... To ja się spóźniłem? | Co?! Czekaj... To ja się spóźniłam? | 뭐?! 잠깐… 그럼 내가 늦은 거야? | spóźniłem/spóźniłam się = 늦었어(남/여) | emotion=surprised
-8 | B | Tak. Jeden dzień. Teraz wiesz, jak to jest. | - | 응. 딱 하루. 이제 그게 어떤 기분인지 알겠지. |  | emotion=teasing
+1 | A | Kasiu? Już tu jesteś, naprawdę? | - | 카시아? 벌써 여기 있어, 진짜로? | Kasiu = 카시아야(호격) | emotion=surprised
+2 | B | No pewnie. Jestem pierwsza, no. | - | 당연하지. 내가 먼저 왔지. | jestem = 내가 있다 | emotion=cheerful
+3 | A | Co ty? Pierwsza? Ty nigdy nie jesteś pierwsza! | - | 뭐? 네가 먼저? 넌 한 번도 먼저 온 적 없잖아! | nigdy nie = 한 번도 ~ 않다 | emotion=teasing
+4 | B | Wiem. Ale jest nowa Kasia. | - | 알아. 근데 새 카시아야. | jest = 있다 | emotion=amused
+5 | A | Super! Od kiedy tu jesteś? | - | 대박! 언제부터 여기 있어? | od kiedy = 언제부터 | emotion=amused
+6 | B | Od wczoraj. Bo to było wczoraj. | - | 어제부터. 약속이 어제였거든. | było = 였다 | emotion=neutral | TWIST
+7 | A | Co?! Czekaj... To ja się spóźniłem? | Co?! Czekaj... To ja się spóźniłam? | 뭐?! 잠깐… 그럼 내가 늦은 거야? | spóźniłem/spóźniłam się = 늦었어 | emotion=surprised
+8 | B | Tak. O jeden dzień. Teraz wiesz, jak to jest. | - | 응. 딱 하루. 이제 그게 어떤 건지 알겠지. | jest = 있다 | emotion=teasing

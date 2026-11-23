@@ -9,11 +9,11 @@ twist: reveal
 goal: coś dla ciebie(생격) · imieniny · Dzień Jakuba(생격) · Za co?
 expressions: pewnie; czekaj; co?
 inflect: Kuba → Kubo → Kuba / Jakub → Jakuba → Jakub / być → jest → jesteś → jestem
-1 | A | Kubo, tam ktoś stoi. I ma coś dla ciebie. | - | 쿠바, 저기 누가 서 있어. 너 줄 거 들고. | dla ciebie = 너에게(생격) | emotion=surprised
-2 | B | To pewnie sąsiadka. Znowu. | - | 아마 옆집 아주머니일 거야. 또. |  | emotion=cheerful
-3 | A | Jeszcze jedno ciasto? Za co? | - | 케이크 또? 뭐 때문에? | Za co? = 무엇 때문에? | emotion=surprised
-4 | B | Mam imieniny. | - | 나 이름의 날이야. | imieniny = 이름의 날(같은 이름 성인의 축일) | emotion=gentle
-5 | A | Czekaj. Dzień Jakuba? Kto to jest Jakub? | - | 잠깐. 야쿠프의 날? 야쿠프가 누군데? | dzień Jakuba = 야쿠프의 날(생격) | emotion=teasing
-6 | B | No ja. Kuba to Jakub. | - | 나지. 쿠바가 야쿠프야. | Kuba = Jakub 의 애칭 | emotion=amused | TWIST
-7 | A | Co?! To ty nie jesteś Kuba? | - | 뭐?! 그럼 너 쿠바 아니야? |  | emotion=surprised
-8 | B | Jestem. Ale ciasto możesz mi dać. | - | 쿠바 맞아. 근데 케이크는 줘도 돼. |  | emotion=teasing
+1 | A | Ej, Kubo, ktoś stoi. Niesie coś dla ciebie. | - | 야, 쿠바, 누가 서 있어. 너 줄 거 들고. | coś dla ciebie = 너에게 줄 것(생격) | emotion=surprised
+2 | B | Pewnie znowu sąsiadka. | - | 아마 또 옆집 아주머니일 거야. |  | emotion=cheerful
+3 | A | Znowu ciasto? Za co? | - | 또 케이크? 뭐 때문에? | Za co? = 무엇 때문에? | emotion=surprised
+4 | B | Mam dzisiaj imieniny. | - | 나 오늘 이름의 날이야. | imieniny = 이름의 날 | emotion=gentle
+5 | A | Czekaj. Dzień Jakuba? A kto to jest Jakub? | - | 잠깐. 야쿠프의 날? 야쿠프가 누구야? | Dzień Jakuba = 야쿠프의 날(생격) · jest = 이다 | emotion=teasing
+6 | B | No ja. Kuba to skrót od Jakub. | - | 나지. 쿠바가 야쿠프의 줄임말이야. | Kuba = Jakub 의 애칭 | emotion=amused | TWIST
+7 | A | Co?! To ty nie jesteś Kuba? | - | 뭐?! 그럼 너 쿠바 아니야? | jesteś = 너 이다 | emotion=surprised
+8 | B | Jestem. Ale ciasto i tak możesz dać. | - | 맞아. 근데 케이크는 그래도 줘. | jestem = 나 이다 | emotion=teasing

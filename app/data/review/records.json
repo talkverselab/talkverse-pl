@@ -9,7 +9,7 @@
  "r0_friends_a2": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-19 Grok 빠른(Gemini 지적 반영, 받은 답 그대로)"
+   "grok_rewrite": "2026-11-23 Gemini 지적(⑤ 무례·오해 우선) 반영 Grok 다시 쓰기(빠른, PC 9249) — 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
@@ -114,7 +114,7 @@
  "r0_love_a3": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-23 Gemini 지적(⑤ 무례·오해 우선) 반영 Grok 다시 쓰기(빠른, PC 9249) — 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
@@ -142,7 +142,7 @@
  "r1_friends_a1": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-23 Gemini 지적(⑤ 무례·오해 우선) 반영 Grok 다시 쓰기(빠른, PC 9249) — 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
@@ -184,7 +184,7 @@
  "r1_friends_b1": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-23 Gemini 지적(⑤ 무례·오해 우선) 반영 Grok 다시 쓰기(빠른, PC 9249) — 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
@@ -212,7 +212,7 @@
  "r1_friends_b5": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-23 Gemini 지적(⑤ 무례·오해 우선) 반영 Grok 다시 쓰기(빠른, PC 9249) — 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
@@ -247,7 +247,7 @@
  "r1_life_a2": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-23 Gemini 지적(⑤ 무례·오해 우선) 반영 Grok 다시 쓰기(빠른, PC 9249) — 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
@@ -261,14 +261,14 @@
  "r1_life_a4": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-23 Gemini 지적(⑤ 무례·오해 우선) 반영 Grok 다시 쓰기(빠른, PC 9249) — 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r1_life_b1": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-23 Gemini 지적(⑤ 무례·오해 우선) 반영 Grok 다시 쓰기(빠른, PC 9249) — 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
@@ -289,14 +289,14 @@
  "r1_life_b4": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-23 Gemini 지적(⑤ 무례·오해 우선) 반영 Grok 다시 쓰기(빠른, PC 9249) — 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r1_life_c1": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-23 Gemini 지적(⑤ 무례·오해 우선) 반영 Grok 다시 쓰기(빠른, PC 9249) — 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
@@ -331,7 +331,7 @@
  "r1_love_a2": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-23 Gemini 지적(⑤ 무례·오해 우선) 반영 Grok 다시 쓰기(빠른, PC 9249) — 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
@@ -422,7 +422,7 @@
  "r1_study_b1": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-23 Gemini 지적(⑤ 무례·오해 우선) 반영 Grok 다시 쓰기(빠른, PC 9249) — 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
@@ -471,7 +471,7 @@
  "r1_travel_b2": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-23 Gemini 지적(⑤ 무례·오해 우선) 반영 Grok 다시 쓰기(빠른, PC 9249) — 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
@@ -485,7 +485,7 @@
  "r1_travel_c2": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-23 Gemini 지적(⑤ 무례·오해 우선) 반영 Grok 다시 쓰기(빠른, PC 9249) — 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
@@ -527,21 +527,21 @@
  "r2_friends_c2": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-23 Gemini 지적(⑤ 무례·오해 우선) 반영 Grok 다시 쓰기(빠른, PC 9249) — 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r2_friends_c3": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-23 Gemini 지적(⑤ 무례·오해 우선) 반영 Grok 다시 쓰기(빠른, PC 9249) — 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r2_friends_c4": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-23 Gemini 지적(⑤ 무례·오해 우선) 반영 Grok 다시 쓰기(빠른, PC 9249) — 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
@@ -597,7 +597,7 @@
  "r2_life_b4": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-23 Gemini 지적(⑤ 무례·오해 우선) 반영 Grok 다시 쓰기(빠른, PC 9249) — 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
@@ -625,14 +625,14 @@
  "r2_life_c4": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-23 Gemini 지적(⑤ 무례·오해 우선) 반영 Grok 다시 쓰기(빠른, PC 9249) — 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r2_life_c5": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-23 Gemini 지적(⑤ 무례·오해 우선) 반영 Grok 다시 쓰기(빠른, PC 9249) — 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
@@ -646,7 +646,7 @@
  "r2_love_b2": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-23 Gemini 지적(⑤ 무례·오해 우선) 반영 Grok 다시 쓰기(빠른, PC 9249) — 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
@@ -688,7 +688,7 @@
  "r2_love_c3": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-23 Gemini 지적(⑤ 무례·오해 우선) 반영 Grok 다시 쓰기(빠른, PC 9249) — 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
@@ -793,7 +793,7 @@
  "r2_work_c3": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-23 Grok 다시 쓰기(빠른, M4 9249) — 사용자 「134편 다시 쓰기 결정 - 그록을 무조건 거치도록」, 받은 답 그대로·독음 다시"
+   "grok_rewrite": "2026-11-23 Gemini 지적(⑤ 무례·오해 우선) 반영 Grok 다시 쓰기(빠른, PC 9249) — 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
@@ -814,7 +814,7 @@
  "r3_culture_b3": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-23 Grok 다시 쓰기(빠른, M4 9249) — 사용자 「134편 다시 쓰기 결정 - 그록을 무조건 거치도록」, 받은 답 그대로·독음 다시"
+   "grok_rewrite": "2026-11-23 Gemini 지적(⑤ 무례·오해 우선) 반영 Grok 다시 쓰기(빠른, PC 9249) — 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
@@ -835,42 +835,42 @@
  "r3_culture_b6": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-23 Grok 다시 쓰기(빠른, M4 9249) — 사용자 「134편 다시 쓰기 결정 - 그록을 무조건 거치도록」, 받은 답 그대로·독음 다시"
+   "grok_rewrite": "2026-11-23 Gemini 지적(⑤ 무례·오해 우선) 반영 Grok 다시 쓰기(빠른, PC 9249) — 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r3_life_b1": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-23 Grok 다시 쓰기(빠른, M4 9249) — 사용자 「134편 다시 쓰기 결정 - 그록을 무조건 거치도록」, 받은 답 그대로·독음 다시"
+   "grok_rewrite": "2026-11-23 Gemini 지적(⑤ 무례·오해 우선) 반영 Grok 다시 쓰기(빠른, PC 9249) — 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r3_life_b2": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-23 Grok 다시 쓰기(빠른, M4 9249) — 사용자 「134편 다시 쓰기 결정 - 그록을 무조건 거치도록」, 받은 답 그대로·독음 다시"
+   "grok_rewrite": "2026-11-23 Gemini 지적(⑤ 무례·오해 우선) 반영 Grok 다시 쓰기(빠른, PC 9249) — 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r3_life_b3": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-23 Grok 다시 쓰기(빠른, M4 9249) — 사용자 「134편 다시 쓰기 결정 - 그록을 무조건 거치도록」, 받은 답 그대로·독음 다시"
+   "grok_rewrite": "2026-11-23 Gemini 지적(⑤ 무례·오해 우선) 반영 Grok 다시 쓰기(빠른, PC 9249) — 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r3_life_b4": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-23 Grok 다시 쓰기(빠른, M4 9249) — 사용자 「134편 다시 쓰기 결정 - 그록을 무조건 거치도록」, 받은 답 그대로·독음 다시"
+   "grok_rewrite": "2026-11-23 Gemini 지적(⑤ 무례·오해 우선) 반영 Grok 다시 쓰기(빠른, PC 9249) — 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r3_survival_b1": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-23 Grok 다시 쓰기(빠른, M4 9249) — 사용자 「134편 다시 쓰기 결정 - 그록을 무조건 거치도록」, 받은 답 그대로·독음 다시"
+   "grok_rewrite": "2026-11-23 Gemini 지적(⑤ 무례·오해 우선) 반영 Grok 다시 쓰기(빠른, PC 9249) — 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
@@ -884,7 +884,7 @@
  "r3_survival_b2": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-23 Grok 다시 쓰기(빠른, M4 9249) — 사용자 「134편 다시 쓰기 결정 - 그록을 무조건 거치도록」, 받은 답 그대로·독음 다시"
+   "grok_rewrite": "2026-11-23 Gemini 지적(⑤ 무례·오해 우선) 반영 Grok 다시 쓰기(빠른, PC 9249) — 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },

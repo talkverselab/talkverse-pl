@@ -1,8 +1,8 @@
 === r1_friends_b4
 kind: long
-title: 눈싸움
+title: 눈덩이 맞고 사과
 emoji: ❄️
-scene: 눈 오는 Planty. 카시아가 던진 눈덩이 하나가 공원 전체 눈싸움이 된다
+scene: 눈 오는 Planty. 카시아와 둘이 눈싸움하다 지나가던 사람에게 맞아서 사과한다
 b: Kasia
 register: 반말(친구)
 twist: chaos
@@ -10,11 +10,11 @@ goal: 격 골격: na Planty(대격) · za wszystko · Wszyscy na + 대격
 expressions: patrz; dobra; czekaj
 inflect: Kasia → Kasia → Kasię / być → był → była
 fix: 둘이 눈싸움, 지나가던 사람에게 사과
-1 | B | Patrz, jaki śnieg! Chodź na Planty! | - | 봐, 눈 엄청 와! 플란티 가자! | jaki śnieg! = 눈 대박!(감탄) | emotion=excited
-2 | A | Dobra. Ale ja nic nie robię. | - | 알았어. 근데 난 아무것도 안 한다. |  | emotion=stiff
-3 | B | Masz! To za wszystko! | - | 받아라! 그동안 쌓인 거야! | Masz! = 받아!(던질 때) | emotion=teasing
-4 | A | Ej! No to ty też masz! | - | 야! 그럼 너도 받아! |  | emotion=shout
-5 | C | Au! Kto to był? | - | 아야! 누구야? |  | emotion=annoyed
-6 | A | Nie ja! To była Kasia! | - | 나 아니야! 카시아였어! | był(남) → była(여): Kasia 에 맞춤 | emotion=flustered
-7 | C | Dobra. Ludzie! Wszyscy na Kasię! | - | 좋아. 여러분! 다 같이 카시아 공격! | na Kasię = 카시아를 향해(대격) | emotion=shout | TWIST
-8 | B | Czekaj! Ja ich nie znam! Mama?! | - | 잠깐! 나 저 사람들 몰라! 엄마?! |  | emotion=neutral
+1 | B | Patrz, ile śniegu! Idziemy na Planty! | - | 봐, 눈 엄청 와! 플란티 가자! | na Planty = 플란티로(대격) | emotion=excited
+2 | A | Dobra. Ale ja nic nie rzucam. | - | 알았어. 근데 난 아무것도 안 던져. |  | emotion=stiff
+3 | B | Łap! To za wszystko! | - | 받아! 그동안 쌓인 거! | za wszystko = 그동안 쌓인 거 | emotion=teasing
+4 | A | Ej! No to ty też łap! | - | 야! 그럼 너도 받아! |  | emotion=shout
+5 | C | Auć! Kto to był? | - | 아야! 누구야? | był = 였다(남) | emotion=annoyed
+6 | A | Przepraszam! To była Kasia! | - | 미안해! 카시아였어! | była = 였다(여) | emotion=flustered
+7 | C | Dobra. Wszyscy na Kasię! | - | 좋아. 다 같이 카시아 공격! | na Kasię = 카시아를(대격) | emotion=shout | TWIST
+8 | B | Czekaj! Ja ich nie znam! Mama?! | - | 잠깐! 나 저 사람들 몰라! 엄마?! |  | emotion=surprised

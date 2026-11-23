@@ -31,9 +31,9 @@
   {
    "num": 1,
    "speaker": "B",
-   "es": "Piknik nad Wisłą! Ty i ja!",
-   "rd": "피크닉 나트 비스웡! 티 이 야!",
-   "ko": "비스와 강가 피크닉! 너랑 나!",
+   "es": "Piknik nad Wisłą jutro! Idziesz ze mną?",
+   "rd": "피크닉 나트 비스웡 유트로! 이지에슈 제 므농?",
+   "ko": "내일 비스와 강가 피크닉! 같이 갈래?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -45,9 +45,9 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "Super! A co ja mam wziąć?",
-   "rd": "수페르! 아 초 야 맘 브지옹치?",
-   "ko": "좋아! 나는 뭐 가져와?",
+   "es": "Super! A co mam wziąć?",
+   "rd": "수페르! 아 초 맘 브지옹치?",
+   "ko": "좋아! 뭐 가져갈까?",
    "note": "mam = 내가 가져(1인칭)",
    "tags": [],
    "twist": false,
@@ -61,7 +61,7 @@
    "speaker": "B",
    "es": "Jedzenie biorę ja, wiadomo.",
    "rd": "예제니에 비오레 야, 비아도모.",
-   "ko": "먹을 건 내가 가져, 당연히.",
+   "ko": "먹을 건 내가 가져갈게, 당연하지.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -73,9 +73,9 @@
   {
    "num": 4,
    "speaker": "A",
-   "es": "To ja mam coś do siedzenia.",
-   "rd": "토 야 맘 초시 도 시에제니아.",
-   "ko": "그럼 난 깔고 앉을 거 챙길게.",
+   "es": "To ja wezmę coś do siedzenia.",
+   "rd": "토 야 베즈메 초시 도 시에제니아.",
+   "ko": "그럼 난 깔고 앉을 거 가져갈게.",
    "note": "coś do siedzenia = 앉을 것(생격)",
    "tags": [],
    "twist": false,
@@ -87,10 +87,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "es": "Spoko. Ale co konkretnie masz?",
-   "rd": "스포코. 알레 초 콘크레트니에 마슈?",
-   "ko": "오케이. 근데 정확히 뭐 가져와?",
-   "note": "masz = 너 가져(2인칭)",
+   "es": "Spoko. Ale co konkretnie? Masz koc?",
+   "rd": "스포코. 알레 초 콘크레트니에? 마슈 코츠?",
+   "ko": "오케이. 근데 정확히? 담요 있어?",
+   "note": "masz = 너 있어(2인칭)",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -153,7 +153,7 @@
    ],
    "ui": "bubble",
    "at": "10:07",
-   "emotion": "neutral"
+   "emotion": "flustered"
   }
  ],
  "inflect": [

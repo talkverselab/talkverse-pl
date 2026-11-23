@@ -45,9 +45,9 @@
   {
    "num": 1,
    "speaker": "B",
-   "es": "No, słyszałeś? Nowy w dziale się pojawił.",
-   "rd": "노, 스위샤웨시? 노비 브 지알레 시엥 포야비우.",
-   "ko": "야, 들었어? 부서에 새 사람 나타났대.",
+   "es": "Ej, słyszałeś? Nowy gość się pojawił w dziale.",
+   "rd": "에이, 스위샤웨시? 노비 고시치 시엥 포야비우 브 지알레.",
+   "ko": "야, 들었어? 부서에 새로운 사람 나타났어.",
    "note": "słyszałeś/słyszałaś = 들었어?(남/여)",
    "tags": [
     "gender_m"
@@ -55,16 +55,16 @@
    "twist": false,
    "flags": [],
    "emotion": "excited",
-   "es_f": "No, słyszałaś? Nowy w dziale się pojawił.",
+   "es_f": "Ej, słyszałaś? Nowy gość się pojawił w dziale.",
    "ui": "bubble",
    "at": "09:05",
-   "rd_f": "노, 스위샤와시? 노비 브 지알레 시엥 포야비우."
+   "rd_f": "에이, 스위샤와시? 노비 고시치 시엥 포야비우 브 지알레."
   },
   {
    "num": 2,
    "speaker": "A",
-   "es": "Już wiesz? Skąd to?",
-   "rd": "유슈 비에슈? 스콩트 토?",
+   "es": "Już wiesz? A skąd wiesz?",
+   "rd": "유슈 비에슈? 아 스콩트 비에슈?",
    "ko": "벌써 알아? 어디서 알아?",
    "note": "wiesz = 알아",
    "tags": [],
@@ -77,8 +77,8 @@
   {
    "num": 3,
    "speaker": "B",
-   "es": "Ja zawsze wiem jako pierwsza.",
-   "rd": "야 자프셰 비엠 야코 피에르프샤.",
+   "es": "Ja zawsze wiem pierwsza.",
+   "rd": "야 자프셰 비엠 피에르프샤.",
    "ko": "난 늘 제일 먼저 알지.",
    "note": "wiem = 알아, pierwsza = 제일 먼저(여)",
    "tags": [],
@@ -91,8 +91,8 @@
   {
    "num": 4,
    "speaker": "A",
-   "es": "No i? Jaki jest ten nowy?",
-   "rd": "노 이? 야키 예스트 텐 노비?",
+   "es": "No i? Jaki on jest?",
+   "rd": "노 이? 야키 온 예스트?",
    "ko": "그래서? 그 신입 어때?",
    "note": "",
    "tags": [],
@@ -105,9 +105,9 @@
   {
    "num": 5,
    "speaker": "B",
-   "es": "Duży koleś. Non stop coś żre.",
-   "rd": "두지 콜레시. 논 스톱 초시 즈레.",
-   "ko": "덩치 큰 놈. 맨날 뭐 처먹고 있어.",
+   "es": "Duży koleś. Ciągle coś je.",
+   "rd": "두지 콜레시. 치옹글레 초시 예.",
+   "ko": "덩치 큰 녀석. 맨날 뭐 먹고 있어.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -119,8 +119,8 @@
   {
    "num": 6,
    "speaker": "A",
-   "es": "Hm. Dawaj dalej.",
-   "rd": "흠. 다바이 달레이.",
+   "es": "Hm. Mów dalej.",
+   "rd": "흠. 무프 달레이.",
    "ko": "흠. 더 해 봐.",
    "note": "",
    "tags": [],
@@ -133,8 +133,8 @@
   {
    "num": 7,
    "speaker": "B",
-   "es": "Na wszystko mówi spoko.",
-   "rd": "나 프시스트코 무비 스포코.",
+   "es": "Na wszystko odpowiada spoko.",
+   "rd": "나 프시스트코 오트포비아다 스포코.",
    "ko": "뭐든 spoko라고 해.",
    "note": "",
    "tags": [],
@@ -147,8 +147,8 @@
   {
    "num": 8,
    "speaker": "A",
-   "es": "Czekaj. Chłopak z brodą?",
-   "rd": "체카이. 흐워팍 즈 브로동?",
+   "es": "Czekaj. To ten z brodą?",
+   "rd": "체카이. 토 텐 즈 브로동?",
    "ko": "잠깐. 수염 있는 남자?",
    "note": "czekaj = 잠깐, z brodą = 수염 있는(조격)",
    "tags": [],
@@ -161,8 +161,8 @@
   {
    "num": 9,
    "speaker": "B",
-   "es": "No! Znasz go?!",
-   "rd": "노! 즈나슈 고?!",
+   "es": "No! Ty go znasz?!",
+   "rd": "노! 티 고 즈나슈?!",
    "ko": "응! 아는 사람이야?!",
    "note": "znasz = 알아",
    "tags": [],
@@ -189,8 +189,8 @@
   {
    "num": 11,
    "speaker": "B",
-   "es": "Serio?! To wszystko mów. Ma dziewczynę?",
-   "rd": "세리오?! 토 프시스트코 무프. 마 지에프치네?",
+   "es": "Serio?! Mów wszystko. Ma dziewczynę?",
+   "rd": "세리오?! 무프 프시스트코. 마 지에프치네?",
    "ko": "진짜?! 그럼 다 말해. 여자친구 있어?",
    "note": "serio = 진짜",
    "tags": [],
@@ -204,9 +204,9 @@
   {
    "num": 12,
    "speaker": "A",
-   "es": "Ma. Ale to chleb. Historia długa.",
-   "rd": "마. 알레 토 흐렙. 히스토리아 드우가.",
-   "ko": "있어. 근데 빵이야. 얘기 길어.",
+   "es": "Ma. Ale to skomplikowane. Długa historia.",
+   "rd": "마. 알레 토 스콤플리코바네. 드우가 히스토리아.",
+   "ko": "있어. 근데 복잡해요. 얘기 길어.",
    "note": "",
    "tags": [
     "callback:r1_life_a2"

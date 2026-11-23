@@ -1,19 +1,19 @@
 === r1_friends_c2
 kind: chat
-title: 양말 도둑
+title: 세탁실 양말 실종
 emoji: 🧦
-scene: 건물 세탁실에 널어 둔 A 의 양말이 자꾸 사라진다. A 가 카시아에게 수사를 부탁한다
+scene: 건물 세탁실에 널어 둔 A의 양말이 자꾸 사라진다. A가 카시아에게 수사를 부탁한다
 b: Kasia
 register: 반말(친구)
 twist: reveal
 goal: 복수 대격 skarpetki → 생격 skarpetek · 과거형 miałem/pytałem · wie ↔ wiesz
 expressions: co?; sorry
 inflect: skarpetka → skarpetki → skarpetek / wiedzieć → wie → wiesz
-1 | A | Kasia, ktoś kradnie moje skarpetki! | - | 카시아, 누가 내 양말을 훔쳐 가! | kradnie = 훔친다 | emotion=annoyed
+1 | A | Kasia, ktoś mi ciągle zabiera skarpetki! | - | 카시아, 누가 자꾸 내 양말을 가져가! | skarpetki = 양말들(대격) | emotion=annoyed
 2 | B | Co? Skąd? | - | 뭐? 어디서? |  | emotion=surprised
-3 | A | Z pralni. Wczoraj miałem dużo skarpetek. Dziś nic! | Z pralni. Wczoraj miałam dużo skarpetek. Dziś nic! | 세탁실에서. 어제 양말 많았는데. 오늘 하나도 없어! | dużo skarpetek = 많은 양말(생격) | emotion=annoyed
-4 | B | Może sąsiad? On wszystko wie. | - | 옆집 아저씨 아냐? 그분 다 알잖아. | wie = 안다 | emotion=teasing
-5 | A | Pytałem. Nic nie wie. Kolorowe, w kropki... | Pytałam. Nic nie wie. Kolorowe, w kropki... | 물어봤어. 모른대. 알록달록하고, 물방울무늬… | w kropki = 물방울무늬 | emotion=worried
-6 | B | W kropki? Różowe? | - | 물방울? 분홍색? |  | emotion=flustered
+3 | A | Z pralni. Wczoraj miałem sporo skarpetek. Dziś nic! | Z pralni. Wczoraj miałam sporo skarpetek. Dziś nic! | 세탁실에서. 어제 양말 꽤 있었는데. 오늘 하나도 없어! | skarpetek = 양말들(생격) | emotion=annoyed
+4 | B | Może sąsiad z dołu? On wszystko wie. | - | 아래층 아저씨 아냐? 그 사람 다 알잖아. | wie = 안다 | emotion=teasing
+5 | A | Pytałem. Nic nie wie. Kolorowe, w kropki były... | Pytałam. Nic nie wie. Kolorowe, w kropki były... | 물어봤어. 모른대. 알록달록하고 물방울무늬였는데… |  | emotion=worried
+6 | B | W kropki? Różowe? | - | 물방울무늬? 분홍색? |  | emotion=flustered
 7 | A | Tak! Skąd wiesz? | - | 응! 어떻게 알아? | wiesz = 너는 안다 | emotion=surprised
-8 | B | Bo... mam je teraz na sobie. Sorry! | - | 그게… 지금 내가 신고 있어. 미안! | na sobie = 몸에 걸치고 | emotion=shy | TWIST
+8 | B | Bo... mam je teraz na sobie. Sorry! | - | 그게… 지금 내가 신고 있어. 미안! |  | emotion=shy | TWIST

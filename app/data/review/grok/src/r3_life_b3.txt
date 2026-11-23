@@ -9,18 +9,18 @@ twist: reveal
 goal: 항의·해명과 복수 인칭: Ktoś u państwa śpiewa · My śpimy · Macie tu kogoś? · słyszycie?
 expressions: czekaj; dzięki; dobra
 inflect: śpiewać → śpiewa → śpiewamy → śpiewam / mieć → mamy → macie
-1 | B | Dobry wieczór, panowie. Mamy problem. | Dobry wieczór, proszę państwa. Mamy problem. | 안녕들 하신가. 문제가 있네. | panowie = 남자 여러분 | emotion=stiff
-2 | A | Dobry wieczór. Co się stało? Znowu woda? | - | 안녕하세요. 무슨 일이에요? 또 물이요? |  | emotion=worried
-3 | B | Nie. Ktoś u państwa śpiewa w nocy. O drugiej, o trzeciej. | - | 아니. 자네들 집에서 누가 밤에 노래를 해. 두 시, 세 시에. | u państwa = 당신들 집에서 | emotion=stiff
-4 | C | My? Śpiewamy? Panie Jerzy, my w nocy śpimy jak dzieci. | - | 우리가요? 노래를요? 예지 아저씨, 우린 밤에 애기처럼 자요. |  | emotion=surprised
-5 | B | Słyszę przez ścianę. Piękny głos. Stare piosenki. | - | 벽 너머로 들려. 목소리가 좋아. 옛날 노래들. |  | emotion=stiff
-6 | A | To nie my. Ja śpiewam tylko pod prysznicem, a Kuba w ogóle nie umie. | - | 저희 아니에요. 저는 샤워할 때만 부르고, 쿠바는 아예 못 불러요. |  | emotion=polite
-7 | C | Dzięki. Ale to prawda. | - | 고맙다. 근데 맞아. |  | emotion=tsukkomi
-8 | B | To kto? Może macie tu kogoś? Dziewczynę? | - | 그럼 누구야? 여기 누구 숨겨 놨나? 여자 친구? | macie = 너희 있다(복수 2인칭) | emotion=teasing
-9 | A | Nikogo nie mamy! Proszę wejść i zobaczyć. | - | 아무도 없어요! 들어와서 보세요. |  | emotion=flustered
-10 | C | Czekajcie... słyszycie? Teraz ktoś śpiewa. | - | 잠깐만요... 들려요? 지금 누가 노래해요. |  | emotion=surprised
-11 | A | To z góry. To pani Zofia! | - | 위층이에요. 조피아 할머니예요! |  | emotion=surprised | TWIST
-12 | B | Pani Zofia? Ta od sernika? Taki głos? | - | 조피아 부인이? 치즈케이크 굽는 그분이? 그런 목소리를? |  | emotion=neutral
-13 | C | Panie Jerzy, co z twarzą? Czerwona jak burak. | - | 예지 아저씨, 얼굴이 왜 그래요? 비트처럼 빨개요. | czerwony jak burak = 홍당무처럼 빨간 | emotion=teasing
-14 | B | Cicho. Można u państwa posiedzieć? Tylko jedną piosenkę. | - | 쉿. 자네들 집에 좀 앉아 있어도 되나? 딱 한 곡만. |  | emotion=shy
-15 | A | Dobra. Ale o czwartej śpiewamy wszyscy razem. | - | 좋아요. 대신 네 시엔 다 같이 불러요. |  | emotion=amused
+1 | B | Wieczór, chłopaki. Coś nie tak. | Wieczór, proszę państwa. Coś nie tak. | 저녁입니다, 남자애들. 뭔가 이상해요. | chłopaki = 남자애들 | emotion=stiff
+2 | A | Dobry wieczór. Co tym razem? Znowu woda? | - | 안녕하세요. 이번엔 뭐예요? 또 물이요? |  | emotion=worried
+3 | B | Nie woda. Ktoś u was śpiewa w nocy. O drugiej, o trzeciej. | - | 물 아니야. 너희 집에서 누가 밤에 노래를 해. 두 시, 세 시에. | u was = 너희 집에서 | emotion=stiff
+4 | C | My śpiewamy? No nie, Panie Jerzy, my śpimy jak kamienie. | - | 우리가 노래요? 아뇨, 예지 아저씨, 우린 밤에 돌처럼 자요. |  | emotion=surprised
+5 | B | Przez ścianę słyszę. Głos piękny, stare piosenki. | - | 벽 너머로 들려. 목소리 좋고, 옛날 노래들. |  | emotion=stiff
+6 | A | To nie my. Śpiewam tylko pod prysznicem, Kuba wcale nie umie. | - | 저희 아니에요. 전 샤워할 때만 부르고, 쿠바는 전혀 못 해요. | śpiewam = 나는 노래한다 | emotion=polite
+7 | C | Dzięki. Ale to fakt. | - | 고맙다. 근데 사실이야. |  | emotion=amused
+8 | B | No to kto? Macie tu kogoś? Dziewczynę? | - | 그럼 누구? 여기 누구 있어? 여자친구? | macie = 너희 있다 | emotion=teasing
+9 | A | Nikogo nie mamy! Wejdź pan i zobacz. | - | 아무도 없어요! 아저씨 들어와서 보세요. |  | emotion=flustered
+10 | C | Czekaj... słyszycie? Ktoś śpiewa teraz. | - | 잠깐... 들려? 지금 누가 노래해. |  | emotion=surprised
+11 | A | To z góry. Pani Zofia! | - | 위층이에요. 조피아 부인이요! |  | emotion=surprised | TWIST
+12 | B | Pani Zofia? Ta od sernika? Taki głos? | - | 조피아 부인이? 치즈케이크 하는 그분이? 그런 목소리? |  | emotion=surprised
+13 | C | Panie Jerzy, co z twarzą? Czerwona jak burak. | - | 예지 아저씨, 얼굴이 왜요? 비트처럼 빨개요. | czerwona jak burak = 홍당무처럼 빨간 | emotion=teasing
+14 | B | Cicho. Mogę u was posiedzieć? Tylko jedną. | - | 쉿. 너희 집에 좀 앉아도 되나? 한 곡만. |  | emotion=shy
+15 | A | Dobra. Ale o czwartej wszyscy śpiewamy razem. | - | 좋아요. 대신 네 시엔 다 같이 노래해요. |  | emotion=amused

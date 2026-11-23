@@ -9,11 +9,11 @@ twist: slip
 goal: jest mi gorąco(여격) vs jestem gorący · do pana Jerzego(생격) · pisałem/pisałam
 expressions: o matko; spoko; serio
 inflect: Jerzy → Jerzego → Jerzy / pan → pana → pan / mówić → mówi → mów
-1 | B | O matko, co za upał. | - | 맙소사, 무슨 더위가 이래. | co za ~ = 무슨 ~가 이래 | emotion=annoyed
-2 | A | Wiem. Pisałem do pana Jerzego. | Wiem. Pisałam do pana Jerzego. | 그러니까. 예지 아저씨한테 문자 했어. | do pana Jerzego = 예지 아저씨에게(생격) | emotion=worried
-3 | B | I co? Co mówi? | - | 그래서? 뭐래? |  | emotion=worried
-4 | A | Nic. Pan Jerzy jak zawsze. | - | 아무 말도. 예지 아저씨는 늘 그렇지. | do pana Jerzego(생격) ↔ pan Jerzy(주격) | emotion=amused
-5 | B | Spoko. Masz, to dla ciebie. Zimne. | - | 괜찮아. 자, 너 줄게. 시원해. | dla ciebie = 너를 위해(생격) | emotion=gentle
-6 | A | Dzięki. Wiesz, jestem bardzo gorący. | Dzięki. Wiesz, jestem bardzo gorąca. | 고마워. 있잖아, 나 엄청 뜨거워(=섹시해). | jestem gorący = 나 섹시해(×) → 더울 땐 jest mi gorąco | emotion=cheerful | TWIST
-7 | B | Serio? Gratulacje. Ale mów: jest mi gorąco. | - | 진짜? 축하해. 근데 「나 더워」는 jest mi gorąco 야. | jest mi gorąco = 나 더워(여격 mi) | emotion=neutral
-8 | A | Jest mi gorąco... i teraz głupio. | - | 나 더워… 그리고 지금 좀 민망해. | jest mi głupio = 나 민망해 | emotion=flustered
+1 | B | O matko, nie da się tu wytrzymać. | - | 맙소사, 여기서 못 버티겠어. |  | emotion=annoyed
+2 | A | No właśnie. Pisałem do pana Jerzego. | No właśnie. Pisałam do pana Jerzego. | 그러게. 예지 아저씨한테 문자 했어. | do pana Jerzego = 예지 아저씨에게(생격) · pisałem/pisałam = 썼어 | emotion=worried
+3 | B | I co? Co mówi pan? | - | 그래서? 아저씨가 뭐래? | mówi = 말하다(3인칭) | emotion=worried
+4 | A | Nic nowego. Pan Jerzy jak zwykle. | - | 별말 없어. 예지 아저씨는 늘 그렇지. | Pan Jerzy = 예지 아저씨(주격) | emotion=amused
+5 | B | Spoko. Masz, weź to. Zimne. | - | 괜찮아. 자, 이거 가져. 시원해. |  | emotion=gentle
+6 | A | Dzięki. Wiesz, jestem mega gorący. | Dzięki. Wiesz, jestem mega gorąca. | 고마워. 있잖아, 나 엄청 뜨거워(=섹시해). | jestem gorący/gorąca = 나 섹시해(×) | emotion=cheerful | TWIST
+7 | B | Serio? No gratulacje. Ale mów: jest mi gorąco. | - | 진짜? 축하해. 근데 「나 더워」는 jest mi gorąco 야. | mów = 말해(명령) · jest mi gorąco = 나 더워(여격) | emotion=neutral
+8 | A | Jest mi gorąco... i trochę głupio. | - | 나 더워… 그리고 좀 민망해. | jest mi głupio = 나 민망해 | emotion=flustered

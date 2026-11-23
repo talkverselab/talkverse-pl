@@ -9,11 +9,11 @@ twist: emotion
 goal: 처소격 w ciasteczku · 대명사 격 ciebie(생격) ↔ tobie(처소격)
 expressions: o rany; czekaj
 inflect: ciasteczko → ciasteczko → ciasteczku / ty → ciebie → tobie
-1 | B | Masz! Ciasteczko z wróżbą. Otwórz! | - | 자! 포춘쿠키야. 열어 봐! | z wróżbą = 운세가 든 | emotion=excited
-2 | A | Ktoś blisko ciebie myśli o tobie. O rany. | - | '네 가까이 있는 누군가가 너를 생각한다.' 세상에. | blisko ciebie(생격) · o tobie(처소격) | emotion=amused
-3 | B | Ciekawe kto. A w moim ciasteczku nic! | - | 누굴까. 근데 내 쿠키엔 아무것도 없어! | w moim ciasteczku = 내 쿠키 안에(처소격) | emotion=teasing
-4 | A | Czekaj... to jest pisane ręcznie. | - | 잠깐… 이거 손으로 쓴 거잖아. | ręcznie = 손으로 | emotion=surprised
-5 | B | Serio? Pokaż. Hm, ładne litery. | - | 진짜? 보여 줘. 흠, 글씨 예쁘네. |  | emotion=stiff
-6 | A | Ola. Kto to napisał? | - | 올라. 이거 누가 썼어? |  | emotion=teasing
-7 | B | Nie wiem. Ktoś... blisko ciebie. | - | 몰라. 누군가… 네 가까이 있는 사람. |  | emotion=shy | TWIST
-8 | A | Jak blisko? | - | 얼마나 가까이? |  | emotion=gentle
+1 | B | Weź, ciasteczko. Z wróżbą w środku. No otwórz! | - | 자, 포춘쿠키. 안에 운세 있어. 빨리 열어! | z wróżbą = 운세가 든 | emotion=excited
+2 | A | Blisko ciebie ktoś o tobie myśli. O rany. | - | 네 가까이 있는 누군가가 너를 생각하네. 세상에. | blisko ciebie(생격) · o tobie(처소격) | emotion=amused
+3 | B | Ciekawe, kto to. A w moim ciasteczku pusto! | - | 누구일까. 근데 내 쿠키 안엔 아무것도 없어! | w moim ciasteczku = 내 쿠키 안에(처소격) | emotion=teasing
+4 | A | Czekaj... ktoś to ręcznie napisał. | - | 잠깐… 이거 손으로 쓴 거네. | ręcznie = 손으로 | emotion=surprised
+5 | B | Serio? Daj, zobaczę. Hm, ładne litery. | - | 진짜? 보여 줘. 흠, 글씨 예쁘다. |  | emotion=stiff
+6 | A | Ola, kto to pisał? | - | 올라, 누가 쓴 거야? |  | emotion=teasing
+7 | B | Nie wiem. Ktoś blisko ciebie... | - | 몰라. 누군가… 네 가까이 있는 사람. |  | emotion=shy | TWIST
+8 | A | Jak bardzo blisko? | - | 얼마나 가까이? |  | emotion=gentle

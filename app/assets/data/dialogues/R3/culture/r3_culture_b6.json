@@ -47,9 +47,9 @@
   {
    "num": 1,
    "speaker": "C",
-   "es": "No to co, lepimy pierogi. Ręce umyte? Zaczynamy!",
-   "rd": "노 토 초, 레피미 피에로기. 렝체 우미테? 자치나미!",
-   "ko": "자 그럼, 피에로기 빚자. 손 씻었니? 시작하자!",
+   "es": "Dobra, lepimy pierogi razem. Ręce czyste? No to ruszamy!",
+   "rd": "도브라, 레피미 피에로기 라젬. 렝체 치스테? 노 토 루샤미!",
+   "ko": "좋아, 같이 피에로기 빚자. 손 깨끗해? 자, 시작!",
    "note": "lepimy = 우리 빚는다",
    "tags": [],
    "twist": false,
@@ -59,10 +59,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "Tak. Pani mi pokaże, jak lepić te pierogi?",
-   "rd": "탁. 파니 미 포카제, 약 레피치 테 피에로기?",
-   "ko": "네. 이 피에로기 어떻게 빚는지 보여 주실래요?",
-   "note": "Pani mi pokaże? = 보여 주시겠어요?(존칭)",
+   "es": "Tak, pani. Czy pokaże mi pani, jak lepić pierogi?",
+   "rd": "탁, 파니. 치 포카제 미 파니, 약 레피치 피에로기?",
+   "ko": "네, 할머님. 피에로기 어떻게 빚는지 보여 주실래요?",
+   "note": "Pokaże mi pani = 보여 주시겠어요?(존칭)",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -71,9 +71,9 @@
   {
    "num": 3,
    "speaker": "C",
-   "es": "Patrz. Bierzesz kółko, nakładasz farsz i mocno zamykasz.",
-   "rd": "파트슈. 비에제슈 쿠우코, 나크와다슈 파르슈 이 모츠노 자미카슈.",
-   "ko": "봐. 반죽 잡고, 소 넣고 꼭 닫아.",
+   "es": "Patrz. Bierzesz ciasto, kładziesz farsz i dobrze sklejasz brzegi.",
+   "rd": "파트슈. 비에제슈 치아스토, 크와지에슈 파르슈 이 도브제 스클레야슈 브제기.",
+   "ko": "봐. 반죽 잡고, 소 넣고 가장자리 잘 붙여.",
    "note": "patrz",
    "tags": [],
    "twist": false,
@@ -83,9 +83,9 @@
   {
    "num": 4,
    "speaker": "B",
-   "es": "Babcia lepi sto pierogów na godzinę, ja ledwo dziesięć.",
-   "rd": "바프치아 레피 스토 피에로구프 나 고지네, 야 레드보 지에시엥치.",
-   "ko": "할머니는 한 시간에 백 개, 난 겨우 열 개.",
+   "es": "Babcia lepi sto pierogów w godzinę, a ja ledwo kilka.",
+   "rd": "바프치아 레피 스토 피에로구프 브 고지네, 아 야 레드보 킬카.",
+   "ko": "할머니는 한 시간에 백 개 빚는데, 난 겨우 몇 개.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -95,8 +95,8 @@
   {
    "num": 5,
    "speaker": "A",
-   "es": "Mój pieróg wygląda jak poduszeczka.",
-   "rd": "무이 피에룩 비글롱다 약 포두셰치카.",
+   "es": "Mój pieróg jest jak mała poduszka.",
+   "rd": "무이 피에룩 예스트 약 마와 포두슈카.",
    "ko": "내 피에로기는 작은 베개 같아.",
    "note": "",
    "tags": [],
@@ -107,9 +107,9 @@
   {
    "num": 6,
    "speaker": "C",
-   "es": "Nic nie szkodzi. Pierwsze pierogi zawsze wychodzą krzywe.",
-   "rd": "니츠 니에 슈코지. 피에르프셰 피에로기 자프셰 비호종 크시베.",
-   "ko": "괜찮아. 처음 피에로기들은 항상 비뚤어.",
+   "es": "Nic nie szkodzi. Pierwsze pierogi zawsze wychodzą trochę krzywe.",
+   "rd": "니츠 니에 슈코지. 피에르프셰 피에로기 자프셰 비호종 트로헤 크시베.",
+   "ko": "괜찮아. 처음 피에로기는 항상 좀 비뚤어.",
    "note": "nic nie szkodzi",
    "tags": [],
    "twist": false,
@@ -119,9 +119,9 @@
   {
    "num": 7,
    "speaker": "B",
-   "es": "Nie dawaj za dużo farszu, bo pierogi pękną w wodzie.",
-   "rd": "니에 다바이 자 두조 파르슈, 보 피에로기 펭크농 브 보지에.",
-   "ko": "소 너무 많이 넣지 마, 피에로기 물에서 터져.",
+   "es": "Nie wkładaj tyle farszu, bo pierogi pękną w garnku.",
+   "rd": "니에 프크와다이 틸레 파르슈, 보 피에로기 펭크농 브 가른쿠.",
+   "ko": "소 너무 많이 넣지 마, 피에로기 냄비에서 터져.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -131,9 +131,9 @@
   {
    "num": 8,
    "speaker": "A",
-   "es": "Za późno. Już wrzuciłem je do garnka.",
-   "rd": "자 푸즈노. 유슈 브주치웸 예 도 가른카.",
-   "ko": "늦었어. 이미 냄비에 넣었어.",
+   "es": "Za późno, wrzuciłem już pierogi do garnka.",
+   "rd": "자 푸즈노, 브주치웸 유슈 피에로기 도 가른카.",
+   "ko": "늦었어, 이미 피에로기 냄비에 넣었어.",
    "note": "",
    "tags": [
     "gender_m"
@@ -141,15 +141,15 @@
    "twist": false,
    "flags": [],
    "emotion": "stiff",
-   "es_f": "Za późno. Już wrzuciłam je do garnka.",
-   "rd_f": "자 푸즈노. 유슈 브주치왐 예 도 가른카."
+   "es_f": "Za późno, wrzuciłam już pierogi do garnka.",
+   "rd_f": "자 푸즈노, 브주치왐 유슈 피에로기 도 가른카."
   },
   {
    "num": 9,
    "speaker": "C",
-   "es": "O matko. Te pierogi zrobiły się zupą.",
-   "rd": "오 마트코. 테 피에로기 즈로비위 시엥 주퐁.",
-   "ko": "맙소사. 이 피에로기들이 수프가 됐네.",
+   "es": "O matko. Zrobiła się z nich zupa.",
+   "rd": "오 마트코. 즈로비와 시엥 즈 니흐 주파.",
+   "ko": "맙소사. 이걸로 수프가 됐네.",
    "note": "o matko",
    "tags": [],
    "twist": false,
@@ -159,40 +159,40 @@
   {
    "num": 10,
    "speaker": "B",
-   "es": "Wymyśliłeś nową zupę z pierogów.",
-   "rd": "비미시리웨시 노봉 주페 스 피에로구프.",
-   "ko": "새로운 피에로기 수프를 만들었네.",
+   "es": "Wymyśliłeś zupę z pierogów.",
+   "rd": "비미시리웨시 주페 스 피에로구프.",
+   "ko": "피에로기 수프를 발명했네.",
    "note": "",
    "tags": [
     "gender_m"
    ],
    "twist": false,
    "flags": [],
-   "es_f": "Wymyśliłaś nową zupę z pierogów.",
+   "es_f": "Wymyśliłaś zupę z pierogów.",
    "emotion": "amused",
-   "rd_f": "비미시리와시 노봉 주페 스 피에로구프."
+   "rd_f": "비미시리와시 주페 스 피에로구프."
   },
   {
    "num": 11,
    "speaker": "A",
-   "es": "Przepraszam, pani Zofio. Zmarnowałem wszystkie pierogi.",
-   "rd": "프셰프라샴, 파니 조피오. 즈마르노바웸 프시스트키에 피에로기.",
-   "ko": "죄송해요, 조피아 할머님. 피에로기를 다 망쳤어요.",
+   "es": "Przepraszam, pani Zofio. Wszystkie pierogi zmarnowałem.",
+   "rd": "프셰프라샴, 파니 조피오. 프시스트키에 피에로기 즈마르노바웸.",
+   "ko": "죄송해요, 조피아 여사님. 피에로기를 다 망쳤어요.",
    "note": "",
    "tags": [
     "gender_m"
    ],
    "twist": false,
    "flags": [],
-   "es_f": "Przepraszam, pani Zofio. Zmarnowałam wszystkie pierogi.",
+   "es_f": "Przepraszam, pani Zofio. Wszystkie pierogi zmarnowałam.",
    "emotion": "sad",
-   "rd_f": "프셰프라샴, 파니 조피오. 즈마르노바왐 프시스트키에 피에로기."
+   "rd_f": "프셰프라샴, 파니 조피오. 프시스트키에 피에로기 즈마르노바왐."
   },
   {
    "num": 12,
    "speaker": "C",
-   "es": "Nie mów do mnie pani. Kto ze mną lepi, mówi babciu.",
-   "rd": "니에 무프 도 므니에 파니. 크토 제 므농 레피, 무비 바프치우.",
+   "es": "Nie mów mi pani. Jak ktoś lepi ze mną, mówi babciu.",
+   "rd": "니에 무프 미 파니. 약 크토시 레피 제 므농, 무비 바프치우.",
    "ko": "'할머님'이라고 하지 마. 나랑 같이 빚는 사람은 할머니라고 해.",
    "note": "babciu = 할머니(호격)",
    "tags": [],
@@ -203,9 +203,9 @@
   {
    "num": 13,
    "speaker": "A",
-   "es": "No dobrze... babciu.",
-   "rd": "노 도브제... 바프치우.",
-   "ko": "네... 할머니.",
+   "es": "Dobrze, babciu.",
+   "rd": "도브제, 바프치우.",
+   "ko": "좋아요, 할머니.",
    "note": "",
    "tags": [],
    "twist": false,
@@ -215,31 +215,21 @@
   {
    "num": 14,
    "speaker": "B",
-   "es": "Serio? Mój kuzyn czekał na to pięć lat.",
-   "rd": "세리오? 무이 쿠진 체카우 나 토 피엥치 라트.",
+   "es": "Serio? Mój kuzyn pięć lat na to czekał.",
+   "rd": "세리오? 무이 쿠진 피엥치 라트 나 토 체카우.",
    "ko": "진짜? 내 사촌은 5년 기다렸는데.",
    "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
-   "segs": [
-    [
-     "surprised",
-     "Serio?"
-    ],
-    [
-     "teasing",
-     "Mój kuzyn czekał na to pięć lat."
-    ]
-   ],
    "emotion": "neutral"
   },
   {
    "num": 15,
    "speaker": "C",
-   "es": "Bo gorzej lepi. Jeszcze raz. Babcia patrzy.",
-   "rd": "보 고제이 레피. 예슈체 라스. 바프치아 파트시.",
-   "ko": "더 못 빚으니까. 한 번 더. 할머니가 본다.",
+   "es": "Bo gorzej lepi. Jeszcze raz. Babcia patrzy na ciebie.",
+   "rd": "보 고제이 레피. 예슈체 라스. 바프치아 파트시 나 치에비에.",
+   "ko": "더 못 빚으니까. 한 번 더. 할머니가 보고 있어.",
    "note": "jeszcze raz",
    "tags": [],
    "twist": false,

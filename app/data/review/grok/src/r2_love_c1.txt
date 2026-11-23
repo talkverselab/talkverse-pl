@@ -9,14 +9,14 @@ twist: emotion
 goal: 채팅 짧은 답: Chyba tak · Szczerze? · Serio? · No to
 expressions: chyba tak; szczerze?; serio?; no to
 inflect: Kasia → Kasia → Kasi / wiedzieć → wiem → wiesz
-1 | B | Hej. Masz dziś czas? | - | 안녕. 오늘 시간 있어? |  | emotion=cheerful
-2 | A | Chyba tak. A co? | - | 아마도. 왜? | chyba tak = 아마 그럴걸 | emotion=cheerful
-3 | B | Kasia nie może. Mam jej bilet na koncert. | - | 카시아가 못 온대. 걔 콘서트 표가 있어. | bilet na koncert = 콘서트 표 | emotion=stiff
-4 | A | Szczerze? Ja nie wiem, kto to. | - | 솔직히? 나 누군지 몰라. | szczerze? = 솔직히? | emotion=flustered
-5 | B | Serio? Nic nie wiesz? | - | 진짜? 하나도 몰라? |  | emotion=amused
-6 | A | Nic a nic. Będę stać jak dziecko. | - | 아예. 애처럼 멀뚱히 서 있을걸. | nic a nic = 하나도 안 | emotion=amused
-7 | B | No to dobrze. Ja też nie wiem. | - | 그럼 잘됐네. 나도 몰라. |  | emotion=teasing
-8 | A | Co? To dlaczego chcesz iść? | - | 뭐? 그럼 왜 가고 싶은데? |  | emotion=tsukkomi
-9 | B | A ty jak myślisz? Ten bilet nie jest od Kasi. | - | 넌 왜일 것 같아? 그 표, 카시아 거 아니야. |  | emotion=shy | TWIST
-10 | A | Olu... ty go kupiłaś? Dla mnie? | - | 올라… 네가 산 거야? 나 주려고? | Olu = 올라(부르는 꼴) | emotion=shy
-11 | B | O dziewiątej. I przyjdź sam. | O dziewiątej. I przyjdź sama. | 9시. 그리고 혼자 와. | przyjdź = 와 | emotion=teasing
+1 | B | Hej. Wolny dziś wieczór? | - | 안녕. 오늘 저녁 시간 돼? |  | emotion=cheerful
+2 | A | Chyba tak. Co się dzieje? | - | 아마. 무슨 일이야? | chyba tak = 아마 그럴걸 | emotion=cheerful
+3 | B | Kasia odpada. Mam bilet na koncert. | - | 카시아가 못 온대. 콘서트 표 있어. | Kasia = 카시아 | emotion=stiff
+4 | A | Szczerze? Nie mam pojęcia kto gra. | - | 솔직히? 누가 나오는지 전혀 몰라. | szczerze? = 솔직히? | emotion=flustered
+5 | B | Serio? Nic nie wiesz? | - | 진짜? 하나도 몰라? | serio? = 진짜? | emotion=amused
+6 | A | Nic a nic. Będę stał jak głupek. | - | 아예. 바보처럼 서 있을 거야. | nic a nic = 하나도 안 | emotion=amused
+7 | B | No to super. Ja też nie wiem. | - | 그럼 잘됐네. 나도 몰라. | no to = 그럼 | emotion=teasing
+8 | A | Co? To po co w ogóle idziesz? | - | 뭐? 그럼 왜 가려고 하는 건데? |  | emotion=surprised
+9 | B | A jak myślisz? Ten bilet nie jest od Kasi. | - | 넌 왜일 것 같아? 그 표, 카시아 거 아니야. | Kasi = 카시아의 | emotion=shy | TWIST
+10 | A | Olu... ty to kupiłaś? Dla mnie? | - | 올라… 네가 산 거야? 나 주려고? | Olu = 올라(호격) | emotion=shy
+11 | B | O dziewiątej. I przyjdź sam. | O dziewiątej. I przyjdź sama. | 9시. 그리고 혼자 와. | przyjdź sam/sama = 혼자 와 | emotion=teasing

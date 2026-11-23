@@ -10,8 +10,8 @@ goal: 아플 때: Co ci jest? · Dla mnie? · Masz
 expressions: naprawdę?; nie wiem
 inflect: babcia → babci → Babcia
 1 | B | Ej, co ci jest? | - | 야, 어디 아파? | Co ci jest? = 너 왜 그래? | emotion=worried
-2 | A | Nie wiem. Jest mi źle. | - | 모르겠어. 상태가 안 좋아. | źle = 나쁘게 | emotion=sad
+2 | A | Nie wiem. Źle się czuję. | - | 모르겠어. 몸이 안 좋아. | Źle się czuję = 몸이 안 좋다 | emotion=sad
 3 | B | Zupa od babci. Masz. | - | 할머니가 보낸 수프. 자. | od babci = 할머니한테서 | emotion=gentle
 4 | A | Dla mnie? Naprawdę? | - | 나한테? 정말? | Dla mnie? = 나한테? | emotion=surprised
 5 | B | Babcia mówi: teraz jesteś nasz. | Babcia mówi: teraz jesteś nasza. | 할머니가 그러셔. 이제 넌 우리 식구래. | nasz/nasza = 우리의 | emotion=gentle | TWIST
-6 | A | Powiedz babci... kocham ją. | - | 할머니께 전해 줘... 사랑한다고. | Powiedz = 전해 줘 | emotion=shy
+6 | A | Powiedz babci, że ją uwielbiam. | - | 할머니께 전해 줘, 정말 좋아한다고. | uwielbiam = 정말 좋아하다 | emotion=shy

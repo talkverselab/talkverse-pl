@@ -9,11 +9,11 @@ twist: chaos
 goal: z moją bluzą·z tą czerwoną(조격) · zrobiłem/zrobiłam · rozmowa o pracę
 expressions: czekaj; nie martw się
 inflect: koszula → koszula → koszulę / różowy → różowa → różową
-1 | B | Co to jest? To moja koszula? | - | 이게 뭐야? 이거 내 셔츠야? |  | emotion=surprised
-2 | A | Tak! Zrobiłem pranie. Z moją bluzą. | Tak! Zrobiłam pranie. Z moją bluzą. | 응! 내가 빨래했어. 내 후드랑 같이. | zrobiłem/zrobiłam = 했어(남/여) · z moją bluzą = 내 후드랑(조격) | emotion=cheerful
-3 | B | Z czerwoną?! | - | 빨간 거랑?! | z czerwoną = 빨간 것과(조격) | emotion=shout
-4 | A | Nie martw się. Teraz jest taka... nowa. | - | 걱정 마. 이제 좀… 새것 같아. |  | emotion=cheerful
-5 | B | Czekaj. Nowa?! Jest cała różowa! | - | 잠깐. 새것?! 완전 분홍이잖아! |  | emotion=surprised
-6 | A | No... ale dobrze wygląda, nie? | - | 음… 그래도 보기 좋지 않아? |  | emotion=amused
-7 | B | Każdą koszulę mam różową! Jutro mam rozmowę o pracę! | - | 셔츠가 전부 분홍이야! 나 내일 면접인데! | każdą koszulę ... różową = 대격 여성(-ą/-ę) | emotion=shout | TWIST
-8 | A | Spoko. Nikt cię nie zapomni. | - | 괜찮아. 아무도 너 못 잊을 거야. |  | emotion=teasing
+1 | B | Kurczę, to moja koszula? | - | 헐, 이거 내 셔츠야? | koszula = 셔츠 | emotion=surprised
+2 | A | No, zrobiłem pranie z moją bluzą. | No, zrobiłam pranie z moją bluzą. | 응, 빨래했어. 내 후드랑 같이. | zrobiłem/zrobiłam = 했어(남/여) · z moją bluzą = 내 후드랑(조격) | emotion=cheerful
+3 | B | Z tą czerwoną?! | - | 그 빨간 거랑?! | z tą czerwoną = 그 빨간 것과(조격) | emotion=shout
+4 | A | Nie martw się. Teraz jest jak nowa. | - | 걱정 마. 이제 새 것 같아. |  | emotion=cheerful
+5 | B | Czekaj. Jak nowa? Cała różowa! | - | 잠깐. 새것? 완전 분홍이야! | różowa = 분홍의 | emotion=surprised
+6 | A | No weź, ale wygląda spoko, nie? | - | 야, 그래도 괜찮아 보이지 않아? |  | emotion=amused
+7 | B | Każdą koszulę mam różową! Jutro rozmowa o pracę! | - | 셔츠 다 분홍이야! 내일 면접인데! | każdą koszulę ... różową = 대격 여성 | emotion=shout | TWIST
+8 | A | Dobra. Przynajmniej cię zapamiętają. | - | 괜찮아. 적어도 기억은 할 거야. |  | emotion=teasing
