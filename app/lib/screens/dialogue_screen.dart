@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../data/entitlement.dart';
 
 import '../core/l10n.dart';
 import '../core/platform.dart';
@@ -88,7 +89,7 @@ class _TodayCut extends StatelessWidget {
       Text(d.sceneShown, maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 12, color: AppColors.sumiLight, height: 1.4)),
       const SizedBox(height: 10),
       FilledButton.icon(
-        onPressed: () => openPane(context, (_) => DialogueScreen(dialogue: d)),
+        onPressed: () => Entitlement.dialogueLocked(d.id, d.region) ? Entitlement.showPaywall(context) : openPane(context, (_) => DialogueScreen(dialogue: d)),
         style: FilledButton.styleFrom(backgroundColor: AppColors.beni, foregroundColor: Colors.white, shape: const StadiumBorder(), visualDensity: VisualDensity.compact),
         icon: const Icon(Icons.menu_book_rounded, size: 18),
         label: Text(tr('읽기 시작'), style: const TextStyle(fontWeight: FontWeight.w800)),
@@ -171,11 +172,14 @@ class DialogueListScreen extends StatelessWidget {
             child: Material(
               color: Colors.transparent,
               child: ListTile(
-                onTap: () => openPane(context, (_) => DialogueScreen(dialogue: d)),
+                // 이용권: 무료 단계(1단계 = R0·R1) 밖 편은 자물쇠 → 결제 화면(PAYWALL_SPEC)
+                onTap: () => Entitlement.dialogueLocked(d.id, d.region) ? Entitlement.showPaywall(context) : openPane(context, (_) => DialogueScreen(dialogue: d)),
                 leading: Text(d.emoji, style: const TextStyle(fontSize: 24)),
                 title: Text(d.title, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi)),
                 subtitle: Text(d.sceneShown, maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 11, color: AppColors.muted, height: 1.3)),
-                trailing: Text(trf('{0}턴', [d.turns.length]), style: const TextStyle(fontSize: 11, color: AppColors.muted)),
+                trailing: Entitlement.dialogueLocked(d.id, d.region)
+                    ? const Icon(Icons.lock, color: AppColors.muted, size: 18)
+                    : Text(trf('{0}턴', [d.turns.length]), style: const TextStyle(fontSize: 11, color: AppColors.muted)),
               ),
             ),
           );

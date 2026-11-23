@@ -6,6 +6,7 @@ import '../data/account.dart';
 import '../data/purchase.dart';
 import '../core/theme.dart';
 import '../widgets/legal_links.dart';
+import 'custom_script_screen.dart' show kCustomScriptLive;
 import 'login_screen.dart';
 
 const _line = Color(0xFFD5DBE3);
@@ -34,8 +35,21 @@ class PaywallScreen extends StatefulWidget {
 
 class _PaywallScreenState extends State<PaywallScreen> {
   String? _sel; // 미리 고르지 않는다
+  bool? _loaded; // null = 불러오는 중, false = 스토어 연결 실패(끝없이 돌지 않게)
 
-  static String _won(int v) => '₩${v.toString().replaceAllMapped(RegExp(r'(\d)(?=(\d{3})+$)'), (m) => '${m[1]},')}';
+  @override
+  void initState() {
+    super.initState();
+    Purchase.loadProducts().then((ok) {
+      if (mounted) setState(() => _loaded = ok);
+    });
+  }
+
+  Future<void> _retry() async {
+    setState(() => _loaded = null);
+    final ok = await Purchase.loadProducts();
+    if (mounted) setState(() => _loaded = ok);
+  }
 
   String _title(Plan p) => switch ((p.bundle, p.months)) {
         (false, 1) => tr('1개월'),
@@ -71,16 +85,33 @@ class _PaywallScreenState extends State<PaywallScreen> {
                     Text(tr('폴란드어유니버스'), style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.rojo)),
                     Text(tr('이용권 선택'), style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: AppColors.tinta)),
                     const SizedBox(height: 10),
-                    _row(Icons.check_circle, trf('{0}의 유료 과정 전부 — 지금 있는 것과 앞으로 추가되는 것', [tr('폴란드어유니버스')])),
-                    _row(Icons.check_circle, tr('로그인하면 아이폰·아이패드·안드로이드 어디서나')),
+                    // 혜택 = PAYWALL_SPEC §2 유료 목록 그대로
+                    _row(Icons.check_circle, tr('커리큘럼·회화 2단계 이상 전부')),
+                    _row(Icons.check_circle, tr('문법 3스텝 이후 · 언어감각 2급 이상')),
+                    if (kCustomScriptLive) _row(Icons.check_circle, tr('맞춤 회화 만들기')),
+                    _row(Icons.check_circle, isIOS ? tr('로그인하면 아이폰·아이패드 어디서나') : tr('로그인하면 다른 기기에서도')),
                     const SizedBox(height: 10),
                     Text(tr('폴란드어유니버스'), style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.tintaLight)),
                     const SizedBox(height: 6),
-                    for (final p in Purchase.plans.where((x) => !x.bundle)) _planTile(p, busy),
-                    const SizedBox(height: 8),
-                    Text(tr('종합 패키지 — Talkverse 모든 언어 앱'), style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.tintaLight)),
-                    const SizedBox(height: 6),
-                    for (final p in Purchase.plans.where((x) => x.bundle)) _planTile(p, busy),
+                    if (_loaded == null)
+                      const Padding(padding: EdgeInsets.all(20), child: Center(child: CircularProgressIndicator()))
+                    else if (_loaded == false) ...[
+                      // 스토어 연결 실패 — 끝없이 돌지 않고 다시 시도·닫기(PAYWALL_SPEC §3)
+                      Text(tr('상품을 불러오지 못했어요. 잠시 뒤 다시 시도해 주세요.'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 13.5, color: AppColors.tinta)),
+                      const SizedBox(height: 8),
+                      Row(children: [
+                        Expanded(child: OutlinedButton(onPressed: _retry, child: Text(tr('다시 시도')))),
+                        const SizedBox(width: 8),
+                        Expanded(child: FilledButton(onPressed: () => Navigator.pop(context), child: Text(tr('닫기')))),
+                      ]),
+                    ] else
+                      for (final p in Purchase.plans.where((x) => !x.bundle && Purchase.price(x.id) != null)) _planTile(p, busy),
+                    if (_loaded == true && Purchase.plans.any((x) => x.bundle && Purchase.price(x.id) != null)) ...[
+                      const SizedBox(height: 8),
+                      Text(tr('종합 패키지 — Talkverse 모든 언어 앱'), style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.tintaLight)),
+                      const SizedBox(height: 6),
+                      for (final p in Purchase.plans.where((x) => x.bundle && Purchase.price(x.id) != null)) _planTile(p, busy),
+                    ],
                     const SizedBox(height: 10),
                     if (st == 'error') Padding(padding: const EdgeInsets.only(bottom: 8), child: Text(tr('결제를 마치지 못했습니다. 다시 시도해 주세요.'), style: const TextStyle(color: Colors.redAccent, fontWeight: FontWeight.w700))),
                     if (st == 'nothing') Padding(padding: const EdgeInsets.only(bottom: 8), child: Text(tr('복원할 구매가 없습니다.'), style: const TextStyle(color: AppColors.tintaLight, fontWeight: FontWeight.w700))),
@@ -89,8 +120,8 @@ class _PaywallScreenState extends State<PaywallScreen> {
                         padding: const EdgeInsets.only(bottom: 8),
                         child: Text(
                           sel.lifetime
-                              ? trf('{0} · {1} · 한 번 결제, 자동 갱신 없음', [_title(sel), selPrice ?? _won(sel.krw)])
-                              : trf('{0} · {1} · 기간이 끝나면 같은 가격으로 자동 갱신됩니다. 갱신 24시간 전까지 해지하면 다음 결제가 되지 않습니다.', [_title(sel), selPrice ?? _won(sel.krw)]),
+                              ? trf('{0} · {1} · 한 번 결제, 자동 갱신 없음', [_title(sel), selPrice ?? ''])
+                              : trf('{0} · {1} · 기간이 끝나면 같은 가격으로 자동 갱신됩니다. 갱신 24시간 전까지 해지하면 다음 결제가 되지 않습니다.', [_title(sel), selPrice ?? '']),
                           style: const TextStyle(fontSize: 12, color: AppColors.tinta, height: 1.45, fontWeight: FontWeight.w600),
                         ),
                       ),
@@ -103,7 +134,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                     ),
                     const SizedBox(height: 8),
                     Text(
-                      isIOS ? trf('구독 해지: 아이폰 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소', [tr('폴란드어유니버스')]) : trf('구독 해지: Google Play → 프로필 → 결제 및 정기 결제 → 정기 결제 → {0} → 해지', [tr('폴란드어유니버스')]),
+                      isIOS ? trf('구독 해지: 아이폰 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소', ['Talkverse']) : trf('구독 해지: Google Play → 프로필 → 결제 및 정기 결제 → 정기 결제 → {0} → 해지', ['Talkverse']),
                       textAlign: TextAlign.center,
                       style: const TextStyle(fontSize: 11.5, color: AppColors.tintaLight, height: 1.4),
                     ),
@@ -121,7 +152,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                           : Text(tr('로그인됨 — 구매는 Talkverse 계정에 기록되어 다른 기기에서도 열립니다.'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 12.5, color: AppColors.tintaLight)),
                     ),
                     Text(
-                      tr('결제는 App Store / Google Play 에서 처리됩니다. 표시 가격은 스토어 가격을 따르며 세금이 포함될 수 있습니다. 숨은 요금은 없습니다.'),
+                      isIOS ? tr('결제는 App Store 에서 처리됩니다. 표시 가격은 스토어 가격을 따르며 세금이 포함될 수 있습니다. 숨은 요금은 없습니다.') : tr('결제는 Google Play 에서 처리됩니다. 표시 가격은 스토어 가격을 따르며 세금이 포함될 수 있습니다. 숨은 요금은 없습니다.'),
                       textAlign: TextAlign.center,
                       style: const TextStyle(fontSize: 11, color: AppColors.tintaLight, height: 1.4),
                     ),
@@ -136,7 +167,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
 
   Widget _planTile(Plan p, bool busy) {
     final on = _sel == p.id;
-    final price = Purchase.price(p.id) ?? _won(p.krw);
+    final price = Purchase.price(p.id) ?? ''; // 가격은 스토어 값만(코드에 원화 박지 않음, PAYWALL_SPEC §3)
     return Padding(
       padding: const EdgeInsets.only(bottom: 6),
       child: Semantics(
@@ -159,9 +190,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                 ]),
               ),
               Column(crossAxisAlignment: CrossAxisAlignment.end, children: [
-                if (p.discounted) Text(_won(p.listKrw), style: const TextStyle(fontSize: 11.5, color: AppColors.tintaLight, decoration: TextDecoration.lineThrough)),
                 Text(price, style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w900, color: AppColors.tinta)),
-                if (p.discounted) Text(tr('30% 할인'), style: const TextStyle(fontSize: 10.5, fontWeight: FontWeight.w800, color: AppColors.rojo)),
               ]),
             ]),
           ),

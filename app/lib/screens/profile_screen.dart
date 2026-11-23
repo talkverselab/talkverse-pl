@@ -325,12 +325,12 @@ class _AccountSection extends StatelessWidget {
               title: tr('이용권'),
               subtitle: Entitlement.premium
                   ? tk(
-                      '이용 중 — 모든 회화가 열려 있습니다',
-                      'Active — every conversation is unlocked',
+                      '이용 중 — 모든 단계가 열려 있습니다',
+                      'Active — every stage is unlocked',
                     )
                   : tk(
-                      '회화 ${Entitlement.freeEpisodes}편 이후를 엽니다',
-                      'Unlocks conversations after episode ${Entitlement.freeEpisodes}',
+                      '2단계 이상·문법 3스텝 이후·언어감각 2급 이상을 엽니다',
+                      'Unlocks stage 2+, grammar step 3+ and sense level 2+',
                     ),
               onTap: Entitlement.premium
                   ? null

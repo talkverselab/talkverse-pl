@@ -4,6 +4,7 @@
   python3 tools/grok/pl_grok_io.py apply "<날짜 메모>" <id>...  → Grok 답 그대로 JSON 에 반영(독음만 다시)
 """
 import json, glob, os, re, sys
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); import records  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 DLG = os.path.join(ROOT, 'assets/data/dialogues')
 SRC = os.path.join(ROOT, 'data/review/grok/src'); OUT = os.path.join(ROOT, 'data/review/grok/out')
@@ -75,7 +76,8 @@ def apply(i, when):
         t['ko'] = r[4]; t['note'] = '' if r[5] in ('-',) else r[5]
         t['emotion'] = r[6].split('=', 1)[1].strip()
         t['twist'] = any(x.strip().upper() == 'TWIST' for x in r[7:])
-    d['status'] = 'grok'; d.setdefault('review', {})['grok_rewrite'] = when
+    d.pop('status', None); d.pop('review', None)  # 작업 기록은 앱 원고 밖(records.json, 11-23)
+    records.set(i, status='grok', review_key='grok_rewrite', review_val=when)
     open(p, 'w', encoding='utf8').write(json.dumps(d, ensure_ascii=False, indent=1) + '\n'); print(i, '반영')
 
 if __name__ == '__main__':

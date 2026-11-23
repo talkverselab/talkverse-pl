@@ -1,6 +1,7 @@
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
+import '../data/entitlement.dart';
 import '../services/grammar_content.dart';
 import '../services/script_sync.dart';
 import 'package:video_player/video_player.dart';
@@ -77,6 +78,11 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
     });
   }
 
+  Future<void> _paywall() async {
+    await Entitlement.showPaywall(context);
+    if (mounted) setState(() {});
+  }
+
   Future<void> _open(int index) async {
     await openFull(context, (_) => SenseLessonScreen(index: index));
     _load();
@@ -105,10 +111,13 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
           style: const TextStyle(fontSize: 12, color: AppColors.muted)),
     ];
     var i = 0;
+    var lvIdx = -1;
     for (final lv in (d['levels'] as List).cast<Map<String, dynamic>>()) {
+      lvIdx++;
+      final locked = Entitlement.senseLevelLocked(lvIdx); // 이용권: 앞 freeSenseLevels 급만 무료(PAYWALL_SPEC)
       children.add(Padding(
         padding: const EdgeInsets.fromLTRB(2, 18, 2, 8),
-        child: Text('${lv['id']}  ${lv['title']}',
+        child: Text('${locked ? '🔒 ' : ''}${lv['id']}  ${lv['title']}',
             style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: AppColors.sumi)),
       ));
       var n = 1;
@@ -124,8 +133,8 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
               key: ValueKey('sense-${ls['id']}'),
               style: OutlinedButton.styleFrom(
                   foregroundColor: AppColors.ai, side: const BorderSide(color: AppColors.ai), minimumSize: const Size.fromHeight(46), shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12))),
-              onPressed: () => _open(idx),
-              icon: const Icon(Icons.open_in_new, size: 18),
+              onPressed: () => locked ? _paywall() : _open(idx),
+              icon: Icon(locked ? Icons.lock : Icons.open_in_new, size: 18),
               label: Text(tr(ls['title'] as String), style: const TextStyle(fontWeight: FontWeight.w800)),
             ),
           ));
@@ -143,7 +152,7 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
             child: InkWell(
               key: ValueKey('sense-${ls['id']}'),
               borderRadius: BorderRadius.circular(12),
-              onTap: () => _open(idx),
+              onTap: () => locked ? _paywall() : _open(idx),
               child: Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 12),
                 child: Row(children: [
@@ -156,7 +165,9 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
                     child: Text(ls['title'] as String,
                         style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w700, color: AppColors.sumi)),
                   ),
-                  if (isDone)
+                  if (locked)
+                    const Icon(Icons.lock, color: AppColors.muted, size: 18)
+                  else if (isDone)
                     const Icon(Icons.check_circle, color: AppColors.matcha, size: 20)
                   else if (isNext)
                     Text(tr('다음'), style: const TextStyle(fontSize: 12, fontWeight: FontWeight.w800, color: AppColors.ai)),

@@ -44,11 +44,6 @@
  ],
  "region": "Kraków",
  "variant": "pl_PL",
- "status": "grok",
- "review": {
-  "claude_draft": "2026-11-08 Opus",
-  "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
- },
  "turns": [
   {
    "num": 1,

@@ -1,5 +1,6 @@
 
 import 'package:flutter/material.dart';
+import '../data/entitlement.dart';
 
 import '../core/theme.dart';
 import '../services/grammar_content.dart';
@@ -65,7 +66,7 @@ class _GrammarHubScreenState extends State<GrammarHubScreen> {
               : ListView(
                   padding: const EdgeInsets.all(16),
                   children: [
-                    for (final l in lessons)
+                    for (final (li, l) in lessons.indexed)
                       Card(
                         color: Colors.white,
                         margin: const EdgeInsets.only(bottom: 10),
@@ -77,7 +78,7 @@ class _GrammarHubScreenState extends State<GrammarHubScreen> {
                           subtitle: Text(
                               '${l.subtitle.isEmpty ? '' : '${l.subtitle}\n'}${trf('패턴 {0} · 예문 {1}', [l.patterns.length, l.exampleCount])}',
                               style: const TextStyle(fontSize: 12, height: 1.4)),
-                          trailing: IconButton(
+                          trailing: Entitlement.stepLocked(li) ? const Icon(Icons.lock, color: AppColors.tintaLight) : IconButton(
                             tooltip: tr('테스트'),
                             icon: const Icon(Icons.quiz, color: AppColors.rojo),
                             onPressed: () => Navigator.push(
@@ -85,10 +86,18 @@ class _GrammarHubScreenState extends State<GrammarHubScreen> {
                               MaterialPageRoute(builder: (_) => GrammarTestScreen(lesson: l)),
                             ),
                           ),
-                          onTap: () => Navigator.push(
-                            context,
-                            MaterialPageRoute(builder: (_) => GrammarLessonScreen(lesson: l)),
-                          ),
+                          onTap: () async {
+                            // 이용권: 앞 freeSteps 스텝만 무료(PAYWALL_SPEC) — 잠긴 스텝은 자물쇠 → 결제 화면
+                            if (Entitlement.stepLocked(li)) {
+                              await Entitlement.showPaywall(context);
+                              if (mounted) setState(() {});
+                              return;
+                            }
+                            await Navigator.push(
+                              context,
+                              MaterialPageRoute(builder: (_) => GrammarLessonScreen(lesson: l)),
+                            );
+                          },
                         ),
                       ),
                   ],

@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import '../data/entitlement.dart';
+
 import '../core/l10n.dart';
 import '../core/pane.dart';
 import '../core/platform.dart';
@@ -36,12 +38,14 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
       if (!mounted) return;
       setState(() {
         _loading = false;
-        _levelPick = _st.level == null;
+        _levelPick = _st.level == null || _stageLocked(_st.level!); // 잠긴 단계에 머물러 있으면 단계 고르기로
         _fitPick();
         _picking = _st.level != null && _st.course == null;
       });
     });
   }
+
+  bool _stageLocked(String lv) => _svc.stageMode && Entitlement.stageLocked(int.tryParse(lv) ?? 1);
 
   /// 고를 개수가 단계의 pick 에 없으면 가운데 값으로.
   void _fitPick() {
@@ -168,7 +172,15 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
       const SizedBox(height: 12),
       for (final lv in keys)
         _card(
-          onTap: () => _setLevel(lv),
+          // 이용권: 단계 JSON 의 free 가 false 면 자물쇠 → 결제 화면(PAYWALL_SPEC)
+          onTap: () async {
+            if (_stageLocked(lv)) {
+              await Entitlement.showPaywall(context);
+              if (mounted) setState(() {});
+              return;
+            }
+            _setLevel(lv);
+          },
           selected: _st.level == lv,
           child: Row(children: [
             TileBadge(text: lv, size: 40, color: AppColors.beni),
@@ -183,7 +195,8 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
                 ),
               ]),
             ),
-            if (_st.level == null && lv == lowest) _pill(tr('추천'), AppColors.oliva),
+            if (_stageLocked(lv)) const Icon(Icons.lock, color: AppColors.gualdaDeep, size: 20)
+            else if (_st.level == null && lv == lowest) _pill(tr('추천'), AppColors.oliva),
           ]),
         ),
     ];
@@ -327,7 +340,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
       if (_svc.levelDone(lv) && _svc.nextLevel(lv) != null) ...[
         const SizedBox(height: 12),
         _card(
-          onTap: () => _setLevel(_svc.nextLevel(lv)!),
+          onTap: () async { final nx = _svc.nextLevel(lv)!; if (_stageLocked(nx)) { await Entitlement.showPaywall(context); if (mounted) setState(() {}); return; } _setLevel(nx); },
           child: Text(trf('{0} 편을 모두 통과했어요 → {1} 로', [tr(_svc.levelTitle(lv)), tr(_svc.levelTitle(_svc.nextLevel(lv)!))]), style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.oliva)),
         ),
       ],
@@ -347,7 +360,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
       if (doneLevel && next != null) ...[
         const SizedBox(height: 8),
         _card(
-          onTap: () => _setLevel(next),
+          onTap: () async { if (_stageLocked(next)) { await Entitlement.showPaywall(context); if (mounted) setState(() {}); return; } _setLevel(next); },
           child: Text(trf('{0} 편을 모두 통과했어요 → {1} 로', [tr(_svc.levelTitle(lv)), tr(_svc.levelTitle(next))]), style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.oliva)),
         ),
       ],

@@ -298,6 +298,16 @@ const Map<String, String> kDictEn = {
   '3단계': 'Stage 3',
   '4단계': 'Stage 4',
   '5단계': 'Stage 5',
+  // 심사 정리(플랫폼별 결제 문구, 11-23)
+  '로그인하면 아이폰·아이패드 어디서나': 'Sign in to use it on iPhone and iPad',
+  '로그인하면 다른 기기에서도': 'Sign in to use it on your other devices',
+  '결제는 App Store 에서 처리됩니다. 표시 가격은 스토어 가격을 따르며 세금이 포함될 수 있습니다. 숨은 요금은 없습니다.': 'Payment is handled by the App Store. Prices follow the store and may include tax. No hidden fees.',
+  '결제는 Google Play 에서 처리됩니다. 표시 가격은 스토어 가격을 따르며 세금이 포함될 수 있습니다. 숨은 요금은 없습니다.': 'Payment is handled by Google Play. Prices follow the store and may include tax. No hidden fees.',
+  // 이용권(PAYWALL_SPEC, 11-23)
+  '커리큘럼·회화 2단계 이상 전부': 'All curriculum and dialogues from Stage 2 up',
+  '문법 3스텝 이후 · 언어감각 2급 이상': 'Grammar from Step 3 · Language sense from Level 2',
+  '상품을 불러오지 못했어요. 잠시 뒤 다시 시도해 주세요.': 'Could not load the products. Please try again in a moment.',
+  '다시 시도': 'Try again',
 };
 
 const Map<String, String> kDictJa = {
@@ -514,6 +524,16 @@ const Map<String, String> kDictJa = {
   '3단계': 'ステージ3',
   '4단계': 'ステージ4',
   '5단계': 'ステージ5',
+  // 심사 정리(플랫폼별 결제 문구, 11-23)
+  '로그인하면 아이폰·아이패드 어디서나': 'ログインすれば iPhone・iPad どこでも',
+  '로그인하면 다른 기기에서도': 'ログインすれば他の端末でも',
+  '결제는 App Store 에서 처리됩니다. 표시 가격은 스토어 가격을 따르며 세금이 포함될 수 있습니다. 숨은 요금은 없습니다.': 'お支払いは App Store で処理されます。表示価格はストアの価格に従い、税が含まれる場合があります。隠れた料金はありません。',
+  '결제는 Google Play 에서 처리됩니다. 표시 가격은 스토어 가격을 따르며 세금이 포함될 수 있습니다. 숨은 요금은 없습니다.': 'お支払いは Google Play で処理されます。表示価格はストアの価格に従い、税が含まれる場合があります。隠れた料金はありません。',
+  // 이용권(PAYWALL_SPEC, 11-23)
+  '커리큘럼·회화 2단계 이상 전부': 'カリキュラム・会話のステージ2以上すべて',
+  '문법 3스텝 이후 · 언어감각 2급 이상': '文法ステップ3以降・言語感覚2級以上',
+  '상품을 불러오지 못했어요. 잠시 뒤 다시 시도해 주세요.': '商品を読み込めませんでした。しばらくしてからもう一度お試しください。',
+  '다시 시도': '再試行',
 };
 
 const Map<String, String> kDictZh = {
@@ -730,4 +750,14 @@ const Map<String, String> kDictZh = {
   '3단계': '第3阶段',
   '4단계': '第4阶段',
   '5단계': '第5阶段',
+  // 심사 정리(플랫폼별 결제 문구, 11-23)
+  '로그인하면 아이폰·아이패드 어디서나': '登录后可在 iPhone、iPad 上使用',
+  '로그인하면 다른 기기에서도': '登录后可在其他设备上使用',
+  '결제는 App Store 에서 처리됩니다. 표시 가격은 스토어 가격을 따르며 세금이 포함될 수 있습니다. 숨은 요금은 없습니다.': '付款由 App Store 处理。显示价格以商店为准，可能含税。没有隐藏费用。',
+  '결제는 Google Play 에서 처리됩니다. 표시 가격은 스토어 가격을 따르며 세금이 포함될 수 있습니다. 숨은 요금은 없습니다.': '付款由 Google Play 处理。显示价格以商店为准，可能含税。没有隐藏费用。',
+  // 이용권(PAYWALL_SPEC, 11-23)
+  '커리큘럼·회화 2단계 이상 전부': '课程与会话第2阶段以上全部',
+  '문법 3스텝 이후 · 언어감각 2급 이상': '语法第3步以后 · 语感第2级以上',
+  '상품을 불러오지 못했어요. 잠시 뒤 다시 시도해 주세요.': '无法加载商品，请稍后再试。',
+  '다시 시도': '重试',
 };

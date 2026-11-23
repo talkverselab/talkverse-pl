@@ -2,7 +2,8 @@
 """편 JSON 들 → 사용자 리뷰용 단일 HTML(폰 열람) — 한국어앱 tools/review_html.py 를 폴란드어용으로. python tools/review_html.py <출력.html> <편.json>...
 회화 그림도 리뷰한다(2026-11-06 사용자 지시): 턴 한 쌍 위에 장면 컷(기본 + 여자 학습자 `_f`)을 놓고 컷마다 입력칸. 키 = `<편id>:cutN`, `<편id>_f:cutN`.
 그림 주소는 만들 때 서버 매니페스트에서 읽는다(584 폭 표시, 누르면 1168 원본). 이미지는 lazy 로딩 — 페이지에 넣지 않고 주소만."""
-import json, sys, html, datetime, urllib.request
+import json, sys, html, datetime, urllib.request, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import records  # noqa: E402
 from pathlib import Path
 out = Path(sys.argv[1]); eps = [json.load(open(p, encoding='utf-8')) for p in sys.argv[2:]]
 try:
@@ -87,8 +88,9 @@ for e in eps:
             parts.append(cuts(e, (t['num'] + 1) // 2))
         parts.append(f"<div class='t {t['speaker']}'><div class=sp>{t['num']} {t['speaker']}{' · '+t['at'] if t.get('at') else ''}</div><div class=ja>{html.escape(t['es'])}</div><div class=rd>{html.escape(t.get('rd',''))}</div><div class=ko>{html.escape(t['ko'])}</div>{('<div class=nt>여성판: '+html.escape(t['es_f'])+'</div>') if t.get('es_f') else ''}<div class=nt>{html.escape(t.get('note') or '')}</div>{play(e['id'], t['num'])}"
                      f"<div class=rv><textarea data-k='{key}' placeholder='이 턴 리뷰…'></textarea><button onclick=\"sv(this)\">저장</button></div><div class=rs data-s='{key}'></div></div>")
-    if e.get('review', {}).get('final'):
-        parts.append(f"<div class=meta>최종: {html.escape(e['review']['final'])}</div>")
+    _rv = e.get('review') or records.get(e.get('id', '')).get('review', {})  # 작업 기록은 records.json(11-23)
+    if _rv.get('final'):
+        parts.append(f"<div class=meta>최종: {html.escape(_rv['final'])}</div>")
 parts.append("""<script>
 const API='https://talkverse.uk/api/review/pl';  // uk 세션이 여는 저장 API(POST {key,text,at} / GET → {key:{text,at}})
 const LS='review_pl_v1';

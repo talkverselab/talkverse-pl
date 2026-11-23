@@ -1,9 +1,11 @@
 import 'dart:async';
 import 'dart:convert';
+import 'dart:math';
 
 import 'package:flutter/foundation.dart';
 import 'package:http/http.dart' as http;
 import 'package:in_app_purchase/in_app_purchase.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import '../core/prefs.dart';
 
 import '../core/platform.dart';
@@ -63,6 +65,13 @@ class Purchase {
     final p = await Prefs.getInstance();
     final raw = p.getString('iap_owned2');
     final m = <String, int>{if (raw != null) ...(jsonDecode(raw) as Map).map((k, v) => MapEntry('$k', (v as num).toInt()))};
+    // PAYWALL_SPEC §4: <언어>_entitlement_v1(Prefs 접두로 pl_) + 22개 언어 공통 all_entitlement_v1(접두 없음)
+    for (final r in [p.getString(_kEnt), (await SharedPreferences.getInstance()).getString(_kAll)]) {
+      if (r == null) continue;
+      try {
+        (jsonDecode(r) as Map).forEach((k, v) => m['$k'] = mergeExpiry(m['$k'], (v as num).toInt()));
+      } catch (_) {}
+    }
     if ((p.getStringList('iap_owned') ?? const []).contains(code)) m['lang_${code}_life'] = 0; // 옛 저장 방식(평생 하나)
     owned.value = m;
     Account.user.addListener(_onAccount);
@@ -72,7 +81,28 @@ class Purchase {
       if (!await InAppPurchase.instance.isAvailable()) return;
       final r = await InAppPurchase.instance.queryProductDetails({for (final x in list) x.id});
       products.value = {for (final d in r.productDetails) d.id: d};
+      // PAYWALL_SPEC §5(11-23): 안드로이드는 시작 때 조용히 복원 조회, iOS 는 부르지 않음(Apple ID 암호 창) — 스트림 자동 수신 + 「구매 복원」
+      if (isAndroid && ownStream) {
+        _silent = true;
+        await InAppPurchase.instance.restorePurchases();
+        Future.delayed(const Duration(seconds: 6), () => _silent = false);
+      }
     } catch (_) {}
+  }
+
+  /// 시작 때 조용한 복원 중 — 화면 상태(status)를 건드리지 않는다.
+  static bool _silent = false;
+
+  /// 결제 화면을 열 때 상품을 다시 불러온다(10초 제한). 하나라도 받았으면 true — 못 받으면 화면이 「잠시 뒤 다시 시도」(PAYWALL_SPEC §3).
+  static Future<bool> loadProducts() async {
+    if (products.value.isNotEmpty) return true;
+    if (!(isIOS || isAndroid)) return false;
+    try {
+      if (!await InAppPurchase.instance.isAvailable().timeout(const Duration(seconds: 5))) return false;
+      final r = await InAppPurchase.instance.queryProductDetails({for (final x in plans) x.id}).timeout(const Duration(seconds: 10));
+      products.value = {for (final d in r.productDetails) d.id: d};
+    } catch (_) {}
+    return products.value.isNotEmpty;
   }
 
   /// 스토어 표시 가격(예 ₩3,900). 상품을 못 받았으면 null.
@@ -125,7 +155,7 @@ class Purchase {
           if (id != null) {
             await _grant(id, pd);
             _restoredAny = true;
-            status.value = pd.status == PurchaseStatus.restored ? 'restored' : 'done';
+            if (!_silent || pd.status == PurchaseStatus.purchased) status.value = pd.status == PurchaseStatus.restored ? 'restored' : 'done';
             if (_restoring) _restoring = false;
           }
       }
@@ -140,6 +170,29 @@ class Purchase {
     return DateTime(t.year, t.month + months, t.day + 3, t.hour, t.minute).millisecondsSinceEpoch;
   }
 
+  /// 같은 상품의 두 기한 합치기: 평생(0)이 이기고, 아니면 더 늦은 쪽.
+  static int mergeExpiry(int? a, int b) => a == null ? b : (a == 0 || b == 0) ? 0 : max(a, b);
+
+  static const _kEnt = 'entitlement_v1'; // Prefs 가 언어 접두를 붙임 → pl_entitlement_v1
+  static const _kAll = 'all_entitlement_v1'; // 접두 없이 — 통합 앱에서 언어를 바꿔도 종합 이용권이 유효
+
+  static Future<void> _saveEntitlement() async {
+    final p = await Prefs.getInstance();
+    await p.setString(_kEnt, jsonEncode(owned.value));
+    final all = {for (final e in owned.value.entries) if (e.key.startsWith('all_')) e.key: e.value};
+    if (all.isNotEmpty) {
+      final sp = await SharedPreferences.getInstance();
+      final prev = <String, int>{};
+      try {
+        (jsonDecode(sp.getString(_kAll) ?? '{}') as Map).forEach((k, v) => prev['$k'] = (v as num).toInt());
+      } catch (_) {}
+      for (final e in all.entries) {
+        prev[e.key] = mergeExpiry(prev[e.key], e.value);
+      }
+      await sp.setString(_kAll, jsonEncode(prev));
+    }
+  }
+
   static Future<void> _grant(String id, PurchaseDetails pd) async {
     final exp = _expiry(id, pd);
     final cur = owned.value[id];
@@ -147,6 +200,7 @@ class Purchase {
     if (!keep) owned.value = {...owned.value, id: exp};
     final p = await Prefs.getInstance();
     await p.setString('iap_owned2', jsonEncode(owned.value));
+    await _saveEntitlement();
     // 서버로 보낼 영수증 — 로그인 전이면 쌓아 두었다가 로그인 때 보낸다
     final rec = {
       'platform': isIOS ? 'ios' : 'android',

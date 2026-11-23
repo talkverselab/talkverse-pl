@@ -20,10 +20,12 @@ class CurriculumStage {
   final List<int> pick; // 고를 개수(없으면 3·5·10)
   final int pass; // 통과 점수(없으면 80)
   final Map<String, int> daily; // 하루 새 편 light·normal·focus(없으면 1·2·3)
+  final bool free; // 이용권 없이 열림(PAYWALL_SPEC §2, 없으면 1단계만 true)
   const CurriculumStage(this.n, this.title, this.desc, this.dialogueIds,
-      {this.pick = const [3, 5, 10], this.pass = 80, this.daily = const {'light': 1, 'normal': 2, 'focus': 3}});
+      {this.pick = const [3, 5, 10], this.pass = 80, this.daily = const {'light': 1, 'normal': 2, 'focus': 3}, bool? free})
+      : free = free ?? n == 1;
 
-  CurriculumStage withIds(List<String> ids) => CurriculumStage(n, title, desc, ids, pick: pick, pass: pass, daily: daily);
+  CurriculumStage withIds(List<String> ids) => CurriculumStage(n, title, desc, ids, pick: pick, pass: pass, daily: daily, free: free);
 }
 
 class CurriculumCatalog {
@@ -36,6 +38,26 @@ class CurriculumCatalog {
 
   int rev = 0;
   List<CurriculumStage> stages = const [];
+
+  /// 무료 문법 스텝 수·무료 언어감각 급 수(PAYWALL_SPEC §2, JSON 최상위, 없으면 2·1).
+  int freeSteps = 2;
+  int freeSenseLevels = 1;
+  static Map<String, dynamic>? _lastTop;
+  void _takeTop() {
+    final d = _lastTop;
+    if (d == null) return;
+    freeSteps = d['freeSteps'] is num ? (d['freeSteps'] as num).toInt() : 2;
+    freeSenseLevels = d['freeSenseLevels'] is num ? (d['freeSenseLevels'] as num).toInt() : 1;
+  }
+
+  /// 이 편이 무료 단계에 들어 있는가(단계 JSON 이 없으면 R0·R1 이 무료).
+  bool dialogueFree(String id, String region) {
+    if (stages.isEmpty) return region == 'R0' || region == 'R1';
+    for (final s in stages) {
+      if (s.dialogueIds.contains(id)) return s.free;
+    }
+    return region == 'R0' || region == 'R1';
+  }
   bool _loaded = false;
 
   /// 시험용 — 서버 요청을 바꿔 끼운다(null = 못 받음).
@@ -54,6 +76,7 @@ class CurriculumCatalog {
   static (int, List<CurriculumStage>)? parse(String raw) {
     try {
       final d = json.decode(raw) as Map<String, dynamic>;
+      _lastTop = d;
       final out = <CurriculumStage>[];
       for (final s in (d['stages'] as List? ?? const [])) {
         if (s is! Map) continue;
@@ -66,7 +89,7 @@ class CurriculumCatalog {
         };
         final pass = s['pass'] is num && (s['pass'] as num) > 0 && (s['pass'] as num) <= 100 ? (s['pass'] as num).toInt() : 80;
         out.add(CurriculumStage(n, '${s['title'] ?? '$n단계'}', '${s['desc'] ?? ''}', [for (final i in (s['dialogueIds'] as List? ?? const [])) '$i'],
-            pick: pick.isEmpty ? const [3, 5, 10] : pick, pass: pass, daily: daily));
+            pick: pick.isEmpty ? const [3, 5, 10] : pick, pass: pass, daily: daily, free: s['free'] is bool ? s['free'] as bool : null));
       }
       out.sort((a, b) => a.n.compareTo(b.n));
       return ((d['rev'] as num?)?.toInt() ?? 0, out);
@@ -84,6 +107,7 @@ class CurriculumCatalog {
       if (b != null) {
         rev = b.$1;
         stages = b.$2;
+        _takeTop();
       }
     } catch (_) {}
     try {
@@ -92,6 +116,7 @@ class CurriculumCatalog {
       if (s != null && s.$1 > rev && s.$2.isNotEmpty) {
         rev = s.$1;
         stages = s.$2;
+        _takeTop();
       }
     } catch (_) {}
     refresh();
@@ -106,6 +131,7 @@ class CurriculumCatalog {
       await (await Prefs.getInstance()).setString(_kStore, raw!);
       rev = s.$1;
       stages = s.$2;
+      _takeTop();
       return true;
     } catch (_) {
       return false;
@@ -123,6 +149,8 @@ class CurriculumCatalog {
     _loaded = false;
     rev = 0;
     stages = const [];
+    freeSteps = 2;
+    freeSenseLevels = 1;
   }
 
   static Future<String?> _get(String url) async {
