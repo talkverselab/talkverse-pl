@@ -2,9 +2,7 @@
 
 항목: ① 문법 ② 실제로 안 쓰는 말·어색함 ③ 존대·호칭 ④ 한국어 번역 ⑤ 무례·오해. 숫자 = Gemini 가 센 지적 개수(원어민 아님 — 실제 오류만 반영할 것, GEMINI_REVIEW_GUIDE).
 
-끝난 편 123 / 146 · 지적 합 591 (① 41 · ② 275 · ③ 50 · ④ 185 · ⑤ 40)
-
-남은 23편(9227 한도, 18:14 초기화 뒤 이어서): r3_survival_b3 r3_survival_b4 r3_survival_b5 r3_survival_b6 r3_survival_b7 r3_survival_b8 r3_survival_b9 r3_survival_s1 r3_travel_b1 r3_travel_b2 r3_travel_b3 r3_travel_b4 r3_travel_b5 r3_travel_b6 r3_travel_b7 r3_work_b1 r3_work_b2 r3_work_b3 r3_work_b4 r3_work_b5 r3_work_b6 r3_work_b7 r4_culture_a1
+끝난 편 146 / 146 · 지적 합 802 (① 61 · ② 352 · ③ 86 · ④ 233 · ⑤ 70)
 
 | 편 | ① | ② | ③ | ④ | ⑤ | 합 |
 |---|---|---|---|---|---|---|
@@ -131,3 +129,26 @@
 | r3_survival_b1 | 0 | 3 | 1 | 3 | 1 | 8 |
 | r3_survival_b10 | 1 | 4 | 0 | 1 | 0 | 6 |
 | r3_survival_b2 | 3 | 5 | 2 | 1 | 2 | 13 |
+| r3_survival_b3 | 2 | 3 | 2 | 3 | 2 | 12 |
+| r3_survival_b4 | 2 | 3 | 2 | 2 | 1 | 10 |
+| r3_survival_b5 | 0 | 2 | 3 | 3 | 2 | 10 |
+| r3_survival_b6 | 0 | 1 | 0 | 1 | 0 | 2 |
+| r3_survival_b7 | 0 | 2 | 3 | 3 | 3 | 11 |
+| r3_survival_b8 | 0 | 3 | 1 | 2 | 1 | 7 |
+| r3_survival_b9 | 0 | 1 | 2 | 1 | 2 | 6 |
+| r3_survival_s1 | 0 | 3 | 2 | 2 | 0 | 7 |
+| r3_travel_b1 | 0 | 6 | 4 | 4 | 2 | 16 |
+| r3_travel_b2 | 0 | 2 | 0 | 1 | 2 | 5 |
+| r3_travel_b3 | 1 | 5 | 2 | 1 | 1 | 10 |
+| r3_travel_b4 | 0 | 1 | 2 | 1 | 2 | 6 |
+| r3_travel_b5 | 4 | 8 | 3 | 2 | 1 | 18 |
+| r3_travel_b6 | 0 | 2 | 1 | 3 | 1 | 7 |
+| r3_travel_b7 | 3 | 5 | 3 | 1 | 2 | 14 |
+| r3_work_b1 | 1 | 4 | 1 | 1 | 1 | 8 |
+| r3_work_b2 | 2 | 2 | 0 | 6 | 2 | 12 |
+| r3_work_b3 | 0 | 5 | 2 | 3 | 2 | 12 |
+| r3_work_b4 | 0 | 4 | 0 | 3 | 1 | 8 |
+| r3_work_b5 | 1 | 4 | 2 | 1 | 1 | 9 |
+| r3_work_b6 | 2 | 5 | 1 | 2 | 1 | 11 |
+| r3_work_b7 | 0 | 3 | 0 | 1 | 0 | 4 |
+| r4_culture_a1 | 2 | 3 | 0 | 1 | 0 | 6 |
