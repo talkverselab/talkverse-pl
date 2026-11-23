@@ -46,26 +46,26 @@
   {
    "num": 1,
    "speaker": "C",
-   "es": "Ej, szef chce cię widzieć. Coś ty zrobił?",
-   "rd": "에이, 셰프 흐체 치에 비지에치. 초시 티 즈로비우?",
-   "ko": "야, 팀장님이 너 보재. 너 뭐 했어?",
-   "note": null,
+   "es": "Ej, szef cię wzywa do gabinetu. Coś ty znowu nawalił?",
+   "rd": "에이, 셰프 치에 브지바 도 가비네투. 초시 티 즈노부 나발리우?",
+   "ko": "야, 팀장 네가 부르래. 또 뭐 저지른 거야?",
+   "note": "",
    "tags": [
     "gender_m"
    ],
    "twist": false,
    "flags": [],
-   "es_f": "Ej, szef chce cię widzieć. Coś ty zrobiła?",
+   "es_f": "Ej, szef cię wzywa do gabinetu. Coś ty znowu nawaliła?",
    "emotion": "teasing",
-   "rd_f": "에이, 셰프 흐체 치에 비지에치. 초시 티 즈로비와?"
+   "rd_f": "에이, 셰프 치에 브지바 도 가비네투. 초시 티 즈노부 나발리와?"
   },
   {
    "num": 2,
    "speaker": "A",
-   "es": "Nic! Chyba nic...",
-   "rd": "니츠! 히바 니츠...",
-   "ko": "아무것도! 아마 아무것도…",
-   "note": null,
+   "es": "Nic a nic! Chyba naprawdę nic...",
+   "rd": "니츠 아 니츠! 히바 나프라브데 니츠...",
+   "ko": "아무것도 아니야! 진짜 아무것도…",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -74,26 +74,26 @@
   {
    "num": 3,
    "speaker": "B",
-   "es": "Pan pozwoli na chwilę. Proszę usiąść.",
-   "rd": "판 포즈볼리 나 흐필레. 프로셰 우시옹시치.",
-   "ko": "잠깐 와 보세요. 앉으세요.",
-   "note": null,
+   "es": "Proszę na moment. Niech pan usiądzie.",
+   "rd": "프로셰 나 모멘트. 니에흐 판 우시옹지에.",
+   "ko": "잠깐만요. 앉으세요.",
+   "note": "",
    "tags": [
     "gender_m"
    ],
    "twist": false,
    "flags": [],
-   "es_f": "Pani pozwoli na chwilę. Proszę usiąść.",
+   "es_f": "Proszę na moment. Niech pani usiądzie.",
    "emotion": "stiff",
-   "rd_f": "파니 포즈볼리 나 흐필레. 프로셰 우시옹시치."
+   "rd_f": "프로셰 나 모멘트. 니에흐 파니 우시옹지에."
   },
   {
    "num": 4,
    "speaker": "A",
-   "es": "Panie Krzysztofie, jeśli chodzi o ten błąd w tabelce...",
-   "rd": "파니에 크시슈토피에, 예시리 호지 오 텐 브웡트 프 타벨체...",
+   "es": "Panie Krzysztofie, to chyba o tej pomyłce w arkuszu...",
+   "rd": "파니에 크시슈토피에, 토 히바 오 테이 포미우체 브 아르쿠슈...",
    "ko": "팀장님, 그 표 실수 말씀이시면…",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -102,10 +102,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "es": "Jaki błąd? Klient z Gdańska podpisał umowę. Dzisiaj rano.",
-   "rd": "야키 브웡트? 클리엔트 즈 그단스카 포트피사우 우모베. 지시아이 라노.",
-   "ko": "무슨 실수요? 그단스크 고객이 계약서에 서명했어요. 오늘 아침에.",
-   "note": null,
+   "es": "Jakiej pomyłce? Klient z Gdańska zatwierdził umowę. Rano.",
+   "rd": "야키에이 포미우체? 클리엔트 즈 그단스카 자트피에르지우 우모베. 라노.",
+   "ko": "무슨 실수요? 그단스크 고객이 계약 승인했어요. 아침에.",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -114,10 +114,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "es": "Naprawdę? Ten duży klient?",
-   "rd": "나프라브데? 텐 두지 클리엔트?",
+   "es": "Naprawdę? Ten wielki klient?",
+   "rd": "나프라브데? 텐 비엘키 클리엔트?",
    "ko": "정말요? 그 큰 고객이요?",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -126,42 +126,42 @@
   {
    "num": 7,
    "speaker": "B",
-   "es": "Tak. Mówili, że pan rozmawiał z nimi bardzo... po ludzku.",
-   "rd": "탁. 무빌리, 제 판 로즈마비아우 즈 니미 바르조... 포 루츠쿠.",
-   "ko": "네. 당신이 아주… 사람 냄새 나게 얘기했다더군요.",
-   "note": "po ludzku = 사람답게, 인간적으로",
+   "es": "Tak. Mówili, że pan gadał z nimi bardzo... po ludzku.",
+   "rd": "탁. 무빌리, 제 판 가다우 즈 니미 바르조... 포 루츠쿠.",
+   "ko": "네. 당신이 아주… 사람답게 얘기했다더군요.",
+   "note": "po ludzku = 사람답게",
    "tags": [
     "gender_m"
    ],
    "twist": false,
    "flags": [],
-   "es_f": "Tak. Mówili, że pani rozmawiała z nimi bardzo... po ludzku.",
+   "es_f": "Tak. Mówili, że pani gadała z nimi bardzo... po ludzku.",
    "emotion": "gentle",
-   "rd_f": "탁. 무빌리, 제 파니 로즈마비아와 즈 니미 바르조... 포 루츠쿠."
+   "rd_f": "탁. 무빌리, 제 파니 가다와 즈 니미 바르조... 포 루츠쿠."
   },
   {
    "num": 8,
    "speaker": "A",
-   "es": "Po prostu długo ich słuchałem. Mieli dużo problemów.",
-   "rd": "포 프로스투 드우고 이흐 스우하웸. 미엘리 두조 프로블레무프.",
-   "ko": "그냥 오래 들어 줬어요. 문제가 많더라고요.",
-   "note": null,
+   "es": "Po prostu długo ich słuchałem. Mieli masę problemów.",
+   "rd": "포 프로스투 드우고 이흐 스우하웸. 미엘리 마세 프로블레무프.",
+   "ko": "그냥 오래 들어 줬어요. 문제가 산더미더라고요.",
+   "note": "",
    "tags": [
     "gender_m"
    ],
    "twist": false,
    "flags": [],
-   "es_f": "Po prostu długo ich słuchałam. Mieli dużo problemów.",
+   "es_f": "Po prostu długo ich słuchałam. Mieli masę problemów.",
    "emotion": "shy",
-   "rd_f": "포 프로스투 드우고 이흐 스우하왐. 미엘리 두조 프로블레무프."
+   "rd_f": "포 프로스투 드우고 이흐 스우하왐. 미엘리 마세 프로블레무프."
   },
   {
    "num": 9,
    "speaker": "B",
-   "es": "Właśnie. Ja tego nie umiem. Trzydzieści lat w pracy i nie umiem słuchać.",
-   "rd": "브와시니에. 야 테고 니에 우미엠. 치지에시치 라트 프 프라치 이 니에 우미엠 스우하치.",
-   "ko": "바로 그거예요. 난 그걸 못 해요. 30년 일했는데 들을 줄을 몰라요.",
-   "note": null,
+   "es": "Właśnie. Ja tego nie potrafię. Trzydzieści lat i nie umiem słuchać.",
+   "rd": "브와시니에. 야 테고 니에 포트라피에. 치지에시치 라트 이 니에 우미엠 스우하치.",
+   "ko": "바로 그거예요. 난 그걸 못 해요. 30년 했는데 들을 줄을 몰라요.",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -170,61 +170,42 @@
   {
    "num": 10,
    "speaker": "A",
-   "es": "Nie, to nie tak. Kiedy byłem nowy, słuchał mnie pan każdego dnia.",
-   "rd": "니에, 토 니에 탁. 키에디 비웸 노비, 스우하우 므니에 판 카즈데고 드니아.",
-   "ko": "아니에요. 제가 신입일 때 팀장님은 매일 제 얘기를 들어 주셨어요.",
-   "note": null,
+   "es": "Nie, kiedy byłem nowy, pan mnie codziennie słuchał.",
+   "rd": "니에, 키에디 비웸 노비, 판 므니에 초지엔니에 스우하우.",
+   "ko": "아니에요. 제가 신입일 때 팀장님은 매일 제 말 들어 주셨어요.",
+   "note": "",
    "tags": [
     "gender_m"
    ],
    "twist": false,
    "flags": [],
-   "es_f": "Nie, to nie tak. Kiedy byłam nowa, słuchał mnie pan każdego dnia.",
+   "es_f": "Nie, kiedy byłam nowa, pan mnie codziennie słuchał.",
    "emotion": "gentle",
-   "rd_f": "니에, 토 니에 탁. 키에디 비왐 노바, 스우하우 므니에 판 카즈데고 드니아."
+   "rd_f": "니에, 키에디 비왐 노바, 판 므니에 초지엔니에 스우하우."
   },
   {
    "num": 11,
    "speaker": "B",
-   "es": "Mój syn mieszka daleko. Pan mi go trochę przypomina. Mówmy sobie po imieniu. Krzysztof.",
-   "rd": "무이 신 미에슈카 달레코. 판 미 고 트로헤 프시포미나. 무브미 소비에 포 이미에니우. 크시슈토프.",
+   "es": "Mój syn jest daleko. Pan mi go trochę przypomina. Mówmy sobie po imieniu. Krzysztof.",
+   "rd": "무이 신 예스트 달레코. 판 미 고 트로헤 프시포미나. 무브미 소비에 포 이미에니우. 크시슈토프.",
    "ko": "내 아들이 멀리 살아요. 당신을 보면 좀 생각나요. 우리 이름으로 부릅시다. 크시슈토프.",
-   "note": "mówmy sobie po imieniu = 말 놓읍시다(이름으로 부르자)",
+   "note": "mówmy sobie po imieniu = 말 놓읍시다",
    "tags": [
     "gender_m"
    ],
    "twist": true,
    "flags": [],
-   "es_f": "Moja córka mieszka daleko. Pani mi ją trochę przypomina. Mówmy sobie po imieniu. Krzysztof.",
-   "segs": [
-    [
-     "sad",
-     "Mój syn mieszka daleko. Pan mi go trochę przypomina."
-    ],
-    [
-     "gentle",
-     "Mówmy sobie po imieniu. Krzysztof."
-    ]
-   ],
-   "segs_f": [
-    [
-     "sad",
-     "Moja córka mieszka daleko. Pani mi ją trochę przypomina."
-    ],
-    [
-     "gentle",
-     "Mówmy sobie po imieniu. Krzysztof."
-    ]
-   ],
-   "rd_f": "모야 추르카 미에슈카 달레코. 파니 미 용 트로헤 프시포미나. 무브미 소비에 포 이미에니우. 크시슈토프."
+   "es_f": "Moja córka jest daleko. Pani mi ją trochę przypomina. Mówmy sobie po imieniu. Krzysztof.",
+   "rd_f": "모야 추르카 예스트 달레코. 파니 미 용 트로헤 프시포미나. 무브미 소비에 포 이미에니우. 크시슈토프.",
+   "emotion": "neutral"
   },
   {
    "num": 12,
    "speaker": "A",
-   "es": "Krzysztof... To dziwne. Ale miłe.",
-   "rd": "크시슈토프... 토 지브네. 알레 미웨.",
-   "ko": "크시슈토프… 이상하다. 근데 좋네.",
-   "note": null,
+   "es": "Krzysztof... dziwnie brzmi. Ale miłe.",
+   "rd": "크시슈토프... 지브니에 브즈미. 알레 미웨.",
+   "ko": "크시슈토프… 이상하게 들려. 근데 좋네.",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -233,10 +214,10 @@
   {
    "num": 13,
    "speaker": "C",
-   "es": "Co? Jesteś z szefem na ty? Ja tu pracuję pięć lat i dalej jestem pani Magda!",
-   "rd": "초? 예스테시 스 셰펨 나 티? 야 투 프라추예 피엥치 라트 이 달레이 예스템 파니 마그다!",
-   "ko": "뭐? 너 팀장님이랑 말 놨어? 난 여기서 5년 일했는데 아직도 마그다 씨야!",
-   "note": "być z kimś na ty = 누구와 말을 놓은 사이",
+   "es": "Co?! Ty już na ty z szefem? Ja tu pięć lat i wciąż pani Magda!",
+   "rd": "초?! 티 유슈 나 티 스 셰펨? 야 투 피엥치 라트 이 프치옹슈 파니 마그다!",
+   "ko": "뭐?! 너 팀장이랑 말 놨어? 난 여기서 5년째인데 아직도 마그다 씨야!",
+   "note": "być na ty = 말 놓은 사이",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -248,7 +229,7 @@
    "es": "Pani Magdo, pani też może mówić mi po imieniu. Od jutra.",
    "rd": "파니 마그도, 파니 테슈 모제 무비치 미 포 이미에니우. 오트 유트라.",
    "ko": "마그다 씨도 이름으로 불러도 돼요. 내일부터.",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -257,22 +238,22 @@
   {
    "num": 15,
    "speaker": "C",
-   "es": "Od jutra? Dlaczego nie od dzisiaj?",
-   "rd": "오트 유트라? 들라체고 니에 오트 지시아이?",
+   "es": "Od jutra? Czemu nie od dzisiaj?",
+   "rd": "오트 유트라? 체무 니에 오트 지시아이?",
    "ko": "내일부터요? 왜 오늘부터가 아니고요?",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "tsukkomi"
+   "emotion": "annoyed"
   },
   {
    "num": 16,
    "speaker": "B",
-   "es": "Bo dzisiaj jeszcze nie skończyła pani raportu.",
-   "rd": "보 지시아이 예슈체 니에 스콘치와 파니 라포르투.",
-   "ko": "오늘은 아직 보고서를 안 끝냈으니까.",
-   "note": null,
+   "es": "Bo dzisiaj pani jeszcze nie oddała raportu.",
+   "rd": "보 지시아이 파니 예슈체 니에 오드다와 라포르투.",
+   "ko": "오늘은 아직 보고서 안 냈으니까.",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -281,8 +262,9 @@
  ],
  "region": "Kraków",
  "variant": "pl_PL",
- "status": "draft",
+ "status": "grok",
  "review": {
-  "claude_draft": "2026-11-08 Opus"
+  "claude_draft": "2026-11-08 Opus",
+  "grok_rewrite": "2026-11-23 Grok 다시 쓰기(빠른, M4 9249) — 사용자 「134편 다시 쓰기 결정 - 그록을 무조건 거치도록」, 받은 답 그대로·독음 다시"
  }
 }

@@ -47,10 +47,10 @@
   {
    "num": 1,
    "speaker": "C",
-   "es": "Chodź, pokażę ci najlepsze jabłka w Krakowie. Pani Halina zawsze daje coś gratis.",
-   "rd": "호치, 포카제 치 나이레프셰 야브우카 프 크라코비에. 파니 할리나 자프셰 다예 초시 그라티스.",
-   "ko": "와, 크라쿠프에서 제일 좋은 사과 보여 줄게. 할리나 아주머니는 늘 뭘 덤으로 주셔.",
-   "note": null,
+   "es": "Chodź, pokażę ci najfajniejsze jabłka w Krakowie. Pani Halina zawsze coś dorzuca.",
+   "rd": "호치, 포카제 치 나이파이니에이셰 야브우카 프 크라코비에. 파니 할리나 자프셰 초시 도주차.",
+   "ko": "와, 크라쿠프에서 제일 괜찮은 사과 보여 줄게. 할리나 아주머니는 늘 뭘 더 넣어 주셔.",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -59,10 +59,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "Serio? To kupujemy dużo. Mamy dzisiaj gości.",
-   "rd": "세리오? 토 쿠푸예미 두조. 마미 지시아이 고시치.",
+   "es": "Serio? To kupujemy sporo. Dzisiaj mamy gości.",
+   "rd": "세리오? 토 쿠푸예미 스포로. 지시아이 마미 고시치.",
    "ko": "진짜? 그럼 많이 사자. 오늘 손님 오잖아.",
-   "note": "kupujemy = 우리가 산다(복수 1인칭)",
+   "note": "kupujemy = 우리가 산다",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -71,10 +71,10 @@
   {
    "num": 3,
    "speaker": "B",
-   "es": "Dzień dobry, kochani! Co dla państwa?",
-   "rd": "지엔 도브리, 코하니! 초 들라 판스트파?",
-   "ko": "안녕, 우리 예쁜이들! 뭐 드릴까?",
-   "note": "Co dla państwa? = (두 분) 뭐 드릴까요?",
+   "es": "Dzień dobry, kochani! Co dla państwa dzisiaj?",
+   "rd": "지엔 도브리, 코하니! 초 들라 판스트파 지시아이?",
+   "ko": "안녕, 우리 예쁜이들! 오늘은 뭐 드릴까?",
+   "note": "Co dla państwa? = 두 분 뭐 드릴까요?",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -97,8 +97,8 @@
    "speaker": "B",
    "es": "O, pan mówi po polsku! Pamiętam pana. Rok temu pan tylko pokazywał palcem.",
    "rd": "오, 판 무비 포 폴스쿠! 파미엥탐 파나. 록 테무 판 틸코 포카지바우 팔쳄.",
-   "ko": "어머, 폴란드어 하시네! 기억나요. 1년 전엔 손가락으로 가리키기만 했잖아.",
-   "note": "pan mówi = 당신은 말해요(존칭 + 3인칭 동사)",
+   "ko": "어머, 폴란드어 하시네! 기억나요. 1년 전엔 손가락으로만 가리키셨잖아.",
+   "note": "pan mówi = 당신은 말해요",
    "tags": [
     "gender_m"
    ],
@@ -111,26 +111,26 @@
   {
    "num": 6,
    "speaker": "C",
-   "es": "Prawda. Pokazywałeś palcem i mówiłeś tylko: to, to, to.",
-   "rd": "프라브다. 포카지바웨시 팔쳄 이 무비웨시 틸코 토, 토, 토.",
-   "ko": "맞아. 손가락으로 가리키면서 '이거, 이거, 이거'만 했지.",
-   "note": null,
+   "es": "No właśnie. Pokazywałeś palcem i mówiłeś tylko: to, to, to.",
+   "rd": "노 브와시니에. 포카지바웨시 팔쳄 이 무비웨시 틸코 토, 토, 토.",
+   "ko": "맞아. 손가락으로 가리키면서 ‘이거, 이거, 이거’만 했지.",
+   "note": "",
    "tags": [
     "gender_m"
    ],
    "twist": false,
    "flags": [],
-   "es_f": "Prawda. Pokazywałaś palcem i mówiłaś tylko: to, to, to.",
+   "es_f": "No właśnie. Pokazywałaś palcem i mówiłaś tylko: to, to, to.",
    "emotion": "teasing",
-   "rd_f": "프라브다. 포카지바와시 팔쳄 이 무비와시 틸코 토, 토, 토."
+   "rd_f": "노 브와시니에. 포카지바와시 팔쳄 이 무비와시 틸코 토, 토, 토."
   },
   {
    "num": 7,
    "speaker": "A",
-   "es": "Kurczę, Kasia, nie wszystko naraz. Ile płacimy?",
-   "rd": "쿠르체, 카샤, 니에 프시스트코 나라스. 일레 프와치미?",
+   "es": "Kurczę, Kasia, nie wszystko od razu. Ile płacimy?",
+   "rd": "쿠르체, 카샤, 니에 프시스트코 오트 라주. 일레 프와치미?",
    "ko": "아 참, 카시아, 한꺼번에 다 말하지 마. 얼마예요?",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -139,18 +139,18 @@
   {
    "num": 8,
    "speaker": "B",
-   "es": "Dwanaście złotych. A to dla pana, gratis. Miód od mojej siostry.",
-   "rd": "드바나시치에 즈워티흐. 아 토 들라 파나, 그라티스. 미우트 오트 모예이 시오스트리.",
-   "ko": "12즐로티요. 그리고 이건 덤이에요. 우리 언니가 만든 꿀.",
-   "note": null,
+   "es": "Dwanaście złotych. A to dla pana, gratis. Miód od siostry.",
+   "rd": "드바나시치에 즈워티흐. 아 토 들라 파나, 그라티스. 미우트 오트 시오스트리.",
+   "ko": "12즐로티요. 그리고 이건 덤이에요. 언니가 만든 꿀.",
+   "note": "",
    "tags": [
     "gender_m"
    ],
    "twist": false,
    "flags": [],
-   "es_f": "Dwanaście złotych. A to dla pani, gratis. Miód od mojej siostry.",
+   "es_f": "Dwanaście złotych. A to dla pani, gratis. Miód od siostry.",
    "emotion": "cheerful",
-   "rd_f": "드바나시치에 즈워티흐. 아 토 들라 파니, 그라티스. 미우트 오트 모예이 시오스트리."
+   "rd_f": "드바나시치에 즈워티흐. 아 토 들라 파니, 그라티스. 미우트 오트 시오스트리."
   },
   {
    "num": 9,
@@ -158,7 +158,7 @@
    "es": "Miód? Za co? Przecież kupujemy tylko jabłka.",
    "rd": "미우트? 자 초? 프셰치에슈 쿠푸예미 틸코 야브우카.",
    "ko": "꿀이요? 왜요? 사과만 사는데요.",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -169,8 +169,8 @@
    "speaker": "B",
    "es": "Mój syn mieszka za granicą. Na początku też tylko pokazywał palcem. Jak pan mówi po polsku, to jakbym słyszała jego.",
    "rd": "무이 신 미에슈카 자 그라니총. 나 포총트쿠 테슈 틸코 포카지바우 팔쳄. 약 판 무비 포 폴스쿠, 토 야크빔 스위샤와 예고.",
-   "ko": "우리 아들이 외국에 살아요. 처음엔 걔도 손가락으로만 가리켰대. 손님이 폴란드어 하는 걸 들으면 꼭 우리 애 목소리 같아서.",
-   "note": null,
+   "ko": "우리 아들이 외국에 살아요. 처음엔 걔도 손가락으로만 가리켰대. 손님이 폴란드어 하는 걸 들으면 꼭 우리 애 같아서.",
+   "note": "",
    "tags": [
     "gender_m"
    ],
@@ -186,7 +186,7 @@
    "es": "Pani Halino... Nie wiem, co powiedzieć.",
    "rd": "파니 할리노... 니에 비엠, 초 포비에지에치.",
    "ko": "할리나 아주머니... 뭐라고 해야 할지 모르겠어요.",
-   "note": "Pani Halino = 호격(직접 부를 때)",
+   "note": "Pani Halino = 호격",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -198,7 +198,7 @@
    "es": "To niech pan nic nie mówi. Niech pan przychodzi w każdą sobotę. Po polsku.",
    "rd": "토 니에흐 판 니츠 니에 무비. 니에흐 판 프시호지 프 카즈동 소보테. 포 폴스쿠.",
    "ko": "그럼 아무 말도 하지 마요. 토요일마다 와요. 폴란드어로.",
-   "note": "niech pan ~ = ~ 하세요(존칭 권유)",
+   "note": "niech pan ~ = ~ 하세요",
    "tags": [
     "gender_m"
    ],
@@ -225,7 +225,8 @@
      "Niech pani przychodzi w każdą sobotę. Po polsku."
     ]
    ],
-   "rd_f": "토 니에흐 파니 니츠 니에 무비. 니에흐 파니 프시호지 프 카즈동 소보테. 포 폴스쿠."
+   "rd_f": "토 니에흐 파니 니츠 니에 무비. 니에흐 파니 프시호지 프 카즈동 소보테. 포 폴스쿠.",
+   "emotion": "neutral"
   },
   {
    "num": 13,
@@ -233,7 +234,7 @@
    "es": "Pani Halino, a ja? Ja przychodzę od dziesięciu lat.",
    "rd": "파니 할리노, 아 야? 야 프시호제 오트 지에시엥치우 라트.",
    "ko": "아주머니, 저는요? 저는 10년째 오는데요.",
-   "note": null,
+   "note": "przychodzę = 나는 온다",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -245,7 +246,7 @@
    "es": "To w sobotę przyjdziemy razem. Kasia też dostanie miód?",
    "rd": "토 프 소보테 프시이지에미 라젬. 카샤 테슈 도스타니에 미우트?",
    "ko": "그럼 토요일에 같이 올게요. 카시아도 꿀 받아요?",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -257,7 +258,7 @@
    "es": "Kasia? Jedną śliwkę. Może dwie.",
    "rd": "카샤? 예드농 시리프케. 모제 드비에.",
    "ko": "카시아? 자두 하나. 두 개쯤?",
-   "note": null,
+   "note": "śliwkę = 자두를",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -266,8 +267,9 @@
  ],
  "region": "Kraków",
  "variant": "pl_PL",
- "status": "draft",
+ "status": "grok",
  "review": {
-  "claude_draft": "2026-11-08 Opus"
+  "claude_draft": "2026-11-08 Opus",
+  "grok_rewrite": "2026-11-23 Grok 다시 쓰기(빠른, M4 9249) — 사용자 「134편 다시 쓰기 결정 - 그록을 무조건 거치도록」, 받은 답 그대로·독음 다시"
  }
 }

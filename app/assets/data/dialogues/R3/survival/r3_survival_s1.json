@@ -5,7 +5,7 @@
  "kind": "survival",
  "title": "네, 네, 네",
  "emoji": "🥐",
- "scene": "빵집 계산대. 커피 한 잔만 사러 왔는데 뭘 물어도 반사적으로 tak 이 나온다",
+ "scene": "빵집 계산대. 커피 한 잔만 사려다 직원 질문에 자꾸 반사적으로 'tak'이 나온다",
  "speakers": {
   "A": "{name}",
   "C": "Sprzedawczyni"
@@ -42,26 +42,26 @@
   {
    "num": 1,
    "speaker": "C",
-   "es": "Dzień dobry! Co dla pana?",
-   "rd": "지엔 도브리! 초 들라 파나?",
-   "ko": "안녕하세요! 뭐 드릴까요?",
-   "note": "Co dla pana/pani? = 뭐 드릴까요?",
+   "es": "Dzień dobry! Co dla pana dzisiaj?",
+   "rd": "지엔 도브리! 초 들라 파나 지시아이?",
+   "ko": "안녕하세요! 오늘은 뭐 드릴까요?",
+   "note": "Co dla pana? = 뭐 드릴까요?",
    "tags": [
     "gender_m"
    ],
    "twist": false,
    "flags": [],
-   "es_f": "Dzień dobry! Co dla pani?",
-   "rd_f": "지엔 도브리! 초 들라 파니?",
+   "es_f": "Dzień dobry! Co dla pani dzisiaj?",
+   "rd_f": "지엔 도브리! 초 들라 파니 지시아이?",
    "emotion": "polite"
   },
   {
    "num": 2,
    "speaker": "A",
-   "es": "Dzień dobry. Kawę, proszę.",
-   "rd": "지엔 도브리. 카베, 프로셰.",
-   "ko": "안녕하세요. 커피요.",
-   "note": "~, proszę = ~ 주세요",
+   "es": "Dzień dobry. Poproszę kawę.",
+   "rd": "지엔 도브리. 포프로셰 카베.",
+   "ko": "안녕하세요. 커피 하나 주세요.",
+   "note": "Poproszę kawę = 커피 주세요",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -69,10 +69,10 @@
   },
   {
    "speaker": "C",
-   "es": "Duża czy mała kawa? Dzisiaj mamy promocję.",
-   "rd": "두자 치 마와 카바? 지시아이 마미 프로모츠예.",
-   "ko": "큰 커피요, 작은 커피요? 오늘 할인 중이에요.",
-   "note": "Duża czy mała? = 큰 거요 작은 거요?",
+   "es": "Duża czy mała kawa? Dziś duże są w promocji.",
+   "rd": "두자 치 마와 카바? 지시 두제 송 프 프로모츠이.",
+   "ko": "큰 커피요 작은 커피요? 오늘은 큰 거 할인이에요.",
+   "note": "Duża czy mała kawa? = 큰 거 작은 거",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -81,10 +81,10 @@
   },
   {
    "speaker": "A",
-   "es": "Tak, proszę.",
-   "rd": "탁, 프로셰.",
-   "ko": "네, 주세요.",
-   "note": "둘 중 고르라는데 tak",
+   "es": "Tak, proszę. Dużą.",
+   "rd": "탁, 프로셰. 두종.",
+   "ko": "네, 주세요. 큰 거요.",
+   "note": "Tak, proszę = 네, 주세요",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -94,9 +94,9 @@
   {
    "num": 5,
    "speaker": "C",
-   "es": "Może coś do kawy? Sernik?",
-   "rd": "모제 초시 도 카비? 세르닉?",
-   "ko": "커피랑 같이 뭐 더 드릴까요? 치즈케이크는요?",
+   "es": "Może coś jeszcze do tej kawy? Sernik?",
+   "rd": "모제 초시 예슈체 도 테이 카비? 세르닉?",
+   "ko": "이 커피에 또 뭐 드릴까요? 치즈케이크는요?",
    "note": "coś jeszcze = 또 다른 것",
    "tags": [],
    "twist": false,
@@ -106,10 +106,10 @@
   {
    "num": 6,
    "speaker": "A",
-   "es": "Tak, proszę.",
-   "rd": "탁, 프로셰.",
-   "ko": "네, 주세요.",
-   "note": null,
+   "es": "Tak, proszę, sernik.",
+   "rd": "탁, 프로셰, 세르닉.",
+   "ko": "네, 주세요. 치즈케이크요.",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -118,10 +118,10 @@
   {
    "num": 7,
    "speaker": "C",
-   "es": "I szarlotkę? Pączki też są dobre.",
-   "rd": "이 샤를로트케? 퐁치키 테슈 송 도브레.",
-   "ko": "사과파이도요? 도넛도 맛있어요.",
-   "note": "pączki = 폴란드식 도넛",
+   "es": "A szarlotkę pan weźmie? Pączki też świeże.",
+   "rd": "아 샤를로트케 판 베즈미에? 퐁치키 테슈 시피에제.",
+   "ko": "사과파이도 드실까요? 도넛도 갓 나왔어요.",
+   "note": "pączki = 폴란드 도넛",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -133,7 +133,7 @@
    "es": "No... tak, proszę.",
    "rd": "노... 탁, 프로셰.",
    "ko": "음… 네, 주세요.",
-   "note": "no = 음, 그게(머뭇거림)",
+   "note": "no = 음",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -141,10 +141,10 @@
   },
   {
    "speaker": "C",
-   "es": "Pączki mamy z różą i z budyniem. Chce pan oba?",
-   "rd": "퐁치키 마미 즈 루종 이 즈 부디니엠. 흐체 판 오바?",
-   "ko": "도넛은 장미잼이랑 커스터드가 있어요. 둘 다 드릴까요?",
-   "note": "z różą = 장미잼(폴란드 도넛 단골 속)",
+   "es": "Pączki mamy z różą i z budyniem. Chce pan oba rodzaje?",
+   "rd": "퐁치키 마미 즈 루종 이 즈 부디니엠. 흐체 판 오바 로자예?",
+   "ko": "도넛은 장미잼이랑 커스터드 있어요. 둘 다 원하세요?",
+   "note": "Chce pan = 원하세요",
    "tags": [
     "gender_m"
    ],
@@ -152,15 +152,15 @@
    "flags": [],
    "emotion": "cheerful",
    "num": 9,
-   "es_f": "Pączki mamy z różą i z budyniem. Chce pani oba?",
-   "rd_f": "퐁치키 마미 즈 루종 이 즈 부디니엠. 흐체 파니 오바?"
+   "es_f": "Pączki mamy z różą i z budyniem. Chce pani oba rodzaje?",
+   "rd_f": "퐁치키 마미 즈 루종 이 즈 부디니엠. 흐체 파니 오바 로자예?"
   },
   {
    "speaker": "A",
-   "es": "Tak, tak.",
-   "rd": "탁, 탁.",
-   "ko": "네, 네.",
-   "note": null,
+   "es": "Tak, tak. Oba.",
+   "rd": "탁, 탁. 오바.",
+   "ko": "네, 네. 둘 다요.",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -169,26 +169,26 @@
   },
   {
    "speaker": "C",
-   "es": "Świetnie. Pan jest sam? Może dla kolegów też?",
-   "rd": "시피에트니에. 판 예스트 삼? 모제 들라 콜레구프 테슈?",
-   "ko": "좋아요. 혼자세요? 동료분들 것도요?",
-   "note": "Pan/Pani + 3인칭 단수 = 존칭",
+   "es": "Świetnie. Pan jest sam? Może kawy też dla kolegów?",
+   "rd": "시피에트니에. 판 예스트 삼? 모제 카비 테슈 들라 콜레구프?",
+   "ko": "좋아요. 혼자세요? 동료분들 커피도 드릴까요?",
+   "note": "Pan jest sam? = 혼자세요?",
    "tags": [
     "gender_m"
    ],
    "twist": false,
    "flags": [],
    "emotion": "polite",
-   "es_f": "Świetnie. Pani jest sama? Może dla kolegów też?",
+   "es_f": "Świetnie. Pani jest sama? Może kawy też dla kolegów?",
    "num": 11,
-   "rd_f": "시피에트니에. 파니 예스트 사마? 모제 들라 콜레구프 테슈?"
+   "rd_f": "시피에트니에. 파니 예스트 사마? 모제 카비 테슈 들라 콜레구프?"
   },
   {
    "speaker": "A",
    "es": "Eee... tak?",
    "rd": "에에에... 탁?",
    "ko": "어… 네?",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -198,23 +198,14 @@
   {
    "num": 13,
    "speaker": "C",
-   "es": "Super! Razem sto złotych. Torbę też?",
-   "rd": "수페르! 라젬 스토 즈워티흐. 토르베 테슈?",
-   "ko": "좋아요! 전부 100즈워티요. 봉투도요?",
+   "es": "Super! Razem sto złotych. Torbę też pan chce?",
+   "rd": "수페르! 라젬 스토 즈워티흐. 토르베 테슈 판 흐체?",
+   "ko": "좋아요! 전부 100즈워티요. 봉투도 원하세요?",
    "note": "razem = 합해서",
    "tags": [],
    "twist": true,
    "flags": [],
-   "segs": [
-    [
-     "excited",
-     "Super!"
-    ],
-    [
-     "cheerful",
-     "Razem sto złotych. Torbę też?"
-    ]
-   ]
+   "emotion": "neutral"
   },
   {
    "num": 14,
@@ -222,7 +213,7 @@
    "es": "Tak... Nie! Ja chciałem tylko kawę!",
    "rd": "탁... 니에! 야 흐치아웸 틸코 카베!",
    "ko": "네… 아니요! 전 커피만 사려고 했다고요!",
-   "note": "chciałem/chciałam = 원했다(남/여)",
+   "note": "Ja chciałem tylko = 전 ~만 원했다",
    "tags": [
     "gender_m"
    ],
@@ -249,13 +240,15 @@
      "shout",
      "Nie! Ja chciałam tylko kawę!"
     ]
-   ]
+   ],
+   "emotion": "neutral"
   }
  ],
  "region": "Kraków",
  "variant": "pl_PL",
- "status": "draft",
+ "status": "grok",
  "review": {
-  "claude_draft": "2026-11-07"
+  "claude_draft": "2026-11-07",
+  "grok_rewrite": "2026-11-23 Grok 다시 쓰기(빠른, M4 9249) — 사용자 「134편 다시 쓰기 결정 - 그록을 무조건 거치도록」, 받은 답 그대로·독음 다시"
  }
 }

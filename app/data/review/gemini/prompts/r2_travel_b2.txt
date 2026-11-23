@@ -1,0 +1,21 @@
+[r2_travel_b2] 아래는 한국인 학습자용 폴란드어 회화 1편입니다(크라쿠프 젊은 층 일상 구어, 표준 폴란드어 기준). 인물: A=학습자 민수(남), B=Kuba. 장면: 모르스키에 오코 가는 산길. 안내판 보고 시간·마차 값 묻다가 쿠바가 말에게 빵을 줌. 말투: 반말(친구). 각 줄은 「줄번호 화자: 폴란드어 / 한국어 번역」입니다. 「♀」 줄은 학습자(A)가 여성일 때 바로 위 줄 대신 쓰는 판입니다. 반전(chaos)은 일부러 넣은 것입니다. 초급(R0) 회화라 짧고 쉬운 문장은 의도한 것입니다.
+당신은 폴란드어 원어민 검수자입니다. **문장을 고쳐 쓰지 말고 지적만** 해 주세요. 항목마다 개수를 먼저 쓰고, 해당 줄 번호와 이유를 짧게:
+① 문법 오류(격 변화, 성·수 일치, 동사 활용·상, ♀ 판의 과거형·형용사 성별 어미, 철자·폴란드 문자) — 개수·줄·틀린 부분→맞는 형태.
+② 폴란드 사람이 실제로 이렇게 말하지 않는 줄(교과서체·번역투·어색한 표현) — 개수·줄·이유.
+③ ty/pan·pani 존대와 호칭이 인물 관계에 맞지 않는 줄 — 개수·줄·이유.
+④ 한국어 번역이 뜻·어감과 어긋나는 줄 — 개수·줄·이유.
+⑤ 외국인이 그대로 쓰면 무례하거나 오해를 살 줄 — 개수·줄·이유.
+없으면 "0개". 답은 한국어로, 간결하게.
+
+1 A: Kubo, widziałeś tablicę? Ile jeszcze do jeziora? / 쿠바, 안내판 봤어? 호수까지 얼마나 더 있어?
+2 B: Spoko. Jezioro jest tuż za rogiem, max pół godziny. / 괜찮아. 호수는 바로 저 모퉁이, 최대 30분.
+3 A: Kurczę, godzinę temu to samo mówiłeś. Znak pokazuje godzinę. / 에이, 한 시간 전에도 똑같은 말 했잖아. 안내판은 한 시간이야.
+4 B: Weź, nie marudź. Chcesz bułkę? / 야, 투덜대지 마. 빵 먹을래?
+5 A: Nie, dzięki. Ale ten koń na nią patrzy. / 아니, 고마워. 근데 저 말이 그걸 보고 있어.
+6 B: No to proszę, koniku. Smacznego! / 그럼 자, 말아. 맛있게 먹어!
+7 A: Ej, koń idzie za tobą razem z wozem. / 야, 말이 마차랑 너 따라온다.
+8 B: Bo mnie lubi. Ile by kosztował przejazd koniem? / 날 좋아하니까. 말 마차 타면 얼마야?
+9 A: Nie wiem! Patrz, facet z batem krzyczy! I turyści! / 몰라! 봐, 채찍 든 아저씨가 소리 지른다! 관광객들도!
+10 B: Spoko, mam jeszcze bułki. / 괜찮아, 빵 아직 더 있어.
+11 A: Nie karm konia! Drugi koń już idzie! / 말한테 주지 마! 다른 말이 벌써 온다!
+12 B: Patrz, jezioro! Mówiłem, tuż za rogiem. I mamy transport. / 봐, 호수! 바로 모퉁이라고 했지. 교통편도 생겼네.

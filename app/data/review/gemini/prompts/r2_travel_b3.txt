@@ -1,0 +1,24 @@
+[r2_travel_b3] 아래는 한국인 학습자용 폴란드어 회화 1편입니다(크라쿠프 젊은 층 일상 구어, 표준 폴란드어 기준). 인물: A=학습자 민수(남), B=Kuba. 장면: 새벽 버스 정류장, 산행 가는 날. 쿠바가 따뜻한 거 챙기라고 했는데 A가 가져온 건 다른 거다. 말투: 반말(친구). 각 줄은 「줄번호 화자: 폴란드어 / 한국어 번역」입니다. 「♀」 줄은 학습자(A)가 여성일 때 바로 위 줄 대신 쓰는 판입니다. 반전(slip)은 일부러 넣은 것입니다. 초급(R0) 회화라 짧고 쉬운 문장은 의도한 것입니다.
+당신은 폴란드어 원어민 검수자입니다. **문장을 고쳐 쓰지 말고 지적만** 해 주세요. 항목마다 개수를 먼저 쓰고, 해당 줄 번호와 이유를 짧게:
+① 문법 오류(격 변화, 성·수 일치, 동사 활용·상, ♀ 판의 과거형·형용사 성별 어미, 철자·폴란드 문자) — 개수·줄·틀린 부분→맞는 형태.
+② 폴란드 사람이 실제로 이렇게 말하지 않는 줄(교과서체·번역투·어색한 표현) — 개수·줄·이유.
+③ ty/pan·pani 존대와 호칭이 인물 관계에 맞지 않는 줄 — 개수·줄·이유.
+④ 한국어 번역이 뜻·어감과 어긋나는 줄 — 개수·줄·이유.
+⑤ 외국인이 그대로 쓰면 무례하거나 오해를 살 줄 — 개수·줄·이유.
+없으면 "0개". 답은 한국어로, 간결하게.
+
+1 B: Hej! Gotowy na górę? Tam będzie mróz. / 안녕! 산 갈 준비됐어? 거기 추울 거야.
+   ♀: Hej! Gotowa na górę? Tam będzie mróz.
+2 A: Gotowy! Mam wszystko w torbie. / 준비됐어! 가방에 다 있어.
+   ♀: Gotowa! Mam wszystko w torbie.
+3 B: Pamiętasz? Coś ciepłego wziąć. / 기억하지? 따뜻한 거 챙기라고.
+4 A: Jasne, pamiętam. O, mam tutaj. / 당연하지, 기억해. 어, 여기 있어.
+5 B: A gdzie twoja kurtka? Nie widzę. / 근데 네 점퍼는 어딨어? 안 보이는데.
+6 A: Kurtki nie wziąłem. Ale mam coś lepszego! / 점퍼는 안 챙겼어. 대신 더 좋은 거 있어!
+   ♀: Kurtki nie wzięłam. Ale mam coś lepszego!
+7 A: Proszę. Coś ciepłego. Zupa pomidorowa! / 자. 따뜻한 거. 토마토 수프!
+8 B: Co to w ogóle jest?! / 이게 대체 뭐야?!
+9 A: No coś ciepłego, prawda? / 그냥 따뜻한 거 맞잖아?
+10 B: Coś ciepłego na siebie! Nie do jedzenia! / 몸에 걸칠 따뜻한 거! 먹을 거 말고!
+11 B: ...No daj. Też chcę spróbować. / …그럼 줘 봐. 나도 맛볼게.
+12 A: Kubo! To moja zupa! / 쿠바! 내 수프야!

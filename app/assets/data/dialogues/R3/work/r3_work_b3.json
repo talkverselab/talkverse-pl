@@ -45,10 +45,10 @@
   {
    "num": 1,
    "speaker": "C",
-   "es": "Pomocy! Ekspres znowu nie działa. A klienci są za dziesięć minut.",
-   "rd": "포모치! 에크스프레스 즈노부 니에 지아와. 아 클리엔치 송 자 지에시엥치 미누트.",
-   "ko": "살려 줘! 커피 머신 또 고장이야. 고객은 10분 뒤에 오는데.",
-   "note": "ekspres (do kawy) = 커피 머신",
+   "es": "Ratunku! Ekspres znowu padł. Klienci za dziesięć minut.",
+   "rd": "라툰쿠! 에크스프레스 즈노부 파드우. 클리엔치 자 지에시엥치 미누트.",
+   "ko": "살려 줘! 커피 머신 또 뻗었어. 고객 10분 뒤에 와.",
+   "note": "ekspres = 커피 머신",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -57,10 +57,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "Spokojnie. Pokaż. Może trzeba go wyłączyć?",
-   "rd": "스포코이니에. 포카슈. 모제 트셰바 고 비웡치치?",
-   "ko": "진정해. 보여 줘. 껐다 켜 봐야 하나?",
-   "note": null,
+   "es": "Spokojnie, pokaż. Może go zrestartować?",
+   "rd": "스포코이니에, 포카슈. 모제 고 즈레스타르토바치?",
+   "ko": "진정해, 보여 줘. 껐다 켜 볼까?",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -69,10 +69,10 @@
   {
    "num": 3,
    "speaker": "C",
-   "es": "Zrobiłam to już trzy razy. On mnie nie lubi.",
-   "rd": "즈로비왐 토 유슈 치 라지. 온 므니에 니에 루비.",
-   "ko": "벌써 세 번 했어. 얘가 나를 싫어해.",
-   "note": null,
+   "es": "Już trzy razy. On mnie nie trawi.",
+   "rd": "유슈 치 라지. 온 므니에 니에 트라비.",
+   "ko": "벌써 세 번 했어. 얘가 나를 안 좋아해.",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -81,10 +81,10 @@
   {
    "num": 4,
    "speaker": "A",
-   "es": "Patrz, coś się dzieje. Działa!",
-   "rd": "파트슈, 초시 시엥 지에예. 지아와!",
-   "ko": "봐, 뭔가 움직여. 된다!",
-   "note": null,
+   "es": "Patrz, rusza się. Działa!",
+   "rd": "파트슈, 루샤 시엥. 지아와!",
+   "ko": "봐, 움직인다. 된다!",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -93,10 +93,10 @@
   {
    "num": 5,
    "speaker": "C",
-   "es": "Działa... ale czemu on tak robi?",
-   "rd": "지아와... 알레 체무 온 탁 로비?",
-   "ko": "되긴 하는데… 얘 왜 이래?",
-   "note": null,
+   "es": "Działa... ale czemu tak dziwnie?",
+   "rd": "지아와... 알레 체무 탁 지브니에?",
+   "ko": "되긴 하는데… 왜 이렇게 이상해?",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -105,10 +105,10 @@
   {
    "num": 6,
    "speaker": "B",
-   "es": "Proszę Państwa, zapraszam. Tu jest nasza kuchnia. Zaraz będzie kawa.",
-   "rd": "프로셰 판스트파, 자프라샴. 투 예스트 나샤 쿠흐니아. 자라스 벵지에 카바.",
-   "ko": "여러분, 이쪽으로 오세요. 여기가 탕비실입니다. 커피 곧 나옵니다.",
-   "note": null,
+   "es": "Proszę Państwa, zapraszam. To nasza kuchnia. Zaraz będzie kawa.",
+   "rd": "프로셰 판스트파, 자프라샴. 토 나샤 쿠흐니아. 자라스 벵지에 카바.",
+   "ko": "여러분, 이쪽으로. 여기가 탕비실입니다. 커피 곧 나옵니다.",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -117,10 +117,10 @@
   {
    "num": 7,
    "speaker": "C",
-   "es": "Szef z klientami. Już. Teraz.",
-   "rd": "셰프 스 클리엔타미. 유슈. 테라스.",
-   "ko": "팀장님이 고객이랑 왔어. 지금. 바로.",
-   "note": null,
+   "es": "Szef z klientami. Już tu są.",
+   "rd": "셰프 스 클리엔타미. 유슈 투 송.",
+   "ko": "팀장님이 고객이랑 왔어. 지금 바로.",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -132,7 +132,7 @@
    "es": "Pan zrobi nam cztery kawy, prawda?",
    "rd": "판 즈로비 남 치테리 카비, 프라브다?",
    "ko": "커피 네 잔 부탁해도 되죠?",
-   "note": null,
+   "note": "",
    "tags": [
     "gender_m"
    ],
@@ -148,7 +148,7 @@
    "es": "Oczywiście, panie Krzysztofie. Z mlekiem?",
    "rd": "오치비시치에, 파니에 크시슈토피에. 즈 므레키엠?",
    "ko": "물론이죠, 팀장님. 우유 넣을까요?",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -157,10 +157,10 @@
   {
    "num": 10,
    "speaker": "B",
-   "es": "Z mlekiem. Nasi goście lubią dużo piany.",
-   "rd": "즈 므레키엠. 나시 고시치에 루비옹 두조 피아니.",
+   "es": "Z mlekiem. Goście lubią dużo piany.",
+   "rd": "즈 므레키엠. 고시치에 루비옹 두조 피아니.",
    "ko": "우유 넣어서. 손님들이 거품을 좋아하세요.",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -169,23 +169,14 @@
   {
    "num": 11,
    "speaker": "A",
-   "es": "Dobrze. Mleko, tutaj... Magdo, co on robi?",
-   "rd": "도브제. 므레코, 투타이... 마그도, 초 온 로비?",
-   "ko": "네. 우유, 여기… 마그다, 얘 뭐 해?",
-   "note": null,
+   "es": "Dobrze. Mleko tu... Magdo, co on wyprawia?",
+   "rd": "도브제. 므레코 투... 마그도, 초 온 비프라비아?",
+   "ko": "네. 우유 여기… 마그다, 얘 뭐 하는 거야?",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
-   "segs": [
-    [
-     "stiff",
-     "Dobrze. Mleko, tutaj..."
-    ],
-    [
-     "worried",
-     "Magdo, co on robi?"
-    ]
-   ]
+   "emotion": "neutral"
   },
   {
    "num": 12,
@@ -193,7 +184,7 @@
    "es": "Uwaga! Piana! Wszędzie piana!",
    "rd": "우바가! 피아나! 프솅지에 피아나!",
    "ko": "조심해! 거품! 사방에 거품!",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": true,
    "flags": [],
@@ -205,7 +196,7 @@
    "es": "Proszę Państwa, to jest... nasza nowa kawa.",
    "rd": "프로셰 판스트파, 토 예스트... 나샤 노바 카바.",
    "ko": "여러분, 이건… 저희 신메뉴 커피입니다.",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -218,7 +209,8 @@
      "flustered",
      "nasza nowa kawa."
     ]
-   ]
+   ],
+   "emotion": "neutral"
   },
   {
    "num": 14,
@@ -226,19 +218,19 @@
    "es": "Szefie, krawat! Piana na krawacie!",
    "rd": "셰피에, 크라바트! 피아나 나 크라바치에!",
    "ko": "팀장님, 넥타이! 넥타이에 거품!",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "tsukkomi"
+   "emotion": "surprised"
   },
   {
    "num": 15,
    "speaker": "B",
-   "es": "Klienci mówią, że u nas jest jak w cyrku. I chcą z nami pracować.",
-   "rd": "클리엔치 무비옹, 제 우 나스 예스트 약 프 치르쿠. 이 흐총 즈 나미 프라초바치.",
+   "es": "Klienci mówią, że u nas jak w cyrku. I chcą z nami pracować.",
+   "rd": "클리엔치 무비옹, 제 우 나스 약 프 치르쿠. 이 흐총 즈 나미 프라초바치.",
    "ko": "고객분들이 우리 회사가 서커스 같대요. 그리고 같이 일하고 싶으시대요.",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -247,10 +239,10 @@
   {
    "num": 16,
    "speaker": "A",
-   "es": "Magdo, ekspres dostaje podwyżkę.",
-   "rd": "마그도, 에크스프레스 도스타예 포드비슈케.",
+   "es": "Magdo, ekspres zasługuje na podwyżkę.",
+   "rd": "마그도, 에크스프레스 자스우구예 나 포드비슈케.",
    "ko": "마그다, 커피 머신 연봉 올려 주자.",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -259,8 +251,9 @@
  ],
  "region": "Kraków",
  "variant": "pl_PL",
- "status": "draft",
+ "status": "grok",
  "review": {
-  "claude_draft": "2026-11-08 Opus"
+  "claude_draft": "2026-11-08 Opus",
+  "grok_rewrite": "2026-11-23 Grok 다시 쓰기(빠른, M4 9249) — 사용자 「134편 다시 쓰기 결정 - 그록을 무조건 거치도록」, 받은 답 그대로·독음 다시"
  }
 }

@@ -3,9 +3,9 @@
  "level": "R3",
  "island": "work",
  "kind": "long",
- "title": "카약 워크숍",
+ "title": "호수 카약 대소동",
  "emoji": "🛶",
- "scene": "회사 워크숍 호수 카약. 제비뽑기로 A 는 팀장과 한 카약을 탄다",
+ "scene": "회사 워크숍 호수 카약. 제비뽑기로 A는 팀장과 한 배를 탄다",
  "speakers": {
   "A": "{name}",
   "B": "Krzysztof",
@@ -43,10 +43,10 @@
   {
    "num": 1,
    "speaker": "C",
-   "es": "Słuchaj, płyniesz z szefem. W jednym kajaku. Powodzenia.",
-   "rd": "스우하이, 프위니에슈 스 셰펨. 브 예드님 카야쿠. 포보제니아.",
-   "ko": "들어 봐, 너 팀장님이랑 타. 한 카약에. 행운을 빌어.",
-   "note": null,
+   "es": "Słuchaj, ej, ty płyniesz z szefem. Jeden kajak, cała godzina. Powodzenia.",
+   "rd": "스우하이, 에이, 티 프위니에슈 스 셰펨. 예덴 카약, 차와 고지나. 포보제니아.",
+   "ko": "들어 봐, 야, 너 팀장님이랑 타. 한 카약, 한 시간. 행운을 빌어.",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -55,10 +55,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "Z szefem? Na całą godzinę? Magdo, zamień się ze mną!",
-   "rd": "스 셰펨? 나 차웡 고지네? 마그도, 자미엔 시엥 제 므농!",
-   "ko": "팀장님이랑? 한 시간 내내? 마그다, 나랑 바꿔!",
-   "note": null,
+   "es": "Serio z szefem? Całą godzinę? Magdo, weź się zamień ze mną!",
+   "rd": "세리오 스 셰펨? 차웡 고지네? 마그도, 베시 시엥 자미엔 제 므농!",
+   "ko": "진짜 팀장님이랑? 한 시간 내내? 마그다, 나랑 바꿔!",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -67,10 +67,10 @@
   {
    "num": 3,
    "speaker": "C",
-   "es": "Nigdy w życiu. Ja płynę z chłopakami. Oni mają kiełbasę.",
-   "rd": "니그디 브 지치우. 야 프위네 스 흐워파카미. 오니 마용 키에우바세.",
+   "es": "Nigdy w życiu. Ja płynę z chłopakami – mają kiełbasę.",
+   "rd": "니그디 브 지치우. 야 프위네 스 흐워파카미  마용 키에우바세.",
    "ko": "절대 안 돼. 난 남자애들이랑 타. 걔네 소시지 있어.",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -79,26 +79,26 @@
   {
    "num": 4,
    "speaker": "B",
-   "es": "Pan siada tutaj. Ja prowadzę. Znam to jezioro od dziecka.",
-   "rd": "판 시아다 투타이. 야 프로바제. 즈남 토 예지오로 오트 지에츠카.",
-   "ko": "여기 앉으세요. 방향은 내가 잡습니다. 이 호수는 어릴 때부터 알아요.",
-   "note": null,
+   "es": "Pan siada z przodu. Ja z tyłu, prowadzę. Znam to jezioro od dziecka.",
+   "rd": "판 시아다 스 프쇼두. 야 스 티우, 프로바제. 즈남 토 예지오로 오트 지에츠카.",
+   "ko": "앞에 앉으세요. 나는 뒤에 앉아서 방향 잡습니다. 이 호수는 어릴 때부터 알아요.",
+   "note": "",
    "tags": [
     "gender_m"
    ],
    "twist": false,
    "flags": [],
-   "es_f": "Pani siada tutaj. Ja prowadzę. Znam to jezioro od dziecka.",
+   "es_f": "Pani siada z przodu. Ja z tyłu, prowadzę. Znam to jezioro od dziecka.",
    "emotion": "cheerful",
-   "rd_f": "파니 시아다 투타이. 야 프로바제. 즈남 토 예지오로 오트 지에츠카."
+   "rd_f": "파니 시아다 스 프쇼두. 야 스 티우, 프로바제. 즈남 토 예지오로 오트 지에츠카."
   },
   {
    "num": 5,
    "speaker": "A",
-   "es": "Dobrze, panie Krzysztofie. A w którą stronę płyniemy?",
-   "rd": "도브제, 파니에 크시슈토피에. 아 프 크투롱 스트로네 프위니에미?",
-   "ko": "네, 팀장님. 어느 쪽으로 가요?",
-   "note": null,
+   "es": "Dobrze, panie Krzysztofie. W którą stronę płyniemy?",
+   "rd": "도브제, 파니에 크시슈토피에. 프 크투롱 스트로네 프위니에미?",
+   "ko": "네, 팀장님. 어느 쪽으로 가죠?",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -107,10 +107,10 @@
   {
    "num": 6,
    "speaker": "B",
-   "es": "Prosto do wyspy. Wiosłujemy razem: raz, dwa! Raz, dwa!",
-   "rd": "프로스토 도 비스피. 비오스우예미 라젬 라스, 드바! 라스, 드바!",
-   "ko": "섬까지 직진. 같이 노 저어요. 하나, 둘! 하나, 둘!",
-   "note": null,
+   "es": "Prosto na wyspę. Wiosłujemy razem: raz, dwa! Raz, dwa!",
+   "rd": "프로스토 나 비스페. 비오스우예미 라젬 라스, 드바! 라스, 드바!",
+   "ko": "섬으로 직진. 같이 노 저어요. 하나, 둘! 하나, 둘!",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -119,10 +119,10 @@
   {
    "num": 7,
    "speaker": "A",
-   "es": "Panie Krzysztofie... wyspa jest coraz dalej.",
-   "rd": "파니에 크시슈토피에... 비스파 예스트 초라스 달레이.",
+   "es": "Panie Krzysztofie… wyspa jest coraz dalej.",
+   "rd": "파니에 크시슈토피에… 비스파 예스트 초라스 달레이.",
    "ko": "팀장님… 섬이 점점 멀어져요.",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -131,26 +131,26 @@
   {
    "num": 8,
    "speaker": "B",
-   "es": "Bo pan wiosłuje tylko z jednej strony!",
-   "rd": "보 판 비오스우예 틸코 즈 예드네이 스트로니!",
-   "ko": "당신이 한쪽으로만 저으니까요!",
-   "note": null,
+   "es": "Bo pan wiosłuje tylko jedną stroną!",
+   "rd": "보 판 비오스우예 틸코 예드농 스트로농!",
+   "ko": "당신이 한쪽만 저으니까요!",
+   "note": "",
    "tags": [
     "gender_m"
    ],
    "twist": false,
    "flags": [],
-   "es_f": "Bo pani wiosłuje tylko z jednej strony!",
+   "es_f": "Bo pani wiosłuje tylko jedną stroną!",
    "emotion": "annoyed",
-   "rd_f": "보 파니 비오스우예 틸코 즈 예드네이 스트로니!"
+   "rd_f": "보 파니 비오스우예 틸코 예드농 스트로농!"
   },
   {
    "num": 9,
    "speaker": "C",
-   "es": "Szefie! Państwo płyną w złą stronę! Wyspa jest tam!",
-   "rd": "셰피에! 판스트포 프위농 브 즈웡 스트로네! 비스파 예스트 탐!",
-   "ko": "팀장님! 두 분 반대로 가요! 섬은 저쪽이에요!",
-   "note": null,
+   "es": "Szefie! Płyną państwo w złą stronę! Wyspa jest tam!",
+   "rd": "셰피에! 프위농 판스트포 브 즈웡 스트로네! 비스파 예스트 탐!",
+   "ko": "팀장님! 반대로 가요! 섬은 저기예요!",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -159,31 +159,22 @@
   {
    "num": 10,
    "speaker": "B",
-   "es": "Wiem, gdzie jest wyspa! My tylko sprawdzamy wodę.",
-   "rd": "비엠, 그지에 예스트 비스파! 미 틸코 스프라브자미 보데.",
-   "ko": "섬이 어딘지 압니다! 우린 그냥 물을 살피는 중이에요.",
-   "note": null,
+   "es": "Wiem, gdzie jest wyspa. My tylko sprawdzamy wodę.",
+   "rd": "비엠, 그지에 예스트 비스파. 미 틸코 스프라브자미 보데.",
+   "ko": "섬 위치는 압니다. 우린 그냥 물 살피는 중이에요.",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
-   "segs": [
-    [
-     "annoyed",
-     "Wiem, gdzie jest wyspa!"
-    ],
-    [
-     "stiff",
-     "My tylko sprawdzamy wodę."
-    ]
-   ]
+   "emotion": "neutral"
   },
   {
    "num": 11,
    "speaker": "A",
-   "es": "Uwaga, łabędź! Bardzo duży łabędź!",
-   "rd": "우바가, 와벵치! 바르조 두지 와벵치!",
-   "ko": "조심하세요, 백조! 엄청 큰 백조!",
-   "note": null,
+   "es": "Uwaga! Łabędź! Ogromny łabędź!",
+   "rd": "우바가! 와벵치! 오그롬니 와벵치!",
+   "ko": "조심! 백조! 엄청 큰 백조!",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -192,31 +183,22 @@
   {
    "num": 12,
    "speaker": "B",
-   "es": "Spokojnie, łabędzie są miłe... On leci na nas! Płyniemy! Szybko!",
-   "rd": "스포코이니에, 와벵지에 송 미웨... 온 레치 나 나스! 프위니에미! 시프코!",
-   "ko": "진정해요, 백조는 순해요… 우릴 공격한다! 저어요! 빨리!",
-   "note": null,
+   "es": "Spokojnie, łabędzie są miłe… Lecą na nas! Płyniemy szybko!",
+   "rd": "스포코이니에, 와벵지에 송 미웨… 레총 나 나스! 프위니에미 시프코!",
+   "ko": "진정해요, 백조는 순해요… 우릴 공격한다! 빨리 저어요!",
+   "note": "",
    "tags": [],
    "twist": true,
    "flags": [],
-   "segs": [
-    [
-     "stiff",
-     "Spokojnie, łabędzie są miłe..."
-    ],
-    [
-     "surprised",
-     "On leci na nas! Płyniemy! Szybko!"
-    ]
-   ]
+   "emotion": "neutral"
   },
   {
    "num": 13,
    "speaker": "C",
    "es": "Masakra! Wpadliśmy do wody! Kiełbasa!",
    "rd": "마사크라! 프파들리시미 도 보디! 키에우바사!",
-   "ko": "망했다! 우리 물에 빠졌어! 소시지!",
-   "note": null,
+   "ko": "망했다! 물에 빠졌어! 소시지!",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -228,7 +210,7 @@
    "es": "Panie Krzysztofie, jesteśmy na wyspie! Udało się!",
    "rd": "파니에 크시슈토피에, 예스테시미 나 비스피에! 우다워 시엥!",
    "ko": "팀장님, 섬이에요! 해냈어요!",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -240,7 +222,7 @@
    "es": "Nie mam wiosła ani godności. Ale wiosłuje pan już z obu stron. Dobra robota.",
    "rd": "니에 맘 비오스와 아니 고드노시치. 알레 비오스우예 판 유슈 즈 오부 스트론. 도브라 로보타.",
    "ko": "노도 체면도 없네요. 그래도 이제 양쪽으로 젓네요. 잘했어요.",
-   "note": null,
+   "note": "",
    "tags": [
     "gender_m"
    ],
@@ -267,7 +249,8 @@
      "Ale wiosłuje pani już z obu stron. Dobra robota."
     ]
    ],
-   "rd_f": "니에 맘 비오스와 아니 고드노시치. 알레 비오스우예 파니 유슈 즈 오부 스트론. 도브라 로보타."
+   "rd_f": "니에 맘 비오스와 아니 고드노시치. 알레 비오스우예 파니 유슈 즈 오부 스트론. 도브라 로보타.",
+   "emotion": "neutral"
   },
   {
    "num": 16,
@@ -275,7 +258,7 @@
    "es": "Kiełbasa żyje! Integracja się udała!",
    "rd": "키에우바사 지예! 인테그라츠야 시엥 우다와!",
    "ko": "소시지 살았다! 워크숍 대성공!",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -284,8 +267,9 @@
  ],
  "region": "Mazury",
  "variant": "pl_PL",
- "status": "draft",
+ "status": "grok",
  "review": {
-  "claude_draft": "2026-11-08 Opus"
+  "claude_draft": "2026-11-08 Opus",
+  "grok_rewrite": "2026-11-23 Grok 다시 쓰기(빠른, M4 9249) — 사용자 「134편 다시 쓰기 결정 - 그록을 무조건 거치도록」, 받은 답 그대로·독음 다시"
  }
 }

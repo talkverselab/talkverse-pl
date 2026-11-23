@@ -1,0 +1,21 @@
+[r2_friends_c8] 아래는 한국인 학습자용 폴란드어 회화 1편입니다(크라쿠프 젊은 층 일상 구어, 표준 폴란드어 기준). 인물: A=학습자 민수(남), B=Kasia, C=Kuba. 장면: 아이스링크에서 만나기로 한 날. 「조금 탈 줄 안다」던 카시아가 얼음 위에서 실시간으로 보고한다. 말투: 반말(친구). 각 줄은 「줄번호 화자: 폴란드어 / 한국어 번역」입니다. 「♀」 줄은 학습자(A)가 여성일 때 바로 위 줄 대신 쓰는 판입니다. 반전(chaos)은 일부러 넣은 것입니다. 초급(R0) 회화라 짧고 쉬운 문장은 의도한 것입니다.
+당신은 폴란드어 원어민 검수자입니다. **문장을 고쳐 쓰지 말고 지적만** 해 주세요. 항목마다 개수를 먼저 쓰고, 해당 줄 번호와 이유를 짧게:
+① 문법 오류(격 변화, 성·수 일치, 동사 활용·상, ♀ 판의 과거형·형용사 성별 어미, 철자·폴란드 문자) — 개수·줄·틀린 부분→맞는 형태.
+② 폴란드 사람이 실제로 이렇게 말하지 않는 줄(교과서체·번역투·어색한 표현) — 개수·줄·이유.
+③ ty/pan·pani 존대와 호칭이 인물 관계에 맞지 않는 줄 — 개수·줄·이유.
+④ 한국어 번역이 뜻·어감과 어긋나는 줄 — 개수·줄·이유.
+⑤ 외국인이 그대로 쓰면 무례하거나 오해를 살 줄 — 개수·줄·이유.
+없으면 "0개". 답은 한국어로, 간결하게.
+
+1 A: Gdzie się podziałaś? Już czekam na miejscu. / 어디 갔어? 나 벌써 도착해서 기다려.
+2 B: Na lodzie! Mówiłam, że dam radę bez problemu! / 얼음 위야! 문제없이 할 수 있다고 했잖아!
+3 A: Ty? Mówiłaś, że ledwo trochę umiesz. / 네가? 겨우 조금 탄다며.
+4 B: Trochę znaczy dobrze, no nie? / 조금이 잘한다는 뜻이야, 그렇지?
+5 B: No dobra. Sorry. Leżę już. / 좋아. 미안. 이미 누워 있어.
+6 A: Serio? Leżysz na lodzie? Nic ci nie jest? / 진짜? 얼음 위에 누워 있어? 괜찮아?
+7 B: Tak! Ale Kuba chciał pomóc i teraz on też leży. / 응! 근데 쿠바가 도와주려다가 지금 걔도 누워 있어.
+8 C: Spoko. Tu naprawdę miło. / 괜찮아. 여기 진짜 좋아.
+9 B: Teraz jeszcze dzieciaki. I ich tata. / 이제 애들도. 그리고 걔네 아빠도.
+10 B: Wszyscy myślą, że to zabawa. Teraz leży każdy. / 다들 놀이인 줄 알아. 이제 다 누워 있어.
+11 A: Wiesz co? Zostaję na trybunach. / 있잖아? 난 여기 관람석에 있을게.
+12 B: Za późno. Kuba już idzie po ciebie. / 늦었어. 쿠바가 벌써 너 데리러 가.

@@ -45,17 +45,18 @@
  ],
  "region": "Kraków",
  "variant": "pl_PL",
- "status": "draft",
+ "status": "grok",
  "review": {
-  "claude_draft": "2026-11-08 Opus (장면 중복 재작성)"
+  "claude_draft": "2026-11-08 Opus (장면 중복 재작성)",
+  "grok_rewrite": "2026-11-23 Grok 다시 쓰기(빠른, M4 9249) — 사용자 「134편 다시 쓰기 결정 - 그록을 무조건 거치도록」, 받은 답 그대로·독음 다시"
  },
  "turns": [
   {
    "num": 1,
    "speaker": "B",
-   "es": "Proszę Państwa, losujemy! Każdy kupuje prezent jednej osobie. W tajemnicy.",
-   "rd": "프로셰 판스트파, 로수예미! 카즈디 쿠푸예 프레젠트 예드네이 오소비에. 프 타옘니치.",
-   "ko": "여러분, 추첨합니다! 각자 한 사람에게 선물을 사는 겁니다. 비밀로요.",
+   "es": "Proszę Państwa, zaczynamy losowanie! Każdy kupuje prezent jednej osobie. W tajemnicy.",
+   "rd": "프로셰 판스트파, 자치나미 로소바니에! 카즈디 쿠푸예 프레젠트 예드네이 오소비에. 프 타옘니치.",
+   "ko": "여러분, 추첨 시작합니다! 각자 한 사람에게 선물을 사는 겁니다. 비밀로요.",
    "note": "Proszę Państwa = 여러분(존칭 복수)",
    "tags": [],
    "twist": false,
@@ -68,7 +69,7 @@
    "es": "W tajemnicy. Jasne.",
    "rd": "프 타옘니치. 야스네.",
    "ko": "비밀로요. 물론이죠.",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -80,7 +81,7 @@
    "es": "Magdo, wylosowałem pana Krzysztofa. Co mu się kupuje?",
    "rd": "마그도, 빌로소바웸 파나 크시슈토파. 초 무 시엥 쿠푸예?",
    "ko": "마그다, 나 팀장님 뽑았어. 뭘 사 드려야 해?",
-   "note": null,
+   "note": "",
    "tags": [
     "gender_m"
    ],
@@ -96,7 +97,7 @@
    "es": "Kubek. Szef zbiera kubki. Zaufaj mi.",
    "rd": "쿠벡. 셰프 즈비에라 쿠프키. 자우파이 미.",
    "ko": "머그컵. 팀장님 머그컵 모으셔. 나만 믿어.",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -105,14 +106,18 @@
   {
    "num": 5,
    "speaker": "A",
-   "es": "Skąd wiesz, kogo mam?",
-   "rd": "스콩트 비에슈, 코고 맘?",
+   "es": "Skąd wiesz, kogo wylosowałem?",
+   "rd": "스콩트 비에슈, 코고 빌로소바웸?",
    "ko": "내가 누구 뽑은 줄 어떻게 알아?",
-   "note": null,
-   "tags": [],
+   "note": "",
+   "tags": [
+    "gender_m"
+   ],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "es_f": "Skąd wiesz, kogo wylosowałam?",
+   "rd_f": "스콩트 비에슈, 코고 빌로소바왐?"
   },
   {
    "num": 6,
@@ -120,7 +125,7 @@
    "es": "Magda wie wszystko.",
    "rd": "마그다 비에 프시스트코.",
    "ko": "마그다는 다 알아.",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -129,10 +134,10 @@
   {
    "num": 7,
    "speaker": "B",
-   "es": "Dziękuję Państwu! To otwieram. Pierwsze pudełko... kubek. Piękny.",
-   "rd": "지엥쿠예 판스트푸! 토 오트피에람. 피에르프셰 푸데우코... 쿠벡. 피엥크니.",
-   "ko": "여러분 고맙습니다! 그럼 열어 볼게요. 첫 번째 상자는… 머그컵. 예쁘네요.",
-   "note": null,
+   "es": "Dziękuję Państwu! Otwieram pierwsze pudełko… kubek. Ładny.",
+   "rd": "지엥쿠예 판스트푸! 오트피에람 피에르프셰 푸데우코… 쿠벡. 와드니.",
+   "ko": "여러분 고맙습니다! 첫 번째 상자 열어볼게요… 머그컵. 예쁘네요.",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -144,7 +149,7 @@
    "es": "Widzisz? Mówiłam.",
    "rd": "비지슈? 무비왐.",
    "ko": "봤지? 내가 말했잖아.",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -153,10 +158,10 @@
   {
    "num": 9,
    "speaker": "B",
-   "es": "Drugie... kubek. Trzecie... też kubek. Czy Państwo się umówili?",
-   "rd": "드루기에... 쿠벡. 트셰치에... 테슈 쿠벡. 치 판스트포 시엥 우무빌리?",
-   "ko": "두 번째는… 머그컵. 세 번째도… 머그컵. 다들 짠 겁니까?",
-   "note": null,
+   "es": "Drugie… kubek. Trzecie… też kubek. Czy Państwo się umówili?",
+   "rd": "드루기에… 쿠벡. 트셰치에… 테슈 쿠벡. 치 판스트포 시엥 우무빌리?",
+   "ko": "두 번째… 머그컵. 세 번째도… 머그컵. 다들 짠 겁니까?",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -168,11 +173,11 @@
    "es": "Magdo, serio? Ilu osobom to powiedziałaś?",
    "rd": "마그도, 세리오? 일루 오소봄 토 포비에지아와시?",
    "ko": "마그다, 진짜? 몇 명한테 그 말 했어?",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "tsukkomi"
+   "emotion": "annoyed"
   },
   {
    "num": 11,
@@ -180,7 +185,7 @@
    "es": "Wszystkim. Ale to była dobra rada!",
    "rd": "프시스트킴. 알레 토 비와 도브라 라다!",
    "ko": "전부. 그래도 좋은 조언이었잖아!",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -189,10 +194,10 @@
   {
    "num": 12,
    "speaker": "B",
-   "es": "Dziewiąty kubek... dziesiąty! Dziesięć kubków! A ja w ogóle nie piję kawy!",
-   "rd": "지에비옹티 쿠벡... 지에시옹티! 지에시엥치 쿠프쿠프! 아 야 브 오굴레 니에 피예 카비!",
+   "es": "Dziewiąty kubek… dziesiąty! Dziesięć kubków! A ja w ogóle nie piję kawy!",
+   "rd": "지에비옹티 쿠벡… 지에시옹티! 지에시엥치 쿠프쿠프! 아 야 브 오굴레 니에 피예 카비!",
    "ko": "아홉 번째 머그컵… 열 번째! 머그컵 열 개! 저는 커피를 아예 안 마시는데요!",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": true,
    "flags": [],
@@ -204,7 +209,7 @@
    "es": "A Pan? Pan też kupił mi kubek?",
    "rd": "아 판? 판 테슈 쿠피우 미 쿠벡?",
    "ko": "그럼 당신은요? 당신도 머그컵 샀어요?",
-   "note": null,
+   "note": "",
    "tags": [
     "gender_m"
    ],
@@ -217,18 +222,18 @@
   {
    "num": 14,
    "speaker": "A",
-   "es": "Nie! Ja kupiłem... podstawkę pod kubek.",
-   "rd": "니에! 야 쿠피웸... 포트스타프케 포트 쿠벡.",
+   "es": "Nie! Ja kupiłem… podstawkę pod kubek.",
+   "rd": "니에! 야 쿠피웸… 포트스타프케 포트 쿠벡.",
    "ko": "아니요! 저는… 컵 받침을 샀어요.",
-   "note": null,
+   "note": "",
    "tags": [
     "gender_m"
    ],
    "twist": false,
    "flags": [],
    "emotion": "flustered",
-   "es_f": "Nie! Ja kupiłam... podstawkę pod kubek.",
-   "rd_f": "니에! 야 쿠피왐... 포트스타프케 포트 쿠벡."
+   "es_f": "Nie! Ja kupiłam… podstawkę pod kubek.",
+   "rd_f": "니에! 야 쿠피왐… 포트스타프케 포트 쿠벡."
   },
   {
    "num": 15,
@@ -236,7 +241,7 @@
    "es": "Panie Krzysztofie, to teraz ma Pan komplet!",
    "rd": "파니에 크시슈토피에, 토 테라스 마 판 콤플레트!",
    "ko": "팀장님, 이제 세트 완성이네요!",
-   "note": null,
+   "note": "",
    "tags": [
     "gender_none"
    ],
@@ -250,7 +255,7 @@
    "es": "Dobrze. W przyszłym roku losuję ja. A pani Magda dostanie wszystkie te kubki. Co roku jeden.",
    "rd": "도브제. 프 프시슈윔 로쿠 로수예 야. 아 파니 마그다 도스타니에 프시스트키에 테 쿠프키. 초 로쿠 예덴.",
    "ko": "좋습니다. 내년엔 제가 추첨합니다. 그리고 마그다 씨는 이 머그컵 전부 받을 거예요. 해마다 하나씩.",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],

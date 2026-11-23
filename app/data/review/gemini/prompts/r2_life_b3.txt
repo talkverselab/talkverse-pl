@@ -1,0 +1,21 @@
+[r2_life_b3] 아래는 한국인 학습자용 폴란드어 회화 1편입니다(크라쿠프 젊은 층 일상 구어, 표준 폴란드어 기준). 인물: A=학습자 민수(남), B=Kuba. 장면: A가 새로 산 조립식 옷장. 쿠바가 설명서는 필요 없다며 눈대중으로 조립을 시작한다. 말투: 반말(친구). 각 줄은 「줄번호 화자: 폴란드어 / 한국어 번역」입니다. 「♀」 줄은 학습자(A)가 여성일 때 바로 위 줄 대신 쓰는 판입니다. 반전(chaos)은 일부러 넣은 것입니다. 초급(R0) 회화라 짧고 쉬운 문장은 의도한 것입니다.
+당신은 폴란드어 원어민 검수자입니다. **문장을 고쳐 쓰지 말고 지적만** 해 주세요. 항목마다 개수를 먼저 쓰고, 해당 줄 번호와 이유를 짧게:
+① 문법 오류(격 변화, 성·수 일치, 동사 활용·상, ♀ 판의 과거형·형용사 성별 어미, 철자·폴란드 문자) — 개수·줄·틀린 부분→맞는 형태.
+② 폴란드 사람이 실제로 이렇게 말하지 않는 줄(교과서체·번역투·어색한 표현) — 개수·줄·이유.
+③ ty/pan·pani 존대와 호칭이 인물 관계에 맞지 않는 줄 — 개수·줄·이유.
+④ 한국어 번역이 뜻·어감과 어긋나는 줄 — 개수·줄·이유.
+⑤ 외국인이 그대로 쓰면 무례하거나 오해를 살 줄 — 개수·줄·이유.
+없으면 "0개". 답은 한국어로, 간결하게.
+
+1 A: Kubo, tu jest instrukcja. Przeczytasz chociaż raz? / 쿠바, 여기 설명서 있어. 한 번이라도 읽어 볼래?
+2 B: Nie potrzebuję instrukcji. Robię wszystko na oko. / 설명서 필요 없어. 난 다 눈대중으로 해.
+3 A: Na oko? To jest szafa, nie kanapka. / 눈대중? 이건 옷장이야, 샌드위치가 아니라고.
+4 B: Szafa, kanapka... spoko, prawie to samo. / 옷장이나 샌드위치나… 괜찮아, 거의 똑같아.
+5 A: Czemu ta półka jest do góry nogami? / 왜 이 선반이 거꾸로야?
+6 B: Bo tak lepiej wygląda. Nowy styl. / 그게 더 나아 보여서. 새 스타일이야.
+7 A: A ta śrubka? I ta druga? I te śrubki obok? / 그럼 이 나사는? 이것도? 옆에 이 나사들은?
+8 B: To zapas. W każdej szafie jest zapas. / 그건 여분이야. 옷장엔 다 여분이 있어.
+9 A: Czekaj... Kubo! Szafa leci na ciebie! / 잠깐… 쿠바! 옷장이 너한테 쓰러진다!
+10 B: Spoko, trzymam szafę! Nie, nie trzymam! / 괜찮아, 옷장 잡았어! 아니, 못 잡았어!
+11 A: Kubo? Gdzie jesteś? Czemu szafa mówi? / 쿠바? 어디 있어? 왜 옷장이 말을 해?
+12 B: W szafie. Tu jest całkiem fajnie. Podaj kanapkę. / 옷장 안. 여기 꽤 괜찮아. 샌드위치 좀 줘.

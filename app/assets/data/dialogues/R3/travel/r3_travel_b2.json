@@ -5,7 +5,7 @@
  "kind": "long",
  "title": "카나리아 아저씨",
  "emoji": "🐦",
- "scene": "크라쿠프 트램 검표. 개찰 안 한 표를 든 A 가 쿠바에게 배운 속어로 검표원을 부른다",
+ "scene": "크라쿠프 트램 안. 개찰 안 한 표를 든 A가 쿠바한테 배운 속어로 검표원을 불러 버린다",
  "speakers": {
   "A": "{name}",
   "B": "Kuba",
@@ -49,10 +49,10 @@
   {
    "num": 1,
    "speaker": "C",
-   "es": "Dzień dobry, kontrola biletów. Bilety proszę.",
-   "rd": "지엔 도브리, 콘트롤라 빌레투프. 빌레티 프로셰.",
+   "es": "Dzień dobry, kontrola. Proszę bilety.",
+   "rd": "지엔 도브리, 콘트롤라. 프로셰 빌레티.",
    "ko": "안녕하세요, 검표입니다. 표 보여 주세요.",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -61,10 +61,10 @@
   {
    "num": 2,
    "speaker": "B",
-   "es": "O matko, kanar. Masz bilet?",
-   "rd": "오 마트코, 카나르. 마슈 빌레트?",
-   "ko": "맙소사, 검표원이다. 너 표 있어?",
-   "note": "kanar = 검표원(속어, 원뜻은 카나리아)",
+   "es": "O matko, kanar idzie. Masz w ogóle bilet?",
+   "rd": "오 마트코, 카나르 이지에. 마슈 브 오굴레 빌레트?",
+   "ko": "맙소사, 검표원 온다. 너 표 있어?",
+   "note": "kanar = 검표원(속어) · o matko = 맙소사",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -73,10 +73,10 @@
   {
    "num": 3,
    "speaker": "A",
-   "es": "Mam. Nawet dwa. Proszę bardzo.",
-   "rd": "맘. 나베트 드바. 프로셰 바르조.",
-   "ko": "있어. 두 장이나. 여기요.",
-   "note": null,
+   "es": "Mam, nawet dwa bilety. O, proszę.",
+   "rd": "맘, 나베트 드바 빌레티. 오, 프로셰.",
+   "ko": "있어, 두 장이나. 여기.",
+   "note": "bilety = 표들",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -85,10 +85,10 @@
   {
    "num": 4,
    "speaker": "C",
-   "es": "Bilety nie są skasowane. Mandat dla Państwa obu.",
-   "rd": "빌레티 니에 송 스카소바네. 만다트 들라 판스트파 오부.",
-   "ko": "표가 개찰이 안 됐네요. 벌금입니다. 두 분 다.",
-   "note": "skasować bilet = 표를 개찰기에 찍다",
+   "es": "Te bilety nie są skasowane. Mandat dla obu.",
+   "rd": "테 빌레티 니에 송 스카소바네. 만다트 들라 오부.",
+   "ko": "이 표들 개찰이 안 됐네요. 두 분 다 벌금입니다.",
+   "note": "bilet = 표",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -97,10 +97,10 @@
   {
    "num": 5,
    "speaker": "B",
-   "es": "Ale my dopiero weszliśmy! Dwa przystanki temu... to znaczy, przed chwilą.",
-   "rd": "알레 미 도피에로 베슈리시미! 드바 프시스탄키 테무... 토 즈나치, 프셰트 흐필롱.",
-   "ko": "근데 저희 방금 탔어요! 두 정거장 전에… 아니, 방금요.",
-   "note": null,
+   "es": "Ale my dopiero wsiedliśmy! Dwa przystanki temu... znaczy przed chwilą.",
+   "rd": "알레 미 도피에로 프시에들리시미! 드바 프시스탄키 테무... 즈나치 프셰트 흐필롱.",
+   "ko": "근데 저희 방금 탔어요! 두 정거장 전에… 아니 방금요.",
+   "note": "wsiedliśmy = 우리가 탔다",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -109,10 +109,10 @@
   {
    "num": 6,
    "speaker": "C",
-   "es": "Dwa przystanki temu. Rozumiem. Dowód proszę.",
-   "rd": "드바 프시스탄키 테무. 로주미엠. 도부트 프로셰.",
-   "ko": "두 정거장 전이라. 알겠습니다. 신분증 주세요.",
-   "note": null,
+   "es": "Dwa przystanki. Rozumiem. Dowód osobisty proszę.",
+   "rd": "드바 프시스탄키. 로주미엠. 도부트 오소비스티 프로셰.",
+   "ko": "두 정거장이요. 알겠습니다. 신분증 주세요.",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -121,42 +121,42 @@
   {
    "num": 7,
    "speaker": "A",
-   "es": "Przepraszam, jestem w Krakowie od tygodnia. Nie wiedziałem, że trzeba skasować.",
-   "rd": "프셰프라샴, 예스템 프 크라코비에 오트 티고드니아. 니에 비에지아웸, 제 트셰바 스카소바치.",
-   "ko": "죄송합니다, 크라쿠프에 온 지 일주일이에요. 찍어야 하는 줄 몰랐어요.",
-   "note": null,
+   "es": "Przepraszam, jestem w Krakowie dopiero tydzień. Nie wiedziałem, że trzeba kasować.",
+   "rd": "프셰프라샴, 예스템 프 크라코비에 도피에로 티지엔. 니에 비에지아웸, 제 트셰바 카소바치.",
+   "ko": "죄송합니다, 크라쿠프 온 지 일주일밖에 안 됐어요. 찍어야 하는 줄 몰랐어요.",
+   "note": "przepraszam = 죄송합니다",
    "tags": [
     "gender_m"
    ],
    "twist": false,
    "flags": [],
-   "es_f": "Przepraszam, jestem w Krakowie od tygodnia. Nie wiedziałam, że trzeba skasować.",
+   "es_f": "Przepraszam, jestem w Krakowie dopiero tydzień. Nie wiedziałam, że trzeba kasować.",
    "emotion": "worried",
-   "rd_f": "프셰프라샴, 예스템 프 크라코비에 오트 티고드니아. 니에 비에지아왐, 제 트셰바 스카소바치."
+   "rd_f": "프셰프라샴, 예스템 프 크라코비에 도피에로 티지엔. 니에 비에지아왐, 제 트셰바 카소바치."
   },
   {
    "num": 8,
    "speaker": "C",
-   "es": "Pan nie jest stąd?",
-   "rd": "판 니에 예스트 스통트?",
+   "es": "Pan nie jest tutejszy?",
+   "rd": "판 니에 예스트 투테이시?",
    "ko": "여기 분이 아니세요?",
-   "note": null,
+   "note": "Pan jest…? = 존칭 3인칭",
    "tags": [
     "gender_m"
    ],
    "twist": false,
    "flags": [],
-   "es_f": "Pani nie jest stąd?",
+   "es_f": "Pani nie jest tutejsza?",
    "emotion": "polite",
-   "rd_f": "파니 니에 예스트 스통트?"
+   "rd_f": "파니 니에 예스트 투테이샤?"
   },
   {
    "num": 9,
    "speaker": "A",
    "es": "Nie, jestem turystą. I bardzo lubię kanary. Dzień dobry, panie kanarze!",
    "rd": "니에, 예스템 투리스통. 이 바르조 루비에 카나리. 지엔 도브리, 파니에 카나제!",
-   "ko": "네, 관광객이에요. 그리고 카나리아 정말 좋아해요. 안녕하세요, 카나리아 아저씨!",
-   "note": null,
+   "ko": "아니요, 관광객이에요. 그리고 카나리아 정말 좋아해요. 안녕하세요, 카나리아 아저씨!",
+   "note": "turystą = 관광객으로 · kanary/kanarze = 카나리아들/카나리아 아저씨",
    "tags": [
     "gender_m"
    ],
@@ -171,8 +171,8 @@
    "speaker": "C",
    "es": "Jak Pan do mnie powiedział?",
    "rd": "약 판 도 므니에 포비에지아우?",
-   "ko": "저한테 뭐라고 하셨죠?",
-   "note": null,
+   "ko": "저한테 방금 뭐라고 하셨죠?",
+   "note": "",
    "tags": [
     "gender_m"
    ],
@@ -185,45 +185,26 @@
   {
    "num": 11,
    "speaker": "B",
-   "es": "Przepraszam! Mój przyjaciel jest nowy w Polsce. Tak się do nich nie mówi!",
-   "rd": "프셰프라샴! 무이 프시야치엘 예스트 노비 프 폴스체. 탁 시엥 도 니흐 니에 무비!",
-   "ko": "죄송합니다! 제 친구가 폴란드에 처음이라서요. 그 사람들한테 그렇게 말하면 안 돼!",
-   "note": null,
+   "es": "Przepraszam! Mój przyjaciel jest tu nowy. Do kanarów tak się nie mówi!",
+   "rd": "프셰프라샴! 무이 프시야치엘 예스트 투 노비. 도 카나루프 탁 시엥 니에 무비!",
+   "ko": "죄송합니다! 제 친구가 여기 처음이라서요. 검표원한테 그렇게 말하면 안 돼!",
+   "note": "",
    "tags": [
     "gender_m"
    ],
    "twist": false,
    "flags": [],
-   "es_f": "Przepraszam! Moja przyjaciółka jest nowa w Polsce. Tak się do nich nie mówi!",
-   "segs": [
-    [
-     "flustered",
-     "Przepraszam! Mój przyjaciel jest nowy w Polsce."
-    ],
-    [
-     "worried",
-     "Tak się do nich nie mówi!"
-    ]
-   ],
-   "segs_f": [
-    [
-     "flustered",
-     "Przepraszam! Moja przyjaciółka jest nowa w Polsce."
-    ],
-    [
-     "worried",
-     "Tak się do nich nie mówi!"
-    ]
-   ],
-   "rd_f": "프셰프라샴! 모야 프시야치우우카 예스트 노바 프 폴스체. 탁 시엥 도 니흐 니에 무비!"
+   "es_f": "Przepraszam! Moja przyjaciółka jest tu nowa. Do kanarów tak się nie mówi!",
+   "rd_f": "프셰프라샴! 모야 프시야치우우카 예스트 투 노바. 도 카나루프 탁 시엥 니에 무비!",
+   "emotion": "neutral"
   },
   {
    "num": 12,
    "speaker": "A",
-   "es": "Jak to? Przecież to ładne słowo. Taki mały ptaszek.",
-   "rd": "약 토? 프셰치에슈 토 와드네 스워보. 타키 마위 프타셱.",
-   "ko": "왜? 예쁜 말이잖아. 작은 새.",
-   "note": null,
+   "es": "Jak to? Przecież kanar to ładne słowo, taki mały ptaszek.",
+   "rd": "약 토? 프셰치에슈 카나르 토 와드네 스워보, 타키 마위 프타셱.",
+   "ko": "왜? 카나리아는 예쁜 말이잖아, 작은 새.",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -232,49 +213,30 @@
   {
    "num": 13,
    "speaker": "B",
-   "es": "Ładne. Ale nie do nich.",
-   "rd": "와드네. 알레 니에 도 니흐.",
-   "ko": "예쁘지. 근데 본인한테 하는 말은 아니야.",
-   "note": null,
+   "es": "Ładne jest. Ale nie do nich.",
+   "rd": "와드네 예스트. 알레 니에 도 니흐.",
+   "ko": "예쁘긴 하지. 근데 본인들한테 하는 말은 아니야.",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "tsukkomi"
+   "emotion": "neutral"
   },
   {
    "num": 14,
    "speaker": "C",
-   "es": "Dobrze. Mandatu nie będzie. Kanar odlatuje. Ale następnym razem kasujemy bilet, panie turysto.",
-   "rd": "도브제. 만다투 니에 벵지에. 카나르 오들라투예. 알레 나스템프님 라젬 카수예미 빌레트, 파니에 투리스토.",
-   "ko": "좋습니다. 벌금은 없던 걸로 하죠. 카나리아는 날아갑니다. 하지만 다음엔 표를 찍읍시다, 관광객 양반.",
-   "note": null,
+   "es": "Dobrze. Mandatu nie będzie. Kanar odlatuje. Następnym razem kasujemy bilet, panie turysto.",
+   "rd": "도브제. 만다투 니에 벵지에. 카나르 오들라투예. 나스템프님 라젬 카수예미 빌레트, 파니에 투리스토.",
+   "ko": "좋습니다. 벌금은 없던 걸로 하죠. 카나리아는 날아갑니다. 다음엔 표를 찍읍시다, 관광객 양반.",
+   "note": "turysto = 관광객 씨(호격)",
    "tags": [
     "gender_m"
    ],
    "twist": false,
    "flags": [],
-   "es_f": "Dobrze. Mandatu nie będzie. Kanar odlatuje. Ale następnym razem kasujemy bilet, pani turystko.",
-   "segs": [
-    [
-     "stiff",
-     "Dobrze. Mandatu nie będzie."
-    ],
-    [
-     "amused",
-     "Kanar odlatuje. Ale następnym razem kasujemy bilet, panie turysto."
-    ]
-   ],
-   "segs_f": [
-    [
-     "stiff",
-     "Dobrze. Mandatu nie będzie."
-    ],
-    [
-     "amused",
-     "Kanar odlatuje. Ale następnym razem kasujemy bilet, pani turystko."
-    ]
-   ],
-   "rd_f": "도브제. 만다투 니에 벵지에. 카나르 오들라투예. 알레 나스템프님 라젬 카수예미 빌레트, 파니 투리스트코."
+   "es_f": "Dobrze. Mandatu nie będzie. Kanar odlatuje. Następnym razem kasujemy bilet, pani turystko.",
+   "rd_f": "도브제. 만다투 니에 벵지에. 카나르 오들라투예. 나스템프님 라젬 카수예미 빌레트, 파니 투리스트코.",
+   "emotion": "neutral"
   },
   {
    "num": 15,
@@ -282,7 +244,7 @@
    "es": "Do widzenia, panie kontrolerze!",
    "rd": "도 비제니아, 파니에 콘트롤레제!",
    "ko": "안녕히 가세요, 검표원님!",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -291,8 +253,9 @@
  ],
  "region": "Kraków",
  "variant": "pl_PL",
- "status": "draft",
+ "status": "grok",
  "review": {
-  "claude_draft": "2026-11-08 Opus"
+  "claude_draft": "2026-11-08 Opus",
+  "grok_rewrite": "2026-11-23 Grok 다시 쓰기(빠른, M4 9249) — 사용자 「134편 다시 쓰기 결정 - 그록을 무조건 거치도록」, 받은 답 그대로·독음 다시"
  }
 }

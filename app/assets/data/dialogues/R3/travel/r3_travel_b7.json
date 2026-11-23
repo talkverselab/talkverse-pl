@@ -3,9 +3,9 @@
  "level": "R3",
  "island": "travel",
  "kind": "long",
- "title": "갈매기 습격",
+ "title": "갈매기 한 마리의 습격",
  "emoji": "🧇",
- "scene": "그단스크 해변 와플 노점. 쿠바의 와플을 노리는 갈매기가 점점 늘어난다",
+ "scene": "그단스크 해변 와플 노점. 주문한 와플을 갈매기 한 마리가 노린다",
  "speakers": {
   "A": "{name}",
   "B": "Kuba",
@@ -42,10 +42,10 @@
   {
    "num": 1,
    "speaker": "C",
-   "es": "Gofry, dobre gofry! Co dla Państwa?",
-   "rd": "고프리, 도브레 고프리! 초 들라 판스트파?",
-   "ko": "와플, 갓 구운 와플이요! 뭐 드릴까요?",
-   "note": null,
+   "es": "Gofry świeżutkie! Co dla Państwa dzisiaj?",
+   "rd": "고프리 시피에주트키에! 초 들라 판스트파 지시아이?",
+   "ko": "갓 구운 와플이요! 오늘 뭐 드릴까요?",
+   "note": "Co dla Państwa = 손님들께 뭐",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -54,10 +54,10 @@
   {
    "num": 2,
    "speaker": "B",
-   "es": "Dwa gofry z bitą śmietaną. Duże.",
-   "rd": "드바 고프리 즈 비통 시미에타농. 두제.",
-   "ko": "생크림 올린 와플 두 개요. 큰 걸로.",
-   "note": null,
+   "es": "Dwa gofry z bitą śmietaną, duże proszę.",
+   "rd": "드바 고프리 즈 비통 시미에타농, 두제 프로셰.",
+   "ko": "생크림 와플 두 개요, 큰 걸로 주세요.",
+   "note": "gofry = 와플들",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -66,26 +66,26 @@
   {
    "num": 3,
    "speaker": "C",
-   "es": "Proszę, dla pana też. Tylko proszę uważać na mewy. Tutaj nie mają wstydu.",
-   "rd": "프로셰, 들라 파나 테슈. 틸코 프로셰 우바자치 나 메비. 투타이 니에 마용 프스티두.",
-   "ko": "여기요, 손님 것도요. 근데 갈매기 조심하세요. 여기 애들 아주 뻔뻔해요.",
-   "note": "mewa = 갈매기",
+   "es": "Proszę. Dla pana też. Tylko uważajcie na mewy, tutaj nie mają wstydu.",
+   "rd": "프로셰. 들라 파나 테슈. 틸코 우바자이치에 나 메비, 투타이 니에 마용 프스티두.",
+   "ko": "여기요. 손님 것도요. 갈매기들만 조심하세요, 여기 아주 뻔뻔해요.",
+   "note": "mewy = 갈매기들",
    "tags": [
     "gender_m"
    ],
    "twist": false,
    "flags": [],
-   "es_f": "Proszę, dla pani też. Tylko proszę uważać na mewy. Tutaj nie mają wstydu.",
+   "es_f": "Proszę. Dla pani też. Tylko uważajcie na mewy, tutaj nie mają wstydu.",
    "emotion": "polite",
-   "rd_f": "프로셰, 들라 파니 테슈. 틸코 프로셰 우바자치 나 메비. 투타이 니에 마용 프스티두."
+   "rd_f": "프로셰. 들라 파니 테슈. 틸코 우바자이치에 나 메비, 투타이 니에 마용 프스티두."
   },
   {
    "num": 4,
    "speaker": "B",
-   "es": "Spoko, ja się nie boję mew. Jestem większy.",
-   "rd": "스포코, 야 시엥 니에 보예 메프. 예스템 비엥크시.",
-   "ko": "괜찮아요, 저 갈매기 안 무서워요. 제가 더 크거든요.",
-   "note": null,
+   "es": "Spoko, ja się mew nie boję. Jestem od nich większy.",
+   "rd": "스포코, 야 시엥 메프 니에 보예. 예스템 오트 니흐 비엥크시.",
+   "ko": "괜찮아요, 갈매기들 안 무서워요. 제가 더 크거든요.",
+   "note": "mew = 갈매기들(복수 소유격)",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -94,10 +94,10 @@
   {
    "num": 5,
    "speaker": "A",
-   "es": "Kubo... za tobą...",
-   "rd": "쿠보... 자 토봉...",
-   "ko": "쿠바… 네 뒤에…",
-   "note": null,
+   "es": "Kubo... za tobą coś jest...",
+   "rd": "쿠보... 자 토봉 초시 예스트...",
+   "ko": "쿠바… 네 뒤에 뭔가…",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -109,7 +109,7 @@
    "es": "Co? Ej! Mój gofr!",
    "rd": "초? 에이! 무이 고프르!",
    "ko": "뭐? 야! 내 와플!",
-   "note": null,
+   "note": "ej / gofr = 와플",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -122,15 +122,16 @@
      "shout",
      "Ej! Mój gofr!"
     ]
-   ]
+   ],
+   "emotion": "neutral"
   },
   {
    "num": 7,
    "speaker": "C",
-   "es": "Mówiłam. Następny dwanaście złotych.",
-   "rd": "무비왐. 나스템프니 드바나시치에 즈워티흐.",
+   "es": "Mówiłam. Następny za dwanaście.",
+   "rd": "무비왐. 나스템프니 자 드바나시치에.",
    "ko": "말했잖아요. 하나 더면 12즐로티.",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -139,10 +140,10 @@
   {
    "num": 8,
    "speaker": "B",
-   "es": "Dobra, jeszcze jeden. Tym razem będę go trzymać wysoko.",
-   "rd": "도브라, 예슈체 예덴. 팀 라젬 벵데 고 트시마치 비소코.",
-   "ko": "좋아요, 하나 더. 이번엔 높이 들고 있을 거예요.",
-   "note": null,
+   "es": "Dobra, jeszcze jeden. Tym razem wysoko trzymam.",
+   "rd": "도브라, 예슈체 예덴. 팀 라젬 비소코 트시맘.",
+   "ko": "좋아, 하나 더. 이번엔 높이 들고 있을게.",
+   "note": "dobra",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -151,10 +152,10 @@
   {
    "num": 9,
    "speaker": "A",
-   "es": "Wysoko? Kubo, one latają!",
-   "rd": "비소코? 쿠보, 오네 라타용!",
-   "ko": "높이? 쿠바, 걔네 날아다니거든!",
-   "note": null,
+   "es": "Wysoko? Przecież one latają!",
+   "rd": "비소코? 프셰치에슈 오네 라타용!",
+   "ko": "높이? 걔네 날아다니잖아!",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -163,31 +164,22 @@
   {
    "num": 10,
    "speaker": "B",
-   "es": "Spokojnie, mam plan. Czekaj... dlaczego ich jest pięć?",
-   "rd": "스포코이니에, 맘 플란. 체카이... 들라체고 이흐 예스트 피엥치?",
+   "es": "Spokojnie, mam plan. Czekaj... czemu ich jest pięć?",
+   "rd": "스포코이니에, 맘 플란. 체카이... 체무 이흐 예스트 피엥치?",
    "ko": "진정해, 계획 있어. 잠깐… 왜 다섯 마리야?",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
-   "segs": [
-    [
-     "stiff",
-     "Spokojnie, mam plan."
-    ],
-    [
-     "surprised",
-     "Czekaj... dlaczego ich jest pięć?"
-    ]
-   ]
+   "emotion": "neutral"
   },
   {
    "num": 11,
    "speaker": "A",
-   "es": "Kubo, one już nas znają. Wszystkie tu lecą!",
-   "rd": "쿠보, 오네 유슈 나스 즈나용. 프시스트키에 투 레총!",
-   "ko": "쿠바, 걔네 이제 우리 얼굴 알아. 다 이리로 날아와!",
-   "note": null,
+   "es": "Kubo, one nas już znają. Wszystkie tu lecą!",
+   "rd": "쿠보, 오네 나스 유슈 즈나용. 프시스트키에 투 레총!",
+   "ko": "쿠바, 걔네 이제 우리 알아. 다 이리로 와!",
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -196,31 +188,22 @@
   {
    "num": 12,
    "speaker": "C",
-   "es": "O nie, lecą do mnie! Proszę Państwa, uciekamy!",
-   "rd": "오 니에, 레총 도 므니에! 프로셰 판스트파, 우치에카미!",
-   "ko": "어머, 나한테 와! 여러분, 도망가요!",
-   "note": null,
+   "es": "O nie, do mnie lecą! Państwo, uciekamy!",
+   "rd": "오 니에, 도 므니에 레총! 판스트포, 우치에카미!",
+   "ko": "어머, 나한테 온다! 여러분, 도망가요!",
+   "note": "uciekamy = 우리 도망",
    "tags": [],
    "twist": true,
    "flags": [],
-   "segs": [
-    [
-     "surprised",
-     "O nie, lecą do mnie!"
-    ],
-    [
-     "shout",
-     "Proszę Państwa, uciekamy!"
-    ]
-   ]
+   "emotion": "neutral"
   },
   {
    "num": 13,
    "speaker": "A",
-   "es": "Kubo, zostaw ten gofr! Daj im go!",
-   "rd": "쿠보, 조스타프 텐 고프르! 다이 임 고!",
-   "ko": "쿠바, 그 와플 놔! 걔네 줘!",
-   "note": null,
+   "es": "Kubo, zostaw go! Daj im tego gofra!",
+   "rd": "쿠보, 조스타프 고! 다이 임 테고 고프라!",
+   "ko": "쿠바, 놔! 걔네한테 그 와플 줘!",
+   "note": "gofra = 와플을",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -232,7 +215,7 @@
    "es": "Nigdy! Mój gofr!",
    "rd": "니그디! 무이 고프르!",
    "ko": "절대 안 돼! 내 와플!",
-   "note": null,
+   "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -244,7 +227,7 @@
    "es": "Kubo... masz mewę na głowie.",
    "rd": "쿠보... 마슈 메베 나 그워비에.",
    "ko": "쿠바… 머리에 갈매기 있어.",
-   "note": null,
+   "note": "mewę = 갈매기를",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -256,7 +239,7 @@
    "es": "Spoko. Ona jest ze mną.",
    "rd": "스포코. 오나 예스트 제 므농.",
    "ko": "괜찮아. 얘는 내 편이야.",
-   "note": null,
+   "note": "spoko",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -265,8 +248,9 @@
  ],
  "region": "Gdańsk",
  "variant": "pl_PL",
- "status": "draft",
+ "status": "grok",
  "review": {
-  "claude_draft": "2026-11-08 Opus"
+  "claude_draft": "2026-11-08 Opus",
+  "grok_rewrite": "2026-11-23 Grok 다시 쓰기(빠른, M4 9249) — 사용자 「134편 다시 쓰기 결정 - 그록을 무조건 거치도록」, 받은 답 그대로·독음 다시"
  }
 }
