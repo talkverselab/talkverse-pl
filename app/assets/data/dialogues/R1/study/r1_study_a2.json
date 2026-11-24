@@ -28,9 +28,9 @@
   {
    "num": 1,
    "speaker": "B",
-   "es": "Ej, wyglądasz tak sobie. Co u ciebie?",
-   "rd": "에이, 비글롱다슈 탁 소비에. 초 우 치에비에?",
-   "ko": "야, 너 상태 별로야. 어떻게 된 거야?",
+   "es": "Ej, wyglądasz tak sobie. Co się dzieje?",
+   "rd": "에이, 비글롱다슈 탁 소비에. 초 시엥 지에예?",
+   "ko": "야, 너 상태 별로 보이네. 무슨 일이야?",
    "note": "tak sobie = 그저 그래",
    "tags": [],
    "twist": false,
@@ -40,9 +40,9 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "Nic, no nic nie wiem!",
-   "rd": "니츠, 노 니츠 니에 비엠!",
-   "ko": "아무것도, 진짜 하나도 몰라!",
+   "es": "Nic, naprawdę nic nie wiem!",
+   "rd": "니츠, 나프라브데 니츠 니에 비엠!",
+   "ko": "아무것도, 진짜 하나도 모르겠어!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -52,9 +52,9 @@
   {
    "num": 3,
    "speaker": "B",
-   "es": "Spoko, dasz radę. Byłeś w domu?",
-   "rd": "스포코, 다슈 라데. 비웨시 브 도무?",
-   "ko": "괜찮아, 넌 할 수 있어. 집에 있었어?",
+   "es": "Spoko, dasz radę. Cały dzień byłeś w domu?",
+   "rd": "스포코, 다슈 라데. 차위 지엔 비웨시 브 도무?",
+   "ko": "괜찮아, 넌 할 수 있어. 하루 종일 집에 있었어?",
    "note": "byłeś/byłaś = 있었어(남/여)",
    "tags": [
     "gender_m"
@@ -62,14 +62,14 @@
    "twist": false,
    "flags": [],
    "emotion": "gentle",
-   "es_f": "Spoko, dasz radę. Byłaś w domu?",
-   "rd_f": "스포코, 다슈 라데. 비와시 브 도무?"
+   "es_f": "Spoko, dasz radę. Cały dzień byłaś w domu?",
+   "rd_f": "스포코, 다슈 라데. 차위 지엔 비와시 브 도무?"
   },
   {
    "num": 4,
    "speaker": "A",
-   "es": "Tak, byłem cały dzień w domu.",
-   "rd": "탁, 비웸 차위 지엔 브 도무.",
+   "es": "Tak, byłem w domu cały dzień.",
+   "rd": "탁, 비웸 브 도무 차위 지엔.",
    "ko": "응, 하루 종일 집에 있었어.",
    "note": "byłem/byłam = 있었어",
    "tags": [
@@ -78,14 +78,14 @@
    "twist": false,
    "flags": [],
    "emotion": "neutral",
-   "es_f": "Tak, byłam cały dzień w domu.",
-   "rd_f": "탁, 비왐 차위 지엔 브 도무."
+   "es_f": "Tak, byłam w domu cały dzień.",
+   "rd_f": "탁, 비왐 브 도무 차위 지엔."
   },
   {
    "num": 5,
    "speaker": "B",
-   "es": "No i co się tam działo?",
-   "rd": "노 이 초 시엥 탐 지아워?",
+   "es": "No i co tam robiłeś?",
+   "rd": "노 이 초 탐 로비웨시?",
    "ko": "그래서 거기서 뭐 했어?",
    "note": "",
    "tags": [],
@@ -96,9 +96,9 @@
   {
    "num": 6,
    "speaker": "A",
-   "es": "Kurczę, bardzo dużo piłem!",
-   "rd": "쿠르체, 바르조 두조 피웸!",
-   "ko": "젠장, 엄청 많이 마셨어!",
+   "es": "Kurczę, mega dużo piłem!",
+   "rd": "쿠르체, 메가 두조 피웸!",
+   "ko": "아이고, 엄청 많이 마셨어!",
    "note": "piłem/piłam = 마셨다",
    "tags": [
     "gender_m"
@@ -108,8 +108,8 @@
     "alcohol"
    ],
    "emotion": "excited",
-   "es_f": "Kurczę, bardzo dużo piłam!",
-   "rd_f": "쿠르체, 바르조 두조 피왐!"
+   "es_f": "Kurczę, mega dużo piłam!",
+   "rd_f": "쿠르체, 메가 두조 피왐!"
   },
   {
    "num": 7,

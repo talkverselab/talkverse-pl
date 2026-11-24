@@ -47,9 +47,9 @@
   {
    "num": 1,
    "speaker": "B",
-   "es": "Czekaj, jeździsz na łyżwach?",
-   "rd": "체카이, 예즈지슈 나 위즈바흐?",
-   "ko": "잠깐, 스케이트 타?",
+   "es": "Czekaj, a ty w ogóle jeździsz na łyżwach?",
+   "rd": "체카이, 아 티 브 오굴레 예즈지슈 나 위즈바흐?",
+   "ko": "잠깐, 너 스케이트 타기는 해?",
    "note": "jeździsz = 타니",
    "tags": [],
    "twist": false,
@@ -59,9 +59,9 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "Jasne! Byłem najlepszy na osiedlu.",
-   "rd": "야스네! 비웸 나이레프시 나 오시에들루.",
-   "ko": "당연하지! 우리 단지에서 내가 최고였어.",
+   "es": "Jasne! Na osiedlu byłem po prostu najlepszy.",
+   "rd": "야스네! 나 오시에들루 비웸 포 프로스투 나이레프시.",
+   "ko": "당연하지! 단지에서 내가 그냥 최고였어.",
    "note": "byłem/byłam = 내가 최고였어",
    "tags": [
     "gender_m"
@@ -69,15 +69,15 @@
    "twist": false,
    "flags": [],
    "emotion": "excited",
-   "es_f": "Jasne! Byłam najlepsza na osiedlu.",
-   "rd_f": "야스네! 비왐 나이레프샤 나 오시에들루."
+   "es_f": "Jasne! Na osiedlu byłam po prostu najlepsza.",
+   "rd_f": "야스네! 나 오시에들루 비왐 포 프로스투 나이레프샤."
   },
   {
    "num": 3,
    "speaker": "B",
-   "es": "Serio? To bierz łyżwy i chodź!",
-   "rd": "세리오? 토 비에슈 위즈비 이 호치!",
-   "ko": "진짜? 그럼 스케이트 빌려서 가!",
+   "es": "Serio? No to bierz łyżwy i chodź ze mną!",
+   "rd": "세리오? 노 토 비에슈 위즈비 이 호치 제 므농!",
+   "ko": "진짜? 그럼 스케이트 챙겨서 나랑 와!",
    "note": "serio = 진짜",
    "tags": [],
    "twist": false,
@@ -87,8 +87,8 @@
   {
    "num": 4,
    "speaker": "A",
-   "es": "Kurczę... jak się tu w ogóle stoi?",
-   "rd": "쿠르체... 약 시엥 투 브 오굴레 스토이?",
+   "es": "Kurczę... jak się tu w ogóle stoi na tym?",
+   "rd": "쿠르체... 약 시엥 투 브 오굴레 스토이 나 팀?",
    "ko": "헐... 여기서 대체 어떻게 서는 거야?",
    "note": "stoi = 서 있다",
    "tags": [],
@@ -99,9 +99,9 @@
   {
    "num": 5,
    "speaker": "B",
-   "es": "No weź! Byłeś najlepszy, nie?",
-   "rd": "노 베시! 비웨시 나이레프시, 니에?",
-   "ko": "아 좀! 최고였다며?",
+   "es": "No weź! Byłeś najlepszy na osiedlu, nie?",
+   "rd": "노 베시! 비웨시 나이레프시 나 오시에들루, 니에?",
+   "ko": "아 좀! 단지에서 최고였다며?",
    "note": "byłeś/byłaś = 너가 최고였어",
    "tags": [
     "gender_m"
@@ -109,15 +109,15 @@
    "twist": false,
    "flags": [],
    "emotion": "amused",
-   "es_f": "No weź! Byłaś najlepsza, nie?",
-   "rd_f": "노 베시! 비와시 나이레프샤, 니에?"
+   "es_f": "No weź! Byłaś najlepsza na osiedlu, nie?",
+   "rd_f": "노 베시! 비와시 나이레프샤 나 오시에들루, 니에?"
   },
   {
    "num": 6,
    "speaker": "A",
-   "es": "Nie mogę stać! Upadłem, trzymaj mnie!",
-   "rd": "니에 모게 스타치! 우파드웸, 트시마이 므니에!",
-   "ko": "못 서겠어! 넘어졌어, 잡아줘!",
+   "es": "Nie dam rady stać! Trzymaj mnie, już upadłem!",
+   "rd": "니에 담 라디 스타치! 트시마이 므니에, 유슈 우파드웸!",
+   "ko": "못 서겠어! 잡아줘, 이미 넘어졌어!",
    "note": "upadłem/upadłam = 넘어졌어",
    "tags": [
     "gender_m"
@@ -125,15 +125,15 @@
    "twist": false,
    "flags": [],
    "emotion": "shout",
-   "es_f": "Nie mogę stać! Upadłam, trzymaj mnie!",
-   "rd_f": "니에 모게 스타치! 우파드왐, 트시마이 므니에!"
+   "es_f": "Nie dam rady stać! Trzymaj mnie, już upadłam!",
+   "rd_f": "니에 담 라디 스타치! 트시마이 므니에, 유슈 우파드왐!"
   },
   {
    "num": 7,
    "speaker": "B",
-   "es": "Za tobą stoi już cała rodzina!",
-   "rd": "자 토봉 스토이 유슈 차와 로지나!",
-   "ko": "네 뒤에 이미 온 가족이 서 있어!",
+   "es": "Za tobą stoi już cała rodzina w kolejce!",
+   "rd": "자 토봉 스토이 유슈 차와 로지나 프 콜레이체!",
+   "ko": "네 뒤에 이미 가족 한 팀이 줄 서 있어!",
    "note": "stoi = 서 있다; za tobą = 네 뒤에",
    "tags": [],
    "twist": true,
@@ -143,8 +143,8 @@
   {
    "num": 8,
    "speaker": "A",
-   "es": "Spoko. U mnie w domu tak jeździ każdy.",
-   "rd": "스포코. 우 므니에 브 도무 탁 예즈지 카즈디.",
+   "es": "Spoko. U mnie w domu każdy tak jeździ.",
+   "rd": "스포코. 우 므니에 브 도무 카즈디 탁 예즈지.",
    "ko": "괜찮아. 우리 집에선 다들 이렇게 타.",
    "note": "jeździ = 타다",
    "tags": [],

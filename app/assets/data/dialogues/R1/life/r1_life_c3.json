@@ -5,7 +5,7 @@
  "kind": "chat",
  "title": "누가 먹었어",
  "emoji": "🙊",
- "scene": "A 가 냉장고에 이름 붙여 둔 피에로기가 사라졌다. 쿠바는 읽고 답이 없다",
+ "scene": "A 가 냉장고에 쪽지 붙여 둔 피에로기가 사라졌다. 쿠바는 읽고도 답이 없다",
  "speakers": {
   "A": "{name}",
   "B": "Kuba"
@@ -47,9 +47,9 @@
   {
    "num": 1,
    "speaker": "A",
-   "es": "Kubo, gdzie podziały się moje pierogi?",
-   "rd": "쿠보, 그지에 포지아위 시엥 모예 피에로기?",
-   "ko": "쿠바, 내 피에로기 어디로 갔어?",
+   "es": "Ej Kuba, moje pierogi zniknęły.",
+   "rd": "에이 쿠바, 모예 피에로기 즈니크넹위.",
+   "ko": "에이 쿠바, 내 피에로기가 사라졌어.",
    "note": "pierogi = 피에로기(주격 복수)",
    "tags": [],
    "twist": false,
@@ -63,7 +63,7 @@
    "speaker": "B",
    "es": "Pierogi? Jakie znowu?",
    "rd": "피에로기? 야키에 즈노부?",
-   "ko": "피에로기? 무슨 피에로기?",
+   "ko": "피에로기? 또 무슨 피에로기?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -91,7 +91,7 @@
    "speaker": "B",
    "es": "Nie wiem. Może kot je zjadł?",
    "rd": "니에 비엠. 모제 코트 예 즈야드우?",
-   "ko": "몰라. 고양이가 먹었나 봐?",
+   "ko": "몰라. 고양이가 먹었나?",
    "note": "kot = 고양이(주격)",
    "tags": [
     "callback:r1_life_b4"
@@ -105,9 +105,9 @@
   {
    "num": 5,
    "speaker": "A",
-   "es": "Nie mam kota, Kubo.",
-   "rd": "니에 맘 코타, 쿠보.",
-   "ko": "나 고양이 없거든, 쿠바.",
+   "es": "Nie mam kota.",
+   "rd": "니에 맘 코타.",
+   "ko": "나 고양이 없어.",
    "note": "Nie mam kota = 고양이 없어(부정 생격)",
    "tags": [],
    "twist": false,
@@ -119,9 +119,9 @@
   {
    "num": 6,
    "speaker": "A",
-   "es": "Kubo? Widzę, że to czytasz.",
-   "rd": "쿠보? 비제, 제 토 치타슈.",
-   "ko": "쿠바? 읽고 있는 거 다 보여.",
+   "es": "Ej, widzę, że to otworzyłeś.",
+   "rd": "에이, 비제, 제 토 오트포지웨시.",
+   "ko": "에이, 읽은 거 다 보여.",
    "note": "",
    "tags": [],
    "twist": true,
@@ -149,9 +149,9 @@
   {
    "num": 8,
    "speaker": "A",
-   "es": "Teraz ty robisz pierogi. Dużo pierogów.",
-   "rd": "테라스 티 로비슈 피에로기. 두조 피에로구프.",
-   "ko": "이제 네가 피에로기 만들어. 잔뜩.",
+   "es": "No to teraz ty robisz. Dużo pierogów.",
+   "rd": "노 토 테라스 티 로비슈. 두조 피에로구프.",
+   "ko": "그럼 이제 네가 만들어. 잔뜩.",
    "note": "pierogów = 피에로기의(생격 복수)",
    "tags": [
     "callback:r1_life_a1"

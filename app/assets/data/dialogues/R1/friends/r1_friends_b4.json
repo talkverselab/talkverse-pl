@@ -41,9 +41,9 @@
   {
    "num": 1,
    "speaker": "B",
-   "es": "Patrz, ile śniegu! Idziemy na Planty!",
-   "rd": "파트슈, 일레 시니에구! 이지에미 나 플란티!",
-   "ko": "봐, 눈 엄청 와! 플란티 가자!",
+   "es": "Patrz, śniegu jest masa! Idziemy na Planty!",
+   "rd": "파트슈, 시니에구 예스트 마사! 이지에미 나 플란티!",
+   "ko": "봐, 눈 엄청 많네! 플란티 가자!",
    "note": "na Planty = 플란티로(대격)",
    "tags": [],
    "twist": false,
@@ -53,10 +53,10 @@
   {
    "num": 2,
    "speaker": "A",
-   "es": "Dobra. Ale ja nic nie rzucam.",
-   "rd": "도브라. 알레 야 니츠 니에 주참.",
-   "ko": "알았어. 근데 난 아무것도 안 던져.",
-   "note": "",
+   "es": "Dobra. Ale ja niczym nie rzucam.",
+   "rd": "도브라. 알레 야 니침 니에 주참.",
+   "ko": "알았어. 근데 난 아무것도 안 던질게.",
+   "note": "niczym = 아무것도(조격)",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -65,8 +65,8 @@
   {
    "num": 3,
    "speaker": "B",
-   "es": "Łap! To za wszystko!",
-   "rd": "왑! 토 자 프시스트코!",
+   "es": "Łap, no! To za wszystko!",
+   "rd": "왑, 노! 토 자 프시스트코!",
    "ko": "받아! 그동안 쌓인 거!",
    "note": "za wszystko = 그동안 쌓인 거",
    "tags": [],
@@ -77,9 +77,9 @@
   {
    "num": 4,
    "speaker": "A",
-   "es": "Ej! No to ty też łap!",
-   "rd": "에이! 노 토 티 테슈 왑!",
-   "ko": "야! 그럼 너도 받아!",
+   "es": "Ej! No to ty też teraz łap!",
+   "rd": "에이! 노 토 티 테슈 테라스 왑!",
+   "ko": "야! 그럼 너도 지금 받아!",
    "note": "",
    "tags": [],
    "twist": false,
@@ -89,9 +89,9 @@
   {
    "num": 5,
    "speaker": "C",
-   "es": "Auć! Kto to był?",
-   "rd": "아우치! 크토 토 비우?",
-   "ko": "아야! 누구야?",
+   "es": "Auć! A kto to był?!",
+   "rd": "아우치! 아 크토 토 비우?!",
+   "ko": "아야! 누구였어?!",
    "note": "był = 였다(남)",
    "tags": [],
    "twist": false,
@@ -103,7 +103,7 @@
    "speaker": "A",
    "es": "Przepraszam! To była Kasia!",
    "rd": "프셰프라샴! 토 비와 카샤!",
-   "ko": "미안해! 카시아였어!",
+   "ko": "죄송해요! 카시아였어요!",
    "note": "była = 였다(여)",
    "tags": [],
    "twist": false,
@@ -125,23 +125,13 @@
   {
    "num": 8,
    "speaker": "B",
-   "es": "Czekaj! Ja ich nie znam! Mama?!",
-   "rd": "체카이! 야 이흐 니에 즈남! 마마?!",
-   "ko": "잠깐! 나 저 사람들 몰라! 엄마?!",
+   "es": "Czekaj no! Ja ich w ogóle nie znam! Mama?!",
+   "rd": "체카이 노! 야 이흐 브 오굴레 니에 즈남! 마마?!",
+   "ko": "잠깐! 나 저 사람들 전혀 몰라! 엄마?!",
    "note": "",
    "tags": [],
    "twist": false,
    "flags": [],
-   "segs": [
-    [
-     "shout",
-     "Czekaj! Ja ich nie znam!"
-    ],
-    [
-     "surprised",
-     "Mama?!"
-    ]
-   ],
    "emotion": "surprised"
   }
  ],

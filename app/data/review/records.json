@@ -2,7 +2,7 @@
  "r0_friends_a1": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-19 Grok 빠른(Gemini 지적 반영, 받은 답 그대로)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
@@ -23,7 +23,7 @@
  "r0_friends_a4": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-19 Grok 빠른(Gemini 지적 반영, 받은 답 그대로)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
@@ -37,7 +37,7 @@
  "r0_friends_a6": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-19 Grok 빠른(Gemini 지적 반영, 받은 답 그대로)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
@@ -51,42 +51,42 @@
  "r0_friends_a8": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-19 Grok 빠른(Gemini 지적 반영, 받은 답 그대로)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r0_life_a1": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-19 Grok 빠른(Gemini 지적 반영, 받은 답 그대로)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r0_life_a2": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-19 Grok 빠른(Gemini 지적 반영, 받은 답 그대로)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r0_life_a3": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-19 Grok 빠른(Gemini 지적 반영, 받은 답 그대로)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r0_life_a4": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-19 Grok 빠른(Gemini 지적 반영, 받은 답 그대로)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r0_life_c1": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-19 Grok 빠른(Gemini 지적 반영, 받은 답 그대로)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
@@ -100,7 +100,7 @@
  "r0_love_a1": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-19 Grok 빠른(Gemini 지적 반영, 받은 답 그대로)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
@@ -121,21 +121,21 @@
  "r0_love_c1": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r0_love_c2": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r0_love_c3": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
@@ -149,35 +149,35 @@
  "r1_friends_a2": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r1_friends_a3": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r1_friends_a4": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r1_friends_a5": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r1_friends_a6": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
@@ -191,21 +191,21 @@
  "r1_friends_b2": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r1_friends_b3": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r1_friends_b4": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
@@ -219,28 +219,28 @@
  "r1_friends_c1": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r1_friends_c2": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r1_friends_c3": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r1_life_a1": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
@@ -254,7 +254,7 @@
  "r1_life_a3": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
@@ -275,14 +275,14 @@
  "r1_life_b2": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r1_life_b3": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
@@ -303,28 +303,28 @@
  "r1_life_c2": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r1_life_c3": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r1_life_c4": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r1_love_a1": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
@@ -338,84 +338,84 @@
  "r1_love_a3": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r1_love_a4": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r1_love_b1": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r1_love_b2": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r1_love_b3": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r1_love_b4": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r1_love_c1": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r1_love_c2": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r1_love_c3": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r1_love_c4": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r1_study_a1": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r1_study_a2": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
@@ -429,14 +429,14 @@
  "r1_study_b2": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
  "r1_study_c1": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },
@@ -450,7 +450,7 @@
  "r1_travel_a1": {
   "review": {
    "claude_draft": "2026-11-08 Opus",
-   "grok_rewrite": "2026-11-22 Grok 빠른 다시 쓰기(초안 134편 중)"
+   "grok_rewrite": "2026-11-24 Gemini 지적 반영 Grok 다시 쓰기(빠른, M4 9249) — 커리큘럼 앞 65편 안 47편, 받은 답 그대로·독음 다시"
   },
   "status": "grok"
  },

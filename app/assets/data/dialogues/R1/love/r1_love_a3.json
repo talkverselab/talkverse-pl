@@ -5,7 +5,7 @@
  "kind": "short",
  "title": "세제 한 통",
  "emoji": "🫧",
- "scene": "기숙사 세탁실. 올라가 같이 빨래를 돌리는데 A 가 세제를 통째로 넣었다",
+ "scene": "기숙사 세탁실. 올라가 같이 빨래를 돌리는데 A 가 세제 양을 착각하고 통째로 넣었다",
  "speakers": {
   "A": "{name}",
   "B": "Ola"
@@ -39,24 +39,24 @@
   {
    "num": 1,
    "speaker": "B",
-   "es": "Ile proszku dałeś?",
-   "rd": "일레 프로슈쿠 다웨시?",
-   "ko": "세제 얼마나 넣었어?",
-   "note": "dałeś/dałaś = 네가 넣었다(과거)",
+   "es": "Ile proszku wsypałeś?",
+   "rd": "일레 프로슈쿠 프시파웨시?",
+   "ko": "세제 얼마나 쏟아 넣었어?",
+   "note": "wsypałeś/wsypałaś = 네가 쏟아 넣었다(과거)",
    "tags": [
     "gender_m"
    ],
    "twist": false,
    "flags": [],
    "emotion": "worried",
-   "es_f": "Ile proszku dałaś?",
-   "rd_f": "일레 프로슈쿠 다와시?"
+   "es_f": "Ile proszku wsypałaś?",
+   "rd_f": "일레 프로슈쿠 프시파와시?"
   },
   {
    "num": 2,
    "speaker": "A",
-   "es": "Trochę tylko. Całe pudełko.",
-   "rd": "트로헤 틸코. 차웨 푸데우코.",
+   "es": "Tylko trochę. Całe pudełko.",
+   "rd": "틸코 트로헤. 차웨 푸데우코.",
    "ko": "조금만. 한 통 다.",
    "note": "całe pudełko = 상자 통째로",
    "tags": [],
@@ -67,8 +67,8 @@
   {
    "num": 3,
    "speaker": "B",
-   "es": "Całe?! O matko, zobacz!",
-   "rd": "차웨?! 오 마트코, 조바치!",
+   "es": "Całe?! O matko, patrz!",
+   "rd": "차웨?! 오 마트코, 파트슈!",
    "ko": "통째로?! 맙소사, 봐!",
    "note": "",
    "tags": [],
@@ -93,7 +93,7 @@
    "speaker": "B",
    "es": "Ładna? Jest na podłodze!",
    "rd": "와드나? 예스트 나 포드워제!",
-   "ko": "예뻐? 바닥에 다 넘쳤어!",
+   "ko": "예뻐? 바닥에 있어!",
    "note": "na podłodze = 바닥에(처소격)",
    "tags": [],
    "twist": false,
@@ -103,8 +103,8 @@
   {
    "num": 6,
    "speaker": "A",
-   "es": "I na schodach też. I na korytarzu...",
-   "rd": "이 나 스호다흐 테슈. 이 나 코리타주...",
+   "es": "I na schodach. I na korytarzu też...",
+   "rd": "이 나 스호다흐. 이 나 코리타주 테슈...",
    "ko": "계단에도. 복도에도…",
    "note": "na schodach·na korytarzu = 처소격",
    "tags": [],
