@@ -55,7 +55,7 @@
 "dialogues/R1/love/r1_love_b3.json": "8af0ffb9b2cf",
 "dialogues/R1/love/r1_love_b4.json": "33570decc652",
 "dialogues/R1/love/r1_love_c1.json": "68585fcbb312",
-"dialogues/R1/love/r1_love_c2.json": "900ac1cafeb1",
+"dialogues/R1/love/r1_love_c2.json": "96627fc5f2d3",
 "dialogues/R1/love/r1_love_c3.json": "0ddfad9a093f",
 "dialogues/R1/love/r1_love_c4.json": "25a803d4ed01",
 "dialogues/R1/study/r1_study_a1.json": "a31b10c1e3ba",
@@ -79,7 +79,7 @@
 "dialogues/R2/friends/r2_friends_c3.json": "f6c01f377d9b",
 "dialogues/R2/friends/r2_friends_c4.json": "0b7bf1e9cd17",
 "dialogues/R2/friends/r2_friends_c5.json": "207cba5276ed",
-"dialogues/R2/friends/r2_friends_c6.json": "b2ef9acb5241",
+"dialogues/R2/friends/r2_friends_c6.json": "5ba39cc1d3cd",
 "dialogues/R2/friends/r2_friends_c7.json": "e11d45054fb4",
 "dialogues/R2/friends/r2_friends_c8.json": "be8fe8f2e825",
 "dialogues/R2/life/r2_life_b1.json": "d83dbfd924c5",
@@ -154,5 +154,5 @@
 "grammar/sense_course.json": "3c18e88e88ac",
 "grammar/steps.json": "f5374d35225b"
 },
-"rev": 13
+"rev": 14
 }
