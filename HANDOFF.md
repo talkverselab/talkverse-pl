@@ -2,6 +2,15 @@
 
 _전체 다시 씀 2026-11-03, 상태 표 2026-11-06 갱신. 공통 절차 = `~/talkverse/LANG_APP_REPLICATE_PROMPT.md`(①캐릭터 → ②UX/UI → ③아이패드 빌드 → ④회화는 사용자 지시 뒤). 앱 규칙 = `app/CLAUDE.md`._
 
+
+## ★ 지금 상태 (2026-11-28, 세션 닫음 — uk: 베트남어·일본어만 남기고 언어 세션 닫기). 다시 열면 `~/talkverse/CHANGES.md` 먼저
+- **끝난 것**: 커리큘럼 §12(서버 `/api/curriculum/pl` rev 2) · 이용권(PAYWALL_SPEC, f36a6c4) · 회화 150편 모두 Grok 판 · Gemini 검수 146/146(지적 802, d33da44) · Grok 고침: ⑤ 31편 + 새 ⑤ 9편 + **공개 앞 65편 안 47편(65편 안 남은 고칠 편 0)** · 「데이팅앱」→「언어교류앱」(fb7dc47) · 서버 원고 rev 14.
+- **멈춘 것(사용자 지시로, 풀리면 uk 가 CHANGES.md 에)**: Grok 전부 중지(11-26) · Gemini 는 베트남어만(11-25) · 단어 작업·단어 그림은 베트남어만(11-25) · 회화 장면 그림은 65편 것만.
+- **다음 할 일(풀린 뒤)**: ① 65편 밖 57편 Gemini 지적 고침(출시 뒤, `app/data/review/grok/todo_left.txt` 에서 `todo_65.txt` 뺀 것, ⑤ 10편 포함) ② 언어교류앱 대사 후보 2줄 Grok 으로(`r2_friends_c6` 1턴 「Słuchaj, wreszcie mam matcha!」·12턴 「I co teraz? Już dałam serce Kubie.」) ③ Grok 다시 쓴 87편 Gemini 재검수 여부는 지시 없음.
+- **백그라운드 작업**: 없음(음성·그림·빌드·Grok·Gemini 루프·예약 0, 크롬·터널 모두 꺼짐). `build/` 없음.
+- **커밋 안 한 변경(일부러 둠)**: `app/data/review/grok/first.txt`(Grok 첫 메시지 임시 파일) · `app/ios/**/Package.resolved` 2개(빌드 때 바뀐 것, 확인 안 함) · `RELAY_from_hanja.md` · `app/data/review/gemini/list_rest.tsv`(임시 목록) · `app/data/review/scenes/rejected/`(버린 컷) · `data/review/art/cast_town_v1*`·`ref/`(한자 세션 그림) · `__pycache__`.
+- **사용자에게 물을 것**: Sign in with Apple(App ID `com.talkverse.pl`) 켜기 · GitHub repo 만들기 여부(원격 없음 — 푸시 못 함). APK 빌드 10 은 scratchpad 에서 지워져 PC 백업 못 함(Zealot https://apps.talkverse.uk/PIaqQ/626 에는 있음).
+
 ## 상태 표 (2026-11-03 01:45)
 | 항목 | 상태 |
 |---|---|
