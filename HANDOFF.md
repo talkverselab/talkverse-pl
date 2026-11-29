@@ -10,7 +10,7 @@ _전체 다시 씀 2026-11-03, 상태 표 2026-11-06 갱신. 공통 절차 = `~/
 - **백그라운드 작업**: 없음(음성·그림·빌드·Grok·Gemini 루프·예약 0, 크롬·터널 모두 꺼짐). `build/` 없음.
 - **커밋 안 한 변경(일부러 둠)**: `app/data/review/grok/first.txt`(Grok 첫 메시지 임시 파일) · `app/ios/**/Package.resolved` 2개(빌드 때 바뀐 것, 확인 안 함) · `RELAY_from_hanja.md` · `app/data/review/gemini/list_rest.tsv`(임시 목록) · `app/data/review/scenes/rejected/`(버린 컷) · `data/review/art/cast_town_v1*`·`ref/`(한자 세션 그림) · `__pycache__`.
 - **11-29 임시 파일 정리(uk 전달, 사용자)**: `app/android/.gradle`·`app/ios/Pods`·`app/.wrangler`·`__pycache__`(git 이 추적하는 `app/tools/grok/__pycache__` 2개는 되살림)·임시 목록 `list_rest.tsv`·세션 scratchpad 지움 — 약 15MB(`build/`·`.dart_tool/` 은 이미 없음). 남긴 것: Grok·publish 로그(68KB, 작업 기록), 커밋 안 한 작업물 전부(위 목록), git 기록. 지울 후보: `app/data/review/scenes/rejected/`(버린 컷, 사용자 확인 뒤).
-- **사용자에게 물을 것**: Sign in with Apple(App ID `com.talkverse.pl`) 켜기 · GitHub repo 만들기 여부(원격 없음 — 푸시 못 함). APK 빌드 10 은 scratchpad 에서 지워져 PC 백업 못 함(Zealot https://apps.talkverse.uk/PIaqQ/626 에는 있음).
+- **사용자에게 물을 것**: Sign in with Apple(App ID `com.talkverse.pl`) 켜기 · ~~GitHub repo~~ → 11-29 사용자 지시로 만듦: https://github.com/talkverselab/talkverse-pl (비공개, main 푸시됨). APK 빌드 10 은 scratchpad 에서 지워져 PC 백업 못 함(Zealot https://apps.talkverse.uk/PIaqQ/626 에는 있음).
 
 ## 상태 표 (2026-11-03 01:45)
 | 항목 | 상태 |
