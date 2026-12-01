@@ -67,8 +67,8 @@ ul.memo li{margin-bottom:6px}
 </header>
 
 <section class="note">
-  <p><strong>같은 방법으로 끊으면 폴란드어는 L1부터 구간이 매우 커집니다.</strong> L0A·L0B는 135위·217위로 지금 앱(136·218)과 사실상 같습니다. 그러나 L1은 2,212개, L2는 11,278개가 되어 베트남어(L1 298개, L2 570개)와 규모가 다릅니다.</p>
-  <p>폴란드어는 드물게 쓰는 낱말이 길게 이어져, 누적 80%에 닿는 데만 약 2,000개가 필요합니다. 구간 끝이 놓이는 전체 누적 비율(54.9 / 60.0 / 82.0 / 92.8 / 94.6 / 96.4%)은 베트남어와 같습니다.</p>
+  <p><strong>기본형으로 세면 L4 끝이 7,189위입니다.</strong> 구간 크기는 L0A 102 · L0B 48 · L1 880 · L2 2,697 · L3 1,292 · L4 2,170개로, 베트남어(89 · 26 · 298 · 570 · 212 · 333개)의 서너 배입니다.</p>
+  <p>구간 끝이 놓이는 전체 누적 비율(54.9 / 60.0 / 82.0 / 92.8 / 94.6 / 96.4%)은 베트남어와 같습니다. 지금 앱의 구간(136 · 218 · 594 · 1,939)은 예전 방식으로 묶은 표에서 나온 값이라 이 표와 다릅니다.</p>
 </section>
 
 <section>
@@ -80,8 +80,8 @@ ul.memo li{margin-bottom:6px}
 <section>
   <h2>누적 그래프</h2>
   <figure><figcaption>① L0 포함 — 전체 누적</figcaption><p class="sub">전체 빈도 합을 100%로. 55%·60% 직전이 L0A·L0B 끝. 가로축은 로그 눈금.</p><div class="chart" id="c1"></div></figure>
-  <figure><figcaption>② L0 제외</figcaption><p class="sub">L0(1~217위)을 뺀 나머지를 100%로. 55% 직전이 L1 끝. 가로축은 로그 눈금.</p><div class="chart" id="c2"></div></figure>
-  <figure><figcaption>③ L0·L1 제외</figcaption><p class="sub">L0·L1(1~2,429위)을 뺀 나머지를 100%로. 60%·70%·80% 직전이 L2·L3·L4 끝.</p><div class="chart" id="c3"></div></figure>
+  <figure><figcaption>② L0 제외</figcaption><p class="sub">L0(1~150위)을 뺀 나머지를 100%로. 55% 직전이 L1 끝. 가로축은 로그 눈금.</p><div class="chart" id="c2"></div></figure>
+  <figure><figcaption>③ L0·L1 제외</figcaption><p class="sub">L0·L1(1~1,030위)을 뺀 나머지를 100%로. 60%·70%·80% 직전이 L2·L3·L4 끝.</p><div class="chart" id="c3"></div></figure>
 </section>
 
 <section>
@@ -92,17 +92,18 @@ ul.memo li{margin-bottom:6px}
 
 <section>
   <h2>구간별 낱말</h2>
-  <p class="sub">순위 · 낱말(기본형) · 한글 독음 · 뜻. 「회화」 칸의 ●는 지금 회화에 나오는 낱말. L2~L4는 앞부분만 싣습니다.</p>
+  <p class="sub">순위 · 낱말(기본형) · 한글 독음 · 뜻. 「회화」 칸의 ●는 지금 회화에 나오는 낱말.</p>
   <div id="lists"><p class="sub">목록을 불러오는 중…</p></div>
 </section>
 
 <section>
   <h2>계산 메모</h2>
   <ul class="memo">
-    <li>낱말은 기본형(레마)으로 셉니다. 격·인칭으로 바뀐 모양은 한 낱말입니다. 자주 쓰는 어형 30만 개를 기본형으로 묶었고, 그보다 드문 어형은 묶지 않고 그대로 셌습니다.</li>
-    <li>이번에 빈도표를 끝까지 다시 만들었습니다. 앞서 쓰던 표는 5,000위에서 끊겨 L2 이후를 계산할 수 없었습니다. 그래서 L0A·L0B가 앱의 136·218과 1씩 다릅니다.</li>
-    <li>기본형 묶기는 자동 분석기를 썼고 손으로 검수하지 않았습니다. 잘못 묶이거나 갈라진 낱말, 사람 이름, 오타가 뒤쪽 순위에 섞여 있어 L2 이후의 낱말 수는 실제보다 크게 나왔을 수 있습니다.</li>
-    <li>회화는 대사를 띄어 쓴 낱말로 쪼개 같은 방식으로 기본형을 찾아 순위와 맞췄습니다. 한 줄은 한 턴이고, 구두점과 이름 자리 표시는 뺐습니다.</li>
+    <li>낱말은 기본형(레마)으로 셉니다. 모든 어형을 형태소 사전에서 찾아 기본형으로 묶었습니다. 격·인칭·시제로 바뀐 모양은 한 낱말입니다.</li>
+    <li>사전에 없는 것(외국어·오타)과 사람·땅 이름은 셈에서 뺐습니다. 뺀 몫은 전체 등장 횟수의 5.0%입니다.</li>
+    <li>한 어형이 여러 기본형에 걸리면 더 자주 쓰이는 쪽으로 넣었습니다. 손으로 검수하지 않아 일부 낱말은 잘못 묶였을 수 있습니다.</li>
+    <li>첫 판(12-01 낮)은 기본형으로 묶이지 않은 어형이 뒤쪽에 그대로 세어져 끝 순위가 36,079까지 나왔습니다. 이 판이 그것을 바로잡은 것입니다.</li>
+    <li>회화는 대사를 띄어 쓴 낱말로 쪼개 같은 사전으로 기본형을 찾았습니다. 한 줄은 한 턴이고, 구두점·이름 자리 표시·사람 이름은 뺐습니다.</li>
     <li>독음은 규칙으로 만든 한글 표기이고, 뜻은 앱 단어장에 있는 낱말만 채웠습니다.</li>
   </ul>
 </section>
@@ -132,7 +133,7 @@ function chart(id,pts,cuts,targets,log){
     el('text',{x:m.l-6,y:Y(g)+4,'text-anchor':'end','font-size':11,fill:'var(--muted)'},svg).textContent=g+'%';
   }
   let ticks=log?[1,10,100,1000,10000].filter(t=>t>=x0&&t<=x1):[];
-  if(!log){const step=10000;for(let t=Math.ceil(x0/step)*step;t<=x1;t+=step)ticks.push(t)}
+  if(!log){const step=(x1-x0)>30000?10000:(x1-x0)>8000?2000:1000;for(let t=Math.ceil(x0/step)*step;t<=x1;t+=step)ticks.push(t)}
   if(log&&x0>1)ticks.unshift(x0);
   for(const t of ticks){
     el('line',{x1:X(t),x2:X(t),y1:H-m.b,y2:H-m.b+4,stroke:'var(--muted)','stroke-width':1},svg);
@@ -166,7 +167,7 @@ chart('c3',D.curves.noL01,[3,4,5].map(cut),[60,70,80],false);
 
 document.getElementById('bars').innerHTML=D.table.map(r=>`<span class="lv">${r.level}</span><div class="track"><div class="fill" style="width:${r.holds}%"></div></div><span class="v">${r.holds}% <small>(${N(r.held)}/${N(r.words)})</small></span>`).join('');
 
-fetch('lists.json').then(r=>r.json()).then(L=>{
+fetch('lists.json?v=2').then(r=>r.json()).then(L=>{
   document.getElementById('lists').innerHTML=L.map(g=>`<details><summary>${g.level} <small>· ${N(g.total)}개${g.words.length<g.total?` 중 앞 ${N(g.words.length)}개`:''}</small></summary><div class="words"><table><thead><tr><th>순위</th><th>낱말</th><th>독음</th><th>뜻</th><th>회화</th></tr></thead><tbody>${g.words.map(w=>`<tr><td>${N(w[0])}</td><td class="w" lang="pl">${w[1]}</td><td>${w[2]}</td><td>${w[3]}</td><td class="in">${w[4]?'●':''}</td></tr>`).join('')}</tbody></table></div></details>`).join('');
 }).catch(()=>{document.getElementById('lists').innerHTML='<p class="sub">낱말 목록을 불러오지 못했습니다. 페이지를 새로 고쳐 주세요.</p>'});
 </script>
