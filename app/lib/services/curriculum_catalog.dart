@@ -41,13 +41,13 @@ class CurriculumCatalog {
 
   /// 무료 문법 스텝 수·무료 언어감각 급 수(PAYWALL_SPEC §2, JSON 최상위, 없으면 2·1).
   int freeSteps = 2;
-  int freeSenseLevels = 1;
+  int freeSenseLevels = 5;
   static Map<String, dynamic>? _lastTop;
   void _takeTop() {
     final d = _lastTop;
     if (d == null) return;
     freeSteps = d['freeSteps'] is num ? (d['freeSteps'] as num).toInt() : 2;
-    freeSenseLevels = d['freeSenseLevels'] is num ? (d['freeSenseLevels'] as num).toInt() : 1;
+    freeSenseLevels = d['freeSenseLevels'] is num ? (d['freeSenseLevels'] as num).toInt() : 5;
   }
 
   /// 이 편이 무료 단계에 들어 있는가(단계 JSON 이 없으면 R0·R1 이 무료).
@@ -150,7 +150,7 @@ class CurriculumCatalog {
     rev = 0;
     stages = const [];
     freeSteps = 2;
-    freeSenseLevels = 1;
+    freeSenseLevels = 5;
   }
 
   static Future<String?> _get(String url) async {

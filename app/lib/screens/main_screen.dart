@@ -346,7 +346,7 @@ class _TodayMissionState extends State<_TodayMission> {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Text(
-              meta.level == 'L1' ? 'R1 · POCZĄTEK' : meta.level,
+              meta.level == 'L1' ? 'L1 · POCZĄTEK' : meta.level,
               style: const TextStyle(
                 color: AppColors.gualdaBright,
                 fontSize: 11,
@@ -402,7 +402,7 @@ class _MenuGrid extends StatelessWidget {
       (tr('문법'), [
         _MenuItem(label: tr('문법'), sub: 'Gramatyka', badge: 'G', color: AppColors.rojoDeep,
           builder: (_) => const GrammarHubScreen()),
-        _MenuItem(label: tr('언어감각 익히기'), sub: tr('L1~L10 · 대화 통째로 외우기'), badge: '感', color: AppColors.ai,
+        _MenuItem(label: tr('언어감각 익히기'), sub: tr('S1~S10 · 대화 통째로 외우기'), badge: '感', color: AppColors.ai,
           builder: (_) => const SenseCourseScreen()),
       ]),
       (tr('회화'), [
@@ -418,7 +418,7 @@ class _MenuGrid extends StatelessWidget {
           builder: (_) => const SentenceFlashcardScreen()),
       ]),
       (tr('단어'), [
-        _MenuItem(label: tr('절벽 단어'), sub: 'R1~R5', badge: 'F', color: AppColors.lusa,
+        _MenuItem(label: tr('절벽 단어'), sub: 'L0A~L3', badge: 'F', color: AppColors.lusa,
           builder: (_) => const WordFreqScreen()),
         _MenuItem(label: tr('주제별 단어'), sub: 'Słownictwo', badge: 'W', color: AppColors.oliva,
           builder: (_) => const TopicVocabScreen()),

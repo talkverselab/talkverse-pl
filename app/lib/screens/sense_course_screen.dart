@@ -117,7 +117,7 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
       final locked = Entitlement.senseLevelLocked(lvIdx); // 이용권: 앞 freeSenseLevels 급만 무료(PAYWALL_SPEC)
       children.add(Padding(
         padding: const EdgeInsets.fromLTRB(2, 18, 2, 8),
-        child: Text('${locked ? '🔒 ' : ''}${lv['id']}  ${lv['title']}',
+        child: Text('${locked ? '🔒 ' : ''}${senseName(lv['id'] as String)}  ${lv['title']}',
             style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: AppColors.sumi)),
       ));
       var n = 1;
@@ -184,6 +184,9 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
   }
 }
 
+/// 화면 이름 S1~S10(S = Session, VI_STANDARD §2). 내부 id 는 L1~L10 그대로.
+String senseName(String id) => id.startsWith('L') ? 'S${id.substring(1)}' : id;
+
 /// 한 회차 — 문법 설명 → 문장. 아래 「마침 · 다음 회」 버튼.
 class SenseLessonScreen extends StatefulWidget {
   final int index;
@@ -240,7 +243,7 @@ class _SenseLessonScreenState extends State<SenseLessonScreen> {
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(
-        title: Text('${lv['id']} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${ls['title']}', overflow: TextOverflow.ellipsis),
+        title: Text('${senseName(lv['id'] as String)} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${ls['title']}', overflow: TextOverflow.ellipsis),
         actions: const [KoReadingToggleAction()],
       ),
       body: ListView(

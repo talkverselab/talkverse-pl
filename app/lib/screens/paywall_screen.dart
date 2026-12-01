@@ -87,7 +87,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                     const SizedBox(height: 10),
                     // 혜택 = PAYWALL_SPEC §2 유료 목록 그대로
                     _row(Icons.check_circle, tr('커리큘럼·회화 2단계 이상 전부')),
-                    _row(Icons.check_circle, tr('문법 3스텝 이후 · 언어감각 2급 이상')),
+                    _row(Icons.check_circle, tr('문법 3스텝 이후 · 언어감각 S6 이상')),
                     if (kCustomScriptLive) _row(Icons.check_circle, tr('맞춤 회화 만들기')),
                     _row(Icons.check_circle, isIOS ? tr('로그인하면 아이폰·아이패드 어디서나') : tr('로그인하면 다른 기기에서도')),
                     const SizedBox(height: 10),

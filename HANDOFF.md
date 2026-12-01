@@ -10,6 +10,7 @@ _전체 다시 씀 2026-11-03, 상태 표 2026-11-06 갱신. 공통 절차 = `~/
 - **백그라운드 작업**: 없음(음성·그림·빌드·Grok·Gemini 루프·예약 0, 크롬·터널 모두 꺼짐). `build/` 없음.
 - **커밋 안 한 변경(일부러 둠)**: `app/data/review/grok/first.txt`(Grok 첫 메시지 임시 파일) · `app/ios/**/Package.resolved` 2개(빌드 때 바뀐 것, 확인 안 함) · `RELAY_from_hanja.md` · `app/data/review/gemini/list_rest.tsv`(임시 목록) · `app/data/review/scenes/rejected/`(버린 컷) · `data/review/art/cast_town_v1*`·`ref/`(한자 세션 그림) · `__pycache__`.
 - **11-29 임시 파일 정리(uk 전달, 사용자)**: `app/android/.gradle`·`app/ios/Pods`·`app/.wrangler`·`__pycache__`(git 이 추적하는 `app/tools/grok/__pycache__` 2개는 되살림)·임시 목록 `list_rest.tsv`·세션 scratchpad 지움 — 약 15MB(`build/`·`.dart_tool/` 은 이미 없음). 남긴 것: Grok·publish 로그(68KB, 작업 기록), 커밋 안 한 작업물 전부(위 목록), git 기록. 지울 후보: `app/data/review/scenes/rejected/`(버린 컷, 사용자 확인 뒤).
+- **12-01 VI_STANDARD(uk 전달)**: §1 절벽 L0A·L0B·L1·L2·L3(화면 글자만, `cliffLabel`·`kCliffNames`; 홈·내 정보의 R1 → L1) · §2 언어감각 S1~S10(`senseName`) · §3 무료 S5(묶음 rev 4, 앱 기본값 5, 결제 문구 S6 이상) **끝**. §5 해당 없음(기기 TTS). §6 해당 없음(맞춤 회화 숨김). **§4 열람 기록·결제 문구는 아직 안 함**(모듈·usage_catalog 없음 — USAGE_LOG.md 대로 새로 붙여야 함). 회화–구간 어긋남 측정도 아직. 회화 이름은 왕초보~최상급/1~4단계라 R 글자 없음(그대로).
 - **사용자에게 물을 것**: Sign in with Apple(App ID `com.talkverse.pl`) 켜기 · ~~GitHub repo~~ → 11-29 사용자 지시로 만듦: https://github.com/talkverselab/talkverse-pl (비공개, main 푸시됨). APK 빌드 10 은 scratchpad 에서 지워져 PC 백업 못 함(Zealot https://apps.talkverse.uk/PIaqQ/626 에는 있음).
 
 ## 상태 표 (2026-11-03 01:45)

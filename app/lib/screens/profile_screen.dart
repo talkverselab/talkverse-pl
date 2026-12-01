@@ -77,7 +77,7 @@ class ProfileScreen extends StatelessWidget {
                       ),
                       SizedBox(height: 4),
                       Text(
-                        tr('R1 · 입문'),
+                        tr('L1 · 입문'),
                         style: TextStyle(
                           color: AppColors.gualdaBright,
                           fontSize: 13,
@@ -329,7 +329,7 @@ class _AccountSection extends StatelessWidget {
                       'Active — every stage is unlocked',
                     )
                   : tk(
-                      '2단계 이상·문법 3스텝 이후·언어감각 2급 이상을 엽니다',
+                      '2단계 이상·문법 3스텝 이후·언어감각 S6 이상을 엽니다',
                       'Unlocks stage 2+, grammar step 3+ and sense level 2+',
                     ),
               onTap: Entitlement.premium

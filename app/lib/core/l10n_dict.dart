@@ -97,12 +97,12 @@ const Map<String, String> kDictEn = {
   '누적 {0}': 'Cumulative {0}',
   '위': '',
   '레마 절벽 · 2026-11-03': 'Lemma cliff · 2026-11-03',
-  '영화·드라마 대사에서 자주 나오는 말은 아주 적습니다. 폴란드어는 기본형으로 세면 처음 136개 단어가 대사의 55%를 차지하고, 1,939개면 80%입니다. 그 뒤로는 단어를 아무리 더 외워도 들리는 비율이 조금씩만 오릅니다 — 이 급한 경사를 「절벽」이라 부르고, 절벽이 끝나는 자리마다 구간(R1~R5)을 나눕니다.': 'Few words make up most film and TV dialogue. Counted by dictionary form, the first 136 Polish words cover 55% of lines and 1,939 cover 80%. After that, more words add little. We call this steep slope the cliff and split zones R1–R5 where each cliff ends.',
-  '격·인칭으로 바뀐 모양은 기본형 하나로 셉니다. R5 는 3,000위에서 끊습니다(누적 83.3%). 화면에서는 사람 이름·비속어를 빼서 칸 수가 조금 적습니다.': 'Inflected forms count as one dictionary form. R5 stops at rank 3,000 (83.3%). Names and profanity are left out on screen, so there are slightly fewer tiles.',
+  '영화·드라마 대사에서 자주 나오는 말은 아주 적습니다. 폴란드어는 기본형으로 세면 처음 136개 단어가 대사의 55%를 차지하고, 1,939개면 80%입니다. 그 뒤로는 단어를 아무리 더 외워도 들리는 비율이 조금씩만 오릅니다 — 이 급한 경사를 「절벽」이라 부르고, 절벽이 끝나는 자리마다 구간(L0A·L0B·L1~L3)을 나눕니다.': 'Few words make up most film and TV dialogue. Counted by dictionary form, the first 136 Polish words cover 55% of lines and 1,939 cover 80%. After that, more words add little. We call this steep slope the cliff and split zones L0A, L0B and L1–L3 where each cliff ends.',
+  '격·인칭으로 바뀐 모양은 기본형 하나로 셉니다. L3 은 3,000위에서 끊습니다(누적 83.3%). 화면에서는 사람 이름·비속어를 빼서 칸 수가 조금 적습니다.': 'Inflected forms count as one dictionary form. L3 stops at rank 3,000 (83.3%). Names and profanity are left out on screen, so there are slightly fewer tiles.',
   '말뭉치 — 폴란드어 영화·드라마의 대사 자막, 약 2억 4천만 토큰. 상위 4만 낱말을 기본형으로 묶어 셌습니다.': 'Corpus — Polish film and TV dialogue subtitles, about 240 million tokens. The top 40,000 forms were grouped by dictionary form.',
   '빈도 — 각 단어의 등장 횟수 ÷ 전체 등장 횟수. 가중치 없음.': 'Frequency — occurrences of a word ÷ all occurrences. No weighting.',
-  '구간 — 빈도순으로 누적해 55%·60%·70%·80%에 처음 닿는 순위가 R1·R2·R3·R4 의 끝. 80% 밖은 R5. 이 네 비율은 Talkverse 언어 앱 공통 기준입니다(2026-11-03).': 'Zones — the ranks first reaching 55/60/70/80% end R1–R4; beyond 80% is R5. These four ratios are shared by Talkverse language apps.',
-  '절벽 단어 — R1→R5 순서로 20어씩 한 단원. 「회화 단어 포함」을 누르면 회화에 나오지만 3,000위 밖인 단어가 「회화」 구간으로 뒤에 붙습니다.': 'Cliff words — 20-word units from R1 to R5. With dialogue words adds dialogue words outside the top 3,000.',
+  '구간 — 빈도순으로 누적해 55%·60%·70%·80%에 처음 닿는 순위가 L0A·L0B·L1·L2 의 끝. 80% 밖은 L3. 이 네 비율은 Talkverse 언어 앱 공통 기준입니다(2026-11-03).': 'Zones — the ranks first reaching 55/60/70/80% end L0A, L0B, L1 and L2; beyond 80% is L3. These four ratios are shared by Talkverse language apps.',
+  '절벽 단어 — L0A→L3 순서로 20어씩 한 단원. 「회화 단어 포함」을 누르면 회화에 나오지만 3,000위 밖인 단어가 「회화」 구간으로 뒤에 붙습니다.': 'Cliff words — 20-word units from L0A to L3. With dialogue words adds dialogue words outside the top 3,000.',
   '회화 — 문장의 낱말을 누르면 기본형과 뜻이 나옵니다.': 'Dialogues — tap a word to see its dictionary form and meaning.',
   '한국 학습자, 오늘도 시작해요': 'One more step today', '오늘의 학습': 'Today', '메인 메뉴': 'Main menu',
   '회화': 'Conversation', '문법': 'Grammar', '문장 카드': 'Sentence cards', '말하기': 'Speaking', '청크 검색': 'Chunk search',
@@ -305,7 +305,7 @@ const Map<String, String> kDictEn = {
   '결제는 Google Play 에서 처리됩니다. 표시 가격은 스토어 가격을 따르며 세금이 포함될 수 있습니다. 숨은 요금은 없습니다.': 'Payment is handled by Google Play. Prices follow the store and may include tax. No hidden fees.',
   // 이용권(PAYWALL_SPEC, 11-23)
   '커리큘럼·회화 2단계 이상 전부': 'All curriculum and dialogues from Stage 2 up',
-  '문법 3스텝 이후 · 언어감각 2급 이상': 'Grammar from Step 3 · Language sense from Level 2',
+  '문법 3스텝 이후 · 언어감각 S6 이상': 'Grammar from Step 3 · Language sense from S6',
   '상품을 불러오지 못했어요. 잠시 뒤 다시 시도해 주세요.': 'Could not load the products. Please try again in a moment.',
   '다시 시도': 'Try again',
 };
@@ -531,7 +531,7 @@ const Map<String, String> kDictJa = {
   '결제는 Google Play 에서 처리됩니다. 표시 가격은 스토어 가격을 따르며 세금이 포함될 수 있습니다. 숨은 요금은 없습니다.': 'お支払いは Google Play で処理されます。表示価格はストアの価格に従い、税が含まれる場合があります。隠れた料金はありません。',
   // 이용권(PAYWALL_SPEC, 11-23)
   '커리큘럼·회화 2단계 이상 전부': 'カリキュラム・会話のステージ2以上すべて',
-  '문법 3스텝 이후 · 언어감각 2급 이상': '文法ステップ3以降・言語感覚2級以上',
+  '문법 3스텝 이후 · 언어감각 S6 이상': '文法ステップ3以降・言語感覚S6以上',
   '상품을 불러오지 못했어요. 잠시 뒤 다시 시도해 주세요.': '商品を読み込めませんでした。しばらくしてからもう一度お試しください。',
   '다시 시도': '再試行',
 };
@@ -757,7 +757,7 @@ const Map<String, String> kDictZh = {
   '결제는 Google Play 에서 처리됩니다. 표시 가격은 스토어 가격을 따르며 세금이 포함될 수 있습니다. 숨은 요금은 없습니다.': '付款由 Google Play 处理。显示价格以商店为准，可能含税。没有隐藏费用。',
   // 이용권(PAYWALL_SPEC, 11-23)
   '커리큘럼·회화 2단계 이상 전부': '课程与会话第2阶段以上全部',
-  '문법 3스텝 이후 · 언어감각 2급 이상': '语法第3步以后 · 语感第2级以上',
+  '문법 3스텝 이후 · 언어감각 S6 이상': '语法第3步以后 · 语感S6以上',
   '상품을 불러오지 못했어요. 잠시 뒤 다시 시도해 주세요.': '无法加载商品，请稍后再试。',
   '다시 시도': '重试',
 };

@@ -28,6 +28,10 @@ const int kUnit = 20;
 /// 레마 절벽(누적 55/60/70/80% 첫 순위) — 앱 소개와 같은 값. R5 는 3,000위에서 끊는다.
 const List<int> kWordCliffs = [136, 218, 594, 1939];
 
+/// 화면 이름: 절벽 구간 R1~R5 → L0A·L0B·L1·L2·L3(사용자 12-01, 기준 vi 579c4b4). 내부 키는 R1~R5 그대로.
+const kCliffNames = ['L0A', 'L0B', 'L1', 'L2', 'L3'];
+String cliffLabel(String region) => region.startsWith('R') ? kCliffNames[int.parse(region.substring(1)) - 1] : region;
+
 class _WordFreqScreenState extends State<WordFreqScreen> {
   List<WordEntry> _words = [];
   List<WordEntry> _conv = [];
@@ -37,11 +41,11 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
 
   static Map<String, _Region> get _regions => {
         'ALL': _Region(tr('전체'), AppColors.sumi),
-        'R1': _Region('R1 · 1-${kWordCliffs[0]}', AppColors.beni),
-        'R2': _Region('R2 · ${kWordCliffs[0] + 1}-${kWordCliffs[1]}', AppColors.rojoLight),
-        'R3': _Region('R3 · ${kWordCliffs[1] + 1}-${kWordCliffs[2]}', AppColors.oliva),
-        'R4': _Region('R4 · ${kWordCliffs[2] + 1}-${kWordCliffs[3]}', AppColors.mar),
-        'R5': _Region('R5 · ${kWordCliffs[3] + 1}-$kWordCap', AppColors.muted),
+        'R1': _Region('${cliffLabel('R1')} · 1-${kWordCliffs[0]}', AppColors.beni),
+        'R2': _Region('${cliffLabel('R2')} · ${kWordCliffs[0] + 1}-${kWordCliffs[1]}', AppColors.rojoLight),
+        'R3': _Region('${cliffLabel('R3')} · ${kWordCliffs[1] + 1}-${kWordCliffs[2]}', AppColors.oliva),
+        'R4': _Region('${cliffLabel('R4')} · ${kWordCliffs[2] + 1}-${kWordCliffs[3]}', AppColors.mar),
+        'R5': _Region('${cliffLabel('R5')} · ${kWordCliffs[3] + 1}-$kWordCap', AppColors.muted),
         'C': _Region(tr('회화'), AppColors.lusa),
       };
 
@@ -223,7 +227,7 @@ class _UnitBlock extends StatelessWidget {
                   Container(
                     padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
                     decoration: BoxDecoration(color: region.color, borderRadius: BorderRadius.circular(2)),
-                    child: Text(first.region == 'C' ? tr('회화') : first.region,
+                    child: Text(first.region == 'C' ? tr('회화') : cliffLabel(first.region),
                         style: const TextStyle(color: AppColors.washi, fontSize: 10, fontWeight: FontWeight.w800)),
                   ),
               ],
