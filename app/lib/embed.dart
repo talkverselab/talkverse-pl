@@ -14,6 +14,7 @@ import 'data/purchase.dart';
 import 'services/achievement_service.dart';
 import 'services/learner_prefs.dart';
 import 'services/script_sync.dart';
+import 'services/usage.dart';
 
 import 'core/embed_env.dart';
 
@@ -46,6 +47,7 @@ Future<void> embedInit({bool standalone = false}) async {
   Purchase.ownStream = standalone; // 통합 앱이면 공용 결제가 구매 스트림을 넘겨준다
   await CurriculumCatalog.instance.ensureLoaded(); // 잠금 경계(무료 단계·스텝·급)도 이 JSON 에서(PAYWALL_SPEC)
   Account.load(); // 저장된 로그인 표시 + 뒤에서 토큰 갱신(기다리지 않음) — Talkverse ID, 로그인은 선택
+  Usage.init().ignore(); // 화면 열람 기록(환불 규정의 열람률) — 실패해도 앱에는 영향 없음
   // 가격표 = ~/talkverse/PRICING.md(사용자 확정 2026-11-09) — 앱 할인가(30%)·앱 정가.
   Purchase.configure('pl', const [
     Plan('lang_pl_1m', 1, 3900, listKrw: 5500),

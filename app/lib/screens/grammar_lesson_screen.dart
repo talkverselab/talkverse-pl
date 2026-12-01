@@ -6,6 +6,7 @@ import '../core/theme.dart';
 import '../services/grammar_content.dart';
 import '../services/ko_reading.dart';
 import '../services/tts_service.dart';
+import '../services/usage.dart';
 import '../widgets/spanish_decor.dart';
 import 'grammar_test_screen.dart';
 import '../core/platform.dart';
@@ -93,6 +94,7 @@ class _GrammarHubScreenState extends State<GrammarHubScreen> {
                               if (mounted) setState(() {});
                               return;
                             }
+                            Usage.step(l.number);
                             await Navigator.push(
                               context,
                               MaterialPageRoute(builder: (_) => GrammarLessonScreen(lesson: l)),

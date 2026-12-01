@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import '../core/theme.dart';
 import '../services/ko_reading.dart';
 import '../services/tts_service.dart';
+import '../services/usage.dart';
 import 'grammar_lesson_screen.dart';
 import '../core/l10n.dart';
 
@@ -38,6 +39,7 @@ class _GrammarTestScreenState extends State<GrammarTestScreen> {
   @override
   void initState() {
     super.initState();
+    Usage.step(widget.lesson.number);
     _build();
   }
 

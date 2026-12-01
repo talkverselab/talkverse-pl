@@ -12,6 +12,7 @@ import '../services/learner_prefs.dart';
 
 import '../core/theme.dart';
 import '../widgets/spanish_decor.dart';
+import '../widgets/usage_rate_tile.dart';
 import '../core/l10n.dart';
 import '../core/pane.dart';
 
@@ -96,6 +97,7 @@ class ProfileScreen extends StatelessWidget {
           _SectionTitle(tk('계정', 'Account')),
           const SizedBox(height: 8),
           const _AccountSection(),
+          const UsageRateTile(),
           const SizedBox(height: 18),
           _SectionTitle(tr('기록')),
           const SizedBox(height: 8),
@@ -330,7 +332,7 @@ class _AccountSection extends StatelessWidget {
                     )
                   : tk(
                       '2단계 이상·문법 3스텝 이후·언어감각 S6 이상을 엽니다',
-                      'Unlocks stage 2+, grammar step 3+ and sense level 2+',
+                      'Unlocks stage 2+, grammar step 3+ and sense S6+',
                     ),
               onTap: Entitlement.premium
                   ? null

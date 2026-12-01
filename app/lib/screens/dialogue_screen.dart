@@ -9,6 +9,7 @@ import '../services/dialogue_service.dart';
 import '../services/ko_reading.dart';
 import '../services/learner_prefs.dart';
 import '../services/tts_service.dart';
+import '../services/usage.dart';
 import '../widgets/episode_play_pane.dart';
 import '../widgets/polish_decor.dart';
 import 'dialogue_card_screen.dart';
@@ -205,6 +206,7 @@ class _DialogueScreenState extends State<DialogueScreen> {
   void initState() {
     super.initState();
     DialogueService.instance.setLastOpened(d.id);
+    Usage.dialogue(d.id);
   }
 
   @override

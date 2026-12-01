@@ -13,6 +13,7 @@ import '../core/prefs.dart';
 import '../core/theme.dart';
 import '../services/ko_reading.dart';
 import '../services/tts_service.dart';
+import '../services/usage.dart';
 
 /// 언어감각 익히기 — 일본어앱(빌드 96~112)에서 옮김(2026-11-18). 폴란드어 L1~L10 = 격·인칭·과거 성별·장소·상·높임·명령·이유·조건·수.
 /// (일본어앱 원 설명) 정규과정(2026-11-11 사용자 지시). L1~L10, 급마다 외울 대화 1회 + 참고(2026-11-17 전면 수정).
@@ -203,7 +204,10 @@ class _SenseLessonScreenState extends State<SenseLessonScreen> {
   void initState() {
     super.initState();
     SenseCourse.load().then((d) {
-      if (mounted) setState(() => _all = SenseCourse.flat(d));
+      if (!mounted) return;
+      final all = SenseCourse.flat(d);
+      setState(() => _all = all);
+      if (widget.index < all.length) Usage.sense('${all[widget.index].$2['id']}');
     });
   }
 
@@ -220,6 +224,13 @@ class _SenseLessonScreenState extends State<SenseLessonScreen> {
       nextIdx++;
     }
     if (nextIdx < all.length) {
+      // 다음 회가 잠긴 급이면 넘어가지 않고 결제 화면(목록과 같은 잠금)
+      final order = all.map((e) => e.$1).toSet().toList();
+      if (Entitlement.senseLevelLocked(order.indexOf(all[nextIdx].$1))) {
+        await Entitlement.showPaywall(context);
+        if (mounted) Navigator.of(context).pop();
+        return;
+      }
       Navigator.of(context).pushReplacement(
           MaterialPageRoute(builder: (_) => SenseLessonScreen(index: nextIdx)));
     } else {
