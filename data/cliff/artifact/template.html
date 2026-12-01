@@ -63,12 +63,21 @@ ul.memo li{margin-bottom:6px}
   <p class="sub">2026-12-01 · 분석만 — 앱의 구간·단원·기록 키는 그대로</p>
   <h1>폴란드어 절벽구간 분석</h1>
   <ul class="ends" id="ends"></ul>
-  <p class="sub">구간 끝 순위(기본형 빈도 순위, 문턱을 넘기 직전). 베트남어는 89 · 115 · 413 · 983 · 1,195 · 1,528.</p>
+  <p class="sub">구간 끝 순위(기본형 빈도 순위, 문턱을 넘기 직전). 자주 쓰는 기본형 5,000개를 100%로 놓은 값.</p>
 </header>
 
 <section class="note">
-  <p><strong>기본형으로 세면 L4 끝이 7,189위입니다.</strong> 구간 크기는 L0A 102 · L0B 48 · L1 880 · L2 2,697 · L3 1,292 · L4 2,170개로, 베트남어(89 · 26 · 298 · 570 · 212 · 333개)의 서너 배입니다.</p>
-  <p>구간 끝이 놓이는 전체 누적 비율(54.9 / 60.0 / 82.0 / 92.8 / 94.6 / 96.4%)은 베트남어와 같습니다. 지금 앱의 구간(136 · 218 · 594 · 1,939)은 예전 방식으로 묶은 표에서 나온 값이라 이 표와 다릅니다.</p>
+  <p><strong>자주 쓰는 기본형 5,000개를 100%로 놓고 끊었습니다.</strong> 포르투갈어와 같은 기준이고, 결과도 비슷합니다. 구간 크기는 폴란드어 82 · 34 · 544 · 1,252 · 437 · 590개, 포르투갈어 41 · 20 · 408 · 1,236 · 469 · 634개입니다.</p>
+  <p>앞서 L2가 2,697개로 나온 것은 말뭉치 전체를 100%로 놓았기 때문입니다. 분모가 달라지면 끝 순위가 크게 달라집니다.</p>
+  <div class="scroll" style="margin-top:10px"><table>
+    <thead><tr><th>100%로 놓는 것</th><th>언어</th><th>L0A</th><th>L0B</th><th>L1</th><th>L2</th><th>L3</th><th>L4</th></tr></thead>
+    <tbody>
+      <tr><td>기본형 5,000개</td><td>폴란드어</td><td>82</td><td>116</td><td>660</td><td>1,912</td><td>2,349</td><td>2,939</td></tr>
+      <tr><td>기본형 5,000개</td><td>포르투갈어</td><td>41</td><td>61</td><td>469</td><td>1,705</td><td>2,174</td><td>2,808</td></tr>
+      <tr><td>말뭉치 전체</td><td>폴란드어</td><td>102</td><td>150</td><td>1,030</td><td>3,727</td><td>5,019</td><td>7,189</td></tr>
+      <tr><td>말뭉치 전체</td><td>포르투갈어</td><td>54</td><td>82</td><td>835</td><td>3,857</td><td>표 밖</td><td>표 밖</td></tr>
+    </tbody></table></div>
+  <p class="sub" style="margin-top:8px">끝 순위. 포르투갈어 값은 포르투갈어앱 분석에서 가져왔습니다. 폴란드어 L0가 더 큰 것은 관사가 없어 맨 앞 낱말에 쏠리는 몫이 작기 때문입니다.</p>
 </section>
 
 <section>
@@ -79,9 +88,9 @@ ul.memo li{margin-bottom:6px}
 
 <section>
   <h2>누적 그래프</h2>
-  <figure><figcaption>① L0 포함 — 전체 누적</figcaption><p class="sub">전체 빈도 합을 100%로. 55%·60% 직전이 L0A·L0B 끝. 가로축은 로그 눈금.</p><div class="chart" id="c1"></div></figure>
-  <figure><figcaption>② L0 제외</figcaption><p class="sub">L0(1~150위)을 뺀 나머지를 100%로. 55% 직전이 L1 끝. 가로축은 로그 눈금.</p><div class="chart" id="c2"></div></figure>
-  <figure><figcaption>③ L0·L1 제외</figcaption><p class="sub">L0·L1(1~1,030위)을 뺀 나머지를 100%로. 60%·70%·80% 직전이 L2·L3·L4 끝.</p><div class="chart" id="c3"></div></figure>
+  <figure><figcaption>① L0 포함 — 전체 누적</figcaption><p class="sub">기본형 5,000개의 빈도 합을 100%로. 55%·60% 직전이 L0A·L0B 끝. 가로축은 로그 눈금.</p><div class="chart" id="c1"></div></figure>
+  <figure><figcaption>② L0 제외</figcaption><p class="sub">L0(1~116위)을 뺀 나머지를 100%로. 55% 직전이 L1 끝. 가로축은 로그 눈금.</p><div class="chart" id="c2"></div></figure>
+  <figure><figcaption>③ L0·L1 제외</figcaption><p class="sub">L0·L1(1~660위)을 뺀 나머지를 100%로. 60%·70%·80% 직전이 L2·L3·L4 끝.</p><div class="chart" id="c3"></div></figure>
 </section>
 
 <section>
@@ -102,7 +111,8 @@ ul.memo li{margin-bottom:6px}
     <li>낱말은 기본형(레마)으로 셉니다. 모든 어형을 형태소 사전에서 찾아 기본형으로 묶었습니다. 격·인칭·시제로 바뀐 모양은 한 낱말입니다.</li>
     <li>사전에 없는 것(외국어·오타)과 사람·땅 이름은 셈에서 뺐습니다. 뺀 몫은 전체 등장 횟수의 5.0%입니다.</li>
     <li>한 어형이 여러 기본형에 걸리면 더 자주 쓰이는 쪽으로 넣었습니다. 손으로 검수하지 않아 일부 낱말은 잘못 묶였을 수 있습니다.</li>
-    <li>첫 판(12-01 낮)은 기본형으로 묶이지 않은 어형이 뒤쪽에 그대로 세어져 끝 순위가 36,079까지 나왔습니다. 이 판이 그것을 바로잡은 것입니다.</li>
+    <li>기본형 5,000개는 사전에 있는 낱말 전체 등장 횟수의 94.6%를 덮습니다. 표의 누적 비율과 그래프는 이 5,000개의 합을 100%로 놓은 값입니다.</li>
+    <li>5,000위 밖의 낱말은 「L4 밖」으로 셉니다. 회화 낱말 가운데 5,000위 밖은 5.1%입니다.</li>
     <li>회화는 대사를 띄어 쓴 낱말로 쪼개 같은 사전으로 기본형을 찾았습니다. 한 줄은 한 턴이고, 구두점·이름 자리 표시·사람 이름은 뺐습니다.</li>
     <li>독음은 규칙으로 만든 한글 표기이고, 뜻은 앱 단어장에 있는 낱말만 채웠습니다.</li>
   </ul>
@@ -118,9 +128,9 @@ document.getElementById('ends').innerHTML=D.table.map(r=>`<li><span>${r.level} �
 document.getElementById('meta').textContent=`${D.eps}편 · ${N(D.turns)}줄 · 낱말 ${N(D.tokens)}개 기준 (L4 밖 낱말 ${D.outside}%)`;
 
 document.getElementById('tbl').innerHTML=
- '<thead><tr><th>구간</th><th>빈도 순위</th><th>낱말 수</th><th>덮는 몫</th><th>전체 누적</th><th>낱말 100개당</th><th>회화에서 아는 낱말(누적)</th><th>통째로 읽히는 줄(누적)</th></tr></thead><tbody>'+
+ '<thead><tr><th>구간</th><th>빈도 순위</th><th>낱말 수</th><th>덮는 몫</th><th>누적(5,000개 기준)</th><th>낱말 100개당</th><th>회화에서 아는 낱말(누적)</th><th>통째로 읽히는 줄(누적)</th></tr></thead><tbody>'+
  D.table.map(r=>`<tr><td>${r.level}</td><td>${N(r.frm)}~${N(r.to)}</td><td>${N(r.words)}</td><td>${r.share.toFixed(2)}%p</td><td>${r.cum.toFixed(1)}%</td><td>${r.per100<0.1?r.per100.toFixed(3):r.per100.toFixed(2)}%p</td><td>${r.known}%</td><td>${r.lines}%</td></tr>`).join('')+
- `<tr class="out"><td>L4 밖</td><td>${N(D.ends[5]+1)}~</td><td>—</td><td>${(100-D.table[5].cum).toFixed(2)}%p</td><td>100%</td><td>—</td><td>100%</td><td>100%</td></tr></tbody>`;
+ `<tr class="out"><td>L4 밖</td><td>${N(D.ends[5]+1)}~5,000</td><td>—</td><td>${(100-D.table[5].cum).toFixed(2)}%p</td><td>100%</td><td>—</td><td>100%</td><td>100%</td></tr></tbody>`;
 
 function chart(id,pts,cuts,targets,log){
   const host=document.getElementById(id),W=720,H=300,m={l:44,r:16,t:34,b:34};
@@ -167,7 +177,7 @@ chart('c3',D.curves.noL01,[3,4,5].map(cut),[60,70,80],false);
 
 document.getElementById('bars').innerHTML=D.table.map(r=>`<span class="lv">${r.level}</span><div class="track"><div class="fill" style="width:${r.holds}%"></div></div><span class="v">${r.holds}% <small>(${N(r.held)}/${N(r.words)})</small></span>`).join('');
 
-fetch('lists.json?v=2').then(r=>r.json()).then(L=>{
+fetch('lists.json?v=3').then(r=>r.json()).then(L=>{
   document.getElementById('lists').innerHTML=L.map(g=>`<details><summary>${g.level} <small>· ${N(g.total)}개${g.words.length<g.total?` 중 앞 ${N(g.words.length)}개`:''}</small></summary><div class="words"><table><thead><tr><th>순위</th><th>낱말</th><th>독음</th><th>뜻</th><th>회화</th></tr></thead><tbody>${g.words.map(w=>`<tr><td>${N(w[0])}</td><td class="w" lang="pl">${w[1]}</td><td>${w[2]}</td><td>${w[3]}</td><td class="in">${w[4]?'●':''}</td></tr>`).join('')}</tbody></table></div></details>`).join('');
 }).catch(()=>{document.getElementById('lists').innerHTML='<p class="sub">낱말 목록을 불러오지 못했습니다. 페이지를 새로 고쳐 주세요.</p>'});
 </script>
