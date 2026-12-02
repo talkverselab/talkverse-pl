@@ -1,528 +1,626 @@
 {
  "L1-b1-1": {
   "notes": [
-   "남성 화자판에서는 상대도 남자라 동성 사이의 로맨스가 됩니다(내용은 그대로 둠)."
+   "6턴: 「Rusz się」(좀 움직여)는 퉁명스러워 고침.",
+   "여성 화자판에서는 상대도 여자입니다(내용은 그대로 둠)."
   ],
-  "title": "카페에서 도둑맞은 마음",
-  "scene": "카페에서 만난 뒤, 언어교류 앱에서 쿠바와 주고받는 메시지"
+  "title": "비 온 뒤 대문 앞",
+  "scene": "비가 그친 밤, 카지미에시의 집 앞에서 조시아와 메신저",
+  "fix": {
+   "1": {
+    "ko": "조시아, 이 빗소리 들려?"
+   },
+   "6": {
+    "pl": "Rozejrzyj się, jestem tuż obok.",
+    "ko": "둘러봐, 나 바로 옆에 있어.",
+    "note": "rozejrzeć się = 둘러보다"
+   }
+  }
  },
  "L1-b1-2": {
-  "notes": [],
-  "title": "사진 아래 수상한 댓글",
-  "scene": "크라쿠프 광장에서 찍은 사진에 주지아가 SNS 댓글을 단다"
+  "notes": [
+   "남성 화자판에서는 상대도 남자입니다(내용은 그대로 둠)."
+  ],
+  "title": "심야 기차",
+  "scene": "언어교류 앱 채팅 — 마테우시가 밤 기차를 기다린다"
  },
  "L1-b1-3": {
-  "notes": [],
-  "title": "채팅방의 헛소동",
-  "scene": "랜덤 챗방에서 만난 상대가 알고 보니 이웃 마테우시"
+  "notes": [
+   "5턴: 상대가 클라라(여자)라 여성판에서도 「taka złośliwa」. 6턴: 여성판 「sama」.",
+   "여성 화자판에서는 상대도 여자입니다(내용은 그대로 둠)."
+  ],
+  "title": "카페에 두고 온 목도리",
+  "scene": "카페에서 만난 뒤 언어교류 앱에서 클라라와",
+  "fix": {
+   "5": {
+    "pl_f": ""
+   },
+   "6": {
+    "pl_f": "Przyjdź po niego sama."
+   }
+  }
  },
  "L1-b1-4": {
   "notes": [
-   "7턴 메모가 대사와 맞지 않아 바꿈."
+   "여성 화자판에서는 상대도 여자입니다(내용은 그대로 둠)."
   ],
-  "title": "누가 상사게?",
-  "scene": "새 직장 첫 출근 전에 마야와 주고받는 문자",
-  "fix": {
-   "7": {
-    "note": "trzymać kciuki = 행운을 빌다"
-   }
-  }
+  "title": "마지막 한 조각",
+  "scene": "저녁에 만나기 전 마야와 채팅"
  },
  "L1-b1-5": {
   "notes": [
-   "2턴: 말하는 사람이 바르텍(남자)이라 여성판에서도 kazałem 이 맞음.",
-   "7·8턴 메모에 Gemini 의 작업 설명이 섞여 있어 바꿈."
+   "1턴: 상대가 토멕(남자)이라 여성판에서도 「Dotarłeś」.",
+   "남성 화자판에서는 상대도 남자입니다(내용은 그대로 둠)."
   ],
-  "title": "사라진 반지 소동",
-  "scene": "결혼식 직전에 바르텍과 주고받는 급한 메시지",
+  "title": "늦은 밤 귀갓길",
+  "scene": "같이 놀고 헤어진 뒤 토멕과 메신저",
   "fix": {
-   "2": {
-    "pl_f": "Co?! Jak to zgubiłaś?! Przecież rano kazałem ci trzymać je w kieszeni!"
-   },
-   "7": {
-    "note": "coś twardego = 뭔가 딱딱한 것"
-   },
-   "8": {
-    "note": "następnym razem = 다음번에"
-   }
-  }
- },
- "L1-b2-1": {
-  "notes": [],
-  "title": "옆방의 그 사람"
- },
- "L1-b2-2": {
-  "notes": [],
-  "title": "수상한 강아지"
- },
- "L1-b2-3": {
-  "notes": [],
-  "title": "사무실의 커피"
- },
- "L1-b2-4": {
-  "notes": [
-   "여성 화자판에서는 상대도 여자라 동성 사이의 로맨스가 됩니다(내용은 그대로 둠)."
-  ],
-  "title": "잃어버린 우산"
- },
- "L1-b2-5": {
-  "notes": [],
-  "title": "늦어진 기차"
- },
- "L1-b3-1": {
-  "notes": []
- },
- "L1-b3-2": {
-  "notes": []
- },
- "L1-b3-3": {
-  "notes": [
-   "5·8턴: 상대가 조시아(여자)인데 남성형(panie agencie, chciałem)으로 되어 있어 고침.",
-   "3턴 뜻의 「왕(여왕)」을 정리."
-  ],
-  "fix": {
-   "3": {
-    "ko": "하하, 멋진 농담이네! 그럼 난 폴란드 임금이고 지금 성에서 저녁 먹는 중이야."
-   },
-   "5": {
-    "pl": "Dobra, pani agentko, jaka jest moja rola? Mam stworzyć dla ciebie nowy plan?"
-   },
-   "8": {
-    "pl": "Chyba tak! Od dawna chciałam poznać kogoś z Korei, ale to niesamowite!",
+   "1": {
     "pl_f": ""
    }
   }
  },
+ "L1-b2-1": {
+  "notes": [
+   "3턴: 채팅이라 얼굴이 안 보이는데 「피곤해 보여」라고 해서 고침.",
+   "여성 화자판에서는 상대도 여자입니다(내용은 그대로 둠)."
+  ],
+  "fix": {
+   "3": {
+    "pl": "Chyba jesteś zmęczona.",
+    "ko": "피곤한가 보네."
+   }
+  }
+ },
+ "L1-b2-2": {
+  "notes": [
+   "2턴: 상대가 카밀(남자)이라 여성판에서도 「Zostałem」.",
+   "남성 화자판에서는 상대도 남자입니다(내용은 그대로 둠)."
+  ],
+  "fix": {
+   "2": {
+    "pl_f": ""
+   }
+  }
+ },
+ "L1-b2-3": {
+  "notes": [
+   "6턴: 여성판 「taka miła」.",
+   "여성 화자판에서는 상대도 여자입니다(내용은 그대로 둠)."
+  ],
+  "fix": {
+   "6": {
+    "pl_f": "Nagle zrobiłaś się taka miła."
+   }
+  }
+ },
+ "L1-b2-4": {
+  "notes": [
+   "4턴: 남녀가 섞이면 「rozmawialiśmy」라 여성판도 같음.",
+   "남성 화자판에서는 상대도 남자입니다(내용은 그대로 둠)."
+  ],
+  "fix": {
+   "4": {
+    "pl_f": ""
+   }
+  }
+ },
+ "L1-b2-5": {
+  "notes": [
+   "여성 화자판에서는 상대도 여자입니다(내용은 그대로 둠)."
+  ]
+ },
+ "L1-b3-1": {
+  "notes": [
+   "여성 화자판에서는 상대도 여자입니다(내용은 그대로 둠)."
+  ]
+ },
+ "L1-b3-2": {
+  "notes": [
+   "남성 화자판에서는 상대도 남자입니다(내용은 그대로 둠)."
+  ]
+ },
+ "L1-b3-3": {
+  "notes": [
+   "여성 화자판에서는 상대도 여자입니다(내용은 그대로 둠)."
+  ]
+ },
  "L1-b3-4": {
   "notes": [
-   "남성 화자판에서는 상대도 남자라 동성 사이의 로맨스가 됩니다(내용은 그대로 둠)."
+   "남성 화자판에서는 상대도 남자입니다(내용은 그대로 둠)."
   ]
  },
  "L1-b3-5": {
   "notes": [
-   "3턴: 딱딱한 문어체라 구어로 고침."
+   "1턴: 상대가 나탈리아(여자)라 두 판 모두 「gotowa」.",
+   "여성 화자판에서는 상대도 여자입니다(내용은 그대로 둠)."
   ],
   "fix": {
-   "3": {
-    "pl": "Mnie też jest ciężko. Ale mam nadzieję, że szybko znowu pogadamy.",
-    "ko": "나도 힘들어. 그래도 곧 다시 얘기할 수 있으면 좋겠어."
+   "1": {
+    "pl": "Jesteś już gotowa do wyjścia?",
+    "pl_f": ""
    }
   }
  },
  "L1-b4-1": {
   "notes": [
-   "6턴: 칭찬에 대한 답으로 「Nie ma sprawy」는 어색해서 고침."
+   "6턴: 어색한 문장을 고침.",
+   "남성 화자판에서는 상대도 남자입니다(내용은 그대로 둠)."
   ],
   "fix": {
    "6": {
-    "pl": "Miło mi! Skoro tak mówisz, to dziś masz ją na mój koszt.",
-    "ko": "기분 좋네! 그렇게 말해 주니 오늘 커피는 내가 살게.",
-    "note": "na mój koszt = 내가 낼게"
+    "pl": "Na tym, które lubię.",
+    "ko": "내가 좋아하는 그 사진에서."
    }
   }
  },
  "L1-b4-2": {
   "notes": [
-   "2·8턴: 남성판인데 John 에게 여성형(wzięłaś, zmarzła)으로 말하고 있어 남성판만 고침.",
-   "여성 화자판에서는 상대도 여자라 동성 사이의 로맨스가 됩니다(내용은 그대로 둠)."
+   "8턴: 존은 카페에 없는데 「여기 더 있어」라고 해서 고침.",
+   "여성 화자판에서는 상대도 여자입니다(내용은 그대로 둠)."
   ],
   "fix": {
-   "2": {
-    "pl": "O nie, dlaczego nie wziąłeś parasola, skoro rano było widać chmury?",
-    "pl_f": "O nie, dlaczego nie wzięłaś parasola, skoro rano było widać chmury?"
-   },
    "8": {
-    "pl": "Może trochę tak, ale chodź bliżej, bo nie chcę, żebyś zmarzł.",
-    "pl_f": "Może trochę tak, ale chodź bliżej, bo nie chcę, żebyś zmarzła."
+    "pl": "To przyjdź tu do mnie.",
+    "ko": "그럼 여기로 와."
    }
   }
  },
  "L1-b4-3": {
   "notes": [
-   "3·5턴: 여성판에 남성형(myślałem, użyłem)이 그대로 남아 있어 고침."
+   "5턴: 어색한 문장을 고침.",
+   "남성 화자판에서는 상대도 남자입니다(내용은 그대로 둠)."
   ],
   "fix": {
-   "3": {
-    "pl_f": "Dzięki za szybką pomoc, bo już myślałam, że spędzę noc na podłodze."
-   },
    "5": {
-    "pl_f": "Czekaj, drzwi nagle się otworzyły, choć w ogóle nie użyłam klucza."
+    "pl": "Tobie to łatwo przychodzi.",
+    "ko": "넌 쉽게 하네.",
+    "note": "łatwo przychodzi = 쉽게 되다"
    }
   }
  },
  "L1-b4-4": {
   "notes": [
-   "1턴: 이야기 속 주인공의 성별까지 바꾼 여성판은 2턴(「그의 목표」)과 안 맞아 남성판과 같게 함.",
-   "4턴: 「살인」 대신 「수수께끼」로(12세 기준)."
-  ],
-  "fix": {
-   "1": {
-    "pl_f": ""
-   },
-   "4": {
-    "pl": "O, to trochę jak zagadka w zamkniętym pokoju, tylko w nowej wersji.",
-    "ko": "오, 밀실 미스터리 같은 느낌인데, 새로운 버전이네."
-   }
-  }
+   "여성 화자판에서는 상대도 여자입니다(내용은 그대로 둠)."
+  ]
  },
  "L1-b4-5": {
   "notes": [
-   "2턴: 상대가 다비트(남자)인데 여성형(musiałam)이라 고침.",
-   "8턴: 여성판에서 Stella 에게 남성형(wiedział)으로 말해 고침.",
-   "남성 화자판에서는 상대도 남자라 동성 사이의 로맨스가 됩니다(내용은 그대로 둠)."
+   "6턴: 뜻이 안 통해 고침.",
+   "남성 화자판에서는 상대도 남자입니다(내용은 그대로 둠)."
   ],
   "fix": {
-   "2": {
-    "pl": "Przepraszam, trochę się spóźnię, bo musiałem załatwić ważną sprawę."
-   },
-   "8": {
-    "pl_f": "Chcę, żebyś wiedziała, że ten związek to najlepsze, co mnie spotkało."
+   "6": {
+    "pl": "Będę pisać codziennie.",
+    "ko": "매일 문자할게.",
+    "note": "codziennie = 매일"
    }
   }
  },
  "L2-b1-1": {
   "notes": [
-   "1턴: 맥주 주문을 「시원한 마실 것」으로(12세 기준).",
-   "4턴: 딱딱한 표현을 구어로. 9턴: 동사 상(obiecywać → obiecać).",
-   "남성 화자판에서는 상대도 남자라 동성 사이의 로맨스가 됩니다(내용은 그대로 둠)."
+   "1턴: 상대가 마야(여자)라 두 판 모두 「Chciałabyś」. 7·10턴: 여성판 꼴 추가.",
+   "여성 화자판에서는 상대도 여자입니다(내용은 그대로 둠)."
   ],
   "fix": {
    "1": {
-    "pl": "Hej Bartek, jesteś już? Mam zamiar zamówić nam coś zimnego do picia, bo strasznie tu gorąco.",
-    "ko": "안녕 바르텍, 벌써 왔어? 여기 너무 더워서 시원한 마실 것 좀 시키려고 해."
+    "pl": "Chciałabyś wpaść ze mną na kawę w piątek?",
+    "pl_f": ""
    },
-   "4": {
-    "pl": "Nie ma potrzeby, mam zapasowy klucz u siostry, a teraz czekam już tylko na nasz wspólny wieczór."
+   "3": {
+    "pl": "Wybierzemy jakieś spokojne miejsce, gdzie można pogadać?"
    },
-   "9": {
-    "pl": "Okej, przekonałeś mnie! Ale najpierw musisz mi obiecać, że po wszystkim odprowadzisz mnie na przystanek."
+   "7": {
+    "pl_f": "Nie obiecuję, bo bywam trochę szalona przed weekendem."
+   },
+   "10": {
+    "pl_f": "Tylko tyle, żebyś przyszła i nie zgubiła adresu."
    }
   }
  },
  "L2-b1-2": {
   "notes": [
-   "1턴: 어색한 문장을 고침. 4턴: 옛말투(czyż) 정리. 8턴: 동사 상.",
-   "여성 화자판에서는 상대도 여자라 동성 사이의 로맨스가 됩니다(내용은 그대로 둠)."
+   "1턴: 여성판 칸에 깨진 글자가 섞여 있어 고침. 3·7턴: 여성판 꼴.",
+   "남성 화자판에서는 상대도 남자입니다(내용은 그대로 둠)."
   ],
   "fix": {
    "1": {
-    "pl": "Wreszcie jesteś! Czekam tu od godziny i myślałam, że już w ogóle się nie odezwiesz.",
-    "ko": "드디어 왔네! 한 시간째 기다렸어. 이제 연락도 안 할 줄 알았다고."
+    "pl_f": "Nie śpisz jeszcze? Myślałam o naszej rozmowie."
    },
-   "4": {
-    "pl": "Wiem, że jestem winny, ale czy nie możemy zacząć tego wieczoru jeszcze raz od początku?",
-    "pl_f": "Wiem, że jestem winna, ale czy nie możemy zacząć tego wieczoru jeszcze raz od początku?"
+   "3": {
+    "pl_f": "Bo wszyscy pewnie już śpią, oprócz nas dwojga."
    },
-   "8": {
-    "pl": "Obiecać to za mało, od jutra zawsze noszę przy sobie ładowarkę, słowo honoru!"
+   "7": {
+    "pl_f": "Gdybyś był bliżej, zrobiłabym ci herbatę i zniknęła."
    }
   }
  },
  "L2-b1-3": {
   "notes": [
-   "8턴: 여성판 격 오류(zwykłego koleżanki → zwykłej koleżanki).",
-   "여성 화자판에서는 상대도 여자라 동성 사이의 로맨스가 됩니다(내용은 그대로 둠)."
+   "상대가 조피아(여자)인데 4·10·11턴이 남성형이라 고침. 1턴 오타(Bola → Bolą).",
+   "여성 화자판에서는 상대도 여자입니다(내용은 그대로 둠)."
   ],
   "fix": {
-   "8": {
-    "pl_f": "Przy tobie wszystko zaczyna się we mnie zmieniać i nie potrafię już dłużej udawać zwykłej koleżanki."
+   "1": {
+    "pl": "Usiądziemy na chwilę? Bolą mnie już trochę nogi."
+   },
+   "4": {
+    "pl": "Tylko przy tobie tak mam, normalnie jestem zabiegana."
+   },
+   "10": {
+    "pl": "Nie żartujesz? Przecież nie jestem żadną bohaterką."
+   },
+   "11": {
+    "pl": "Nie potrzebuję bohaterki, wystarczy mi taka, jaka jesteś."
    }
   }
  },
  "L2-b1-4": {
   "notes": [
-   "이 편은 「야쿠프가 좋아하는 여자 친구 = 학습자」라 남성판에서 말이 안 맞았음(여자 친구라고 해 놓고 John 을 부름). 4·5·10·11턴을 성별이 드러나지 않는 말로 고쳐 두 판 모두 맞게 함.",
-   "12턴: 가벼운 욕(cholerny)을 뺌.",
-   "남성 화자판에서는 상대도 남자라 동성 사이의 로맨스가 됩니다(내용은 그대로 둠)."
+   "2·11턴: 상대가 토마시(남자)라 여성판에서도 남성형. 3턴: 어색한 표현. 5·7턴: 여성판 꼴.",
+   "남성 화자판에서는 상대도 남자입니다(내용은 그대로 둠)."
   ],
   "fix": {
-   "4": {
-    "pl": "O proszę, wielki twardziel wreszcie wpadł! Opowiadaj szybko, kto to taki.",
-    "ko": "어머, 그 대단한 강심장이 드디어 빠졌네! 빨리 말해 봐, 누군데."
+   "2": {
+    "pl_f": ""
+   },
+   "3": {
+    "pl": "Nie miałem złych zamiarów, naprawdę się pomyliłem.",
+    "pl_f": "Nie miałam złych zamiarów, naprawdę się pomyliłam."
    },
    "5": {
-    "pl": "Problem w tym, że to ktoś bardzo mi bliski i boję się, że stracę szacunek tej osoby oraz przyjaźń.",
-    "ko": "문제는 그 사람이 나랑 아주 가까운 사이라서, 존중도 우정도 잃을까 봐 겁난다는 거야."
+    "pl_f": "I tak czuję się okropnie, że zmarnowałam twój czas."
    },
-   "10": {
-    "pl": "Brzmi super! A tak w ogóle, kto to jest z naszej grupy, znam tę osobę?",
-    "ko": "좋은데! 그런데 우리 그룹의 누구야, 나도 아는 사람이야?"
+   "7": {
+    "pl_f": "Gdybym nie przyszła wcale, pewnie byś wybaczył?"
    },
    "11": {
-    "pl": "Znasz tę osobę bardzo dobrze, bo właśnie z nią piszę... Bądź gotowy o dziewiętnastej pod Ratuszem!",
-    "pl_f": "Znasz tę osobę bardzo dobrze, bo właśnie z nią piszę... Bądź gotowa o dziewiętnastej pod Ratuszem!",
-    "ko": "아주 잘 아는 사람이지, 지금 그 사람이랑 문자하고 있거든... 저녁 7시에 시청 탑 앞으로 나와!"
-   },
-   "12": {
-    "pl": "Co takiego?! Ty żartownisiu, serce mi stanęło... Okej, będę na pewno!",
-    "ko": "뭐라고?! 이 장난꾸러기, 심장 멎는 줄 알았네... 알았어, 꼭 갈게!"
+    "pl_f": ""
    }
   }
  },
  "L2-b1-5": {
   "notes": [
-   "여성 화자판에서는 상대도 여자라 동성 사이의 로맨스가 됩니다(내용은 그대로 둠)."
-  ]
+   "좋아하는 상대가 남자(chłopak)인 이야기라 남성 화자판에서는 John 이 남자를 좋아하는 내용이 됩니다. 9턴: 남성판은 「어린 소년처럼」으로."
+  ],
+  "fix": {
+   "9": {
+    "pl": "Czasem czuję się przy nim jak mały chłopiec.",
+    "pl_f": "Czasem czuję się przy nim jak mała dziewczynka."
+   }
+  }
  },
  "L2-b2-1": {
   "notes": [
-   "4·8턴: 어색한 표현(「내 뇌가 생각했다」, 「2초 거리」)을 자연스럽게.",
-   "남성 화자판에서는 상대도 남자라 동성 사이의 로맨스가 됩니다(내용은 그대로 둠)."
+   "상대가 조피아(여자)인데 2턴이 남성형, 1턴은 누가 기다렸는지가 뒤바뀌어 있어 고침. 7·8턴: 어색한 표현.",
+   "여성 화자판에서는 상대도 여자입니다(내용은 그대로 둠)."
   ],
+  "title": "해 진 뒤의 대화",
+  "scene": "카지미에시의 카페에서 조피아와",
   "fix": {
-   "4": {
-    "pl": "Nigdy w życiu! Cały dzień myślałem tylko o tobie.",
-    "ko": "절대 아니지! 하루 종일 네 생각만 했어."
+   "1": {
+    "pl": "Zofia, naprawdę nie musiałaś czekać na mnie pod tym oknem.",
+    "ko": "조피아, 그 창문 밑에서 날 기다릴 필요까지는 없었는데."
+   },
+   "2": {
+    "pl": "Ale chciałam, żebyś nie szedł sam w nocy.",
+    "pl_f": "Ale chciałam, żebyś nie szła sama w nocy."
+   },
+   "7": {
+    "pl": "Może wolę trzymać coś dla siebie, na przykład to, co teraz myślę.",
+    "ko": "어쩌면 혼자만 간직하고 싶은 게 있을지도. 예를 들면 지금 내 생각 같은 거."
    },
    "8": {
-    "pl": "Obiecuję, że będziesz zachwycony! To tylko dwa kroki stąd, blisko rzeki.",
-    "pl_f": "Obiecuję, że będziesz zachwycona! To tylko dwa kroki stąd, blisko rzeki.",
-    "ko": "분명 마음에 들 거야! 여기서 엎어지면 코 닿을 데야, 강 근처."
+    "pl": "Słodki powód, ale za chwilę zamkną tę kawiarnię i wyjdziemy."
    }
   }
  },
  "L2-b2-2": {
   "notes": [
-   "1턴: 상대가 마야(여자)인데 남성판에서 남성형(odpowiedziałeś)으로 물어 고침.",
-   "여성 화자판에서는 상대도 여자라 동성 사이의 로맨스가 됩니다(내용은 그대로 둠)."
+   "남성 화자판에서는 상대도 남자입니다(내용은 그대로 둠)."
   ],
-  "fix": {
-   "1": {
-    "pl": "Maja, czekam tu już pół godziny! Dlaczego nie odpowiedziałaś na moją wiadomość?",
-    "pl_f": ""
-   }
-  }
+  "title": "첫 데이트",
+  "scene": "시내에서 만나기 전 마레크와 메신저"
  },
  "L2-b2-3": {
   "notes": [
-   "1턴: 상대가 필리프(남자)인데 여성판에서 여성형(przyszłaś)으로 되어 있어 고침.",
-   "남성 화자판에서는 상대도 남자라 동성 사이의 로맨스가 됩니다(내용은 그대로 둠)."
+   "상대가 나탈리아(여자)인데 남성판에서 7·8·10턴이 남성형이라 고침.",
+   "여성 화자판에서는 상대도 여자입니다(내용은 그대로 둠)."
   ],
+  "title": "조용한 고백",
+  "scene": "산책 뒤 비스와 강변 벤치에서 나탈리아와",
   "fix": {
-   "1": {
+   "7": {
+    "pl": "Powiedziałaś to tak prosto, że na chwilę zabrakło mi słów.",
     "pl_f": ""
+   },
+   "8": {
+    "pl": "Nie chciałam cię zmuszać do żadnej szybkiej odpowiedzi.",
+    "pl_f": ""
+   },
+   "10": {
+    "pl": "Gdybyś chciał spróbować razem, byłabym naprawdę szczęśliwa.",
+    "pl_f": "Gdybyś chciała spróbować razem, byłabym naprawdę szczęśliwa."
    }
   }
  },
  "L2-b2-4": {
   "notes": [
-   "10턴: 여성판에서는 둘 다 여자라 「przyjaciółkami」.",
-   "여성 화자판에서는 상대도 여자라 동성 사이의 로맨스가 됩니다(내용은 그대로 둠)."
+   "9턴: 상대가 토마시(남자)라 여성판에서도 「zamknąłeś」. 2·3턴: 여성판 꼴.",
+   "남성 화자판에서는 상대도 남자입니다(내용은 그대로 둠)."
   ],
+  "title": "말 한마디의 오해",
+  "scene": "저녁에 만난 뒤 토마시와 통화",
   "fix": {
-   "10": {
-    "pl_f": "Żartujesz sobie ze mnie?! Przecież my jesteśmy tylko najlepszymi przyjaciółkami!"
+   "2": {
+    "pl_f": "Ale zabrzmiało to tak, jakbyś w ogóle mi nie ufała."
+   },
+   "3": {
+    "pl_f": "To był błąd z mojej strony, źle dobrałam słowa."
+   },
+   "9": {
+    "pl_f": ""
    }
   }
  },
  "L2-b2-5": {
-  "notes": [
-   "남성 화자판에서는 상대도 남자라 동성 사이의 로맨스가 됩니다(내용은 그대로 둠)."
-  ]
+  "notes": [],
+  "title": "마음 이야기",
+  "scene": "카롤리나와 채팅으로 좋아하는 사람 이야기를 한다"
  },
  "L2-b3-1": {
   "notes": [
-   "9턴: 여성판 칸에 Gemini 의 고쳐 쓰던 흔적이 들어가 있어 지움(남성판과 같음).",
-   "남성 화자판에서는 상대도 남자라 동성 사이의 로맨스가 됩니다(내용은 그대로 둠)."
+   "9턴: 여성판 「świetna」.",
+   "여성 화자판에서는 상대도 여자입니다(내용은 그대로 둠)."
   ],
   "fix": {
    "9": {
-    "pl_f": ""
+    "pl_f": "W pracy jestem świetna, ale tu trudno o spokój."
    }
   }
  },
  "L2-b3-2": {
   "notes": [
-   "10턴 메모에 Gemini 의 작업 설명이 섞여 있어 바꿈.",
-   "여성 화자판에서는 상대도 여자라 동성 사이의 로맨스가 됩니다(내용은 그대로 둠)."
+   "상대가 다비트(남자)인데 4·10턴이 여성형이라 고침. 6턴: 「길 건너 호텔로 들어가자」는 12세 기준에 맞지 않아 서점으로 바꿈. 1·5턴: 어색한 낱말.",
+   "남성 화자판에서는 상대도 남자입니다(내용은 그대로 둠)."
   ],
   "fix": {
+   "1": {
+    "pl": "Będę na miejscu około szóstej, jeśli pociąg nie stanie."
+   },
+   "4": {
+    "pl": "Lubię planować. Wymyśliłem mały spacer przed kolacją."
+   },
+   "5": {
+    "pl": "A jeśli będzie padać? Zajmiemy wolny stolik w kawiarni."
+   },
+   "6": {
+    "pl": "Albo schowamy się w małej księgarni po drugiej stronie ulicy.",
+    "ko": "아니면 길 건너 작은 서점에 숨어도 되고.",
+    "note": "księgarnia = 서점"
+   },
    "10": {
-    "note": "blisko = 가까이"
+    "pl": "Nie waż się. Już wybrałem twój ulubiony stolik."
    }
   }
  },
  "L2-b3-3": {
   "notes": [
-   "6턴: 남성판과 여성판이 뒤바뀌어 있었음(John 에게 przyjaciółką). 바로잡음.",
-   "3턴 메모 정리.",
-   "남성 화자판에서는 상대도 남자라 동성 사이의 로맨스가 됩니다(내용은 그대로 둠)."
+   "2턴: 여성판 「przyszłaś」.",
+   "여성 화자판에서는 상대도 여자입니다(내용은 그대로 둠)."
   ],
   "fix": {
-   "3": {
-    "note": "żartować = 농담하다"
-   },
-   "6": {
-    "pl": "Zakochałem się w tobie. Jesteś dla mnie kimś więcej niż tylko przyjacielem, jesteś kimś naprawdę wyjątkowym.",
-    "pl_f": "Zakochałem się w tobie. Jesteś dla mnie kimś więcej niż tylko przyjaciółką, jesteś kimś naprawdę wyjątkowym."
+   "2": {
+    "pl_f": "Ładne, ale przestałam patrzeć w górę, odkąd przyszłaś."
    }
   }
  },
  "L2-b3-4": {
   "notes": [
-   "11턴: 뜻이 안 통하는 표현(「연극 같다」)을 고침.",
-   "여성 화자판에서는 상대도 여자라 동성 사이의 로맨스가 됩니다(내용은 그대로 둠)."
+   "10턴: 상대가 카츠페르(남자)인데 여성형이라 고침.",
+   "남성 화자판에서는 상대도 남자입니다(내용은 그대로 둠)."
   ],
   "fix": {
-   "11": {
-    "pl": "Niespodziankę? Po takim ciężkim dniu to brzmi jak cud!",
-    "ko": "깜짝 선물? 이렇게 힘든 하루 끝에 그건 기적 같은 소리네!"
+   "10": {
+    "pl": "Masz rację. Może trochę przesadziłem ze złością."
    }
   }
  },
  "L2-b3-5": {
   "notes": [
-   "12턴: 여성판에서 Stella 에게 남성형(przyjacielem)으로 말해 고침."
+   "4턴: 「Lubię to」가 맥락에 안 맞아 고침."
   ],
   "fix": {
-   "12": {
-    "pl_f": "Dzięki, {name}! Jesteś najlepszą przyjaciółką, jaką można sobie wymarzyć!"
+   "4": {
+    "pl": "To nie brak słów, tylko lekkie napięcie. To dobry znak.",
+    "ko": "그건 말이 모자란 게 아니라 살짝 긴장한 거야. 좋은 신호지."
    }
   }
  },
  "L2-b4-1": {
   "notes": [
-   "1턴: 부탁하는 말의 동사 상(otwierasz → otworzysz).",
-   "여성 화자판에서는 상대도 여자라 동성 사이의 로맨스가 됩니다(내용은 그대로 둠)."
-  ],
-  "fix": {
-   "1": {
-    "pl": "Cześć Zosia, otworzysz drzwi, proszę? Zgubiłem klucz do naszego mieszkania i nie mam gdzie spać.",
-    "pl_f": "Cześć Zosia, otworzysz drzwi, proszę? Zgubiłam klucz do naszego mieszkania i nie mam gdzie spać."
-   }
-  }
+   "여성 화자판에서는 상대도 여자입니다(내용은 그대로 둠)."
+  ]
  },
  "L2-b4-2": {
   "notes": [
-   "9턴: 상대가 쿠바(남자)인데 여성판에서 여성형(rozmawiałaś)으로 되어 있어 고침.",
-   "남성 화자판에서는 상대도 남자라 동성 사이의 로맨스가 됩니다(내용은 그대로 둠)."
+   "2턴: 여성판 「pierwsza」.",
+   "남성 화자판에서는 상대도 남자입니다(내용은 그대로 둠)."
   ],
   "fix": {
-   "9": {
-    "pl_f": ""
+   "2": {
+    "pl_f": "Wręcz przeciwnie, jesteś pierwsza."
    }
   }
  },
  "L2-b4-3": {
   "notes": [
-   "12턴: 말하는 사람이 마야(여자)라 두 판 모두 「twoja osobista lekarka」.",
-   "여성 화자판에서는 상대도 여자라 동성 사이의 로맨스가 됩니다(내용은 그대로 둠)."
-  ],
-  "fix": {
-   "12": {
-    "pl": "Zaryzykuję, {name}, w końcu jako twoja osobista lekarka mam wszystko pod kontrolą!",
-    "pl_f": ""
-   }
-  }
+   "여성 화자판에서는 상대도 여자입니다(내용은 그대로 둠)."
+  ]
  },
  "L2-b4-4": {
   "notes": [
-   "남성 화자판에서는 상대도 남자라 동성 사이의 로맨스가 됩니다(내용은 그대로 둠)."
-  ]
+   "11턴: 문법(się 빠짐).",
+   "남성 화자판에서는 상대도 남자입니다(내용은 그대로 둠)."
+  ],
+  "fix": {
+   "11": {
+    "pl": "Zapamiętam to. Następnym razem się nie pomylę."
+   }
+  }
  },
  "L2-b4-5": {
-  "notes": [
-   "남성 화자판에서는 John 이 남자 동기를 좋아하는 이야기가 됩니다(내용은 그대로 둠)."
-  ]
+  "notes": []
  },
  "L2-b5-1": {
   "notes": [
-   "5턴: 여성판 앞부분(「Prezent dla mnie?」)이 잘려 있어 남성판과 같게 함.",
-   "남성 화자판에서는 상대도 남자라 동성 사이의 로맨스가 됩니다(내용은 그대로 둠)."
+   "3턴: 누가 들어왔는지가 뒤섞여 있어 고침.",
+   "여성 화자판에서는 상대도 여자입니다(내용은 그대로 둠)."
   ],
   "fix": {
-   "5": {
-    "pl_f": ""
+   "3": {
+    "pl": "Zauważyłem cię od razu, jak wszedłem do środka.",
+    "pl_f": "Zauważyłam cię od razu, jak weszłam do środka.",
+    "ko": "들어오자마자 네가 바로 눈에 들어왔어."
    }
   }
  },
  "L2-b5-2": {
   "notes": [
-   "여성 화자판에서는 상대도 여자라 동성 사이의 로맨스가 됩니다(내용은 그대로 둠)."
-  ]
+   "1턴: 여성판 꼴. 3턴: 「내 신발 때문에」가 어색해 고침.",
+   "남성 화자판에서는 상대도 남자입니다(내용은 그대로 둠)."
+  ],
+  "fix": {
+   "1": {
+    "pl_f": "Nagle zaczęło lać, a ja nie wzięłam parasola."
+   },
+   "3": {
+    "pl": "Nie chcę, żeby ci było niewygodnie przeze mnie.",
+    "ko": "나 때문에 네가 불편하면 싫은데."
+   }
+  }
  },
  "L2-b5-3": {
   "notes": [
-   "남성 화자판에서는 상대도 남자라 동성 사이의 로맨스가 됩니다(내용은 그대로 둠)."
-  ]
+   "2·3턴: 여성판 꼴 추가.",
+   "여성 화자판에서는 상대도 여자입니다(내용은 그대로 둠)."
+  ],
+  "fix": {
+   "2": {
+    "pl_f": "Słucham, {name} — wyglądasz, jakbyś się czegoś obawiała."
+   },
+   "3": {
+    "pl_f": "Trochę tak, bo odkąd cię poznałam, wszystko się zmieniło."
+   }
+  }
  },
  "L2-b5-4": {
   "notes": [
-   "여성 화자판에서는 상대도 여자라 동성 사이의 로맨스가 됩니다(내용은 그대로 둠)."
-  ]
+   "3턴: 여성판 꼴.",
+   "남성 화자판에서는 상대도 남자입니다(내용은 그대로 둠)."
+  ],
+  "fix": {
+   "3": {
+    "pl_f": "Nie chciałam cię zranić tym krótkim „okej”."
+   }
+  }
  },
  "L2-b5-5": {
   "notes": [
-   "12턴: 여성판에서 Stella 를 「stary(야, 남자끼리 부르는 말)」로 불러 뺌."
+   "3턴: 문법 오류(Spodobała mi się ktoś). 10턴: 여성판 「przyjaciółko」. 좋아하는 상대가 여자(ona)라 여성 화자판에서는 Stella 가 여자를 좋아하는 내용이 됩니다."
   ],
   "fix": {
-   "12": {
-    "pl_f": "Naprawdę? Jesteś najlepszą przyjaciółką na świecie! Stawiam Ci dzisiaj wszystkie napoje!"
+   "3": {
+    "pl": "Spodobał mi się ktoś, kogo znam dopiero od miesiąca."
+   },
+   "10": {
+    "pl_f": "Bo kibicuję ci bardziej, niż myślisz, przyjaciółko."
    }
   }
  },
  "L2-b6-1": {
   "notes": [
-   "이 묶음은 Gemini 가 B 의 줄을 한 칸 밀어 써서 형식만 바로잡았습니다.",
-   "4턴: 「눈으로 뒤쫓는다」가 섬뜩하게 들려 고침. 12턴: 여성판에서 Stella 에게 남성형(niesamowity).",
-   "남성 화자판에서는 상대도 남자라 동성 사이의 로맨스가 됩니다(내용은 그대로 둠)."
+   "1턴: 상대가 마르타(여자)라 두 판 모두 「przyszłaś」.",
+   "여성 화자판에서는 상대도 여자입니다(내용은 그대로 둠)."
   ],
+  "title": "평범한 커피, 묘한 고요",
+  "scene": "앱에서 대화하던 마르타와 카지미에시의 작은 카페에서 만난다",
   "fix": {
-   "4": {
-    "pl": "Żartujesz? Przecież zawsze odprowadzam cię wzrokiem, kiedy tylko wchodzisz do sali.",
-    "ko": "농담해? 네가 강의실에 들어올 때마다 나도 모르게 눈이 가는데.",
-    "note": "odprowadzać wzrokiem = 눈으로 좇다"
-   },
-   "12": {
-    "pl_f": "Jesteś niesamowita! W takim razie zamówię dla nas jeszcze po jednej gorącej czekoladzie."
+   "1": {
+    "pl": "Widzę, że naprawdę przyszłaś na czas.",
+    "pl_f": ""
    }
   }
  },
  "L2-b6-2": {
   "notes": [
-   "4·5턴: 「살인마」「경비가 없는 곳」 농담이 무섭게 들려 순하게 고침(12세 기준).",
-   "여성 화자판에서는 상대도 여자라 동성 사이의 로맨스가 됩니다(내용은 그대로 둠)."
+   "4턴: 「kumpel」을 부르는 말로 쓰면 어색해 고침. 6턴: 뜻이 안 통해 고침. 좋아하는 상대가 여자(ona)입니다."
   ],
+  "title": "수업이 끝난 광장에서",
+  "scene": "언어 모임 뒤 중앙 광장 벤치에서 피오트르에게 연애 고민을 털어놓는다",
   "fix": {
    "4": {
-    "pl": "Prowadzisz mnie prosto w głęboki las, czy ty czasem nie chcesz mnie porwać?",
-    "ko": "날 깊은 숲속으로 데려가는데, 너 혹시 나 납치하려는 건 아니지?",
-    "note": "porwać = 납치하다"
+    "pl": "To nie koniec świata, stary.",
+    "pl_f": "To nie koniec świata."
    },
-   "5": {
-    "pl": "Haha, spokojnie! Chciałem tylko znaleźć miejsce z dala od ludzi, gdzie nikt nam nie przeszkodzi.",
-    "pl_f": "Haha, spokojnie! Chciałam tylko znaleźć miejsce z dala od ludzi, gdzie nikt nam nie przeszkodzi.",
-    "ko": "하하, 진정해! 그냥 사람들한테서 떨어져서 아무도 방해 안 하는 곳을 찾고 싶었어.",
-    "note": "przeszkodzić = 방해하다"
+   "6": {
+    "pl": "Widziałem, jak na nią patrzysz — to nie jest zwykła sympatia.",
+    "ko": "네가 그 애를 어떻게 보는지 봤어. 그건 그냥 호감이 아니야."
    }
   }
  },
  "L2-b6-3": {
   "notes": [
-   "남성 화자판에서는 상대도 남자라 동성 사이의 로맨스가 됩니다(내용은 그대로 둠)."
-  ]
+   "4·7턴: 여성판 꼴 추가.",
+   "여성 화자판에서는 상대도 여자입니다(내용은 그대로 둠)."
+  ],
+  "title": "한밤의 메시지",
+  "scene": "지인들과 저녁을 먹은 날 밤, 조피아와 채팅",
+  "fix": {
+   "4": {
+    "pl_f": "O tym, jak nie chciałaś wracać do domu."
+   },
+   "7": {
+    "pl_f": "Powinnam powiedzieć to szczerze już wcześniej."
+   }
+  }
  },
  "L2-b6-4": {
   "notes": [
-   "4·9턴: 여성판에 남성형(zazdrosny, idiota)이 남아 있어 고침. 12턴: 뜻이 안 통하는 문장을 고침.",
-   "여성 화자판에서는 상대도 여자라 동성 사이의 로맨스가 됩니다(내용은 그대로 둠)."
+   "여성판이 통째로 빠져 있어 1~5턴에 추가.",
+   "여성 화자판에서는 상대도 여자입니다(내용은 그대로 둠)."
   ],
+  "title": "해 진 뒤 비스와 강변",
+  "scene": "카시아와 강변을 걸으며 작은 오해를 푼다",
   "fix": {
+   "1": {
+    "pl_f": "Przepraszam, jeśli zabrzmiałam zbyt chłodno."
+   },
+   "2": {
+    "pl_f": "Po prostu myślałam, że jesteś na mnie zła."
+   },
+   "3": {
+    "pl_f": "Nigdy nie byłam na ciebie zła."
+   },
    "4": {
-    "pl_f": "Haha, nie mogę powstrzymać śmiechu, ty naprawdę jesteś o niego zazdrosna?"
+    "pl_f": "Wyglądałaś, jakbyś chciała uciec."
    },
-   "9": {
-    "pl_f": "O matko, ale ze mnie idiotka... Przepraszam, że zachowałam się tak głupio i nieufnie."
-   },
-   "12": {
-    "pl": "No dobrze, a teraz chodź, bo wujek chce cię poznać i już cię polubił z moich opowieści!",
-    "ko": "그래, 이제 가자. 삼촌이 널 만나고 싶어 해. 내 얘기만 듣고도 벌써 널 좋아하셔!"
+   "5": {
+    "pl_f": "Raczej bałam się, że powiem coś głupiego."
    }
   }
  },
  "L2-b6-5": {
   "notes": [
-   "여성 화자판에서는 좋아하는 상대가 남자(chłopak)로 바뀝니다 — Gemini 가 4·10턴도 맞춰 써 두었습니다."
-  ]
+   "9턴: 여성판 「obojętnej」.",
+   "남성 화자판에서는 상대도 남자입니다(내용은 그대로 둠)."
+  ],
+  "title": "비 갠 플란티 공원",
+  "scene": "플란티 공원 나무 아래에서 토마시에게 마음을 전한다",
+  "fix": {
+   "9": {
+    "pl_f": "Nie umiem udawać obojętnej."
+   }
+  }
  }
 }
