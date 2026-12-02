@@ -48,7 +48,8 @@ def run(c):
                 if st.startswith(('PICKED', 'LIMIT')): break  # 한도면 다른 이름으로 넘어가 'none' 으로 덮지 않게(pl 11-23)
             time.sleep(2)
         model = (c.ev(MODEL) or '').strip()
-    if 'Lite' in model or '자동' in model: return 'BADMODEL ' + model  # Lite 또는 심층 분석이 안 골라짐(자동 모드) → 보내지 않음
+    # 자동 모드는 GEMINI_ALLOW_AUTO=1 일 때만 보낸다(pl 12-02: 이 계정은 심층 분석이 유료라 자동만 됨 — 사용자 「진행」)
+    if 'Lite' in model or ('자동' in model and os.environ.get('GEMINI_ALLOW_AUTO') != '1'): return 'BADMODEL ' + model
     c.ev(BOX + ".focus()")
     c.call('Input.insertText', text=open(src, encoding='utf-8').read().strip()); time.sleep(1)
     for _ in range(5):
@@ -74,7 +75,8 @@ def run(c):
         last = cur
     if not last:
         return 'TIMEOUT %s q %s r %s' % (c.ev('location.pathname'), c.ev("document.querySelectorAll('user-query').length"), c.ev("document.querySelectorAll('model-response').length"))
-    if sum(m in last for m in '①②③④⑤') < 5:  # 검수 항목이 없는 답은 저장하지 않는다
+    need = os.environ.get('GEMINI_NEED')  # 쓰기 요청이면 답에 꼭 있어야 할 글자(예: '===') — 없으면 검수 답으로 보고 ①~⑤ 를 찾는다
+    if (need not in last) if need else (sum(m in last for m in '①②③④⑤') < 5):  # 기대한 꼴이 아닌 답은 저장하지 않는다
         return 'REFUSED ' + last.strip()[:60].replace('\n', ' ')
     open(dst, 'w', encoding='utf-8').write(f'<!-- Gemini 모델: {model} -->\n' + last.strip() + '\n')
     return 'OK ' + dst
