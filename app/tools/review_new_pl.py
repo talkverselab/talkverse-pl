@@ -7,7 +7,7 @@ Claude 검토는 data/review/new/claude_review.json: {편id: {"title": 한국어
 import csv, glob, html, json, os, pickle, re
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 E = html.escape
-NAME = {'m': ('John', '존'), 'f': ('Jane', '제인')}   # 학습자 A 의 이름(사용자 12-02 「이름 그냥 정해서 진행해」 — 사용자 지정 「John으로 해」, 폴란드어에서 격 변화 없이 씀)
+NAME = {'m': ('John', '존'), 'f': ('Stella', '스텔라')}   # 학습자 A 의 이름(사용자 12-02 「이름 그냥 정해서 진행해」 — 사용자 지정 「John으로 해」, 폴란드어에서 격 변화 없이 씀)
 ENDS = {'L1': (116, 660, 8), 'L2': (660, 1098, 12)}
 rank = {r['word']: i + 1 for i, r in enumerate(csv.DictReader(open(f'{R}/../data/cliff/pl_lemma_levels_20261201.csv', encoding='utf-8')))}
 pk = f'{R}/../.local_tools/f2l.pkl'
@@ -45,7 +45,11 @@ for ep in eps:
     def nm(x, g, k=1):
         n = NAME[g][k]
         if k == 0: return x.replace('{name}', n)
-        return x.replace('{name}과(와)', n + '과').replace('{name}와(과)', n + '과').replace('{name}가', n + '이').replace('{name}는', n + '은').replace('{name}를', n + '을').replace('{name}', n)
+        jong = (ord(n[-1]) - 0xAC00) % 28 != 0      # 받침이 있으면 과·이·은·을, 없으면 와·가·는·를
+        gwa, i, eun, eul = ('과', '이', '은', '을') if jong else ('와', '가', '는', '를')
+        return (x.replace('{name}과(와)', n + gwa).replace('{name}와(과)', n + gwa).replace('{name}와', n + gwa).replace('{name}과', n + gwa)
+                .replace('{name}가', n + i).replace('{name}이 ', n + i + ' ').replace('{name}는', n + eun).replace('{name}은', n + eun)
+                .replace('{name}를', n + eul).replace('{name}을', n + eul).replace('{name}이야', n + ('이야' if jong else '야')).replace('{name}', n))
     for t in ep['turns']:
         fx = fix.get(t['n'], {})
         def line(k, cls, g, lang=''):
@@ -118,9 +122,9 @@ textarea{{font:inherit;width:100%;border:1px solid var(--line);border-radius:8px
 #warnbox{{border:1px solid var(--warn);color:var(--warn);border-radius:8px;padding:8px 12px;font-size:14px}}
 </style></head><body><main>
 <header><h1>폴란드어 새 회화 리뷰</h1>
-<p class="mut">Gemini가 쓴 새 회화 {len(eps)}편입니다(L1 {n1}편 · 8턴, L2 {n2}편 · 12턴). 위에서 남성 화자판(John)과 여성 화자판(Jane)을 바꿔 볼 수 있습니다. 내용은 같고, 화자 성별에 따라 달라지는 줄만 바뀝니다. 편마다 판정을 누르거나 메모를 적어 주세요. 메모가 없으면 이상 없음으로 봅니다. 지워진 줄은 Gemini 원문, 초록 줄은 Claude가 고친 것입니다.</p></header>
+<p class="mut">Gemini가 쓴 새 회화 {len(eps)}편입니다(L1 {n1}편 · 8턴, L2 {n2}편 · 12턴). 위에서 남성 화자판(John)과 여성 화자판(Stella)을 바꿔 볼 수 있습니다. 내용은 같고, 화자 성별에 따라 달라지는 줄만 바뀝니다. 편마다 판정을 누르거나 메모를 적어 주세요. 메모가 없으면 이상 없음으로 봅니다. 지워진 줄은 Gemini 원문, 초록 줄은 Claude가 고친 것입니다.</p></header>
 <div id="warnbox" hidden></div>
-<div class="bar" role="group" aria-label="거르기"><span class="gsel" role="group" aria-label="학습자 성별"><button type="button" data-g="m" aria-pressed="true">남성 화자 · John</button><button type="button" data-g="f" aria-pressed="false">여성 화자 · Jane</button></span><button type="button" data-f="all" aria-pressed="true">전체</button><button type="button" data-f="todo" aria-pressed="false">아직 안 본 편</button><button type="button" data-f="L1" aria-pressed="false">L1</button><button type="button" data-f="L2" aria-pressed="false">L2</button><span id="count"></span></div>
+<div class="bar" role="group" aria-label="거르기"><span class="gsel" role="group" aria-label="학습자 성별"><button type="button" data-g="m" aria-pressed="true">남성 화자 · John</button><button type="button" data-g="f" aria-pressed="false">여성 화자 · Stella</button></span><button type="button" data-f="all" aria-pressed="true">전체</button><button type="button" data-f="todo" aria-pressed="false">아직 안 본 편</button><button type="button" data-f="L1" aria-pressed="false">L1</button><button type="button" data-f="L2" aria-pressed="false">L2</button><span id="count"></span></div>
 {"".join(cards)}
 </main>
 <script>
