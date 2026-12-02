@@ -7,7 +7,7 @@ Claude 검토는 data/review/new/claude_review.json: {편id: {"title": 한국어
 import csv, glob, html, json, os, pickle, re
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 E = html.escape
-NAME = {'m': ('John', '존'), 'f': ('Stella', '스텔라')}   # 학습자 A 의 이름(사용자 12-02 「이름 그냥 정해서 진행해」 — 사용자 지정 「John으로 해」, 폴란드어에서 격 변화 없이 씀)
+NAME = {'m': ('Alex', '알렉스'), 'f': ('Stella', '스텔라')}   # 학습자 A 의 이름(사용자 12-02 「이름 그냥 정해서 진행해」 — 사용자 지정 「John으로 해」, 폴란드어에서 격 변화 없이 씀)
 ENDS = {'L1': (116, 660, 8), 'L2': (660, 1098, 12)}
 rank = {r['word']: i + 1 for i, r in enumerate(csv.DictReader(open(f'{R}/../data/cliff/pl_lemma_levels_20261201.csv', encoding='utf-8')))}
 pk = f'{R}/../.local_tools/f2l.pkl'
@@ -22,7 +22,7 @@ for p in sorted(glob.glob(f'{R}/data/review/new/out/*.md')):
         l = l.strip()
         if l.startswith('==='):
             c = [x.strip() for x in l.lstrip('= ').split('|')]
-            c = [re.sub(r'(?<![가-힣])존(?![재경중엄댓])', '{name}', x.replace('John', '{name}')) for x in c]
+            c = [re.sub(r'(?<![가-힣])존(?![재경중엄댓])', '{name}', x.replace('John', '{name}').replace('Alex', '{name}')) for x in c]
             cur = {'id': c[0], 'title': c[1] if len(c) > 1 else '', 'scene': c[2] if len(c) > 2 else '', 'b': c[3] if len(c) > 3 else '', 'turns': []}
             eps.append(cur)
         elif cur and re.match(r'\d+\s*\|', l):
@@ -31,7 +31,8 @@ for p in sorted(glob.glob(f'{R}/data/review/new/out/*.md')):
                 c = c[:2] + c[3:]
                 if len(c) == 6: c = c[:3] + ['-'] + c[3:]
             if len(c) >= 7:   # Gemini 가 이름을 그대로 쓴 자리를 이름 자리 표시로(남·여 판에서 John/Stella 로 바뀜)
-                c[2], c[3] = c[2].replace('John', '{name}'), c[3].replace('John', '{name}')
+                c[2], c[3] = c[2].replace('John', '{name}').replace('Alex', '{name}'), c[3].replace('John', '{name}').replace('Alex', '{name}')
+                c[4] = c[4].replace('John', '{name}')
                 c[4] = re.sub(r'(?<![가-힣])존(?![재경중엄댓])', '{name}', c[4])
             if len(c) >= 7 and c[3] == c[2]: c[3] = '-'   # 여성판이 남성판과 같으면 없는 것으로
             if len(c) >= 7:
@@ -135,9 +136,9 @@ textarea{{font:inherit;width:100%;border:1px solid var(--line);border-radius:8px
 #warnbox{{border:1px solid var(--warn);color:var(--warn);border-radius:8px;padding:8px 12px;font-size:14px}}
 </style></head><body><main>
 <header><h1>폴란드어 새 회화 리뷰</h1>
-<p class="mut">Gemini가 쓴 새 회화 {len(eps)}편입니다(L1 {n1}편 · 8턴, L2 {n2}편 · 12턴). 12-02 의견(쉽게, 유치하지 않게, 반전보다 심쿵 포인트, 살짝 야릇하게)을 반영해 전부 다시 쓴 판입니다. 위에서 남성 화자판(John)과 여성 화자판(Stella)을 바꿔 볼 수 있습니다. 내용은 같고, 화자 성별에 따라 달라지는 줄만 바뀝니다. 편마다 판정을 누르거나 메모를 적어 주세요. 메모가 없으면 이상 없음으로 봅니다. 지워진 줄은 Gemini 원문, 초록 줄은 Claude가 고친 것입니다. <a href="https://claude.ai/artifact/TPSwuq9V218anwWjPReJsv" style="color:var(--acc)">폴란드어 절벽구간과 진행률 페이지</a></p></header>
+<p class="mut">Gemini가 쓴 새 회화 {len(eps)}편입니다(L1 {n1}편 · 8턴, L2 {n2}편 · 12턴). 12-02 의견(쉽게, 유치하지 않게, 반전보다 심쿵 포인트, 살짝 야릇하게)을 반영해 전부 다시 쓴 판입니다. 위에서 남성 화자판(Alex)과 여성 화자판(Stella)을 바꿔 볼 수 있습니다. 내용은 같고, 화자 성별에 따라 달라지는 줄만 바뀝니다. 편마다 판정을 누르거나 메모를 적어 주세요. 메모가 없으면 이상 없음으로 봅니다. 지워진 줄은 Gemini 원문, 초록 줄은 Claude가 고친 것입니다. <a href="https://claude.ai/artifact/TPSwuq9V218anwWjPReJsv" style="color:var(--acc)">폴란드어 절벽구간과 진행률 페이지</a></p></header>
 <div id="warnbox" hidden></div>
-<div class="bar" role="group" aria-label="거르기"><span class="gsel" role="group" aria-label="학습자 성별"><button type="button" data-g="m" aria-pressed="true">남성 화자 · John</button><button type="button" data-g="f" aria-pressed="false">여성 화자 · Stella</button></span><button type="button" data-f="all" aria-pressed="true">전체</button><button type="button" data-f="todo" aria-pressed="false">아직 안 본 편</button><button type="button" data-f="L1" aria-pressed="false">L1</button><button type="button" data-f="L2" aria-pressed="false">L2</button><span id="count"></span></div>
+<div class="bar" role="group" aria-label="거르기"><span class="gsel" role="group" aria-label="학습자 성별"><button type="button" data-g="m" aria-pressed="true">남성 화자 · Alex</button><button type="button" data-g="f" aria-pressed="false">여성 화자 · Stella</button></span><button type="button" data-f="all" aria-pressed="true">전체</button><button type="button" data-f="todo" aria-pressed="false">아직 안 본 편</button><button type="button" data-f="L1" aria-pressed="false">L1</button><button type="button" data-f="L2" aria-pressed="false">L2</button><span id="count"></span></div>
 {"".join(cards)}
 </main>
 <script>

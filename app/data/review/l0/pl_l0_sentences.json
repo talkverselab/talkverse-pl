@@ -2,7 +2,7 @@
  "_meta": {
   "lang": "pl",
   "name": "L0 자주 쓰는 문장",
-  "status": "Claude 초안 2026-12-02, 스스로 한 번 훑어 고친 뒤 바로 게시(사용자 12-02) — 원어민·Gemini·Grok 검수 전",
+  "status": "Claude 초안 2026-12-02, 스스로 한 번 훑어 고친 뒤 바로 게시(사용자 12-02) — 원어민·Gemini·Grok 검수 전. 12-02 저녁: 출신 문장(Jestem z Korei)을 「Nie jestem stąd」로 바꿈(전 언어 공통: 나라 언급 없음).",
   "l0_words": "기본형 1~116위(data/cliff, 기본형 5,000개 기준)",
   "covered": "116/116",
   "missing": [],
@@ -282,9 +282,9 @@
   },
   {
    "id": "s046",
-   "pl": "Jestem z Korei.",
-   "rd": "예스템 스 코레이.",
-   "ko": "한국에서 왔어요."
+   "pl": "Nie jestem stąd.",
+   "rd": "니에 예스템 스통트.",
+   "ko": "저는 여기 사람이 아니에요."
   },
   {
    "id": "s047",

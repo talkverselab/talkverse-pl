@@ -208,15 +208,16 @@ head = f'''<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name
 <header><h1>폴란드어 절벽구간과 진행률</h1>
 <p class="mut">{now.year}년 {now.month}월 {now.day}일 기준입니다. 절벽구간은 아직 정하지 않았고, 이 페이지는 임시 값(L0 1~{ends[1]}위 · L1 ~{N(ends[2])} · L2 ~{N(ends[3])} · L3 ~{N(ends[4])}위, 기본형 단위)으로 회화와 낱말이 어디까지 됐는지 정리한 것입니다. 아래쪽에 고를 안과 구간을 끊은 방법, 그래프, 낱말 목록을 붙였습니다. 회화는 {len(eps)}편입니다.</p></header>
 '''
-def rrow(lv, c, form):
+def rrow(lv, c, form, goal):
     r = RS[lv]
-    return (f'<tr><th><span class="dot {c}"></span>{lv}</th><td class="tx">{form}</td><td>{r["n"]}편</td>' + meter(c, r['claude'], r['n']) + meter(c, r['agent'], r['n']) +
-            f'<td>{r["fix"]}줄</td>' + meter(c, r['seen'], r['n']) + f'<td>{r["ok"]} · {r["tofix"]} · {r["drop"]}</td></tr>')
+    return (f'<tr><th><span class="dot {c}"></span>{lv}</th><td class="tx">{form}</td>' + meter(c, r['n'], goal) + meter(c, r['claude'], r['n']) +
+            f'<td>{r["fix"]}줄</td>' + meter(c, r['seen'], r['n']) + f'<td>{r["ok"]} · {r["tofix"]} · {r["drop"]}</td><td>0편</td></tr>')
 tot_n = RS['L1']['n'] + RS['L2']['n']; tot_seen = RS['L1']['seen'] + RS['L2']['seen']
-sR = f'''<section><h2>새 회화 리뷰 진행률</h2>
-<div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">형식</th><th>쓴 편</th><th style="text-align:left">Claude 검토</th><th style="text-align:left">에이전트 재검토</th><th>고친 줄</th><th style="text-align:left">사용자 리뷰(본 편)</th><th>통과 · 고칠 것 · 버림</th></tr></thead><tbody>
-{rrow('L1', 'c2', '짧은 채팅(8턴)')}{rrow('L2', 'c3', '연애 위주의 긴 채팅·대화(12턴)')}</tbody></table></div>
-<p class="mut" style="margin-top:10px">새 회화 {tot_n}편은 Gemini가 썼고, Claude와 별도 에이전트가 차례로 검토해 고쳤습니다. 편마다 남성 화자판(John)과 여성 화자판(Stella)이 있습니다. 사용자 리뷰는 {tot_seen}/{tot_n}편입니다. 리뷰 페이지에서 편마다 판정과 메모를 남기면 여기 숫자에 반영됩니다(이 페이지를 다시 만들 때 기준).</p>
+sR = f'''<section><h2>새 회화 리뷰 진행</h2>
+<div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">형식</th><th style="text-align:left">쓴 편 / 목표</th><th style="text-align:left">Claude·에이전트 검토</th><th>고친 줄</th><th style="text-align:left">사용자 리뷰를 마친 편</th><th>통과 · 고칠 것 · 버림</th><th>앱에 넣은 편</th></tr></thead><tbody>
+<tr><th><span class="dot c0"></span>L0</th><td class="tx">자주 쓰는 문장</td><td class="m"><span class="mv">문장 {len(l0s)}개</span></td><td class="m"><span class="mv">Claude가 한 번 훑음</span></td><td>2줄</td><td class="m"><span class="mv">리뷰 없이 게시(12-02)</span></td><td>—</td><td>{len(l0s)}문장</td></tr>
+{rrow('L1', 'c2', '짧은 채팅(8턴)', 20)}{rrow('L2', 'c3', '연애 위주의 긴 채팅·대화(12턴)', 30)}</tbody></table></div>
+<p class="mut" style="margin-top:10px">새 회화 {tot_n}편은 Gemini가 썼고, Claude와 별도 에이전트가 차례로 검토해 고쳤습니다. 편마다 남성 화자판(Alex)과 여성 화자판(Stella)이 있습니다. 사용자 리뷰는 {tot_seen}/{tot_n}편이고, 통과한 편부터 앱에 넣습니다. 리뷰 페이지에서 편마다 판정과 메모를 남기면 이 페이지를 다시 만들 때 숫자에 반영됩니다.</p>
 <p style="margin-top:8px"><a href="{REVIEW_URL}">폴란드어 새 회화 리뷰 페이지 열기</a> <span class="mut" style="font-size:12px">{REVIEW_URL}</span></p></section>'''
 out = head + s1 + '\n' + sR + '\n' + s2 + '\n' + s3 + '\n' + s4 + '\n' + s5 + '\n</main></body></html>\n'
 dst = f'{R}/../data/cliff/artifact/index.html'

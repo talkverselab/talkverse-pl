@@ -200,7 +200,7 @@ const Map<String, String> kDictEn = {
   '나중에 — 앱 먼저 열기(뒤에서 계속 받음)': 'Later — open the app now (keeps downloading)',
   '회화 속 「나」 이름': 'Your name in the dialogues',
   '대사의 ○○ 자리에 들어갑니다. 「나」 탭에서 언제든 바꿀 수 있어요.': 'It fills the ○○ in the lines. You can change it any time in the Me tab.',
-  '이름 (예: 민수, Mina)': 'Name (e.g. Mina)',
+  '이름 (예: Alex, Stella)': 'Name (e.g. Alex, Stella)',
   '남': 'Male',
   '여': 'Female',
   '성별 = 「나」의 목소리와 그림': 'Gender sets the voice and picture of “me”',
