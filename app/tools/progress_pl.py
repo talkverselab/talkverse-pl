@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""「폴란드어 절벽구간과 진행률」 페이지를 만든다 — 베트남어 페이지(~/talkverse/_shared/cliff_progress_sample_vi.html)와 같은 구성.
+"""「폴란드어 절벽구간과 진행률」 페이지를 만든다(아티팩트 https://claude.ai/artifact/TPSwuq9V218anwWjPReJsv , slug d5aff556-264d-4320-8184-52859bbdc2f5 — jhaha 계정. 옛 주소 ETvjyoR25kLFPKJxbF2T1b 는 lab 계정 것이라 이 계정에서 못 고침) — 베트남어 페이지(~/talkverse/_shared/cliff_progress_sample_vi.html)와 같은 구성.
   python3 tools/progress_pl.py            → ../data/cliff/artifact/index.html
 차례: ① 레벨의 뜻과 회화 목표 ② 레벨별 낱말 목표 ③ 구간 표·끊는 법·구간별 특징(+ 고를 안) ④ 그래프 3개(3,000 낱말까지) ⑤ 낱말 목록.
 소수언어라 L3 까지. 구간은 사용자 확정 전 — POP(모집단) 을 바꿔 다시 돌리면 된다. 끊는 법은 vi 도구(cliff_levels.py)를 그대로 부른다.
@@ -66,16 +66,30 @@ def meter(c, n, d):
     return f'<td class="m"><div class="mt"><span class="{c}" style="width:{min(p, 100)}%"></span></div><span class="mv">{N(n)}/{N(d)} · {p}%</span></td>'
 
 
+# 새 회화(리뷰 중) — Gemini 가 쓴 편, Claude·에이전트 검토, 사용자 판정(리뷰 아티팩트 db → data/review/new/memos.json)
+REVIEW_URL = 'https://claude.ai/artifact/StaJeuQ4E3DvhEYEueiv7E'
+new_ids = [l.lstrip('= ').split('|')[0].strip() for p in sorted(glob.glob(f'{R}/data/review/new/out/*.md')) for l in open(p, encoding='utf-8') if l.startswith('===')]
+crev = json.load(open(f'{R}/data/review/new/claude_review.json', encoding='utf-8')) if os.path.exists(f'{R}/data/review/new/claude_review.json') else {}
+mp = f'{R}/data/review/new/memos.json'
+memos = json.load(open(mp, encoding='utf-8')) if os.path.exists(mp) else {}
+def rstat(lv):
+    ids = [i for i in new_ids if i.startswith(lv)]
+    v = [memos.get(i, {}).get('verdict', '') for i in ids]
+    seen = sum(1 for i in ids if memos.get(i, {}).get('verdict') or memos.get(i, {}).get('memo'))
+    return {'n': len(ids), 'claude': sum(i in crev for i in ids), 'agent': sum(any('재검토' in x for x in crev.get(i, {}).get('notes', [])) or i in crev for i in ids),
+            'fix': sum(len(crev.get(i, {}).get('fix', {})) for i in ids), 'seen': seen, 'ok': v.count('ok'), 'tofix': v.count('fix'), 'drop': v.count('drop')}
+RS = {lv: rstat(lv) for lv in ('L1', 'L2')}
+
 # ① 레벨의 뜻과 회화 목표
 dom_txt = ' · '.join(f'{k} {v}' for k, v in sorted(dom.items(), key=lambda x: -x[1]))
 s1 = f'''<section><h2>레벨의 뜻과 회화 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">뜻</th><th style="text-align:left">형식</th><th>지금 있는 것</th><th style="text-align:left">새로 쓰는 회화 / 목표</th><th style="text-align:left">음성</th></tr></thead><tbody>
 <tr><th><span class="dot c0"></span>L0</th><td class="tx">화자들이 가장 많이 쓰는 문장</td><td class="tx">자주 쓰는 문장</td><td>문장 {len(l0s)}개</td><td class="m">—</td><td class="tx">기기 음성(TTS)</td></tr>
-<tr><th><span class="dot c2"></span>L1</th><td class="tx">챗으로 갈 수 있는 교두보</td><td class="tx">짧은 채팅(8턴)</td><td>0편<span class="sub">옛 0 · 새 0</span></td>{meter('c2', 0, 20)}<td class="tx">기기 음성(TTS)</td></tr>
-<tr><th><span class="dot c3"></span>L2</th><td class="tx">친구를 만들 수 있는 교두보</td><td class="tx">연애 위주의 긴 채팅·대화(12턴)</td><td>0편<span class="sub">옛 0 · 새 0</span></td>{meter('c3', 0, 30)}<td class="tx">기기 음성(TTS)</td></tr>
+<tr><th><span class="dot c2"></span>L1</th><td class="tx">챗으로 갈 수 있는 교두보</td><td class="tx">짧은 채팅(8턴)</td><td>0편<span class="sub">옛 0 · 새 0 · 리뷰 중 {RS['L1']['n']}</span></td>{meter('c2', RS['L1']['ok'], 20)}<td class="tx">기기 음성(TTS)</td></tr>
+<tr><th><span class="dot c3"></span>L2</th><td class="tx">친구를 만들 수 있는 교두보</td><td class="tx">연애 위주의 긴 채팅·대화(12턴)</td><td>0편<span class="sub">옛 0 · 새 0 · 리뷰 중 {RS['L2']['n']}</span></td>{meter('c3', RS['L2']['ok'], 30)}<td class="tx">기기 음성(TTS)</td></tr>
 <tr><th><span class="dot c5"></span>L3</th><td class="tx">일상 회화 가능</td><td class="tx">장면 회화, 주제별(턴 수 제한 없음)</td><td>{len(eps)}편<span class="sub">옛 {len(eps)} · 새 0</span></td><td class="m">—</td><td class="tx">기기 음성(TTS)</td></tr>
 </tbody></table></div>
-<p class="mut" style="margin-top:10px">폴란드어는 L3까지입니다. 옛 회화 {len(eps)}편은 장면을 먼저 정하고 쓴 것이라 우선 모두 L3에 두었습니다. 구간이 정해지면 쓸 만한 편만 L1·L2에 남깁니다. L1 20편과 L2 30편은 절벽구간 낱말에 맞춰 새로 씁니다. L3 주제별 편 수(주제 묶음은 임시): {dom_txt}.</p></section>'''
+<p class="mut" style="margin-top:10px">폴란드어는 L3까지입니다. 옛 회화 {len(eps)}편은 장면을 먼저 정하고 쓴 것이라 우선 모두 L3에 두었습니다. 구간이 정해지면 쓸 만한 편만 L1·L2에 남깁니다. L1 20편과 L2 30편은 새로 썼고 지금 리뷰 중입니다. 「새로 쓰는 회화 / 목표」는 리뷰에서 통과한 편만 셉니다(앱에는 통과한 뒤에 넣습니다). L3 주제별 편 수(주제 묶음은 임시): {dom_txt}.</p></section>'''
 
 # ② 레벨별 낱말 목표
 r2 = []
@@ -183,17 +197,28 @@ s5 = f'''<section><h2>낱말 목록 — {N(ends[4])}위가 기준</h2>
 
 sample = open(os.path.expanduser('~/talkverse/_shared/cliff_progress_sample_vi.html'), encoding='utf-8').read()
 css = re.findall(r'<style>.*?</style>', sample, re.S)
+css[0] = css[0].replace('</style>', 'a{color:var(--c5)}</style>')
 css[0] = css[0].replace('--vi:"Be Vietnam Pro","Noto Sans KR",system-ui,sans-serif', '--vi:"Noto Sans","Noto Sans KR",system-ui,sans-serif')
 now = datetime.datetime.now()
-head = f'''<title>폴란드어 절벽구간과 진행률</title>
-<meta name="claude:viewport-fit-sides" content="cover">
+head = f'''<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>폴란드어 절벽구간과 진행률</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;800&family=Noto+Sans+KR:wght@400;500;700;900&display=swap">
 {css[0]}
-{css[1]}<main>
+{css[1]}</head><body><main>
 <header><h1>폴란드어 절벽구간과 진행률</h1>
 <p class="mut">{now.year}년 {now.month}월 {now.day}일 기준입니다. 절벽구간은 아직 정하지 않았고, 이 페이지는 임시 값(L0 1~{ends[1]}위 · L1 ~{N(ends[2])} · L2 ~{N(ends[3])} · L3 ~{N(ends[4])}위, 기본형 단위)으로 회화와 낱말이 어디까지 됐는지 정리한 것입니다. 아래쪽에 고를 안과 구간을 끊은 방법, 그래프, 낱말 목록을 붙였습니다. 회화는 {len(eps)}편입니다.</p></header>
 '''
-out = head + s1 + '\n' + s2 + '\n' + s3 + '\n' + s4 + '\n' + s5 + '\n</main>\n'
+def rrow(lv, c, form):
+    r = RS[lv]
+    return (f'<tr><th><span class="dot {c}"></span>{lv}</th><td class="tx">{form}</td><td>{r["n"]}편</td>' + meter(c, r['claude'], r['n']) + meter(c, r['agent'], r['n']) +
+            f'<td>{r["fix"]}줄</td>' + meter(c, r['seen'], r['n']) + f'<td>{r["ok"]} · {r["tofix"]} · {r["drop"]}</td></tr>')
+tot_n = RS['L1']['n'] + RS['L2']['n']; tot_seen = RS['L1']['seen'] + RS['L2']['seen']
+sR = f'''<section><h2>새 회화 리뷰 진행률</h2>
+<div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">형식</th><th>쓴 편</th><th style="text-align:left">Claude 검토</th><th style="text-align:left">에이전트 재검토</th><th>고친 줄</th><th style="text-align:left">사용자 리뷰(본 편)</th><th>통과 · 고칠 것 · 버림</th></tr></thead><tbody>
+{rrow('L1', 'c2', '짧은 채팅(8턴)')}{rrow('L2', 'c3', '연애 위주의 긴 채팅·대화(12턴)')}</tbody></table></div>
+<p class="mut" style="margin-top:10px">새 회화 {tot_n}편은 Gemini가 썼고, Claude와 별도 에이전트가 차례로 검토해 고쳤습니다. 편마다 남성 화자판(John)과 여성 화자판(Stella)이 있습니다. 사용자 리뷰는 {tot_seen}/{tot_n}편입니다. 리뷰 페이지에서 편마다 판정과 메모를 남기면 여기 숫자에 반영됩니다(이 페이지를 다시 만들 때 기준).</p>
+<p style="margin-top:8px"><a href="{REVIEW_URL}">폴란드어 새 회화 리뷰 페이지 열기</a> <span class="mut" style="font-size:12px">{REVIEW_URL}</span></p></section>'''
+out = head + s1 + '\n' + sR + '\n' + s2 + '\n' + s3 + '\n' + s4 + '\n' + s5 + '\n</main></body></html>\n'
 dst = f'{R}/../data/cliff/artifact/index.html'
 open(dst, 'w', encoding='utf-8').write(out)
 print('ends', ends, 'size', len(out), 'conv tokens', len(conv), 'drop', n_drop)
