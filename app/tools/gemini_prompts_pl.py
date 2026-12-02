@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Grok 을 거친 회화 JSON(status grok)마다 Gemini 검수 프롬프트를 만들고 목록(<프롬프트>\t<저장>)을 쓴다. 이미 검수한 편은 뺀다.
   python3 tools/gemini_prompts_pl.py <프롬프트 폴더> <목록.tsv> [편id ...]
-그다음 /usr/bin/python3 tools/gemini_batch.py <목록.tsv> -j 1 --gap 60 (M4 Gemini 크롬 9226 — ssh -L 터널, vi·hu·hi 와 같이 씀)."""
+그다음 /usr/bin/python3 tools/gemini_batch.py <목록.tsv> -j 1 --gap 60 (pl 자기 Gemini 크롬 포트를 GEMINI_CDP_PORT 로 — M4 9226 은 베트남어 전용, 2026-12-02)."""
 import glob, json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import records  # noqa: E402  작업 기록은 records.json(11-23)
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
