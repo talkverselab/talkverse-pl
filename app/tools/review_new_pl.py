@@ -7,7 +7,7 @@ Claude 검토는 data/review/new/claude_review.json: {편id: {"title": 한국어
 import csv, glob, html, json, os, pickle, re
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 E = html.escape
-NAME = ('Jimin', '지민')   # 학습자 A 의 이름(사용자 12-02 「이름 그냥 정해서 진행해」 — 남녀 모두 쓰는 이름, 폴란드어에서 격 변화 없이 씀)
+NAME = ('John', '존')   # 학습자 A 의 이름(사용자 12-02 「이름 그냥 정해서 진행해」 — 사용자 지정 「John으로 해」, 폴란드어에서 격 변화 없이 씀)
 ENDS = {'L1': (116, 660, 8), 'L2': (660, 1098, 12)}
 rank = {r['word']: i + 1 for i, r in enumerate(csv.DictReader(open(f'{R}/../data/cliff/pl_lemma_levels_20261201.csv', encoding='utf-8')))}
 pk = f'{R}/../.local_tools/f2l.pkl'
