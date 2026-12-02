@@ -38,6 +38,16 @@ def run(c):
     if c.ev("[...document.querySelectorAll('a,button')].filter(b=>/^(로그인|Sign in)$/.test((b.innerText||'').trim())||/^(로그인|Sign in)$/.test((b.getAttribute('aria-label')||'').trim())).length") \
             or not c.ev("!!document.querySelector('a[aria-label*=\"Google 계정\"],a[aria-label*=\"Google Account\"],img.gb_P,img.gbii')"):  # 계정 단추도 있어야(hi 6c76090)
         return 'LOGGEDOUT'
+    if 'Lite' in model or '자동' in model:  # 새 탭이 자동 모드로 열리는 계정(pl 12-02) — 이 탭에서 바로 「심층 분석」을 고른다
+        r = ''
+        if c.ev("(()=>{const b=[...document.querySelectorAll('button')].find(b=>/Flash|Pro|Argon|Lite/.test(b.innerText)||(b.getAttribute('aria-label')||'').includes('모드 선택'));if(b){b.click();return 1}return 0})()"):
+            time.sleep(2)
+            for name in ('심층 분석', 'Neon', 'Argon', 'Pro'):
+                st = c.ev("(()=>{const e=[...document.querySelectorAll('[role=menuitem],[role=menuitemradio],.mat-mdc-menu-item')].find(e=>e.innerText.includes('%s'));if(!e)return 'none';const t=e.innerText.replace(/\\s+/g,' ');if(/한도/.test(t))return 'LIMIT '+t;e.click();return 'PICKED '+t})()" % name)
+                r = st
+                if st.startswith(('PICKED', 'LIMIT')): break  # 한도면 다른 이름으로 넘어가 'none' 으로 덮지 않게(pl 11-23)
+            time.sleep(2)
+        model = (c.ev(MODEL) or '').strip()
     if 'Lite' in model or '자동' in model: return 'BADMODEL ' + model  # Lite 또는 심층 분석이 안 골라짐(자동 모드) → 보내지 않음
     c.ev(BOX + ".focus()")
     c.call('Input.insertText', text=open(src, encoding='utf-8').read().strip()); time.sleep(1)
