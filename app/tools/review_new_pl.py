@@ -26,6 +26,10 @@ for p in sorted(glob.glob(f'{R}/data/review/new/out/*.md')):
             eps.append(cur)
         elif cur and re.match(r'\d+\s*\|', l):
             c = [x.strip() for x in l.split('|')]
+            if len(c) >= 7 and c[2] == '-':      # Gemini 가 B 줄 앞에 빈 칸을 하나 더 넣은 묶음(L2_b6) — 형식만 바로잡음
+                c = c[:2] + c[3:]
+                if len(c) == 6: c = c[:3] + ['-'] + c[3:]
+            if len(c) >= 7 and c[3] == c[2]: c[3] = '-'   # 여성판이 남성판과 같으면 없는 것으로
             if len(c) >= 7:
                 cur['turns'].append({'n': c[0], 'sp': c[1], 'pl': c[2], 'pl_f': '' if c[3] in ('-', '') else c[3], 'ko': c[4], 'note': c[5], 'emo': c[6].replace('emotion=', '')})
 
@@ -52,14 +56,16 @@ for ep in eps:
                 .replace('{name}를', n + eul).replace('{name}을', n + eul).replace('{name}이야', n + ('이야' if jong else '야')).replace('{name}', n))
     for t in ep['turns']:
         fx = fix.get(t['n'], {})
+        om, of = t['pl'], (t['pl_f'] or t['pl'])                       # Gemini 원문(남·여)
+        nm_ = fx.get('pl', om)                                          # 고친 남성판
+        nf_ = (fx['pl_f'] or nm_) if 'pl_f' in fx else (t['pl_f'] or nm_)   # 고친 여성판('' = 남성판과 같음)
         def line(k, cls, g, lang=''):
-            src = (t['pl_f'] or t['pl']) if (k == 'pl' and g == 'f') else t[k]
-            fk = 'pl_f' if (k == 'pl' and g == 'f') else k
-            nv = fx.get(fk) if not (fk == 'pl_f' and 'pl_f' not in fx and not t['pl_f']) else fx.get('pl')
-            v = nm(src, g, 0 if k in ('pl', 'note') else 1)
-            if nv is None or nv == src: return f'<div class="{cls}"{lang}>{E(v)}</div>' if v else ''
-            return f'<div class="{cls} old"{lang}>{E(v)}</div><div class="{cls} fixd"{lang}>{E(nm(nv, g, 0 if k in ("pl", "note") else 1))}</div>'
-        diff = bool(t['pl_f']) or bool(fx.get('pl_f'))
+            if k == 'pl': old, new = (om, nm_) if g == 'm' else (of, nf_)
+            else: old, new = t[k], fx.get(k, t[k])
+            kk = 0 if k in ('pl', 'note') else 1
+            if new == old: return f'<div class="{cls}"{lang}>{E(nm(old, g, kk))}</div>' if old else ''
+            return f'<div class="{cls} old"{lang}>{E(nm(old, g, kk))}</div><div class="{cls} fixd"{lang}>{E(nm(new, g, kk))}</div>'
+        diff = nf_ != nm_
         body = ''.join(f'<div class="v{g}">{line("pl", "pl", g, " lang=\"pl\"")}{line("ko", "ko", g)}</div>' for g in 'mf')
         tag = '<span class="tag vf">남성판과 다른 줄</span>' if diff else ''
         rows.append(f'<li class="{"a" if t["sp"] == "A" else "b"}"><span class="sp">{E(t["sp"])}</span><div class="tx">{body}<div class="meta">{tag}{line("note", "nt", "m")}<span class="emo">{EMO.get(t["emo"], E(t["emo"]))}</span></div></div></li>')
@@ -70,7 +76,10 @@ for ep in eps:
     out = f'<details class="out"><summary>구간 밖 낱말 {len(m["out"])}개</summary><p lang="pl">{E(" · ".join(m["out"]))}</p></details>' if m['out'] else ''
     title = r.get('title') or ep['title']; scene = r.get('scene') or ep['scene']
     title = ''.join(f'<span class="v{g}">{E(nm(title, g))}</span>' for g in 'mf'); scene = ''.join(f'<span class="v{g}">{E(nm(scene, g))}</span>' for g in 'mf')
-    ndiff = sum(1 for t in ep['turns'] if t['pl_f'] or fix.get(t['n'], {}).get('pl_f'))
+    def _d(t):
+        fx = fix.get(t['n'], {}); m_ = fx.get('pl', t['pl']); f_ = (fx['pl_f'] or m_) if 'pl_f' in fx else (t['pl_f'] or m_)
+        return f_ != m_
+    ndiff = sum(1 for t in ep['turns'] if _d(t))
     chips = f'<span class="chip">{m["turns"]}턴</span><span class="chip">아는 낱말 {m["known"]}%</span><span class="chip">{ep["id"][:2]} 낱말 {m["new"]}개</span><span class="chip">여성판에서 달라지는 줄 {ndiff}</span>' + ''.join(f'<span class="chip warn">{E(w)}</span>' for w in warn)
     cards.append(f'''<article class="ep" id="{E(ep["id"])}" data-id="{E(ep["id"])}" data-lv="{ep["id"][:2]}">
 <header><span class="lv {ep["id"][:2]}">{ep["id"][:2]}</span><h2>{title}</h2><span class="eid">{E(ep["id"])} · B = {E(ep["b"])}</span></header>
