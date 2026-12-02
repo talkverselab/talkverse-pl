@@ -2,7 +2,7 @@
  "_meta": {
   "lang": "pl",
   "name": "L0 자주 쓰는 문장",
-  "status": "Claude 초안 2026-12-02 — Gemini·Grok 검수 전, 음성·앱 반영 전",
+  "status": "Claude 초안 2026-12-02, 스스로 한 번 훑어 고친 뒤 바로 게시(사용자 12-02) — 원어민·Gemini·Grok 검수 전",
   "l0_words": "기본형 1~116위(data/cliff, 기본형 5,000개 기준)",
   "covered": "116/116",
   "missing": [],
@@ -720,7 +720,7 @@
    "id": "s117",
    "pl": "Chcę cię zobaczyć.",
    "rd": "흐체 치에 조바치치.",
-   "ko": "너 보고 싶어."
+   "ko": "너를 만나고 싶어."
   },
   {
    "id": "s118",

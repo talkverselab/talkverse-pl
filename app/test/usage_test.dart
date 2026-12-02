@@ -20,6 +20,8 @@ void main() {
     expect(tier['sense/L5-talk'], 'free');
     expect(tier['sense/L6-talk'], 'pro');
     expect(tier['grammar/step1'], 'free');
+    expect(tier['l0/day1'], 'free');
+    expect(tier['l0/day11'], 'free');
   });
 
   test('열람률 — free 는 세지 않고, 환불 기준은 서버 rule.none_from', () {

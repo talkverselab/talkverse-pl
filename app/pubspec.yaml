@@ -61,6 +61,7 @@ flutter:
     - assets/curriculum_pl.json
     - assets/data/audio_manifest.json
     - assets/data/version.json
+    - assets/data/sentences/
     - assets/data/dialogues/
     - assets/data/dialogues/R0/friends/
     - assets/data/dialogues/R0/life/

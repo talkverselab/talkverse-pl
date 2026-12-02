@@ -3,6 +3,7 @@
   python3 tools/usage_catalog_pl.py [빌드 번호]
 화면 ID 와 tier 는 앱과 같은 기준 — lib/services/usage.dart(ID) · lib/data/entitlement.dart(잠금) · assets/curriculum_pl.json.
   회화: 편 id, 유료 = 커리큘럼에서 free 가 아닌 단계의 편. 언어감각: sense/<회 id>, 유료 = freeSenseLevels 뒤의 급.
+  자주 쓰는 문장: l0/day<일차>(20문장씩), 무료.
   문법: grammar/step<번호>, 유료 = freeSteps 뒤의 스텝(내용 있는 스텝만).
 편·회차·스텝이 늘거나 무료 범위가 바뀌면 다시 내보내고 uk 세션에 알린다(올리기는 uk)."""
 import glob, json, os, re, sys
@@ -41,6 +42,10 @@ for s in J('data/grammar/steps.json')['steps']:
     d = json.load(open(p, encoding='utf-8'))
     if not d.get('patterns'): continue
     add(f"grammar/step{d.get('lesson', s['step'])}", 'free' if k < cur['freeSteps'] else 'pro', d.get('title', '')); k += 1
+
+n = len(J('data/sentences/pl_l0_sentences.json')['sentences'])
+for dd in range(1, -(-n // 20) + 1):
+    add(f'l0/day{dd}', 'free', f'L0 자주 쓰는 문장 {dd}일차')
 
 ok = re.compile(r'^[\w./:#-]{1,120}$', re.A)
 assert not [p for p in pages if not ok.match(p['page'])]
