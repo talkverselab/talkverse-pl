@@ -25,6 +25,8 @@ for p in sorted(glob.glob(f'{R}/data/review/new/out/*.md')):
             c = [re.sub(r'(?<![가-힣])존(?![재경중엄댓])', '{name}', x.replace('John', '{name}').replace('Alex', '{name}')) for x in c]
             cur = {'id': c[0], 'title': c[1] if len(c) > 1 else '', 'scene': c[2] if len(c) > 2 else '', 'b': c[3] if len(c) > 3 else '', 'turns': []}
             eps.append(cur)
+        elif cur and l.startswith('받아쓰기'):
+            cur['dict'] = re.findall(r'\d+', l)
         elif cur and re.match(r'\d+\s*\|', l):
             c = [x.strip() for x in l.split('|')]
             if len(c) >= 7 and c[2] == '-':      # Gemini 가 B 줄 앞에 빈 칸을 하나 더 넣은 묶음(L2_b6) — 형식만 바로잡음
@@ -36,7 +38,7 @@ for p in sorted(glob.glob(f'{R}/data/review/new/out/*.md')):
                 c[4] = re.sub(r'(?<![가-힣])존(?![재경중엄댓])', '{name}', c[4])
             if len(c) >= 7 and c[3] == c[2]: c[3] = '-'   # 여성판이 남성판과 같으면 없는 것으로
             if len(c) >= 7:
-                cur['turns'].append({'n': c[0], 'sp': c[1], 'pl': c[2], 'pl_f': '' if c[3] in ('-', '') else c[3], 'ko': c[4], 'note': c[5], 'emo': c[6].replace('emotion=', '')})
+                cur['turns'].append({'n': c[0], 'sp': c[1], 'pl': c[2], 'pl_f': '' if c[3] in ('-', '') else c[3], 'ko': c[4], 'note': '' if c[5] == '-' else c[5], 'emo': c[6].replace('emotion=', '') if c[6].replace('emotion=', '') in EMO else 'neutral'})
 
 
 def measure(ep):
@@ -73,6 +75,7 @@ for ep in eps:
         diff = nf_ != nm_
         body = ''.join(f'<div class="v{g}">{line("pl", "pl", g, " lang=\"pl\"")}{line("ko", "ko", g)}</div>' for g in 'mf')
         tag = '<span class="tag vf">남성판과 다른 줄</span>' if diff else ''
+        if t['n'] in ep.get('dict', []): tag += '<span class="tag">받아쓰기</span>'
         rows.append(f'<li class="{"a" if t["sp"] == "A" else "b"}"><span class="sp">{E(t["sp"])}</span><div class="tx">{body}<div class="meta">{tag}{line("note", "nt", "m")}<span class="emo">{EMO.get(t["emo"], E(t["emo"]))}</span></div></div></li>')
     warn = []
     if m['turns'] != m['want']: warn.append(f'턴 수 {m["turns"]} (목표 {m["want"]})')
