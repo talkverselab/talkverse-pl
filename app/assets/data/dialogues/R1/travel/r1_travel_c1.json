@@ -40,7 +40,14 @@
    "flags": [],
    "emotion": "worried",
    "ui": "bubble",
-   "at": "07:50"
+   "at": "07:50",
+   "lemmas": [
+    [
+     "Pociąg",
+     "pociąg",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -54,7 +61,14 @@
    "flags": [],
    "emotion": "stiff",
    "ui": "bubble",
-   "at": "07:51"
+   "at": "07:51",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -68,7 +82,14 @@
    "flags": [],
    "emotion": "annoyed",
    "ui": "bubble",
-   "at": "07:58"
+   "at": "07:58",
+   "lemmas": [
+    [
+     "wychodzi",
+     "wychodzić",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -82,7 +103,14 @@
    "flags": [],
    "emotion": "surprised",
    "ui": "bubble",
-   "at": "07:59"
+   "at": "07:59",
+   "lemmas": [
+    [
+     "pociągu",
+     "pociąg",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -96,7 +124,14 @@
    "flags": [],
    "emotion": "worried",
    "ui": "bubble",
-   "at": "08:05"
+   "at": "08:05",
+   "lemmas": [
+    [
+     "pociąg",
+     "pociąg",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -110,7 +145,8 @@
    "flags": [],
    "emotion": "shout",
    "ui": "bubble",
-   "at": "08:06"
+   "at": "08:06",
+   "lemmas": []
   },
   {
    "num": 7,
@@ -125,7 +161,8 @@
    "emotion": "sad",
    "ui": "bubble",
    "at": "08:07",
-   "stamp": "😭"
+   "stamp": "😭",
+   "lemmas": []
   },
   {
    "num": 8,
@@ -139,7 +176,19 @@
    "flags": [],
    "emotion": "worried",
    "ui": "bubble",
-   "at": "08:09"
+   "at": "08:09",
+   "lemmas": [
+    [
+     "biletu",
+     "bilet",
+     ""
+    ],
+    [
+     "pociągu",
+     "pociąg",
+     ""
+    ]
+   ]
   }
  ],
  "inflect": [

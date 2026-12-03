@@ -50,7 +50,8 @@
    "flags": [],
    "emotion": "worried",
    "ui": "bubble",
-   "at": "14:02"
+   "at": "14:02",
+   "lemmas": []
   },
   {
    "num": 2,
@@ -64,7 +65,8 @@
    "flags": [],
    "emotion": "surprised",
    "ui": "bubble",
-   "at": "14:02"
+   "at": "14:02",
+   "lemmas": []
   },
   {
    "num": 3,
@@ -78,7 +80,14 @@
    "flags": [],
    "emotion": "annoyed",
    "ui": "bubble",
-   "at": "14:03"
+   "at": "14:03",
+   "lemmas": [
+    [
+     "randka",
+     "randka",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -92,7 +101,19 @@
    "flags": [],
    "emotion": "surprised",
    "ui": "bubble",
-   "at": "14:03"
+   "at": "14:03",
+   "lemmas": [
+    [
+     "Serio",
+     "serio",
+     ""
+    ],
+    [
+     "Skąd",
+     "skąd",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -106,7 +127,14 @@
    "flags": [],
    "emotion": "stiff",
    "ui": "bubble",
-   "at": "14:04"
+   "at": "14:04",
+   "lemmas": [
+    [
+     "randka",
+     "randka",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -120,7 +148,8 @@
    "flags": [],
    "emotion": "amused",
    "ui": "bubble",
-   "at": "14:04"
+   "at": "14:04",
+   "lemmas": []
   },
   {
    "num": 7,
@@ -134,7 +163,14 @@
    "flags": [],
    "emotion": "worried",
    "ui": "bubble",
-   "at": "14:05"
+   "at": "14:05",
+   "lemmas": [
+    [
+     "babci",
+     "babcia",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -148,7 +184,14 @@
    "flags": [],
    "emotion": "shout",
    "ui": "bubble",
-   "at": "14:05"
+   "at": "14:05",
+   "lemmas": [
+    [
+     "okolicy",
+     "okolica",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -162,7 +205,19 @@
    "flags": [],
    "emotion": "shout",
    "ui": "bubble",
-   "at": "14:07"
+   "at": "14:07",
+   "lemmas": [
+    [
+     "Babcia",
+     "babcia",
+     ""
+    ],
+    [
+     "randkę",
+     "randka",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -176,7 +231,14 @@
    "flags": [],
    "emotion": "surprised",
    "ui": "bubble",
-   "at": "14:07"
+   "at": "14:07",
+   "lemmas": [
+    [
+     "randkę",
+     "randka",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -190,7 +252,8 @@
    "flags": [],
    "emotion": "worried",
    "ui": "bubble",
-   "at": "14:08"
+   "at": "14:08",
+   "lemmas": []
   },
   {
    "num": 12,
@@ -204,7 +267,19 @@
    "flags": [],
    "emotion": "shy",
    "ui": "bubble",
-   "at": "14:11"
+   "at": "14:11",
+   "lemmas": [
+    [
+     "Przyjdź",
+     "przyjść",
+     ""
+    ],
+    [
+     "babci",
+     "babcia",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

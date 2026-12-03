@@ -56,7 +56,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "kontrola",
+     "kontrola",
+     ""
+    ],
+    [
+     "biletów",
+     "bilet",
+     ""
+    ],
+    [
+     "pokazać",
+     "pokazać",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -68,7 +85,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "ogóle",
+     "ogół",
+     ""
+    ],
+    [
+     "bilet",
+     "bilet",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -80,7 +109,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "bilety",
+     "bilet",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -92,7 +128,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "bilety",
+     "bilet",
+     ""
+    ],
+    [
+     "obojga",
+     "oba",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -104,7 +152,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "dopiero",
+     "dopiero",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -116,7 +171,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "dowód",
+     "dowód",
+     ""
+    ],
+    [
+     "osobisty",
+     "osobisty",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -132,7 +199,24 @@
    "flags": [],
    "es_f": "Przepraszam, jestem w Krakowie dopiero tydzień. Nie wiedziałam, że trzeba kasować.",
    "emotion": "worried",
-   "rd_f": "프셰프라샴, 예스템 프 크라코비에 도피에로 티지엔. 니에 비에지아왐, 제 트셰바 카소바치."
+   "rd_f": "프셰프라샴, 예스템 프 크라코비에 도피에로 티지엔. 니에 비에지아왐, 제 트셰바 카소바치.",
+   "lemmas": [
+    [
+     "dopiero",
+     "dopiero",
+     ""
+    ],
+    [
+     "tydzień",
+     "tydzień",
+     ""
+    ],
+    [
+     "trzeba",
+     "trzeba",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -148,7 +232,8 @@
    "flags": [],
    "es_f": "Pani nie jest tutejsza?",
    "emotion": "polite",
-   "rd_f": "파니 니에 예스트 투테이샤?"
+   "rd_f": "파니 니에 예스트 투테이샤?",
+   "lemmas": []
   },
   {
    "num": 9,
@@ -164,7 +249,8 @@
    "flags": [],
    "es_f": "Nie, jestem turystką. I bardzo lubię kanary. Dzień dobry, panie kanarze!",
    "emotion": "cheerful",
-   "rd_f": "니에, 예스템 투리스트콩. 이 바르조 루비에 카나리. 지엔 도브리, 파니에 카나제!"
+   "rd_f": "니에, 예스템 투리스트콩. 이 바르조 루비에 카나리. 지엔 도브리, 파니에 카나제!",
+   "lemmas": []
   },
   {
    "num": 10,
@@ -180,7 +266,8 @@
    "flags": [],
    "es_f": "Jak Pani do mnie powiedziała?",
    "emotion": "annoyed",
-   "rd_f": "약 파니 도 므니에 포비에지아와?"
+   "rd_f": "약 파니 도 므니에 포비에지아와?",
+   "lemmas": []
   },
   {
    "num": 11,
@@ -196,7 +283,14 @@
    "flags": [],
    "es_f": "Przepraszam! Moja koleżanka jest tu nowa. Do kontrolerów tak się nie mówi!",
    "rd_f": "프셰프라샴! 모야 콜레잔카 예스트 투 노바. 도 콘트롤레루프 탁 시엥 니에 무비!",
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "kolega",
+     "kolega",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -208,7 +302,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Przecież",
+     "przecież",
+     ""
+    ],
+    [
+     "ładne",
+     "ładny",
+     ""
+    ],
+    [
+     "słowo",
+     "słowo",
+     ""
+    ]
+   ]
   },
   {
    "num": 13,
@@ -220,7 +331,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Ładne",
+     "ładny",
+     ""
+    ]
+   ]
   },
   {
    "num": 14,
@@ -236,7 +354,19 @@
    "flags": [],
    "es_f": "Dobrze. Mandatu nie będzie. Kanar odlatuje. Następnym razem kasujemy bilet, pani turystko.",
    "rd_f": "도브제. 만다투 니에 벵지에. 카나르 오들라투예. 나스템프님 라젬 카수예미 빌레트, 파니 투리스트코.",
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Następnym",
+     "następny",
+     ""
+    ],
+    [
+     "bilet",
+     "bilet",
+     ""
+    ]
+   ]
   },
   {
    "num": 15,
@@ -248,7 +378,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": []
   }
  ],
  "region": "Kraków",

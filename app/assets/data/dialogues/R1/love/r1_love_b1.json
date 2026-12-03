@@ -36,7 +36,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": []
   },
   {
    "num": 2,
@@ -48,7 +49,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": []
   },
   {
    "num": 3,
@@ -60,7 +62,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "imię",
+     "imię",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -72,7 +81,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Ładne",
+     "ładny",
+     ""
+    ],
+    [
+     "chociaż",
+     "chociaż",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -88,7 +109,14 @@
    "flags": [],
    "emotion": "amused",
    "es_f": "Bonifacja. Fajne, no nie?",
-   "rd_f": "보니파츠야. 파이네, 노 니에?"
+   "rd_f": "보니파츠야. 파이네, 노 니에?",
+   "lemmas": [
+    [
+     "Fajne",
+     "fajny",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -104,7 +132,19 @@
    "flags": [],
    "emotion": "tsukkomi",
    "es_f": "Bonifacja? Serio? Czemu akurat to?",
-   "rd_f": "보니파츠야? 세리오? 체무 아쿠라트 토?"
+   "rd_f": "보니파츠야? 세리오? 체무 아쿠라트 토?",
+   "lemmas": [
+    [
+     "Serio",
+     "serio",
+     ""
+    ],
+    [
+     "akurat",
+     "akurat",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -118,7 +158,8 @@
    "flags": [
     "romance"
    ],
-   "emotion": "shy"
+   "emotion": "shy",
+   "lemmas": []
   },
   {
    "num": 8,
@@ -132,7 +173,14 @@
    "flags": [
     "romance"
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Czyli",
+     "czyli",
+     ""
+    ]
+   ]
   }
  ],
  "inflect": [

@@ -53,7 +53,34 @@
    "flags": [],
    "emotion": "annoyed",
    "ui": "bubble",
-   "at": "14:02"
+   "at": "14:02",
+   "lemmas": [
+    [
+     "szef",
+     "szef",
+     ""
+    ],
+    [
+     "znowu",
+     "znowu",
+     ""
+    ],
+    [
+     "pyta",
+     "pytać",
+     ""
+    ],
+    [
+     "raport",
+     "raport",
+     ""
+    ],
+    [
+     "wczoraj",
+     "wczoraj",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -67,7 +94,14 @@
    "flags": [],
    "emotion": "amused",
    "ui": "bubble",
-   "at": "14:02"
+   "at": "14:02",
+   "lemmas": [
+    [
+     "Wiadomo",
+     "wiadomo",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -81,7 +115,8 @@
    "flags": [],
    "emotion": "teasing",
    "ui": "bubble",
-   "at": "14:03"
+   "at": "14:03",
+   "lemmas": []
   },
   {
    "num": 4,
@@ -95,7 +130,8 @@
    "flags": [],
    "emotion": "amused",
    "ui": "bubble",
-   "at": "14:03"
+   "at": "14:03",
+   "lemmas": []
   },
   {
    "num": 5,
@@ -109,7 +145,14 @@
    "flags": [],
    "emotion": "teasing",
    "ui": "bubble",
-   "at": "14:04"
+   "at": "14:04",
+   "lemmas": [
+    [
+     "kupił",
+     "kupić",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -123,7 +166,14 @@
    "flags": [],
    "emotion": "worried",
    "ui": "bubble",
-   "at": "14:05"
+   "at": "14:05",
+   "lemmas": [
+    [
+     "piszesz",
+     "pisać",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -137,7 +187,14 @@
    "flags": [],
    "emotion": "cheerful",
    "ui": "bubble",
-   "at": "14:05"
+   "at": "14:05",
+   "lemmas": [
+    [
+     "pytasz",
+     "pytać",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -151,7 +208,14 @@
    "flags": [],
    "emotion": "shout",
    "ui": "bubble",
-   "at": "14:05"
+   "at": "14:05",
+   "lemmas": [
+    [
+     "Szef",
+     "szef",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -169,7 +233,19 @@
    "es_f": "Nie gadaj... Napisałam to do wszystkich?!",
    "ui": "bubble",
    "at": "14:06",
-   "rd_f": "니에 가다이... 나피사왐 토 도 프시스트키흐?!"
+   "rd_f": "니에 가다이... 나피사왐 토 도 프시스트키흐?!",
+   "lemmas": [
+    [
+     "gadaj",
+     "gadać",
+     ""
+    ],
+    [
+     "Napisałem",
+     "napisać",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -183,7 +259,14 @@
    "flags": [],
    "emotion": "worried",
    "ui": "bubble",
-   "at": "14:06"
+   "at": "14:06",
+   "lemmas": [
+    [
+     "pisze",
+     "pisać",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -197,7 +280,14 @@
    "flags": [],
    "emotion": "amused",
    "ui": "bubble",
-   "at": "14:07"
+   "at": "14:07",
+   "lemmas": [
+    [
+     "napisał",
+     "napisać",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -212,7 +302,14 @@
    "emotion": "flustered",
    "ui": "bubble",
    "at": "14:07",
-   "stamp": "🫠"
+   "stamp": "🫠",
+   "lemmas": [
+    [
+     "Szukam",
+     "szukać",
+     ""
+    ]
+   ]
   }
  ]
 }

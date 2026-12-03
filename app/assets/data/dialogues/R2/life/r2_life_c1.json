@@ -58,7 +58,8 @@
    "flags": [],
    "emotion": "cheerful",
    "ui": "bubble",
-   "at": "12:10"
+   "at": "12:10",
+   "lemmas": []
   },
   {
    "num": 2,
@@ -76,7 +77,14 @@
    "emotion": "sad",
    "ui": "bubble",
    "at": "12:14",
-   "rd_f": "브 도무. 예스템 호라."
+   "rd_f": "브 도무. 예스템 호라.",
+   "lemmas": [
+    [
+     "chory",
+     "chory",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -90,7 +98,14 @@
    "flags": [],
    "emotion": "worried",
    "ui": "bubble",
-   "at": "12:14"
+   "at": "12:14",
+   "lemmas": [
+    [
+     "Serio",
+     "serio",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -104,7 +119,14 @@
    "flags": [],
    "emotion": "sad",
    "ui": "bubble",
-   "at": "12:15"
+   "at": "12:15",
+   "lemmas": [
+    [
+     "ciało",
+     "ciało",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -118,7 +140,14 @@
    "flags": [],
    "emotion": "worried",
    "ui": "bubble",
-   "at": "12:15"
+   "at": "12:15",
+   "lemmas": [
+    [
+     "cokolwiek",
+     "cokolwiek",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -133,7 +162,8 @@
    "emotion": "sad",
    "ui": "bubble",
    "at": "12:16",
-   "stamp": "🥲"
+   "stamp": "🥲",
+   "lemmas": []
   },
   {
    "num": 7,
@@ -147,7 +177,14 @@
    "flags": [],
    "emotion": "cheerful",
    "ui": "bubble",
-   "at": "12:16"
+   "at": "12:16",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -161,7 +198,8 @@
    "flags": [],
    "emotion": "surprised",
    "ui": "bubble",
-   "at": "12:17"
+   "at": "12:17",
+   "lemmas": []
   },
   {
    "num": 9,
@@ -175,7 +213,8 @@
    "flags": [],
    "emotion": "gentle",
    "ui": "bubble",
-   "at": "12:20"
+   "at": "12:20",
+   "lemmas": []
   },
   {
    "num": 10,
@@ -199,7 +238,8 @@
    ],
    "ui": "bubble",
    "at": "12:21",
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": []
   },
   {
    "num": 11,
@@ -213,7 +253,19 @@
    "flags": [],
    "emotion": "sad",
    "ui": "bubble",
-   "at": "12:23"
+   "at": "12:23",
+   "lemmas": [
+    [
+     "podziękuj",
+     "podziękować",
+     ""
+    ],
+    [
+     "płaczę",
+     "płakać",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -227,7 +279,14 @@
    "flags": [],
    "emotion": "teasing",
    "ui": "bubble",
-   "at": "12:23"
+   "at": "12:23",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

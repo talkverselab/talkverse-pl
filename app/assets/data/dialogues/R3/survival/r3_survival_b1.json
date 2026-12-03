@@ -54,7 +54,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "pokażę",
+     "pokazać",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -66,7 +73,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Serio",
+     "serio",
+     ""
+    ],
+    [
+     "kupujemy",
+     "kupować",
+     ""
+    ],
+    [
+     "gości",
+     "gość",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -78,7 +102,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "państwa",
+     "państwo",
+     ""
+    ],
+    [
+     "dzisiaj",
+     "dzisiaj",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -90,7 +126,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Poproszę",
+     "poprosić",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -106,7 +149,19 @@
    "flags": [],
    "es_f": "O, pani już mówi po polsku! Pamiętam panią. Rok temu pani tylko pokazywała palcem.",
    "emotion": "amused",
-   "rd_f": "오, 파니 유슈 무비 포 폴스쿠! 파미엥탐 파니옹. 록 테무 파니 틸코 포카지바와 팔쳄."
+   "rd_f": "오, 파니 유슈 무비 포 폴스쿠! 파미엥탐 파니옹. 록 테무 파니 틸코 포카지바와 팔쳄.",
+   "lemmas": [
+    [
+     "pokazywał",
+     "pokazywać",
+     ""
+    ],
+    [
+     "palcem",
+     "palec",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -122,7 +177,19 @@
    "flags": [],
    "es_f": "No właśnie. Wtedy tylko pokazywałaś palcem i mówiłaś: to, to, to.",
    "emotion": "teasing",
-   "rd_f": "노 브와시니에. 프테디 틸코 포카지바와시 팔쳄 이 무비와시 토, 토, 토."
+   "rd_f": "노 브와시니에. 프테디 틸코 포카지바와시 팔쳄 이 무비와시 토, 토, 토.",
+   "lemmas": [
+    [
+     "pokazywałeś",
+     "pokazywać",
+     ""
+    ],
+    [
+     "palcem",
+     "palec",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -134,7 +201,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "płacimy",
+     "płacić",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -150,7 +224,19 @@
    "flags": [],
    "es_f": "Dwanaście złotych. A to dla pani gratis. Miód od mojej siostry.",
    "emotion": "cheerful",
-   "rd_f": "드바나시치에 즈워티흐. 아 토 들라 파니 그라티스. 미우트 오트 모예이 시오스트리."
+   "rd_f": "드바나시치에 즈워티흐. 아 토 들라 파니 그라티스. 미우트 오트 모예이 시오스트리.",
+   "lemmas": [
+    [
+     "złotych",
+     "złoty",
+     ""
+    ],
+    [
+     "siostry",
+     "siostra",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -162,7 +248,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Przecież",
+     "przecież",
+     ""
+    ],
+    [
+     "kupujemy",
+     "kupować",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -178,7 +276,44 @@
    "flags": [],
    "es_f": "Mój syn mieszka za granicą. Na początku też tylko palcem pokazywał. Jak pani mówi po polsku, to jakbym jego słyszała.",
    "emotion": "gentle",
-   "rd_f": "무이 신 미에슈카 자 그라니총. 나 포총트쿠 테슈 틸코 팔쳄 포카지바우. 약 파니 무비 포 폴스쿠, 토 야크빔 예고 스위샤와."
+   "rd_f": "무이 신 미에슈카 자 그라니총. 나 포총트쿠 테슈 틸코 팔쳄 포카지바우. 약 파니 무비 포 폴스쿠, 토 야크빔 예고 스위샤와.",
+   "lemmas": [
+    [
+     "mieszka",
+     "mieszkać",
+     ""
+    ],
+    [
+     "granicą",
+     "granica",
+     ""
+    ],
+    [
+     "początku",
+     "początek",
+     ""
+    ],
+    [
+     "palcem",
+     "palec",
+     ""
+    ],
+    [
+     "pokazywał",
+     "pokazywać",
+     ""
+    ],
+    [
+     "jakbym",
+     "jakby",
+     ""
+    ],
+    [
+     "słyszała",
+     "słyszeć",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -190,7 +325,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shy"
+   "emotion": "shy",
+   "lemmas": []
   },
   {
    "num": 12,
@@ -206,7 +342,19 @@
    "flags": [],
    "es_f": "To niech pani nic nie mówi. Niech pani przychodzi w każdą sobotę i mówi po polsku.",
    "rd_f": "토 니에흐 파니 니츠 니에 무비. 니에흐 파니 프시호지 프 카즈동 소보테 이 무비 포 폴스쿠.",
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "przychodzi",
+     "przychodzić",
+     ""
+    ],
+    [
+     "sobotę",
+     "sobota",
+     ""
+    ]
+   ]
   },
   {
    "num": 13,
@@ -218,7 +366,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Przecież",
+     "przecież",
+     ""
+    ],
+    [
+     "przychodzę",
+     "przychodzić",
+     ""
+    ],
+    [
+     "dziesięciu",
+     "dziesięć",
+     ""
+    ]
+   ]
   },
   {
    "num": 14,
@@ -230,7 +395,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "sobotę",
+     "sobota",
+     ""
+    ],
+    [
+     "przyjdziemy",
+     "przyjść",
+     ""
+    ],
+    [
+     "dostanie",
+     "dostać",
+     ""
+    ]
+   ]
   },
   {
    "num": 15,
@@ -242,7 +424,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Może",
+     "może",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

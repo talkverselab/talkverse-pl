@@ -53,7 +53,14 @@
    "flags": [],
    "emotion": "polite",
    "es_f": "Co dla Państwa dzisiaj?",
-   "rd_f": "초 들라 판스트파 지시아이?"
+   "rd_f": "초 들라 판스트파 지시아이?",
+   "lemmas": [
+    [
+     "dzisiaj",
+     "dzisiaj",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -65,7 +72,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "bitą",
+     "bić",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -81,7 +95,14 @@
    "flags": [],
    "es_f": "Proszę. Dla pani też. Tylko uważajcie na mewy, tutaj nie mają wstydu.",
    "emotion": "polite",
-   "rd_f": "프로셰. 들라 파니 테슈. 틸코 우바자이치에 나 메비, 투타이 니에 마용 프스티두."
+   "rd_f": "프로셰. 들라 파니 테슈. 틸코 우바자이치에 나 메비, 투타이 니에 마용 프스티두.",
+   "lemmas": [
+    [
+     "wstydu",
+     "wstyd",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -93,7 +114,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": []
   },
   {
    "num": 5,
@@ -105,7 +127,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": []
   },
   {
    "num": 6,
@@ -127,7 +150,8 @@
      "Ej! Mój gofr!"
     ]
    ],
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": []
   },
   {
    "num": 7,
@@ -139,7 +163,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Następny",
+     "następny",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -151,7 +182,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "annoyed"
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "poproszę",
+     "poprosić",
+     ""
+    ],
+    [
+     "wysoko",
+     "wysoko",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -163,7 +206,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "tsukkomi"
+   "emotion": "tsukkomi",
+   "lemmas": [
+    [
+     "Wysoko",
+     "wysoko",
+     ""
+    ],
+    [
+     "Przecież",
+     "przecież",
+     ""
+    ],
+    [
+     "latają",
+     "latać",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -175,7 +235,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Spokojnie",
+     "spokojnie",
+     ""
+    ],
+    [
+     "plan",
+     "plan",
+     ""
+    ],
+    [
+     "pięć",
+     "pięć",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -187,7 +264,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "lecą",
+     "lecieć",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -203,7 +287,19 @@
    "flags": [],
    "emotion": "neutral",
    "es_f": "Państwo, uciekamy!",
-   "rd_f": "판스트포, 우치에카미!"
+   "rd_f": "판스트포, 우치에카미!",
+   "lemmas": [
+    [
+     "lecą",
+     "lecieć",
+     ""
+    ],
+    [
+     "uciekamy",
+     "uciekać",
+     ""
+    ]
+   ]
   },
   {
    "num": 13,
@@ -215,7 +311,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "zostaw",
+     "zostawić",
+     ""
+    ]
+   ]
   },
   {
    "num": 14,
@@ -227,7 +330,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": []
   },
   {
    "num": 15,
@@ -239,7 +343,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": []
   },
   {
    "num": 16,
@@ -251,7 +356,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Gdańsk",

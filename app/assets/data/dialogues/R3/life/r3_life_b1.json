@@ -55,7 +55,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "rady",
+     "rada",
+     ""
+    ],
+    [
+     "szafa",
+     "szafa",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -67,7 +79,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Przejdzie",
+     "przejść",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -83,7 +102,24 @@
    "flags": [],
    "es_f": "Proszę państwa, spokojnie! Wnosiłem większe rzeczy. Pianino na czwarte piętro!",
    "emotion": "cheerful",
-   "rd_f": "프로셰 판스트파, 스포코이니에! 브노시웸 비엥크셰 제치. 피아니노 나 치파르테 피엥트로!"
+   "rd_f": "프로셰 판스트파, 스포코이니에! 브노시웸 비엥크셰 제치. 피아니노 나 치파르테 피엥트로!",
+   "lemmas": [
+    [
+     "spokojnie",
+     "spokojnie",
+     ""
+    ],
+    [
+     "czwarte",
+     "czwarty",
+     ""
+    ],
+    [
+     "piętro",
+     "piętro",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -95,7 +131,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": []
   },
   {
    "num": 5,
@@ -107,7 +144,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "sąsiadem",
+     "sąsiad",
+     ""
+    ],
+    [
+     "leżał",
+     "leżeć",
+     ""
+    ],
+    [
+     "miesiąc",
+     "miesiąc",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -119,7 +173,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Super",
+     "super",
+     ""
+    ],
+    [
+     "miesiąc",
+     "miesiąc",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -131,7 +197,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "lewo",
+     "lewo",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -143,7 +216,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Czyje",
+     "czyj",
+     ""
+    ],
+    [
+     "lewo",
+     "lewo",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -159,7 +244,19 @@
    "flags": [],
    "emotion": "polite",
    "es_f": "Dzień dobry! Panie Jerzy, czy państwo długo jeszcze? Muszę wyjść z psem.",
-   "rd_f": "지엔 도브리! 파니에 예지, 치 판스트포 드우고 예슈체? 무셰 비이시치 스 프셈."
+   "rd_f": "지엔 도브리! 파니에 예지, 치 판스트포 드우고 예슈체? 무셰 비이시치 스 프셈.",
+   "lemmas": [
+    [
+     "długo",
+     "długo",
+     ""
+    ],
+    [
+     "psem",
+     "pies",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -171,7 +268,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "strony",
+     "strona",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -183,7 +287,19 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Szafa",
+     "szafa",
+     ""
+    ],
+    [
+     "drzwi",
+     "drzwi",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -195,7 +311,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "tamtej",
+     "tamten",
+     ""
+    ],
+    [
+     "stronie",
+     "strona",
+     ""
+    ]
+   ]
   },
   {
    "num": 13,
@@ -207,7 +335,34 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Spokojnie",
+     "spokojnie",
+     ""
+    ],
+    [
+     "pomysł",
+     "pomysł",
+     ""
+    ],
+    [
+     "Zdejmiemy",
+     "zdjąć",
+     ""
+    ],
+    [
+     "drzwi",
+     "drzwi",
+     ""
+    ],
+    [
+     "szafy",
+     "szafa",
+     ""
+    ]
+   ]
   },
   {
    "num": 14,
@@ -223,7 +378,24 @@
    "flags": [],
    "emotion": "surprised",
    "es_f": "Panie Jerzy, mój pies przeszedł przez szafę. Jest już u państwa.",
-   "rd_f": "파니에 예지, 무이 피에스 프셰셰드우 프셰스 샤페. 예스트 유슈 우 판스트파."
+   "rd_f": "파니에 예지, 무이 피에스 프셰셰드우 프셰스 샤페. 예스트 유슈 우 판스트파.",
+   "lemmas": [
+    [
+     "pies",
+     "pies",
+     ""
+    ],
+    [
+     "przeszedł",
+     "przejść",
+     ""
+    ],
+    [
+     "szafę",
+     "szafa",
+     ""
+    ]
+   ]
   },
   {
    "num": 15,
@@ -235,7 +407,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Świetnie",
+     "świetnie",
+     ""
+    ],
+    [
+     "szafę",
+     "szafa",
+     ""
+    ],
+    [
+     "psy",
+     "pies",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

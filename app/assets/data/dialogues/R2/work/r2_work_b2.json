@@ -52,7 +52,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "kawa",
+     "kawa",
+     ""
+    ],
+    [
+     "cukru",
+     "cukier",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -64,7 +76,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "skąd",
+     "skąd",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -78,7 +97,8 @@
    ],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": []
   },
   {
    "num": 4,
@@ -90,7 +110,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "znowu",
+     "znowu",
+     ""
+    ],
+    [
+     "padł",
+     "paść",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -102,7 +134,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Patrz",
+     "patrzeć",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -118,7 +157,14 @@
    "flags": [],
    "emotion": "cheerful",
    "es_f": "Super. Co ja bym zrobiła bez ciebie?",
-   "rd_f": "수페르. 초 야 빔 즈로비와 베스 치에비에?"
+   "rd_f": "수페르. 초 야 빔 즈로비와 베스 치에비에?",
+   "lemmas": [
+    [
+     "Super",
+     "super",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -130,7 +176,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "zjedz",
+     "zjeść",
+     ""
+    ],
+    [
+     "kanapka",
+     "kanapka",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -142,7 +200,8 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": []
   },
   {
    "num": 9,
@@ -154,7 +213,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": []
   },
   {
    "num": 10,
@@ -170,7 +230,8 @@
    "flags": [],
    "emotion": "flustered",
    "es_f": "Nie, nie! Chciałam powiedzieć Magdo!",
-   "rd_f": "니에, 니에! 흐치아왐 포비에지에치 마그도!"
+   "rd_f": "니에, 니에! 흐치아왐 포비에지에치 마그도!",
+   "lemmas": []
   },
   {
    "num": 11,
@@ -182,7 +243,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": []
   }
  ]
 }

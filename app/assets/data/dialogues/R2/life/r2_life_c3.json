@@ -68,7 +68,19 @@
    "emotion": "cheerful",
    "ui": "bubble",
    "at": "19:00",
-   "rd_f": "쿠보, 베시 포비에츠 마미에, 제 지엥쿠예 자 주페! 유슈 예스템 즈드로바."
+   "rd_f": "쿠보, 베시 포비에츠 마미에, 제 지엥쿠예 자 주페! 유슈 예스템 즈드로바.",
+   "lemmas": [
+    [
+     "zupę",
+     "zupa",
+     ""
+    ],
+    [
+     "zdrowy",
+     "zdrowy",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -82,7 +94,24 @@
    "flags": [],
    "emotion": "cheerful",
    "ui": "bubble",
-   "at": "19:02"
+   "at": "19:02",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ],
+    [
+     "zupa",
+     "zupa",
+     ""
+    ],
+    [
+     "smakowała",
+     "smakować",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -96,7 +125,14 @@
    "flags": [],
    "emotion": "excited",
    "ui": "bubble",
-   "at": "19:02"
+   "at": "19:02",
+   "lemmas": [
+    [
+     "zupa",
+     "zupa",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -110,7 +146,19 @@
    "flags": [],
    "emotion": "cheerful",
    "ui": "bubble",
-   "at": "19:04"
+   "at": "19:04",
+   "lemmas": [
+    [
+     "super",
+     "super",
+     ""
+    ],
+    [
+     "jeść",
+     "jeść",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -124,7 +172,8 @@
    "flags": [],
    "emotion": "cheerful",
    "ui": "bubble",
-   "at": "19:04"
+   "at": "19:04",
+   "lemmas": []
   },
   {
    "num": 6,
@@ -138,7 +187,14 @@
    "flags": [],
    "emotion": "neutral",
    "ui": "bubble",
-   "at": "19:05"
+   "at": "19:05",
+   "lemmas": [
+    [
+     "Wiadomo",
+     "wiadomo",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -152,7 +208,8 @@
    "flags": [],
    "emotion": "excited",
    "ui": "bubble",
-   "at": "19:05"
+   "at": "19:05",
+   "lemmas": []
   },
   {
    "num": 8,
@@ -166,7 +223,14 @@
    "flags": [],
    "emotion": "amused",
    "ui": "bubble",
-   "at": "19:06"
+   "at": "19:06",
+   "lemmas": [
+    [
+     "zupę",
+     "zupa",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -181,7 +245,14 @@
    "emotion": "flustered",
    "ui": "bubble",
    "at": "19:06",
-   "stamp": "😱"
+   "stamp": "😱",
+   "lemmas": [
+    [
+     "Zupę",
+     "zupa",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -195,7 +266,8 @@
    "flags": [],
    "emotion": "amused",
    "ui": "bubble",
-   "at": "19:07"
+   "at": "19:07",
+   "lemmas": []
   },
   {
    "num": 11,
@@ -209,7 +281,14 @@
    "flags": [],
    "emotion": "amused",
    "ui": "bubble",
-   "at": "19:08"
+   "at": "19:08",
+   "lemmas": [
+    [
+     "pyta",
+     "pytać",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

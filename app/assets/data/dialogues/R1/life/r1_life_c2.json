@@ -51,7 +51,8 @@
    "flags": [],
    "emotion": "cheerful",
    "ui": "bubble",
-   "at": "10:15"
+   "at": "10:15",
+   "lemmas": []
   },
   {
    "num": 2,
@@ -65,7 +66,8 @@
    "flags": [],
    "emotion": "cheerful",
    "ui": "bubble",
-   "at": "10:16"
+   "at": "10:16",
+   "lemmas": []
   },
   {
    "num": 3,
@@ -79,7 +81,24 @@
    "flags": [],
    "emotion": "cheerful",
    "ui": "bubble",
-   "at": "10:16"
+   "at": "10:16",
+   "lemmas": [
+    [
+     "Babcia",
+     "babcia",
+     ""
+    ],
+    [
+     "wysłała",
+     "wysłać",
+     ""
+    ],
+    [
+     "Odbierzesz",
+     "odebrać",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -97,7 +116,19 @@
    "es_f": "Już odebrałam. Co to w ogóle jest?!",
    "ui": "bubble",
    "at": "10:40",
-   "rd_f": "유슈 오데브라왐. 초 토 브 오굴레 예스트?!"
+   "rd_f": "유슈 오데브라왐. 초 토 브 오굴레 예스트?!",
+   "lemmas": [
+    [
+     "odebrałem",
+     "odebrać",
+     ""
+    ],
+    [
+     "ogóle",
+     "ogół",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -111,7 +142,14 @@
    "flags": [],
    "emotion": "amused",
    "ui": "bubble",
-   "at": "10:41"
+   "at": "10:41",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -126,7 +164,19 @@
    "emotion": "shout",
    "ui": "bubble",
    "at": "10:41",
-   "stamp": "😳"
+   "stamp": "😳",
+   "lemmas": [
+    [
+     "Serio",
+     "serio",
+     ""
+    ],
+    [
+     "tyle",
+     "tyle",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -140,7 +190,29 @@
    "flags": [],
    "emotion": "worried",
    "ui": "bubble",
-   "at": "10:44"
+   "at": "10:44",
+   "lemmas": [
+    [
+     "Babcia",
+     "babcia",
+     ""
+    ],
+    [
+     "jedzie",
+     "jechać",
+     ""
+    ],
+    [
+     "dziadkiem",
+     "dziadek",
+     ""
+    ],
+    [
+     "miesiąc",
+     "miesiąc",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -155,7 +227,8 @@
    "emotion": "annoyed",
    "ui": "bubble",
    "at": "10:44",
-   "stamp": "😱"
+   "stamp": "😱",
+   "lemmas": []
   }
  ]
 }

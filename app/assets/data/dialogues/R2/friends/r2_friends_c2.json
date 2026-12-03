@@ -57,7 +57,14 @@
    "flags": [],
    "emotion": "cheerful",
    "at": "18:05",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Rynku",
+     "rynek",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -72,7 +79,19 @@
    "emotion": "excited",
    "at": "18:06",
    "stamp": "🏃‍♀️",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "zaraz",
+     "zaraz",
+     ""
+    ],
+    [
+     "wychodzę",
+     "wychodzić",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -86,7 +105,8 @@
    "flags": [],
    "emotion": "teasing",
    "at": "18:20",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 4,
@@ -100,7 +120,19 @@
    "flags": [],
    "emotion": "flustered",
    "at": "18:21",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "wcale",
+     "wcale",
+     ""
+    ],
+    [
+     "rusza",
+     "ruszać",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -114,7 +146,14 @@
    "flags": [],
    "emotion": "teasing",
    "at": "18:21",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Serio",
+     "serio",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -128,7 +167,14 @@
    "flags": [],
    "emotion": "annoyed",
    "at": "18:22",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Pełno",
+     "pełno",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -142,7 +188,8 @@
    "flags": [],
    "emotion": "teasing",
    "at": "18:24",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 8,
@@ -156,7 +203,8 @@
    "flags": [],
    "emotion": "stiff",
    "at": "18:24",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 9,
@@ -170,7 +218,19 @@
    "flags": [],
    "emotion": "amused",
    "at": "18:25",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "siedzisz",
+     "siedzieć",
+     ""
+    ],
+    [
+     "kawą",
+     "kawa",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -184,7 +244,14 @@
    "flags": [],
    "emotion": "stiff",
    "at": "18:26",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "serio",
+     "serio",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -198,7 +265,8 @@
    "flags": [],
    "emotion": "amused",
    "at": "18:26",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 12,
@@ -213,7 +281,8 @@
    "emotion": "flustered",
    "at": "18:27",
    "stamp": "😅",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   }
  ]
 }

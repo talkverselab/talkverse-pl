@@ -58,7 +58,14 @@
    "flags": [],
    "es_f": "Dzień dobry, proszę siadać. Pani pierwszy raz u nas?",
    "emotion": "polite",
-   "rd_f": "지엔 도브리, 프로셰 시아다치. 파니 피에르프시 라스 우 나스?"
+   "rd_f": "지엔 도브리, 프로셰 시아다치. 파니 피에르프시 라스 우 나스?",
+   "lemmas": [
+    [
+     "siadać",
+     "siadać",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -70,7 +77,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Szczerze",
+     "szczerze",
+     ""
+    ],
+    [
+     "denerwuję",
+     "denerwować",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -82,7 +101,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -94,7 +120,29 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "centymetr",
+     "centymetr",
+     ""
+    ],
+    [
+     "krócej",
+     "krótko",
+     ""
+    ],
+    [
+     "tyłu",
+     "tył",
+     ""
+    ],
+    [
+     "bokach",
+     "bok",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -106,7 +154,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "dokładnie",
+     "dokładnie",
+     ""
+    ],
+    [
+     "centymetry",
+     "centymetr",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -122,7 +182,19 @@
    "flags": [],
    "es_f": "Ej, w sobotę idziemy na imprezę do Oli. Masz wyglądać ładnie.",
    "emotion": "teasing",
-   "rd_f": "에이, 프 소보테 이지에미 나 임프레제 도 올리. 마슈 비글롱다치 와드니에."
+   "rd_f": "에이, 프 소보테 이지에미 나 임프레제 도 올리. 마슈 비글롱다치 와드니에.",
+   "lemmas": [
+    [
+     "sobotę",
+     "sobota",
+     ""
+    ],
+    [
+     "imprezę",
+     "impreza",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -138,7 +210,24 @@
    "flags": [],
    "es_f": "Spoko. Będę najładniejsza na imprezie.",
    "emotion": "amused",
-   "rd_f": "스포코. 벵데 나이와드니에이샤 나 임프레지에."
+   "rd_f": "스포코. 벵데 나이와드니에이샤 나 임프레지에.",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ],
+    [
+     "najfajniejszy",
+     "fajny",
+     ""
+    ],
+    [
+     "imprezie",
+     "impreza",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -150,7 +239,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "centymetrów",
+     "centymetr",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -162,7 +258,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": []
   },
   {
    "num": 10,
@@ -174,7 +271,29 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Patrz",
+     "patrzeć",
+     ""
+    ],
+    [
+     "pisze",
+     "pisać",
+     ""
+    ],
+    [
+     "impreza",
+     "impreza",
+     ""
+    ],
+    [
+     "chłopakami",
+     "chłopak",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -186,7 +305,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "spojrzeć",
+     "spojrzeć",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -198,7 +324,14 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "włosy",
+     "włos",
+     ""
+    ]
+   ]
   },
   {
    "num": 13,
@@ -214,7 +347,14 @@
    "flags": [],
    "es_f": "Dwanaście centymetrów, tak jak pani chciała.",
    "emotion": "surprised",
-   "rd_f": "드바나시치에 첸티메트루프, 탁 약 파니 흐치아와."
+   "rd_f": "드바나시치에 첸티메트루프, 탁 약 파니 흐치아와.",
+   "lemmas": [
+    [
+     "centymetrów",
+     "centymetr",
+     ""
+    ]
+   ]
   },
   {
    "num": 14,
@@ -230,7 +370,19 @@
    "flags": [],
    "es_f": "Znowu na wszystko tylko tak? Serio?",
    "emotion": "teasing",
-   "rd_f": "즈노부 나 프시스트코 틸코 탁? 세리오?"
+   "rd_f": "즈노부 나 프시스트코 틸코 탁? 세리오?",
+   "lemmas": [
+    [
+     "Znowu",
+     "znowu",
+     ""
+    ],
+    [
+     "Serio",
+     "serio",
+     ""
+    ]
+   ]
   },
   {
    "num": 15,
@@ -242,7 +394,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "sad"
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "może",
+     "może",
+     ""
+    ],
+    [
+     "sobotę",
+     "sobota",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

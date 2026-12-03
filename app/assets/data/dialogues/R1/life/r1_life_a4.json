@@ -48,7 +48,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "koszula",
+     "koszula",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -64,7 +71,14 @@
    "flags": [],
    "emotion": "cheerful",
    "es_f": "No, zrobiłam pranie z moją bluzą.",
-   "rd_f": "노, 즈로비왐 프라니에 즈 모용 블루종."
+   "rd_f": "노, 즈로비왐 프라니에 즈 모용 블루종.",
+   "lemmas": [
+    [
+     "pranie",
+     "prać",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -76,7 +90,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "czerwoną",
+     "czerwony",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -88,7 +109,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "martw",
+     "martwić",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -100,7 +128,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": []
   },
   {
    "num": 6,
@@ -112,7 +141,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "spoko",
+     "spoko",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -124,7 +160,24 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "koszule",
+     "koszula",
+     ""
+    ],
+    [
+     "Jutro",
+     "jutro",
+     ""
+    ],
+    [
+     "rozmowa",
+     "rozmowa",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -136,7 +189,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Przynajmniej",
+     "przynajmniej",
+     ""
+    ],
+    [
+     "zapamiętają",
+     "zapamiętać",
+     ""
+    ]
+   ]
   }
  ]
 }

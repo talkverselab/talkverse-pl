@@ -59,7 +59,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Cicho",
+     "cicho",
+     ""
+    ],
+    [
+     "hałasu",
+     "hałas",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -71,7 +83,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Serio",
+     "serio",
+     ""
+    ],
+    [
+     "właściwie",
+     "właściwie",
+     ""
+    ],
+    [
+     "szukasz",
+     "szukać",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -83,7 +112,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Babcia",
+     "babcia",
+     ""
+    ],
+    [
+     "obiad",
+     "obiad",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -95,7 +136,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "lesie",
+     "las",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -107,7 +155,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Patrz",
+     "patrzeć",
+     ""
+    ],
+    [
+     "drzewami",
+     "drzewo",
+     ""
+    ],
+    [
+     "żółta",
+     "żółty",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -119,7 +184,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "żółta",
+     "żółty",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -131,7 +203,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": []
   },
   {
    "num": 8,
@@ -143,7 +216,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Słyszę",
+     "słyszeć",
+     ""
+    ],
+    [
+     "drzewem",
+     "drzewo",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -155,7 +240,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Słyszysz",
+     "słyszeć",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -167,7 +259,14 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Patrz",
+     "patrzeć",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -179,7 +278,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Żywa",
+     "żywy",
+     ""
+    ],
+    [
+     "Babcia",
+     "babcia",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -191,7 +302,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "oddaję",
+     "oddawać",
+     ""
+    ]
+   ]
   }
  ]
 }

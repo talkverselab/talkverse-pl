@@ -44,7 +44,8 @@
    "flags": [],
    "emotion": "cheerful",
    "at": "07:40",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 2,
@@ -58,7 +59,8 @@
    "flags": [],
    "emotion": "cheerful",
    "at": "07:41",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 3,
@@ -72,7 +74,14 @@
    "flags": [],
    "emotion": "teasing",
    "at": "07:42",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "serio",
+     "serio",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -86,7 +95,8 @@
    "flags": [],
    "emotion": "amused",
    "at": "07:43",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 5,
@@ -101,7 +111,19 @@
    "emotion": "excited",
    "at": "07:45",
    "stamp": "🛒",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ],
+    [
+     "Kupuję",
+     "kupować",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -116,7 +138,14 @@
    "emotion": "amused",
    "at": "07:45",
    "stamp": "😋",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Reszta",
+     "reszta",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

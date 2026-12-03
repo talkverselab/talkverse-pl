@@ -58,7 +58,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Marek",
+     "marka",
+     ""
+    ],
+    [
+     "czarną",
+     "czarny",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -74,7 +86,24 @@
    "flags": [],
    "es_f": "Dzień dobry. Co podać? Może coś do kawy?",
    "emotion": "stiff",
-   "rd_f": "지엔 도브리. 초 포다치? 모제 초시 도 카비?"
+   "rd_f": "지엔 도브리. 초 포다치? 모제 초시 도 카비?",
+   "lemmas": [
+    [
+     "podać",
+     "podać",
+     ""
+    ],
+    [
+     "Może",
+     "może",
+     ""
+    ],
+    [
+     "kawy",
+     "kawa",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -90,7 +119,29 @@
    "flags": [],
    "es_f": "Pani? Marek, co ty? Wczoraj graliśmy w karty.",
    "emotion": "surprised",
-   "rd_f": "파니? 마렉, 초 티? 프초라이 그랄리시미 프 카르티."
+   "rd_f": "파니? 마렉, 초 티? 프초라이 그랄리시미 프 카르티.",
+   "lemmas": [
+    [
+     "Marek",
+     "marka",
+     ""
+    ],
+    [
+     "Wczoraj",
+     "wczoraj",
+     ""
+    ],
+    [
+     "graliśmy",
+     "grać",
+     ""
+    ],
+    [
+     "karty",
+     "karta",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -102,7 +153,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Cicho",
+     "cicho",
+     ""
+    ],
+    [
+     "tyłu",
+     "tył",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -118,7 +181,8 @@
    "flags": [],
    "es_f": "Aha. To ja też będę mówiła pani.",
    "emotion": "amused",
-   "rd_f": "아하. 토 야 테슈 벵데 무비와 파니."
+   "rd_f": "아하. 토 야 테슈 벵데 무비와 파니.",
+   "lemmas": []
   },
   {
    "num": 6,
@@ -130,7 +194,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Poproszę",
+     "poprosić",
+     ""
+    ],
+    [
+     "czarną",
+     "czarny",
+     ""
+    ],
+    [
+     "kawę",
+     "kawa",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -142,7 +223,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": []
   },
   {
    "num": 8,
@@ -158,7 +240,14 @@
    "flags": [],
    "es_f": "Tak. A ile pan bierze?",
    "emotion": "polite",
-   "rd_f": "탁. 아 일레 판 비에제?"
+   "rd_f": "탁. 아 일레 판 비에제?",
+   "lemmas": [
+    [
+     "bierze",
+     "brać",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -170,7 +259,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": []
   },
   {
    "num": 10,
@@ -182,7 +272,29 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Marek",
+     "marka",
+     ""
+    ],
+    [
+     "sprzedaż",
+     "sprzedaż",
+     ""
+    ],
+    [
+     "kosztuje",
+     "kosztować",
+     ""
+    ],
+    [
+     "złotych",
+     "złoty",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -198,7 +310,19 @@
    "flags": [],
    "es_f": "Przepraszam! Chciałam zapytać, ile to kosztuje!",
    "emotion": "flustered",
-   "rd_f": "프셰프라샴! 흐치아왐 자피타치, 일레 토 코슈투예!"
+   "rd_f": "프셰프라샴! 흐치아왐 자피타치, 일레 토 코슈투예!",
+   "lemmas": [
+    [
+     "zapytać",
+     "zapytać",
+     ""
+    ],
+    [
+     "kosztuje",
+     "kosztować",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -210,7 +334,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Szkoda",
+     "szkoda",
+     ""
+    ],
+    [
+     "pyta",
+     "pytać",
+     ""
+    ]
+   ]
   },
   {
    "num": 13,
@@ -222,7 +358,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shy"
+   "emotion": "shy",
+   "lemmas": []
   },
   {
    "num": 14,
@@ -238,7 +375,29 @@
    "flags": [],
    "emotion": "cheerful",
    "es_f": "Dobra Marek, do koleżanki możesz mówić po imieniu. Tylko nie sprzedawaj się tanio.",
-   "rd_f": "도브라 마렉, 도 콜레잔키 모제슈 무비치 포 이미에니우. 틸코 니에 스프셰다바이 시엥 타니오."
+   "rd_f": "도브라 마렉, 도 콜레잔키 모제슈 무비치 포 이미에니우. 틸코 니에 스프셰다바이 시엥 타니오.",
+   "lemmas": [
+    [
+     "Marek",
+     "marka",
+     ""
+    ],
+    [
+     "kolegi",
+     "kolega",
+     ""
+    ],
+    [
+     "imieniu",
+     "imię",
+     ""
+    ],
+    [
+     "sprzedawaj",
+     "sprzedawać",
+     ""
+    ]
+   ]
   },
   {
    "num": 15,
@@ -250,7 +409,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Słyszysz",
+     "słyszeć",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

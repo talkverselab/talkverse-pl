@@ -52,7 +52,34 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "znowu",
+     "znowu",
+     ""
+    ],
+    [
+     "padł",
+     "paść",
+     ""
+    ],
+    [
+     "Klienci",
+     "klient",
+     ""
+    ],
+    [
+     "dziesięć",
+     "dziesięć",
+     ""
+    ],
+    [
+     "minut",
+     "minuta",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -64,7 +91,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Spokojnie",
+     "spokojnie",
+     ""
+    ],
+    [
+     "pokaż",
+     "pokazać",
+     ""
+    ],
+    [
+     "Może",
+     "może",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -76,7 +120,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "annoyed"
+   "emotion": "annoyed",
+   "lemmas": []
   },
   {
    "num": 4,
@@ -88,7 +133,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Patrz",
+     "patrzeć",
+     ""
+    ],
+    [
+     "rusza",
+     "ruszać",
+     ""
+    ],
+    [
+     "Działa",
+     "działać",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -100,7 +162,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Działa",
+     "działać",
+     ""
+    ],
+    [
+     "dziwnie",
+     "dziwnie",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -112,7 +186,34 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Państwa",
+     "państwo",
+     ""
+    ],
+    [
+     "zapraszam",
+     "zapraszać",
+     ""
+    ],
+    [
+     "kuchnia",
+     "kuchnia",
+     ""
+    ],
+    [
+     "Zaraz",
+     "zaraz",
+     ""
+    ],
+    [
+     "kawa",
+     "kawa",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -124,7 +225,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Szef",
+     "szef",
+     ""
+    ],
+    [
+     "klientami",
+     "klient",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -140,7 +253,19 @@
    "flags": [],
    "es_f": "Pani zrobi nam cztery kawy, prawda?",
    "emotion": "polite",
-   "rd_f": "파니 즈로비 남 치테리 카비, 프라브다?"
+   "rd_f": "파니 즈로비 남 치테리 카비, 프라브다?",
+   "lemmas": [
+    [
+     "cztery",
+     "cztery",
+     ""
+    ],
+    [
+     "kawy",
+     "kawa",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -152,7 +277,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "mlekiem",
+     "mleko",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -164,7 +296,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "mlekiem",
+     "mleko",
+     ""
+    ],
+    [
+     "Goście",
+     "gość",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -176,7 +320,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Mleko",
+     "mleko",
+     ""
+    ],
+    [
+     "wyprawia",
+     "wyprawiać",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -188,7 +344,19 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Uwaga",
+     "uwaga",
+     ""
+    ],
+    [
+     "Wszędzie",
+     "wszędzie",
+     ""
+    ]
+   ]
   },
   {
    "num": 13,
@@ -210,7 +378,19 @@
      "nasza nowa kawa."
     ]
    ],
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Państwa",
+     "państwo",
+     ""
+    ],
+    [
+     "kawa",
+     "kawa",
+     ""
+    ]
+   ]
   },
   {
    "num": 14,
@@ -222,7 +402,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Szefie",
+     "szef",
+     ""
+    ]
+   ]
   },
   {
    "num": 15,
@@ -234,7 +421,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Klienci",
+     "klient",
+     ""
+    ]
+   ]
   },
   {
    "num": 16,
@@ -246,7 +440,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "zasługuje",
+     "zasługiwać",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

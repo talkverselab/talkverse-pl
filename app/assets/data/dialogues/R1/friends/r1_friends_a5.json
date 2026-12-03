@@ -46,7 +46,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "pokojem",
+     "pokój",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -58,7 +65,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "annoyed"
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Strasznie",
+     "strasznie",
+     ""
+    ],
+    [
+     "Łóżko",
+     "łóżko",
+     ""
+    ],
+    [
+     "kuchni",
+     "kuchnia",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -70,7 +94,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "sensu",
+     "sens",
+     ""
+    ],
+    [
+     "pokój",
+     "pokój",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -82,7 +118,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "pokoju",
+     "pokój",
+     ""
+    ],
+    [
+     "żywy",
+     "żywy",
+     ""
+    ],
+    [
+     "ptak",
+     "ptak",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -94,7 +147,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "babcia",
+     "babcia",
+     ""
+    ],
+    [
+     "wolny",
+     "wolny",
+     ""
+    ],
+    [
+     "pokój",
+     "pokój",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -106,7 +176,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "babcią",
+     "babcia",
+     ""
+    ],
+    [
+     "mieszkać",
+     "mieszkać",
+     ""
+    ],
+    [
+     "serio",
+     "serio",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -118,7 +205,19 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Pytała",
+     "pytać",
+     ""
+    ],
+    [
+     "kupiła",
+     "kupić",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -130,7 +229,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shy"
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "płaczę",
+     "płakać",
+     ""
+    ],
+    [
+     "wiatr",
+     "wiatr",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

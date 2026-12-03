@@ -48,7 +48,19 @@
    "flags": [],
    "emotion": "annoyed",
    "ui": "bubble",
-   "at": "21:10"
+   "at": "21:10",
+   "lemmas": [
+    [
+     "ciągle",
+     "ciągle",
+     ""
+    ],
+    [
+     "zabiera",
+     "zabierać",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -62,7 +74,14 @@
    "flags": [],
    "emotion": "surprised",
    "ui": "bubble",
-   "at": "21:11"
+   "at": "21:11",
+   "lemmas": [
+    [
+     "Skąd",
+     "skąd",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -80,7 +99,24 @@
    "es_f": "Z pralni. Wczoraj miałam sporo skarpetek na suszarce. Dziś nie ma ani jednej!",
    "rd_f": "스 프랄니. 프초라이 미아왐 스포로 스카르페텍 나 수샤르체. 지시 니에 마 아니 예드네이!",
    "ui": "bubble",
-   "at": "21:11"
+   "at": "21:11",
+   "lemmas": [
+    [
+     "Wczoraj",
+     "wczoraj",
+     ""
+    ],
+    [
+     "sporo",
+     "sporo",
+     ""
+    ],
+    [
+     "ani",
+     "ani",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -94,7 +130,24 @@
    "flags": [],
    "emotion": "teasing",
    "ui": "bubble",
-   "at": "21:12"
+   "at": "21:12",
+   "lemmas": [
+    [
+     "Może",
+     "może",
+     ""
+    ],
+    [
+     "sąsiad",
+     "sąsiad",
+     ""
+    ],
+    [
+     "dołu",
+     "dół",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -112,7 +165,14 @@
    "es_f": "Pytałam go. Nic nie wie. Kolorowe, w kropki były...",
    "rd_f": "피타왐 고. 니츠 니에 비에. 콜로로베, 프 크로프키 비위...",
    "ui": "bubble",
-   "at": "21:14"
+   "at": "21:14",
+   "lemmas": [
+    [
+     "Pytałem",
+     "pytać",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -126,7 +186,8 @@
    "flags": [],
    "emotion": "flustered",
    "ui": "bubble",
-   "at": "21:16"
+   "at": "21:16",
+   "lemmas": []
   },
   {
    "num": 7,
@@ -140,7 +201,14 @@
    "flags": [],
    "emotion": "surprised",
    "ui": "bubble",
-   "at": "21:16"
+   "at": "21:16",
+   "lemmas": [
+    [
+     "Skąd",
+     "skąd",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -155,7 +223,8 @@
    "emotion": "shy",
    "ui": "bubble",
    "at": "21:19",
-   "stamp": "🙈"
+   "stamp": "🙈",
+   "lemmas": []
   }
  ],
  "region": "Kraków",

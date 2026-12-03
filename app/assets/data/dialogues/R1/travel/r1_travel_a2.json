@@ -46,7 +46,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Patrz",
+     "patrzeć",
+     ""
+    ],
+    [
+     "zamek",
+     "zamek",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -58,7 +70,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Ładny",
+     "ładny",
+     ""
+    ],
+    [
+     "kurtka",
+     "kurtka",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -74,7 +98,19 @@
    "flags": [],
    "emotion": "cheerful",
    "es_f": "Głodna jesteś? Mam kanapkę.",
-   "rd_f": "그워드나 예스테시? 맘 카나프케."
+   "rd_f": "그워드나 예스테시? 맘 카나프케.",
+   "lemmas": [
+    [
+     "Głodny",
+     "głodny",
+     ""
+    ],
+    [
+     "kanapkę",
+     "kanapka",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -86,7 +122,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Zamek",
+     "zamek",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -98,7 +141,14 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Zamek",
+     "zamek",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -110,7 +160,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "annoyed"
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "kurtce",
+     "kurtka",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -122,7 +179,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "może",
+     "może",
+     ""
+    ],
+    [
+     "kanapka",
+     "kanapka",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -138,7 +207,19 @@
    "flags": [],
    "emotion": "annoyed",
    "es_f": "Kuba! Zimno mi, nie jestem głodna!",
-   "rd_f": "쿠바! 짐노 미, 니에 예스템 그워드나!"
+   "rd_f": "쿠바! 짐노 미, 니에 예스템 그워드나!",
+   "lemmas": [
+    [
+     "Zimno",
+     "zimno",
+     ""
+    ],
+    [
+     "głodny",
+     "głodny",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

@@ -56,7 +56,14 @@
    "flags": [],
    "emotion": "cheerful",
    "at": "07:00",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "pociągu",
+     "pociąg",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -70,7 +77,24 @@
    "flags": [],
    "emotion": "cheerful",
    "at": "07:05",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ],
+    [
+     "Siedzę",
+     "siedzieć",
+     ""
+    ],
+    [
+     "pociągu",
+     "pociąg",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -84,7 +108,19 @@
    "flags": [],
    "emotion": "teasing",
    "at": "07:06",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Wiadomo",
+     "wiadomo",
+     ""
+    ],
+    [
+     "gór",
+     "góra",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -98,7 +134,14 @@
    "flags": [],
    "emotion": "surprised",
    "at": "08:30",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "góry",
+     "góra",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -112,7 +155,14 @@
    "flags": [],
    "emotion": "worried",
    "at": "08:31",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "gór",
+     "góra",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -126,7 +176,14 @@
    "flags": [],
    "emotion": "worried",
    "at": "08:33",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "wodę",
+     "woda",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -140,7 +197,14 @@
    "flags": [],
    "emotion": "surprised",
    "at": "08:33",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "woda",
+     "woda",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -154,7 +218,14 @@
    "flags": [],
    "emotion": "surprised",
    "at": "08:35",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "morze",
+     "morze",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -168,7 +239,19 @@
    "flags": [],
    "emotion": "shout",
    "at": "08:35",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "strasznie",
+     "strasznie",
+     ""
+    ],
+    [
+     "gór",
+     "góra",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -182,7 +265,14 @@
    "flags": [],
    "emotion": "stiff",
    "at": "08:40",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -196,7 +286,8 @@
    "flags": [],
    "emotion": "annoyed",
    "at": "08:41",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 12,
@@ -211,7 +302,14 @@
    "emotion": "cheerful",
    "at": "08:42",
    "stamp": "🌊",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Przyjedź",
+     "przyjechać",
+     ""
+    ]
+   ]
   }
  ]
 }

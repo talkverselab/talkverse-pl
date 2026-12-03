@@ -53,7 +53,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "znowu",
+     "znowu",
+     ""
+    ],
+    [
+     "woda",
+     "woda",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -65,7 +77,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ],
+    [
+     "naprawię",
+     "naprawić",
+     ""
+    ],
+    [
+     "dzwoń",
+     "dzwonić",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -77,7 +106,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "otworzysz",
+     "otworzyć",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -89,7 +125,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Dawaj",
+     "dawać",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -101,7 +144,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Woda",
+     "woda",
+     ""
+    ],
+    [
+     "leci",
+     "lecieć",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -113,7 +168,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": []
   },
   {
    "num": 7,
@@ -125,7 +181,34 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Sąsiad",
+     "sąsiad",
+     ""
+    ],
+    [
+     "dołu",
+     "dół",
+     ""
+    ],
+    [
+     "dzwoni",
+     "dzwonić",
+     ""
+    ],
+    [
+     "wodę",
+     "woda",
+     ""
+    ],
+    [
+     "łóżku",
+     "łóżko",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -137,7 +220,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "dzwonić",
+     "dzwonić",
+     ""
+    ],
+    [
+     "właściciela",
+     "właściciel",
+     ""
+    ]
+   ]
   }
  ]
 }

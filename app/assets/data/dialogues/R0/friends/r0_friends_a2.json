@@ -45,7 +45,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "kawałek",
+     "kawałek",
+     ""
+    ],
+    [
+     "ciasto",
+     "ciasto",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -57,7 +69,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "super",
+     "super",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -69,7 +88,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "babci",
+     "babcia",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -81,7 +107,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Przecież",
+     "przecież",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -93,7 +126,24 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "babcia",
+     "babcia",
+     ""
+    ],
+    [
+     "ciasto",
+     "ciasto",
+     ""
+    ],
+    [
+     "odda",
+     "oddać",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -105,7 +155,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Babcia",
+     "babcia",
+     ""
+    ],
+    [
+     "Witaj",
+     "witać",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

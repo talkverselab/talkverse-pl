@@ -51,7 +51,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "wieczór",
+     "wieczór",
+     ""
+    ],
+    [
+     "Witamy",
+     "witać",
+     ""
+    ],
+    [
+     "Państwo",
+     "państwo",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -63,7 +80,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Pokój",
+     "pokój",
+     ""
+    ],
+    [
+     "widokiem",
+     "widok",
+     ""
+    ],
+    [
+     "morze",
+     "morze",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -75,7 +109,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "sprawdzam",
+     "sprawdzać",
+     ""
+    ],
+    [
+     "Pokój",
+     "pokój",
+     ""
+    ],
+    [
+     "osób",
+     "osoba",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -87,7 +138,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Widok",
+     "widok",
+     ""
+    ],
+    [
+     "morze",
+     "morze",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -99,7 +162,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -115,7 +185,24 @@
    "flags": [],
    "es_f": "Pokój sto dwa, parter. Proszę, klucz dla pani.",
    "emotion": "polite",
-   "rd_f": "포쿠이 스토 드바, 파르테르. 프로셰, 클루치 들라 파니."
+   "rd_f": "포쿠이 스토 드바, 파르테르. 프로셰, 클루치 들라 파니.",
+   "lemmas": [
+    [
+     "Pokój",
+     "pokój",
+     ""
+    ],
+    [
+     "sto",
+     "sto",
+     ""
+    ],
+    [
+     "klucz",
+     "klucz",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -127,7 +214,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "morze",
+     "morze",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -139,7 +233,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Morze",
+     "morze",
+     ""
+    ],
+    [
+     "minut",
+     "minuta",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -151,7 +257,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "pisało",
+     "pisać",
+     ""
+    ],
+    [
+     "pokoju",
+     "pokój",
+     ""
+    ],
+    [
+     "widok",
+     "widok",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -163,7 +286,34 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Nad",
+     "nad",
+     ""
+    ],
+    [
+     "łóżkiem",
+     "łóżko",
+     ""
+    ],
+    [
+     "wisi",
+     "wisieć",
+     ""
+    ],
+    [
+     "obraz",
+     "obraz",
+     ""
+    ],
+    [
+     "Morze",
+     "morze",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -175,7 +325,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Obraz",
+     "obraz",
+     ""
+    ],
+    [
+     "sumie",
+     "suma",
+     ""
+    ],
+    [
+     "widok",
+     "widok",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -187,7 +354,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "widok",
+     "widok",
+     ""
+    ],
+    [
+     "morze",
+     "morze",
+     ""
+    ]
+   ]
   },
   {
    "num": 13,
@@ -199,7 +378,39 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Państwo",
+     "państwo",
+     ""
+    ],
+    [
+     "sto",
+     "sto",
+     ""
+    ],
+    [
+     "złotych",
+     "złoty",
+     ""
+    ],
+    [
+     "pokój",
+     "pokój",
+     ""
+    ],
+    [
+     "czwartym",
+     "czwarty",
+     ""
+    ],
+    [
+     "okno",
+     "okno",
+     ""
+    ]
+   ]
   },
   {
    "num": 14,
@@ -211,7 +422,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "annoyed"
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "płacisz",
+     "płacić",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Gdańsk",

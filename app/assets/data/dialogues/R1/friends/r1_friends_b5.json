@@ -50,7 +50,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Bierz",
+     "brać",
+     ""
+    ],
+    [
+     "prosto",
+     "prosto",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -62,7 +74,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "babciu",
+     "babcia",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -74,7 +93,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "babcia",
+     "babcia",
+     ""
+    ],
+    [
+     "odpuści",
+     "odpuścić",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -86,7 +117,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "lemmas": []
   },
   {
    "num": 5,
@@ -98,7 +130,14 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "dość",
+     "dość",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -110,7 +149,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Dość",
+     "dość",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -126,7 +172,8 @@
    "flags": [],
    "emotion": "surprised",
    "es_f": "O matko! Powiedz: najadłam się!",
-   "rd_f": "오 마트코! 포비에츠 나야드왐 시엥!"
+   "rd_f": "오 마트코! 포비에츠 나야드왐 시엥!",
+   "lemmas": []
   },
   {
    "num": 8,
@@ -142,7 +189,14 @@
    "flags": [],
    "emotion": "teasing",
    "es_f": "Najadłaś się? No to bierz łopatę i idź tam.",
-   "rd_f": "나야드와시 시엥? 노 토 비에슈 워파테 이 이치 탐."
+   "rd_f": "나야드와시 시엥? 노 토 비에슈 워파테 이 이치 탐.",
+   "lemmas": [
+    [
+     "bierz",
+     "brać",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

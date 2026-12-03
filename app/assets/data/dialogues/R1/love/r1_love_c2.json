@@ -39,7 +39,14 @@
    "flags": [],
    "emotion": "teasing",
    "ui": "bubble",
-   "at": "21:03"
+   "at": "21:03",
+   "lemmas": [
+    [
+     "spoko",
+     "spoko",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -53,7 +60,14 @@
    "flags": [],
    "emotion": "amused",
    "ui": "bubble",
-   "at": "21:05"
+   "at": "21:05",
+   "lemmas": [
+    [
+     "aparat",
+     "aparat",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -67,7 +81,19 @@
    "flags": [],
    "emotion": "teasing",
    "ui": "bubble",
-   "at": "21:06"
+   "at": "21:06",
+   "lemmas": [
+    [
+     "wolę",
+     "woleć",
+     ""
+    ],
+    [
+     "zajmujesz",
+     "zajmować",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -81,7 +107,14 @@
    "flags": [],
    "emotion": "cheerful",
    "ui": "bubble",
-   "at": "21:08"
+   "at": "21:08",
+   "lemmas": [
+    [
+     "stop",
+     "stop",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -95,7 +128,14 @@
    "flags": [],
    "emotion": "teasing",
    "ui": "bubble",
-   "at": "21:09"
+   "at": "21:09",
+   "lemmas": [
+    [
+     "koło",
+     "koło",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -109,7 +149,8 @@
    "flags": [],
    "emotion": "surprised",
    "ui": "bubble",
-   "at": "21:10"
+   "at": "21:10",
+   "lemmas": []
   },
   {
    "num": 7,
@@ -126,7 +167,8 @@
    "ui": "bubble",
    "at": "21:15",
    "stamp": "📷",
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": []
   },
   {
    "num": 8,
@@ -142,7 +184,14 @@
    ],
    "emotion": "flustered",
    "ui": "bubble",
-   "at": "21:16"
+   "at": "21:16",
+   "lemmas": [
+    [
+     "Serio",
+     "serio",
+     ""
+    ]
+   ]
   }
  ],
  "inflect": [

@@ -42,7 +42,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "patrzysz",
+     "patrzeć",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -54,7 +61,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shy"
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "serio",
+     "serio",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -66,7 +80,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Gadaj",
+     "gadać",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -78,7 +99,19 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "shy"
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "super",
+     "super",
+     ""
+    ],
+    [
+     "uszy",
+     "ucho",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -90,7 +123,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Uszy",
+     "ucho",
+     ""
+    ],
+    [
+     "oczy",
+     "oko",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -102,7 +147,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "oczy",
+     "oko",
+     ""
+    ],
+    [
+     "patrzeć",
+     "patrzeć",
+     ""
+    ],
+    [
+     "ładne",
+     "ładny",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

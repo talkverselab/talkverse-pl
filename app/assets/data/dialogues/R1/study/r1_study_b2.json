@@ -37,7 +37,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "testem",
+     "test",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -49,7 +56,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Przyjdź",
+     "przyjść",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -61,7 +75,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": []
   },
   {
    "num": 4,
@@ -73,7 +88,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": []
   },
   {
    "num": 5,
@@ -85,7 +101,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -97,7 +120,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": []
   },
   {
    "num": 7,
@@ -109,7 +133,14 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -121,7 +152,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "test",
+     "test",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

@@ -55,7 +55,14 @@
    "flags": [],
    "emotion": "cheerful",
    "ui": "bubble",
-   "at": "22:05"
+   "at": "22:05",
+   "lemmas": [
+    [
+     "jutro",
+     "jutro",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -69,7 +76,8 @@
    "flags": [],
    "emotion": "cheerful",
    "ui": "bubble",
-   "at": "22:06"
+   "at": "22:06",
+   "lemmas": []
   },
   {
    "num": 3,
@@ -83,7 +91,14 @@
    "flags": [],
    "emotion": "neutral",
    "ui": "bubble",
-   "at": "22:06"
+   "at": "22:06",
+   "lemmas": [
+    [
+     "przychodzi",
+     "przychodzić",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -97,7 +112,19 @@
    "flags": [],
    "emotion": "cheerful",
    "ui": "bubble",
-   "at": "22:07"
+   "at": "22:07",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ],
+    [
+     "ubrać",
+     "ubrać",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -111,7 +138,14 @@
    "flags": [],
    "emotion": "teasing",
    "ui": "bubble",
-   "at": "22:07"
+   "at": "22:07",
+   "lemmas": [
+    [
+     "świeżego",
+     "świeży",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -125,7 +159,14 @@
    "flags": [],
    "emotion": "amused",
    "ui": "bubble",
-   "at": "22:08"
+   "at": "22:08",
+   "lemmas": [
+    [
+     "jutra",
+     "jutro",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -139,7 +180,14 @@
    "flags": [],
    "emotion": "worried",
    "ui": "bubble",
-   "at": "22:10"
+   "at": "22:10",
+   "lemmas": [
+    [
+     "ratuj",
+     "ratować",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -153,7 +201,8 @@
    "flags": [],
    "emotion": "stiff",
    "ui": "bubble",
-   "at": "22:10"
+   "at": "22:10",
+   "lemmas": []
   },
   {
    "num": 9,
@@ -168,7 +217,14 @@
    "emotion": "flustered",
    "ui": "bubble",
    "at": "22:11",
-   "stamp": "🙈"
+   "stamp": "🙈",
+   "lemmas": [
+    [
+     "czytaj",
+     "czytać",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -182,7 +238,14 @@
    "flags": [],
    "emotion": "teasing",
    "ui": "bubble",
-   "at": "22:13"
+   "at": "22:13",
+   "lemmas": [
+    [
+     "jutra",
+     "jutro",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -196,7 +259,8 @@
    "flags": [],
    "emotion": "shy",
    "ui": "bubble",
-   "at": "22:13"
+   "at": "22:13",
+   "lemmas": []
   },
   {
    "num": 12,
@@ -210,7 +274,8 @@
    "flags": [],
    "emotion": "shy",
    "ui": "bubble",
-   "at": "22:14"
+   "at": "22:14",
+   "lemmas": []
   }
  ],
  "region": "Kraków",

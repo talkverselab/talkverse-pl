@@ -52,7 +52,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "obraz",
+     "obraz",
+     ""
+    ],
+    [
+     "wisieć",
+     "wisieć",
+     ""
+    ],
+    [
+     "ścianie",
+     "ściana",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -68,7 +85,8 @@
    "flags": [],
    "emotion": "cheerful",
    "es_f": "Jasne. Daj młotek, zrobię to sama.",
-   "rd_f": "야스네. 다이 므워텍, 즈로비에 토 사마."
+   "rd_f": "야스네. 다이 므워텍, 즈로비에 토 사마.",
+   "lemmas": []
   },
   {
    "num": 3,
@@ -80,7 +98,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": []
   },
   {
    "num": 4,
@@ -96,7 +115,14 @@
    "twist": false,
    "flags": [],
    "emotion": "excited",
-   "rd_f": "노, 로비왐 토 우 시에비에. 담 라데."
+   "rd_f": "노, 로비왐 토 우 시에비에. 담 라데.",
+   "lemmas": [
+    [
+     "radę",
+     "rada",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -108,7 +134,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "mocno",
+     "mocno",
+     ""
+    ],
+    [
+     "Zwolnij",
+     "zwolnić",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -120,7 +158,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ],
+    [
+     "dziura",
+     "dziura",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -132,7 +182,14 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "annoyed"
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "hałas",
+     "hałas",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -144,7 +201,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": []
   }
  ],
  "region": "Kraków",

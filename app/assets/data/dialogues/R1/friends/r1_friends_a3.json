@@ -54,7 +54,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "ogóle",
+     "ogół",
+     ""
+    ],
+    [
+     "jeździsz",
+     "jeździć",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -70,7 +82,8 @@
    "flags": [],
    "emotion": "excited",
    "es_f": "Jasne! Na osiedlu byłam po prostu najlepsza.",
-   "rd_f": "야스네! 나 오시에들루 비왐 포 프로스투 나이레프샤."
+   "rd_f": "야스네! 나 오시에들루 비왐 포 프로스투 나이레프샤.",
+   "lemmas": []
   },
   {
    "num": 3,
@@ -82,7 +95,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Serio",
+     "serio",
+     ""
+    ],
+    [
+     "bierz",
+     "brać",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -94,7 +119,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "ogóle",
+     "ogół",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -110,7 +142,8 @@
    "flags": [],
    "emotion": "amused",
    "es_f": "No weź! Byłaś najlepsza na osiedlu, nie?",
-   "rd_f": "노 베시! 비와시 나이레프샤 나 오시에들루, 니에?"
+   "rd_f": "노 베시! 비와시 나이레프샤 나 오시에들루, 니에?",
+   "lemmas": []
   },
   {
    "num": 6,
@@ -126,7 +159,14 @@
    "flags": [],
    "emotion": "shout",
    "es_f": "Nie dam rady stać! Trzymaj mnie, już upadłam!",
-   "rd_f": "니에 담 라디 스타치! 트시마이 므니에, 유슈 우파드왐!"
+   "rd_f": "니에 담 라디 스타치! 트시마이 므니에, 유슈 우파드왐!",
+   "lemmas": [
+    [
+     "rady",
+     "rada",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -138,7 +178,14 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "kolejce",
+     "kolejka",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -150,7 +197,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ],
+    [
+     "jeździ",
+     "jeździć",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

@@ -52,7 +52,29 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Poproszę",
+     "poprosić",
+     ""
+    ],
+    [
+     "kwiaty",
+     "kwiat",
+     ""
+    ],
+    [
+     "babci",
+     "babcia",
+     ""
+    ],
+    [
+     "koleżanki",
+     "koleżanka",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -64,7 +86,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Świetnie",
+     "świetnie",
+     ""
+    ],
+    [
+     "babci",
+     "babcia",
+     ""
+    ],
+    [
+     "może",
+     "może",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -76,7 +115,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "białe",
+     "biały",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -88,7 +134,34 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "biorę",
+     "brać",
+     ""
+    ],
+    [
+     "Poproszę",
+     "poprosić",
+     ""
+    ],
+    [
+     "białe",
+     "biały",
+     ""
+    ],
+    [
+     "Cztery",
+     "cztery",
+     ""
+    ],
+    [
+     "sztuki",
+     "sztuka",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -104,7 +177,14 @@
    "flags": [],
    "es_f": "Chryzantemy na imieniny? Pani jest pewna?",
    "emotion": "worried",
-   "rd_f": "흐리잔테미 나 이미에니니? 파니 예스트 페브나?"
+   "rd_f": "흐리잔테미 나 이미에니니? 파니 예스트 페브나?",
+   "lemmas": [
+    [
+     "pewien",
+     "pewny",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -116,7 +196,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Ładnie",
+     "ładnie",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -128,7 +215,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "ładne",
+     "ładny",
+     ""
+    ],
+    [
+     "Serio",
+     "serio",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -140,7 +239,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "nosi",
+     "nosić",
+     ""
+    ],
+    [
+     "Szczególnie",
+     "szczególnie",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -152,7 +263,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "początku",
+     "początek",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -164,7 +282,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -176,7 +301,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "poproszę",
+     "poprosić",
+     ""
+    ],
+    [
+     "cztery",
+     "cztery",
+     ""
+    ],
+    [
+     "czerwone",
+     "czerwony",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -188,7 +330,34 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Cztery",
+     "cztery",
+     ""
+    ],
+    [
+     "liczba",
+     "liczba",
+     ""
+    ],
+    [
+     "daje",
+     "dawać",
+     ""
+    ],
+    [
+     "pięć",
+     "pięć",
+     ""
+    ],
+    [
+     "siedem",
+     "siedem",
+     ""
+    ]
+   ]
   },
   {
    "num": 13,
@@ -204,7 +373,24 @@
    "flags": [],
    "es_f": "Czyli prawie zaniosłabym babci pogrzeb. Dwa razy.",
    "emotion": "amused",
-   "rd_f": "칠리 프라비에 자니오스와빔 바프치 포그젭. 드바 라지."
+   "rd_f": "칠리 프라비에 자니오스와빔 바프치 포그젭. 드바 라지.",
+   "lemmas": [
+    [
+     "Czyli",
+     "czyli",
+     ""
+    ],
+    [
+     "prawie",
+     "prawie",
+     ""
+    ],
+    [
+     "babci",
+     "babcia",
+     ""
+    ]
+   ]
   },
   {
    "num": 14,
@@ -216,7 +402,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Babcia",
+     "babcia",
+     ""
+    ],
+    [
+     "żarty",
+     "żart",
+     ""
+    ]
+   ]
   },
   {
    "num": 15,
@@ -232,7 +430,24 @@
    "flags": [],
    "es_f": "Pięć róż i trochę zieleni. Gratis, żeby pani przeżyła te imieniny.",
    "emotion": "gentle",
-   "rd_f": "피엥치 루슈 이 트로헤 지엘레니. 그라티스, 제비 파니 프셰지와 테 이미에니니."
+   "rd_f": "피엥치 루슈 이 트로헤 지엘레니. 그라티스, 제비 파니 프셰지와 테 이미에니니.",
+   "lemmas": [
+    [
+     "Pięć",
+     "pięć",
+     ""
+    ],
+    [
+     "zieleni",
+     "zielony",
+     ""
+    ],
+    [
+     "przeżył",
+     "przeżyć",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

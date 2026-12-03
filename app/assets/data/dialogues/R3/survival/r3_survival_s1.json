@@ -53,7 +53,14 @@
    "flags": [],
    "es_f": "Dzień dobry! Co dla pani dzisiaj?",
    "rd_f": "지엔 도브리! 초 들라 파니 지시아이?",
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "dzisiaj",
+     "dzisiaj",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -65,7 +72,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Poproszę",
+     "poprosić",
+     ""
+    ],
+    [
+     "kawę",
+     "kawa",
+     ""
+    ]
+   ]
   },
   {
    "speaker": "C",
@@ -77,7 +96,14 @@
    "twist": false,
    "flags": [],
    "emotion": "polite",
-   "num": 3
+   "num": 3,
+   "lemmas": [
+    [
+     "kawa",
+     "kawa",
+     ""
+    ]
+   ]
   },
   {
    "speaker": "A",
@@ -89,7 +115,8 @@
    "twist": false,
    "flags": [],
    "emotion": "stiff",
-   "num": 4
+   "num": 4,
+   "lemmas": []
   },
   {
    "num": 5,
@@ -101,7 +128,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Może",
+     "może",
+     ""
+    ],
+    [
+     "kawy",
+     "kawa",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -113,7 +152,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": []
   },
   {
    "num": 7,
@@ -125,7 +165,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "świeże",
+     "świeży",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -137,7 +184,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": []
   },
   {
    "speaker": "C",
@@ -153,7 +201,19 @@
    "emotion": "cheerful",
    "num": 9,
    "es_f": "Pączki mamy z różą i z budyniem. Chce pani oba rodzaje?",
-   "rd_f": "퐁치키 마미 즈 루종 이 즈 부디니엠. 흐체 파니 오바 로자예?"
+   "rd_f": "퐁치키 마미 즈 루종 이 즈 부디니엠. 흐체 파니 오바 로자예?",
+   "lemmas": [
+    [
+     "oba",
+     "oba",
+     ""
+    ],
+    [
+     "rodzaje",
+     "rodzaj",
+     ""
+    ]
+   ]
   },
   {
    "speaker": "A",
@@ -165,7 +225,14 @@
    "twist": false,
    "flags": [],
    "emotion": "flustered",
-   "num": 10
+   "num": 10,
+   "lemmas": [
+    [
+     "Oba",
+     "oba",
+     ""
+    ]
+   ]
   },
   {
    "speaker": "C",
@@ -181,7 +248,29 @@
    "emotion": "polite",
    "es_f": "Świetnie. Pani jest sama? Może kawy też dla kolegów?",
    "num": 11,
-   "rd_f": "시피에트니에. 파니 예스트 사마? 모제 카비 테슈 들라 콜레구프?"
+   "rd_f": "시피에트니에. 파니 예스트 사마? 모제 카비 테슈 들라 콜레구프?",
+   "lemmas": [
+    [
+     "Świetnie",
+     "świetnie",
+     ""
+    ],
+    [
+     "Może",
+     "może",
+     ""
+    ],
+    [
+     "kawy",
+     "kawa",
+     ""
+    ],
+    [
+     "kolegów",
+     "kolega",
+     ""
+    ]
+   ]
   },
   {
    "speaker": "A",
@@ -193,7 +282,8 @@
    "twist": false,
    "flags": [],
    "emotion": "flustered",
-   "num": 12
+   "num": 12,
+   "lemmas": []
   },
   {
    "num": 13,
@@ -205,7 +295,29 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Super",
+     "super",
+     ""
+    ],
+    [
+     "sto",
+     "sto",
+     ""
+    ],
+    [
+     "złotych",
+     "złoty",
+     ""
+    ],
+    [
+     "Torbę",
+     "torba",
+     ""
+    ]
+   ]
   },
   {
    "num": 14,
@@ -241,7 +353,14 @@
      "Nie! Ja chciałam tylko kawę!"
     ]
    ],
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "kawę",
+     "kawa",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

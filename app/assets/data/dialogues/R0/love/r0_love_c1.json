@@ -43,7 +43,19 @@
    "flags": [],
    "emotion": "cheerful",
    "at": "20:01",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "jutro",
+     "jutro",
+     ""
+    ],
+    [
+     "film",
+     "film",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -57,7 +69,8 @@
    "flags": [],
    "emotion": "excited",
    "at": "20:02",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 3,
@@ -71,7 +84,8 @@
    "flags": [],
    "emotion": "neutral",
    "at": "20:05",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 4,
@@ -85,7 +99,14 @@
    "flags": [],
    "emotion": "stiff",
    "at": "20:06",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "spoko",
+     "spoko",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -100,7 +121,14 @@
    "emotion": "excited",
    "at": "20:06",
    "stamp": "👵",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "babcia",
+     "babcia",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -115,7 +143,19 @@
    "emotion": "teasing",
    "at": "20:09",
    "stamp": "😉",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Żartuję",
+     "żartować",
+     ""
+    ],
+    [
+     "Serio",
+     "serio",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

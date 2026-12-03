@@ -41,7 +41,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": []
   },
   {
    "num": 2,
@@ -53,7 +54,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": []
   },
   {
    "num": 3,
@@ -65,7 +67,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": []
   },
   {
    "num": 4,
@@ -77,7 +80,8 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "lemmas": []
   },
   {
    "num": 5,
@@ -89,7 +93,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "dajesz",
+     "dawać",
+     ""
+    ],
+    [
+     "Serio",
+     "serio",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -101,7 +117,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shy"
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

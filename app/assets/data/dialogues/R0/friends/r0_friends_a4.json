@@ -47,7 +47,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": []
   },
   {
    "num": 2,
@@ -59,7 +60,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": []
   },
   {
    "num": 3,
@@ -71,7 +73,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": []
   },
   {
    "num": 4,
@@ -83,7 +86,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Super",
+     "super",
+     ""
+    ],
+    [
+     "przyjdzie",
+     "przyjść",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -95,7 +110,8 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": []
   },
   {
    "num": 6,
@@ -107,7 +123,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": []
   }
  ],
  "region": "Kraków",

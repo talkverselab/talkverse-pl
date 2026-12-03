@@ -38,7 +38,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "wciąż",
+     "wciąż",
+     ""
+    ],
+    [
+     "siedzisz",
+     "siedzieć",
+     ""
+    ],
+    [
+     "porze",
+     "pora",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -50,7 +67,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "sad"
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "egzamin",
+     "egzamin",
+     ""
+    ],
+    [
+     "jutro",
+     "jutro",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -62,7 +91,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": []
   },
   {
    "num": 4,
@@ -74,7 +104,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "porze",
+     "pora",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -86,7 +123,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Raczej",
+     "raczej",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -98,7 +142,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": []
   },
   {
    "num": 7,
@@ -112,7 +157,8 @@
    "flags": [
     "romance"
    ],
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": []
   },
   {
    "num": 8,
@@ -126,7 +172,19 @@
    "flags": [
     "romance"
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "jakoś",
+     "jakoś",
+     ""
+    ],
+    [
+     "radę",
+     "rada",
+     ""
+    ]
+   ]
   }
  ],
  "inflect": [

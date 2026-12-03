@@ -57,7 +57,29 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "wchodź",
+     "wchodzić",
+     ""
+    ],
+    [
+     "dziadka",
+     "dziadek",
+     ""
+    ],
+    [
+     "zero",
+     "zero",
+     ""
+    ],
+    [
+     "internetu",
+     "internet",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -69,7 +91,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Serio",
+     "serio",
+     ""
+    ],
+    [
+     "ogóle",
+     "ogół",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -81,7 +115,29 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Najpierw",
+     "najpierw",
+     ""
+    ],
+    [
+     "ziemi",
+     "ziemia",
+     ""
+    ],
+    [
+     "leżysz",
+     "leżeć",
+     ""
+    ],
+    [
+     "drzewem",
+     "drzewo",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -93,7 +149,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": []
   },
   {
    "num": 5,
@@ -105,7 +162,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "tamte",
+     "tamten",
+     ""
+    ],
+    [
+     "zielone",
+     "zielony",
+     ""
+    ],
+    [
+     "zostaw",
+     "zostawić",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -117,7 +191,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": []
   },
   {
    "num": 7,
@@ -129,7 +204,29 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ],
+    [
+     "Dziadek",
+     "dziadek",
+     ""
+    ],
+    [
+     "kiedyś",
+     "kiedyś",
+     ""
+    ],
+    [
+     "zaczynał",
+     "zaczynać",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -141,7 +238,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "imieniem",
+     "imię",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -153,7 +257,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "patrz",
+     "patrzeć",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -165,7 +276,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": []
   },
   {
    "num": 11,
@@ -181,7 +293,8 @@
    "flags": [],
    "emotion": "shy",
    "es_f": "Truskawki. Posadziłam je dla ciebie. Żebyś miała tu coś swojego.",
-   "rd_f": "트루스카프키. 포사지왐 예 들라 치에비에. 제비시 미아와 투 초시 스포예고."
+   "rd_f": "트루스카프키. 포사지왐 예 들라 치에비에. 제비시 미아와 투 초시 스포예고.",
+   "lemmas": []
   },
   {
    "num": 12,
@@ -193,7 +306,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "przypadkiem",
+     "przypadek",
+     ""
+    ]
+   ]
   }
  ]
 }

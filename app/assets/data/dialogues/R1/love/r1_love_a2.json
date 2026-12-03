@@ -38,7 +38,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shy"
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Spójrz",
+     "spojrzeć",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -50,7 +57,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Serio",
+     "serio",
+     ""
+    ],
+    [
+     "serce",
+     "serce",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -62,7 +81,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "gadaj",
+     "gadać",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -74,7 +100,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": []
   },
   {
    "num": 5,
@@ -86,7 +113,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": []
   },
   {
    "num": 6,
@@ -110,7 +138,8 @@
      "Nie! Lubię je!"
     ]
    ],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": []
   },
   {
    "num": 7,
@@ -124,7 +153,14 @@
    "flags": [
     "romance"
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "sercem",
+     "serce",
+     ""
+    ]
+   ]
   }
  ],
  "inflect": [

@@ -58,7 +58,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "dokąd",
+     "dokąd",
+     ""
+    ],
+    [
+     "jadą",
+     "jechać",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -70,7 +82,29 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Poproszę",
+     "poprosić",
+     ""
+    ],
+    [
+     "bilety",
+     "bilet",
+     ""
+    ],
+    [
+     "jutro",
+     "jutro",
+     ""
+    ],
+    [
+     "rano",
+     "rano",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -82,7 +116,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": []
   },
   {
    "num": 4,
@@ -94,7 +129,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": []
   },
   {
    "num": 5,
@@ -106,7 +142,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": []
   },
   {
    "num": 6,
@@ -118,7 +155,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": []
   },
   {
    "num": 7,
@@ -130,7 +168,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Bierzemy",
+     "brać",
+     ""
+    ],
+    [
+     "bilety",
+     "bilet",
+     ""
+    ],
+    [
+     "normalne",
+     "normalny",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -142,7 +197,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Właściwie",
+     "właściwie",
+     ""
+    ],
+    [
+     "ciocia",
+     "ciocia",
+     ""
+    ],
+    [
+     "jedzie",
+     "jechać",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -154,7 +226,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "ciocia",
+     "ciocia",
+     ""
+    ],
+    [
+     "jechać",
+     "jechać",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -166,7 +250,29 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "wczoraj",
+     "wczoraj",
+     ""
+    ],
+    [
+     "ciocia",
+     "ciocia",
+     ""
+    ],
+    [
+     "psa",
+     "pies",
+     ""
+    ],
+    [
+     "grzecznego",
+     "grzeczny",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -178,7 +284,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Pies",
+     "pies",
+     ""
+    ],
+    [
+     "bilet",
+     "bilet",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -190,7 +308,29 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Rower",
+     "rower",
+     ""
+    ],
+    [
+     "cioci",
+     "ciocia",
+     ""
+    ],
+    [
+     "kot",
+     "kot",
+     ""
+    ],
+    [
+     "biletu",
+     "bilet",
+     ""
+    ]
+   ]
   },
   {
    "num": 13,
@@ -202,7 +342,44 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "liczy",
+     "liczyć",
+     ""
+    ],
+    [
+     "bilety",
+     "bilet",
+     ""
+    ],
+    [
+     "pies",
+     "pies",
+     ""
+    ],
+    [
+     "kot",
+     "kot",
+     ""
+    ],
+    [
+     "rower",
+     "rower",
+     ""
+    ],
+    [
+     "Kartą",
+     "karta",
+     ""
+    ],
+    [
+     "gotówką",
+     "gotówka",
+     ""
+    ]
+   ]
   },
   {
    "num": 14,
@@ -214,7 +391,19 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Ciocia",
+     "ciocia",
+     ""
+    ],
+    [
+     "mieszka",
+     "mieszkać",
+     ""
+    ]
+   ]
   },
   {
    "num": 15,
@@ -226,7 +415,29 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "jedziemy",
+     "jechać",
+     ""
+    ],
+    [
+     "nad",
+     "nad",
+     ""
+    ],
+    [
+     "morze",
+     "morze",
+     ""
+    ],
+    [
+     "góry",
+     "góra",
+     ""
+    ]
+   ]
   },
   {
    "num": 16,
@@ -238,7 +449,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "annoyed"
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "długa",
+     "długi",
+     ""
+    ],
+    [
+     "kolejka",
+     "kolejka",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

@@ -52,7 +52,29 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "chłopcy",
+     "chłopiec",
+     ""
+    ],
+    [
+     "pistolety",
+     "pistolet",
+     ""
+    ],
+    [
+     "wodę",
+     "woda",
+     ""
+    ],
+    [
+     "bitwa",
+     "bitwa",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -64,7 +86,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Zwykły",
+     "zwykły",
+     ""
+    ],
+    [
+     "poniedziałek",
+     "poniedziałek",
+     ""
+    ],
+    [
+     "spacer",
+     "spacer",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -76,7 +115,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": []
   },
   {
    "num": 4,
@@ -88,7 +128,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": []
   },
   {
    "num": 5,
@@ -104,7 +145,14 @@
    "flags": [],
    "es_f": "Przepraszamy! Taka tradycja, proszę pani!",
    "emotion": "teasing",
-   "rd_f": "프셰프라샤미! 타카 트라디츠야, 프로셰 파니!"
+   "rd_f": "프셰프라샤미! 타카 트라디츠야, 프로셰 파니!",
+   "lemmas": [
+    [
+     "tradycja",
+     "tradycja",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -116,7 +164,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "annoyed"
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Tradycja",
+     "tradycja",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -128,7 +183,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "lany",
+     "lać",
+     ""
+    ],
+    [
+     "poniedziałek",
+     "poniedziałek",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -140,7 +207,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": []
   },
   {
    "num": 9,
@@ -152,7 +220,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Spokojnie",
+     "spokojnie",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -164,7 +239,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Wesołych",
+     "wesoły",
+     ""
+    ],
+    [
+     "Świąt",
+     "święto",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -176,7 +263,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Wesołych",
+     "wesoły",
+     ""
+    ],
+    [
+     "Świąt",
+     "święto",
+     ""
+    ],
+    [
+     "Poczekaj",
+     "poczekać",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -188,7 +292,8 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": []
   },
   {
    "num": 13,
@@ -200,7 +305,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "leje",
+     "lać",
+     ""
+    ]
+   ]
   },
   {
    "num": 14,
@@ -222,7 +334,24 @@
      "Wesołych Świąt!"
     ]
    ],
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "leję",
+     "lać",
+     ""
+    ],
+    [
+     "Wesołych",
+     "wesoły",
+     ""
+    ],
+    [
+     "Świąt",
+     "święto",
+     ""
+    ]
+   ]
   },
   {
    "num": 15,
@@ -234,7 +363,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "annoyed"
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "chronić",
+     "chronić",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

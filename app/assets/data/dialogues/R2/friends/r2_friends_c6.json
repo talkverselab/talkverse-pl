@@ -54,7 +54,14 @@
    "flags": [],
    "emotion": "excited",
    "at": "21:10",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "wreszcie",
+     "wreszcie",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -68,7 +75,14 @@
    "flags": [],
    "emotion": "excited",
    "at": "21:10",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Serio",
+     "serio",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -82,7 +96,8 @@
    "flags": [],
    "emotion": "amused",
    "at": "21:11",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 4,
@@ -96,7 +111,8 @@
    "flags": [],
    "emotion": "teasing",
    "at": "21:11",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 5,
@@ -110,7 +126,19 @@
    "flags": [],
    "emotion": "cheerful",
    "at": "21:12",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Pisze",
+     "pisać",
+     ""
+    ],
+    [
+     "mało",
+     "mało",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -124,7 +152,14 @@
    "flags": [],
    "emotion": "teasing",
    "at": "21:13",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "spoko",
+     "spoko",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -138,7 +173,19 @@
    "flags": [],
    "emotion": "surprised",
    "at": "21:13",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "stop",
+     "stop",
+     ""
+    ],
+    [
+     "pytasz",
+     "pytać",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -152,7 +199,8 @@
    "flags": [],
    "emotion": "worried",
    "at": "21:14",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 9,
@@ -166,7 +214,8 @@
    "flags": [],
    "emotion": "stiff",
    "at": "21:14",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 10,
@@ -180,7 +229,8 @@
    "flags": [],
    "emotion": "surprised",
    "at": "21:15",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 11,
@@ -195,7 +245,14 @@
    "emotion": "flustered",
    "at": "21:15",
    "stamp": "😳",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "gadaj",
+     "gadać",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -209,7 +266,14 @@
    "flags": [],
    "emotion": "flustered",
    "at": "21:16",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "serce",
+     "serce",
+     ""
+    ]
+   ]
   }
  ]
 }

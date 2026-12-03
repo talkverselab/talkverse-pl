@@ -54,7 +54,29 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "annoyed"
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "kup",
+     "kupić",
+     ""
+    ],
+    [
+     "bilety",
+     "bilet",
+     ""
+    ],
+    [
+     "stop",
+     "stop",
+     ""
+    ],
+    [
+     "kontrola",
+     "kontrola",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -66,7 +88,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "biletów",
+     "bilet",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -78,7 +107,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "płać",
+     "płacić",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -94,7 +130,19 @@
    "flags": [],
    "es_f": "Nacisnęłam. Czekaj, czemu to ciągle leci?",
    "emotion": "flustered",
-   "rd_f": "나치스넹왐. 체카이, 체무 토 치옹글레 레치?"
+   "rd_f": "나치스넹왐. 체카이, 체무 토 치옹글레 레치?",
+   "lemmas": [
+    [
+     "ciągle",
+     "ciągle",
+     ""
+    ],
+    [
+     "leci",
+     "lecieć",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -110,7 +158,24 @@
    "flags": [],
    "es_f": "Ile ty kupiłaś? Dwadzieścia dwa bilety?",
    "emotion": "surprised",
-   "rd_f": "일레 티 쿠피와시? 드바지에시치아 드바 빌레티?"
+   "rd_f": "일레 티 쿠피와시? 드바지에시치아 드바 빌레티?",
+   "lemmas": [
+    [
+     "kupiłeś",
+     "kupić",
+     ""
+    ],
+    [
+     "Dwadzieścia",
+     "dwadzieścia",
+     ""
+    ],
+    [
+     "bilety",
+     "bilet",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -122,7 +187,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "kontrola",
+     "kontrola",
+     ""
+    ],
+    [
+     "państwa",
+     "państwo",
+     ""
+    ],
+    [
+     "bilety",
+     "bilet",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -134,7 +216,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "dwadzieścia",
+     "dwadzieścia",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -150,7 +239,24 @@
    "flags": [],
    "es_f": "Dwadzieścia? Po co pani tyle biletów?",
    "emotion": "surprised",
-   "rd_f": "드바지에시치아? 포 초 파니 틸레 빌레투프?"
+   "rd_f": "드바지에시치아? 포 초 파니 틸레 빌레투프?",
+   "lemmas": [
+    [
+     "Dwadzieścia",
+     "dwadzieścia",
+     ""
+    ],
+    [
+     "tyle",
+     "tyle",
+     ""
+    ],
+    [
+     "biletów",
+     "bilet",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -162,7 +268,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Pomyłka",
+     "pomyłka",
+     ""
+    ],
+    [
+     "Może",
+     "może",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -174,7 +292,34 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "biletu",
+     "bilet",
+     ""
+    ],
+    [
+     "Tamci",
+     "tamten",
+     ""
+    ],
+    [
+     "studenci",
+     "student",
+     ""
+    ],
+    [
+     "Połowa",
+     "połowa",
+     ""
+    ],
+    [
+     "jedzie",
+     "jechać",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -186,7 +331,14 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Bilet",
+     "bilet",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -202,7 +354,24 @@
    "flags": [],
    "es_f": "Zwariowałaś? Rozdajesz bilety przy kontroli?",
    "emotion": "annoyed",
-   "rd_f": "즈바리오바와시? 로즈다예슈 빌레티 프시 콘트롤리?"
+   "rd_f": "즈바리오바와시? 로즈다예슈 빌레티 프시 콘트롤리?",
+   "lemmas": [
+    [
+     "Zwariowałeś",
+     "zwariować",
+     ""
+    ],
+    [
+     "bilety",
+     "bilet",
+     ""
+    ],
+    [
+     "kontroli",
+     "kontrola",
+     ""
+    ]
+   ]
   },
   {
    "num": 13,
@@ -224,7 +393,24 @@
      "Wszyscy mają bilety?"
     ]
    ],
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "państwa",
+     "państwo",
+     ""
+    ],
+    [
+     "kontrola",
+     "kontrola",
+     ""
+    ],
+    [
+     "bilety",
+     "bilet",
+     ""
+    ]
+   ]
   },
   {
    "num": 14,
@@ -236,7 +422,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Dzisiaj",
+     "dzisiaj",
+     ""
+    ],
+    [
+     "stawiam",
+     "stawiać",
+     ""
+    ]
+   ]
   },
   {
    "num": 15,
@@ -248,7 +446,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "bilety",
+     "bilet",
+     ""
+    ],
+    [
+     "zdjęcie",
+     "zdjąć",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

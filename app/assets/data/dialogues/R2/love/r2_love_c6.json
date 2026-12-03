@@ -56,7 +56,19 @@
    "flags": [],
    "emotion": "teasing",
    "at": "17:02",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "ogóle",
+     "ogół",
+     ""
+    ],
+    [
+     "liczy",
+     "liczyć",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -70,7 +82,19 @@
    "flags": [],
    "emotion": "cheerful",
    "at": "17:03",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Siedzę",
+     "siedzieć",
+     ""
+    ],
+    [
+     "prezentem",
+     "prezent",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -84,7 +108,19 @@
    "flags": [],
    "emotion": "excited",
    "at": "17:03",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Prezent",
+     "prezent",
+     ""
+    ],
+    [
+     "znoszę",
+     "znosić",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -99,7 +135,24 @@
    "emotion": "amused",
    "at": "17:04",
    "ui": "bubble",
-   "stamp": "🪴"
+   "stamp": "🪴",
+   "lemmas": [
+    [
+     "Zielony",
+     "zielony",
+     ""
+    ],
+    [
+     "ogromny",
+     "ogromny",
+     ""
+    ],
+    [
+     "Serio",
+     "serio",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -113,7 +166,24 @@
    "flags": [],
    "emotion": "flustered",
    "at": "17:06",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "siedzi",
+     "siedzieć",
+     ""
+    ],
+    [
+     "Babcia",
+     "babcia",
+     ""
+    ],
+    [
+     "obok",
+     "obok",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -128,7 +198,24 @@
    "emotion": "teasing",
    "at": "17:06",
    "ui": "bubble",
-   "stamp": "😂"
+   "stamp": "😂",
+   "lemmas": [
+    [
+     "Serio",
+     "serio",
+     ""
+    ],
+    [
+     "kup",
+     "kupić",
+     ""
+    ],
+    [
+     "bilet",
+     "bilet",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -142,7 +229,8 @@
    "flags": [],
    "emotion": "worried",
    "at": "17:09",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 8,
@@ -156,7 +244,19 @@
    "flags": [],
    "emotion": "shout",
    "at": "17:11",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "pies",
+     "pies",
+     ""
+    ],
+    [
+     "liście",
+     "lista",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -170,7 +270,8 @@
    "flags": [],
    "emotion": "surprised",
    "at": "17:11",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 10,
@@ -184,7 +285,19 @@
    "flags": [],
    "emotion": "sad",
    "at": "17:14",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "jedzie",
+     "jechać",
+     ""
+    ],
+    [
+     "oddaje",
+     "oddawać",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -198,7 +311,24 @@
    "flags": [],
    "emotion": "amused",
    "at": "17:15",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "film",
+     "film",
+     ""
+    ],
+    [
+     "ogląda",
+     "oglądać",
+     ""
+    ],
+    [
+     "prezent",
+     "prezent",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -216,7 +346,24 @@
    "es_f": "Przyjdź bez prezentu. Ty jesteś ważniejsza niż kwiatek.",
    "at": "17:15",
    "ui": "bubble",
-   "rd_f": "프시이치 베스 프레젠투. 티 예스테시 바즈니에이샤 니슈 크피아텍."
+   "rd_f": "프시이치 베스 프레젠투. 티 예스테시 바즈니에이샤 니슈 크피아텍.",
+   "lemmas": [
+    [
+     "Przyjdź",
+     "przyjść",
+     ""
+    ],
+    [
+     "prezentu",
+     "prezent",
+     ""
+    ],
+    [
+     "ważniejszy",
+     "ważny",
+     ""
+    ]
+   ]
   }
  ]
 }

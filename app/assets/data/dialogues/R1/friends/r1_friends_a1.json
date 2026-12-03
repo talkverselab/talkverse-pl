@@ -48,7 +48,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "sobotę",
+     "sobota",
+     ""
+    ],
+    [
+     "urodziny",
+     "urodziny",
+     ""
+    ],
+    [
+     "Przyjdziesz",
+     "przyjść",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -60,7 +77,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "przyjść",
+     "przyjść",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -72,7 +96,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ],
+    [
+     "osobą",
+     "osoba",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -88,7 +124,14 @@
    "flags": [],
    "emotion": "excited",
    "es_f": "Hej! Wszystkiego najlepszego! Przyszłam z kimś.",
-   "rd_f": "헤이! 프시스트키에고 나이레프셰고! 프시슈왐 스 킴시."
+   "rd_f": "헤이! 프시스트키에고 나이레프셰고! 프시슈왐 스 킴시.",
+   "lemmas": [
+    [
+     "Przyszedłem",
+     "przyjść",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -100,7 +143,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "fajnie",
+     "fajnie",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -112,7 +162,14 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "kumplem",
+     "kumpel",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -124,7 +181,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "osoby",
+     "osoba",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -136,7 +200,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": []
   }
  ],
  "region": "Kraków",

@@ -52,7 +52,24 @@
    ],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "bliżej",
+     "blisko",
+     ""
+    ],
+    [
+     "Światło",
+     "światło",
+     ""
+    ],
+    [
+     "super",
+     "super",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -64,7 +81,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": []
   },
   {
    "num": 3,
@@ -76,7 +94,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shy"
+   "emotion": "shy",
+   "lemmas": []
   },
   {
    "num": 4,
@@ -88,7 +107,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Patrz",
+     "patrzeć",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -100,7 +126,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": []
   },
   {
    "num": 6,
@@ -112,7 +139,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "wody",
+     "woda",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -124,7 +158,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "prawie",
+     "prawie",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -136,7 +177,19 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "wodzie",
+     "woda",
+     ""
+    ],
+    [
+     "zdjęcie",
+     "zdjąć",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -172,7 +225,14 @@
     ]
    ],
    "rd_f": "오 마트코! 티 예스테시 차와 브 보지에!",
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "wodzie",
+     "woda",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -184,7 +244,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "zdjęcie",
+     "zdjąć",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -196,7 +263,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "ruszaj",
+     "ruszać",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

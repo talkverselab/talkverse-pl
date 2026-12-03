@@ -48,7 +48,14 @@
    "flags": [],
    "emotion": "gentle",
    "at": "01:12",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "śpisz",
+     "spać",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -62,7 +69,14 @@
    "flags": [],
    "emotion": "cheerful",
    "at": "01:13",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "śpisz",
+     "spać",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -76,7 +90,24 @@
    "flags": [],
    "emotion": "gentle",
    "at": "01:13",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "śpię",
+     "spać",
+     ""
+    ],
+    [
+     "patrz",
+     "patrzeć",
+     ""
+    ],
+    [
+     "górę",
+     "góra",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -90,7 +121,14 @@
    "flags": [],
    "emotion": "surprised",
    "at": "01:15",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "księżyc",
+     "księżyc",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -104,7 +142,14 @@
    "flags": [],
    "emotion": "shy",
    "at": "01:16",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Patrzę",
+     "patrzeć",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -119,7 +164,8 @@
    "emotion": "flustered",
    "at": "01:20",
    "stamp": "🙈",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   }
  ],
  "region": "Kraków",

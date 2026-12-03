@@ -40,7 +40,19 @@
    "flags": [],
    "emotion": "excited",
    "ui": "bubble",
-   "at": "10:00"
+   "at": "10:00",
+   "lemmas": [
+    [
+     "nad",
+     "nad",
+     ""
+    ],
+    [
+     "jutro",
+     "jutro",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -54,7 +66,14 @@
    "flags": [],
    "emotion": "cheerful",
    "ui": "bubble",
-   "at": "10:01"
+   "at": "10:01",
+   "lemmas": [
+    [
+     "Super",
+     "super",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -68,7 +87,24 @@
    "flags": [],
    "emotion": "amused",
    "ui": "bubble",
-   "at": "10:02"
+   "at": "10:02",
+   "lemmas": [
+    [
+     "Jedzenie",
+     "jeść",
+     ""
+    ],
+    [
+     "biorę",
+     "brać",
+     ""
+    ],
+    [
+     "wiadomo",
+     "wiadomo",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -82,7 +118,14 @@
    "flags": [],
    "emotion": "cheerful",
    "ui": "bubble",
-   "at": "10:03"
+   "at": "10:03",
+   "lemmas": [
+    [
+     "siedzenia",
+     "siedzieć",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -96,7 +139,14 @@
    "flags": [],
    "emotion": "cheerful",
    "ui": "bubble",
-   "at": "10:03"
+   "at": "10:03",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -110,7 +160,19 @@
    "flags": [],
    "emotion": "cheerful",
    "ui": "bubble",
-   "at": "10:05"
+   "at": "10:05",
+   "lemmas": [
+    [
+     "kota",
+     "kot",
+     ""
+    ],
+    [
+     "super",
+     "super",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -129,7 +191,19 @@
    "ui": "bubble",
    "at": "10:05",
    "stamp": "😂",
-   "rd_f": "코타?! 즈바리오바와시?"
+   "rd_f": "코타?! 즈바리오바와시?",
+   "lemmas": [
+    [
+     "Kota",
+     "kot",
+     ""
+    ],
+    [
+     "Zwariowałeś",
+     "zwariować",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -153,7 +227,14 @@
    ],
    "ui": "bubble",
    "at": "10:07",
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "kot",
+     "kot",
+     ""
+    ]
+   ]
   }
  ],
  "inflect": [

@@ -54,7 +54,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "pachnie",
+     "pachnieć",
+     ""
+    ],
+    [
+     "piętro",
+     "piętro",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -66,7 +78,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "wczoraj",
+     "wczoraj",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -78,7 +97,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Odważny",
+     "odważny",
+     ""
+    ],
+    [
+     "ruch",
+     "ruch",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -90,7 +121,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Pachnie",
+     "pachnieć",
+     ""
+    ],
+    [
+     "super",
+     "super",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -102,7 +145,29 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "może",
+     "może",
+     ""
+    ],
+    [
+     "Szef",
+     "szef",
+     ""
+    ],
+    [
+     "pyta",
+     "pytać",
+     ""
+    ],
+    [
+     "zapach",
+     "zapach",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -114,7 +179,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "moment",
+     "moment",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -126,7 +198,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "dym",
+     "dym",
+     ""
+    ],
+    [
+     "leci",
+     "lecieć",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -142,7 +226,19 @@
    "flags": [],
    "emotion": "flustered",
    "es_f": "Kurczę! Zapomniałam zdjąć folię!",
-   "rd_f": "쿠르체! 자폼니아왐 즈드용치 폴리에!"
+   "rd_f": "쿠르체! 자폼니아왐 즈드용치 폴리에!",
+   "lemmas": [
+    [
+     "Zapomniałem",
+     "zapomnieć",
+     ""
+    ],
+    [
+     "zdjąć",
+     "zdjąć",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -154,7 +250,34 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Alarm",
+     "alarm",
+     ""
+    ],
+    [
+     "budynek",
+     "budynek",
+     ""
+    ],
+    [
+     "wychodzi",
+     "wychodzić",
+     ""
+    ],
+    [
+     "Straż",
+     "straż",
+     ""
+    ],
+    [
+     "jedzie",
+     "jechać",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -166,7 +289,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": []
   },
   {
    "num": 11,
@@ -178,7 +302,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ],
+    [
+     "Szef",
+     "szef",
+     ""
+    ],
+    [
+     "pyta",
+     "pytać",
+     ""
+    ]
+   ]
   }
  ]
 }

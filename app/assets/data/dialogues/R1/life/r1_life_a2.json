@@ -53,7 +53,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "gadałeś",
+     "gadać",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -65,7 +72,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "serio",
+     "serio",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -81,7 +95,14 @@
    "twist": false,
    "flags": [],
    "emotion": "teasing",
-   "rd_f": "스위샤왐 코함 치에. 드바 라지."
+   "rd_f": "스위샤왐 코함 치에. 드바 라지.",
+   "lemmas": [
+    [
+     "Słyszałem",
+     "słyszeć",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -93,7 +114,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "spokój",
+     "spokój",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -105,7 +133,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": []
   },
   {
    "num": 6,
@@ -117,7 +146,14 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "shy"
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "chleba",
+     "chleb",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -129,7 +165,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "chleba",
+     "chleb",
+     ""
+    ],
+    [
+     "Serio",
+     "serio",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -141,7 +189,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Serio",
+     "serio",
+     ""
+    ],
+    [
+     "chleb",
+     "chleb",
+     ""
+    ],
+    [
+     "miłości",
+     "miłość",
+     ""
+    ]
+   ]
   }
  ]
 }

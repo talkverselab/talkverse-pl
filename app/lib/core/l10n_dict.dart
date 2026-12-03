@@ -4,6 +4,11 @@
 // ignore_for_file: lines_longer_than_80_chars
 
 const Map<String, String> kDictEn = {
+  '새 단어': 'New words',
+  '소리 끄기': 'Mute',
+  '소리 켜기': 'Sound on',
+  '회화 시작': 'Start dialogue',
+  '누르면 다시 들려줘요': 'Tap to hear again',
   '건너뛰기': 'Skip',
   // 이용권·결제(2026-11-09 가격 확정)
   '1개월': '1 month',
@@ -316,6 +321,11 @@ const Map<String, String> kDictEn = {
 };
 
 const Map<String, String> kDictJa = {
+  '새 단어': '新しい単語',
+  '소리 끄기': '音を消す',
+  '소리 켜기': '音を出す',
+  '회화 시작': '会話を始める',
+  '누르면 다시 들려줘요': 'タップでもう一度',
   '건너뛰기': 'スキップ',
   // 이용권·결제(2026-11-09 가격 확정)
   '1개월': '1か月',
@@ -547,6 +557,11 @@ const Map<String, String> kDictJa = {
 };
 
 const Map<String, String> kDictZh = {
+  '새 단어': '新词',
+  '소리 끄기': '关闭声音',
+  '소리 켜기': '打开声音',
+  '회화 시작': '开始对话',
+  '누르면 다시 들려줘요': '点按再听一遍',
   '건너뛰기': '跳过',
   // 이용권·결제(2026-11-09 가격 확정)
   '1개월': '1个月',

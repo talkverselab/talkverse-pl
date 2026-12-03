@@ -51,7 +51,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "wstawaj",
+     "wstawać",
+     ""
+    ],
+    [
+     "zaraz",
+     "zaraz",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -63,7 +75,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "annoyed"
+   "emotion": "annoyed",
+   "lemmas": []
   },
   {
    "num": 3,
@@ -75,7 +88,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "gadaj",
+     "gadać",
+     ""
+    ],
+    [
+     "okno",
+     "okno",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -87,7 +112,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "śnieg",
+     "śnieg",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -103,7 +135,8 @@
    "flags": [],
    "emotion": "gentle",
    "es_f": "Wiem. Raz mówiłaś mi o tym.",
-   "rd_f": "비엠. 라스 무비와시 미 오 팀."
+   "rd_f": "비엠. 라스 무비와시 미 오 팀.",
+   "lemmas": []
   },
   {
    "num": 6,
@@ -115,7 +148,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shy"
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "skąd",
+     "skąd",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -127,7 +167,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "ciepła",
+     "ciepły",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -139,7 +186,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": []
   }
  ]
 }

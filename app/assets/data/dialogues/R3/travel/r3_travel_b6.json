@@ -62,7 +62,34 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Świeży",
+     "świeży",
+     ""
+    ],
+    [
+     "prosto",
+     "prosto",
+     ""
+    ],
+    [
+     "plaży",
+     "plaża",
+     ""
+    ],
+    [
+     "Państwo",
+     "państwo",
+     ""
+    ],
+    [
+     "szukają",
+     "szukać",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -74,7 +101,29 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Szukamy",
+     "szukać",
+     ""
+    ],
+    [
+     "prezentu",
+     "prezent",
+     ""
+    ],
+    [
+     "ładnego",
+     "ładny",
+     ""
+    ],
+    [
+     "drogiego",
+     "drogi",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -86,7 +135,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "specjalnego",
+     "specjalny",
+     ""
+    ],
+    [
+     "środku",
+     "środek",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -98,7 +159,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Serio",
+     "serio",
+     ""
+    ],
+    [
+     "prawdziwa",
+     "prawdziwy",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -110,7 +183,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Prawdziwa",
+     "prawdziwy",
+     ""
+    ],
+    [
+     "miliony",
+     "milion",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -122,7 +207,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "babci",
+     "babcia",
+     ""
+    ],
+    [
+     "prawie",
+     "prawie",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -134,7 +231,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "prawdziwy",
+     "prawdziwy",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -146,7 +250,29 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Prawdziwego",
+     "prawdziwy",
+     ""
+    ],
+    [
+     "trzeba",
+     "trzeba",
+     ""
+    ],
+    [
+     "spróbować",
+     "spróbować",
+     ""
+    ],
+    [
+     "Językiem",
+     "język",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -158,7 +284,8 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": []
   },
   {
    "num": 10,
@@ -174,7 +301,8 @@
    "flags": [],
    "emotion": "surprised",
    "es_f": "Posmakować? Proszę pani, to nie cukierek!",
-   "rd_f": "포스마코바치? 프로셰 파니, 토 니에 추키에렉!"
+   "rd_f": "포스마코바치? 프로셰 파니, 토 니에 추키에렉!",
+   "lemmas": []
   },
   {
    "num": 11,
@@ -186,7 +314,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "kolega",
+     "kolega",
+     ""
+    ],
+    [
+     "sprawdza",
+     "sprawdzać",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -200,7 +340,24 @@
    ],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Kolega",
+     "kolega",
+     ""
+    ],
+    [
+     "wczoraj",
+     "wczoraj",
+     ""
+    ],
+    [
+     "spróbować",
+     "spróbować",
+     ""
+    ]
+   ]
   },
   {
    "num": 13,
@@ -212,7 +369,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "uczę",
+     "uczyć",
+     ""
+    ],
+    [
+     "języka",
+     "język",
+     ""
+    ]
+   ]
   },
   {
    "num": 14,
@@ -224,7 +393,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "okropny",
+     "okropny",
+     ""
+    ],
+    [
+     "biorę",
+     "brać",
+     ""
+    ],
+    [
+     "kosztuje",
+     "kosztować",
+     ""
+    ]
+   ]
   },
   {
    "num": 15,
@@ -240,7 +426,34 @@
    "flags": [],
    "emotion": "teasing",
    "es_f": "Sto dwadzieścia. Ale Państwu dam za sto. Niech pani spróbuje tylko oczami.",
-   "rd_f": "스토 드바지에시치아. 알레 판스트푸 담 자 스토. 니에흐 파니 스프루부예 틸코 오차미."
+   "rd_f": "스토 드바지에시치아. 알레 판스트푸 담 자 스토. 니에흐 파니 스프루부예 틸코 오차미.",
+   "lemmas": [
+    [
+     "Sto",
+     "sto",
+     ""
+    ],
+    [
+     "dwadzieścia",
+     "dwadzieścia",
+     ""
+    ],
+    [
+     "Państwu",
+     "państwo",
+     ""
+    ],
+    [
+     "spróbuje",
+     "spróbować",
+     ""
+    ],
+    [
+     "oczami",
+     "oko",
+     ""
+    ]
+   ]
   },
   {
    "num": 16,
@@ -252,7 +465,39 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "sto",
+     "sto",
+     ""
+    ],
+    [
+     "jutro",
+     "jutro",
+     ""
+    ],
+    [
+     "przyprowadzę",
+     "przyprowadzić",
+     ""
+    ],
+    [
+     "kolejnych",
+     "kolejny",
+     ""
+    ],
+    [
+     "uczniów",
+     "uczeń",
+     ""
+    ],
+    [
+     "ustach",
+     "usta",
+     ""
+    ]
+   ]
   }
  ]
 }

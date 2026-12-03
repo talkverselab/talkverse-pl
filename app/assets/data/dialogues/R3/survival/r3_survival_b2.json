@@ -57,7 +57,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "wieczór",
+     "wieczór",
+     ""
+    ],
+    [
+     "podać",
+     "podać",
+     ""
+    ],
+    [
+     "państwu",
+     "państwo",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -69,7 +86,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "wieczór",
+     "wieczór",
+     ""
+    ],
+    [
+     "Poproszę",
+     "poprosić",
+     ""
+    ],
+    [
+     "Cztery",
+     "cztery",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -81,7 +115,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "mięsem",
+     "mięso",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -93,7 +134,29 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ],
+    [
+     "bierzcie",
+     "brać",
+     ""
+    ],
+    [
+     "Spróbujemy",
+     "spróbować",
+     ""
+    ],
+    [
+     "rodzaju",
+     "rodzaj",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -105,7 +168,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "mięsem",
+     "mięso",
+     ""
+    ],
+    [
+     "cztery",
+     "cztery",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -117,7 +192,29 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "cztery",
+     "cztery",
+     ""
+    ],
+    [
+     "dwadzieścia",
+     "dwadzieścia",
+     ""
+    ],
+    [
+     "Państwo",
+     "państwo",
+     ""
+    ],
+    [
+     "pewni",
+     "pewny",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -129,7 +226,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "głodni",
+     "głodny",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -141,7 +245,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "głodny",
+     "głodny",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -153,7 +264,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "może",
+     "może",
+     ""
+    ],
+    [
+     "kuchnię",
+     "kuchnia",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -165,7 +288,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": []
   },
   {
    "num": 11,
@@ -177,7 +301,39 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "wiadomość",
+     "wiadomość",
+     ""
+    ],
+    [
+     "Ciasto",
+     "ciasto",
+     ""
+    ],
+    [
+     "skończyło",
+     "skończyć",
+     ""
+    ],
+    [
+     "pyta",
+     "pytać",
+     ""
+    ],
+    [
+     "państwo",
+     "państwo",
+     ""
+    ],
+    [
+     "umieją",
+     "umieć",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -189,7 +345,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": []
   },
   {
    "num": 13,
@@ -201,7 +358,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "umiem",
+     "umieć",
+     ""
+    ],
+    [
+     "Babcia",
+     "babcia",
+     ""
+    ],
+    [
+     "nauczyła",
+     "nauczyć",
+     ""
+    ]
+   ]
   },
   {
    "num": 14,
@@ -213,7 +387,29 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "drzwiach",
+     "drzwi",
+     ""
+    ],
+    [
+     "wiszą",
+     "wisieć",
+     ""
+    ],
+    [
+     "Rachunek",
+     "rachunek",
+     ""
+    ],
+    [
+     "niższy",
+     "niski",
+     ""
+    ]
+   ]
   },
   {
    "num": 15,
@@ -225,7 +421,29 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "kolację",
+     "kolacja",
+     ""
+    ],
+    [
+     "przyszliśmy",
+     "przyjść",
+     ""
+    ],
+    [
+     "nagle",
+     "nagle",
+     ""
+    ],
+    [
+     "kuchni",
+     "kuchnia",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

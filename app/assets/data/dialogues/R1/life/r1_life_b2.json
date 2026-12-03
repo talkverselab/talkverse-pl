@@ -55,7 +55,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "drzwiami",
+     "drzwi",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -67,7 +74,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "znowu",
+     "znowu",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -79,7 +93,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Ciasto",
+     "ciasto",
+     ""
+    ],
+    [
+     "znowu",
+     "znowu",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -91,7 +117,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "dzisiaj",
+     "dzisiaj",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -103,7 +136,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": []
   },
   {
    "num": 6,
@@ -115,7 +149,8 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": []
   },
   {
    "num": 7,
@@ -127,7 +162,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": []
   },
   {
    "num": 8,
@@ -139,7 +175,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "ciasto",
+     "ciasto",
+     ""
+    ]
+   ]
   }
  ]
 }

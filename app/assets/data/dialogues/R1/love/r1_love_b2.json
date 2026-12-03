@@ -39,7 +39,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "zdjęcie",
+     "zdjąć",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -51,7 +58,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Serio",
+     "serio",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -63,7 +77,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": []
   },
   {
    "num": 4,
@@ -75,7 +90,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "stronę",
+     "strona",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -87,7 +109,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "patrz",
+     "patrzeć",
+     ""
+    ],
+    [
+     "Cofnij",
+     "cofnąć",
+     ""
+    ],
+    [
+     "powoli",
+     "powoli",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -99,7 +138,14 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "rady",
+     "rada",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -111,7 +157,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "sad"
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "zdjęciu",
+     "zdjąć",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -125,7 +178,14 @@
    "flags": [
     "romance"
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Nieważne",
+     "nieważny",
+     ""
+    ]
+   ]
   }
  ],
  "inflect": [

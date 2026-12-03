@@ -56,7 +56,29 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "sad"
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "rana",
+     "rano",
+     ""
+    ],
+    [
+     "gardło",
+     "gardło",
+     ""
+    ],
+    [
+     "boli",
+     "boleć",
+     ""
+    ],
+    [
+     "padł",
+     "paść",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -68,7 +90,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "sad"
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "gorzej",
+     "źle",
+     ""
+    ],
+    [
+     "Serio",
+     "serio",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -80,7 +114,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "państwo",
+     "państwo",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -92,7 +133,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "tygodnia",
+     "tydzień",
+     ""
+    ],
+    [
+     "Mieszkamy",
+     "mieszkać",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -104,7 +157,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "dziennie",
+     "dziennie",
+     ""
+    ],
+    [
+     "herbaty",
+     "herbata",
+     ""
+    ],
+    [
+     "pijcie",
+     "pić",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -116,7 +186,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "mocniejszego",
+     "mocny",
+     ""
+    ],
+    [
+     "jutro",
+     "jutro",
+     ""
+    ],
+    [
+     "wstał",
+     "wstać",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -132,7 +219,39 @@
    "flags": [],
    "es_f": "Jutro? Nie ma czarodziejskiego leku. A pani niech przestanie śpiewać pod prysznicem w nocy. Gardło musi odpocząć.",
    "emotion": "amused",
-   "rd_f": "유트로? 니에 마 차로지에이스키에고 레쿠. 아 파니 니에흐 프셰스타니에 시피에바치 포트 프리슈니쳄 브 노치. 가르드워 무시 오트포총치."
+   "rd_f": "유트로? 니에 마 차로지에이스키에고 레쿠. 아 파니 니에흐 프셰스타니에 시피에바치 포트 프리슈니쳄 브 노치. 가르드워 무시 오트포총치.",
+   "lemmas": [
+    [
+     "Jutro",
+     "jutro",
+     ""
+    ],
+    [
+     "leku",
+     "lek",
+     ""
+    ],
+    [
+     "śpiewać",
+     "śpiewać",
+     ""
+    ],
+    [
+     "prysznicem",
+     "prysznic",
+     ""
+    ],
+    [
+     "Gardło",
+     "gardło",
+     ""
+    ],
+    [
+     "odpocząć",
+     "odpocząć",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -144,7 +263,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Skąd",
+     "skąd",
+     ""
+    ],
+    [
+     "śpiewam",
+     "śpiewać",
+     ""
+    ],
+    [
+     "prysznicem",
+     "prysznic",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -156,7 +292,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": []
   },
   {
    "num": 10,
@@ -168,7 +305,34 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "brat",
+     "brat",
+     ""
+    ],
+    [
+     "Dzwonił",
+     "dzwonić",
+     ""
+    ],
+    [
+     "rano",
+     "rano",
+     ""
+    ],
+    [
+     "państwo",
+     "państwo",
+     ""
+    ],
+    [
+     "ścianę",
+     "ściana",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -180,7 +344,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "słychać",
+     "słychać",
+     ""
+    ],
+    [
+     "ścianę",
+     "ściana",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -192,7 +368,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "śpiewa",
+     "śpiewać",
+     ""
+    ],
+    [
+     "prysznicem",
+     "prysznic",
+     ""
+    ],
+    [
+     "zjadł",
+     "zjeść",
+     ""
+    ]
+   ]
   },
   {
    "num": 13,
@@ -204,7 +397,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "kosztuje",
+     "kosztować",
+     ""
+    ]
+   ]
   },
   {
    "num": 14,
@@ -216,7 +416,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "złotych",
+     "złoty",
+     ""
+    ],
+    [
+     "Kartą",
+     "karta",
+     ""
+    ],
+    [
+     "gotówką",
+     "gotówka",
+     ""
+    ]
+   ]
   },
   {
    "num": 15,
@@ -228,7 +445,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Kartą",
+     "karta",
+     ""
+    ],
+    [
+     "poproszę",
+     "poprosić",
+     ""
+    ],
+    [
+     "kłamstwa",
+     "kłamstwo",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

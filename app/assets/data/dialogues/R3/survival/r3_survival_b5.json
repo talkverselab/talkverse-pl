@@ -58,7 +58,24 @@
    "flags": [],
    "emotion": "stiff",
    "es_f": "Proszę, następna. Co panie dziś wysyłają?",
-   "rd_f": "프로셰, 나스템프나. 초 파니에 지시 비시와용?"
+   "rd_f": "프로셰, 나스템프나. 초 파니에 지시 비시와용?",
+   "lemmas": [
+    [
+     "następny",
+     "następny",
+     ""
+    ],
+    [
+     "państwo",
+     "państwo",
+     ""
+    ],
+    [
+     "wysyłają",
+     "wysyłać",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -74,7 +91,19 @@
    "flags": [],
    "emotion": "polite",
    "es_f": "Dzień dobry. Chciałabym wysłać paczkę do mamy.",
-   "rd_f": "지엔 도브리. 흐치아와빔 비스와치 파치케 도 마미."
+   "rd_f": "지엔 도브리. 흐치아와빔 비스와치 파치케 도 마미.",
+   "lemmas": [
+    [
+     "wysłać",
+     "wysłać",
+     ""
+    ],
+    [
+     "paczkę",
+     "paczka",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -86,7 +115,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "paczce",
+     "paczka",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -98,7 +134,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Prezenty",
+     "prezent",
+     ""
+    ],
+    [
+     "babci",
+     "babcia",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -114,7 +162,19 @@
    "flags": [],
    "emotion": "surprised",
    "es_f": "Bigos? Proszę pani, ta paczka waży dziewięć kilo.",
-   "rd_f": "비고스? 프로셰 파니, 타 파치카 바지 지에비엥치 킬로."
+   "rd_f": "비고스? 프로셰 파니, 타 파치카 바지 지에비엥치 킬로.",
+   "lemmas": [
+    [
+     "paczka",
+     "paczka",
+     ""
+    ],
+    [
+     "dziewięć",
+     "dziewięć",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -126,7 +186,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "dziewięć",
+     "dziewięć",
+     ""
+    ],
+    [
+     "ogóle",
+     "ogół",
+     ""
+    ],
+    [
+     "kosztuje",
+     "kosztować",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -138,7 +215,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Sporo",
+     "sporo",
+     ""
+    ],
+    [
+     "Jedzenie",
+     "jeść",
+     ""
+    ],
+    [
+     "paczce",
+     "paczka",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -154,7 +248,29 @@
    "flags": [],
    "emotion": "cheerful",
    "es_f": "Przepraszam. Dokąd panie to wysyłają? Mój syn też jest za granicą.",
-   "rd_f": "프셰프라샴. 도콩트 파니에 토 비시와용? 무이 신 테슈 예스트 자 그라니총."
+   "rd_f": "프셰프라샴. 도콩트 파니에 토 비시와용? 무이 신 테슈 예스트 자 그라니총.",
+   "lemmas": [
+    [
+     "Dokąd",
+     "dokąd",
+     ""
+    ],
+    [
+     "państwo",
+     "państwo",
+     ""
+    ],
+    [
+     "wysyłają",
+     "wysyłać",
+     ""
+    ],
+    [
+     "granicą",
+     "granica",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -166,7 +282,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": []
   },
   {
    "num": 10,
@@ -178,7 +295,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "może",
+     "może",
+     ""
+    ],
+    [
+     "Zapłacimy",
+     "zapłacić",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -190,7 +319,29 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Babcia",
+     "babcia",
+     ""
+    ],
+    [
+     "pełno",
+     "pełno",
+     ""
+    ],
+    [
+     "jedzenia",
+     "jeść",
+     ""
+    ],
+    [
+     "aucie",
+     "auto",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -206,7 +357,24 @@
    "flags": [],
    "emotion": "shout",
    "es_f": "Proszę panie! Co panie wyprawiają? Cała kolejka coś dorzuca!",
-   "rd_f": "프로셰 파니에! 초 파니에 비프라비아용? 차와 콜레이카 초시 도주차!"
+   "rd_f": "프로셰 파니에! 초 파니에 비프라비아용? 차와 콜레이카 초시 도주차!",
+   "lemmas": [
+    [
+     "państwa",
+     "państwo",
+     ""
+    ],
+    [
+     "wyprawiają",
+     "wyprawiać",
+     ""
+    ],
+    [
+     "kolejka",
+     "kolejka",
+     ""
+    ]
+   ]
   },
   {
    "num": 13,
@@ -218,7 +386,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "ogóle",
+     "ogół",
+     ""
+    ]
+   ]
   },
   {
    "num": 14,
@@ -234,7 +409,14 @@
    "flags": [],
    "es_f": "Teraz już pani zna. Jestem Zbigniew, a to cała kolejka.",
    "emotion": "cheerful",
-   "rd_f": "테라스 유슈 파니 즈나. 예스템 즈비그니에프, 아 토 차와 콜레이카."
+   "rd_f": "테라스 유슈 파니 즈나. 예스템 즈비그니에프, 아 토 차와 콜레이카.",
+   "lemmas": [
+    [
+     "kolejka",
+     "kolejka",
+     ""
+    ]
+   ]
   },
   {
    "num": 15,
@@ -250,7 +432,14 @@
    "flags": [],
    "es_f": "Proszę pani, to już nie jest paczka. To przeprowadzka.",
    "emotion": "stiff",
-   "rd_f": "프로셰 파니, 토 유슈 니에 예스트 파치카. 토 프셰프로바츠카."
+   "rd_f": "프로셰 파니, 토 유슈 니에 예스트 파치카. 토 프셰프로바츠카.",
+   "lemmas": [
+    [
+     "paczka",
+     "paczka",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

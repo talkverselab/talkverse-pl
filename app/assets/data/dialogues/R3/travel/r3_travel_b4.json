@@ -56,7 +56,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "wieczór",
+     "wieczór",
+     ""
+    ],
+    [
+     "łóżko",
+     "łóżko",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -68,7 +80,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Łóżko",
+     "łóżko",
+     ""
+    ],
+    [
+     "podłoga",
+     "podłoga",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -80,7 +104,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "sad"
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "podłodze",
+     "podłoga",
+     ""
+    ],
+    [
+     "deszczu",
+     "deszcz",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -96,7 +132,24 @@
    "flags": [],
    "emotion": "gentle",
    "es_f": "Na podłodze też się śpi. Państwo są głodni?",
-   "rd_f": "나 포드워제 테슈 시엥 시피. 판스트포 송 그워드니?"
+   "rd_f": "나 포드워제 테슈 시엥 시피. 판스트포 송 그워드니?",
+   "lemmas": [
+    [
+     "podłodze",
+     "podłoga",
+     ""
+    ],
+    [
+     "śpi",
+     "spać",
+     ""
+    ],
+    [
+     "głodni",
+     "głodny",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -108,7 +161,29 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Poproszę",
+     "poprosić",
+     ""
+    ],
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ],
+    [
+     "podłoga",
+     "podłoga",
+     ""
+    ],
+    [
+     "okej",
+     "okej",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -120,7 +195,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "zaraz",
+     "zaraz",
+     ""
+    ],
+    [
+     "przyjedzie",
+     "przyjechać",
+     ""
+    ],
+    [
+     "grupa",
+     "grupa",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -132,7 +224,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Grupa",
+     "grupa",
+     ""
+    ],
+    [
+     "spać",
+     "spać",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -148,7 +252,19 @@
    "flags": [],
    "es_f": "Też na podłodze. Pani się nie boi tłumu, prawda?",
    "emotion": "teasing",
-   "rd_f": "테슈 나 포드워제. 파니 시엥 니에 보이 트우무, 프라브다?"
+   "rd_f": "테슈 나 포드워제. 파니 시엥 니에 보이 트우무, 프라브다?",
+   "lemmas": [
+    [
+     "podłodze",
+     "podłoga",
+     ""
+    ],
+    [
+     "tłumu",
+     "tłum",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -160,7 +276,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "przyjdzie",
+     "przyjść",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -172,7 +295,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "psy",
+     "pies",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -184,7 +314,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "śpią",
+     "spać",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -196,7 +333,29 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "zamknięta",
+     "zamknąć",
+     ""
+    ],
+    [
+     "burzę",
+     "burza",
+     ""
+    ],
+    [
+     "Zostajemy",
+     "zostawać",
+     ""
+    ],
+    [
+     "niedzieli",
+     "niedziela",
+     ""
+    ]
+   ]
   },
   {
    "num": 13,
@@ -208,7 +367,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "niedzieli",
+     "niedziela",
+     ""
+    ],
+    [
+     "podłodze",
+     "podłoga",
+     ""
+    ],
+    [
+     "psami",
+     "pies",
+     ""
+    ]
+   ]
   },
   {
    "num": 14,
@@ -220,7 +396,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ],
+    [
+     "niedzieli",
+     "niedziela",
+     ""
+    ],
+    [
+     "poznamy",
+     "poznać",
+     ""
+    ]
+   ]
   },
   {
    "num": 15,
@@ -236,7 +429,24 @@
    "flags": [],
    "es_f": "Dobra wiadomość: dla pani mam jeszcze miejsce przy kominku. Między psami.",
    "emotion": "teasing",
-   "rd_f": "도브라 비아도모시치 들라 파니 맘 예슈체 미에이스체 프시 코민쿠. 미엥지 프사미."
+   "rd_f": "도브라 비아도모시치 들라 파니 맘 예슈체 미에이스체 프시 코민쿠. 미엥지 프사미.",
+   "lemmas": [
+    [
+     "wiadomość",
+     "wiadomość",
+     ""
+    ],
+    [
+     "Między",
+     "między",
+     ""
+    ],
+    [
+     "psami",
+     "pies",
+     ""
+    ]
+   ]
   },
   {
    "num": 16,
@@ -248,7 +458,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": []
   }
  ],
  "region": "Tatry",

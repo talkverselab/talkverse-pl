@@ -55,7 +55,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "tablicę",
+     "tablica",
+     ""
+    ],
+    [
+     "jeziora",
+     "jezioro",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -67,7 +79,34 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ],
+    [
+     "Jezioro",
+     "jezioro",
+     ""
+    ],
+    [
+     "tuż",
+     "tuż",
+     ""
+    ],
+    [
+     "rogiem",
+     "róg",
+     ""
+    ],
+    [
+     "pół",
+     "pół",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -79,7 +118,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "annoyed"
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Znak",
+     "znak",
+     ""
+    ],
+    [
+     "pokazuje",
+     "pokazywać",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -91,7 +142,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": []
   },
   {
    "num": 5,
@@ -103,7 +155,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "koń",
+     "koń",
+     ""
+    ],
+    [
+     "patrzy",
+     "patrzeć",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -115,7 +179,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "lemmas": []
   },
   {
    "num": 7,
@@ -127,7 +192,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "koń",
+     "koń",
+     ""
+    ],
+    [
+     "wozem",
+     "wóz",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -139,7 +216,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "kosztował",
+     "kosztować",
+     ""
+    ],
+    [
+     "koniem",
+     "koń",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -151,7 +240,19 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Patrz",
+     "patrzeć",
+     ""
+    ],
+    [
+     "krzyczy",
+     "krzyczeć",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -163,7 +264,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -175,7 +283,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "konia",
+     "koń",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -187,7 +302,34 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Patrz",
+     "patrzeć",
+     ""
+    ],
+    [
+     "jezioro",
+     "jezioro",
+     ""
+    ],
+    [
+     "tuż",
+     "tuż",
+     ""
+    ],
+    [
+     "rogiem",
+     "róg",
+     ""
+    ],
+    [
+     "transport",
+     "transport",
+     ""
+    ]
+   ]
   }
  ]
 }

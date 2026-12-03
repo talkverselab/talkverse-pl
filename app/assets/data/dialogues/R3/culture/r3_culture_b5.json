@@ -60,7 +60,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Dzisiaj",
+     "dzisiaj",
+     ""
+    ],
+    [
+     "lejemy",
+     "lać",
+     ""
+    ],
+    [
+     "zaczyna",
+     "zaczynać",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -72,7 +89,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": []
   },
   {
    "num": 3,
@@ -84,7 +102,49 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Lejesz",
+     "lać",
+     ""
+    ],
+    [
+     "gorący",
+     "gorący",
+     ""
+    ],
+    [
+     "klucza",
+     "klucz",
+     ""
+    ],
+    [
+     "zimnej",
+     "zimny",
+     ""
+    ],
+    [
+     "wody",
+     "woda",
+     ""
+    ],
+    [
+     "patrzymy",
+     "patrzeć",
+     ""
+    ],
+    [
+     "cień",
+     "cień",
+     ""
+    ],
+    [
+     "ścianie",
+     "ściana",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -96,7 +156,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": []
   },
   {
    "num": 5,
@@ -108,7 +169,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "pies",
+     "pies",
+     ""
+    ],
+    [
+     "kanapka",
+     "kanapka",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -120,7 +193,29 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "poznasz",
+     "poznać",
+     ""
+    ],
+    [
+     "miłość",
+     "miłość",
+     ""
+    ],
+    [
+     "jedzeniu",
+     "jeść",
+     ""
+    ],
+    [
+     "psie",
+     "pies",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -132,7 +227,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "wieczór",
+     "wieczór",
+     ""
+    ],
+    [
+     "państwo",
+     "państwo",
+     ""
+    ],
+    [
+     "ciszej",
+     "cicho",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -144,7 +256,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Może",
+     "może",
+     ""
+    ],
+    [
+     "spróbować",
+     "spróbować",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -156,7 +280,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": []
   },
   {
    "num": 10,
@@ -168,7 +293,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "kolej",
+     "kolej",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -180,7 +312,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Patrzcie",
+     "patrzeć",
+     ""
+    ],
+    [
+     "serce",
+     "serce",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -192,7 +336,24 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "nosi",
+     "nosić",
+     ""
+    ],
+    [
+     "kawę",
+     "kawa",
+     ""
+    ],
+    [
+     "rano",
+     "rano",
+     ""
+    ]
+   ]
   },
   {
    "num": 13,
@@ -204,7 +365,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Cicho",
+     "cicho",
+     ""
+    ]
+   ]
   },
   {
    "num": 14,
@@ -216,7 +384,34 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Marek",
+     "marka",
+     ""
+    ],
+    [
+     "Serio",
+     "serio",
+     ""
+    ],
+    [
+     "codziennie",
+     "codziennie",
+     ""
+    ],
+    [
+     "pijesz",
+     "pić",
+     ""
+    ],
+    [
+     "kawy",
+     "kawa",
+     ""
+    ]
+   ]
   },
   {
    "num": 15,
@@ -238,7 +433,24 @@
      "Pięćdziesiąt lat temu."
     ]
    ],
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "mężem",
+     "mąż",
+     ""
+    ],
+    [
+     "zaczęłam",
+     "zacząć",
+     ""
+    ],
+    [
+     "kawy",
+     "kawa",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

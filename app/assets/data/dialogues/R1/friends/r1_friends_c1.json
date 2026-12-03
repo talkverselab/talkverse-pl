@@ -57,7 +57,14 @@
    "flags": [],
    "emotion": "cheerful",
    "ui": "bubble",
-   "at": "19:02"
+   "at": "19:02",
+   "lemmas": [
+    [
+     "kawę",
+     "kawa",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -71,7 +78,14 @@
    "flags": [],
    "emotion": "excited",
    "ui": "bubble",
-   "at": "19:03"
+   "at": "19:03",
+   "lemmas": [
+    [
+     "dokąd",
+     "dokąd",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -85,7 +99,19 @@
    "flags": [],
    "emotion": "cheerful",
    "ui": "bubble",
-   "at": "19:03"
+   "at": "19:03",
+   "lemmas": [
+    [
+     "Przyjdź",
+     "przyjść",
+     ""
+    ],
+    [
+     "Super",
+     "super",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -100,7 +126,14 @@
    "emotion": "excited",
    "ui": "bubble",
    "at": "19:05",
-   "stamp": "👋"
+   "stamp": "👋",
+   "lemmas": [
+    [
+     "babcia",
+     "babcia",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -114,7 +147,24 @@
    "flags": [],
    "emotion": "surprised",
    "ui": "bubble",
-   "at": "19:05"
+   "at": "19:05",
+   "lemmas": [
+    [
+     "Babciu",
+     "babcia",
+     ""
+    ],
+    [
+     "grupie",
+     "grupa",
+     ""
+    ],
+    [
+     "pomyłka",
+     "pomyłka",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -128,7 +178,14 @@
    "flags": [],
    "emotion": "excited",
    "ui": "bubble",
-   "at": "19:06"
+   "at": "19:06",
+   "lemmas": [
+    [
+     "obiad",
+     "obiad",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -143,7 +200,8 @@
    "emotion": "cheerful",
    "ui": "bubble",
    "at": "19:06",
-   "stamp": "🍲"
+   "stamp": "🍲",
+   "lemmas": []
   },
   {
    "num": 8,
@@ -158,7 +216,14 @@
    "emotion": "amused",
    "ui": "bubble",
    "at": "19:07",
-   "stamp": "😂"
+   "stamp": "😂",
+   "lemmas": [
+    [
+     "kawy",
+     "kawa",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

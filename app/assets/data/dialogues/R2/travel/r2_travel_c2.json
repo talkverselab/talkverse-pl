@@ -50,7 +50,8 @@
    "flags": [],
    "emotion": "excited",
    "at": "19:00",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 2,
@@ -64,7 +65,19 @@
    "flags": [],
    "emotion": "cheerful",
    "at": "19:01",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ],
+    [
+     "Poczekaj",
+     "poczekać",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -82,7 +95,19 @@
    "es_f": "Jestem strasznie głodna.",
    "at": "19:01",
    "ui": "bubble",
-   "rd_f": "예스템 스트라슈니에 그워드나."
+   "rd_f": "예스템 스트라슈니에 그워드나.",
+   "lemmas": [
+    [
+     "strasznie",
+     "strasznie",
+     ""
+    ],
+    [
+     "głodny",
+     "głodny",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -96,7 +121,8 @@
    "flags": [],
    "emotion": "worried",
    "at": "19:10",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 5,
@@ -110,7 +136,14 @@
    "flags": [],
    "emotion": "annoyed",
    "at": "19:20",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Serio",
+     "serio",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -129,7 +162,8 @@
    "at": "19:40",
    "read": false,
    "ui": "bubble",
-   "rd_f": "도브라. 토 사마 초시 즈나이데."
+   "rd_f": "도브라. 토 사마 초시 즈나이데.",
+   "lemmas": []
   },
   {
    "num": 7,
@@ -143,7 +177,8 @@
    "flags": [],
    "emotion": "cheerful",
    "at": "20:05",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 8,
@@ -157,7 +192,8 @@
    "flags": [],
    "emotion": "teasing",
    "at": "20:06",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 9,
@@ -171,7 +207,14 @@
    "flags": [],
    "emotion": "surprised",
    "at": "20:06",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Skąd",
+     "skąd",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -185,7 +228,8 @@
    "flags": [],
    "emotion": "amused",
    "at": "20:07",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 11,
@@ -200,7 +244,14 @@
    "emotion": "gentle",
    "at": "20:07",
    "stamp": "😋",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "jedzenie",
+     "jeść",
+     ""
+    ]
+   ]
   }
  ]
 }

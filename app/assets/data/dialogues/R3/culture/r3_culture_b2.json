@@ -63,7 +63,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "babci",
+     "babcia",
+     ""
+    ],
+    [
+     "Kwiaty",
+     "kwiat",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -79,7 +91,24 @@
    "flags": [],
    "es_f": "Mam. Pięć róż, nie cztery. Nauczyłam się w kwiaciarni.",
    "emotion": "amused",
-   "rd_f": "맘. 피엥치 루슈, 니에 치테리. 나우치왐 시엥 프 크피아치아르니."
+   "rd_f": "맘. 피엥치 루슈, 니에 치테리. 나우치왐 시엥 프 크피아치아르니.",
+   "lemmas": [
+    [
+     "Pięć",
+     "pięć",
+     ""
+    ],
+    [
+     "cztery",
+     "cztery",
+     ""
+    ],
+    [
+     "Nauczyłem",
+     "nauczyć",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -91,7 +120,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Wejdź",
+     "wejść",
+     ""
+    ],
+    [
+     "piękne",
+     "piękny",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -103,7 +144,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "okazji",
+     "okazja",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -115,7 +163,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "skarbie",
+     "skarb",
+     ""
+    ],
+    [
+     "Siadaj",
+     "siadać",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -127,7 +187,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "sto",
+     "sto",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -139,7 +206,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "ciocia",
+     "ciocia",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -151,7 +225,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "dzisiaj",
+     "dzisiaj",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -163,7 +244,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "córka",
+     "córka",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -175,7 +263,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "śpiewamy",
+     "śpiewać",
+     ""
+    ],
+    [
+     "sto",
+     "sto",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -187,7 +287,19 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "patrz",
+     "patrzeć",
+     ""
+    ],
+    [
+     "bierze",
+     "brać",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -203,7 +315,24 @@
    "flags": [],
    "es_f": "Dobrze, że kupiłam pięć, nie cztery.",
    "emotion": "amused",
-   "rd_f": "도브제, 제 쿠피왐 피엥치, 니에 치테리."
+   "rd_f": "도브제, 제 쿠피왐 피엥치, 니에 치테리.",
+   "lemmas": [
+    [
+     "kupiłem",
+     "kupić",
+     ""
+    ],
+    [
+     "pięć",
+     "pięć",
+     ""
+    ],
+    [
+     "cztery",
+     "cztery",
+     ""
+    ]
+   ]
   },
   {
    "num": 13,
@@ -219,7 +348,24 @@
    "flags": [],
    "es_f": "Teraz gość! Niech pani zaśpiewa sto lat po polsku. Sama!",
    "emotion": "excited",
-   "rd_f": "테라스 고시치! 니에흐 파니 자시피에바 스토 라트 포 폴스쿠. 사마!"
+   "rd_f": "테라스 고시치! 니에흐 파니 자시피에바 스토 라트 포 폴스쿠. 사마!",
+   "lemmas": [
+    [
+     "gość",
+     "gość",
+     ""
+    ],
+    [
+     "zaśpiewa",
+     "zaśpiewać",
+     ""
+    ],
+    [
+     "sto",
+     "sto",
+     ""
+    ]
+   ]
   },
   {
    "num": 14,
@@ -235,7 +381,14 @@
    "flags": [],
    "es_f": "Sama? Przy pięciu Zofiach?",
    "emotion": "flustered",
-   "rd_f": "사마? 프시 피엥치우 조피아흐?"
+   "rd_f": "사마? 프시 피엥치우 조피아흐?",
+   "lemmas": [
+    [
+     "pięciu",
+     "pięć",
+     ""
+    ]
+   ]
   },
   {
    "num": 15,
@@ -247,7 +400,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Śpiewaj",
+     "śpiewać",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

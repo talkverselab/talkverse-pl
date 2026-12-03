@@ -53,7 +53,8 @@
    "flags": [],
    "emotion": "cheerful",
    "at": "16:00",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 2,
@@ -67,7 +68,19 @@
    "flags": [],
    "emotion": "excited",
    "at": "16:01",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "lodzie",
+     "lód",
+     ""
+    ],
+    [
+     "radę",
+     "rada",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -81,7 +94,19 @@
    "flags": [],
    "emotion": "teasing",
    "at": "16:01",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "ledwo",
+     "ledwo",
+     ""
+    ],
+    [
+     "umiesz",
+     "umieć",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -95,7 +120,8 @@
    "flags": [],
    "emotion": "teasing",
    "at": "16:02",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 5,
@@ -109,7 +135,14 @@
    "flags": [],
    "emotion": "flustered",
    "at": "16:03",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Leżę",
+     "leżeć",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -123,7 +156,24 @@
    "flags": [],
    "emotion": "worried",
    "at": "16:03",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Serio",
+     "serio",
+     ""
+    ],
+    [
+     "Leżysz",
+     "leżeć",
+     ""
+    ],
+    [
+     "lodzie",
+     "lód",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -137,7 +187,14 @@
    "flags": [],
    "emotion": "amused",
    "at": "16:04",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "leży",
+     "leżeć",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -151,7 +208,19 @@
    "flags": [],
    "emotion": "stiff",
    "at": "16:04",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ],
+    [
+     "miło",
+     "miło",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -165,7 +234,14 @@
    "flags": [],
    "emotion": "surprised",
    "at": "16:05",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "dzieciaki",
+     "dzieciak",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -179,7 +255,19 @@
    "flags": [],
    "emotion": "excited",
    "at": "16:06",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "zabawa",
+     "zabawa",
+     ""
+    ],
+    [
+     "leży",
+     "leżeć",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -193,7 +281,14 @@
    "flags": [],
    "emotion": "amused",
    "at": "16:07",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Zostaję",
+     "zostawać",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -208,7 +303,8 @@
    "emotion": "teasing",
    "at": "16:07",
    "stamp": "😈",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   }
  ]
 }

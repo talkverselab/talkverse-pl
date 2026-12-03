@@ -10,6 +10,7 @@ import '../services/ko_reading.dart';
 import '../services/learner_prefs.dart';
 import '../services/tts_service.dart';
 import '../services/usage.dart';
+import '../widgets/episode_word_intro.dart';
 import '../widgets/episode_play_pane.dart';
 import '../widgets/polish_decor.dart';
 import 'dialogue_card_screen.dart';
@@ -239,7 +240,7 @@ class _DialogueScreenState extends State<DialogueScreen> {
         ],
       ),
       body: wide
-          ? EpisodePlayPane(key: ValueKey(d.id), dialogue: d, autoPlay: false)
+          ? WithWordIntro(key: ValueKey('intro-${d.id}'), dialogue: d, child: EpisodePlayPane(key: ValueKey(d.id), dialogue: d, autoPlay: false))
           : Column(children: [
               Padding(
                 padding: const EdgeInsets.fromLTRB(16, 10, 16, 4),
@@ -279,7 +280,7 @@ class _PlayFull extends StatelessWidget {
   Widget build(BuildContext context) => Scaffold(
         backgroundColor: AppColors.washi,
         appBar: AppBar(title: Text('${dialogue.emoji} ${dialogue.title}', style: const TextStyle(color: AppColors.sumi, fontWeight: FontWeight.w800, fontSize: 15)), actions: const [KoReadingToggleAction()]),
-        body: EpisodePlayPane(dialogue: dialogue, initialIndex: at),
+        body: at > 0 ? EpisodePlayPane(dialogue: dialogue, initialIndex: at) : WithWordIntro(dialogue: dialogue, child: EpisodePlayPane(dialogue: dialogue, initialIndex: at)), // 중간 줄부터 들을 때는 새 단어를 건너뜀
       );
 }
 

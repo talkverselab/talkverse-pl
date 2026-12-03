@@ -53,7 +53,39 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Państwo",
+     "państwo",
+     ""
+    ],
+    [
+     "jadą",
+     "jechać",
+     ""
+    ],
+    [
+     "Długie",
+     "długi",
+     ""
+    ],
+    [
+     "siedem",
+     "siedem",
+     ""
+    ],
+    [
+     "Może",
+     "może",
+     ""
+    ],
+    [
+     "kanapkę",
+     "kanapka",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -69,7 +101,14 @@
    "flags": [],
    "es_f": "Nie, dziękuję, już jadłam w domu.",
    "emotion": "polite",
-   "rd_f": "니에, 지엥쿠예, 유슈 야드왐 브 도무."
+   "rd_f": "니에, 지엥쿠예, 유슈 야드왐 브 도무.",
+   "lemmas": [
+    [
+     "jadłem",
+     "jeść",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -81,7 +120,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "rano",
+     "rano",
+     ""
+    ],
+    [
+     "ciepłe",
+     "ciepły",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -93,7 +144,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "chętnie",
+     "chętnie",
+     ""
+    ],
+    [
+     "głodny",
+     "głodny",
+     ""
+    ],
+    [
+     "pociągu",
+     "pociąg",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -109,7 +177,19 @@
    "flags": [],
    "es_f": "Kolega dobrze je. A pani taka chuda... Proszę jeść, proszę jeść!",
    "emotion": "worried",
-   "rd_f": "콜레가 도브제 예. 아 파니 타카 후다... 프로셰 예시치, 프로셰 예시치!"
+   "rd_f": "콜레가 도브제 예. 아 파니 타카 후다... 프로셰 예시치, 프로셰 예시치!",
+   "lemmas": [
+    [
+     "Kolega",
+     "kolega",
+     ""
+    ],
+    [
+     "jeść",
+     "jeść",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -121,7 +201,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": []
   },
   {
    "num": 7,
@@ -133,7 +214,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "świeże",
+     "świeży",
+     ""
+    ],
+    [
+     "rana",
+     "rano",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -145,7 +238,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "pociągu",
+     "pociąg",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -157,7 +257,29 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "ciasto",
+     "ciasto",
+     ""
+    ],
+    [
+     "Państwo",
+     "państwo",
+     ""
+    ],
+    [
+     "jedzą",
+     "jeść",
+     ""
+    ],
+    [
+     "patrzę",
+     "patrzeć",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -173,7 +295,14 @@
    "flags": [],
    "es_f": "Kubo, ja już nie mogę. Najadłam się na cały tydzień.",
    "emotion": "worried",
-   "rd_f": "쿠보, 야 유슈 니에 모게. 나야드왐 시엥 나 차위 티지엔."
+   "rd_f": "쿠보, 야 유슈 니에 모게. 나야드왐 시엥 나 차위 티지엔.",
+   "lemmas": [
+    [
+     "tydzień",
+     "tydzień",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -185,7 +314,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ],
+    [
+     "zjem",
+     "zjeść",
+     ""
+    ],
+    [
+     "resztę",
+     "reszta",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -197,7 +343,24 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "przyjdzie",
+     "przyjść",
+     ""
+    ],
+    [
+     "siostra",
+     "siostra",
+     ""
+    ],
+    [
+     "zupą",
+     "zupa",
+     ""
+    ]
+   ]
   },
   {
    "num": 13,
@@ -209,7 +372,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Zupę",
+     "zupa",
+     ""
+    ],
+    [
+     "pociągu",
+     "pociąg",
+     ""
+    ]
+   ]
   },
   {
    "num": 14,
@@ -221,7 +396,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "pociągu",
+     "pociąg",
+     ""
+    ],
+    [
+     "obiadu",
+     "obiad",
+     ""
+    ]
+   ]
   },
   {
    "num": 15,
@@ -233,7 +420,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "pociągu",
+     "pociąg",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

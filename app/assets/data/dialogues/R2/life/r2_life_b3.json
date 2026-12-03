@@ -56,7 +56,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Przeczytasz",
+     "przeczytać",
+     ""
+    ],
+    [
+     "chociaż",
+     "chociaż",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -68,7 +80,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "oko",
+     "oko",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -80,7 +99,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "annoyed"
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "oko",
+     "oko",
+     ""
+    ],
+    [
+     "szafa",
+     "szafa",
+     ""
+    ],
+    [
+     "kanapka",
+     "kanapka",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -92,7 +128,29 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Szafa",
+     "szafa",
+     ""
+    ],
+    [
+     "kanapka",
+     "kanapka",
+     ""
+    ],
+    [
+     "spoko",
+     "spoko",
+     ""
+    ],
+    [
+     "prawie",
+     "prawie",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -104,7 +162,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "góry",
+     "góra",
+     ""
+    ],
+    [
+     "nogami",
+     "noga",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -116,7 +186,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "styl",
+     "styl",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -128,7 +205,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "obok",
+     "obok",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -140,7 +224,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "zapas",
+     "zapas",
+     ""
+    ],
+    [
+     "szafie",
+     "szafa",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -162,7 +258,19 @@
      "Kubo! Szafa leci na ciebie!"
     ]
    ],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Szafa",
+     "szafa",
+     ""
+    ],
+    [
+     "leci",
+     "lecieć",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -174,7 +282,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ],
+    [
+     "szafę",
+     "szafa",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -186,7 +306,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "szafa",
+     "szafa",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -198,7 +325,34 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "szafie",
+     "szafa",
+     ""
+    ],
+    [
+     "całkiem",
+     "całkiem",
+     ""
+    ],
+    [
+     "fajnie",
+     "fajnie",
+     ""
+    ],
+    [
+     "Podaj",
+     "podać",
+     ""
+    ],
+    [
+     "kanapkę",
+     "kanapka",
+     ""
+    ]
+   ]
   }
  ]
 }

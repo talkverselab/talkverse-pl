@@ -54,7 +54,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Patrz",
+     "patrzeć",
+     ""
+    ],
+    [
+     "znowu",
+     "znowu",
+     ""
+    ],
+    [
+     "czwartek",
+     "czwartek",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -66,7 +83,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Może",
+     "może",
+     ""
+    ],
+    [
+     "dołu",
+     "dół",
+     ""
+    ],
+    [
+     "zostawia",
+     "zostawiać",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -78,7 +112,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "annoyed"
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Sprawdziłam",
+     "sprawdzić",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -90,7 +131,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "dostanie",
+     "dostać",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -102,7 +150,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": []
   },
   {
    "num": 6,
@@ -114,7 +163,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Państwu",
+     "państwo",
+     ""
+    ],
+    [
+     "raport",
+     "raport",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -126,7 +187,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Prawie",
+     "prawie",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -142,7 +210,14 @@
    "flags": [],
    "es_f": "A pani już jadła pączka?",
    "emotion": "stiff",
-   "rd_f": "아 파니 유슈 야드와 퐁치카?"
+   "rd_f": "아 파니 유슈 야드와 퐁치카?",
+   "lemmas": [
+    [
+     "jadł",
+     "jeść",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -154,7 +229,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "tajemnica",
+     "tajemnica",
+     ""
+    ],
+    [
+     "firmy",
+     "firma",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -166,7 +253,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Tajemnica",
+     "tajemnica",
+     ""
+    ],
+    [
+     "jeść",
+     "jeść",
+     ""
+    ],
+    [
+     "zanim",
+     "zanim",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -178,7 +282,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Zanim",
+     "zanim",
+     ""
+    ],
+    [
+     "Skąd",
+     "skąd",
+     ""
+    ],
+    [
+     "ciepłe",
+     "ciepły",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -194,7 +315,29 @@
    "flags": [],
    "es_f": "Czekaj... dziś rano widziałam jego auto pod biurem. O szóstej.",
    "emotion": "surprised",
-   "rd_f": "체카이... 지시 라노 비지아왐 예고 아우토 포트 비우렘. 오 슈스테이."
+   "rd_f": "체카이... 지시 라노 비지아왐 예고 아우토 포트 비우렘. 오 슈스테이.",
+   "lemmas": [
+    [
+     "rano",
+     "rano",
+     ""
+    ],
+    [
+     "auto",
+     "auto",
+     ""
+    ],
+    [
+     "biurem",
+     "biuro",
+     ""
+    ],
+    [
+     "szóstej",
+     "szósty",
+     ""
+    ]
+   ]
   },
   {
    "num": 13,
@@ -206,7 +349,24 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Państwu",
+     "państwo",
+     ""
+    ],
+    [
+     "żona",
+     "żona",
+     ""
+    ],
+    [
+     "tydzień",
+     "tydzień",
+     ""
+    ]
+   ]
   },
   {
    "num": 14,
@@ -218,7 +378,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Pańska",
+     "pański",
+     ""
+    ],
+    [
+     "żona",
+     "żona",
+     ""
+    ]
+   ]
   },
   {
    "num": 15,
@@ -230,7 +402,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "tajemnice",
+     "tajemnica",
+     ""
+    ]
+   ]
   },
   {
    "num": 16,
@@ -242,7 +421,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "dostanie",
+     "dostać",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

@@ -50,7 +50,34 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Wesołych",
+     "wesoły",
+     ""
+    ],
+    [
+     "Świąt",
+     "święto",
+     ""
+    ],
+    [
+     "siadajcie",
+     "siadać",
+     ""
+    ],
+    [
+     "Najpierw",
+     "najpierw",
+     ""
+    ],
+    [
+     "dzielimy",
+     "dzielić",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -62,7 +89,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "kawałek",
+     "kawałek",
+     ""
+    ],
+    [
+     "złóż",
+     "złożyć",
+     ""
+    ],
+    [
+     "życzenia",
+     "życzyć",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -74,7 +118,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Życzę",
+     "życzyć",
+     ""
+    ],
+    [
+     "zdrowia",
+     "zdrowie",
+     ""
+    ],
+    [
+     "wszelkiej",
+     "wszelki",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -86,7 +147,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "białego",
+     "biały",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -98,7 +166,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": []
   },
   {
    "num": 6,
@@ -110,7 +179,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": []
   },
   {
    "num": 7,
@@ -122,7 +192,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": []
   },
   {
    "num": 8,
@@ -138,7 +209,14 @@
    "flags": [],
    "es_f": "Kasiu... a czemu ja nic nie dostałam?",
    "emotion": "worried",
-   "rd_f": "카시우... 아 체무 야 니츠 니에 도스타왐?"
+   "rd_f": "카시우... 아 체무 야 니츠 니에 도스타왐?",
+   "lemmas": [
+    [
+     "dostałem",
+     "dostać",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -154,7 +232,14 @@
    "flags": [],
    "es_f": "Bo powiedziałaś dziękuję. U nas przy stole dziękuję to znaczy nie, dziękuję.",
    "emotion": "amused",
-   "rd_f": "보 포비에지아와시 지엥쿠예. 우 나스 프시 스톨레 지엥쿠예 토 즈나치 니에, 지엥쿠예."
+   "rd_f": "보 포비에지아와시 지엥쿠예. 우 나스 프시 스톨레 지엥쿠예 토 즈나치 니에, 지엥쿠예.",
+   "lemmas": [
+    [
+     "stole",
+     "stół",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -166,7 +251,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "może",
+     "może",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -178,7 +270,8 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": []
   },
   {
    "num": 12,
@@ -190,7 +283,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Znowu",
+     "znowu",
+     ""
+    ],
+    [
+     "Serio",
+     "serio",
+     ""
+    ]
+   ]
   },
   {
    "num": 13,
@@ -202,7 +307,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "poproszę",
+     "poprosić",
+     ""
+    ]
+   ]
   },
   {
    "num": 14,
@@ -214,7 +326,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Nareszcie",
+     "nareszcie",
+     ""
+    ],
+    [
+     "przynieś",
+     "przynieść",
+     ""
+    ]
+   ]
   },
   {
    "num": 15,
@@ -226,7 +350,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": []
   }
  ],
  "region": "Kraków",

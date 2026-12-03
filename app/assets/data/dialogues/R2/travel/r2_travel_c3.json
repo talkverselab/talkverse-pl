@@ -51,7 +51,24 @@
    "flags": [],
    "emotion": "excited",
    "at": "20:00",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "górach",
+     "góra",
+     ""
+    ],
+    [
+     "Całkiem",
+     "całkiem",
+     ""
+    ],
+    [
+     "darmo",
+     "darmo",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -65,7 +82,14 @@
    "flags": [],
    "emotion": "teasing",
    "at": "20:01",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "darmo",
+     "darmo",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -79,7 +103,14 @@
    "flags": [],
    "emotion": "stiff",
    "at": "20:01",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -93,7 +124,19 @@
    "flags": [],
    "emotion": "teasing",
    "at": "20:02",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "gadaj",
+     "gadać",
+     ""
+    ],
+    [
+     "normalnie",
+     "normalnie",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -107,7 +150,19 @@
    "flags": [],
    "emotion": "cheerful",
    "at": "20:03",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "jeść",
+     "jeść",
+     ""
+    ],
+    [
+     "sporo",
+     "sporo",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -121,7 +176,8 @@
    "flags": [],
    "emotion": "teasing",
    "at": "20:04",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 7,
@@ -135,7 +191,19 @@
    "flags": [],
    "emotion": "stiff",
    "at": "20:05",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "trzeba",
+     "trzeba",
+     ""
+    ],
+    [
+     "jeść",
+     "jeść",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -149,7 +217,24 @@
    "flags": [],
    "emotion": "worried",
    "at": "20:05",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "tyle",
+     "tyle",
+     ""
+    ],
+    [
+     "jem",
+     "jeść",
+     ""
+    ],
+    [
+     "ogóle",
+     "ogół",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -163,7 +248,8 @@
    "flags": [],
    "emotion": "shy",
    "at": "20:06",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 10,
@@ -177,7 +263,19 @@
    "flags": [],
    "emotion": "teasing",
    "at": "20:06",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "całkiem",
+     "całkiem",
+     ""
+    ],
+    [
+     "sporo",
+     "sporo",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -191,7 +289,8 @@
    "flags": [],
    "emotion": "surprised",
    "at": "20:07",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 12,
@@ -206,7 +305,8 @@
    "emotion": "amused",
    "at": "20:07",
    "stamp": "🥟",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   }
  ]
 }

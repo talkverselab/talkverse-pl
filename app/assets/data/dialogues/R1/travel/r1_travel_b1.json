@@ -37,7 +37,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "plan",
+     "plan",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -49,7 +56,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Plan",
+     "plan",
+     ""
+    ],
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ],
+    [
+     "Jakoś",
+     "jakoś",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -61,7 +85,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "planu",
+     "plan",
+     ""
+    ],
+    [
+     "Wcale",
+     "wcale",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -73,7 +109,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "spoko",
+     "spoko",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -85,7 +128,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": []
   },
   {
    "num": 6,
@@ -97,7 +141,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "patrz",
+     "patrzeć",
+     ""
+    ],
+    [
+     "Oddaj",
+     "oddać",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -110,7 +166,14 @@
    "twist": true,
    "flags": [],
    "emotion": "amused",
-   "rd_manual": true
+   "rd_manual": true,
+   "lemmas": [
+    [
+     "Plan",
+     "plan",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -122,7 +185,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "annoyed"
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Jakoś",
+     "jakoś",
+     ""
+    ],
+    [
+     "planie",
+     "plan",
+     ""
+    ]
+   ]
   }
  ],
  "inflect": [

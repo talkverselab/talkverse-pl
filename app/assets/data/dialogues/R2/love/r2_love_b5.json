@@ -55,7 +55,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "pełne",
+     "pełny",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -67,7 +74,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": []
   },
   {
    "num": 3,
@@ -79,7 +87,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "pytaj",
+     "pytać",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -91,7 +106,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Winda",
+     "winda",
+     ""
+    ],
+    [
+     "stanęła",
+     "stanąć",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -103,7 +130,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "annoyed"
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Super",
+     "super",
+     ""
+    ],
+    [
+     "światła",
+     "światło",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -115,7 +154,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ],
+    [
+     "zaraz",
+     "zaraz",
+     ""
+    ],
+    [
+     "przyjdzie",
+     "przyjść",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -127,7 +183,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Cokolwiek",
+     "cokolwiek",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -139,7 +202,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "windy",
+     "winda",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -151,7 +221,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Głupek",
+     "głupek",
+     ""
+    ],
+    [
+     "windy",
+     "winda",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -163,7 +245,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shy"
+   "emotion": "shy",
+   "lemmas": []
   },
   {
    "num": 11,
@@ -175,7 +258,8 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "lemmas": []
   },
   {
    "num": 12,
@@ -187,7 +271,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "światło",
+     "światło",
+     ""
+    ]
+   ]
   }
  ]
 }

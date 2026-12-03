@@ -50,7 +50,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "płyniesz",
+     "płynąć",
+     ""
+    ],
+    [
+     "szefem",
+     "szef",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -62,7 +74,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Serio",
+     "serio",
+     ""
+    ],
+    [
+     "szefem",
+     "szef",
+     ""
+    ],
+    [
+     "zamień",
+     "zamienić",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -74,7 +103,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "płynę",
+     "płynąć",
+     ""
+    ],
+    [
+     "chłopakami",
+     "chłopak",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -90,7 +131,34 @@
    "flags": [],
    "es_f": "Pani siada z przodu. Ja z tyłu, prowadzę. Znam to jezioro od dziecka.",
    "emotion": "cheerful",
-   "rd_f": "파니 시아다 스 프쇼두. 야 스 티우, 프로바제. 즈남 토 예지오로 오트 지에츠카."
+   "rd_f": "파니 시아다 스 프쇼두. 야 스 티우, 프로바제. 즈남 토 예지오로 오트 지에츠카.",
+   "lemmas": [
+    [
+     "siada",
+     "siadać",
+     ""
+    ],
+    [
+     "przodu",
+     "przód",
+     ""
+    ],
+    [
+     "tyłu",
+     "tył",
+     ""
+    ],
+    [
+     "prowadzę",
+     "prowadzić",
+     ""
+    ],
+    [
+     "jezioro",
+     "jezioro",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -102,7 +170,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "stronę",
+     "strona",
+     ""
+    ],
+    [
+     "płyniemy",
+     "płynąć",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -114,7 +194,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Prosto",
+     "prosto",
+     ""
+    ],
+    [
+     "wyspę",
+     "wyspa",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -126,7 +218,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "wyspa",
+     "wyspa",
+     ""
+    ],
+    [
+     "coraz",
+     "coraz",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -142,7 +246,14 @@
    "flags": [],
    "es_f": "Bo pani wiosłuje tylko jedną stroną!",
    "emotion": "annoyed",
-   "rd_f": "보 파니 비오스우예 틸코 예드농 스트로농!"
+   "rd_f": "보 파니 비오스우예 틸코 예드농 스트로농!",
+   "lemmas": [
+    [
+     "stroną",
+     "strona",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -154,7 +265,34 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Szefie",
+     "szef",
+     ""
+    ],
+    [
+     "Płyną",
+     "płynąć",
+     ""
+    ],
+    [
+     "państwo",
+     "państwo",
+     ""
+    ],
+    [
+     "stronę",
+     "strona",
+     ""
+    ],
+    [
+     "Wyspa",
+     "wyspa",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -166,7 +304,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "wyspa",
+     "wyspa",
+     ""
+    ],
+    [
+     "sprawdzamy",
+     "sprawdzać",
+     ""
+    ],
+    [
+     "wodę",
+     "woda",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -178,7 +333,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Uwaga",
+     "uwaga",
+     ""
+    ],
+    [
+     "Ogromny",
+     "ogromny",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -190,7 +357,29 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Spokojnie",
+     "spokojnie",
+     ""
+    ],
+    [
+     "miłe",
+     "miły",
+     ""
+    ],
+    [
+     "Lecą",
+     "lecieć",
+     ""
+    ],
+    [
+     "Płyniemy",
+     "płynąć",
+     ""
+    ]
+   ]
   },
   {
    "num": 13,
@@ -202,7 +391,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Wpadliśmy",
+     "wpaść",
+     ""
+    ],
+    [
+     "wody",
+     "woda",
+     ""
+    ]
+   ]
   },
   {
    "num": 14,
@@ -214,7 +415,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "wyspie",
+     "wyspa",
+     ""
+    ]
+   ]
   },
   {
    "num": 15,
@@ -250,7 +458,29 @@
     ]
    ],
    "rd_f": "니에 맘 비오스와 아니 고드노시치. 알레 비오스우예 파니 유슈 즈 오부 스트론. 도브라 로보타.",
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "ani",
+     "ani",
+     ""
+    ],
+    [
+     "obu",
+     "oba",
+     ""
+    ],
+    [
+     "stron",
+     "strona",
+     ""
+    ],
+    [
+     "robota",
+     "robota",
+     ""
+    ]
+   ]
   },
   {
    "num": 16,
@@ -262,7 +492,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": []
   }
  ],
  "region": "Mazury",

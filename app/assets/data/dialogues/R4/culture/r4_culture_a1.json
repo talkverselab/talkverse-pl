@@ -50,7 +50,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "siadaj",
+     "siadać",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -62,7 +69,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "żartuje",
+     "żartować",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -74,7 +88,29 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Babcia",
+     "babcia",
+     ""
+    ],
+    [
+     "żartuje",
+     "żartować",
+     ""
+    ],
+    [
+     "Tradycja",
+     "tradycja",
+     ""
+    ],
+    [
+     "święta",
+     "święto",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -86,7 +122,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "radę",
+     "rada",
+     ""
+    ],
+    [
+     "puste",
+     "pusty",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -98,7 +146,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "gościa",
+     "gość",
+     ""
+    ],
+    [
+     "zostawiamy",
+     "zostawiać",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -114,7 +174,19 @@
    "flags": [],
    "es_f": "Fajnie. Ej, a Zenek gdzie? Od rana go nie widziałam.",
    "rd_f": "파이니에. 에이, 아 제넥 그지에? 오트 라나 고 니에 비지아왐.",
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Fajnie",
+     "fajnie",
+     ""
+    ],
+    [
+     "rana",
+     "rano",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -126,7 +198,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": []
   },
   {
    "num": 8,
@@ -142,7 +215,29 @@
    "flags": [],
    "es_f": "Ten z wanny. Wczoraj długo z nim rozmawiałam, super słuchał.",
    "rd_f": "텐 즈 반니. 프초라이 드우고 즈 님 로즈마비아왐, 수페르 스우하우.",
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Wczoraj",
+     "wczoraj",
+     ""
+    ],
+    [
+     "długo",
+     "długo",
+     ""
+    ],
+    [
+     "rozmawiałem",
+     "rozmawiać",
+     ""
+    ],
+    [
+     "super",
+     "super",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -158,7 +253,14 @@
    "flags": [],
    "es_f": "Z kim ty rozmawiałaś, dziecko?",
    "rd_f": "스 킴 티 로즈마비아와시, 지에츠코?",
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "rozmawiałeś",
+     "rozmawiać",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -174,7 +276,24 @@
    "flags": [],
    "es_f": "Z tą dużą rybą. Dałam mu imię Zenek i uczę go polskiego.",
    "rd_f": "스 통 두종 리봉. 다왐 무 이미에 제넥 이 우체 고 폴스키에고.",
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "rybą",
+     "ryba",
+     ""
+    ],
+    [
+     "imię",
+     "imię",
+     ""
+    ],
+    [
+     "uczę",
+     "uczyć",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -190,7 +309,14 @@
    "flags": [],
    "es_f": "O nie. Babciu, nie mów jej.",
    "rd_f": "오 니에. 바프치우, 니에 무프 예이.",
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Babciu",
+     "babcia",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -202,7 +328,8 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "lemmas": []
   },
   {
    "num": 13,
@@ -214,7 +341,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "sad"
+   "emotion": "sad",
+   "lemmas": []
   },
   {
    "num": 14,
@@ -226,7 +354,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Jedz",
+     "jeść",
+     ""
+    ],
+    [
+     "śmiało",
+     "śmiało",
+     ""
+    ]
+   ]
   },
   {
    "num": 15,
@@ -248,7 +388,8 @@
      "Jesteś pyszny."
     ]
    ],
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": []
   }
  ],
  "region": "Kraków",

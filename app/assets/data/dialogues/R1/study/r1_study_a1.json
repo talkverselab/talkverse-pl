@@ -37,7 +37,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": []
   },
   {
    "num": 2,
@@ -49,7 +50,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": []
   },
   {
    "num": 3,
@@ -61,7 +63,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "liczbę",
+     "liczba",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -73,7 +82,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "znowu",
+     "znowu",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -85,7 +101,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": []
   },
   {
    "num": 6,
@@ -97,7 +114,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": []
   },
   {
    "num": 7,
@@ -109,7 +127,14 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "szkoły",
+     "szkoła",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -121,7 +146,29 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ],
+    [
+     "szkoła",
+     "szkoła",
+     ""
+    ],
+    [
+     "dostanie",
+     "dostać",
+     ""
+    ],
+    [
+     "zadanie",
+     "zadać",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

@@ -53,7 +53,24 @@
    "ui": "bubble",
    "at": "22:41",
    "es_f": "Utknęłam w windzie. Winda stoi między piętrami.",
-   "rd_f": "우트크넹왐 브 빈지에. 빈다 스토이 미엥지 피엥트라미."
+   "rd_f": "우트크넹왐 브 빈지에. 빈다 스토이 미엥지 피엥트라미.",
+   "lemmas": [
+    [
+     "windzie",
+     "winda",
+     ""
+    ],
+    [
+     "między",
+     "między",
+     ""
+    ],
+    [
+     "piętrami",
+     "piętro",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -67,7 +84,24 @@
    "flags": [],
    "emotion": "surprised",
    "ui": "bubble",
-   "at": "22:41"
+   "at": "22:41",
+   "lemmas": [
+    [
+     "Serio",
+     "serio",
+     ""
+    ],
+    [
+     "Między",
+     "między",
+     ""
+    ],
+    [
+     "piętrami",
+     "piętro",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -81,7 +115,14 @@
    "flags": [],
    "emotion": "worried",
    "ui": "bubble",
-   "at": "22:42"
+   "at": "22:42",
+   "lemmas": [
+    [
+     "Ciemno",
+     "ciemno",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -95,7 +136,14 @@
    "flags": [],
    "emotion": "gentle",
    "ui": "bubble",
-   "at": "22:42"
+   "at": "22:42",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -110,7 +158,14 @@
    "emotion": "worried",
    "ui": "bubble",
    "at": "22:47",
-   "read": false
+   "read": false,
+   "lemmas": [
+    [
+     "ogóle",
+     "ogół",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -124,7 +179,19 @@
    "flags": [],
    "emotion": "worried",
    "ui": "bubble",
-   "at": "22:53"
+   "at": "22:53",
+   "lemmas": [
+    [
+     "strasznie",
+     "strasznie",
+     ""
+    ],
+    [
+     "ciemno",
+     "ciemno",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -138,7 +205,8 @@
    "flags": [],
    "emotion": "shout",
    "ui": "bubble",
-   "at": "22:58"
+   "at": "22:58",
+   "lemmas": []
   },
   {
    "num": 8,
@@ -153,7 +221,24 @@
    "emotion": "amused",
    "ui": "bubble",
    "at": "22:59",
-   "stamp": "🍕"
+   "stamp": "🍕",
+   "lemmas": [
+    [
+     "Biegłam",
+     "biec",
+     ""
+    ],
+    [
+     "windą",
+     "winda",
+     ""
+    ],
+    [
+     "sąsiadem",
+     "sąsiad",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

@@ -43,7 +43,8 @@
    "flags": [],
    "emotion": "cheerful",
    "at": "18:02",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 2,
@@ -57,7 +58,19 @@
    "flags": [],
    "emotion": "stiff",
    "at": "18:10",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ],
+    [
+     "ciekawego",
+     "ciekawy",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -71,7 +84,8 @@
    "flags": [],
    "emotion": "worried",
    "at": "18:11",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 4,
@@ -86,7 +100,19 @@
    "emotion": "annoyed",
    "at": "18:25",
    "read": false,
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "czytasz",
+     "czytać",
+     ""
+    ],
+    [
+     "ogóle",
+     "ogół",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -104,7 +130,14 @@
    "at": "18:31",
    "ui": "bubble",
    "es_f": "Zamówiłam pizzę.",
-   "rd_f": "자무비왐 피즈제."
+   "rd_f": "자무비왐 피즈제.",
+   "lemmas": [
+    [
+     "Zamówiłem",
+     "zamówić",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -119,7 +152,8 @@
    "emotion": "excited",
    "at": "18:31",
    "stamp": "🏃",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   }
  ],
  "region": "Kraków",

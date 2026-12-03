@@ -51,7 +51,8 @@
    "flags": [],
    "emotion": "cheerful",
    "ui": "bubble",
-   "at": "20:15"
+   "at": "20:15",
+   "lemmas": []
   },
   {
    "num": 2,
@@ -65,7 +66,8 @@
    "flags": [],
    "emotion": "neutral",
    "ui": "bubble",
-   "at": "20:16"
+   "at": "20:16",
+   "lemmas": []
   },
   {
    "num": 3,
@@ -79,7 +81,14 @@
    "flags": [],
    "emotion": "excited",
    "ui": "bubble",
-   "at": "20:16"
+   "at": "20:16",
+   "lemmas": [
+    [
+     "Randka",
+     "randka",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -95,7 +104,8 @@
    ],
    "emotion": "stiff",
    "ui": "bubble",
-   "at": "20:18"
+   "at": "20:18",
+   "lemmas": []
   },
   {
    "num": 5,
@@ -109,7 +119,19 @@
    "flags": [],
    "emotion": "teasing",
    "ui": "bubble",
-   "at": "20:18"
+   "at": "20:18",
+   "lemmas": [
+    [
+     "Fajny",
+     "fajny",
+     ""
+    ],
+    [
+     "głupek",
+     "głupek",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -123,7 +145,14 @@
    "flags": [],
    "emotion": "stiff",
    "ui": "bubble",
-   "at": "20:19"
+   "at": "20:19",
+   "lemmas": [
+    [
+     "Super",
+     "super",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -141,7 +170,8 @@
    "emotion": "teasing",
    "ui": "bubble",
    "at": "20:19",
-   "rd_f": "초, 예스테시 즈와?"
+   "rd_f": "초, 예스테시 즈와?",
+   "lemmas": []
   },
   {
    "num": 8,
@@ -155,7 +185,8 @@
    "flags": [],
    "emotion": "stiff",
    "ui": "bubble",
-   "at": "20:21"
+   "at": "20:21",
+   "lemmas": []
   },
   {
    "num": 9,
@@ -169,7 +200,8 @@
    "flags": [],
    "emotion": "teasing",
    "ui": "bubble",
-   "at": "20:21"
+   "at": "20:21",
+   "lemmas": []
   },
   {
    "num": 10,
@@ -183,7 +215,14 @@
    "flags": [],
    "emotion": "sad",
    "ui": "bubble",
-   "at": "20:23"
+   "at": "20:23",
+   "lemmas": [
+    [
+     "Znacznie",
+     "znacznie",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -197,7 +236,14 @@
    "flags": [],
    "ui": "bubble",
    "at": "20:23",
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "głupek",
+     "głupek",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -211,7 +257,14 @@
    "flags": [],
    "emotion": "surprised",
    "ui": "bubble",
-   "at": "20:24"
+   "at": "20:24",
+   "lemmas": [
+    [
+     "Serio",
+     "serio",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

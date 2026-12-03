@@ -49,7 +49,19 @@
    "flags": [],
    "emotion": "excited",
    "ui": "bubble",
-   "at": "17:02"
+   "at": "17:02",
+   "lemmas": [
+    [
+     "Jadę",
+     "jechać",
+     ""
+    ],
+    [
+     "rowerem",
+     "rower",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -63,7 +75,14 @@
    "flags": [],
    "emotion": "cheerful",
    "ui": "bubble",
-   "at": "17:03"
+   "at": "17:03",
+   "lemmas": [
+    [
+     "Super",
+     "super",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -77,7 +96,14 @@
    "flags": [],
    "emotion": "stiff",
    "ui": "bubble",
-   "at": "17:15"
+   "at": "17:15",
+   "lemmas": [
+    [
+     "nad",
+     "nad",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -91,7 +117,14 @@
    "flags": [],
    "emotion": "surprised",
    "ui": "bubble",
-   "at": "17:16"
+   "at": "17:16",
+   "lemmas": [
+    [
+     "jedziesz",
+     "jechać",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -105,7 +138,34 @@
    "flags": [],
    "emotion": "flustered",
    "ui": "bubble",
-   "at": "17:24"
+   "at": "17:24",
+   "lemmas": [
+    [
+     "Telefon",
+     "telefon",
+     ""
+    ],
+    [
+     "lewo",
+     "lewo",
+     ""
+    ],
+    [
+     "Rower",
+     "rower",
+     ""
+    ],
+    [
+     "jedzie",
+     "jechać",
+     ""
+    ],
+    [
+     "prawo",
+     "prawo",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -119,7 +179,19 @@
    "flags": [],
    "emotion": "excited",
    "ui": "bubble",
-   "at": "17:40"
+   "at": "17:40",
+   "lemmas": [
+    [
+     "rowerem",
+     "rower",
+     ""
+    ],
+    [
+     "wycieczką",
+     "wycieczka",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -133,7 +205,19 @@
    "flags": [],
    "emotion": "shout",
    "ui": "bubble",
-   "at": "17:41"
+   "at": "17:41",
+   "lemmas": [
+    [
+     "Dokąd",
+     "dokąd",
+     ""
+    ],
+    [
+     "płyniesz",
+     "płynąć",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -149,7 +233,24 @@
    ],
    "emotion": "gentle",
    "ui": "bubble",
-   "at": "17:45"
+   "at": "17:45",
+   "lemmas": [
+    [
+     "Kapitan",
+     "kapitan",
+     ""
+    ],
+    [
+     "kawę",
+     "kawa",
+     ""
+    ],
+    [
+     "Brakuje",
+     "brakować",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

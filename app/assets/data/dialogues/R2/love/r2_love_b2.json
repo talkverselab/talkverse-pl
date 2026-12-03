@@ -48,7 +48,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "słychać",
+     "słychać",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -60,7 +67,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -72,7 +86,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Rano",
+     "rano",
+     ""
+    ],
+    [
+     "porze",
+     "pora",
+     ""
+    ],
+    [
+     "budzi",
+     "budzić",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -84,7 +115,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "annoyed"
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "słyszałam",
+     "słyszeć",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -96,7 +134,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Świetnie",
+     "świetnie",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -108,7 +153,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": []
   },
   {
    "num": 7,
@@ -120,7 +166,8 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": []
   },
   {
    "num": 8,
@@ -132,7 +179,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Serio",
+     "serio",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -144,7 +198,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Przecież",
+     "przecież",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -156,7 +217,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": []
   },
   {
    "num": 11,
@@ -168,7 +230,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": []
   },
   {
    "num": 12,
@@ -180,7 +243,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": []
   }
  ],
  "region": "Kraków",

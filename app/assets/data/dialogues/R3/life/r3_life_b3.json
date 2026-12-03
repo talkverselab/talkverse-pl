@@ -57,7 +57,14 @@
    "flags": [],
    "es_f": "Dobry wieczór. Coś nie w porządku.",
    "emotion": "stiff",
-   "rd_f": "도브리 비에추르. 초시 니에 프 포종트쿠."
+   "rd_f": "도브리 비에추르. 초시 니에 프 포종트쿠.",
+   "lemmas": [
+    [
+     "chłopaki",
+     "chłopak",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -69,7 +76,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "wieczór",
+     "wieczór",
+     ""
+    ],
+    [
+     "Znowu",
+     "znowu",
+     ""
+    ],
+    [
+     "woda",
+     "woda",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -81,7 +105,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "woda",
+     "woda",
+     ""
+    ],
+    [
+     "śpiewa",
+     "śpiewać",
+     ""
+    ],
+    [
+     "trzeciej",
+     "trzeci",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -93,7 +134,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "śpiewamy",
+     "śpiewać",
+     ""
+    ],
+    [
+     "śpimy",
+     "spać",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -105,7 +158,34 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "ścianę",
+     "ściana",
+     ""
+    ],
+    [
+     "słychać",
+     "słychać",
+     ""
+    ],
+    [
+     "Głos",
+     "głos",
+     ""
+    ],
+    [
+     "piękny",
+     "piękny",
+     ""
+    ],
+    [
+     "piosenki",
+     "piosenka",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -117,7 +197,29 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Śpiewam",
+     "śpiewać",
+     ""
+    ],
+    [
+     "prysznicem",
+     "prysznic",
+     ""
+    ],
+    [
+     "wcale",
+     "wcale",
+     ""
+    ],
+    [
+     "umie",
+     "umieć",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -129,7 +231,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "fakt",
+     "fakt",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -141,7 +250,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": []
   },
   {
    "num": 9,
@@ -153,7 +263,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "wejdzie",
+     "wejść",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -165,7 +282,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "słyszy",
+     "słyszeć",
+     ""
+    ],
+    [
+     "śpiewa",
+     "śpiewać",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -177,7 +306,14 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "góry",
+     "góra",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -199,7 +335,14 @@
      "Ta od sernika? Taki głos?"
     ]
    ],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "głos",
+     "głos",
+     ""
+    ]
+   ]
   },
   {
    "num": 13,
@@ -211,7 +354,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "czerwony",
+     "czerwony",
+     ""
+    ]
+   ]
   },
   {
    "num": 14,
@@ -223,7 +373,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shy"
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Cicho",
+     "cicho",
+     ""
+    ],
+    [
+     "piosenkę",
+     "piosenka",
+     ""
+    ]
+   ]
   },
   {
    "num": 15,
@@ -235,7 +397,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "czwartej",
+     "czwarty",
+     ""
+    ],
+    [
+     "śpiewamy",
+     "śpiewać",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

@@ -52,7 +52,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "wyłączył",
+     "wyłączyć",
+     ""
+    ],
+    [
+     "światło",
+     "światło",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -64,7 +76,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "ogóle",
+     "ogół",
+     ""
+    ],
+    [
+     "światła",
+     "światło",
+     ""
+    ],
+    [
+     "nigdzie",
+     "nigdzie",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -76,7 +105,29 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ],
+    [
+     "padła",
+     "paść",
+     ""
+    ],
+    [
+     "Trzeba",
+     "trzeba",
+     ""
+    ],
+    [
+     "zjeść",
+     "zjeść",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -88,7 +139,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "annoyed"
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "serio",
+     "serio",
+     ""
+    ],
+    [
+     "Najpierw",
+     "najpierw",
+     ""
+    ],
+    [
+     "światło",
+     "światło",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -100,7 +168,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "komórkę",
+     "komórka",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -112,7 +187,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "sad"
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "zero",
+     "zero",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -124,7 +206,8 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": []
   },
   {
    "num": 8,
@@ -136,7 +219,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": []
   },
   {
    "num": 9,
@@ -148,7 +232,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": []
   },
   {
    "num": 10,
@@ -160,7 +245,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Szkoda",
+     "szkoda",
+     ""
+    ],
+    [
+     "ciemności",
+     "ciemność",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -182,7 +279,19 @@
      "Kubo... ile śliwek zjadłeś?"
     ]
    ],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "światło",
+     "światło",
+     ""
+    ],
+    [
+     "zjadłeś",
+     "zjeść",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -194,7 +303,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shy"
+   "emotion": "shy",
+   "lemmas": []
   }
  ]
 }

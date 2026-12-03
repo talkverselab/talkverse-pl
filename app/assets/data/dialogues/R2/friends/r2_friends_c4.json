@@ -58,7 +58,24 @@
    "flags": [],
    "emotion": "cheerful",
    "at": "10:00",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Kot",
+     "kot",
+     ""
+    ],
+    [
+     "spokojny",
+     "spokojny",
+     ""
+    ],
+    [
+     "martw",
+     "martwić",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -72,7 +89,14 @@
    "flags": [],
    "emotion": "cheerful",
    "at": "10:30",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -86,7 +110,19 @@
    "flags": [],
    "emotion": "surprised",
    "at": "11:15",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Zabrał",
+     "zabrać",
+     ""
+    ],
+    [
+     "jedzenie",
+     "jeść",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -100,7 +136,8 @@
    "flags": [],
    "emotion": "amused",
    "at": "11:16",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 5,
@@ -114,7 +151,24 @@
    "flags": [],
    "emotion": "worried",
    "at": "12:40",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "siedzi",
+     "siedzieć",
+     ""
+    ],
+    [
+     "szafie",
+     "szafa",
+     ""
+    ],
+    [
+     "zostaje",
+     "zostawać",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -128,7 +182,14 @@
    "flags": [],
    "emotion": "gentle",
    "at": "12:41",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "spokój",
+     "spokój",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -142,7 +203,14 @@
    "flags": [],
    "emotion": "worried",
    "at": "14:05",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "kota",
+     "kot",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -156,7 +224,8 @@
    "flags": [],
    "emotion": "shout",
    "at": "14:05",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 9,
@@ -170,7 +239,14 @@
    "flags": [],
    "emotion": "surprised",
    "at": "14:07",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "sąsiada",
+     "sąsiad",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -184,7 +260,19 @@
    "flags": [],
    "emotion": "flustered",
    "at": "14:09",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Sąsiad",
+     "sąsiad",
+     ""
+    ],
+    [
+     "kot",
+     "kot",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -198,7 +286,8 @@
    "flags": [],
    "emotion": "shout",
    "at": "14:10",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 12,
@@ -213,7 +302,14 @@
    "emotion": "amused",
    "at": "14:12",
    "stamp": "☕",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "sąsiada",
+     "sąsiad",
+     ""
+    ]
+   ]
   }
  ]
 }

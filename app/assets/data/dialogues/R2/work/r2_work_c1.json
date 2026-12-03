@@ -56,7 +56,8 @@
    "flags": [],
    "emotion": "excited",
    "ui": "bubble",
-   "at": "08:31"
+   "at": "08:31",
+   "lemmas": []
   },
   {
    "num": 2,
@@ -70,7 +71,8 @@
    "flags": [],
    "emotion": "worried",
    "ui": "bubble",
-   "at": "08:32"
+   "at": "08:32",
+   "lemmas": []
   },
   {
    "num": 3,
@@ -84,7 +86,19 @@
    "flags": [],
    "emotion": "amused",
    "ui": "bubble",
-   "at": "08:32"
+   "at": "08:32",
+   "lemmas": [
+    [
+     "padła",
+     "paść",
+     ""
+    ],
+    [
+     "Szef",
+     "szef",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -98,7 +112,19 @@
    "flags": [],
    "emotion": "amused",
    "ui": "bubble",
-   "at": "08:33"
+   "at": "08:33",
+   "lemmas": [
+    [
+     "Serio",
+     "serio",
+     ""
+    ],
+    [
+     "krzyczy",
+     "krzyczeć",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -112,7 +138,24 @@
    "flags": [],
    "emotion": "annoyed",
    "ui": "bubble",
-   "at": "08:34"
+   "at": "08:34",
+   "lemmas": [
+    [
+     "Serio",
+     "serio",
+     ""
+    ],
+    [
+     "kawa",
+     "kawa",
+     ""
+    ],
+    [
+     "działa",
+     "działać",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -126,7 +169,14 @@
    "flags": [],
    "emotion": "worried",
    "ui": "bubble",
-   "at": "08:34"
+   "at": "08:34",
+   "lemmas": [
+    [
+     "kawy",
+     "kawa",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -140,7 +190,14 @@
    "flags": [],
    "emotion": "surprised",
    "ui": "bubble",
-   "at": "08:36"
+   "at": "08:36",
+   "lemmas": [
+    [
+     "Internet",
+     "internet",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -154,7 +211,14 @@
    "flags": [],
    "emotion": "teasing",
    "ui": "bubble",
-   "at": "08:36"
+   "at": "08:36",
+   "lemmas": [
+    [
+     "może",
+     "może",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -168,7 +232,19 @@
    "flags": [],
    "emotion": "shout",
    "ui": "bubble",
-   "at": "08:38"
+   "at": "08:38",
+   "lemmas": [
+    [
+     "Szef",
+     "szef",
+     ""
+    ],
+    [
+     "windzie",
+     "winda",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -183,7 +259,14 @@
    "emotion": "surprised",
    "ui": "bubble",
    "at": "08:38",
-   "stamp": "😱"
+   "stamp": "😱",
+   "lemmas": [
+    [
+     "Żartujesz",
+     "żartować",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -201,7 +284,19 @@
    "es_f": "Nie. Chce, żebyś mu kupiła kawę.",
    "ui": "bubble",
    "at": "08:39",
-   "rd_f": "니에. 흐체, 제비시 무 쿠피와 카베."
+   "rd_f": "니에. 흐체, 제비시 무 쿠피와 카베.",
+   "lemmas": [
+    [
+     "kupił",
+     "kupić",
+     ""
+    ],
+    [
+     "kawę",
+     "kawa",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -216,7 +311,19 @@
    "emotion": "amused",
    "ui": "bubble",
    "at": "08:40",
-   "stamp": "🐢"
+   "stamp": "🐢",
+   "lemmas": [
+    [
+     "Jadę",
+     "jechać",
+     ""
+    ],
+    [
+     "powoli",
+     "powoli",
+     ""
+    ]
+   ]
   }
  ]
 }

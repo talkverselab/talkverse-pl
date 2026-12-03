@@ -52,7 +52,14 @@
    "flags": [],
    "emotion": "cheerful",
    "es_f": "Hej! Gotowa na górę? Tam będzie mróz.",
-   "rd_f": "헤이! 고토바 나 구레? 탐 벵지에 므루스."
+   "rd_f": "헤이! 고토바 나 구레? 탐 벵지에 므루스.",
+   "lemmas": [
+    [
+     "górę",
+     "góra",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -68,7 +75,14 @@
    "flags": [],
    "emotion": "excited",
    "es_f": "Gotowa! Mam wszystko w torbie.",
-   "rd_f": "고토바! 맘 프시스트코 프 토르비에."
+   "rd_f": "고토바! 맘 프시스트코 프 토르비에.",
+   "lemmas": [
+    [
+     "torbie",
+     "torba",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -80,7 +94,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "ciepłego",
+     "ciepły",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -92,7 +113,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": []
   },
   {
    "num": 5,
@@ -104,7 +126,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "kurtka",
+     "kurtka",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -120,7 +149,14 @@
    "flags": [],
    "emotion": "cheerful",
    "es_f": "Kurtki nie wzięłam. Ale mam coś lepszego!",
-   "rd_f": "쿠르트키 니에 브지엥왐. 알레 맘 초시 레프셰고!"
+   "rd_f": "쿠르트키 니에 브지엥왐. 알레 맘 초시 레프셰고!",
+   "lemmas": [
+    [
+     "Kurtki",
+     "kurtka",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -132,7 +168,19 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "ciepłego",
+     "ciepły",
+     ""
+    ],
+    [
+     "Zupa",
+     "zupa",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -144,7 +192,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "ogóle",
+     "ogół",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -156,7 +211,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "ciepłego",
+     "ciepły",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -168,7 +230,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "annoyed"
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "ciepłego",
+     "ciepły",
+     ""
+    ],
+    [
+     "jedzenia",
+     "jeść",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -180,7 +254,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "spróbować",
+     "spróbować",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -192,7 +273,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "zupa",
+     "zupa",
+     ""
+    ]
+   ]
   }
  ]
 }

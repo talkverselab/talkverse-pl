@@ -50,7 +50,19 @@
    "flags": [],
    "emotion": "cheerful",
    "ui": "bubble",
-   "at": "18:40"
+   "at": "18:40",
+   "lemmas": [
+    [
+     "Wolny",
+     "wolny",
+     ""
+    ],
+    [
+     "wieczór",
+     "wieczór",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -64,7 +76,8 @@
    "flags": [],
    "emotion": "cheerful",
    "ui": "bubble",
-   "at": "18:41"
+   "at": "18:41",
+   "lemmas": []
   },
   {
    "num": 3,
@@ -78,7 +91,19 @@
    "flags": [],
    "emotion": "stiff",
    "ui": "bubble",
-   "at": "18:41"
+   "at": "18:41",
+   "lemmas": [
+    [
+     "bilet",
+     "bilet",
+     ""
+    ],
+    [
+     "koncert",
+     "koncert",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -92,7 +117,19 @@
    "flags": [],
    "emotion": "flustered",
    "ui": "bubble",
-   "at": "18:43"
+   "at": "18:43",
+   "lemmas": [
+    [
+     "Szczerze",
+     "szczerze",
+     ""
+    ],
+    [
+     "gra",
+     "grać",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -107,7 +144,14 @@
    "emotion": "amused",
    "ui": "bubble",
    "at": "18:43",
-   "stamp": "😂"
+   "stamp": "😂",
+   "lemmas": [
+    [
+     "Serio",
+     "serio",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -121,7 +165,14 @@
    "flags": [],
    "emotion": "amused",
    "ui": "bubble",
-   "at": "18:44"
+   "at": "18:44",
+   "lemmas": [
+    [
+     "głupek",
+     "głupek",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -135,7 +186,14 @@
    "flags": [],
    "emotion": "teasing",
    "ui": "bubble",
-   "at": "18:44"
+   "at": "18:44",
+   "lemmas": [
+    [
+     "super",
+     "super",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -149,7 +207,14 @@
    "flags": [],
    "emotion": "surprised",
    "ui": "bubble",
-   "at": "18:45"
+   "at": "18:45",
+   "lemmas": [
+    [
+     "ogóle",
+     "ogół",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -163,7 +228,14 @@
    "flags": [],
    "emotion": "shy",
    "ui": "bubble",
-   "at": "18:49"
+   "at": "18:49",
+   "lemmas": [
+    [
+     "bilet",
+     "bilet",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -177,7 +249,14 @@
    "flags": [],
    "emotion": "shy",
    "ui": "bubble",
-   "at": "18:53"
+   "at": "18:53",
+   "lemmas": [
+    [
+     "kupiłaś",
+     "kupić",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -195,7 +274,14 @@
    "emotion": "teasing",
    "ui": "bubble",
    "at": "18:53",
-   "rd_f": "오 지에비옹테이. 이 프시이치 사마."
+   "rd_f": "오 지에비옹테이. 이 프시이치 사마.",
+   "lemmas": [
+    [
+     "przyjdź",
+     "przyjść",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

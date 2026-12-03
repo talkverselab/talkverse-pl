@@ -34,7 +34,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "jutro",
+     "jutro",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -46,7 +53,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "gadasz",
+     "gadać",
+     ""
+    ],
+    [
+     "Skąd",
+     "skąd",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -58,7 +77,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": []
   },
   {
    "num": 4,
@@ -70,7 +90,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Serio",
+     "serio",
+     ""
+    ],
+    [
+     "pytania",
+     "pytać",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -82,7 +114,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": []
   },
   {
    "num": 6,
@@ -94,7 +127,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": []
   },
   {
    "num": 7,
@@ -106,7 +140,8 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": []
   },
   {
    "num": 8,
@@ -118,7 +153,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": []
   }
  ],
  "region": "Kraków",

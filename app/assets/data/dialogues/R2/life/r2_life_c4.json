@@ -54,7 +54,19 @@
    "flags": [],
    "emotion": "cheerful",
    "ui": "bubble",
-   "at": "09:30"
+   "at": "09:30",
+   "lemmas": [
+    [
+     "porze",
+     "pora",
+     ""
+    ],
+    [
+     "Serio",
+     "serio",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -68,7 +80,14 @@
    "flags": [],
    "emotion": "stiff",
    "ui": "bubble",
-   "at": "09:41"
+   "at": "09:41",
+   "lemmas": [
+    [
+     "rady",
+     "rada",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -82,7 +101,19 @@
    "flags": [],
    "emotion": "annoyed",
    "ui": "bubble",
-   "at": "09:41"
+   "at": "09:41",
+   "lemmas": [
+    [
+     "Znowu",
+     "znowu",
+     ""
+    ],
+    [
+     "właściwie",
+     "właściwie",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -96,7 +127,14 @@
    "flags": [],
    "emotion": "stiff",
    "ui": "bubble",
-   "at": "09:42"
+   "at": "09:42",
+   "lemmas": [
+    [
+     "specjalnego",
+     "specjalny",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -110,7 +148,8 @@
    "flags": [],
    "emotion": "annoyed",
    "ui": "bubble",
-   "at": "09:42"
+   "at": "09:42",
+   "lemmas": []
   },
   {
    "num": 6,
@@ -124,7 +163,8 @@
    "flags": [],
    "emotion": "shy",
    "ui": "bubble",
-   "at": "09:44"
+   "at": "09:44",
+   "lemmas": []
   },
   {
    "num": 7,
@@ -138,7 +178,8 @@
    "flags": [],
    "emotion": "surprised",
    "ui": "bubble",
-   "at": "09:44"
+   "at": "09:44",
+   "lemmas": []
   },
   {
    "num": 8,
@@ -152,7 +193,8 @@
    "flags": [],
    "emotion": "stiff",
    "ui": "bubble",
-   "at": "09:45"
+   "at": "09:45",
+   "lemmas": []
   },
   {
    "num": 9,
@@ -166,7 +208,8 @@
    "flags": [],
    "emotion": "gentle",
    "ui": "bubble",
-   "at": "09:45"
+   "at": "09:45",
+   "lemmas": []
   },
   {
    "num": 10,
@@ -180,7 +223,14 @@
    "flags": [],
    "emotion": "shy",
    "ui": "bubble",
-   "at": "09:47"
+   "at": "09:47",
+   "lemmas": [
+    [
+     "Uczę",
+     "uczyć",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -195,7 +245,19 @@
    "emotion": "shout",
    "ui": "bubble",
    "at": "09:47",
-   "stamp": "🤣"
+   "stamp": "🤣",
+   "lemmas": [
+    [
+     "uczysz",
+     "uczyć",
+     ""
+    ],
+    [
+     "wzroście",
+     "wzrost",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -209,7 +271,8 @@
    "flags": [],
    "emotion": "teasing",
    "ui": "bubble",
-   "at": "09:49"
+   "at": "09:49",
+   "lemmas": []
   }
  ],
  "region": "Kraków",

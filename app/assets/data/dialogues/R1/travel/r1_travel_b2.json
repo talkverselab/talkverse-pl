@@ -39,7 +39,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Zaraz",
+     "zaraz",
+     ""
+    ],
+    [
+     "biorę",
+     "brać",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -51,7 +63,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Niebo",
+     "niebo",
+     ""
+    ],
+    [
+     "czarne",
+     "czarny",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -63,7 +87,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ],
+    [
+     "serio",
+     "serio",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -75,7 +111,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "annoyed"
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "leje",
+     "lać",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -87,7 +130,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": []
   },
   {
    "num": 6,
@@ -99,7 +143,19 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "rady",
+     "rada",
+     ""
+    ],
+    [
+     "Leci",
+     "lecieć",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -111,7 +167,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Nieważne",
+     "nieważny",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -123,7 +186,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Super",
+     "super",
+     ""
+    ]
+   ]
   }
  ],
  "inflect": [

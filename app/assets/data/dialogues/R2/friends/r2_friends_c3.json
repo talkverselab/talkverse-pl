@@ -58,7 +58,14 @@
    "flags": [],
    "emotion": "gentle",
    "at": "01:58",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "śpisz",
+     "spać",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -72,7 +79,19 @@
    "flags": [],
    "emotion": "worried",
    "at": "01:59",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Jutro",
+     "jutro",
+     ""
+    ],
+    [
+     "egzamin",
+     "egzamin",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -86,7 +105,14 @@
    "flags": [],
    "emotion": "gentle",
    "at": "01:59",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "dokładnie",
+     "dokładnie",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -100,7 +126,14 @@
    "flags": [],
    "emotion": "sad",
    "at": "02:00",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "rady",
+     "rada",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -114,7 +147,19 @@
    "flags": [],
    "emotion": "gentle",
    "at": "02:01",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "radę",
+     "rada",
+     ""
+    ],
+    [
+     "serio",
+     "serio",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -132,7 +177,19 @@
    "es_f": "Wszystko. I jestem głodna, zjadłabym zapiekankę.",
    "at": "02:01",
    "ui": "bubble",
-   "rd_f": "프시스트코. 이 예스템 그워드나, 즈야드와빔 자피에칸케."
+   "rd_f": "프시스트코. 이 예스템 그워드나, 즈야드와빔 자피에칸케.",
+   "lemmas": [
+    [
+     "głodny",
+     "głodny",
+     ""
+    ],
+    [
+     "zjadłbym",
+     "zjeść",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -146,7 +203,8 @@
    "flags": [],
    "emotion": "teasing",
    "at": "02:02",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 8,
@@ -160,7 +218,8 @@
    "flags": [],
    "emotion": "worried",
    "at": "02:10",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 9,
@@ -174,7 +233,19 @@
    "flags": [],
    "emotion": "gentle",
    "at": "02:10",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Spójrz",
+     "spojrzeć",
+     ""
+    ],
+    [
+     "okno",
+     "okno",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -188,7 +259,8 @@
    "flags": [],
    "emotion": "surprised",
    "at": "02:11",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 11,
@@ -202,7 +274,8 @@
    "flags": [],
    "emotion": "teasing",
    "at": "02:11",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 12,
@@ -217,7 +290,14 @@
    "emotion": "shy",
    "at": "02:12",
    "stamp": "🥹",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Serio",
+     "serio",
+     ""
+    ]
+   ]
   }
  ]
 }

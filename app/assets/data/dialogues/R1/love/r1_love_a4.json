@@ -37,7 +37,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "znowu",
+     "znowu",
+     ""
+    ],
+    [
+     "rano",
+     "rano",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -49,7 +61,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": []
   },
   {
    "num": 3,
@@ -61,7 +74,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Mieszkasz",
+     "mieszkać",
+     ""
+    ],
+    [
+     "gdzieś",
+     "gdzieś",
+     ""
+    ],
+    [
+     "niedaleko",
+     "niedaleko",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -73,7 +103,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "mieszkam",
+     "mieszkać",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -85,7 +122,19 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Mieszkasz",
+     "mieszkać",
+     ""
+    ],
+    [
+     "strasznie",
+     "strasznie",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -99,7 +148,8 @@
    "flags": [
     "romance"
    ],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": []
   },
   {
    "num": 7,
@@ -111,7 +161,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "codziennie",
+     "codziennie",
+     ""
+    ],
+    [
+     "przyjeżdżasz",
+     "przyjeżdżać",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -125,7 +187,14 @@
    "flags": [
     "romance"
    ],
-   "emotion": "shy"
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Szczerze",
+     "szczerze",
+     ""
+    ]
+   ]
   }
  ],
  "inflect": [

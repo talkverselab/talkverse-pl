@@ -51,7 +51,8 @@
    "flags": [],
    "emotion": "excited",
    "at": "15:02",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 2,
@@ -65,7 +66,14 @@
    "flags": [],
    "emotion": "cheerful",
    "at": "15:03",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "zaraz",
+     "zaraz",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -79,7 +87,14 @@
    "flags": [],
    "emotion": "shy",
    "at": "15:03",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Szczerze",
+     "szczerze",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -93,7 +108,8 @@
    "flags": [],
    "emotion": "teasing",
    "at": "15:04",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 5,
@@ -107,7 +123,14 @@
    "flags": [],
    "emotion": "cheerful",
    "at": "15:04",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "zdjęcie",
+     "zdjąć",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -121,7 +144,8 @@
    "flags": [],
    "emotion": "worried",
    "at": "15:10",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 7,
@@ -136,7 +160,14 @@
    "emotion": "worried",
    "at": "15:40",
    "read": false,
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Przeczytałaś",
+     "przeczytać",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -150,7 +181,8 @@
    "flags": [],
    "emotion": "sad",
    "at": "17:15",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 9,
@@ -164,7 +196,14 @@
    "flags": [],
    "emotion": "flustered",
    "at": "17:20",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "ładna",
+     "ładny",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -178,7 +217,19 @@
    "flags": [],
    "emotion": "annoyed",
    "at": "17:21",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "roboty",
+     "robota",
+     ""
+    ],
+    [
+     "ładna",
+     "ładny",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -193,7 +244,8 @@
    "emotion": "amused",
    "at": "17:22",
    "stamp": "🙈",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   }
  ]
 }

@@ -50,7 +50,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "może",
+     "może",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -62,7 +69,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "może",
+     "może",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -74,7 +88,29 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Pożyczyłam",
+     "pożyczyć",
+     ""
+    ],
+    [
+     "aparat",
+     "aparat",
+     ""
+    ],
+    [
+     "ogóle",
+     "ogół",
+     ""
+    ],
+    [
+     "działa",
+     "działać",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -86,7 +122,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ],
+    [
+     "aparacie",
+     "aparat",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -98,7 +146,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": []
   },
   {
    "num": 6,
@@ -110,7 +159,29 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "aparat",
+     "aparat",
+     ""
+    ],
+    [
+     "działa",
+     "działać",
+     ""
+    ],
+    [
+     "idealnie",
+     "idealnie",
+     ""
+    ],
+    [
+     "serio",
+     "serio",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -122,7 +193,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "annoyed"
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "aparatem",
+     "aparat",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -134,7 +212,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "annoyed"
+   "emotion": "annoyed",
+   "lemmas": []
   }
  ],
  "region": "Kraków",

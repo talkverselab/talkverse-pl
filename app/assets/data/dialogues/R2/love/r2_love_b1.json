@@ -48,7 +48,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "dokładnie",
+     "dokładnie",
+     ""
+    ],
+    [
+     "Ani",
+     "ani",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -60,7 +72,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Znów",
+     "znów",
+     ""
+    ],
+    [
+     "zdjęcie",
+     "zdjąć",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -72,7 +96,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Światło",
+     "światło",
+     ""
+    ],
+    [
+     "spoko",
+     "spoko",
+     ""
+    ],
+    [
+     "tyle",
+     "tyle",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -84,7 +125,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "wczoraj",
+     "wczoraj",
+     ""
+    ],
+    [
+     "Serio",
+     "serio",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -96,7 +149,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "annoyed"
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "gadaj",
+     "gadać",
+     ""
+    ],
+    [
+     "tyle",
+     "tyle",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -108,7 +173,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": []
   },
   {
    "num": 7,
@@ -120,7 +186,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "zostaw",
+     "zostawić",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -132,7 +205,14 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "zdjęciu",
+     "zdjąć",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -144,7 +224,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shy"
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "światło",
+     "światło",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -156,7 +243,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "światło",
+     "światło",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -168,7 +262,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shy"
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "patrz",
+     "patrzeć",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

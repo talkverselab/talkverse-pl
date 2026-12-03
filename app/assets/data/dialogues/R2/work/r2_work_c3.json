@@ -58,7 +58,19 @@
    "es_f": "Ej, słyszałaś? Nowy gość się pojawił w dziale.",
    "ui": "bubble",
    "at": "09:05",
-   "rd_f": "에이, 스위샤와시? 노비 고시치 시엥 포야비우 브 지알레."
+   "rd_f": "에이, 스위샤와시? 노비 고시치 시엥 포야비우 브 지알레.",
+   "lemmas": [
+    [
+     "słyszałeś",
+     "słyszeć",
+     ""
+    ],
+    [
+     "gość",
+     "gość",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -72,7 +84,14 @@
    "flags": [],
    "emotion": "amused",
    "ui": "bubble",
-   "at": "09:06"
+   "at": "09:06",
+   "lemmas": [
+    [
+     "skąd",
+     "skąd",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -86,7 +105,8 @@
    "flags": [],
    "emotion": "teasing",
    "ui": "bubble",
-   "at": "09:06"
+   "at": "09:06",
+   "lemmas": []
   },
   {
    "num": 4,
@@ -100,7 +120,8 @@
    "flags": [],
    "emotion": "cheerful",
    "ui": "bubble",
-   "at": "09:07"
+   "at": "09:07",
+   "lemmas": []
   },
   {
    "num": 5,
@@ -114,7 +135,19 @@
    "flags": [],
    "emotion": "amused",
    "ui": "bubble",
-   "at": "09:07"
+   "at": "09:07",
+   "lemmas": [
+    [
+     "koleś",
+     "koleś",
+     ""
+    ],
+    [
+     "Ciągle",
+     "ciągle",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -128,7 +161,8 @@
    "flags": [],
    "emotion": "amused",
    "ui": "bubble",
-   "at": "09:08"
+   "at": "09:08",
+   "lemmas": []
   },
   {
    "num": 7,
@@ -142,7 +176,19 @@
    "flags": [],
    "emotion": "amused",
    "ui": "bubble",
-   "at": "09:08"
+   "at": "09:08",
+   "lemmas": [
+    [
+     "odpowiada",
+     "odpowiadać",
+     ""
+    ],
+    [
+     "spoko",
+     "spoko",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -156,7 +202,14 @@
    "flags": [],
    "emotion": "surprised",
    "ui": "bubble",
-   "at": "09:09"
+   "at": "09:09",
+   "lemmas": [
+    [
+     "brodą",
+     "broda",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -170,7 +223,8 @@
    "flags": [],
    "emotion": "excited",
    "ui": "bubble",
-   "at": "09:09"
+   "at": "09:09",
+   "lemmas": []
   },
   {
    "num": 10,
@@ -184,7 +238,14 @@
    "flags": [],
    "emotion": "surprised",
    "ui": "bubble",
-   "at": "09:10"
+   "at": "09:10",
+   "lemmas": [
+    [
+     "Mieszkam",
+     "mieszkać",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -199,7 +260,14 @@
    "emotion": "excited",
    "ui": "bubble",
    "at": "09:10",
-   "stamp": "👀"
+   "stamp": "👀",
+   "lemmas": [
+    [
+     "Serio",
+     "serio",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -215,7 +283,19 @@
    "flags": [],
    "emotion": "amused",
    "ui": "bubble",
-   "at": "09:11"
+   "at": "09:11",
+   "lemmas": [
+    [
+     "Długa",
+     "długi",
+     ""
+    ],
+    [
+     "historia",
+     "historia",
+     ""
+    ]
+   ]
   }
  ]
 }

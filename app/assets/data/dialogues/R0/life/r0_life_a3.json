@@ -43,7 +43,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": []
   },
   {
    "num": 2,
@@ -55,7 +56,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": []
   },
   {
    "num": 3,
@@ -67,7 +69,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "wcale",
+     "wcale",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -79,7 +88,14 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "spoko",
+     "spoko",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -91,7 +107,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": []
   },
   {
    "num": 6,
@@ -107,7 +124,14 @@
    "flags": [],
    "emotion": "amused",
    "es_f": "Sama mówiłaś: spoko!",
-   "rd_f": "사마 무비와시 스포코!"
+   "rd_f": "사마 무비와시 스포코!",
+   "lemmas": [
+    [
+     "spoko",
+     "spoko",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

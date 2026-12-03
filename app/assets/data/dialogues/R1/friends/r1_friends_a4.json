@@ -49,7 +49,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": []
   },
   {
    "num": 2,
@@ -61,7 +62,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": []
   },
   {
    "num": 3,
@@ -73,7 +75,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": []
   },
   {
    "num": 4,
@@ -85,7 +88,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "zupełnie",
+     "zupełnie",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -97,7 +107,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Super",
+     "super",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -109,7 +126,19 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "wczoraj",
+     "wczoraj",
+     ""
+    ],
+    [
+     "spotkanie",
+     "spotkać",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -125,7 +154,14 @@
    "flags": [],
    "emotion": "surprised",
    "es_f": "Co?! Czekaj... Czyli to ja się spóźniłam?",
-   "rd_f": "초?! 체카이... 칠리 토 야 시엥 스푸즈니왐?"
+   "rd_f": "초?! 체카이... 칠리 토 야 시엥 스푸즈니왐?",
+   "lemmas": [
+    [
+     "Czyli",
+     "czyli",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -137,7 +173,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": []
   }
  ],
  "region": "Kraków",

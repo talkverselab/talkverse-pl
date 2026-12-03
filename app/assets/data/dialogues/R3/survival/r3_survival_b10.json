@@ -52,7 +52,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Wieczór",
+     "wieczór",
+     ""
+    ],
+    [
+     "oknie",
+     "okno",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -64,7 +76,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "poproszę",
+     "poprosić",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -76,7 +95,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "patrz",
+     "patrzeć",
+     ""
+    ],
+    [
+     "ust",
+     "usta",
+     ""
+    ],
+    [
+     "otwierasz",
+     "otwierać",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -92,7 +128,8 @@
    "flags": [],
    "es_f": "Żurek, pierogi mięsne, kompot. Cebuli nie ma, pani nie lubi.",
    "emotion": "stiff",
-   "rd_f": "주렉, 피에로기 미엥스네, 콤포트. 체불리 니에 마, 파니 니에 루비."
+   "rd_f": "주렉, 피에로기 미엥스네, 콤포트. 체불리 니에 마, 파니 니에 루비.",
+   "lemmas": []
   },
   {
    "num": 5,
@@ -104,7 +141,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": []
   },
   {
    "num": 6,
@@ -116,7 +154,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "jutro",
+     "jutro",
+     ""
+    ],
+    [
+     "jedziemy",
+     "jechać",
+     ""
+    ],
+    [
+     "miesiące",
+     "miesiąc",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -128,7 +183,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "miesiące",
+     "miesiąc",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -140,7 +202,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "wracam",
+     "wracać",
+     ""
+    ],
+    [
+     "zmieniać",
+     "zmieniać",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -152,7 +226,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "zmienia",
+     "zmieniać",
+     ""
+    ],
+    [
+     "Spokojnie",
+     "spokojnie",
+     ""
+    ],
+    [
+     "państwo",
+     "państwo",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -164,7 +255,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": []
   },
   {
    "num": 11,
@@ -176,7 +268,14 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "wyjeżdżał",
+     "wyjeżdżać",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -188,7 +287,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shy"
+   "emotion": "shy",
+   "lemmas": []
   },
   {
    "num": 13,
@@ -204,7 +304,29 @@
    "flags": [],
    "es_f": "To niech pani je, póki ciepły. I niech pani wraca. Bez pani tu za cicho.",
    "rd_f": "토 니에흐 파니 예, 푸키 치에프위. 이 니에흐 파니 브라차. 베스 파니 투 자 치호.",
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "póki",
+     "póki",
+     ""
+    ],
+    [
+     "ciepły",
+     "ciepły",
+     ""
+    ],
+    [
+     "wraca",
+     "wracać",
+     ""
+    ],
+    [
+     "cicho",
+     "cicho",
+     ""
+    ]
+   ]
   },
   {
    "num": 14,
@@ -216,7 +338,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "łzy",
+     "łza",
+     ""
+    ]
+   ]
   },
   {
    "num": 15,
@@ -228,7 +357,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "kuchni",
+     "kuchnia",
+     ""
+    ],
+    [
+     "serio",
+     "serio",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

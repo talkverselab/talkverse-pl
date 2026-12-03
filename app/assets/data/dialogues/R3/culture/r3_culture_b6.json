@@ -54,7 +54,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "czyste",
+     "czysty",
+     ""
+    ],
+    [
+     "ruszamy",
+     "ruszać",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -66,7 +78,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "pokaże",
+     "pokazać",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -78,7 +97,29 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Patrz",
+     "patrzeć",
+     ""
+    ],
+    [
+     "Bierzesz",
+     "brać",
+     ""
+    ],
+    [
+     "ciasto",
+     "ciasto",
+     ""
+    ],
+    [
+     "brzegi",
+     "brzeg",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -90,7 +131,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Babcia",
+     "babcia",
+     ""
+    ],
+    [
+     "sto",
+     "sto",
+     ""
+    ],
+    [
+     "ledwo",
+     "ledwo",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -102,7 +160,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": []
   },
   {
    "num": 6,
@@ -114,7 +173,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "szkodzi",
+     "szkodzić",
+     ""
+    ],
+    [
+     "wychodzą",
+     "wychodzić",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -126,7 +197,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "tyle",
+     "tyle",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -142,7 +220,8 @@
    "flags": [],
    "emotion": "stiff",
    "es_f": "Za późno, wrzuciłam już pierogi do garnka.",
-   "rd_f": "자 푸즈노, 브주치왐 유슈 피에로기 도 가른카."
+   "rd_f": "자 푸즈노, 브주치왐 유슈 피에로기 도 가른카.",
+   "lemmas": []
   },
   {
    "num": 9,
@@ -154,7 +233,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "zupa",
+     "zupa",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -170,7 +256,19 @@
    "flags": [],
    "es_f": "Wymyśliłaś zupę z pierogów.",
    "emotion": "amused",
-   "rd_f": "비미시리와시 주페 스 피에로구프."
+   "rd_f": "비미시리와시 주페 스 피에로구프.",
+   "lemmas": [
+    [
+     "Wymyśliłeś",
+     "wymyślić",
+     ""
+    ],
+    [
+     "zupę",
+     "zupa",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -186,7 +284,8 @@
    "flags": [],
    "es_f": "Przepraszam, pani Zofio. Wszystkie pierogi zmarnowałam.",
    "emotion": "sad",
-   "rd_f": "프셰프라샴, 파니 조피오. 프시스트키에 피에로기 즈마르노바왐."
+   "rd_f": "프셰프라샴, 파니 조피오. 프시스트키에 피에로기 즈마르노바왐.",
+   "lemmas": []
   },
   {
    "num": 12,
@@ -198,7 +297,14 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "babciu",
+     "babcia",
+     ""
+    ]
+   ]
   },
   {
    "num": 13,
@@ -210,7 +316,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shy"
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "babciu",
+     "babcia",
+     ""
+    ]
+   ]
   },
   {
    "num": 14,
@@ -222,7 +335,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Serio",
+     "serio",
+     ""
+    ],
+    [
+     "kuzyn",
+     "kuzyn",
+     ""
+    ],
+    [
+     "pięć",
+     "pięć",
+     ""
+    ]
+   ]
   },
   {
    "num": 15,
@@ -234,7 +364,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "gorzej",
+     "źle",
+     ""
+    ],
+    [
+     "Babcia",
+     "babcia",
+     ""
+    ],
+    [
+     "patrzy",
+     "patrzeć",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

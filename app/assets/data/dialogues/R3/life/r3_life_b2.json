@@ -57,7 +57,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Wchodź",
+     "wchodzić",
+     ""
+    ],
+    [
+     "martw",
+     "martwić",
+     ""
+    ],
+    [
+     "powoli",
+     "powoli",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -73,7 +90,14 @@
    "flags": [],
    "es_f": "Dzień dobry. Proszę siadać. Co pani dolega?",
    "emotion": "polite",
-   "rd_f": "지엔 도브리. 프로셰 시아다치. 초 파니 돌레가?"
+   "rd_f": "지엔 도브리. 프로셰 시아다치. 초 파니 돌레가?",
+   "lemmas": [
+    [
+     "siadać",
+     "siadać",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -85,7 +109,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Boli",
+     "boleć",
+     ""
+    ],
+    [
+     "oczy",
+     "oko",
+     ""
+    ],
+    [
+     "Ciągle",
+     "ciągle",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -101,7 +142,8 @@
    "flags": [],
    "emotion": "polite",
    "es_f": "Od kiedy pani to ma?",
-   "rd_f": "오트 키에디 파니 토 마?"
+   "rd_f": "오트 키에디 파니 토 마?",
+   "lemmas": []
   },
   {
    "num": 5,
@@ -113,7 +155,29 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "tygodnia",
+     "tydzień",
+     ""
+    ],
+    [
+     "Odkąd",
+     "odkąd",
+     ""
+    ],
+    [
+     "mieszkamy",
+     "mieszkać",
+     ""
+    ],
+    [
+     "kolegą",
+     "kolega",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -129,7 +193,34 @@
    "flags": [],
    "emotion": "polite",
    "es_f": "Proszę otworzyć usta. Gardło czerwone. Co jeszcze panią boli?",
-   "rd_f": "프로셰 오트포지치 우스타. 가르드워 체르보네. 초 예슈체 파니옹 볼리?"
+   "rd_f": "프로셰 오트포지치 우스타. 가르드워 체르보네. 초 예슈체 파니옹 볼리?",
+   "lemmas": [
+    [
+     "otworzyć",
+     "otworzyć",
+     ""
+    ],
+    [
+     "usta",
+     "usta",
+     ""
+    ],
+    [
+     "Gardło",
+     "gardło",
+     ""
+    ],
+    [
+     "czerwone",
+     "czerwony",
+     ""
+    ],
+    [
+     "boli",
+     "boleć",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -141,7 +232,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Najgorzej",
+     "źle",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -157,7 +255,8 @@
    "flags": [],
    "emotion": "polite",
    "es_f": "A co pani odczuwa w nocy?",
-   "rd_f": "아 초 파니 오트추바 브 노치?"
+   "rd_f": "아 초 파니 오트추바 브 노치?",
+   "lemmas": []
   },
   {
    "num": 9,
@@ -169,7 +268,24 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "ciągle",
+     "ciągle",
+     ""
+    ],
+    [
+     "kota",
+     "kot",
+     ""
+    ],
+    [
+     "ciężkiego",
+     "ciężki",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -181,7 +297,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Kota",
+     "kot",
+     ""
+    ],
+    [
+     "szalony",
+     "szalony",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -197,7 +325,8 @@
    "flags": [],
    "es_f": "Nie, nie! Chciałam powiedzieć kaszel!",
    "emotion": "flustered",
-   "rd_f": "니에, 니에! 흐치아왐 포비에지에치 카셸!"
+   "rd_f": "니에, 니에! 흐치아왐 포비에지에치 카셸!",
+   "lemmas": []
   },
   {
    "num": 12,
@@ -213,7 +342,19 @@
    "flags": [],
    "es_f": "Rozumiem. A czy ma pani w domu prawdziwego kota?",
    "emotion": "polite",
-   "rd_f": "로주미엠. 아 치 마 파니 브 도무 프라브지베고 코타?"
+   "rd_f": "로주미엠. 아 치 마 파니 브 도무 프라브지베고 코타?",
+   "lemmas": [
+    [
+     "prawdziwego",
+     "prawdziwy",
+     ""
+    ],
+    [
+     "kota",
+     "kot",
+     ""
+    ]
+   ]
   },
   {
    "num": 13,
@@ -225,7 +366,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Kolega",
+     "kolega",
+     ""
+    ],
+    [
+     "kot",
+     "kot",
+     ""
+    ],
+    [
+     "śpi",
+     "spać",
+     ""
+    ]
+   ]
   },
   {
    "num": 14,
@@ -241,7 +399,14 @@
    "flags": [],
    "es_f": "Już wiem. Ma pani alergię na kota. To ten kot panią uczula.",
    "rd_f": "유슈 비엠. 마 파니 알레르기에 나 코타. 토 텐 코트 파니옹 우출라.",
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "kota",
+     "kot",
+     ""
+    ]
+   ]
   },
   {
    "num": 15,
@@ -253,7 +418,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": []
   }
  ],
  "region": "Kraków",

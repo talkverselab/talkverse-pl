@@ -37,7 +37,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "wyjazd",
+     "wyjazd",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -49,7 +56,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ],
+    [
+     "trzeba",
+     "trzeba",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -61,7 +80,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": []
   },
   {
    "num": 4,
@@ -73,7 +93,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "kolejne",
+     "kolejny",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -85,7 +112,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "ogóle",
+     "ogół",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -97,7 +131,14 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Zupa",
+     "zupa",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -109,7 +150,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "annoyed"
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "mapa",
+     "mapa",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -121,7 +169,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "mapy",
+     "mapa",
+     ""
+    ],
+    [
+     "zupę",
+     "zupa",
+     ""
+    ]
+   ]
   }
  ],
  "inflect": [

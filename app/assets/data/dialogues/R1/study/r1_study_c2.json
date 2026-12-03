@@ -39,7 +39,14 @@
    "flags": [],
    "emotion": "worried",
    "ui": "bubble",
-   "at": "8:59"
+   "at": "8:59",
+   "lemmas": [
+    [
+     "pora",
+     "pora",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -53,7 +60,14 @@
    "flags": [],
    "emotion": "flustered",
    "ui": "bubble",
-   "at": "9:00"
+   "at": "9:00",
+   "lemmas": [
+    [
+     "serio",
+     "serio",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -67,7 +81,14 @@
    "flags": [],
    "emotion": "amused",
    "ui": "bubble",
-   "at": "9:00"
+   "at": "9:00",
+   "lemmas": [
+    [
+     "Serio",
+     "serio",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -81,7 +102,8 @@
    "flags": [],
    "emotion": "annoyed",
    "ui": "bubble",
-   "at": "9:01"
+   "at": "9:01",
+   "lemmas": []
   },
   {
    "num": 5,
@@ -95,7 +117,8 @@
    "flags": [],
    "emotion": "neutral",
    "ui": "bubble",
-   "at": "9:01"
+   "at": "9:01",
+   "lemmas": []
   },
   {
    "num": 6,
@@ -109,7 +132,24 @@
    "flags": [],
    "emotion": "flustered",
    "ui": "bubble",
-   "at": "9:02"
+   "at": "9:02",
+   "lemmas": [
+    [
+     "łóżku",
+     "łóżko",
+     ""
+    ],
+    [
+     "Zaraz",
+     "zaraz",
+     ""
+    ],
+    [
+     "wychodzę",
+     "wychodzić",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -123,7 +163,8 @@
    "flags": [],
    "emotion": "shout",
    "ui": "bubble",
-   "at": "9:02"
+   "at": "9:02",
+   "lemmas": []
   },
   {
    "num": 8,
@@ -138,7 +179,24 @@
    "emotion": "amused",
    "ui": "bubble",
    "at": "9:03",
-   "stamp": "😂"
+   "stamp": "😂",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ],
+    [
+     "łóżka",
+     "łóżko",
+     ""
+    ],
+    [
+     "wstałem",
+     "wstać",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

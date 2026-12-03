@@ -57,7 +57,19 @@
    "flags": [],
    "emotion": "worried",
    "ui": "bubble",
-   "at": "15:40"
+   "at": "15:40",
+   "lemmas": [
+    [
+     "Szef",
+     "szef",
+     ""
+    ],
+    [
+     "wpada",
+     "wpadać",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -71,7 +83,14 @@
    "flags": [],
    "emotion": "excited",
    "ui": "bubble",
-   "at": "15:41"
+   "at": "15:41",
+   "lemmas": [
+    [
+     "szefie",
+     "szef",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -85,7 +104,14 @@
    "flags": [],
    "emotion": "cheerful",
    "ui": "bubble",
-   "at": "15:41"
+   "at": "15:41",
+   "lemmas": [
+    [
+     "Super",
+     "super",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -99,7 +125,14 @@
    "flags": [],
    "emotion": "cheerful",
    "ui": "bubble",
-   "at": "15:43"
+   "at": "15:43",
+   "lemmas": [
+    [
+     "zdrowy",
+     "zdrowy",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -114,7 +147,8 @@
    "emotion": "sad",
    "ui": "bubble",
    "at": "15:47",
-   "stamp": "😭"
+   "stamp": "😭",
+   "lemmas": []
   },
   {
    "num": 6,
@@ -128,7 +162,8 @@
    "flags": [],
    "emotion": "surprised",
    "ui": "bubble",
-   "at": "15:47"
+   "at": "15:47",
+   "lemmas": []
   },
   {
    "num": 7,
@@ -142,7 +177,19 @@
    "flags": [],
    "emotion": "flustered",
    "ui": "bubble",
-   "at": "15:48"
+   "at": "15:48",
+   "lemmas": [
+    [
+     "obok",
+     "obok",
+     ""
+    ],
+    [
+     "usiadł",
+     "usiąść",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -156,7 +203,14 @@
    "flags": [],
    "emotion": "worried",
    "ui": "bubble",
-   "at": "15:48"
+   "at": "15:48",
+   "lemmas": [
+    [
+     "kupię",
+     "kupić",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -170,7 +224,24 @@
    "flags": [],
    "emotion": "shout",
    "ui": "bubble",
-   "at": "15:50"
+   "at": "15:50",
+   "lemmas": [
+    [
+     "Szef",
+     "szef",
+     ""
+    ],
+    [
+     "Wcześniej",
+     "wcześnie",
+     ""
+    ],
+    [
+     "przyszedł",
+     "przyjść",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -184,7 +255,14 @@
    "flags": [],
    "emotion": "worried",
    "ui": "bubble",
-   "at": "15:50"
+   "at": "15:50",
+   "lemmas": [
+    [
+     "siedzisz",
+     "siedzieć",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -198,7 +276,14 @@
    "flags": [],
    "emotion": "worried",
    "ui": "bubble",
-   "at": "15:51"
+   "at": "15:51",
+   "lemmas": [
+    [
+     "biurkiem",
+     "biurko",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -212,7 +297,19 @@
    "flags": [],
    "emotion": "amused",
    "ui": "bubble",
-   "at": "15:52"
+   "at": "15:52",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ],
+    [
+     "Resztę",
+     "reszta",
+     ""
+    ]
+   ]
   }
  ]
 }

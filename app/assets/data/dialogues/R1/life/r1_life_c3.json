@@ -56,7 +56,14 @@
    "flags": [],
    "emotion": "annoyed",
    "ui": "bubble",
-   "at": "21:30"
+   "at": "21:30",
+   "lemmas": [
+    [
+     "zniknęły",
+     "zniknąć",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -70,7 +77,14 @@
    "flags": [],
    "emotion": "stiff",
    "ui": "bubble",
-   "at": "21:31"
+   "at": "21:31",
+   "lemmas": [
+    [
+     "znowu",
+     "znowu",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -84,7 +98,14 @@
    "flags": [],
    "emotion": "annoyed",
    "ui": "bubble",
-   "at": "21:31"
+   "at": "21:31",
+   "lemmas": [
+    [
+     "kartką",
+     "kartka",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -100,7 +121,24 @@
    "flags": [],
    "emotion": "stiff",
    "ui": "bubble",
-   "at": "21:32"
+   "at": "21:32",
+   "lemmas": [
+    [
+     "Może",
+     "może",
+     ""
+    ],
+    [
+     "kot",
+     "kot",
+     ""
+    ],
+    [
+     "zjadł",
+     "zjeść",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -114,7 +152,14 @@
    "flags": [],
    "emotion": "annoyed",
    "ui": "bubble",
-   "at": "21:32"
+   "at": "21:32",
+   "lemmas": [
+    [
+     "kota",
+     "kot",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -129,7 +174,14 @@
    "emotion": "annoyed",
    "ui": "bubble",
    "at": "21:35",
-   "read": false
+   "read": false,
+   "lemmas": [
+    [
+     "otworzyłeś",
+     "otworzyć",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -144,7 +196,8 @@
    "emotion": "amused",
    "ui": "bubble",
    "at": "21:52",
-   "stamp": "😋"
+   "stamp": "😋",
+   "lemmas": []
   },
   {
    "num": 8,
@@ -160,7 +213,8 @@
    "flags": [],
    "emotion": "annoyed",
    "ui": "bubble",
-   "at": "21:52"
+   "at": "21:52",
+   "lemmas": []
   }
  ]
 }

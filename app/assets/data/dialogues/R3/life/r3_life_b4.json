@@ -55,7 +55,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "rano",
+     "rano",
+     ""
+    ],
+    [
+     "spacer",
+     "spacer",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -67,7 +79,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "radę",
+     "rada",
+     ""
+    ],
+    [
+     "państwo",
+     "państwo",
+     ""
+    ],
+    [
+     "wracają",
+     "wracać",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -83,7 +112,24 @@
    "flags": [],
    "es_f": "W niedzielę wieczorem. Żona mówi, że pani jest solidna.",
    "emotion": "gentle",
-   "rd_f": "브 니에지엘레 비에초렘. 조나 무비, 제 파니 예스트 솔리드나."
+   "rd_f": "브 니에지엘레 비에초렘. 조나 무비, 제 파니 예스트 솔리드나.",
+   "lemmas": [
+    [
+     "niedzielę",
+     "niedziela",
+     ""
+    ],
+    [
+     "wieczorem",
+     "wieczór",
+     ""
+    ],
+    [
+     "Żona",
+     "żona",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -95,7 +141,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": []
   },
   {
    "num": 5,
@@ -111,7 +158,19 @@
    "flags": [],
    "es_f": "Dzień dobry. Coś się stało? Pani tak głośno krzyczy.",
    "emotion": "polite",
-   "rd_f": "지엔 도브리. 초시 시엥 스타워? 파니 탁 그워시노 크시치."
+   "rd_f": "지엔 도브리. 초시 시엥 스타워? 파니 탁 그워시노 크시치.",
+   "lemmas": [
+    [
+     "głośno",
+     "głośno",
+     ""
+    ],
+    [
+     "krzyczy",
+     "krzyczeć",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -123,7 +182,29 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Pies",
+     "pies",
+     ""
+    ],
+    [
+     "uciekł",
+     "uciec",
+     ""
+    ],
+    [
+     "ucho",
+     "ucho",
+     ""
+    ],
+    [
+     "białe",
+     "biały",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -135,7 +216,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Spokojnie",
+     "spokojnie",
+     ""
+    ],
+    [
+     "Zaraz",
+     "zaraz",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -151,7 +244,24 @@
    "flags": [],
    "emotion": "polite",
    "es_f": "Przepraszam, szukają państwo psa? Tam leci jakiś brązowy.",
-   "rd_f": "프셰프라샴, 슈카용 판스트포 프사? 탐 레치 야키시 브롱조비."
+   "rd_f": "프셰프라샴, 슈카용 판스트포 프사? 탐 레치 야키시 브롱조비.",
+   "lemmas": [
+    [
+     "szukają",
+     "szukać",
+     ""
+    ],
+    [
+     "psa",
+     "pies",
+     ""
+    ],
+    [
+     "leci",
+     "lecieć",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -163,7 +273,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": []
   },
   {
    "num": 10,
@@ -175,7 +286,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "trzeci",
+     "trzeci",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -191,7 +309,19 @@
    "flags": [],
    "es_f": "To całe stado! Wszystkie psy z Plant biegną do pani!",
    "emotion": "cheerful",
-   "rd_f": "토 차웨 스타도! 프시스트키에 프시 스 플란트 비에그농 도 파니!"
+   "rd_f": "토 차웨 스타도! 프시스트키에 프시 스 플란트 비에그농 도 파니!",
+   "lemmas": [
+    [
+     "psy",
+     "pies",
+     ""
+    ],
+    [
+     "biegną",
+     "biec",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -207,7 +337,8 @@
    "flags": [],
    "es_f": "Który jest pani?",
    "emotion": "stiff",
-   "rd_f": "크투리 예스트 파니?"
+   "rd_f": "크투리 예스트 파니?",
+   "lemmas": []
   },
   {
    "num": 13,
@@ -219,7 +350,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": []
   },
   {
    "num": 14,
@@ -231,7 +363,39 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Halo",
+     "halo",
+     ""
+    ],
+    [
+     "Wracamy",
+     "wracać",
+     ""
+    ],
+    [
+     "jutro",
+     "jutro",
+     ""
+    ],
+    [
+     "rano",
+     "rano",
+     ""
+    ],
+    [
+     "zjadł",
+     "zjeść",
+     ""
+    ],
+    [
+     "śpi",
+     "spać",
+     ""
+    ]
+   ]
   },
   {
    "num": 15,
@@ -243,7 +407,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "psów",
+     "pies",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

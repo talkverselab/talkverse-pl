@@ -54,7 +54,8 @@
    "flags": [],
    "emotion": "worried",
    "at": "21:04",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 2,
@@ -69,7 +70,14 @@
    "emotion": "excited",
    "at": "21:05",
    "ui": "bubble",
-   "stamp": "🎉"
+   "stamp": "🎉",
+   "lemmas": [
+    [
+     "sceną",
+     "scena",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -83,7 +91,8 @@
    "flags": [],
    "emotion": "amused",
    "at": "21:06",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 4,
@@ -97,7 +106,8 @@
    "flags": [],
    "emotion": "cheerful",
    "at": "21:06",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 5,
@@ -111,7 +121,19 @@
    "flags": [],
    "emotion": "amused",
    "at": "21:07",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "gość",
+     "gość",
+     ""
+    ],
+    [
+     "Śpiewa",
+     "śpiewać",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -125,7 +147,14 @@
    "flags": [],
    "emotion": "cheerful",
    "at": "21:07",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "ruszaj",
+     "ruszać",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -143,7 +172,8 @@
    "es_f": "Kasiu, chyba się zakochałam.",
    "at": "21:09",
    "ui": "bubble",
-   "rd_f": "카시우, 히바 시엥 자코하왐."
+   "rd_f": "카시우, 히바 시엥 자코하왐.",
+   "lemmas": []
   },
   {
    "num": 8,
@@ -158,7 +188,8 @@
    "emotion": "shout",
    "at": "21:09",
    "ui": "bubble",
-   "stamp": "😱"
+   "stamp": "😱",
+   "lemmas": []
   },
   {
    "num": 9,
@@ -176,7 +207,24 @@
    "es_f": "Nie! Zgubiłam się! Telefon sam to zmienił!",
    "at": "21:10",
    "ui": "bubble",
-   "rd_f": "니에! 즈구비왐 시엥! 텔레폰 삼 토 즈미에니우!"
+   "rd_f": "니에! 즈구비왐 시엥! 텔레폰 삼 토 즈미에니우!",
+   "lemmas": [
+    [
+     "Zgubiłem",
+     "zgubić",
+     ""
+    ],
+    [
+     "Telefon",
+     "telefon",
+     ""
+    ],
+    [
+     "zmienił",
+     "zmienić",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -191,7 +239,19 @@
    "emotion": "teasing",
    "at": "21:10",
    "ui": "bubble",
-   "stamp": "😏"
+   "stamp": "😏",
+   "lemmas": [
+    [
+     "telefon",
+     "telefon",
+     ""
+    ],
+    [
+     "Wiadomo",
+     "wiadomo",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -205,7 +265,29 @@
    "flags": [],
    "emotion": "shy",
    "at": "21:11",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Serio",
+     "serio",
+     ""
+    ],
+    [
+     "Mało",
+     "mało",
+     ""
+    ],
+    [
+     "telefonie",
+     "telefon",
+     ""
+    ],
+    [
+     "patrzy",
+     "patrzeć",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -219,7 +301,14 @@
    "flags": [],
    "emotion": "teasing",
    "at": "21:11",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "powoli",
+     "powoli",
+     ""
+    ]
+   ]
   }
  ]
 }

@@ -55,7 +55,14 @@
    "flags": [],
    "emotion": "stiff",
    "ui": "bubble",
-   "at": "00:40"
+   "at": "00:40",
+   "lemmas": [
+    [
+     "sekundę",
+     "sekunda",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -69,7 +76,8 @@
    "flags": [],
    "emotion": "neutral",
    "ui": "bubble",
-   "at": "00:41"
+   "at": "00:41",
+   "lemmas": []
   },
   {
    "num": 3,
@@ -83,7 +91,8 @@
    "flags": [],
    "emotion": "stiff",
    "ui": "bubble",
-   "at": "00:41"
+   "at": "00:41",
+   "lemmas": []
   },
   {
    "num": 4,
@@ -97,7 +106,14 @@
    "flags": [],
    "emotion": "worried",
    "ui": "bubble",
-   "at": "00:42"
+   "at": "00:42",
+   "lemmas": [
+    [
+     "dokładnie",
+     "dokładnie",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -111,7 +127,8 @@
    "flags": [],
    "emotion": "worried",
    "ui": "bubble",
-   "at": "00:42"
+   "at": "00:42",
+   "lemmas": []
   },
   {
    "num": 6,
@@ -125,7 +142,8 @@
    "flags": [],
    "emotion": "tsukkomi",
    "ui": "bubble",
-   "at": "00:43"
+   "at": "00:43",
+   "lemmas": []
   },
   {
    "num": 7,
@@ -139,7 +157,8 @@
    "flags": [],
    "emotion": "stiff",
    "ui": "bubble",
-   "at": "00:44"
+   "at": "00:44",
+   "lemmas": []
   },
   {
    "num": 8,
@@ -153,7 +172,8 @@
    "flags": [],
    "emotion": "worried",
    "ui": "bubble",
-   "at": "00:44"
+   "at": "00:44",
+   "lemmas": []
   },
   {
    "num": 9,
@@ -167,7 +187,19 @@
    "flags": [],
    "emotion": "shout",
    "ui": "bubble",
-   "at": "00:47"
+   "at": "00:47",
+   "lemmas": [
+    [
+     "pies",
+     "pies",
+     ""
+    ],
+    [
+     "policja",
+     "policja",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -181,7 +213,14 @@
    "flags": [],
    "emotion": "shout",
    "ui": "bubble",
-   "at": "00:47"
+   "at": "00:47",
+   "lemmas": [
+    [
+     "psa",
+     "pies",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -195,7 +234,19 @@
    "flags": [],
    "emotion": "amused",
    "ui": "bubble",
-   "at": "00:52"
+   "at": "00:52",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ],
+    [
+     "Pies",
+     "pies",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -210,7 +261,14 @@
    "emotion": "amused",
    "ui": "bubble",
    "at": "00:53",
-   "stamp": "🥟"
+   "stamp": "🥟",
+   "lemmas": [
+    [
+     "Policja",
+     "policja",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

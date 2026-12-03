@@ -46,7 +46,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "ciasteczko",
+     "ciasteczko",
+     ""
+    ],
+    [
+     "środku",
+     "środek",
+     ""
+    ],
+    [
+     "Otwórz",
+     "otworzyć",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -58,7 +75,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "blisko",
+     "blisko",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -70,7 +94,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Ciekawe",
+     "ciekawy",
+     ""
+    ],
+    [
+     "ciasteczku",
+     "ciasteczko",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -82,7 +118,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "napisał",
+     "napisać",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -94,7 +137,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Serio",
+     "serio",
+     ""
+    ],
+    [
+     "ładne",
+     "ładny",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -106,7 +161,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "napisał",
+     "napisać",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -120,7 +182,14 @@
    "flags": [
     "romance"
    ],
-   "emotion": "shy"
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "blisko",
+     "blisko",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -134,7 +203,14 @@
    "flags": [
     "romance"
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "blisko",
+     "blisko",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

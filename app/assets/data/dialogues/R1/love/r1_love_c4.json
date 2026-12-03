@@ -40,7 +40,14 @@
    "flags": [],
    "emotion": "shy",
    "ui": "bubble",
-   "at": "19:02"
+   "at": "19:02",
+   "lemmas": [
+    [
+     "jutro",
+     "jutro",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -54,7 +61,8 @@
    "flags": [],
    "emotion": "cheerful",
    "ui": "bubble",
-   "at": "19:03"
+   "at": "19:03",
+   "lemmas": []
   },
   {
    "num": 3,
@@ -69,7 +77,8 @@
    "emotion": "excited",
    "ui": "bubble",
    "at": "19:04",
-   "stamp": "💘"
+   "stamp": "💘",
+   "lemmas": []
   },
   {
    "num": 4,
@@ -83,7 +92,19 @@
    "flags": [],
    "emotion": "shout",
    "ui": "bubble",
-   "at": "19:04"
+   "at": "19:04",
+   "lemmas": [
+    [
+     "oddaj",
+     "oddać",
+     ""
+    ],
+    [
+     "telefon",
+     "telefon",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -97,7 +118,19 @@
    "flags": [],
    "emotion": "teasing",
    "ui": "bubble",
-   "at": "19:05"
+   "at": "19:05",
+   "lemmas": [
+    [
+     "stop",
+     "stop",
+     ""
+    ],
+    [
+     "gada",
+     "gadać",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -111,7 +144,14 @@
    "flags": [],
    "emotion": "surprised",
    "ui": "bubble",
-   "at": "19:06"
+   "at": "19:06",
+   "lemmas": [
+    [
+     "Serio",
+     "serio",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -125,7 +165,8 @@
    "flags": [],
    "emotion": "flustered",
    "ui": "bubble",
-   "at": "19:08"
+   "at": "19:08",
+   "lemmas": []
   },
   {
    "num": 8,
@@ -141,7 +182,14 @@
    ],
    "emotion": "shy",
    "ui": "bubble",
-   "at": "19:10"
+   "at": "19:10",
+   "lemmas": [
+    [
+     "jutrem",
+     "jutro",
+     ""
+    ]
+   ]
   }
  ],
  "inflect": [

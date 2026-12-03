@@ -56,7 +56,39 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Państwa",
+     "państwo",
+     ""
+    ],
+    [
+     "zaczynamy",
+     "zaczynać",
+     ""
+    ],
+    [
+     "kupuje",
+     "kupować",
+     ""
+    ],
+    [
+     "prezent",
+     "prezent",
+     ""
+    ],
+    [
+     "osobie",
+     "osoba",
+     ""
+    ],
+    [
+     "tajemnicy",
+     "tajemnica",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -68,7 +100,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "tajemnicy",
+     "tajemnica",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -84,7 +123,14 @@
    "flags": [],
    "emotion": "worried",
    "es_f": "Magdo, wylosowałam pana Krzysztofa. Co mu się kupuje?",
-   "rd_f": "마그도, 빌로소바왐 파나 크시슈토파. 초 무 시엥 쿠푸예?"
+   "rd_f": "마그도, 빌로소바왐 파나 크시슈토파. 초 무 시엥 쿠푸예?",
+   "lemmas": [
+    [
+     "kupuje",
+     "kupować",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -96,7 +142,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Szef",
+     "szef",
+     ""
+    ],
+    [
+     "zbiera",
+     "zbierać",
+     ""
+    ],
+    [
+     "Zaufaj",
+     "zaufać",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -112,7 +175,14 @@
    "flags": [],
    "emotion": "surprised",
    "es_f": "Skąd wiesz, kogo wylosowałam?",
-   "rd_f": "스콩트 비에슈, 코고 빌로소바왐?"
+   "rd_f": "스콩트 비에슈, 코고 빌로소바왐?",
+   "lemmas": [
+    [
+     "Skąd",
+     "skąd",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -124,7 +194,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": []
   },
   {
    "num": 7,
@@ -136,7 +207,29 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Państwu",
+     "państwo",
+     ""
+    ],
+    [
+     "Otwieram",
+     "otwierać",
+     ""
+    ],
+    [
+     "pudełko",
+     "pudełko",
+     ""
+    ],
+    [
+     "Ładny",
+     "ładny",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -148,7 +241,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": []
   },
   {
    "num": 9,
@@ -160,7 +254,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Trzecie",
+     "trzeci",
+     ""
+    ],
+    [
+     "Państwo",
+     "państwo",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -172,7 +278,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "annoyed"
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "serio",
+     "serio",
+     ""
+    ],
+    [
+     "osobom",
+     "osoba",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -184,7 +302,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "rada",
+     "rada",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -196,7 +321,29 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "Dziesięć",
+     "dziesięć",
+     ""
+    ],
+    [
+     "ogóle",
+     "ogół",
+     ""
+    ],
+    [
+     "piję",
+     "pić",
+     ""
+    ],
+    [
+     "kawy",
+     "kawa",
+     ""
+    ]
+   ]
   },
   {
    "num": 13,
@@ -212,7 +359,14 @@
    "flags": [],
    "emotion": "annoyed",
    "es_f": "A Pani? Pani też kupiła mi kubek?",
-   "rd_f": "아 파니? 파니 테슈 쿠피와 미 쿠벡?"
+   "rd_f": "아 파니? 파니 테슈 쿠피와 미 쿠벡?",
+   "lemmas": [
+    [
+     "kupił",
+     "kupić",
+     ""
+    ]
+   ]
   },
   {
    "num": 14,
@@ -228,7 +382,14 @@
    "flags": [],
    "emotion": "flustered",
    "es_f": "Nie! Ja kupiłam… podstawkę pod kubek.",
-   "rd_f": "니에! 야 쿠피왐… 포트스타프케 포트 쿠벡."
+   "rd_f": "니에! 야 쿠피왐… 포트스타프케 포트 쿠벡.",
+   "lemmas": [
+    [
+     "kupiłem",
+     "kupić",
+     ""
+    ]
+   ]
   },
   {
    "num": 15,
@@ -242,7 +403,8 @@
    ],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": []
   },
   {
    "num": 16,
@@ -254,7 +416,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "przyszłym",
+     "przyszły",
+     ""
+    ],
+    [
+     "dostanie",
+     "dostać",
+     ""
+    ]
+   ]
   }
  ]
 }

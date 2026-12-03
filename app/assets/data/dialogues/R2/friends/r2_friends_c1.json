@@ -65,7 +65,19 @@
    "flags": [],
    "emotion": "cheerful",
    "at": "18:02",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "sobotę",
+     "sobota",
+     ""
+    ],
+    [
+     "wpadasz",
+     "wpadać",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -79,7 +91,8 @@
    "flags": [],
    "emotion": "excited",
    "at": "18:03",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 3,
@@ -93,7 +106,24 @@
    "flags": [],
    "emotion": "gentle",
    "at": "18:03",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "trzeba",
+     "trzeba",
+     ""
+    ],
+    [
+     "Wystarczy",
+     "wystarczyć",
+     ""
+    ],
+    [
+     "przyjdziesz",
+     "przyjść",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -107,7 +137,14 @@
    "flags": [],
    "emotion": "cheerful",
    "at": "18:05",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "BABCIA",
+     "babcia",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -122,7 +159,19 @@
    "emotion": "flustered",
    "at": "18:05",
    "stamp": "😱",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Babciu",
+     "babcia",
+     ""
+    ],
+    [
+     "ogóle",
+     "ogół",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -140,7 +189,8 @@
    "es_f": "KTO TO TA NOWA? MA CHŁOPAKA?",
    "at": "18:06",
    "ui": "bubble",
-   "rd_f": "크토 토 타 노바? 마 흐워파카?"
+   "rd_f": "크토 토 타 노바? 마 흐워파카?",
+   "lemmas": []
   },
   {
    "num": 7,
@@ -154,7 +204,14 @@
    "flags": [],
    "emotion": "shout",
    "at": "18:06",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Babciu",
+     "babcia",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -168,7 +225,8 @@
    "flags": [],
    "emotion": "shy",
    "at": "18:07",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 9,
@@ -182,7 +240,8 @@
    "flags": [],
    "emotion": "excited",
    "at": "18:07",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": []
   },
   {
    "num": 10,
@@ -196,7 +255,14 @@
    "flags": [],
    "emotion": "worried",
    "at": "18:08",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "Babciu",
+     "babcia",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -210,7 +276,14 @@
    "flags": [],
    "emotion": "cheerful",
    "at": "18:08",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "SUPER",
+     "super",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -224,7 +297,14 @@
    "flags": [],
    "emotion": "amused",
    "at": "18:09",
-   "ui": "bubble"
+   "ui": "bubble",
+   "lemmas": [
+    [
+     "babcię",
+     "babcia",
+     ""
+    ]
+   ]
   }
  ]
 }

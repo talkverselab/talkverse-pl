@@ -55,7 +55,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "bar",
+     "bar",
+     ""
+    ],
+    [
+     "babci",
+     "babcia",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -71,7 +83,14 @@
    "flags": [],
    "es_f": "Następny proszę! Co dla pani?",
    "emotion": "shout",
-   "rd_f": "나스템프니 프로셰! 초 들라 파니?"
+   "rd_f": "나스템프니 프로셰! 초 들라 파니?",
+   "lemmas": [
+    [
+     "Następny",
+     "następny",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -83,7 +102,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "polite"
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Poproszę",
+     "poprosić",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -95,7 +121,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "Dwadzieścia",
+     "dwadzieścia",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -107,7 +140,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": []
   },
   {
    "num": 6,
@@ -119,7 +153,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": []
   },
   {
    "num": 7,
@@ -131,7 +166,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": []
   },
   {
    "num": 8,
@@ -143,7 +179,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "tyłu",
+     "tył",
+     ""
+    ],
+    [
+     "brała",
+     "brać",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -159,7 +207,8 @@
    "flags": [],
    "es_f": "Proszę pani, to mój żurek! Pani wzięła moje ruskie!",
    "emotion": "annoyed",
-   "rd_f": "프로셰 파니, 토 무이 주렉! 파니 브지엥와 모예 루스키에!"
+   "rd_f": "프로셰 파니, 토 무이 주렉! 파니 브지엥와 모예 루스키에!",
+   "lemmas": []
   },
   {
    "num": 10,
@@ -171,7 +220,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": []
   },
   {
    "num": 11,
@@ -183,7 +233,19 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "zabrał",
+     "zabrać",
+     ""
+    ],
+    [
+     "stolika",
+     "stolik",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -195,7 +257,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Patrz",
+     "patrzeć",
+     ""
+    ],
+    [
+     "jeść",
+     "jeść",
+     ""
+    ]
+   ]
   },
   {
    "num": 13,
@@ -211,7 +285,8 @@
    "flags": [],
    "es_f": "Wie pani co? Te naleśniki lepsze od żurku. Smacznego!",
    "emotion": "cheerful",
-   "rd_f": "비에 파니 초? 테 날레시니키 레프셰 오트 주르쿠. 스마치네고!"
+   "rd_f": "비에 파니 초? 테 날레시니키 레프셰 오트 주르쿠. 스마치네고!",
+   "lemmas": []
   },
   {
    "num": 14,
@@ -223,7 +298,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "jem",
+     "jeść",
+     ""
+    ]
+   ]
   },
   {
    "num": 15,
@@ -239,7 +321,8 @@
    "flags": [],
    "es_f": "Pani je to, co pani ma. U nas zawsze tak.",
    "emotion": "stiff",
-   "rd_f": "파니 예 토, 초 파니 마. 우 나스 자프셰 탁."
+   "rd_f": "파니 예 토, 초 파니 마. 우 나스 자프셰 탁.",
+   "lemmas": []
   }
  ],
  "region": "Kraków",

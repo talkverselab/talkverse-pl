@@ -57,7 +57,29 @@
    "flags": [],
    "es_f": "Ej, szef cię wzywa do gabinetu. Coś ty znowu narobiła?",
    "emotion": "teasing",
-   "rd_f": "에이, 셰프 치에 브지바 도 가비네투. 초시 티 즈노부 나로비와?"
+   "rd_f": "에이, 셰프 치에 브지바 도 가비네투. 초시 티 즈노부 나로비와?",
+   "lemmas": [
+    [
+     "szef",
+     "szef",
+     ""
+    ],
+    [
+     "wzywa",
+     "wzywać",
+     ""
+    ],
+    [
+     "gabinetu",
+     "gabinet",
+     ""
+    ],
+    [
+     "znowu",
+     "znowu",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -69,7 +91,8 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "worried"
+   "emotion": "worried",
+   "lemmas": []
   },
   {
    "num": 3,
@@ -85,7 +108,19 @@
    "flags": [],
    "es_f": "Proszę na moment. Niech pani usiądzie.",
    "emotion": "stiff",
-   "rd_f": "프로셰 나 모멘트. 니에흐 파니 우시옹지에."
+   "rd_f": "프로셰 나 모멘트. 니에흐 파니 우시옹지에.",
+   "lemmas": [
+    [
+     "moment",
+     "moment",
+     ""
+    ],
+    [
+     "usiądzie",
+     "usiąść",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -97,7 +132,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "pomyłce",
+     "pomyłka",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -109,7 +151,29 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "stiff"
+   "emotion": "stiff",
+   "lemmas": [
+    [
+     "pomyłce",
+     "pomyłka",
+     ""
+    ],
+    [
+     "Klient",
+     "klient",
+     ""
+    ],
+    [
+     "umowę",
+     "umowa",
+     ""
+    ],
+    [
+     "Rano",
+     "rano",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -121,7 +185,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "klient",
+     "klient",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -137,7 +208,19 @@
    "flags": [],
    "es_f": "Tak. Mówili, że pani rozmawiała z nimi bardzo... po ludzku.",
    "emotion": "gentle",
-   "rd_f": "탁. 무빌리, 제 파니 로즈마비아와 즈 니미 바르조... 포 루츠쿠."
+   "rd_f": "탁. 무빌리, 제 파니 로즈마비아와 즈 니미 바르조... 포 루츠쿠.",
+   "lemmas": [
+    [
+     "rozmawiał",
+     "rozmawiać",
+     ""
+    ],
+    [
+     "ludzku",
+     "ludzki",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -153,7 +236,19 @@
    "flags": [],
    "es_f": "Po prostu długo ich słuchałam. Mieli masę problemów.",
    "emotion": "shy",
-   "rd_f": "포 프로스투 드우고 이흐 스우하왐. 미엘리 마세 프로블레무프."
+   "rd_f": "포 프로스투 드우고 이흐 스우하왐. 미엘리 마세 프로블레무프.",
+   "lemmas": [
+    [
+     "długo",
+     "długo",
+     ""
+    ],
+    [
+     "masę",
+     "masa",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -165,7 +260,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "sad"
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "potrafię",
+     "potrafić",
+     ""
+    ],
+    [
+     "umiem",
+     "umieć",
+     ""
+    ]
+   ]
   },
   {
    "num": 10,
@@ -181,7 +288,14 @@
    "flags": [],
    "es_f": "Nie, kiedy byłam nowa, pan mnie codziennie słuchał.",
    "emotion": "gentle",
-   "rd_f": "니에, 키에디 비왐 노바, 판 므니에 초지엔니에 스우하우."
+   "rd_f": "니에, 키에디 비왐 노바, 판 므니에 초지엔니에 스우하우.",
+   "lemmas": [
+    [
+     "codziennie",
+     "codziennie",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -197,7 +311,19 @@
    "flags": [],
    "es_f": "Moja córka jest daleko. Pani mi ją trochę przypomina. Mówmy sobie po imieniu. Krzysztof.",
    "rd_f": "모야 추르카 예스트 달레코. 파니 미 용 트로헤 프시포미나. 무브미 소비에 포 이미에니우. 크시슈토프.",
-   "emotion": "neutral"
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "przypomina",
+     "przypominać",
+     ""
+    ],
+    [
+     "imieniu",
+     "imię",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -209,7 +335,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shy"
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "dziwnie",
+     "dziwnie",
+     ""
+    ],
+    [
+     "brzmi",
+     "brzmieć",
+     ""
+    ],
+    [
+     "miłe",
+     "miły",
+     ""
+    ]
+   ]
   },
   {
    "num": 13,
@@ -221,7 +364,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "szefem",
+     "szef",
+     ""
+    ],
+    [
+     "pięć",
+     "pięć",
+     ""
+    ],
+    [
+     "wciąż",
+     "wciąż",
+     ""
+    ]
+   ]
   },
   {
    "num": 14,
@@ -233,7 +393,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "amused"
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "może",
+     "może",
+     ""
+    ],
+    [
+     "imieniu",
+     "imię",
+     ""
+    ],
+    [
+     "jutra",
+     "jutro",
+     ""
+    ]
+   ]
   },
   {
    "num": 15,
@@ -245,7 +422,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "annoyed"
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "jutra",
+     "jutro",
+     ""
+    ],
+    [
+     "dzisiaj",
+     "dzisiaj",
+     ""
+    ]
+   ]
   },
   {
    "num": 16,
@@ -257,7 +446,24 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "dzisiaj",
+     "dzisiaj",
+     ""
+    ],
+    [
+     "oddała",
+     "oddać",
+     ""
+    ],
+    [
+     "raportu",
+     "raport",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

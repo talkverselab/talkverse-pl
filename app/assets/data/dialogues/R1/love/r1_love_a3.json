@@ -50,7 +50,8 @@
    "flags": [],
    "emotion": "worried",
    "es_f": "Ile proszku wsypałaś?",
-   "rd_f": "일레 프로슈쿠 프시파와시?"
+   "rd_f": "일레 프로슈쿠 프시파와시?",
+   "lemmas": []
   },
   {
    "num": 2,
@@ -62,7 +63,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "pudełko",
+     "pudełko",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -74,7 +82,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "shout"
+   "emotion": "shout",
+   "lemmas": [
+    [
+     "patrz",
+     "patrzeć",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -86,7 +101,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Spokojnie",
+     "spokojnie",
+     ""
+    ],
+    [
+     "ładna",
+     "ładny",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -98,7 +125,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "annoyed"
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "Ładna",
+     "ładny",
+     ""
+    ],
+    [
+     "podłodze",
+     "podłoga",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -110,7 +149,14 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "surprised"
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "korytarzu",
+     "korytarz",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -124,7 +170,14 @@
    "flags": [
     "romance"
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "włosach",
+     "włos",
+     ""
+    ]
+   ]
   },
   {
    "num": 8,
@@ -138,7 +191,14 @@
    "flags": [
     "romance"
    ],
-   "emotion": "gentle"
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "ruszaj",
+     "ruszać",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

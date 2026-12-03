@@ -39,7 +39,19 @@
    "flags": [],
    "emotion": "worried",
    "ui": "bubble",
-   "at": "22:58"
+   "at": "22:58",
+   "lemmas": [
+    [
+     "ogóle",
+     "ogół",
+     ""
+    ],
+    [
+     "zadanie",
+     "zadać",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -53,7 +65,8 @@
    "flags": [],
    "emotion": "neutral",
    "ui": "bubble",
-   "at": "22:59"
+   "at": "22:59",
+   "lemmas": []
   },
   {
    "num": 3,
@@ -67,7 +80,19 @@
    "flags": [],
    "emotion": "excited",
    "ui": "bubble",
-   "at": "22:59"
+   "at": "22:59",
+   "lemmas": [
+    [
+     "Rzuć",
+     "rzucić",
+     ""
+    ],
+    [
+     "zdjęcie",
+     "zdjąć",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -81,7 +106,14 @@
    "flags": [],
    "emotion": "worried",
    "ui": "bubble",
-   "at": "23:00"
+   "at": "23:00",
+   "lemmas": [
+    [
+     "grupa",
+     "grupa",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -95,7 +127,19 @@
    "flags": [],
    "emotion": "stiff",
    "ui": "bubble",
-   "at": "23:00"
+   "at": "23:00",
+   "lemmas": [
+    [
+     "Spoko",
+     "spoko",
+     ""
+    ],
+    [
+     "widać",
+     "widać",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -109,7 +153,19 @@
    "flags": [],
    "emotion": "surprised",
    "ui": "bubble",
-   "at": "23:03"
+   "at": "23:03",
+   "lemmas": [
+    [
+     "gadają",
+     "gadać",
+     ""
+    ],
+    [
+     "zdjęciu",
+     "zdjąć",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -123,7 +179,8 @@
    "flags": [],
    "emotion": "excited",
    "ui": "bubble",
-   "at": "23:03"
+   "at": "23:03",
+   "lemmas": []
   },
   {
    "num": 8,
@@ -137,7 +194,14 @@
    "flags": [],
    "emotion": "cheerful",
    "ui": "bubble",
-   "at": "23:05"
+   "at": "23:05",
+   "lemmas": [
+    [
+     "poproszę",
+     "poprosić",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

@@ -50,7 +50,14 @@
    "flags": [],
    "emotion": "stiff",
    "ui": "bubble",
-   "at": "07:50"
+   "at": "07:50",
+   "lemmas": [
+    [
+     "Zaraz",
+     "zaraz",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -68,7 +75,14 @@
    "emotion": "surprised",
    "ui": "bubble",
    "at": "07:51",
-   "rd_f": "초? 미시라왐, 제 도피에로 오 지에비옹테이."
+   "rd_f": "초? 미시라왐, 제 도피에로 오 지에비옹테이.",
+   "lemmas": [
+    [
+     "dopiero",
+     "dopiero",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -82,7 +96,19 @@
    "flags": [],
    "emotion": "teasing",
    "ui": "bubble",
-   "at": "07:51"
+   "at": "07:51",
+   "lemmas": [
+    [
+     "przecież",
+     "przecież",
+     ""
+    ],
+    [
+     "Wcale",
+     "wcale",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -96,7 +122,8 @@
    "flags": [],
    "emotion": "gentle",
    "ui": "bubble",
-   "at": "07:52"
+   "at": "07:52",
+   "lemmas": []
   },
   {
    "num": 5,
@@ -110,7 +137,14 @@
    "flags": [],
    "emotion": "sad",
    "ui": "bubble",
-   "at": "07:53"
+   "at": "07:53",
+   "lemmas": [
+    [
+     "miesiąc",
+     "miesiąc",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -124,7 +158,19 @@
    "flags": [],
    "emotion": "amused",
    "ui": "bubble",
-   "at": "07:53"
+   "at": "07:53",
+   "lemmas": [
+    [
+     "gadam",
+     "gadać",
+     ""
+    ],
+    [
+     "głupoty",
+     "głupota",
+     ""
+    ]
+   ]
   },
   {
    "num": 7,
@@ -139,7 +185,8 @@
    "emotion": "teasing",
    "ui": "bubble",
    "at": "07:54",
-   "stamp": "😏"
+   "stamp": "😏",
+   "lemmas": []
   },
   {
    "num": 8,
@@ -153,7 +200,14 @@
    "flags": [],
    "emotion": "stiff",
    "ui": "bubble",
-   "at": "07:58"
+   "at": "07:58",
+   "lemmas": [
+    [
+     "lecę",
+     "lecieć",
+     ""
+    ]
+   ]
   },
   {
    "num": 9,
@@ -167,7 +221,8 @@
    "flags": [],
    "emotion": "gentle",
    "ui": "bubble",
-   "at": "07:58"
+   "at": "07:58",
+   "lemmas": []
   },
   {
    "num": 10,
@@ -181,7 +236,14 @@
    "flags": [],
    "emotion": "shy",
    "ui": "bubble",
-   "at": "08:01"
+   "at": "08:01",
+   "lemmas": [
+    [
+     "Tęsknię",
+     "tęsknić",
+     ""
+    ]
+   ]
   },
   {
    "num": 11,
@@ -195,7 +257,19 @@
    "flags": [],
    "emotion": "shy",
    "ui": "bubble",
-   "at": "08:01"
+   "at": "08:01",
+   "lemmas": [
+    [
+     "pociąg",
+     "pociąg",
+     ""
+    ],
+    [
+     "ruszył",
+     "ruszyć",
+     ""
+    ]
+   ]
   },
   {
    "num": 12,
@@ -209,7 +283,14 @@
    "flags": [],
    "emotion": "gentle",
    "ui": "bubble",
-   "at": "08:02"
+   "at": "08:02",
+   "lemmas": [
+    [
+     "wczoraj",
+     "wczoraj",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",

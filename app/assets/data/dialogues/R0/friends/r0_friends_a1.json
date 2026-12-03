@@ -47,7 +47,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "słychać",
+     "słychać",
+     ""
+    ]
+   ]
   },
   {
    "num": 2,
@@ -59,7 +66,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "spoko",
+     "spoko",
+     ""
+    ]
+   ]
   },
   {
    "num": 3,
@@ -71,7 +85,19 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "cheerful"
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Super",
+     "super",
+     ""
+    ],
+    [
+     "kawę",
+     "kawa",
+     ""
+    ]
+   ]
   },
   {
    "num": 4,
@@ -83,7 +109,14 @@
    "tags": [],
    "twist": true,
    "flags": [],
-   "emotion": "excited"
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "kawę",
+     "kawa",
+     ""
+    ]
+   ]
   },
   {
    "num": 5,
@@ -95,7 +128,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "teasing"
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Serio",
+     "serio",
+     ""
+    ]
+   ]
   },
   {
    "num": 6,
@@ -107,7 +147,14 @@
    "tags": [],
    "twist": false,
    "flags": [],
-   "emotion": "flustered"
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Kawę",
+     "kawa",
+     ""
+    ]
+   ]
   }
  ],
  "region": "Kraków",
