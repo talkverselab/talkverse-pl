@@ -53,6 +53,7 @@ want = set(sys.argv[1:])
 for ep in episodes():
     o = f"{OUT}/{ep['id']}.json"
     if (want and ep['id'] not in want) or os.path.exists(o): continue
+    if os.path.exists(f'{OUT}/STOP'): print('STOP 파일이 있어 멈춤'); break   # 젬마는 차례제 — uk 의 「젬마 시작」 뒤에만(STOP 을 지우고 실행)
     for attempt in (1, 2):
         try:
             t0 = time.time(); d = ask(ep)

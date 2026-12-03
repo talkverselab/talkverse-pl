@@ -32,8 +32,8 @@
 3 | A | Ładne. A kto stoi obok ciebie? | - | 예뻐. 근데 옆에 서 있는 사람은 누구야? | - | emotion=worried
 4 | B | Aha. O to ci chodzi. | - | 아하. 그게 궁금했구나. | O to ci chodzi = 그게 궁금했구나(상대 속마음을 알아챘을 때) | emotion=teasing
 5 | A | Tylko pytam. Z ciekawości. | - | 그냥 묻는 거야. 궁금해서. | Z ciekawości = 궁금해서(별뜻 없이 묻는다고 할 때) | emotion=flustered
-6 | B | To mój kuzyn. Ma na imię Piotrek. | - | 내 사촌이야. 이름은 피오트레크. | - | emotion=amused
-7 | A | Kuzyn. Rozumiem. | - | 사촌. 그렇구나. | - | emotion=shy
+6 | B | To mój brat. Ma na imię Piotrek. | - | 내 남동생이야. 이름은 피오트레크. | - | emotion=amused
+7 | A | Brat. Rozumiem. | - | 남동생. 그렇구나. | - | emotion=shy
 8 | B | Byłeś zazdrosny? | Byłaś zazdrosna? | 질투했어? | Byłeś zazdrosny? = 질투했어?(상대를 살짝 놀릴 때) | emotion=teasing
 9 | A | Ja? Skąd. Może odrobinę. | - | 내가? 무슨. 아주 조금은. | Skąd = 무슨, 전혀(강하게 아니라고 할 때) | emotion=flustered
 10 | B | To miłe. Lubię, jak pytasz. | - | 기분 좋네. 네가 물어봐 주는 거 좋아. | - | emotion=gentle
@@ -98,7 +98,7 @@
 받아쓰기 | 4, 7
 === L2-08 | 뭐라고 소개할까 | Paulina의 친구들을 만나러 가는 길, Alex와 Paulina가 서로를 뭐라고 소개할지 이야기한다 | Paulina
 1 | B | Denerwujesz się przed spotkaniem? | - | 만나기 전이라 긴장돼? | - | emotion=gentle
-2 | A | Trochę. Jacy są twoi znajomi? | - | 조금. 네 친구들은 어떤 사람들이야? | - | emotion=worried
+2 | A | Trochę. Jacy są twoi przyjaciele? | - | 조금. 네 친구들은 어떤 사람들이야? | - | emotion=worried
 3 | B | Głośni, ale mili. Polubisz ich. | - | 시끄럽지만 착해. 너도 좋아하게 될 거야. | Polubisz ich = 너도 좋아하게 될 거야(사람을 소개하기 전에 안심시킬 때) | emotion=cheerful
 4 | A | A jak mnie przedstawisz? | - | 근데 나를 뭐라고 소개할 거야? | Jak mnie przedstawisz? = 나를 뭐라고 소개할 거야?(소개받기 전에 물을 때) | emotion=shy
 5 | B | Normalnie. „To jest Alex”. | - | 그냥. 「이쪽은 Alex야.」 | - | emotion=teasing
@@ -143,9 +143,9 @@
 2 | B | Mów. Co się stało? | - | 말해. 무슨 일이야? | - | emotion=worried
 3 | A | Chyba się zakochałem. | Chyba się zakochałam. | 나 사랑에 빠진 것 같아. | Zakochałem się = 사랑에 빠졌어(좋아하는 사람이 생겼을 때) | emotion=shy
 4 | B | Co? W kim? | - | 뭐? 누구한테? | - | emotion=surprised
-5 | A | W koleżance z kursu. Ma na imię Nina. | - | 수업 같이 듣는 친구. 이름은 니나야. | - | emotion=shy
+5 | A | W koleżance z kursu. Nazywa się Nina. | - | 수업 같이 듣는 친구. 이름은 니나야. | - | emotion=shy
 6 | B | I ona o tym wie? | - | 걔도 알아? | - | emotion=neutral
-7 | A | Nie. Boję się jej powiedzieć. | - | 아니. 말하기가 겁나. | - | emotion=worried
+7 | A | Nie. Boję się z nią porozmawiać. | - | 아니. 걔랑 얘기하기가 겁나. | - | emotion=worried
 8 | B | Dlaczego? Co masz do stracenia? | - | 왜? 잃을 게 뭐 있어? | Co masz do stracenia? = 잃을 게 뭐 있어?(용기를 북돋울 때) | emotion=cheerful
 9 | A | Jeśli powie „nie”, będzie mi głupio. | - | 싫다고 하면 민망하잖아. | - | emotion=worried
 10 | B | A jeśli powie „tak”? | - | 좋다고 하면? | - | emotion=teasing
@@ -173,9 +173,9 @@
 4 | A | O nie. Znowu? | - | 아 제발. 또? | - | emotion=annoyed
 5 | B | Tym razem serio. Jest super. | - | 이번엔 진짜야. 정말 괜찮아. | Tym razem serio = 이번엔 진짜야(이번은 다르다고 할 때) | emotion=cheerful
 6 | A | Ostatnio też tak mówiłeś. | - | 저번에도 그렇게 말했잖아. | - | emotion=amused
-7 | B | Tamto to była pomyłka. Przyznaję. | - | 그때는 내 실수였어. 인정해. | - | emotion=flustered
+7 | B | Tamto to był błąd. Przyznaję. | - | 그때는 내 실수였어. 인정해. | - | emotion=flustered
 8 | A | No dobrze. Jaka ona jest? | - | 알았어. 어떤 사람인데? | Jaka ona jest? = 어떤 사람이야?(사람 됨됨이를 물을 때) | emotion=neutral
-9 | B | Spokojna, mądra i lubi podróże. | - | 차분하고 똑똑하고 여행을 좋아해. | - | emotion=cheerful
+9 | B | Spokojna, zabawna i uwielbia psy. | - | 차분하고 재미있고 강아지를 엄청 좋아해. | - | emotion=cheerful
 10 | A | Brzmi za dobrze. Gdzie jest haczyk? | - | 너무 좋게 들리는데. 함정이 뭐야? | Gdzie jest haczyk? = 함정이 뭐야?(너무 좋은 얘기가 의심스러울 때) | emotion=teasing
 11 | B | Nie ma. Już o ciebie pytała. | - | 없어. 걔가 벌써 너에 대해 물어봤어. | - | emotion=teasing
 12 | A | Pytała? To daj jej mój numer. | - | 물어봤다고? 그럼 내 번호 줘. | - | emotion=excited
@@ -185,11 +185,11 @@
 2 | B | Zależy. Co kombinujesz? | - | 상황 봐서. 무슨 꿍꿍이야? | Co kombinujesz? = 무슨 꿍꿍이야?(속셈이 있어 보일 때) | emotion=teasing
 3 | A | Przeprowadzam się. Potrzebuję pomocy. | - | 나 이사해. 도움이 필요해. | Przeprowadzam się = 나 이사해(이사한다고 알릴 때) | emotion=worried
 4 | B | Wiedziałam. Ile masz kartonów? | - | 그럴 줄 알았어. 상자가 몇 개야? | Wiedziałam = 그럴 줄 알았어(짐작이 맞았을 때) | emotion=amused
-5 | A | Mało. Może dziesięć. | - | 조금. 한 열 개. | - | emotion=neutral
+5 | A | Parę. Może dziesięć. | - | 몇 개. 한 열 개. | - | emotion=neutral
 6 | B | A które piętro? | - | 몇 층인데? | - | emotion=worried
 7 | A | Czwarte. Bez windy. | - | 4층. 엘리베이터 없어. | - | emotion=flustered
-8 | B | Alex! To nie jest „mało”. | - | Alex! 그건 「조금」이 아니잖아. | - | emotion=annoyed
-9 | A | Kupię pizzę. Dużą. | - | 피자 살게. 큰 걸로. | - | emotion=cheerful
+8 | B | Alex! To nie jest „parę”. | - | Alex! 그건 「몇 개」가 아니잖아. | - | emotion=annoyed
+9 | A | Zapłacę pizzą. Dużą. | - | 피자로 갚을게. 큰 걸로. | - | emotion=cheerful
 10 | B | I lody. Wtedy przyjdę. | - | 아이스크림도. 그럼 갈게. | - | emotion=teasing
 11 | A | Zgoda. Jesteś najlepsza. | - | 좋아. 네가 최고야. | Zgoda = 좋아, 그렇게 하자(조건을 받아들일 때) | emotion=cheerful
 12 | B | Wiem. Zapamiętaj to sobie. | - | 알아. 잘 기억해 둬. | - | emotion=amused
@@ -198,8 +198,8 @@
 1 | B | Ty się ostatnio ciągle uśmiechasz. | - | 너 요즘 계속 웃고 다닌다. | - | emotion=teasing
 2 | A | Ja? Wydaje ci się. | - | 내가? 네 착각이야. | Wydaje ci się = 네 착각이야(상대의 짐작을 부정할 때) | emotion=flustered
 3 | B | Nie. I ciągle patrzysz w telefon. | - | 아니야. 그리고 계속 휴대폰만 보잖아. | - | emotion=amused
-4 | A | Sprawdzam godzinę. | - | 시간 확인하는 거야. | - | emotion=flustered
-5 | B | Co dwie minuty? Kto to jest? | - | 2분마다? 누구야? | - | emotion=teasing
+4 | A | Czekam na ważną wiadomość. | - | 중요한 연락을 기다리는 거야. | - | emotion=flustered
+5 | B | Co dwie minuty? Od kogo? | - | 2분마다? 누구한테서? | - | emotion=teasing
 6 | A | Nikt. To znaczy... ktoś. | - | 아무도 아니야. 그러니까... 누가 있긴 해. | - | emotion=shy
 7 | B | Wiedziałam! Opowiadaj. | - | 그럴 줄 알았어! 얘기해 봐. | Opowiadaj = 얘기해 봐(자세히 들려 달라고 조를 때) | emotion=excited
 8 | A | Poznaliśmy się miesiąc temu. | - | 한 달 전에 만났어. | - | emotion=shy

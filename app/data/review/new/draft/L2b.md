@@ -6,7 +6,7 @@
 5 | A | Tak? | - | 이렇게? | - | emotion=shy
 6 | B | Tak. I co myślisz? | - | 응. 어때? | I co myślisz? = 어때? 어떻게 생각해?(감상을 물을 때) | emotion=gentle
 7 | A | Ładna. Trochę smutna. | - | 좋다. 조금 슬프네. | - | emotion=gentle
-8 | B | Bo jest o kimś, kto wyjechał. | - | 떠나간 사람 이야기라서. | - | emotion=sad
+8 | B | Bo to historia o kimś, kto odszedł. | - | 떠나간 사람 이야기라서. | - | emotion=sad
 9 | A | Często jej słuchasz? | - | 자주 들어? | - | emotion=neutral
 10 | B | Tylko w pociągu. Pasuje do okna. | - | 기차에서만. 창밖이랑 어울려서. | Pasuje do... = ~와 어울려(잘 맞는다고 할 때) | emotion=gentle
 11 | A | Możemy puścić jeszcze raz? | - | 한 번 더 틀어도 돼? | - | emotion=shy
@@ -33,7 +33,7 @@
 4 | A | O szóstej śpię. Zawsze. | - | 6시엔 자. 언제나. | - | emotion=annoyed
 5 | B | Raz możesz spróbować. | - | 한 번은 해 볼 수 있잖아. | Raz możesz spróbować = 한 번은 해 볼 수 있잖아(가볍게 권할 때) | emotion=gentle
 6 | A | Nie mam kondycji. Padnę po minucie. | - | 체력이 없어. 1분 만에 쓰러질걸. | Nie mam kondycji = 체력이 없어(운동을 사양할 때) | emotion=worried
-7 | B | To pobiegniemy wolno. Będę obok. | - | 그럼 천천히 뛰자. 내가 옆에 있을게. | - | emotion=gentle
+7 | B | To zaczniemy wolno. Będę obok. | - | 그럼 천천히 시작하자. 내가 옆에 있을게. | - | emotion=gentle
 8 | A | A co dostanę w zamian? | - | 대신 난 뭘 얻는데? | w zamian = 그 대신(대가를 물을 때) | emotion=teasing
 9 | B | Śniadanie. Ja stawiam. | - | 아침밥. 내가 살게. | Ja stawiam = 내가 살게(한턱낼 때) | emotion=cheerful
 10 | A | I kawę? | - | 커피도? | - | emotion=teasing
@@ -48,7 +48,7 @@
 5 | A | Twoje notatki. Na marginesach. | - | 네 메모. 여백에. | - | emotion=amused
 6 | B | O nie. Zapomniałem o nich. | - | 아, 이런. 잊고 있었네. | - | emotion=flustered
 7 | A | Są lepsze niż książka. | - | 책보다 메모가 더 좋던데. | - | emotion=gentle
-8 | B | Przestań. To tylko głupie myśli. | - | 그만해. 그냥 바보 같은 생각들이야. | Przestań = 그만해(칭찬이 쑥스러울 때) | emotion=shy
+8 | B | Przestań. Pisałem je dla siebie. | - | 그만해. 나 혼자 보려고 쓴 거야. | Przestań = 그만해(칭찬이 쑥스러울 때) | emotion=shy
 9 | A | Wcale nie. Na jednej stronie płakałeś? | - | 전혀. 어떤 쪽에서는 울었어? | Wcale nie = 전혀 아니야(강하게 부정할 때) | emotion=gentle
 10 | B | Może. Nikomu nie mów. | - | 그럴지도. 아무한테도 말하지 마. | Nikomu nie mów = 아무한테도 말하지 마(비밀로 해 달라고 할 때) | emotion=shy
 11 | A | Nie powiem. Pożyczysz mi następną? | - | 말 안 할게. 다음 책도 빌려줄래? | - | emotion=cheerful
@@ -98,7 +98,7 @@
 받아쓰기 | 3, 7
 === L2-23 | 퇴근하고 저녁 어때? | 늦게까지 사무실에 남은 Alex가 Robert에게 저녁을 같이 먹자고 한다 | Robert
 1 | A | Ty też jeszcze siedzisz? | - | 너도 아직 있어? | - | emotion=surprised
-2 | B | Niestety. Kończę ten raport. | - | 아쉽게도. 이 보고서 마무리 중이야. | - | emotion=sad
+2 | B | Niestety. Szef czeka na ten raport. | - | 아쉽게도. 팀장님이 이 보고서를 기다려. | - | emotion=sad
 3 | A | Już ósma. Jadłeś coś? | - | 벌써 8시야. 뭐 좀 먹었어? | - | emotion=worried
 4 | B | Kanapkę w południe. Umieram z głodu. | - | 낮에 샌드위치. 배고파 죽겠어. | Umieram z głodu = 배고파 죽겠어(몹시 배고플 때) | emotion=sad
 5 | A | Ja też. Może pójdziemy coś zjeść? | - | 나도. 뭐 먹으러 갈까? | Może pójdziemy coś zjeść? = 뭐 먹으러 갈까?(같이 식사하자고 할 때) | emotion=shy
@@ -113,7 +113,7 @@
 === L2-24 | 발표를 망친 날 | 발표를 망친 Alex를 Klaudia가 위로한다 | Klaudia
 1 | B | Hej. Jak poszło? | - | 야. 어떻게 됐어? | Jak poszło? = 어떻게 됐어?(시험·발표 결과를 물을 때) | emotion=cheerful
 2 | A | Fatalnie. Zapomniałem połowę. | Fatalnie. Zapomniałam połowę. | 최악이야. 절반을 까먹었어. | Fatalnie = 최악이야(아주 안 좋았다고 할 때) | emotion=sad
-3 | B | Na pewno nie było tak źle. | - | 분명 그렇게 나쁘진 않았을 거야. | - | emotion=gentle
+3 | B | Pewnie nie było tak źle. | - | 아마 그렇게 나쁘진 않았을 거야. | - | emotion=gentle
 4 | A | Było. Ręce mi się trzęsły. | - | 나빴어. 손이 덜덜 떨렸어. | - | emotion=sad
 5 | B | Każdemu się zdarza. Mnie też. | - | 누구나 그럴 때 있어. 나도. | Każdemu się zdarza = 누구나 그럴 때 있어(실수한 사람을 위로할 때) | emotion=gentle
 6 | A | Tobie? Ty zawsze jesteś spokojna. | - | 네가? 넌 늘 차분하잖아. | - | emotion=surprised
@@ -163,14 +163,14 @@
 8 | A | Mogę coś dodać od siebie? | - | 나도 뭐 하나 보태도 돼? | od siebie = 내 몫으로, 내가 따로(내 마음을 보탤 때) | emotion=shy
 9 | B | Od siebie? Nawet jej nie znasz. | - | 네가? 우리 엄마 알지도 못하잖아. | - | emotion=surprised
 10 | A | Jeszcze nie. Ale chciałbym poznać. | Jeszcze nie. Ale chciałabym poznać. | 아직은. 근데 뵙고 싶어. | Chciałbym poznać = 만나 뵙고 싶어(누군가를 소개받고 싶을 때) | emotion=shy
-11 | B | To przyjdź w niedzielę na obiad. | - | 그럼 일요일에 점심 먹으러 와. | - | emotion=gentle
+11 | B | To przyjdź w niedzielę. Poznasz całą rodzinę. | - | 그럼 일요일에 와. 우리 가족 다 만나게 될 거야. | - | emotion=gentle
 12 | A | Naprawdę? To kupię największe kwiaty. | - | 정말? 그럼 제일 큰 꽃 살게. | - | emotion=excited
 받아쓰기 | 5, 11
 === L2-28 | 거기 진짜 맛있어 | Krzysiek가 단골 식당을 추천하고 Alex와 같이 가기로 한다 | Krzysiek
 1 | A | Znasz jakieś dobre miejsce na obiad? | - | 점심 먹기 좋은 데 알아? | - | emotion=neutral
 2 | B | Jedno. Ale to tajemnica. | - | 한 군데. 근데 비밀이야. | To tajemnica = 비밀이야(뜸을 들이며 말할 때) | emotion=teasing
 3 | A | Dlaczego tajemnica? | - | 왜 비밀이야? | - | emotion=amused
-4 | B | Bo jest małe. Nie chcę tam tłumów. | - | 작은 곳이라. 사람 몰리는 게 싫어서. | - | emotion=neutral
+4 | B | Bo jest małe. I prowadzi je moja ciocia. | - | 작은 곳이라. 그리고 우리 이모가 하는 데야. | - | emotion=neutral
 5 | A | Nikomu nie powiem. Co tam dają? | - | 아무한테도 말 안 할게. 뭐가 나와? | Co tam dają? = 거기 뭐가 나와?(식당 메뉴를 편하게 물을 때) | emotion=cheerful
 6 | B | Najlepsze pierogi w mieście. Palce lizać. | - | 이 도시 최고의 피에로기. 진짜 맛있어. | Palce lizać = 손가락을 빨 만큼 맛있어(아주 맛있다고 할 때) | emotion=excited
 7 | A | Teraz muszę tam iść. | - | 이제 꼭 가 봐야겠네. | - | emotion=excited
