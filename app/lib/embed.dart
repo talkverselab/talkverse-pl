@@ -4,6 +4,7 @@ import 'services/curriculum_catalog.dart';
 import 'core/theme.dart';
 import 'data/db/app_database.dart';
 import 'data/db/seed_loader.dart';
+import 'screens/ui_lang_select_screen.dart';
 import 'screens/main_screen.dart';
 import 'screens/sync_screen.dart';
 import 'services/content_sync.dart';
@@ -41,7 +42,7 @@ Future<void> embedInit({bool standalone = false}) async {
   appDb = AppDatabase();
   await SeedLoader(appDb).seedIfNeeded();
   await KoReadingPrefs.load();
-  await AppLangPrefs.load();
+  await UiLang.init(); // 화면 언어(22개) — 번역 묶음은 앱 안 것부터, 서버 판은 아래 ScriptSync 뒤 다시 읽는다
   await LearnerPrefs.load();
   await AchievementService.instance.load();
   Purchase.ownStream = standalone; // 통합 앱이면 공용 결제가 구매 스트림을 넘겨준다
@@ -62,6 +63,7 @@ Future<void> embedInit({bool standalone = false}) async {
   try {
     await ScriptSync.instance.refresh().timeout(ScriptSync.startupWait);
   } catch (_) {}
+  await UiLang.init(); // 서버 판 번역 묶음이 왔으면 그것으로
   // 그림(단어 그림·장면 컷) 기기 내려받기: 버전이 다르면 로딩 화면에서 받고 시작(사용자 지시 2026-11-04 공통)
   final v = WidgetsBinding.instance.platformDispatcher.views.first;
   final wide = v.physicalSize.shortestSide / v.devicePixelRatio >= 600;
@@ -83,8 +85,8 @@ class PolishUniverseApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     // 표시 언어가 바뀌면 key 가 바뀌어 앱 전체가 새로 그려진다 (홈으로 돌아감).
-    return ValueListenableBuilder<AppLang>(
-      valueListenable: AppLangPrefs.lang,
+    return ValueListenableBuilder<String>(
+      valueListenable: UiLang.notifier,
       builder: (context, lang, _) => MaterialApp(
         key: ValueKey(lang),
         title: tr('폴란드어유니버스'),
@@ -103,7 +105,8 @@ class PolishUniverseApp extends StatelessWidget {
             child: child ?? const SizedBox.shrink(),
           );
         },
-        home: syncFirst ? const SyncScreen(next: MainScreen()) : const MainScreen(),
+        // 처음 켜면 화면 언어부터 고른다(43개국 출시, 2026-12-03) — 고르면 notifier 가 바뀌어 여기로 다시 온다
+        home: !UiLang.chosen ? const UiLangSelectScreen(first: true) : syncFirst ? const SyncScreen(next: MainScreen()) : const MainScreen(),
       ),
     );
   }

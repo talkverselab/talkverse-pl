@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """원고를 서버에 올려 깔린 앱이 심사·새 빌드 없이 받게 한다(사용자 지시 2026-11-17). 규격 = docs/CONTENT_SYNC.md §6.
 
-대상: 회화 편 `assets/data/dialogues/R0~R4/**.json` + 문법 `assets/data/grammar/*.json`(스텝 목록 steps.json·lessonN·언어감각 sense_course) + 자주 쓰는 문장 `sentences/*.json` + 절벽 자료 `freq/*.json`.
+대상: 회화 편 `assets/data/dialogues/R0~R4/**.json` + 문법 `assets/data/grammar/*.json`(스텝 목록 steps.json·lessonN·언어감각 sense_course) + 자주 쓰는 문장 `sentences/*.json` + 절벽 자료 `freq/*.json` + 화면 문구 번역 묶음 `i18n/*.json`.
 원본은 이 저장소의 assets/data 다 — 다른 도구로 서버 원고를 덮어쓰지 말 것.
 앱 안 기준표 `assets/data/script_rev.json`(rev·파일별 sha1 앞 12자리)과 지금 파일을 견주어 바뀐 것만 올린다.
 
@@ -30,7 +30,7 @@ PREFIX = 'script/pl'
 
 def current():
     paths = sorted(glob.glob(str(DATA / 'dialogues/R[0-4]/*/*.json'))) + sorted(glob.glob(str(DATA / 'grammar/*.json')))  # 문법 전부(steps·lessonN·sense_course, 2026-11-23)
-    paths += sorted(glob.glob(str(DATA / 'sentences/*.json'))) + sorted(glob.glob(str(DATA / 'freq/*.json')))  # 자주 쓰는 문장·절벽 자료(12-03 vi 체크리스트 1-3). 실전연습(opi)·지도 장소는 생기면 여기에 더한다
+    paths += sorted(glob.glob(str(DATA / 'sentences/*.json'))) + sorted(glob.glob(str(DATA / 'freq/*.json'))) + sorted(glob.glob(str(DATA / 'i18n/*.json')))  # 자주 쓰는 문장·절벽 자료(12-03 vi 체크리스트 1-3). 실전연습(opi)·지도 장소는 생기면 여기에 더한다
     out = {}
     for p in paths:
         b = Path(p).read_bytes()

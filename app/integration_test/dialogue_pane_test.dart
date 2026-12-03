@@ -35,7 +35,7 @@ void main() {
   testWidgets('dialogue pane', timeout: const Timeout(Duration(minutes: 10)), (t) async {
     appDb = AppDatabase();
     await SeedLoader(appDb).seedIfNeeded();
-    await AppLangPrefs.load();
+    await UiLang.set('ko'); // 화면 언어 고르기 화면을 건너뛴다
     await LearnerPrefs.load();
     await AchievementService.instance.load();
     await t.pumpWidget(const PolishUniverseApp());
