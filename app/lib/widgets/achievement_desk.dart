@@ -96,6 +96,12 @@ class _WeekDots extends StatelessWidget {
   const _WeekDots({required this.a});
   @override
   Widget build(BuildContext context) {
+    // 요일 약자 — 한 글자 문구는 뜻이 여럿이라(일 = 일요일·일거리) 번역 묶음에서는 「월요일」… 키로 찾는다
+    String wd(String k) {
+      final v = tr('$k요일');
+      return v == '$k요일' ? k : v;
+    }
+
     const names = ['월', '화', '수', '목', '금', '토', '일'];
     final week = a.week();
     return _card(
@@ -110,7 +116,7 @@ class _WeekDots extends StatelessWidget {
                   margin: const EdgeInsets.symmetric(horizontal: 3),
                   alignment: Alignment.center,
                   decoration: BoxDecoration(color: n > 0 ? AppColors.beni.withValues(alpha: 0.14) : AppColors.washi, border: Border.all(color: n > 0 ? AppColors.beni : AppColors.line), borderRadius: BorderRadius.circular(8)),
-                  child: Text(tr(names[DateTime.parse(d).weekday - 1]), style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+                  child: Text(wd(names[DateTime.parse(d).weekday - 1]), style: const TextStyle(fontSize: 11, fontWeight: FontWeight.w800, color: AppColors.sumi)),
                 ),
                 const SizedBox(height: 3),
                 Text(n > 0 ? trf('{0}편', [n]) : ' ', style: const TextStyle(fontSize: 9.5, fontWeight: FontWeight.w800, color: AppColors.beni)),

@@ -30,7 +30,7 @@ def main():
         s, han, badp = {}, 0, 0
         for k, v in d.get('s', {}).items():
             if k not in S or not v or v == k: continue
-            if len(k) == 1 and k not in '월화수목금토일': continue   # 한 글자 문구는 뜻이 여럿이라 잘못 옮겨지기 쉽다 — 요일 약자만 쓴다
+            if len(k) == 1: continue   # 한 글자 문구는 뜻이 여럿이라 잘못 옮겨지기 쉽다 — 필요한 것은 extra.json 에 손으로(요일 약자는 「월요일」… 키)
             if HAN.search(v): han += 1; continue
             if sorted(PH.findall(k)) != sorted(PH.findall(v)): badp += 1; continue   # trf 틀이 문장(s)에 들어 있다
             s[k] = v
