@@ -200,7 +200,7 @@
 3 | B | Nie. I ciągle patrzysz w telefon. | - | 아니야. 그리고 계속 휴대폰만 보잖아. | - | emotion=amused
 4 | A | Czekam na ważną wiadomość. | - | 중요한 연락을 기다리는 거야. | - | emotion=flustered
 5 | B | Co dwie minuty? Od kogo? | - | 2분마다? 누구한테서? | - | emotion=teasing
-6 | A | Nikt. To znaczy... ktoś. | - | 아무도 아니야. 그러니까... 누가 있긴 해. | - | emotion=shy
+6 | A | Od nikogo. To znaczy... od kogoś. | - | 아무도 아니야. 그러니까... 누가 있긴 해. | - | emotion=shy
 7 | B | Wiedziałam! Opowiadaj. | - | 그럴 줄 알았어! 얘기해 봐. | Opowiadaj = 얘기해 봐(자세히 들려 달라고 조를 때) | emotion=excited
 8 | A | Poznaliśmy się miesiąc temu. | - | 한 달 전에 만났어. | - | emotion=shy
 9 | B | I mówisz mi dopiero teraz? | - | 그걸 이제야 말해? | dopiero teraz = 이제야(너무 늦게 알았을 때) | emotion=annoyed

@@ -1,0 +1,53 @@
+너는 폴란드어 원어민 교정자다. 아래는 폴란드어 학습 앱에 넣을 짧은 회화 3편이다(A = 외국인 학습자 Alex, 남성. 여성 화자판이 따로 적힌 줄은 A 가 여성일 때의 문장이다. B = 폴란드 사람). 학습자가 듣고 그대로 따라 말할 문장이라 틀린 문장이 있으면 안 된다.
+
+줄마다 살펴서 문제가 있는 줄만 알려 줘: ① 틀린 문법(격·성·수·동사 상·어순) ② 원어민이 실제로 그렇게 말하지 않는 어색한 표현 ③ 폴란드어가 아닌 글자나 다른 언어가 섞인 곳 ④ 한국어 뜻이 폴란드어와 다른 곳 ⑤ 앞뒤 줄과 말이 안 이어지는 곳. 말투는 20대의 편한 구어다 — 구어라서 생기는 생략은 문제가 아니다. 취향 차이는 적지 않는다.
+
+「(여성 화자판)」이 붙은 문장은 A(학습자)가 여자일 때 같은 줄을 바꿔 쓴 것이다. 앞 문장은 A가 남자일 때, 뒤 문장은 A가 여자일 때 쓰므로 두 문장의 성이 다른 것은 문제가 아니다 — 각 문장 안의 문법만 본다.
+
+답은 설명 없이 코드 블록 하나에, 편마다 이 형식으로만:
+@@@ 편 번호
+턴 번호 | 문제 종류(①~⑤) | 무엇이 문제인지 한국어 한 줄 | 고친 폴란드어 문장
+(그 편에 문제가 없으면 「@@@ 편 번호」 다음 줄에 「문제 없음」)
+맨 끝 줄에는 꼭: @@@ 끝 — 검수한 편: L2-26, L2-27, L2-28
+
+=== L2-26 | 한 치수 큰 걸로 | Alex가 옷가게 직원 Ela에게 스웨터 치수를 바꿔 달라고 한다 | Ela
+1 | A | Dzień dobry. Kupiłem tu wczoraj sweter. | (여성 화자판) Dzień dobry. Kupiłam tu wczoraj sweter. | 안녕하세요. 어제 여기서 스웨터를 샀는데요.
+2 | B | Dzień dobry. Coś jest nie tak? | 안녕하세요. 뭐가 잘못됐나요?
+3 | A | Jest za mały. Mogę go wymienić? | 너무 작아요. 교환할 수 있을까요?
+4 | B | Oczywiście. Ma pan paragon? | (여성 화자판) Oczywiście. Ma pani paragon? | 물론이죠. 영수증 있으세요?
+5 | A | Mam, proszę. | 네, 여기요.
+6 | B | Dziękuję. Jaki rozmiar pan potrzebuje? | (여성 화자판) Dziękuję. Jaki rozmiar pani potrzebuje? | 감사합니다. 어떤 치수가 필요하세요?
+7 | A | O jeden większy. | 한 치수 큰 걸로요.
+8 | B | Mam już tylko zielony. Nie ma niebieskich. | 초록색만 있어요. 파란색은 다 나갔어요.
+9 | A | Zielony? Nie wiem, czy mi pasuje. | 초록색요? 저한테 어울릴지 모르겠네요.
+10 | B | Proszę go przymierzyć. Moim zdaniem jest lepszy. | 입어 보세요. 제 생각엔 이게 더 나아요.
+11 | A | Naprawdę? No dobra, zaufam pani. | 정말요? 좋아요, 믿어 볼게요.
+12 | B | Nie będzie pan żałował. Lustro jest tam. | (여성 화자판) Nie będzie pani żałowała. Lustro jest tam. | 후회 안 하실 거예요. 거울은 저쪽이에요.
+
+=== L2-27 | 시장에서 고른 선물 | Alex와 Patrycja가 시장에서 Patrycja의 어머니께 드릴 선물을 고른다 | Patrycja
+1 | B | Mama ma w niedzielę urodziny. Pomożesz mi? | 엄마 생신이 일요일이야. 도와줄래?
+2 | A | Jasne. Co ona lubi? | 그럼. 어머니는 뭘 좋아하셔?
+3 | B | Kwiaty, herbatę i ładne kubki. | 꽃, 차, 그리고 예쁜 머그컵.
+4 | A | A może ten niebieski kubek? | 그럼 이 파란 머그컵은 어때?
+5 | B | Ładny. Ile kosztuje? | 예쁘다. 얼마야?
+6 | A | Trzydzieści złotych. Nie jest drogi. | 30즈워티. 안 비싸네.
+7 | B | Weźmy go. Do tego jeszcze herbatę. | 이걸로 하자. 거기에 차도.
+8 | A | Mogę coś dodać od siebie? | 나도 뭐 하나 보태도 돼?
+9 | B | Od siebie? Przecież jej nie znasz. | 네가? 우리 엄마 알지도 못하잖아.
+10 | A | Jeszcze nie. Ale chciałbym poznać. | (여성 화자판) Jeszcze nie. Ale chciałabym poznać. | 아직은. 근데 뵙고 싶어.
+11 | B | To przyjdź w niedzielę. Poznasz całą rodzinę. | 그럼 일요일에 와. 우리 가족 다 만나게 될 거야.
+12 | A | Naprawdę? To kupię największe kwiaty. | 정말? 그럼 제일 큰 꽃 살게.
+
+=== L2-28 | 거기 진짜 맛있어 | Krzysiek가 단골 식당을 추천하고 Alex와 같이 가기로 한다 | Krzysiek
+1 | A | Znasz jakieś dobre miejsce na obiad? | 점심 먹기 좋은 데 알아?
+2 | B | Znam jedno. Ale to tajemnica. | 한 군데. 근데 비밀이야.
+3 | A | A dlaczego to tajemnica? | 왜 비밀이야?
+4 | B | Bo jest małe, a prowadzi je moja ciocia. | 작은 곳이라. 그리고 우리 이모가 하는 데야.
+5 | A | Nie powiem nikomu. Co tam dają? | 아무한테도 말 안 할게. 뭐가 나와?
+6 | B | Najlepsze pierogi w całym mieście. Palce lizać. | 이 도시 최고의 피에로기. 진짜 맛있어.
+7 | A | Muszę tam teraz iść. | 이제 꼭 가 봐야겠네.
+8 | B | Sam nie trafisz. Nie ma szyldu. | (여성 화자판) Sama nie trafisz. Nie ma szyldu. | 혼자서는 못 찾아. 간판이 없거든.
+9 | A | To jak mam je znaleźć? | 그럼 어떻게 찾아?
+10 | B | Ze mną. Zabiorę cię tam. | 나랑. 내가 데려갈게.
+11 | A | Kiedy? Jestem głodny już teraz. | (여성 화자판) Kiedy? Jestem głodna już teraz. | 언제? 나 지금 배고픈데.
+12 | B | No to chodź. Mój stolik jest przy oknie. | 그럼 가자. 내 자리는 창가야.

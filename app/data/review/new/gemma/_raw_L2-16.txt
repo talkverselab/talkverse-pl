@@ -1,0 +1,33 @@
+```json
+{
+  "L2-16:1": ["Co słuchasz?", "Co tam leci?"],
+  "L2-16:2": ["Jakiejś starej nuty. Chcesz posłuchać?", "Takiej starszej piosenki. Chcesz posłuchać?"],
+  "L2-16:3": ["Jasne, chętnie.", "Bardzo chętnie."],
+  "L2-16:4": ["Masz słuchawkę. Przysuń się bliżej.", "Masz, weź słuchawkę. Usiądź bliżej."],
+  "L2-16:5": ["Serio?", "No tak?"],
+  "L2-16:6": ["No. I co myślisz?", "Tak. I co myślisz?"],
+  "L2-16:7": ["Fajna. Trochę smutna.", "Spoko. Tylko smutna."],
+  "L2-16:8": ["Bo to o kimś, kto odszedł.", "Bo opowiada o kimś, kto odszedł."],
+  "L2-16:9": ["Często to puszczasz?", "Słuchasz tego często?"],
+  "L2-16:10": ["Tylko w pociągu. Pasuje do widoku.", "Tylko w trasie. Pasuje do okna."],
+  "L2-16:11": ["Puścimy to jeszcze raz?", "Można to powtórzyć?"],
+  "L2-16:12": ["Jasne. Mamy jeszcze dwie godziny.", "Można. Zostały nam dwie godziny."]
+}
+```
+
+```json
+{
+  "L2-17:1": ["Gdzie uderzamy w weekend?", "Gdzie jedziemy na weekend?"],
+  "L2-17:2": ["Góry czy morze? Ty wybierasz.", "W góry czy nad morze? Ty wybierasz."],
+  "L2-17:3": ["Morze. Lubię plażę.", "Nad morze. Kocham spacery po plaży."],
+  "L2-17:4": ["W listopadzie? Przecież zmarzniemy.", "W listopadzie? Będzie zimno."],
+  "L2-17:5": ["To będziemy iść szybciej.", "To po prostu pójdziemy szybko."],
+  "L2-17:6": ["A w górach jest kominek i herbatka.", "A w górach masz kominek i herbatę."],
+  "L2-17:7": ["Kusisz mnie. To nie fair.", "Kusisz. To nie fair."],
+  "L2-17:8": ["Wiem. Robię to specjalnie.", "No wiem. Robię to specjalnie."],
+  "L2-17:9": ["Dobra, góry. Ale latem morze.", "Ok, góry. Tylko latem morze."],
+  "L2-17:10": ["Umowa stoi. Myślisz już o lecie?", "Umowa stoi. Planujesz już lato?"],
+  "L2-17:11": ["A ty nie planujesz?", "Ty nie?"],
+  "L2-17:12": ["Ja już dalej. Ale nie powiem.", "Ja planuję więcej. Ale nie powiem."]
+}
+```

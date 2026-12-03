@@ -1,0 +1,53 @@
+너는 폴란드어 원어민 교정자다. 아래는 폴란드어 학습 앱에 넣을 짧은 회화 3편이다(A = 외국인 학습자 Alex, 남성. 여성 화자판이 따로 적힌 줄은 A 가 여성일 때의 문장이다. B = 폴란드 사람). 학습자가 듣고 그대로 따라 말할 문장이라 틀린 문장이 있으면 안 된다.
+
+줄마다 살펴서 문제가 있는 줄만 알려 줘: ① 틀린 문법(격·성·수·동사 상·어순) ② 원어민이 실제로 그렇게 말하지 않는 어색한 표현 ③ 폴란드어가 아닌 글자나 다른 언어가 섞인 곳 ④ 한국어 뜻이 폴란드어와 다른 곳 ⑤ 앞뒤 줄과 말이 안 이어지는 곳. 말투는 20대의 편한 구어다 — 구어라서 생기는 생략은 문제가 아니다. 취향 차이는 적지 않는다.
+
+「(여성 화자판)」이 붙은 문장은 A(학습자)가 여자일 때 같은 줄을 바꿔 쓴 것이다. 앞 문장은 A가 남자일 때, 뒤 문장은 A가 여자일 때 쓰므로 두 문장의 성이 다른 것은 문제가 아니다 — 각 문장 안의 문법만 본다.
+
+답은 설명 없이 코드 블록 하나에, 편마다 이 형식으로만:
+@@@ 편 번호
+턴 번호 | 문제 종류(①~⑤) | 무엇이 문제인지 한국어 한 줄 | 고친 폴란드어 문장
+(그 편에 문제가 없으면 「@@@ 편 번호」 다음 줄에 「문제 없음」)
+맨 끝 줄에는 꼭: @@@ 끝 — 검수한 편: L2-02, L2-03, L2-04
+
+=== L2-02 | 잘 들어갔어? | 첫 데이트를 마친 밤, 집에 도착한 Alex가 Marek에게 전화한다 | Marek
+1 | A | Halo? Jesteś już w domu? | 여보세요? 집에 도착했어?
+2 | B | Właśnie wszedłem. A u ciebie? | 방금 들어왔어. 너는?
+3 | A | Ja też. Chciałem tylko sprawdzić. | (여성 화자판) Ja też. Chciałam tylko sprawdzić. | 나도. 그냥 확인하고 싶어서.
+4 | B | Miło, że dzwonisz. | 전화해 줘서 좋다.
+5 | A | Super się dziś bawiłem. | (여성 화자판) Super się dziś bawiłam. | 오늘 정말 즐거웠어.
+6 | B | Ja też. Szkoda, że tak krótko. | 나도. 너무 짧아서 아쉬워.
+7 | A | Trzy godziny to dla ciebie krótko? | 세 시간이 짧아?
+8 | B | Z tobą tak. Nawet nie zauważyłem. | 너랑은 그래. 시간 가는 줄도 몰랐어.
+9 | A | To następnym razem posiedzimy dłużej. | 그럼 다음엔 더 오래 있자.
+10 | B | A kiedy ten następny raz? | 다음이 언제인데?
+11 | A | Jutro to nie za wcześnie? | 내일은 너무 이른가?
+12 | B | Jutro jest idealnie. | 내일이 딱 좋아.
+
+=== L2-03 | 그 사진 속 사람 | Daria가 올린 사진에 낯선 사람이 있어 Alex가 은근히 묻는다 | Daria
+1 | A | Widziałem twoje zdjęcie z gór. | (여성 화자판) Widziałam twoje zdjęcie z gór. | 산에서 찍은 사진 봤어.
+2 | B | I jak? Ładne, co? | 어때? 예쁘지?
+3 | A | Ładne. A kto stoi obok ciebie? | 예뻐. 근데 옆에 서 있는 사람은 누구야?
+4 | B | No tak. O to ci chodzi. | 아하. 그게 궁금했구나.
+5 | A | Po prostu pytam. Z ciekawości. | 그냥 묻는 거야. 궁금해서.
+6 | B | To mój brat. Ma na imię Piotrek. | 내 남동생이야. 이름은 피오트레크.
+7 | A | Brat. Rozumiem. | 남동생. 그렇구나.
+8 | B | Byłeś zazdrosny? | (여성 화자판) Byłaś zazdrosna? | 질투했어?
+9 | A | Ja? Skąd. Może odrobinę. | 내가? 무슨. 아주 조금은.
+10 | B | To miłe. Lubię, jak pytasz. | 기분 좋네. 네가 물어봐 주는 거 좋아.
+11 | A | To następnym razem jedź ze mną. | 그럼 다음엔 나랑 가.
+12 | B | Myślałam, że nigdy nie zaproponujesz. | 네가 영영 말 안 할 줄 알았어.
+
+=== L2-04 | 또 늦었네 | 약속마다 늦는 Kuba에게 Alex가 서운함을 차분히 말한다 | Kuba
+1 | B | Już jestem! Przepraszam, znowu ten autobus. | 왔어! 미안, 또 버스 때문에.
+2 | A | Dwadzieścia minut, Kuba. | 20분이야, 쿠바.
+3 | B | Wiem. Jesteś zły? | (여성 화자판) Wiem. Jesteś zła? | 알아. 화났어?
+4 | A | Nie zły. Trochę mi przykro. | (여성 화자판) Nie zła. Trochę mi przykro. | 화난 건 아니야. 좀 서운해.
+5 | B | Przykro? A czemu? | 서운해? 왜?
+6 | A | Bo czekam i myślę, że ci nie zależy. | 기다리다 보면 네가 나한테 마음이 없나 싶어서.
+7 | B | Zależy mi. Naprawdę. Słowo. | 마음 있어. 많이. 정말이야.
+8 | A | To pokaż mi to czasem. | 그럼 가끔은 보여 줘.
+9 | B | Masz rację. Poprawię się. | 네 말이 맞아. 고칠게.
+10 | A | Następnym razem przyjdź pierwszy. | 다음엔 네가 먼저 와.
+11 | B | Przyjdę godzinę wcześniej. Z kwiatami. | 한 시간 일찍 올게. 꽃 들고.
+12 | A | Wystarczy pięć minut. Ale weź kwiaty. | 5분이면 돼. 근데 꽃은 가져와.

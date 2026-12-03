@@ -1,0 +1,53 @@
+너는 폴란드어 원어민 교정자다. 아래는 폴란드어 학습 앱에 넣을 짧은 회화 3편이다(A = 외국인 학습자 Alex, 남성. 여성 화자판이 따로 적힌 줄은 A 가 여성일 때의 문장이다. B = 폴란드 사람). 학습자가 듣고 그대로 따라 말할 문장이라 틀린 문장이 있으면 안 된다.
+
+줄마다 살펴서 문제가 있는 줄만 알려 줘: ① 틀린 문법(격·성·수·동사 상·어순) ② 원어민이 실제로 그렇게 말하지 않는 어색한 표현 ③ 폴란드어가 아닌 글자나 다른 언어가 섞인 곳 ④ 한국어 뜻이 폴란드어와 다른 곳 ⑤ 앞뒤 줄과 말이 안 이어지는 곳. 말투는 20대의 편한 구어다 — 구어라서 생기는 생략은 문제가 아니다. 취향 차이는 적지 않는다.
+
+「(여성 화자판)」이 붙은 문장은 A(학습자)가 여자일 때 같은 줄을 바꿔 쓴 것이다. 앞 문장은 A가 남자일 때, 뒤 문장은 A가 여자일 때 쓰므로 두 문장의 성이 다른 것은 문제가 아니다 — 각 문장 안의 문법만 본다.
+
+답은 설명 없이 코드 블록 하나에, 편마다 이 형식으로만:
+@@@ 편 번호
+턴 번호 | 문제 종류(①~⑤) | 무엇이 문제인지 한국어 한 줄 | 고친 폴란드어 문장
+(그 편에 문제가 없으면 「@@@ 편 번호」 다음 줄에 「문제 없음」)
+맨 끝 줄에는 꼭: @@@ 끝 — 검수한 편: L2-23, L2-24, L2-25
+
+=== L2-23 | 퇴근하고 저녁 어때? | 늦게까지 사무실에 남은 Alex가 Robert에게 저녁을 같이 먹자고 한다 | Robert
+1 | A | Ty też jeszcze siedzisz? | 너도 아직 있어?
+2 | B | Niestety. Szef czeka na ten raport. | 아쉽게도. 팀장님이 이 보고서를 기다려.
+3 | A | Jest już ósma. Jadłeś coś? | 벌써 8시야. 뭐 좀 먹었어?
+4 | B | Tylko kanapkę w południe. Umieram z głodu. | 낮에 샌드위치. 배고파 죽겠어.
+5 | A | Ja też. Może pójdziemy coś zjeść? | 나도. 뭐 먹으러 갈까?
+6 | B | Teraz? A co z raportem? | 지금? 보고서는?
+7 | A | Raport nie ucieknie. | 보고서는 어디 안 가.
+8 | B | Masz rację. Gdzie proponujesz? | 맞아. 어디로 갈까?
+9 | A | Niedaleko jest mała włoska knajpka. | 근처에 작은 이탈리아 식당이 있어.
+10 | B | Tylko we dwoje? | 우리 둘이서만?
+11 | A | A widzisz tu jeszcze kogoś? | 여기 다른 사람 보여?
+12 | B | Nie. I bardzo mnie to cieszy. | 아니. 그래서 아주 좋네.
+
+=== L2-24 | 발표를 망친 날 | 발표를 망친 Alex를 Klaudia가 위로한다 | Klaudia
+1 | B | Hej. Jak poszło? | 야. 어떻게 됐어?
+2 | A | Fatalnie. Zapomniałem połowy. | (여성 화자판) Fatalnie. Zapomniałam połowy. | 최악이야. 절반을 까먹었어.
+3 | B | Pewnie nie było tak źle. | 아마 그렇게 나쁘진 않았을 거야.
+4 | A | Było. Trzęsły mi się ręce. | 나빴어. 손이 덜덜 떨렸어.
+5 | B | Każdemu się zdarza. Mnie też. | 누구나 그럴 때 있어. 나도.
+6 | A | Tobie? Przecież jesteś zawsze spokojna. | 네가? 넌 늘 차분하잖아.
+7 | B | Tylko tak wyglądam. W środku umieram. | 겉보기만 그래. 속으론 죽을 맛이야.
+8 | A | Nie wiedziałem o tym. | (여성 화자판) Nie wiedziałam o tym. | 몰랐네.
+9 | B | Bo dobrze udaję. Ty też się nauczysz. | 연기를 잘하니까. 너도 배우게 될 거야.
+10 | A | Dzięki. Jest mi już trochę lepiej. | 고마워. 벌써 좀 낫다.
+11 | B | To chodź. Zabieram cię na ciastko. | 그럼 가자. 케이크 먹으러 데려갈게.
+12 | A | Na dwa. To był ciężki dzień. | 두 개. 힘든 하루였으니까.
+
+=== L2-25 | 어느 쪽이 나아? | 옷가게에서 Iza가 Alex의 셔츠를 골라 준다 | Iza
+1 | A | Niebieska czy szara? Która lepsza? | 파란색 아니면 회색? 어느 게 나아?
+2 | B | Pokaż. Przymierz obie. | 보여 줘. 둘 다 입어 봐.
+3 | A | Najpierw niebieska. I jak? | 먼저 파란색. 어때?
+4 | B | Ładna. Ale szara pasuje do twoich oczu. | 예뻐. 근데 회색이 네 눈이랑 어울려.
+5 | A | Patrzysz na moje oczy? | 내 눈을 보고 있었어?
+6 | B | Na koszulę. No, trochę na oczy też. | 셔츠를. 뭐, 눈도 조금.
+7 | A | W takim razie biorę szarą. | 그럼 회색으로 살게.
+8 | B | Czekaj. Kołnierzyk ci się zagiął. | 잠깐. 깃이 접혔어.
+9 | A | Gdzie? Nic nie widzę. | 어디? 안 보여.
+10 | B | Nie ruszaj się. Zaraz poprawię. | 움직이지 마. 내가 고쳐 줄게.
+11 | A | Trochę długo to poprawiasz. | 오래 고치네.
+12 | B | Bo chcę, żeby było idealnie. | 완벽하게 하고 싶어서.

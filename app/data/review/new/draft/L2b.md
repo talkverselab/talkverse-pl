@@ -162,7 +162,7 @@
 7 | B | Weźmy go. I do tego herbatę. | - | 이걸로 하자. 거기에 차도. | Weźmy go = 이걸로 하자(함께 고르다가 정할 때) | emotion=cheerful
 8 | A | Mogę coś dodać od siebie? | - | 나도 뭐 하나 보태도 돼? | od siebie = 내 몫으로, 내가 따로(내 마음을 보탤 때) | emotion=shy
 9 | B | Od siebie? Nawet jej nie znasz. | - | 네가? 우리 엄마 알지도 못하잖아. | - | emotion=surprised
-10 | A | Jeszcze nie. Ale chciałbym poznać. | Jeszcze nie. Ale chciałabym poznać. | 아직은. 근데 뵙고 싶어. | Chciałbym poznać = 만나 뵙고 싶어(누군가를 소개받고 싶을 때) | emotion=shy
+10 | A | Jeszcze nie. Ale chciałbym ją poznać. | Jeszcze nie. Ale chciałabym ją poznać. | 아직은. 근데 뵙고 싶어. | Chciałbym poznać = 만나 뵙고 싶어(누군가를 소개받고 싶을 때) | emotion=shy
 11 | B | To przyjdź w niedzielę. Poznasz całą rodzinę. | - | 그럼 일요일에 와. 우리 가족 다 만나게 될 거야. | - | emotion=gentle
 12 | A | Naprawdę? To kupię największe kwiaty. | - | 정말? 그럼 제일 큰 꽃 살게. | - | emotion=excited
 받아쓰기 | 5, 11

@@ -1,0 +1,29 @@
+{
+ "episodes": 50,
+ "bands": [
+  {
+   "band": "L0",
+   "words": 116,
+   "new": 100,
+   "with_l0": 116
+  },
+  {
+   "band": "L1",
+   "words": 544,
+   "new": 249,
+   "with_l0": 255
+  },
+  {
+   "band": "L2",
+   "words": 438,
+   "new": 60,
+   "with_l0": 60
+  },
+  {
+   "band": "L3",
+   "words": 814,
+   "new": 70,
+   "with_l0": 71
+  }
+ ]
+}

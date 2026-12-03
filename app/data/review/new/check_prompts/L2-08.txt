@@ -1,0 +1,53 @@
+너는 폴란드어 원어민 교정자다. 아래는 폴란드어 학습 앱에 넣을 짧은 회화 3편이다(A = 외국인 학습자 Alex, 남성. 여성 화자판이 따로 적힌 줄은 A 가 여성일 때의 문장이다. B = 폴란드 사람). 학습자가 듣고 그대로 따라 말할 문장이라 틀린 문장이 있으면 안 된다.
+
+줄마다 살펴서 문제가 있는 줄만 알려 줘: ① 틀린 문법(격·성·수·동사 상·어순) ② 원어민이 실제로 그렇게 말하지 않는 어색한 표현 ③ 폴란드어가 아닌 글자나 다른 언어가 섞인 곳 ④ 한국어 뜻이 폴란드어와 다른 곳 ⑤ 앞뒤 줄과 말이 안 이어지는 곳. 말투는 20대의 편한 구어다 — 구어라서 생기는 생략은 문제가 아니다. 취향 차이는 적지 않는다.
+
+「(여성 화자판)」이 붙은 문장은 A(학습자)가 여자일 때 같은 줄을 바꿔 쓴 것이다. 앞 문장은 A가 남자일 때, 뒤 문장은 A가 여자일 때 쓰므로 두 문장의 성이 다른 것은 문제가 아니다 — 각 문장 안의 문법만 본다.
+
+답은 설명 없이 코드 블록 하나에, 편마다 이 형식으로만:
+@@@ 편 번호
+턴 번호 | 문제 종류(①~⑤) | 무엇이 문제인지 한국어 한 줄 | 고친 폴란드어 문장
+(그 편에 문제가 없으면 「@@@ 편 번호」 다음 줄에 「문제 없음」)
+맨 끝 줄에는 꼭: @@@ 끝 — 검수한 편: L2-08, L2-09, L2-10
+
+=== L2-08 | 뭐라고 소개할까 | Paulina의 친구들을 만나러 가는 길, Alex와 Paulina가 서로를 뭐라고 소개할지 이야기한다 | Paulina
+1 | B | Denerwujesz się przed spotkaniem? | 만나기 전이라 긴장돼?
+2 | A | Trochę. Jacy są twoi przyjaciele? | 조금. 네 친구들은 어떤 사람들이야?
+3 | B | Są głośni, ale mili. Polubisz ich. | 시끄럽지만 착해. 너도 좋아하게 될 거야.
+4 | A | A jak mnie przedstawisz? | 근데 나를 뭐라고 소개할 거야?
+5 | B | Po prostu. „To jest Alex”. | 그냥. 「이쪽은 Alex야.」
+6 | A | Tylko tyle? Po prostu Alex? | 그게 다야? 그냥 Alex?
+7 | B | A co mam dodać? | 그럼 뭘 덧붙일까?
+8 | A | Nie wiem. Kolega? Ktoś ważny? | (여성 화자판) Nie wiem. Koleżanka? Ktoś ważny? | 모르겠어. 친구? 소중한 사람?
+9 | B | „Ktoś ważny” brzmi nieźle. | 「소중한 사람」이 듣기 좋네.
+10 | A | To ja powiem „moja dziewczyna”. | 그럼 난 「내 여자친구」라고 말할게.
+11 | B | Odważnie. Jeszcze mnie nie zapytałeś. | (여성 화자판) Odważnie. Jeszcze mnie nie zapytałaś. | 대담하네. 아직 나한테 묻지도 않았잖아.
+12 | A | To pytam teraz. Zgadzasz się? | 그럼 지금 물을게. 좋아?
+
+=== L2-09 | 며칠 못 보는 전날 | Igor가 일주일 출장을 떠나기 전날 저녁, Alex와 이야기한다 | Igor
+1 | A | O której masz jutro pociąg? | 내일 기차 몇 시야?
+2 | B | O szóstej rano. No niestety. | 아침 6시. 아쉽게도.
+3 | A | Cały tydzień. To dość długo. | 일주일 내내. 길다.
+4 | B | Szybko minie. Zobaczysz. | 금방 갈 거야. 두고 봐.
+5 | A | Tobie może tak. Ja tu zostaję. | 너한테는 그럴지도. 난 여기 남잖아.
+6 | B | Będę dzwonił co wieczór. | 매일 저녁 전화할게.
+7 | A | Obiecujesz? Nawet zmęczony? | 약속해? 피곤해도?
+8 | B | Zwłaszcza zmęczony. Chcę słyszeć twój głos. | 피곤할수록 더. 네 목소리 듣고 싶으니까.
+9 | A | Weź mój szalik. Tam jest zimno. | 내 목도리 가져가. 거긴 추워.
+10 | B | Będzie pachniał tobą. | 너 냄새가 나겠네.
+11 | A | Właśnie o to chodzi. | 바로 그러라고 주는 거야.
+12 | B | Już za tobą tęsknię. | 벌써 보고 싶다.
+
+=== L2-10 | 내가 해 줄게 | Alex가 저녁을 해 주겠다고 Emilia를 집에 초대한다 | Emilia
+1 | A | Co robisz w piątek wieczorem? | 금요일 저녁에 뭐 해?
+2 | B | Nic szczególnego. Co proponujesz? | 특별한 건 없어. 뭐 하자는 건데?
+3 | A | Kolację. U mnie. Ja gotuję. | 저녁. 우리 집에서. 내가 요리해.
+4 | B | Serio gotujesz? Od kiedy? | 네가 요리를? 언제부터?
+5 | A | Od piątku. Szybko się uczę. | 금요일부터. 나 빨리 배워.
+6 | B | A co będzie w menu? | 메뉴는 뭔데?
+7 | A | Makaron. I niespodzianka na deser. | 파스타. 그리고 디저트는 비밀.
+8 | B | Brzmi ryzykownie. Mam coś przynieść? | 위험하게 들리네. 뭐 가져갈까?
+9 | A | Tylko siebie i dobry humor. | 너만 오면 돼. 좋은 기분이랑.
+10 | B | To akurat zawsze mam. | 그건 늘 있지.
+11 | A | Wiem. Dlatego właśnie zapraszam. | 알아. 그래서 초대하는 거야.
+12 | B | Wpadnę o siódmej. Nie spal tego makaronu. | 7시에 갈게. 파스타 태우지 마.

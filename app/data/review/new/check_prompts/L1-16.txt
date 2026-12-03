@@ -1,0 +1,41 @@
+너는 폴란드어 원어민 교정자다. 아래는 폴란드어 학습 앱에 넣을 짧은 회화 3편이다(A = 외국인 학습자 Alex, 남성. 여성 화자판이 따로 적힌 줄은 A 가 여성일 때의 문장이다. B = 폴란드 사람). 학습자가 듣고 그대로 따라 말할 문장이라 틀린 문장이 있으면 안 된다.
+
+줄마다 살펴서 문제가 있는 줄만 알려 줘: ① 틀린 문법(격·성·수·동사 상·어순) ② 원어민이 실제로 그렇게 말하지 않는 어색한 표현 ③ 폴란드어가 아닌 글자나 다른 언어가 섞인 곳 ④ 한국어 뜻이 폴란드어와 다른 곳 ⑤ 앞뒤 줄과 말이 안 이어지는 곳. 말투는 20대의 편한 구어다 — 구어라서 생기는 생략은 문제가 아니다. 취향 차이는 적지 않는다.
+
+「(여성 화자판)」이 붙은 문장은 A(학습자)가 여자일 때 같은 줄을 바꿔 쓴 것이다. 앞 문장은 A가 남자일 때, 뒤 문장은 A가 여자일 때 쓰므로 두 문장의 성이 다른 것은 문제가 아니다 — 각 문장 안의 문법만 본다.
+
+답은 설명 없이 코드 블록 하나에, 편마다 이 형식으로만:
+@@@ 편 번호
+턴 번호 | 문제 종류(①~⑤) | 무엇이 문제인지 한국어 한 줄 | 고친 폴란드어 문장
+(그 편에 문제가 없으면 「@@@ 편 번호」 다음 줄에 「문제 없음」)
+맨 끝 줄에는 꼭: @@@ 끝 — 검수한 편: L1-16, L1-17, L1-18
+
+=== L1-16 | 저녁 뭐 먹지 | Alex와 Lena가 저녁에 뭘 먹을지 정한다 | Lena
+1 | A | Ale jestem głodny. A ty? | (여성 화자판) Ale jestem głodna. A ty? | 나 진짜 배고파. 너는?
+2 | B | Bardzo. Na co masz ochotę? | 엄청. 뭐 먹고 싶어?
+3 | A | A może pierogi? | 피에로기 어때?
+4 | B | Znowu? Przecież jadłeś wczoraj. | (여성 화자판) Znowu? Przecież jadłaś wczoraj. | 또? 어제도 먹었잖아.
+5 | A | No bo są pyszne. | 맛있으니까.
+6 | B | Dobra, niech będzie. | 알았어, 그러자.
+7 | A | A potem film i lody? | 그다음엔 영화랑 아이스크림?
+8 | B | O, teraz mówisz moim językiem. | 오, 이제야 말이 통하네.
+
+=== L1-17 | 무슨 영화 볼까 | 영화관 앞에서 Alex와 Kamil이 영화를 고른다 | Kamil
+1 | A | Na co idziemy? | 우리 뭐 볼까?
+2 | B | Lubisz horrory? | 공포 영화 좋아해?
+3 | A | Nie bardzo. Boję się. | 별로. 무서워.
+4 | B | To dobrze. Będę obok. | 잘됐네. 내가 옆에 있을게.
+5 | A | A może jakaś komedia? | 코미디는 어때?
+6 | B | To też może być. | 그것도 괜찮아.
+7 | A | To wybierz miejsca. | 그럼 자리 골라.
+8 | B | Zawsze ostatni rząd. | 언제나 맨 뒷줄.
+
+=== L1-18 | 아픈 날 걸려 온 전화 | 감기에 걸린 Alex에게 Agata가 전화해 걱정한다 | Agata
+1 | B | Halo? Jak się czujesz? | 여보세요? 몸은 어때?
+2 | A | Słabo. Gardło mnie boli. | 안 좋아. 목이 아파.
+3 | B | Biedny jesteś. Pijesz dużo wody? | (여성 화자판) Biedna jesteś. Pijesz dużo wody? | 불쌍해라. 물은 많이 마시고 있어?
+4 | A | Piję, ale nie mam siły. | 마셔. 근데 기운이 없어.
+5 | B | Przyniosę ci jakąś zupę. | 수프 갖다줄게.
+6 | A | Nie trzeba. Bo się zarazisz. | 안 그래도 돼. 옮아.
+7 | B | Trudno. Będę za godzinę. | 어쩔 수 없지. 한 시간 뒤에 갈게.
+8 | A | W sumie to już mi lepiej. | 사실 벌써 좀 나아진 것 같아.

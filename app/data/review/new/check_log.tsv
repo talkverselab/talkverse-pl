@@ -1,3 +1,33 @@
 # 편	턴	Gemini 지적	처리
 L1-01	2	② 「No, słyszę」 → 「No tak, słyszę」	반영
 L1-03	3	② 「Ratujesz mi życie」 에서 mi 를 빼라	기각 — mi 가 있는 쪽이 굳은 표현
+L1-05	5	① 「boimy się」 대신 청유형 「bójmy się」	기각 — 현재형으로 받아치는 말이 자연스러움
+L1-07	4	① 여성 화자판의 「zmieniłaś」를 틀린 성으로 봄	기각 — 여성 화자판을 오해
+L1-07	7	① 「Pomogę ci znaleźć」에 목적어가 빠짐	반영 — 밑글 「Pomogę ci szukać.」로 되돌림
+L1-08	4	① 여성 화자판의 「Mówiłaś」를 틀린 성으로 봄	기각 — 여성 화자판을 오해
+L1-08	6	① 여성 화자판의 「pierwsza」를 틀린 성으로 봄	기각 — 여성 화자판을 오해
+L1-08	7	① 「ty pierwsza」 성 확인	기각 — 지금 문장이 맞다는 지적
+L1-10	2	① 여성 화자판의 「wyższa」를 틀린 성으로 봄	기각 — 여성 화자판을 오해
+L1-10	5	④ 한국어 「예쁜.」 → 「예뻐.」	기각 — 「어떤?」에 대한 답이라 지금이 맞음
+L1-11	2	④ 「Nowa kurtka?」 번역을 「새 옷이야?」로	기각 — kurtka 는 재킷
+L1-11	3	① 맞장구에는 「No,」보다 「Tak,」	반영
+L1-13	7	① 「pierwsza」 → 「pierwszy」	기각 — 듣는 사람(B)이 여자
+L1-15	5	① 「tego」 → 「tę」	기각 — 가리키는 것이 빵이 아닌 다른 것(뒤에 dwa)
+L1-15	8	⑤ 「Dla ciebie」가 갑작스러움	기각 — 반전으로 넣은 줄
+L1-18	8	④ 추측(것 같아)이 폴란드어에 없음	반영 — chyba 넣음
+L1-19	6	① 「piękny」 → 「piękna」	기각 — 선물이 남성 명사
+L2-01	6	② 「musisz powiedzieć」가 딱딱함	반영 — to 넣음
+L2-03	11	② 「jedź ze mną」가 거칠 수 있음	기각 — 여행을 같이 가자는 말로 자연스러움
+L2-04	10	① 「przyjdź pierwszy」 → 「wcześniej」	기각 — 「먼저 와」 뜻으로 맞음
+L2-07	7	「cię wziąć za rękę」 → 「ci」	기각 — cię 가 맞음
+L2-11	4	① 「W kim?」 → 「W kogo?」	기각 — zakochać się w + 처소격이 맞음
+L2-12	2	① 여성 화자판 성	기각 — 여성 화자판을 오해
+L2-15	6	「Nikt.」가 물음(Od kogo?)과 격이 안 맞음	반영 — 「Od nikogo. To znaczy... od kogoś.」
+L2-17	7	③ 「nie fair」 외래어	기각 — 흔히 쓰는 말
+L2-19	3	④ 한국어 번역 뉘앙스	기각
+L2-21	7	④ 한국어 번역이 오해될 수 있음	기각
+L2-24	6	② 어순 「zawsze jesteś」	반영
+L2-27	10	④ 목적어 ją 가 빠짐	반영
+L2-28	7	④ 「teraz」 → 「od razu」	기각
+L2-29	9	② 「tej」 → 「tego」	기각 — zupa 는 여성
+L2-29	11	② 「Zostawię ją」가 「남기겠다」로 들림	반영 — 「Wezmę tę.」

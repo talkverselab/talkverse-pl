@@ -1,0 +1,53 @@
+너는 폴란드어 원어민 교정자다. 아래는 폴란드어 학습 앱에 넣을 짧은 회화 3편이다(A = 외국인 학습자 Alex, 남성. 여성 화자판이 따로 적힌 줄은 A 가 여성일 때의 문장이다. B = 폴란드 사람). 학습자가 듣고 그대로 따라 말할 문장이라 틀린 문장이 있으면 안 된다.
+
+줄마다 살펴서 문제가 있는 줄만 알려 줘: ① 틀린 문법(격·성·수·동사 상·어순) ② 원어민이 실제로 그렇게 말하지 않는 어색한 표현 ③ 폴란드어가 아닌 글자나 다른 언어가 섞인 곳 ④ 한국어 뜻이 폴란드어와 다른 곳 ⑤ 앞뒤 줄과 말이 안 이어지는 곳. 말투는 20대의 편한 구어다 — 구어라서 생기는 생략은 문제가 아니다. 취향 차이는 적지 않는다.
+
+「(여성 화자판)」이 붙은 문장은 A(학습자)가 여자일 때 같은 줄을 바꿔 쓴 것이다. 앞 문장은 A가 남자일 때, 뒤 문장은 A가 여자일 때 쓰므로 두 문장의 성이 다른 것은 문제가 아니다 — 각 문장 안의 문법만 본다.
+
+답은 설명 없이 코드 블록 하나에, 편마다 이 형식으로만:
+@@@ 편 번호
+턴 번호 | 문제 종류(①~⑤) | 무엇이 문제인지 한국어 한 줄 | 고친 폴란드어 문장
+(그 편에 문제가 없으면 「@@@ 편 번호」 다음 줄에 「문제 없음」)
+맨 끝 줄에는 꼭: @@@ 끝 — 검수한 편: L2-20, L2-21, L2-22
+
+=== L2-20 | 사진 찍어 줄게 | 공원에서 Nikola가 Alex의 사진을 찍어 주며 자세를 잡아 준다 | Nikola
+1 | B | Stań tam pod drzewem. Zrobię ci zdjęcie. | 저기 나무 밑에 서 봐. 사진 찍어 줄게.
+2 | A | Tu? Nie umiem pozować. | 여기? 나 포즈 못 잡아.
+3 | B | Nie pozuj. Po prostu stój. | 포즈 잡지 마. 그냥 서 있어.
+4 | A | Co mam zrobić z rękami? | 손은 어떻게 해?
+5 | B | Poczekaj, pokażę ci. | 기다려, 내가 보여 줄게.
+6 | A | Dobrze tak? | 이렇게 하면 돼?
+7 | B | Prawie. Głowa trochę wyżej. | 거의. 고개 조금만 더 들어.
+8 | A | Stoisz bardzo blisko. | 너 엄청 가까이 서 있다.
+9 | B | Muszę. Inaczej nie widzę. | 그래야 돼. 안 그러면 안 보여.
+10 | A | A czego nie widzisz? | 뭐가 안 보이는데?
+11 | B | Twoich oczu. Teraz się uśmiechnij. | 네 눈. 이제 웃어 봐.
+12 | A | Przy tobie to łatwe. | 네 앞에선 그게 쉽네.
+
+=== L2-21 | 시험 전날 도서관 | 시험 전날 도서관에서 같이 공부하던 Alex와 Marcelina의 쉬는 시간 | Marcelina
+1 | A | Zróbmy przerwę. Głowa mi pęka. | 좀 쉬자. 머리가 터질 것 같아.
+2 | B | Tylko pięć minut, potem wracamy. | 5분. 그다음에 다시 하는 거야.
+3 | A | Ale jesteś surowa. | 엄격하네.
+4 | B | Ktoś musi. Ile stron ci zostało? | 누군가는 그래야지. 몇 쪽 남았어?
+5 | A | Czterdzieści. A tobie? | 40쪽. 너는?
+6 | B | Dziesięć. Uczyłam się wczoraj. | 10쪽. 난 어제 공부했거든.
+7 | A | A ja wczoraj o tobie myślałem. | (여성 화자판) A ja wczoraj o tobie myślałam. | 난 어제 네 생각 했는데.
+8 | B | Słucham? | 뭐라고?
+9 | A | O twoich notatkach. Są świetne. | 네 노트 생각. 진짜 잘 썼더라.
+10 | B | Aha. Już myślałam, że coś innego. | 아. 난 또 다른 얘긴 줄 알았네.
+11 | A | Powiem ci o tym po egzaminie. | 그 얘긴 시험 끝나고 할게.
+12 | B | To ucz się szybciej. Jestem ciekawa. | 그럼 빨리 공부해. 궁금하니까.
+
+=== L2-22 | 새 동료 | Alex가 새로 온 동료 Beata의 일을 칭찬하며 가까워진다 | Beata
+1 | A | Widziałem twoją prezentację. Była świetna. | (여성 화자판) Widziałam twoją prezentację. Była świetna. | 네 발표 봤어. 정말 좋았어.
+2 | B | Naprawdę? Strasznie się stresowałam. | 정말? 엄청 긴장했는데.
+3 | A | Nie było widać. Mówiłaś bardzo spokojnie. | 티 안 났어. 아주 차분하게 말하던데.
+4 | B | To miłe. Jestem tu dopiero tydzień. | 고마워. 나 여기 온 지 일주일밖에 안 됐어.
+5 | A | I już wiesz tu więcej ode mnie. | 근데 벌써 나보다 다 잘 알잖아.
+6 | B | Nie przesadzaj. Ciągle gubię się w biurze. | 과장하지 마. 아직도 사무실에서 길을 잃어.
+7 | A | Mogę cię oprowadzić. | 내가 안내해 줄 수 있어.
+8 | B | Serio? A gdzie tu jest najlepsza kawa? | 그래? 그럼 제일 맛있는 커피는 어디야?
+9 | A | Nie tutaj. Dwie ulice dalej. | 여기 말고. 두 블록 떨어진 곳.
+10 | B | To dość daleko od biura. | 사무실에서 머네.
+11 | A | No właśnie. Idealnie na przerwę. | 그러니까. 쉬는 시간에 딱이지.
+12 | B | Dobra. Zaprowadź mnie tam jutro. | 좋아. 내일 거기 데려가 줘.

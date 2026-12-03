@@ -68,27 +68,29 @@ def meter(c, n, d):
     return f'<td class="m"><div class="mt"><span class="{c}" style="width:{min(p, 100)}%"></span></div><span class="mv">{N(n)}/{N(d)} · {p}%</span></td>'
 
 
-# 새 회화(리뷰 중) — Gemini 가 쓴 편, Claude·에이전트 검토, 사용자 판정(리뷰 아티팩트 db → data/review/new/memos.json)
+# 새 회화(12-03 새 순서) — Claude 밑글 → 젬마 변형 → Claude 검토 → Gemini 검수 → 저장(data/review/new/final). 앱·서버·음성에는 아직 넣지 않았다
 REVIEW_URL = 'https://claude.ai/artifact/StaJeuQ4E3DvhEYEueiv7E'
-new_ids = [l.lstrip('= ').split('|')[0].strip() for p in sorted(glob.glob(f'{R}/data/review/new/out/*.md')) for l in open(p, encoding='utf-8') if l.startswith('===')]
-crev = json.load(open(f'{R}/data/review/new/claude_review.json', encoding='utf-8')) if os.path.exists(f'{R}/data/review/new/claude_review.json') else {}
-mp = f'{R}/data/review/new/memos.json'
-memos = json.load(open(mp, encoding='utf-8')) if os.path.exists(mp) else {}
+NEWD = f'{R}/data/review/new'
+clog = [l.rstrip('\n').split('\t') for l in open(f'{NEWD}/check_log.tsv', encoding='utf-8') if l.strip() and not l.startswith('#')] if os.path.exists(f'{NEWD}/check_log.tsv') else []
+checked = set(re.findall(r'@@@ (L\d-\d\d)', ''.join(open(q, encoding='utf-8').read() for q in glob.glob(f'{NEWD}/check/*.md'))))
 def rstat(lv):
-    ids = [i for i in new_ids if i.startswith(lv)]
-    v = [memos.get(i, {}).get('verdict', '') for i in ids]
-    seen = sum(1 for i in ids if memos.get(i, {}).get('verdict') or memos.get(i, {}).get('memo'))
-    return {'n': len(ids), 'claude': sum(i in crev for i in ids), 'agent': sum(any('재검토' in x for x in crev.get(i, {}).get('notes', [])) or i in crev for i in ids),
-            'fix': sum(len(crev.get(i, {}).get('fix', {})) for i in ids), 'seen': seen, 'ok': v.count('ok'), 'tofix': v.count('fix'), 'drop': v.count('drop')}
+    ps = sorted(glob.glob(f'{NEWD}/final/{lv}-*.md')); src = {'젬마': 0, '젬마+Claude': 0, '밑글': 0}
+    for q in ps:
+        for l in open(q, encoding='utf-8'):
+            if re.match(r'\d+ \|', l): src[l.rstrip('\n').split('|')[-1].strip()] += 1
+    lg = [x for x in clog if x[0].startswith(lv)]
+    return {'n': len(ps), 'lines': sum(src.values()), 'src': src, 'checked': sum(os.path.basename(q)[:-3] in checked for q in ps),
+            'found': len(lg), 'applied': sum(x[3].startswith('반영') for x in lg), 'ok': 0}
 RS = {lv: rstat(lv) for lv in ('L1', 'L2')}
+ncov = json.load(open(f'{NEWD}/coverage.json', encoding='utf-8')) if os.path.exists(f'{NEWD}/coverage.json') else {'episodes': 0, 'bands': []}
 
 # ① 레벨의 뜻과 회화 목표
 dom_txt = ' · '.join(f'{k} {v}' for k, v in sorted(dom.items(), key=lambda x: -x[1]))
 s1 = f'''<section><h2>레벨의 뜻과 회화 목표</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">뜻</th><th style="text-align:left">형식</th><th>지금 있는 것</th><th style="text-align:left">새로 쓰는 회화 / 목표</th><th style="text-align:left">음성</th></tr></thead><tbody>
 <tr><th><span class="dot c0"></span>L0</th><td class="tx">화자들이 가장 많이 쓰는 문장</td><td class="tx">자주 쓰는 문장</td><td>문장 {len(l0s)}개</td><td class="m">—</td><td class="tx">기기 음성(TTS)</td></tr>
-<tr><th><span class="dot c2"></span>L1</th><td class="tx">챗으로 갈 수 있는 교두보</td><td class="tx">짧은 채팅(8턴)</td><td>0편<span class="sub">옛 0 · 새 0 · 리뷰 중 {RS['L1']['n']}</span></td>{meter('c2', RS['L1']['ok'], 20)}<td class="tx">기기 음성(TTS)</td></tr>
-<tr><th><span class="dot c3"></span>L2</th><td class="tx">친구를 만들 수 있는 교두보</td><td class="tx">연애 위주의 긴 채팅·대화(12턴)</td><td>0편<span class="sub">옛 0 · 새 0 · 리뷰 중 {RS['L2']['n']}</span></td>{meter('c3', RS['L2']['ok'], 30)}<td class="tx">기기 음성(TTS)</td></tr>
+<tr><th><span class="dot c2"></span>L1</th><td class="tx">챗으로 갈 수 있는 교두보</td><td class="tx">짧은 채팅(8턴)</td><td>0편<span class="sub">앱 0 · 써서 저장 {RS['L1']['n']}</span></td>{meter('c2', RS['L1']['n'], 20)}<td class="tx">기기 음성(TTS)</td></tr>
+<tr><th><span class="dot c3"></span>L2</th><td class="tx">친구를 만들 수 있는 교두보</td><td class="tx">연애 위주의 긴 채팅·대화(12턴)</td><td>0편<span class="sub">앱 0 · 써서 저장 {RS['L2']['n']}</span></td>{meter('c3', RS['L2']['n'], 30)}<td class="tx">기기 음성(TTS)</td></tr>
 <tr><th><span class="dot c5"></span>L3</th><td class="tx">일상 회화 가능</td><td class="tx">장면 회화, 주제별(턴 수 제한 없음)</td><td>{len(eps)}편<span class="sub">옛 {len(eps)} · 새 0</span></td><td class="m">—</td><td class="tx">기기 음성(TTS)</td></tr>
 </tbody></table></div>
 <p class="mut" style="margin-top:10px">폴란드어는 L3까지입니다. 옛 회화 {len(eps)}편은 장면을 먼저 정하고 쓴 것이라 우선 모두 L3에 두었습니다. 구간이 정해지면 쓸 만한 편만 L1·L2에 남깁니다. L1 20편과 L2 30편은 새로 썼고 지금 리뷰 중입니다. 「새로 쓰는 회화 / 목표」는 리뷰에서 통과한 편만 셉니다(앱에는 통과한 뒤에 넣습니다). L3 주제별 편 수(주제 묶음은 임시): {dom_txt}.</p></section>'''
@@ -210,16 +212,20 @@ head = f'''<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name
 <p class="mut">{now.year}년 {now.month}월 {now.day}일 기준입니다. 절벽구간은 아직 정하지 않았고, 이 페이지는 임시 값(L0 1~{ends[1]}위 · L1 ~{N(ends[2])} · L2 ~{N(ends[3])} · L3 ~{N(ends[4])}위, 기본형 단위)으로 회화와 낱말이 어디까지 됐는지 정리한 것입니다. 아래쪽에 고를 안과 구간을 끊은 방법, 그래프, 낱말 목록을 붙였습니다. 회화는 {len(eps)}편입니다.</p></header>
 '''
 def rrow(lv, c, form, goal):
-    r = RS[lv]
-    return (f'<tr><th><span class="dot {c}"></span>{lv}</th><td class="tx">{form}</td>' + meter(c, r['n'], goal) + meter(c, r['claude'], r['n']) +
-            f'<td>{r["fix"]}줄</td>' + meter(c, r['seen'], r['n']) + f'<td>{r["ok"]} · {r["tofix"]} · {r["drop"]}</td><td>0편</td></tr>')
-tot_n = RS['L1']['n'] + RS['L2']['n']; tot_seen = RS['L1']['seen'] + RS['L2']['seen']
-sR = f'''<section><h2>새 회화 리뷰 진행</h2>
-<div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">형식</th><th style="text-align:left">쓴 편 / 목표</th><th style="text-align:left">Claude·에이전트 검토</th><th>고친 줄</th><th style="text-align:left">사용자 리뷰를 마친 편</th><th>통과 · 고칠 것 · 버림</th><th>앱에 넣은 편</th></tr></thead><tbody>
-<tr><th><span class="dot c0"></span>L0</th><td class="tx">자주 쓰는 문장</td><td class="m"><span class="mv">문장 {len(l0s)}개</span></td><td class="m"><span class="mv">Claude가 한 번 훑음</span></td><td>2줄</td><td class="m"><span class="mv">리뷰 없이 게시(12-02)</span></td><td>—</td><td>{len(l0s)}문장</td></tr>
+    r = RS[lv]; sc = r['src']
+    return (f'<tr><th><span class="dot {c}"></span>{lv}</th><td class="tx">{form}</td>' + meter(c, r['n'], goal) + f'<td>{r["lines"]}줄</td><td>{sc["젬마"]} · {sc["젬마+Claude"]} · {sc["밑글"]}</td>'
+            + meter(c, r['checked'], r['n']) + f'<td>{r["found"]}줄 · {r["applied"]}줄</td><td>0편</td></tr>')
+tot_n = RS['L1']['n'] + RS['L2']['n']
+cc = {'L0': 'c0', 'L1': 'c2', 'L2': 'c3', 'L3': 'c5'}
+cov_rows = ''.join(f'<tr><th><span class="dot {cc[b["band"]]}"></span>{b["band"]}</th><td>{N(b["words"])}</td>' + meter(cc[b['band']], b['new'], b['words']) + meter(cc[b['band']], b['with_l0'], b['words']) + '</tr>' for b in ncov['bands'])
+sR = f'''<section><h2>새 회화 — 쓴 편과 검수</h2>
+<div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">형식</th><th style="text-align:left">써서 저장한 편 / 목표</th><th>줄 수</th><th>젬마 그대로 · 젬마를 고침 · 밑글</th><th style="text-align:left">Gemini 검수를 마친 편</th><th>Gemini 지적 · 반영</th><th>앱에 넣은 편</th></tr></thead><tbody>
+<tr><th><span class="dot c0"></span>L0</th><td class="tx">자주 쓰는 문장</td><td class="m"><span class="mv">문장 {len(l0s)}개</span></td><td>—</td><td>—</td><td class="m"><span class="mv">Claude가 한 번 훑음</span></td><td>—</td><td>{len(l0s)}문장</td></tr>
 {rrow('L1', 'c2', '짧은 채팅(8턴)', 20)}{rrow('L2', 'c3', '연애 위주의 긴 채팅·대화(12턴)', 30)}</tbody></table></div>
-<p class="mut" style="margin-top:10px">새 회화 {tot_n}편은 Gemini가 썼고, Claude와 별도 에이전트가 차례로 검토해 고쳤습니다. 편마다 남성 화자판(Alex)과 여성 화자판(Stella)이 있습니다. 사용자 리뷰는 {tot_seen}/{tot_n}편이고, 통과한 편부터 앱에 넣습니다. 리뷰 페이지에서 편마다 판정과 메모를 남기면 이 페이지를 다시 만들 때 숫자에 반영됩니다.</p>
-<p style="margin-top:8px"><a href="{REVIEW_URL}">폴란드어 새 회화 리뷰 페이지 열기</a> <span class="mut" style="font-size:12px">{REVIEW_URL}</span></p></section>'''
+<p class="mut" style="margin-top:10px">새 회화 {tot_n}편은 Claude가 밑글을 쓰고, 젬마가 줄마다 두 가지로 바꿔 쓴 것 가운데 뜻과 핵심 표현이 그대로인 쪽을 골랐습니다. 쓸 만한 변형이 없는 줄은 밑글을 그대로 두었습니다. 그 뒤 Gemini가 원어민 교정자 역할로 전편을 검수했습니다. 편마다 남성 화자판(Alex)과 여성 화자판(Stella)이 있습니다. 아직 저장만 했고 앱·음성에는 넣지 않았습니다.</p>
+<h2 style="margin-top:22px">구간별 커버률</h2>
+<div class="tw"><table><thead><tr><th>구간</th><th>낱말 수</th><th style="text-align:left">새 회화 {ncov['episodes']}편에 나온 낱말</th><th style="text-align:left">L0 자주 쓰는 문장까지 합쳐</th></tr></thead><tbody>{cov_rows}</tbody></table></div>
+<p class="mut" style="margin-top:10px">구간 낱말(기본형) 가운데 한 번이라도 나온 것의 몫입니다. 새 회화는 L1·L2 수준으로 썼기 때문에 L3 낱말은 우연히 들어간 것뿐입니다.</p></section>'''
 out = head + s1 + '\n' + sR + '\n' + s2 + '\n' + s3 + '\n' + s4 + '\n' + s5 + '\n</main></body></html>\n'
 dst = f'{R}/../data/cliff/artifact/index.html'
 open(dst, 'w', encoding='utf-8').write(out)

@@ -1,0 +1,41 @@
+너는 폴란드어 원어민 교정자다. 아래는 폴란드어 학습 앱에 넣을 짧은 회화 3편이다(A = 외국인 학습자 Alex, 남성. 여성 화자판이 따로 적힌 줄은 A 가 여성일 때의 문장이다. B = 폴란드 사람). 학습자가 듣고 그대로 따라 말할 문장이라 틀린 문장이 있으면 안 된다.
+
+줄마다 살펴서 문제가 있는 줄만 알려 줘: ① 틀린 문법(격·성·수·동사 상·어순) ② 원어민이 실제로 그렇게 말하지 않는 어색한 표현 ③ 폴란드어가 아닌 글자나 다른 언어가 섞인 곳 ④ 한국어 뜻이 폴란드어와 다른 곳 ⑤ 앞뒤 줄과 말이 안 이어지는 곳. 말투는 20대의 편한 구어다 — 구어라서 생기는 생략은 문제가 아니다. 취향 차이는 적지 않는다.
+
+「(여성 화자판)」이 붙은 문장은 A(학습자)가 여자일 때 같은 줄을 바꿔 쓴 것이다. 앞 문장은 A가 남자일 때, 뒤 문장은 A가 여자일 때 쓰므로 두 문장의 성이 다른 것은 문제가 아니다 — 각 문장 안의 문법만 본다.
+
+답은 설명 없이 코드 블록 하나에, 편마다 이 형식으로만:
+@@@ 편 번호
+턴 번호 | 문제 종류(①~⑤) | 무엇이 문제인지 한국어 한 줄 | 고친 폴란드어 문장
+(그 편에 문제가 없으면 「@@@ 편 번호」 다음 줄에 「문제 없음」)
+맨 끝 줄에는 꼭: @@@ 끝 — 검수한 편: L1-10, L1-11, L1-12
+
+=== L1-10 | 처음 얼굴을 본 날 | 통화만 하던 Alex와 Hania가 약속 장소에서 처음 마주 본다 | Hania
+1 | A | Hania? Hej, to Alex. | 하니아? 안녕, 나 Alex야.
+2 | B | Wreszcie! Jesteś wyższy, niż myślałam. | (여성 화자판) Wreszcie! Jesteś wyższa, niż myślałam. | 드디어! 생각보다 키가 크네.
+3 | A | A ty masz taki sam uśmiech. | 넌 웃는 게 그대로다.
+4 | B | Jaki uśmiech? | 어떤 웃음?
+5 | A | Ładny. Trochę się denerwuję. | 예쁜. 나 조금 떨려.
+6 | B | Też tak mam. Serce mi bije. | 나도 그래. 심장이 뛰어.
+7 | A | To co, idziemy? | 그럼, 갈까?
+8 | B | Idziemy. Tylko powoli. | 가자. 대신 천천히.
+
+=== L1-11 | 오늘 좀 달라 보여 | 만나자마자 Alex와 Filip이 서로 차림을 칭찬한다 | Filip
+1 | A | Cześć. Ładnie dziś wyglądasz. | 안녕. 오늘 멋지다.
+2 | B | Dzięki, ty też. Nowa kurtka? | 고마워. 너도. 새 재킷이야?
+3 | A | No, kupiłem ją wczoraj. | (여성 화자판) No, kupiłam ją wczoraj. | 응. 어제 샀어.
+4 | B | Pasuje ci ten kolor. | 그 색 너한테 어울려.
+5 | A | Naprawdę? Długo wybierałem. | (여성 화자판) Naprawdę? Długo wybierałam. | 정말? 한참 골랐어.
+6 | B | Dla mnie? | 나 때문에?
+7 | A | Może trochę. | 조금은 그럴지도.
+8 | B | Warto było. | 그럼 보람 있었네.
+
+=== L1-12 | 집 앞에서 | Alex가 Iga를 집 앞까지 데려다주고 헤어지기 직전 머뭇거린다 | Iga
+1 | B | Już jesteśmy. Te zielone drzwi. | 다 왔어. 저 초록색 문.
+2 | A | Szybko minęło. | 금방 왔네.
+3 | B | Za szybko. | 너무 금방.
+4 | A | Dziękuję za dziś. | 오늘 고마웠어.
+5 | B | To ja dziękuję. | 내가 고맙지.
+6 | A | Więc... dobranoc? | 그럼... 잘 자?
+7 | B | Poczekaj. Jeszcze chwilę. | 기다려. 조금만 더.
+8 | A | Nigdzie nie idę. | 나 아무 데도 안 가.
