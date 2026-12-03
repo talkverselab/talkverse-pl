@@ -24,13 +24,15 @@ rank = {w: i + 1 for i, w in enumerate(words_all)}
 
 
 def cut(pop):
-    lv = CL.levels(freq_all[:pop])[:5]      # L0A·L0B·L1·L2·L3 (L4 없음)
-    return [e for _, e in lv]
+    lv = CL.levels(freq_all[:pop])[:4]      # L0·L1·L2·L3 (소수언어는 L4 없음). 공용 도구가 12-03 부터 L0 를 하나로 준다
+    e = [x for _, x in lv]
+    return [e[0]] + e                       # [0]·[1] 둘 다 L0 끝 — 아래 코드의 자리 번호(1=L0 … 4=L3)를 그대로 쓰려고
 
 
 ends = cut(POP); f = freq_all[:POP]; tot = sum(f)
-NAMES = ['L0A', 'L0B', 'L1', 'L2', 'L3']; COL = ['c0', 'c1', 'c2', 'c3', 'c5']
-starts = [0] + ends[:-1]
+# 구간은 L0·L1·L2·L3 넷(12-03 전 언어: L0A·L0B 구분 없음). ends[0] 은 옛 L0A 끝이라 쓰지 않는다 — 띠 끝값은 BE.
+NAMES = ['L0', 'L1', 'L2', 'L3']; COL = ['c0', 'c2', 'c3', 'c5']
+BE = ends[1:]; starts = [0] + BE[:-1]
 f2l = json.load(open(f'{R}/../data/cliff/form_lemma_pl.json', encoding='utf-8'))['map']
 ko = {r['word']: r['ko'] for r in csv.DictReader(open(f'{R}/assets/data/freq/cliff_words_pl.csv', encoding='utf-8'))}
 
@@ -52,7 +54,7 @@ l0_set = {r for s in l0s for r in toks(s['pl'])}
 dom = {}
 for d in eps: dom[DOMAIN[d['island']]] = dom.get(DOMAIN[d['island']], 0) + 1
 
-# 레벨(L0 = L0A+L0B) 별 낱말
+# 레벨별 낱말
 LV = [('L0', 'c0', 0, ends[1]), ('L1', 'c2', ends[1], ends[2]), ('L2', 'c3', ends[2], ends[3]), ('L3', 'c5', ends[3], ends[4])]
 
 
@@ -107,18 +109,17 @@ s2 = f'''<section><h2>레벨별 낱말 목표</h2>
 <p class="mut" style="margin-top:10px">「그 레벨까지 배우면서 만나는 낱말」은 L0 문장과 그 레벨까지의 회화를 모두 공부한 사람이 그 레벨 낱말 가운데 한 번이라도 본 낱말 수입니다. L1·L2 회화가 아직 없어서 L1·L2 줄은 L0 문장에서 만나는 낱말만 센 값입니다. 목표 95%는 다른 언어의 기준을 그대로 적은 것이고, 폴란드어에도 둘지는 아직 정하지 않았습니다. 오른쪽 칸은 L0 문장과 회화 {len(eps)}편 어디에든 나오는 낱말 수입니다. 뜻은 앱 단어장에 있는 낱말만 붙어 있습니다.</p></section>'''
 
 # ③ 구간 표
-bars_n = ''.join(f'<span class="{COL[i]}" style="flex:{ends[i] - starts[i]}" title="{NAMES[i]}"></span>' for i in range(5))
-share = [sum(f[starts[i]:ends[i]]) / tot * 100 for i in range(5)]
-bars_s = ''.join(f'<span class="{COL[i]}" style="flex:{share[i]:.1f}" title="{NAMES[i]}"><b>{NAMES[i]}</b></span>' for i in range(5)) + f'<span class="rest" style="flex:{100 - sum(share):.1f}"></span>'
+bars_n = ''.join(f'<span class="{COL[i]}" style="flex:{BE[i] - starts[i]}" title="{NAMES[i]}"></span>' for i in range(4))
+share = [sum(f[starts[i]:BE[i]]) / tot * 100 for i in range(4)]
+bars_s = ''.join(f'<span class="{COL[i]}" style="flex:{share[i]:.1f}" title="{NAMES[i]}"><b>{NAMES[i]}</b></span>' for i in range(4)) + f'<span class="rest" style="flex:{100 - sum(share):.1f}"></span>'
 r3 = []
-for i in range(5):
-    n = ends[i] - starts[i]; cum = sum(f[:ends[i]]) / tot * 100; known = sum(r <= ends[i] for r in conv) / len(conv) * 100
-    r3.append(f'<tr><th><span class="dot {COL[i]}"></span>{NAMES[i]}</th><td>{N(starts[i] + 1)}~{N(ends[i])}위</td><td>{N(n)}</td><td>{share[i]:.1f}%p</td><td>{cum:.1f}%</td><td>{share[i] / n * 100:.1f}</td><td class="grp">{known:.1f}%</td></tr>')
+for i in range(4):
+    n = BE[i] - starts[i]; cum = sum(f[:BE[i]]) / tot * 100; known = sum(r <= BE[i] for r in conv) / len(conv) * 100
+    r3.append(f'<tr><th><span class="dot {COL[i]}"></span>{NAMES[i]}</th><td>{N(starts[i] + 1)}~{N(BE[i])}위</td><td>{N(n)}</td><td>{share[i]:.1f}%p</td><td>{cum:.1f}%</td><td>{share[i] / n * 100:.1f}</td><td class="grp">{known:.1f}%</td></tr>')
 r3.append(f'<tr><th><span class="dot c4"></span>학습범위 밖</th><td>{N(ends[4] + 1)}위~</td><td>{N(POP - ends[4])}</td><td>{100 - sum(share):.1f}%p</td><td>100%</td><td>{(100 - sum(share)) / (POP - ends[4]) * 100:.1f}</td><td class="grp">100%</td></tr>')
 fr = lambda i: N(freq_all[i - 1])
 feat = [
-    ('L0A', 'c0', '말의 뼈대', f'부정·의문·대답, 인칭 대명사, 전치사와 가장 흔한 동사(być · mieć · wiedzieć · móc · chcieć). 낱말 하나가 {fr(1)}~{fr(ends[0])}번 나옵니다.', 'nie · być · to · się · co · jak · mieć · chcieć · dobrze'),
-    ('L0B', 'c1', '뼈대 마무리', '때·이유·정도를 말하는 틀과 인사, 수 하나·둘. 여기까지가 「자주 쓰는 문장」으로 배우는 범위입니다.', 'jeszcze · bo · też · nigdy · naprawdę · dziękować · przepraszać · kochać'),
+    ('L0', 'c0', '말의 뼈대', f'부정·의문·대답, 인칭 대명사, 전치사와 가장 흔한 동사(być · mieć · wiedzieć · móc · chcieć), 때·이유·정도를 말하는 틀과 인사. 여기까지가 「자주 쓰는 문장」으로 배우는 범위입니다. 낱말 하나가 {fr(1)}~{fr(ends[1])}번 나옵니다.', 'nie · być · to · się · co · jak · mieć · chcieć · dobrze · jeszcze · bo · też · dziękować · przepraszać'),
     ('L1', 'c2', '기본 동사·형용사', f'오고 가기·듣기·일하기 같은 동작, 가족·시간, 기분을 말하는 낱말. 완료·미완료 짝(robić/zrobić)이 따로 들어옵니다. {fr(ends[1] + 1)}~{fr(ends[2])}번.', 'chyba · pójść · wrócić · słyszeć · pracować · przyjaciel · gotowy · zadzwonić · znowu'),
     ('L2', 'c3', '생활 낱말', f'사람 사이의 일, 몸·집·탈것, 설명하고 부탁하는 동사. {fr(ends[2] + 1)}~{fr(ends[3])}번.', 'opowiedzieć · auto · kawałek · babcia · żart · sprzedawać · głodny · adres · tańczyć'),
     ('L3', 'c5', '장면 낱말', f'일터·돈·감정·사건을 말하는 낱말과 장면마다 다른 물건 이름. {fr(ends[3] + 1)}~{fr(ends[4])}번이라 회화 한 편에 한두 번만 나옵니다.', 'umówić · kosztować · projekt · kolor · gotować · podróż · spokojny · kuzyn · mięso · biurko'),
@@ -137,8 +138,8 @@ s3 = f'''<h1 style="margin-top:14px">절벽구간</h1>
 <div class="tw"><table><thead><tr><th>100%로 놓는 낱말 수</th><th>L0 끝</th><th>L1 끝</th><th>L2 끝</th><th>L3 끝 = 학습 범위</th><th>낱말 수 L0 · L1 · L2 · L3</th><th class="grp">L3까지 알면 지금 회화에서 아는 낱말</th></tr></thead><tbody>{''.join(opt)}</tbody></table></div>
 <p class="mut" style="margin-top:10px">끊는 법은 세 줄 모두 같고, 100%로 놓는 낱말 수만 다릅니다. 이 페이지의 표·그래프·낱말 목록은 {N(POP)}개로 계산한 임시 값입니다.</p>
 <h2 style="margin-top:22px">구간별 특징</h2><div class="tw"><table><thead><tr><th>구간</th><th style="text-align:left">성격</th><th style="text-align:left">어떤 낱말인가</th><th style="text-align:left">보기</th></tr></thead><tbody>{feat_rows}</tbody></table></div>
-<p class="mut" style="margin-top:10px">L0는 L0A와 L0B 둘로 나뉩니다. 학습 범위는 1~{N(ends[4])}위이고, 그 뒤는 학습범위 밖입니다. 낱말은 기본형으로 셉니다(격·인칭·시제로 바뀐 모양은 한 낱말). 사람·땅 이름과 사전에 없는 말은 셈에서 뺐습니다.</p>
-<p class="mut" style="margin-top:6px">끊는 법: L0A · L0B는 전체의 55 · 60%. L1은 L0를 뺀 나머지의 55%. L2 · L3는 L0 · L1을 뺀 나머지의 60%까지를 덮는 몫이 같게 둘로 나눈 것. 「전체」는 자주 쓰는 기본형 {N(POP)}개의 등장 횟수 합입니다.</p></section>'''
+<p class="mut" style="margin-top:10px">학습 범위는 1~{N(ends[4])}위이고, 그 뒤는 학습범위 밖입니다. 낱말은 기본형으로 셉니다(격·인칭·시제로 바뀐 모양은 한 낱말). 사람·땅 이름과 사전에 없는 말은 셈에서 뺐습니다.</p>
+<p class="mut" style="margin-top:6px">끊는 법: L0는 전체의 60%. L1은 L0를 뺀 나머지의 55%. L2 · L3는 L0 · L1을 뺀 나머지의 60%까지를 덮는 몫이 같게 둘로 나눈 것. 「전체」는 자주 쓰는 기본형 {N(POP)}개의 등장 횟수 합입니다.</p></section>'''
 
 
 # ④ 그래프
@@ -172,7 +173,7 @@ def graph(title, start, segs, note, legend):
 
 lg = lambda *xs: ''.join(f'<span><span class="dot {c}"></span>{t}</span>' for c, t in xs)
 c_l0 = sum(f[:ends[1]]) / tot * 100; c_l1 = sum(f[:ends[2]]) / tot * 100
-s4 = graph('그래프 1 — L0 포함, 전체 낱말로', 0, [(ends[0], 'c0', 1), (ends[1], 'c1', 1)], f'세로는 전체 대사에서 차지하는 누적 몫입니다. 낱말 {ends[1]}개가 {c_l0:.0f}%를 덮습니다.', lg(('c0', 'L0A'), ('c1', 'L0B'), ('c4', '그 뒤')))
+s4 = graph('그래프 1 — L0 포함, 전체 낱말로', 0, [(ends[1], 'c0', 1)], f'세로는 전체 대사에서 차지하는 누적 몫입니다. 낱말 {ends[1]}개가 {c_l0:.0f}%를 덮습니다.', lg(('c0', 'L0'), ('c4', '그 뒤')))
 s4 += '\n' + graph(f'그래프 2 — L0 제외, {N(ends[1] + 1)}위부터 남은 낱말로', ends[1], [(ends[2], 'c2', 1)], f'L0가 덮는 {c_l0:.0f}%를 빼고 남은 {100 - c_l0:.0f}%를 100%로 놓았습니다. 그 55%에 닿는 {N(ends[2])}위가 L1의 끝입니다.', lg(('c2', 'L1'), ('c4', '그 뒤')))
 s4 += '\n' + graph(f'그래프 3 — L0 · L1 제외, {N(ends[2] + 1)}위부터 남은 낱말로', ends[2], [(ends[3], 'c3', 1), (ends[4], 'c5', 1)], f'L0 · L1이 덮는 {c_l1:.0f}%를 빼고 남은 {100 - c_l1:.0f}%를 100%로 놓았습니다. 30%와 60%에서 끊어 L2 · L3가 됩니다.', lg(('c3', 'L2'), ('c5', 'L3'), ('c4', '학습범위 밖')))
 
@@ -187,9 +188,9 @@ def tile(i, out=False):
 
 
 det = []; n_drop = 0
-for i in range(5):
-    learn, drop = level_words(starts[i], ends[i]); n_drop += len(drop)
-    det.append(f'<details class="lv"><summary><span class="dot {COL[i]}"></span><b>{NAMES[i]}</b><span class="sm">{N(starts[i] + 1)}~{N(ends[i])}위 · 학습 {N(len(learn))}개' + (f' · 제외 {len(drop)}개' if drop else '') + f'</span></summary><ul class="tiles">{"".join(tile(k) for k in range(starts[i] + 1, ends[i] + 1))}</ul></details>')
+for i in range(4):
+    learn, drop = level_words(starts[i], BE[i]); n_drop += len(drop)
+    det.append(f'<details class="lv"><summary><span class="dot {COL[i]}"></span><b>{NAMES[i]}</b><span class="sm">{N(starts[i] + 1)}~{N(BE[i])}위 · 학습 {N(len(learn))}개' + (f' · 제외 {len(drop)}개' if drop else '') + f'</span></summary><ul class="tiles">{"".join(tile(k) for k in range(starts[i] + 1, ends[i] + 1))}</ul></details>')
 det.append(f'<details class="lv"><summary><span class="dot c4"></span><b>학습범위 밖</b><span class="sm">{N(ends[4] + 1)}위~ · {N(POP - ends[4])}개 · 지우지 않고 둠(앞 400개만 보임)</span></summary><ul class="tiles">{"".join(tile(k, True) for k in range(ends[4] + 1, ends[4] + 401))}</ul></details>')
 s5 = f'''<section><h2>낱말 목록 — {N(ends[4])}위가 기준</h2>
 <p class="mut">학습 범위 안에서 가르치지 않을 낱말 {n_drop}개는 지우지 않고 「○○로 제외」라고 적었고, {N(ends[4] + 1)}위부터는 「학습범위 밖」으로 두었습니다. 제외 표시는 욕설·성 관련 낱말만 손으로 고른 것입니다. 기본형 묶기는 사전으로 자동 처리해서 잘못 묶인 낱말이 남아 있을 수 있습니다. 뜻이 비어 있는 낱말은 아직 뜻풀이를 만들지 않은 것이고, 독음은 규칙으로 붙였습니다.</p>
