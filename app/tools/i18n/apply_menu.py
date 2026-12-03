@@ -8,6 +8,7 @@ M = Path(os.path.expanduser('~/talkverse/_shared/menu'))
 src = json.loads((R / 'data/i18n/ui_src.json').read_text(encoding='utf-8'))
 S, T = set(src['s']), set(src['t'])
 ex = json.loads((R / 'data/i18n/extra.json').read_text(encoding='utf-8'))
+KEEP = {('ja', '소유격'), ('kk', '확인')}   # 이 앱 번역을 지킴(uk 12-04): 폴란드어 격 이름 生格 · 버튼 OK
 for p in sorted((R / 'data/i18n/tr').glob('*.json')):
     c = p.stem
     tab = json.loads((M / f'shared/{c}.json').read_text(encoding='utf-8'))
@@ -15,7 +16,7 @@ for p in sorted((R / 'data/i18n/tr').glob('*.json')):
     d = json.loads(p.read_text(encoding='utf-8'))
     n = 0
     for k, v in tab.items():
-        if not v: continue
+        if not v or (c, k) in KEEP: continue
         for part, ks in (('s', S), ('t', T)):
             if k in ks and d.setdefault(part, {}).get(k) != v:
                 d[part][k] = v; n += 1

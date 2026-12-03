@@ -276,20 +276,20 @@
   "nl": "Eigen taal → Doeltaal"
  },
  "최상급": {
-  "en": "Superlative",
-  "es": "Superlativo",
-  "pt": "Superlativo",
-  "fr": "Superlatif",
-  "it": "Superlativo",
-  "de": "Superlativ",
-  "nl": "Overtreffende trap",
-  "vi": "So sánh nhất",
-  "id": "Superlatif",
-  "ms": "Superlatif",
-  "th": "ขั้นสุด",
-  "hi": "उत्तमावस्था",
-  "km": "កម្រិតបំផុត",
-  "lo": "ຂັ້ນສູງສຸດ"
+  "en": "Expert",
+  "es": "Experto",
+  "pt": "Especialista",
+  "fr": "Expert",
+  "it": "Esperto",
+  "de": "Experte",
+  "nl": "Expert",
+  "vi": "Thành thạo",
+  "id": "Mahir",
+  "ms": "Mahir",
+  "th": "ระดับสูงสุด",
+  "hi": "विशेषज्ञ",
+  "km": "កម្រិតខ្ពស់បំផុត",
+  "lo": "ລະດັບສູງສຸດ"
  },
  "전설": {
   "ja": "前舌",
@@ -309,7 +309,7 @@
   "fr": "Génitif",
   "it": "Genitivo",
   "de": "Genitiv",
-  "ja": "所有格",
+  "ja": "生格",
   "nl": "Genitief"
  },
  "설치": {
@@ -321,7 +321,7 @@
  "확인": {
   "id": "OK",
   "ms": "OK",
-  "kk": "Растау",
+  "kk": "OK",
   "mn": "Баталгаажуулах"
  },
  "통과": {
