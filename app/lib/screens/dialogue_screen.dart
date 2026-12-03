@@ -10,6 +10,7 @@ import '../services/ko_reading.dart';
 import '../services/learner_prefs.dart';
 import '../services/tts_service.dart';
 import '../services/usage.dart';
+import '../widgets/locked_episode.dart';
 import '../widgets/episode_word_intro.dart';
 import '../widgets/episode_play_pane.dart';
 import '../widgets/polish_decor.dart';
@@ -195,7 +196,8 @@ class DialogueListScreen extends StatelessWidget {
 /// 폰: 버블 목록 + 맨 위 「▶ 모든 문장 듣기」(전체 화면 재생).
 class DialogueScreen extends StatefulWidget {
   final Dialogue dialogue;
-  const DialogueScreen({super.key, required this.dialogue});
+  final bool own; // 사용자가 직접 만든 맞춤 회화 — 편 잠금 대상이 아님
+  const DialogueScreen({super.key, required this.dialogue, this.own = false});
   @override
   State<DialogueScreen> createState() => _DialogueScreenState();
 }
@@ -206,9 +208,12 @@ class _DialogueScreenState extends State<DialogueScreen> {
   @override
   void initState() {
     super.initState();
+    if (_locked) return; // 잠긴 편은 「이어서」·열람 기록을 남기지 않는다
     DialogueService.instance.setLastOpened(d.id);
     Usage.dialogue(d.id);
   }
+
+  bool get _locked => !widget.own && Entitlement.dialogueLocked(d.id, d.region, d.free);
 
   @override
   void dispose() {
@@ -220,6 +225,7 @@ class _DialogueScreenState extends State<DialogueScreen> {
 
   @override
   Widget build(BuildContext context) {
+    if (_locked) return LockedEpisodeScreen(title: '${d.emoji} ${d.title}');
     final wide = isWide(context);
     return Scaffold(
       backgroundColor: AppColors.washi,

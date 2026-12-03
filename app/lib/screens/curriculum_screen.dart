@@ -11,6 +11,7 @@ import '../services/dialogue_service.dart';
 import '../services/learner_prefs.dart';
 import '../services/tts_service.dart';
 import '../services/usage.dart';
+import '../widgets/locked_episode.dart';
 import '../widgets/spanish_decor.dart';
 
 /// 토크버스 커리큘럼 — 전 언어 공통 기준(`~/talkverse/CURRICULUM_SPEC.md`, 2026-11-22). 일본어앱이 기준 구현.
@@ -90,7 +91,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
 
   Future<void> _exam() async {
     final c = _st.course!;
-    final ds = [for (final id in c.dialogueIds) DialogueService.instance.byId(id)].whereType<Dialogue>().toList();
+    final ds = [for (final id in c.dialogueIds) DialogueService.instance.byId(id)].whereType<Dialogue>().where((d) => !Entitlement.dialogueLocked(d.id, d.region, d.free)).toList(); // 지금 열 수 있는 편만
     final per = examPerDialogue(ds.length);
     final seed = DateTime.now().millisecondsSinceEpoch;
     final qs = [for (final d in ds) ...buildQuestions(d, limit: per, pool: ds, seed: seed, female: LearnerPrefs.isFemale)]..shuffle();
@@ -302,7 +303,8 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
       ];
     }
     if (_picking || c == null) return _picker();
-    final ds = [for (final id in c.dialogueIds) DialogueService.instance.byId(id)].whereType<Dialogue>().toList();
+    final ds = [for (final id in c.dialogueIds) DialogueService.instance.byId(id)].whereType<Dialogue>().where((d) => !Entitlement.dialogueLocked(d.id, d.region, d.free)).toList(); // 지금 열 수 있는 편만
+    final ready = ds.isNotEmpty && ds.every((d) => c.practiced.contains(d.id)); // 시험 열림 = 열 수 있는 편을 모두 연습했을 때(잠긴 편이 섞인 옛 코스도 막히지 않게)
     final lv = _st.level!;
     return [
       Row(children: [
@@ -333,9 +335,9 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
         width: double.infinity,
         child: FilledButton.icon(
           style: FilledButton.styleFrom(backgroundColor: AppColors.sumi, padding: const EdgeInsets.symmetric(vertical: 12)),
-          onPressed: c.allPracticed && ds.isNotEmpty ? _exam : null,
+          onPressed: ready ? _exam : null,
           icon: const Icon(Icons.flag, size: 18),
-          label: Text(c.allPracticed ? _tp('코스 시험 보기 (80% 이상 통과)') : tr('모든 편을 연습하면 시험이 열려요')),
+          label: Text(ready ? _tp('코스 시험 보기 (80% 이상 통과)') : tr('모든 편을 연습하면 시험이 열려요')),
         ),
       ),
       if (_svc.levelDone(lv) && _svc.nextLevel(lv) != null) ...[
@@ -466,11 +468,12 @@ class _CurriculumPracticeScreenState extends State<CurriculumPracticeScreen> {
   bool _stop = false;
 
   Dialogue get d => widget.dialogue;
+  bool get _locked => Entitlement.dialogueLocked(d.id, d.region, d.free);
 
   @override
   void initState() {
     super.initState();
-    Usage.dialogue(d.id);
+    if (!_locked) Usage.dialogue(d.id); // 잠긴 편은 열람 기록을 남기지 않는다
   }
 
   @override
@@ -515,6 +518,7 @@ class _CurriculumPracticeScreenState extends State<CurriculumPracticeScreen> {
 
   @override
   Widget build(BuildContext context) {
+    if (_locked) return LockedEpisodeScreen(title: d.title);
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(

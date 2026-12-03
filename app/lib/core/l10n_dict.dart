@@ -4,6 +4,7 @@
 // ignore_for_file: lines_longer_than_80_chars
 
 const Map<String, String> kDictEn = {
+  '이 편은 이용권이 있어야 열립니다.': 'This episode needs a pass.',
   '새 단어': 'New words',
   '소리 끄기': 'Mute',
   '소리 켜기': 'Sound on',
@@ -321,6 +322,7 @@ const Map<String, String> kDictEn = {
 };
 
 const Map<String, String> kDictJa = {
+  '이 편은 이용권이 있어야 열립니다.': 'この回は利用券が必要です。',
   '새 단어': '新しい単語',
   '소리 끄기': '音を消す',
   '소리 켜기': '音を出す',
@@ -557,6 +559,7 @@ const Map<String, String> kDictJa = {
 };
 
 const Map<String, String> kDictZh = {
+  '이 편은 이용권이 있어야 열립니다.': '本集需要通行证才能打开。',
   '새 단어': '新词',
   '소리 끄기': '关闭声音',
   '소리 켜기': '打开声音',

@@ -1,3 +1,4 @@
+import '../data/entitlement.dart';
 import 'dart:convert';
 import 'dart:math';
 
@@ -372,15 +373,18 @@ class CurriculumService {
     changed.value++;
   }
 
+  /// 잠긴 편은 코스 고르기·추천·연습·시험에서 뺀다 — 이용권이 없으면 열 수 있는 편만으로 단계를 마친다(12-03, vi cec7ff7). 이용권을 사면 전편이 들어온다.
+  static bool _open(Dialogue d) => !Entitlement.dialogueLocked(d.id, d.region, d.free);
+
   List<Dialogue> levelList([String? level]) {
     final key = level ?? state.level;
     if (stageMode && key != null && !key.startsWith('R')) {
       for (final st in _stages) {
-        if ('${st.n}' == key) return [for (final id in st.dialogueIds) DialogueService.instance.byId(id)!];
+        if ('${st.n}' == key) return [for (final id in st.dialogueIds) DialogueService.instance.byId(id)!].where(_open).toList();
       }
       return const [];
     }
-    return DialogueService.instance.list(region: key);
+    return DialogueService.instance.list(region: key).where(_open).toList();
   }
 
   /// 레벨의 편을 모두 통과했나.
