@@ -279,7 +279,10 @@ sS = f"""<section><h2>지금 상태 — 무료 범위 · 화면 언어 · 음성
 <li>Apple 로그인 켜기(개발자 계정에서)</li>
 </ul></section>"""
 
-out = head + s1 + '\n' + sS + '\n' + sR + '\n' + s2 + '\n' + s3 + '\n' + s4 + '\n' + s5 + '\n</main></body></html>\n'
+# 맨 위 두 줄(uk 공지 12-03 밤): 회화 · 빌드 — 바뀔 때마다 TOP 을 고치고 다시 올린다
+TOP = ('회화: 다 씀 50편(L1 20 · L2 30) — 앱·서버 반영', '빌드: 12 끝 — <a href="https://apps.talkverse.uk/PIaqQ/938">https://apps.talkverse.uk/PIaqQ/938</a> (안드로이드)')
+sT = '<section><p style="font-size:1.05em;margin:2px 0"><b>' + TOP[0] + '</b></p><p style="font-size:1.05em;margin:2px 0"><b>' + TOP[1] + '</b></p></section>'
+out = head + sT + '\n' + s1 + '\n' + sS + '\n' + sR + '\n' + s2 + '\n' + s3 + '\n' + s4 + '\n' + s5 + '\n</main></body></html>\n'
 dst = f'{R}/../data/cliff/artifact/index.html'
 for x, y in (('젬마가', '바꿔쓰기 모델이'), ('젬마를 고침', '바꿔쓰기 모델을 고침'), ('젬마+Claude', '바꿔쓰기 모델을 고침'), ('젬마', '바꿔쓰기 모델'), ('Gemini가', '검수 모델이'), ('Gemini', '검수 모델'), ('Claude가', '글쓰기 모델이'), ('Claude', '글쓰기 모델')):
     out = out.replace(x, y)
