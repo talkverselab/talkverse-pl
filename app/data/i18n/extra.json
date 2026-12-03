@@ -274,5 +274,64 @@
   "fr": "FR→PL",
   "it": "IT→PL",
   "nl": "NL→PL"
+ },
+ "최상급": {
+  "en": "Superior",
+  "es": "Superior",
+  "pt": "Superior",
+  "fr": "Supérieur",
+  "it": "Superiore",
+  "de": "Höchststufe",
+  "nl": "Hoogste niveau",
+  "vi": "Cao cấp nhất",
+  "id": "Tingkat tertinggi",
+  "ms": "Tahap tertinggi",
+  "th": "ระดับสูงสุด",
+  "hi": "सर्वोच्च स्तर",
+  "km": "កម្រិតខ្ពស់បំផុត",
+  "lo": "ຂັ້ນສູງສຸດ"
+ },
+ "전설": {
+  "ja": "前舌",
+  "zh-Hant": "前舌",
+  "es": "Anterior",
+  "fr": "Antérieure",
+  "it": "Anteriore",
+  "nl": "Voor"
+ },
+ "후설": {
+  "fr": "Postérieure",
+  "it": "Posteriore",
+  "nl": "Achter"
+ },
+ "소유격": {
+  "pt": "Genitivo",
+  "fr": "Génitif",
+  "it": "Genitivo",
+  "de": "Genitiv",
+  "ja": "生格",
+  "nl": "Genitief"
+ },
+ "설치": {
+  "ja": "インストール"
+ },
+ "진행": {
+  "zh-Hant": "進度"
+ },
+ "확인": {
+  "id": "OK",
+  "ms": "OK",
+  "kk": "OK",
+  "mn": "OK"
+ },
+ "통과": {
+  "kk": "Өтті"
+ },
+ "{0}문제 중 {1}개 맞힘": {
+  "es": "{1} de {0} preguntas acertadas"
+ },
+ "{0}문제 중 {1}개 맞힘 · {2}점": {
+  "es": "{1} de {0} preguntas acertadas · {2} puntos",
+  "en": "{1} of {0} correct · {2} pts"
  }
 }
