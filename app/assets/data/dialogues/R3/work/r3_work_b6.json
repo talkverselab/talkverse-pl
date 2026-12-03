@@ -497,5 +497,6 @@
   }
  ],
  "region": "Mazury",
- "variant": "pl_PL"
+ "variant": "pl_PL",
+ "free": false
 }

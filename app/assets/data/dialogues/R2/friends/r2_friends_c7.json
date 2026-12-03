@@ -247,5 +247,6 @@
    "ui": "bubble",
    "lemmas": []
   }
- ]
+ ],
+ "free": false
 }

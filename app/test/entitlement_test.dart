@@ -23,8 +23,11 @@ void main() {
   test('이용권 없음: 1단계 열림, 2단계 잠김, 문법 3스텝·언어감각 S6 부터 잠김', () {
     expect(Entitlement.stageLocked(1), isFalse);
     expect(Entitlement.stageLocked(2), isTrue);
-    expect(Entitlement.dialogueLocked('r1_b', 'R1'), isFalse);
-    expect(Entitlement.dialogueLocked('r2_c', 'R2'), isTrue);
+    expect(Entitlement.dialogueLocked('r0_a', 'R0'), isFalse); // 표시가 없으면 L0 만 무료
+    expect(Entitlement.dialogueLocked('r1_b', 'R1'), isTrue);
+    expect(Entitlement.dialogueLocked('r1_b', 'R1', true), isFalse); // 편 파일의 free 표시가 먼저
+    expect(Entitlement.dialogueLocked('r0_a', 'R0', false), isTrue);
+    expect(Entitlement.dialogueLocked('r2_c', 'R2', true), isFalse);
     expect(Entitlement.stepLocked(1), isFalse);
     expect(Entitlement.stepLocked(2), isTrue);
     expect(Entitlement.senseLevelLocked(0), isFalse);
@@ -46,12 +49,12 @@ void main() {
     expect(Entitlement.stageLocked(2), isTrue);
   });
 
-  test('JSON 값이 없으면 기본(1단계만 무료·스텝 2·언어감각 S5), 단계 JSON 이 없으면 R0·R1 무료', () {
+  test('JSON 값이 없으면 기본(1단계만 무료·스텝 2·언어감각 S5), 편 표시가 없으면 L0(R0)만 무료', () {
     final p = CurriculumCatalog.parse('{"rev":1,"stages":[{"n":1,"dialogueIds":["a"]},{"n":3,"dialogueIds":["b"]}]}')!;
     expect(p.$2.first.free, isTrue);
     expect(p.$2.last.free, isFalse);
     CurriculumCatalog.instance.reset();
-    expect(Entitlement.dialogueLocked('x', 'R1'), isFalse);
+    expect(Entitlement.dialogueLocked('x', 'R0'), isFalse);
     expect(Entitlement.dialogueLocked('y', 'R3'), isTrue);
     expect(Purchase.mergeExpiry(null, 5), 5);
     expect(Purchase.mergeExpiry(0, 5), 0);

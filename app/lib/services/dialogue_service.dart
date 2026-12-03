@@ -129,6 +129,7 @@ class Dialogue {
   final List<DialogueTurn> turns;
   final String? art;
   final String kind; // survival short long chat
+  final bool? free; // 이용권 없이 열림(편 파일의 free — 서버 원고로 바뀜). 없으면 단계로 판단
   const Dialogue({
     required this.id,
     required this.region,
@@ -142,6 +143,7 @@ class Dialogue {
     required this.turns,
     this.art,
     this.kind = 'long',
+    this.free,
   });
 
   /// 남자 이름·남자 직업(그 밖은 여자 목소리).
@@ -154,6 +156,7 @@ class Dialogue {
       region: (j['level'] as String?) ?? 'R1',
       island: j['island'] as String? ?? 'life',
       kind: j['kind'] as String? ?? 'long',
+      free: j['free'] is bool ? j['free'] as bool : null,
       title: j['title'] as String? ?? j['id'] as String,
       emoji: j['emoji'] as String? ?? '💬',
       scene: j['scene'] as String? ?? '',

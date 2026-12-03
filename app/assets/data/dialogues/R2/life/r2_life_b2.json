@@ -306,5 +306,6 @@
    "emotion": "shy",
    "lemmas": []
   }
- ]
+ ],
+ "free": false
 }

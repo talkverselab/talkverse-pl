@@ -2,7 +2,7 @@
 """화면 열람 기록의 화면 목록을 tool/usage_catalog.json 으로 내보낸다(USAGE_LOG.md §앱 5).
   python3 tools/usage_catalog_pl.py [빌드 번호]
 화면 ID 와 tier 는 앱과 같은 기준 — lib/services/usage.dart(ID) · lib/data/entitlement.dart(잠금) · assets/curriculum_pl.json.
-  회화: 편 id, 유료 = 커리큘럼에서 free 가 아닌 단계의 편. 언어감각: sense/<회 id>, 유료 = freeSenseLevels 뒤의 급.
+  회화: 편 id, 유료 = 편 파일의 free 가 아닌 편(12-03: L0 전부 · L1 절반 · L2~L4 다섯 편씩 무료). 언어감각: sense/<회 id>, 유료 = freeSenseLevels 뒤의 급.
   자주 쓰는 문장: l0/day<일차>(20문장씩), 무료.
   문법: grammar/step<번호>, 유료 = freeSteps 뒤의 스텝(내용 있는 스텝만).
 편·회차·스텝이 늘거나 무료 범위가 바뀌면 다시 내보내고 uk 세션에 알린다(올리기는 uk)."""
@@ -21,9 +21,9 @@ done = set()
 for s in cur['stages']:
     for i in s['dialogueIds']:
         if i in eps:
-            add(i, 'free' if s.get('free', s['n'] == 1) else 'pro', eps[i].get('title', i)); done.add(i)
+            add(i, 'free' if eps[i].get('free', i[:2] == 'r0') else 'pro', eps[i].get('title', i)); done.add(i)
 for i in sorted(set(eps) - done):  # 단계에 없는 편 = 앱 기본(R0·R1 무료)
-    add(i, 'free' if i[:2] in ('r0', 'r1') else 'pro', eps[i].get('title', i))
+    add(i, 'free' if eps[i].get('free', i[:2] == 'r0') else 'pro', eps[i].get('title', i))
 
 # GrammarContent.visibleSense 와 같은 기준으로 내용 없는 회·급은 뺀다
 def filled(l):

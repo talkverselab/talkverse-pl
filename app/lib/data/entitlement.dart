@@ -6,7 +6,7 @@ import '../services/curriculum_catalog.dart';
 import '../screens/paywall_screen.dart';
 
 /// 무료/유료 구분 — PAYWALL_SPEC(uk 11-23, 사용자 「1 2 모두 진행」).
-/// 무료 = 커리큘럼·회화 1단계(R0·R1), 글자·발음·단어 기본, 문법 앞 [CurriculumCatalog.freeSteps] 스텝, 언어감각 앞 [CurriculumCatalog.freeSenseLevels] 급.
+/// 무료 = 회화 L0 전부 · L1 절반 · L2~L4 다섯 편씩(편 파일의 free, 12-03 전 언어 공통), 커리큘럼 1단계, 글자·발음·단어 기본, 문법 앞 [CurriculumCatalog.freeSteps] 스텝, 언어감각 앞 [CurriculumCatalog.freeSenseLevels] 급.
 /// 유료 = 2단계 이상(커리큘럼·회화), 문법 그 뒤 스텝, 언어감각 그 뒤 급, (켜지면) 맞춤 회화. 경계 값은 커리큘럼 JSON(서버)이 준다.
 /// `premium` = Talkverse 계정 이용권(lang 'pl') OR 이 기기에서 산·복원한 lang_pl_*·all_* (스토어).
 /// 잠긴 곳은 숨기지 않고 자물쇠 → 결제 화면.
@@ -22,8 +22,8 @@ class Entitlement {
   /// 옛 L1 회화 탭(7편, R1 수준 = 1단계)은 무료.
   static bool episodeLocked(int index1) => false;
 
-  /// 회화 편 — 무료 단계에 없으면 잠금.
-  static bool dialogueLocked(String id, String region) => _lock && !CurriculumCatalog.instance.dialogueFree(id, region);
+  /// 회화 편 — 편 파일의 free 표시가 있으면 그대로(12-03: L0 전부 · L1 절반 · L2~L4 다섯 편씩), 없으면 L0(R0)만 무료.
+  static bool dialogueLocked(String id, String region, [bool? free]) => _lock && !(free ?? region == 'R0');
 
   /// 커리큘럼 단계(n) — 단계 JSON 의 free.
   static bool stageLocked(int n) {

@@ -127,47 +127,47 @@
   },
   {
    "page": "r1_friends_a6",
-   "tier": "free",
+   "tier": "pro",
    "title": "작은 모자 착각"
   },
   {
    "page": "r1_friends_b1",
-   "tier": "free",
+   "tier": "pro",
    "title": "멀쩡한 카메라"
   },
   {
    "page": "r1_friends_b2",
-   "tier": "free",
+   "tier": "pro",
    "title": "크라쿠프 최고의 피에로기는 할머니 집"
   },
   {
    "page": "r1_friends_b3",
-   "tier": "free",
+   "tier": "pro",
    "title": "그림 걸다 벽 뚫린 날"
   },
   {
    "page": "r1_friends_b4",
-   "tier": "free",
+   "tier": "pro",
    "title": "눈덩이 맞고 사과"
   },
   {
    "page": "r1_friends_b5",
-   "tier": "free",
+   "tier": "pro",
    "title": "배불러 = 지긋지긋해"
   },
   {
    "page": "r1_friends_c1",
-   "tier": "free",
+   "tier": "pro",
    "title": "커피 단톡에 할머니 난입"
   },
   {
    "page": "r1_friends_c2",
-   "tier": "free",
+   "tier": "pro",
    "title": "세탁실 양말 실종"
   },
   {
    "page": "r1_friends_c3",
-   "tier": "free",
+   "tier": "pro",
    "title": "엘리베이터 갇힘"
   },
   {
@@ -197,37 +197,37 @@
   },
   {
    "page": "r1_life_b2",
-   "tier": "free",
+   "tier": "pro",
    "title": "야쿠프가 누구야"
   },
   {
    "page": "r1_life_b3",
-   "tier": "free",
+   "tier": "pro",
    "title": "내가 고칠게"
   },
   {
    "page": "r1_life_b4",
-   "tier": "free",
+   "tier": "pro",
    "title": "계단의 손님"
   },
   {
    "page": "r1_life_c1",
-   "tier": "free",
+   "tier": "pro",
    "title": "엄마한테 보낼 말"
   },
   {
    "page": "r1_life_c2",
-   "tier": "free",
+   "tier": "pro",
    "title": "할머니의 작은 상자"
   },
   {
    "page": "r1_life_c3",
-   "tier": "free",
+   "tier": "pro",
    "title": "누가 먹었어"
   },
   {
    "page": "r1_life_c4",
-   "tier": "free",
+   "tier": "pro",
    "title": "밤 열한 시"
   },
   {
@@ -257,37 +257,37 @@
   },
   {
    "page": "r1_love_b2",
-   "tier": "free",
+   "tier": "pro",
    "title": "딱 한 장"
   },
   {
    "page": "r1_love_b3",
-   "tier": "free",
+   "tier": "pro",
    "title": "새벽 두 시 자피에칸카"
   },
   {
    "page": "r1_love_b4",
-   "tier": "free",
+   "tier": "pro",
    "title": "거울 속 그 사람"
   },
   {
    "page": "r1_love_c1",
-   "tier": "free",
+   "tier": "pro",
    "title": "자전거로 갈게"
   },
   {
    "page": "r1_love_c2",
-   "tier": "free",
+   "tier": "pro",
    "title": "카메라 프로필"
   },
   {
    "page": "r1_love_c3",
-   "tier": "free",
+   "tier": "pro",
    "title": "정전된 밤"
   },
   {
    "page": "r1_love_c4",
-   "tier": "free",
+   "tier": "pro",
    "title": "카시아가 폰을 뺏었다"
   },
   {
@@ -317,7 +317,7 @@
   },
   {
    "page": "r1_study_c2",
-   "tier": "free",
+   "tier": "pro",
    "title": "지금 어디야"
   },
   {
@@ -347,12 +347,12 @@
   },
   {
    "page": "r1_travel_c2",
-   "tier": "free",
+   "tier": "pro",
    "title": "담요 말고"
   },
   {
    "page": "r2_friends_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "쿠르키 사냥"
   },
   {
@@ -412,7 +412,7 @@
   },
   {
    "page": "r2_life_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "조금만이라면서"
   },
   {
@@ -457,7 +457,7 @@
   },
   {
    "page": "r2_love_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "빛이 좋아서"
   },
   {
@@ -517,7 +517,7 @@
   },
   {
    "page": "r2_travel_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "양 따라 지름길"
   },
   {
@@ -547,7 +547,7 @@
   },
   {
    "page": "r2_work_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "전자레인지 비고스 대소동"
   },
   {
@@ -577,7 +577,7 @@
   },
   {
    "page": "r3_culture_b2",
-   "tier": "pro",
+   "tier": "free",
    "title": "장미 다섯 송이, 조피아 다섯 명"
   },
   {
@@ -602,7 +602,7 @@
   },
   {
    "page": "r3_life_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "계단의 옷장"
   },
   {
@@ -622,7 +622,7 @@
   },
   {
    "page": "r3_survival_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "덤의 이유"
   },
   {
@@ -677,7 +677,7 @@
   },
   {
    "page": "r3_travel_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "표 두 장… 아니 다섯 장"
   },
   {
@@ -712,7 +712,7 @@
   },
   {
    "page": "r3_work_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "목요일의 도넛"
   },
   {
@@ -747,7 +747,7 @@
   },
   {
    "page": "r4_culture_a1",
-   "tier": "pro",
+   "tier": "free",
    "title": "욕조 친구 제네크"
   },
   {
