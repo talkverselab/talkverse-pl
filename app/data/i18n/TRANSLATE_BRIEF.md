@@ -18,6 +18,7 @@
 4. 용어(일관되게): 회화 = dialogue/conversation · 편 = episode · 절벽 단어 = "cliff words"(자주 쓰는 낱말 묶음 이름, 그 언어로 자연스럽게) · 절벽구간/구간 = cliff level · 언어감각 = "Language Sense" 과정 이름 · 독음/한글 독음 = pronunciation guide · 이용권 = pass · 평생 이용권 = lifetime pass · 달성률 = progress · 플래시카드 = flashcards · 문장 말하기 = speaking practice · 새 단어 = new words · 정규과정/커리큘럼 = course · 단계 = stage · 격 = (grammatical) case · 남성 화자/여성 화자 = male/female speaker.
 5. 원문이 「한국어 뜻」「한글 독음」처럼 한국어 학습자를 전제로 한 말이면 대상 언어 사용자에게 맞게 옮긴다(뜻 = meaning, 한글 독음 = pronunciation guide). 폴란드어 소리를 한글 낱자(ㅏ, ㅔ, 「우」 등)에 견준 발음 설명은 대상 언어 사용자가 알 만한 소리 설명으로 바꿔 옮긴다(한글이 남으면 안 된다). 폴란드어 낱말 뒤의 한글 독음(「złoty 즈워티」의 「즈워티」)은 빼거나 대상 언어 글자로 소리를 적는다.
 5-1. 「한국어와 비교」처럼 폴란드어를 한국어에 견준 내용의 제목은 「Comparison with Korean」 뜻 그대로 옮긴다(대상 언어와의 비교로 바꾸지 않는다). 「c 를 내며 목청을 울린다」는 「c 소리에 목청 울림을 더한 소리(= dz)」라는 뜻이다.
+5-2. 한 글자 항목 「월」「화」「수」「목」「금」「토」「일」은 요일 약자(월요일~일요일)다 — 대상 언어의 요일 약자로(Mon·Tue…). 앱 이름 「폴란드어유니버스」는 영어권이면 Polish Universe, 그 밖에는 대상 언어로 「폴란드어」에 Universe 를 붙인 꼴.
 6. 가격의 「원」은 그대로 KRW 로(₩ 또는 won).
 7. **번역하지 않는 것(값 "")**: 개발용 기록 문구 — 영문 식별자와 쌍점으로 시작하는 것(`ContentSync: …`, `CustomScript: …`, `ScriptSync: …`, `Achievement: …`, `ArtService: …` 등)·파일 경로·정규식 조각(`(?<!…`, `[가-힣]` 등)·낱말 하나만 든 한국어 예시 데이터처럼 화면에 안 나오는 것이 분명한 항목. 애매하면 번역한다.
 8. 한국어 예문·뜻풀이처럼 보이는 문장은 뜻을 살려 대상 언어로 옮긴다(학습자가 읽는 뜻풀이다).

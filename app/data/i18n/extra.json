@@ -21,5 +21,89 @@
   "fr": "Touchez pour modifier",
   "it": "Tocca per cambiare",
   "nl": "Tik om te wijzigen"
+ },
+ "월": {
+  "en": "Mon",
+  "ja": "月",
+  "zh-Hant": "一",
+  "es": "L",
+  "id": "Sen",
+  "ms": "Isn",
+  "vi": "T2",
+  "th": "จ.",
+  "fil": "Lun",
+  "my": "လာ"
+ },
+ "화": {
+  "en": "Tue",
+  "ja": "火",
+  "zh-Hant": "二",
+  "es": "M",
+  "id": "Sel",
+  "ms": "Sel",
+  "vi": "T3",
+  "th": "อ.",
+  "fil": "Mar",
+  "my": "ဂါ"
+ },
+ "수": {
+  "en": "Wed",
+  "ja": "水",
+  "zh-Hant": "三",
+  "es": "X",
+  "id": "Rab",
+  "ms": "Rab",
+  "vi": "T4",
+  "th": "พ.",
+  "fil": "Miy",
+  "my": "ဟူး"
+ },
+ "목": {
+  "en": "Thu",
+  "ja": "木",
+  "zh-Hant": "四",
+  "es": "J",
+  "id": "Kam",
+  "ms": "Kha",
+  "vi": "T5",
+  "th": "พฤ.",
+  "fil": "Huw",
+  "my": "ကြာ"
+ },
+ "금": {
+  "en": "Fri",
+  "ja": "金",
+  "zh-Hant": "五",
+  "es": "V",
+  "id": "Jum",
+  "ms": "Jum",
+  "vi": "T6",
+  "th": "ศ.",
+  "fil": "Biy",
+  "my": "သော"
+ },
+ "토": {
+  "en": "Sat",
+  "ja": "土",
+  "zh-Hant": "六",
+  "es": "S",
+  "id": "Sab",
+  "ms": "Sab",
+  "vi": "T7",
+  "th": "ส.",
+  "fil": "Sab",
+  "my": "နေ"
+ },
+ "일": {
+  "en": "Sun",
+  "ja": "日",
+  "zh-Hant": "日",
+  "es": "D",
+  "id": "Min",
+  "ms": "Aha",
+  "vi": "CN",
+  "th": "อา.",
+  "fil": "Lin",
+  "my": "နွေ"
  }
 }
