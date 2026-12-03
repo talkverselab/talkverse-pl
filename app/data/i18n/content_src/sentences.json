@@ -1,0 +1,830 @@
+[
+{
+"ko": "네.",
+"pl": "Tak."
+},
+{
+"ko": "아니요.",
+"pl": "Nie."
+},
+{
+"ko": "좋아요. / 알겠어요.",
+"pl": "Dobrze."
+},
+{
+"ko": "감사합니다.",
+"pl": "Dziękuję."
+},
+{
+"ko": "정말 감사합니다.",
+"pl": "Dziękuję bardzo."
+},
+{
+"ko": "여기요. / 천만에요. / 부탁해요.",
+"pl": "Proszę."
+},
+{
+"ko": "죄송합니다. / 실례합니다.",
+"pl": "Przepraszam."
+},
+{
+"ko": "안녕하세요.",
+"pl": "Dzień dobry."
+},
+{
+"ko": "안녕! (만날 때·헤어질 때)",
+"pl": "Cześć!"
+},
+{
+"ko": "몰라요.",
+"pl": "Nie wiem."
+},
+{
+"ko": "알아요.",
+"pl": "Wiem."
+},
+{
+"ko": "그래, 알았어.",
+"pl": "No dobra."
+},
+{
+"ko": "이게 뭐예요?",
+"pl": "Co to jest?"
+},
+{
+"ko": "이 사람 누구예요?",
+"pl": "Kto to jest?"
+},
+{
+"ko": "어디야?",
+"pl": "Gdzie jesteś?"
+},
+{
+"ko": "나 여기 있어.",
+"pl": "Jestem tutaj."
+},
+{
+"ko": "나 집에 있어.",
+"pl": "Jestem w domu."
+},
+{
+"ko": "다 괜찮아?",
+"pl": "Wszystko w porządku?"
+},
+{
+"ko": "괜찮아요, 별일 아니에요.",
+"pl": "Nic się nie stało."
+},
+{
+"ko": "정말?",
+"pl": "Naprawdę?"
+},
+{
+"ko": "시간 있어.",
+"pl": "Mam czas."
+},
+{
+"ko": "시간 없어.",
+"pl": "Nie mam czasu."
+},
+{
+"ko": "뭐 해?",
+"pl": "Co robisz?"
+},
+{
+"ko": "아무것도 안 해.",
+"pl": "Nic nie robię."
+},
+{
+"ko": "뭐 하고 싶어?",
+"pl": "Co chcesz robić?"
+},
+{
+"ko": "집에 가고 싶어.",
+"pl": "Chcę iść do domu."
+},
+{
+"ko": "이제 가야 해.",
+"pl": "Muszę już iść."
+},
+{
+"ko": "집에 가.",
+"pl": "Idę do domu."
+},
+{
+"ko": "어디 가?",
+"pl": "Gdzie idziesz?"
+},
+{
+"ko": "언제?",
+"pl": "Kiedy?"
+},
+{
+"ko": "지금?",
+"pl": "Teraz?"
+},
+{
+"ko": "아직 아니야.",
+"pl": "Jeszcze nie."
+},
+{
+"ko": "이제는 아니야.",
+"pl": "Już nie."
+},
+{
+"ko": "아마도.",
+"pl": "Może."
+},
+{
+"ko": "그럴 수도 있고 아닐 수도 있어.",
+"pl": "Może tak, może nie."
+},
+{
+"ko": "그렇게 생각해.",
+"pl": "Tak myślę."
+},
+{
+"ko": "난 그렇게 생각 안 해.",
+"pl": "Ja tak nie myślę."
+},
+{
+"ko": "그거 어떻게 생각해?",
+"pl": "Co o tym myślisz?"
+},
+{
+"ko": "맞아, 사실이야.",
+"pl": "To prawda."
+},
+{
+"ko": "사실이 아니야.",
+"pl": "To nieprawda."
+},
+{
+"ko": "어떻게 지내?",
+"pl": "Jak się masz?"
+},
+{
+"ko": "아주 잘 지내, 너는?",
+"pl": "Bardzo dobrze, a ty?"
+},
+{
+"ko": "넌 요즘 어때?",
+"pl": "Co u ciebie?"
+},
+{
+"ko": "별일 없어.",
+"pl": "Nic nowego."
+},
+{
+"ko": "이름이 뭐야?",
+"pl": "Jak masz na imię?"
+},
+{
+"ko": "저는 여기 사람이 아니에요.",
+"pl": "Nie jestem stąd."
+},
+{
+"ko": "넌 누구야?",
+"pl": "Kim jesteś?"
+},
+{
+"ko": "그 사람 알아?",
+"pl": "Znasz go?"
+},
+{
+"ko": "그 사람 몰라.",
+"pl": "Nie znam go."
+},
+{
+"ko": "그 여자 아주 잘 알아.",
+"pl": "Znam ją bardzo dobrze."
+},
+{
+"ko": "여기가 내 집이야.",
+"pl": "To mój dom."
+},
+{
+"ko": "이거 내 거야.",
+"pl": "To jest moje."
+},
+{
+"ko": "이거 네 거야?",
+"pl": "To twoje?"
+},
+{
+"ko": "내 거 아니야.",
+"pl": "To nie moje."
+},
+{
+"ko": "그게 사실이에요?",
+"pl": "Czy to prawda?"
+},
+{
+"ko": "선생님은 그걸 아세요?",
+"pl": "Czy pan to wie?"
+},
+{
+"ko": "폴란드어 해?",
+"pl": "Mówisz po polsku?"
+},
+{
+"ko": "폴란드어 잘 못해요.",
+"pl": "Nie mówię dobrze po polsku."
+},
+{
+"ko": "그게 무슨 뜻이에요?",
+"pl": "Co to znaczy?"
+},
+{
+"ko": "이걸 어떻게 말해요?",
+"pl": "Jak to powiedzieć?"
+},
+{
+"ko": "말해 줘.",
+"pl": "Powiedz mi."
+},
+{
+"ko": "뭐라고?",
+"pl": "Co mówisz?"
+},
+{
+"ko": "난 아무 말도 안 했어.",
+"pl": "Nic nie mówiłem."
+},
+{
+"ko": "이미 말했잖아.",
+"pl": "Już ci mówiłem."
+},
+{
+"ko": "뭐 하나 말해 줄게.",
+"pl": "Powiem ci coś."
+},
+{
+"ko": "뭐 좀 말해도 돼?",
+"pl": "Mogę coś powiedzieć?"
+},
+{
+"ko": "뭐라고 말해야 할지 모르겠어.",
+"pl": "Nie wiem, co powiedzieć."
+},
+{
+"ko": "이게 뭔지 알아?",
+"pl": "Wiesz, co to jest?"
+},
+{
+"ko": "그 사람 어디 있는지 알아?",
+"pl": "Wiesz, gdzie on jest?"
+},
+{
+"ko": "그게 어디 있는지 몰라.",
+"pl": "Nie wiem, gdzie to jest."
+},
+{
+"ko": "왜인지 몰라.",
+"pl": "Nie wiem, dlaczego."
+},
+{
+"ko": "왜 안 돼? / 안 될 거 없지.",
+"pl": "Dlaczego nie?"
+},
+{
+"ko": "왜 그렇게 생각해?",
+"pl": "Dlaczego tak myślisz?"
+},
+{
+"ko": "그냥.",
+"pl": "Bo tak."
+},
+{
+"ko": "하기 싫으니까.",
+"pl": "Bo nie chcę."
+},
+{
+"ko": "그게 사실이라는 걸 알아.",
+"pl": "Wiem, że to prawda."
+},
+{
+"ko": "그런 것 같아.",
+"pl": "Myślę, że tak."
+},
+{
+"ko": "아닌 것 같아.",
+"pl": "Myślę, że nie."
+},
+{
+"ko": "네 말이 맞아.",
+"pl": "Masz rację."
+},
+{
+"ko": "확실하지 않아.",
+"pl": "Nie jestem pewien."
+},
+{
+"ko": "해도 돼요?",
+"pl": "Mogę?"
+},
+{
+"ko": "나 좀 도와줄래?",
+"pl": "Możesz mi pomóc?"
+},
+{
+"ko": "못 해. / 안 돼.",
+"pl": "Nie mogę."
+},
+{
+"ko": "지금은 안 돼.",
+"pl": "Nie mogę teraz."
+},
+{
+"ko": "이제 가도 돼?",
+"pl": "Możemy już iść?"
+},
+{
+"ko": "너 이거 꼭 봐야 해.",
+"pl": "Musisz to zobaczyć."
+},
+{
+"ko": "이거 해야 해.",
+"pl": "Muszę to zrobić."
+},
+{
+"ko": "그거 안 해도 돼.",
+"pl": "Nie musisz tego robić."
+},
+{
+"ko": "내가 뭘 해야 해?",
+"pl": "Co mam zrobić?"
+},
+{
+"ko": "이제 우리 어떻게 하지?",
+"pl": "Co teraz zrobimy?"
+},
+{
+"ko": "내가 할게.",
+"pl": "Zrobię to."
+},
+{
+"ko": "나 혼자 할게.",
+"pl": "Zrobię to sam."
+},
+{
+"ko": "이미 했어.",
+"pl": "Już to zrobiłem."
+},
+{
+"ko": "너 뭐 하는 거야?",
+"pl": "Co ty robisz?"
+},
+{
+"ko": "그거 줘.",
+"pl": "Daj mi to."
+},
+{
+"ko": "하루만 더 줘.",
+"pl": "Daj mi jeszcze jeden dzień."
+},
+{
+"ko": "알려 줄게.",
+"pl": "Dam ci znać."
+},
+{
+"ko": "그만해. / 됐어.",
+"pl": "Daj spokój."
+},
+{
+"ko": "이리 와.",
+"pl": "Chodź tutaj."
+},
+{
+"ko": "가자.",
+"pl": "Chodźmy."
+},
+{
+"ko": "나랑 같이 가자.",
+"pl": "Chodź ze mną."
+},
+{
+"ko": "우리랑 갈래?",
+"pl": "Idziesz z nami?"
+},
+{
+"ko": "너랑 같이 갈게.",
+"pl": "Idę z tobą."
+},
+{
+"ko": "여기 있어.",
+"pl": "Zostań tutaj."
+},
+{
+"ko": "집에 있을게.",
+"pl": "Zostanę w domu."
+},
+{
+"ko": "나랑 있어 줘.",
+"pl": "Zostań ze mną."
+},
+{
+"ko": "멈춰!",
+"pl": "Stój!"
+},
+{
+"ko": "무슨 일 있었어?",
+"pl": "Co się stało?"
+},
+{
+"ko": "무슨 일이야?",
+"pl": "Co się dzieje?"
+},
+{
+"ko": "저거 보여?",
+"pl": "Widzisz to?"
+},
+{
+"ko": "아무것도 안 보여.",
+"pl": "Nic nie widzę."
+},
+{
+"ko": "그 사람 안 보여.",
+"pl": "Nie widzę go."
+},
+{
+"ko": "두고 보자.",
+"pl": "Zobaczymy."
+},
+{
+"ko": "또 봐요.",
+"pl": "Do zobaczenia."
+},
+{
+"ko": "안녕히 가세요. / 안녕히 계세요.",
+"pl": "Do widzenia."
+},
+{
+"ko": "봐, 나 이거 있어.",
+"pl": "Zobacz, co mam."
+},
+{
+"ko": "너를 만나고 싶어.",
+"pl": "Chcę cię zobaczyć."
+},
+{
+"ko": "만나서 반가워.",
+"pl": "Miło cię widzieć."
+},
+{
+"ko": "찾았어.",
+"pl": "Znalazłem to."
+},
+{
+"ko": "그걸 못 찾겠어.",
+"pl": "Nie mogę tego znaleźć."
+},
+{
+"ko": "사랑해.",
+"pl": "Kocham cię."
+},
+{
+"ko": "나도 사랑해.",
+"pl": "Ja też cię kocham."
+},
+{
+"ko": "나도.",
+"pl": "Ja też."
+},
+{
+"ko": "나도 아니야.",
+"pl": "Ja też nie."
+},
+{
+"ko": "너와 나.",
+"pl": "Ty i ja."
+},
+{
+"ko": "정말 미안해.",
+"pl": "Bardzo cię przepraszam."
+},
+{
+"ko": "그건 미안해.",
+"pl": "Przepraszam za to."
+},
+{
+"ko": "다 고마워.",
+"pl": "Dziękuję za wszystko."
+},
+{
+"ko": "천만에요.",
+"pl": "Nie ma za co."
+},
+{
+"ko": "여기 있어요. / 천만에요.",
+"pl": "Proszę bardzo."
+},
+{
+"ko": "저기요! (남자분께)",
+"pl": "Proszę pana!"
+},
+{
+"ko": "저기요! (여자분께)",
+"pl": "Proszę pani!"
+},
+{
+"ko": "네가 필요해.",
+"pl": "Potrzebuję cię."
+},
+{
+"ko": "뭐가 필요해?",
+"pl": "Czego potrzebujesz?"
+},
+{
+"ko": "그건 필요 없어.",
+"pl": "Nie potrzebuję tego."
+},
+{
+"ko": "이틀 더 필요해.",
+"pl": "Potrzebuję jeszcze dwóch dni."
+},
+{
+"ko": "아이가 둘 있어요.",
+"pl": "Mam dwoje dzieci."
+},
+{
+"ko": "아직 애잖아.",
+"pl": "To jeszcze dziecko."
+},
+{
+"ko": "좋은 사람이야.",
+"pl": "To dobry człowiek."
+},
+{
+"ko": "넌 좋은 사람이야.",
+"pl": "Jesteś dobrym człowiekiem."
+},
+{
+"ko": "그 사람 어때?",
+"pl": "Jaki on jest?"
+},
+{
+"ko": "너랑 똑같아.",
+"pl": "Taki sam jak ty."
+},
+{
+"ko": "그건 같은 게 아니야.",
+"pl": "To nie to samo."
+},
+{
+"ko": "그건 다른 거야.",
+"pl": "To coś innego."
+},
+{
+"ko": "이젠 다른 사람이야.",
+"pl": "To już inny człowiek."
+},
+{
+"ko": "어떤 사람이 여기 왔었어.",
+"pl": "Jakiś człowiek tu był."
+},
+{
+"ko": "어느 거야?",
+"pl": "Który to?"
+},
+{
+"ko": "이거 아니면 저거?",
+"pl": "Ten czy tamten?"
+},
+{
+"ko": "내가 말했던 그 사람이야.",
+"pl": "To ten człowiek, o którym mówiłem."
+},
+{
+"ko": "어떤 사람이야?",
+"pl": "Co to za człowiek?"
+},
+{
+"ko": "누구세요?",
+"pl": "Kto tam?"
+},
+{
+"ko": "누가 그랬어?",
+"pl": "Kto to zrobił?"
+},
+{
+"ko": "내가 아니야.",
+"pl": "To nie ja."
+},
+{
+"ko": "그가 한 거야.",
+"pl": "To on to zrobił."
+},
+{
+"ko": "그에게 그걸 말해.",
+"pl": "Powiedz mu to."
+},
+{
+"ko": "그에게 시간을 줘.",
+"pl": "Daj mu czas."
+},
+{
+"ko": "그녀에게 그걸 줘.",
+"pl": "Daj jej to."
+},
+{
+"ko": "그녀의 집이야.",
+"pl": "To jej dom."
+},
+{
+"ko": "우리 집이야.",
+"pl": "To nasz dom."
+},
+{
+"ko": "너희 어디야?",
+"pl": "Gdzie wy jesteście?"
+},
+{
+"ko": "우리도 거기 가.",
+"pl": "My też tam idziemy."
+},
+{
+"ko": "거기 한 번 가 봤어.",
+"pl": "Byłem tam raz."
+},
+{
+"ko": "거기 한 번도 안 가 봤어.",
+"pl": "Nigdy tam nie byłem."
+},
+{
+"ko": "한 번 더 부탁해요.",
+"pl": "Jeszcze raz, proszę."
+},
+{
+"ko": "딱 한 번만.",
+"pl": "Tylko raz."
+},
+{
+"ko": "너뿐이야.",
+"pl": "Tylko ty."
+},
+{
+"ko": "응, 근데 지금은 말고.",
+"pl": "Tak, ale nie teraz."
+},
+{
+"ko": "어떻게 고마워해야 할지도 모르겠어.",
+"pl": "Nawet nie wiem, jak ci dziękować."
+},
+{
+"ko": "그건 생각도 하지 마.",
+"pl": "Nawet o tym nie myśl."
+},
+{
+"ko": "다시는 안 해.",
+"pl": "Nigdy więcej."
+},
+{
+"ko": "하루 종일 집에 있어.",
+"pl": "Cały dzień jestem w domu."
+},
+{
+"ko": "계속 네 생각해.",
+"pl": "Cały czas o tobie myślę."
+},
+{
+"ko": "일 년 내내.",
+"pl": "Przez cały rok."
+},
+{
+"ko": "여기 온 지 일 년 됐어요.",
+"pl": "Jestem tu od roku."
+},
+{
+"ko": "언제부터?",
+"pl": "Od kiedy?"
+},
+{
+"ko": "언제까지?",
+"pl": "Do kiedy?"
+},
+{
+"ko": "이틀 뒤에.",
+"pl": "Za dwa dni."
+},
+{
+"ko": "좋은 하루였어.",
+"pl": "To był dobry dzień."
+},
+{
+"ko": "좋은 하루 보내요!",
+"pl": "Miłego dnia!"
+},
+{
+"ko": "이제 시간 됐어.",
+"pl": "Już czas."
+},
+{
+"ko": "어렸을 때 나도 그렇게 생각했어.",
+"pl": "Gdy byłem dzieckiem, też tak myślałem."
+},
+{
+"ko": "원하면 있어도 돼.",
+"pl": "Jeśli chcesz, możesz zostać."
+},
+{
+"ko": "지금 아니면 언제?",
+"pl": "Jeśli nie teraz, to kiedy?"
+},
+{
+"ko": "그래서 이제 어쩌지?",
+"pl": "Więc co teraz?"
+},
+{
+"ko": "다 잘됐으면 좋겠어.",
+"pl": "Chcę, żeby wszystko było dobrze."
+},
+{
+"ko": "말하고 싶은 게 있어요.",
+"pl": "Chciałbym coś powiedzieć."
+},
+{
+"ko": "그러면 좋겠다.",
+"pl": "Dobrze by było."
+},
+{
+"ko": "이제 가 봐야겠어.",
+"pl": "Powinienem już iść."
+},
+{
+"ko": "이러면 안 되는데.",
+"pl": "Nie powinno tak być."
+},
+{
+"ko": "다들 알아.",
+"pl": "Wszyscy to wiedzą."
+},
+{
+"ko": "다들 그렇게 말해.",
+"pl": "Wszyscy tak mówią."
+},
+{
+"ko": "이거 너 주려고.",
+"pl": "To dla ciebie."
+},
+{
+"ko": "나 주는 거야?",
+"pl": "To dla mnie?"
+},
+{
+"ko": "나를 위해 하는 거야.",
+"pl": "Robię to dla siebie."
+},
+{
+"ko": "나도 모르겠어.",
+"pl": "Sam nie wiem."
+},
+{
+"ko": "네 얘기나 해.",
+"pl": "Mów za siebie."
+},
+{
+"ko": "내 집이 있어.",
+"pl": "Mam swój dom."
+},
+{
+"ko": "내 방식대로 살고 싶어.",
+"pl": "Chcę żyć po swojemu."
+},
+{
+"ko": "이렇게는 못 살아.",
+"pl": "Tak się nie da żyć."
+},
+{
+"ko": "내 눈을 봐.",
+"pl": "Spójrz mi w oczy."
+},
+{
+"ko": "맙소사!",
+"pl": "O Boże!"
+},
+{
+"ko": "다행이다.",
+"pl": "Dzięki Bogu."
+},
+{
+"ko": "엄마한테 죽었다.",
+"pl": "Mama mnie zabije."
+},
+{
+"ko": "이해가 안 돼요.",
+"pl": "Nie rozumiem."
+},
+{
+"ko": "문제없어. / 괜찮아.",
+"pl": "Nie ma sprawy."
+},
+{
+"ko": "나중에 봐.",
+"pl": "Na razie."
+},
+{
+"ko": "잘 자요.",
+"pl": "Dobranoc."
+}
+]

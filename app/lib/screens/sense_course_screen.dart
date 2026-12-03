@@ -340,6 +340,7 @@ final _kMark = RegExp(r'\{([^|}]+)\|(\d+)\}');
 String plainMarked(String s) => s.replaceAllMapped(_kMark, (m) => m.group(1)!);
 
 List<InlineSpan> markedSpans(String s, TextStyle base) {
+  s = tr(s); // 번역 언어에서는 뜻풀이 번역으로(번역문에 표시가 없으면 색 없이 나온다)
   final out = <InlineSpan>[];
   var i = 0;
   for (final m in _kMark.allMatches(s)) {

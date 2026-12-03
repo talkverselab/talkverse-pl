@@ -1,0 +1,696 @@
+[
+{
+"ko": "회화 · 첫 만남"
+},
+{
+"ko": "첫 만남"
+},
+{
+"ko": "안녕! 네가 민수지, 맞지?",
+"pl": "Cześć! Ty jesteś Minsu, prawda?"
+},
+{
+"ko": "응, 나야. 반가워, 카시아.",
+"pl": "Tak, to ja. Miło mi, Kasia."
+},
+{
+"ko": "나도. 어디서 왔어?",
+"pl": "Mnie też. Skąd jesteś?"
+},
+{
+"ko": "멋지다! 폴란드어 잘하네.",
+"pl": "Super! Mówisz dobrze po polsku."
+},
+{
+"ko": "고마워, 근데 배운 지 겨우 석 달이야.",
+"pl": "Dziękuję, ale uczę się dopiero trzy miesiące."
+},
+{
+"ko": "석 달? 3년인 줄 알았어!",
+"pl": "Trzy miesiące? Myślałam, że trzy lata!"
+},
+{
+"ko": "에이, 뭘! 그래도 정말 고마워.",
+"pl": "No co ty! Ale dziękuję bardzo."
+},
+{
+"ko": "회화 · 시장"
+},
+{
+"ko": "시장"
+},
+{
+"ko": "안녕하세요. 이 사과 얼마예요?",
+"pl": "Dzień dobry. Ile kosztują te jabłka?"
+},
+{
+"ko": "킬로에 4즈워티요.",
+"pl": "Cztery złote za kilo."
+},
+{
+"ko": "여기요. 더 필요하세요?",
+"pl": "Proszę bardzo. Coś jeszcze?"
+},
+{
+"ko": "네, 배도요, 반 킬로.",
+"pl": "Tak, jeszcze gruszki, pół kilo."
+},
+{
+"ko": "아쉽네요. 그럼 사과만요. 얼마 드려요?",
+"pl": "Szkoda. To tylko jabłka. Ile płacę?"
+},
+{
+"ko": "8즈워티요. 감사합니다, 안녕히 가세요!",
+"pl": "Osiem złotych. Dziękuję i do widzenia!"
+},
+{
+"ko": "회화 · 카페"
+},
+{
+"ko": "카페"
+},
+{
+"ko": "안녕하세요, 뭐 드릴까요?",
+"pl": "Dzień dobry, co podać?"
+},
+{
+"ko": "큰 거요, 작은 거요?",
+"pl": "Dużą czy małą?"
+},
+{
+"ko": "작은 거요. 그리고 세르닉 하나 주세요.",
+"pl": "Małą. I jeden sernik, proszę."
+},
+{
+"ko": "죄송해요, 세르닉은 다 떨어졌어요. 샤를로트카는 있어요.",
+"pl": "Przepraszam, sernika już nie ma. Jest szarlotka."
+},
+{
+"ko": "좋아요, 그럼 샤를로트카요. 여기서 먹을게요.",
+"pl": "Dobrze, to szarlotkę. Na miejscu."
+},
+{
+"ko": "모두 18즈워티예요. 카드요, 현금이요?",
+"pl": "Razem osiemnaście złotych. Kartą czy gotówką?"
+},
+{
+"ko": "카드요. 정말 감사합니다.",
+"pl": "Kartą, proszę. Dziękuję bardzo."
+},
+{
+"ko": "회화 · 길 묻기"
+},
+{
+"ko": "길 묻기"
+},
+{
+"ko": "실례합니다, 중앙 광장이 어디예요?",
+"pl": "Przepraszam, gdzie jest Rynek Główny?"
+},
+{
+"ko": "직진하다가 왼쪽이요. 가까워요.",
+"pl": "Prosto, a potem w lewo. To blisko."
+},
+{
+"ko": "한 10분쯤요.",
+"pl": "Jakieś dziesięć minut."
+},
+{
+"ko": "트램도 거기 가요?",
+"pl": "A tramwaj tam jedzie?"
+},
+{
+"ko": "가긴 가는데... 이미 중앙 광장에 계세요. 여기예요!",
+"pl": "Jedzie, ale... pan już jest na Rynku. To tutaj!"
+},
+{
+"ko": "정말요? 정말 감사합니다!",
+"pl": "Naprawdę? Bardzo dziękuję!"
+},
+{
+"ko": "별말씀을요. 좋은 하루 보내세요!",
+"pl": "Nie ma za co. Miłego dnia!"
+},
+{
+"ko": "회화 · 식당"
+},
+{
+"ko": "식당"
+},
+{
+"ko": "안녕하세요. 두 분 자리요?",
+"pl": "Dobry wieczór. Stolik dla dwóch osób?"
+},
+{
+"ko": "아니요, 한 명이요.",
+"pl": "Nie, dla jednej osoby."
+},
+{
+"ko": "이쪽으로요. 메뉴입니다.",
+"pl": "Proszę tutaj. Oto menu."
+},
+{
+"ko": "고기 피에로기랑 물 주세요.",
+"pl": "Poproszę pierogi z mięsem i wodę."
+},
+{
+"ko": "탄산이요, 무탄산이요?",
+"pl": "Gazowaną czy niegazowaną?"
+},
+{
+"ko": "피에로기 아주 맛있어요... 저희 엄마가 만들거든요!",
+"pl": "Pierogi są bardzo dobre... bo robi je moja mama!"
+},
+{
+"ko": "하! 그럼 무조건 주문할게요.",
+"pl": "Ha! To na pewno zamawiam."
+},
+{
+"ko": "회화 · 전화·약속"
+},
+{
+"ko": "전화·약속"
+},
+{
+"ko": "카시아 안녕, 토요일에 시간 있어?",
+"pl": "Cześć Kasia, masz czas w sobotę?"
+},
+{
+"ko": "안녕! 토요일? 아마 돼. 뭐 할 계획이야?",
+"pl": "Hej! W sobotę? Chyba tak. Co planujesz?"
+},
+{
+"ko": "영화 어때? 새 폴란드 영화가 있어.",
+"pl": "Może kino? Jest nowy polski film."
+},
+{
+"ko": "좋아! 몇 시에?",
+"pl": "Chętnie! O której?"
+},
+{
+"ko": "저녁 6시에.",
+"pl": "O szóstej wieczorem."
+},
+{
+"ko": "6시... 앗, 6시엔 할머니 생신 모임이 있어!",
+"pl": "O szóstej... Ojej, o szóstej mam urodziny u babci!"
+},
+{
+"ko": "문제없어. 그럼 일요일은 어때?",
+"pl": "Nie ma problemu. To może w niedzielę?"
+},
+{
+"ko": "일요일이면 딱 좋아. 그때 봐!",
+"pl": "W niedzielę jest idealnie. Do zobaczenia!"
+},
+{
+"ko": "회화 · 집 방문"
+},
+{
+"ko": "집 방문"
+},
+{
+"ko": "들어와, 들어와! 신발은 벗어 줘.",
+"pl": "Wejdź, wejdź! Zdejmij buty, proszę."
+},
+{
+"ko": "그럼. 집 정말 예쁘다.",
+"pl": "Jasne. Masz piękne mieszkanie."
+},
+{
+"ko": "고마워. 차 마실래, 커피 마실래?",
+"pl": "Dziękuję. Chcesz herbatę czy kawę?"
+},
+{
+"ko": "차 마실게. 케이크 가져왔어.",
+"pl": "Herbatę poproszę. Przyniosłem ciasto."
+},
+{
+"ko": "오, 고마워라! 무슨 케이크야?",
+"pl": "O, jak miło! Jakie?"
+},
+{
+"ko": "세르닉... 네가 제일 좋아하는 카페 거야.",
+"pl": "Sernik... z twojej ulubionej kawiarni."
+},
+{
+"ko": "기억했어? 진짜 기억했구나!",
+"pl": "Pamiętałeś? Naprawdę pamiętałeś!"
+},
+{
+"ko": "당연하지. 맛있게 먹어!",
+"pl": "Oczywiście. Smacznego!"
+},
+{
+"ko": "인사·기본"
+},
+{
+"ko": "안녕(반말, 만날 때·헤어질 때)",
+"pl": "Cześć"
+},
+{
+"ko": "안녕하세요(낮)",
+"pl": "Dzień dobry"
+},
+{
+"ko": "안녕하세요(저녁)",
+"pl": "Dobry wieczór"
+},
+{
+"ko": "안녕히 가세요",
+"pl": "Do widzenia"
+},
+{
+"ko": "감사합니다",
+"pl": "Dziękuję"
+},
+{
+"ko": "주세요 / 여기요 / 천만에요",
+"pl": "Proszę"
+},
+{
+"ko": "실례합니다 / 죄송합니다",
+"pl": "Przepraszam"
+},
+{
+"ko": "네",
+"pl": "Tak"
+},
+{
+"ko": "아니요",
+"pl": "Nie"
+},
+{
+"ko": "좋아요 / 알겠어요",
+"pl": "Dobrze"
+},
+{
+"ko": "반가워요",
+"pl": "Miło mi"
+},
+{
+"ko": "별말씀을요",
+"pl": "Nie ma za co"
+},
+{
+"ko": "그럼 / 물론",
+"pl": "Jasne"
+},
+{
+"ko": "건배 / (재채기) 건강하세요",
+"pl": "Na zdrowie"
+},
+{
+"ko": "숫자"
+},
+{
+"ko": "즈워티(화폐)",
+"pl": "złoty"
+},
+{
+"ko": "그로시(1/100 즈워티)",
+"pl": "grosz"
+},
+{
+"ko": "음식·음료"
+},
+{
+"ko": "피에로기(만두)",
+"pl": "pierogi"
+},
+{
+"ko": "수프",
+"pl": "zupa"
+},
+{
+"ko": "주렉(호밀 발효 수프)",
+"pl": "żurek"
+},
+{
+"ko": "비고스(양배추 찜)",
+"pl": "bigos"
+},
+{
+"ko": "빵",
+"pl": "chleb"
+},
+{
+"ko": "치즈",
+"pl": "ser"
+},
+{
+"ko": "고기",
+"pl": "mięso"
+},
+{
+"ko": "닭고기",
+"pl": "kurczak"
+},
+{
+"ko": "생선",
+"pl": "ryba"
+},
+{
+"ko": "감자",
+"pl": "ziemniaki"
+},
+{
+"ko": "사과",
+"pl": "jabłko"
+},
+{
+"ko": "물",
+"pl": "woda"
+},
+{
+"ko": "커피",
+"pl": "kawa"
+},
+{
+"ko": "차",
+"pl": "herbata"
+},
+{
+"ko": "세르닉(치즈케이크)",
+"pl": "sernik"
+},
+{
+"ko": "샤를로트카(사과 파이)",
+"pl": "szarlotka"
+},
+{
+"ko": "맛있는",
+"pl": "smaczny"
+},
+{
+"ko": "맛있게 드세요!",
+"pl": "Smacznego!"
+},
+{
+"ko": "교통·이동"
+},
+{
+"ko": "트램",
+"pl": "tramwaj"
+},
+{
+"ko": "버스",
+"pl": "autobus"
+},
+{
+"ko": "기차",
+"pl": "pociąg"
+},
+{
+"ko": "택시",
+"pl": "taksówka"
+},
+{
+"ko": "공항",
+"pl": "lotnisko"
+},
+{
+"ko": "역(터미널)",
+"pl": "dworzec"
+},
+{
+"ko": "정류장",
+"pl": "przystanek"
+},
+{
+"ko": "표",
+"pl": "bilet"
+},
+{
+"ko": "직진",
+"pl": "prosto"
+},
+{
+"ko": "왼쪽으로",
+"pl": "w lewo"
+},
+{
+"ko": "오른쪽으로",
+"pl": "w prawo"
+},
+{
+"ko": "가까이",
+"pl": "blisko"
+},
+{
+"ko": "멀리",
+"pl": "daleko"
+},
+{
+"ko": "걸어서",
+"pl": "pieszo"
+},
+{
+"ko": "~가 어디예요?",
+"pl": "Gdzie jest ~?"
+},
+{
+"ko": "장소"
+},
+{
+"ko": "광장·시장",
+"pl": "rynek"
+},
+{
+"ko": "가게",
+"pl": "sklep"
+},
+{
+"ko": "호텔",
+"pl": "hotel"
+},
+{
+"ko": "교회·성당",
+"pl": "kościół"
+},
+{
+"ko": "병원",
+"pl": "szpital"
+},
+{
+"ko": "은행",
+"pl": "bank"
+},
+{
+"ko": "약국",
+"pl": "apteka"
+},
+{
+"ko": "집",
+"pl": "dom"
+},
+{
+"ko": "아파트(주거)",
+"pl": "mieszkanie"
+},
+{
+"ko": "학교",
+"pl": "szkoła"
+},
+{
+"ko": "사무실",
+"pl": "biuro"
+},
+{
+"ko": "화장실",
+"pl": "toaleta"
+},
+{
+"ko": "여기",
+"pl": "tutaj"
+},
+{
+"ko": "저기",
+"pl": "tam"
+},
+{
+"ko": "시간·요일"
+},
+{
+"ko": "아침에",
+"pl": "rano"
+},
+{
+"ko": "정오",
+"pl": "południe"
+},
+{
+"ko": "저녁에",
+"pl": "wieczorem"
+},
+{
+"ko": "밤",
+"pl": "noc"
+},
+{
+"ko": "오늘",
+"pl": "dzisiaj"
+},
+{
+"ko": "내일",
+"pl": "jutro"
+},
+{
+"ko": "어제",
+"pl": "wczoraj"
+},
+{
+"ko": "지금",
+"pl": "teraz"
+},
+{
+"ko": "시·시간",
+"pl": "godzina"
+},
+{
+"ko": "분",
+"pl": "minuta"
+},
+{
+"ko": "주",
+"pl": "tydzień"
+},
+{
+"ko": "달·월",
+"pl": "miesiąc"
+},
+{
+"ko": "년",
+"pl": "rok"
+},
+{
+"ko": "월요일",
+"pl": "poniedziałek"
+},
+{
+"ko": "토요일",
+"pl": "sobota"
+},
+{
+"ko": "일요일",
+"pl": "niedziela"
+},
+{
+"ko": "몇 시에?",
+"pl": "O której?"
+},
+{
+"ko": "쇼핑·계산"
+},
+{
+"ko": "얼마예요?",
+"pl": "Ile kosztuje?"
+},
+{
+"ko": "비싼",
+"pl": "drogi"
+},
+{
+"ko": "싼",
+"pl": "tani"
+},
+{
+"ko": "~주세요",
+"pl": "Poproszę ~"
+},
+{
+"ko": "돈",
+"pl": "pieniądze"
+},
+{
+"ko": "카드",
+"pl": "karta"
+},
+{
+"ko": "현금",
+"pl": "gotówka"
+},
+{
+"ko": "거스름돈",
+"pl": "reszta"
+},
+{
+"ko": "영수증",
+"pl": "paragon"
+},
+{
+"ko": "가방·봉투",
+"pl": "torba"
+},
+{
+"ko": "킬로",
+"pl": "kilo"
+},
+{
+"ko": "더 필요하세요?",
+"pl": "Coś jeszcze?"
+},
+{
+"ko": "그게 다예요",
+"pl": "To wszystko"
+},
+{
+"ko": "사람·가족"
+},
+{
+"ko": "엄마",
+"pl": "mama"
+},
+{
+"ko": "아빠",
+"pl": "tata"
+},
+{
+"ko": "형·오빠·남동생",
+"pl": "brat"
+},
+{
+"ko": "누나·언니·여동생",
+"pl": "siostra"
+},
+{
+"ko": "할머니",
+"pl": "babcia"
+},
+{
+"ko": "할아버지",
+"pl": "dziadek"
+},
+{
+"ko": "친구(남)",
+"pl": "przyjaciel"
+},
+{
+"ko": "친구(여)",
+"pl": "przyjaciółka"
+},
+{
+"ko": "동료·친구(남)",
+"pl": "kolega"
+},
+{
+"ko": "동료·친구(여)",
+"pl": "koleżanka"
+},
+{
+"ko": "~씨·선생님(남성 존칭)",
+"pl": "pan"
+},
+{
+"ko": "~씨·선생님(여성 존칭)",
+"pl": "pani"
+},
+{
+"ko": "아이",
+"pl": "dziecko"
+},
+{
+"ko": "사람",
+"pl": "człowiek"
+}
+]

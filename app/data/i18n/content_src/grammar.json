@@ -1,0 +1,1134 @@
+[
+{
+"ko": "회화 속 표현 포인트"
+},
+{
+"ko": "폴란드어 회화 문장에서 뽑은 표현·문법 노트"
+},
+{
+"ko": "장면별 표현"
+},
+{
+"ko": "인사·소개"
+},
+{
+"ko": "Cześć = 안녕(반말) · Dzień dobry = 안녕하세요(낮) · Dobry wieczór = 안녕하세요(저녁) / Jestem z + 소유격(z Korei) = ~에서 왔어요 / Miło mi = 반가워요 / Mówisz po polsku = 폴란드어를 해"
+},
+{
+"ko": "안녕! 반가워.",
+"pl": "Cześć! Miło mi."
+},
+{
+"ko": "한국, 서울에서 왔어.",
+"pl": "Jestem z Korei, z Seulu."
+},
+{
+"ko": "어디서 왔어?",
+"pl": "Skąd jesteś?"
+},
+{
+"ko": "폴란드어 잘하네.",
+"pl": "Mówisz dobrze po polsku."
+},
+{
+"ko": "동사 być·시간 표현"
+},
+{
+"ko": "być(이다·있다) 현재: jestem 나 · jesteś 너 · jest 그/그녀 / uczę się = 나는 배운다(재귀 się) / dopiero = 겨우·이제 막 / 기간: miesiąc 달 → trzy miesiące(2~4 는 복수형) / Myślałam(여)·Myślałem(남) = ~인 줄 알았어 — 과거형은 화자 성별에 따라 바뀐다"
+},
+{
+"ko": "배운 지 겨우 석 달이야.",
+"pl": "Uczę się dopiero trzy miesiące."
+},
+{
+"ko": "3년인 줄 알았어!(여성 화자)",
+"pl": "Myślałam, że trzy lata!"
+},
+{
+"ko": "에이, 뭘!",
+"pl": "No co ty!"
+},
+{
+"ko": "값 묻기·수량"
+},
+{
+"ko": "Ile kosztuje(단수)/kosztują(복수) = 얼마예요? / Poproszę + 대격 = ~주세요 / za kilo = 킬로당 / pół kilo = 반 킬로 / 숫자+złote(2~4)·złotych(5~) / Coś jeszcze? = 더 필요하세요? / Niestety = 아쉽게도 / Szkoda = 아쉽네요"
+},
+{
+"ko": "이 사과 얼마예요?",
+"pl": "Ile kosztują te jabłka?"
+},
+{
+"ko": "2킬로 주세요.",
+"pl": "Poproszę dwa kilo."
+},
+{
+"ko": "아쉽게도 배는 다 팔렸어요.",
+"pl": "Niestety, gruszki się skończyły."
+},
+{
+"ko": "얼마 드려요?",
+"pl": "Ile płacę?"
+},
+{
+"ko": "주문·계산"
+},
+{
+"ko": "Co podać? = 뭐 드릴까요? / Poproszę kawę z mlekiem — 주문은 명사 대격(kawa→kawę, herbata→herbatę) / Dużą czy małą? = 큰 거, 작은 거?(czy = 또는) / już nie ma = 이제 없다 / Na miejscu = 매장에서 · Na wynos = 포장 / Kartą czy gotówką? = 카드, 현금?(조격)"
+},
+{
+"ko": "우유 넣은 커피 주세요.",
+"pl": "Poproszę kawę z mlekiem."
+},
+{
+"ko": "세르닉은 다 떨어졌어요.",
+"pl": "Sernika już nie ma."
+},
+{
+"ko": "여기서 먹을게요.",
+"pl": "Na miejscu."
+},
+{
+"ko": "카드로요.",
+"pl": "Kartą, proszę."
+},
+{
+"ko": "길 묻기·방향"
+},
+{
+"ko": "Przepraszam, gdzie jest ~? = 실례합니다, ~가 어디예요? / prosto 직진 · w lewo 왼쪽 · w prawo 오른쪽 / blisko 가깝다 · daleko 멀다 / pieszo = 걸어서 / Jakieś dziesięć minut = 한 10분쯤 / pan(남)·pani(여) = 낯선 어른에게 '당신' 대신 쓰는 존칭 / Nie ma za co = 별말씀을요"
+},
+{
+"ko": "중앙 광장이 어디예요?",
+"pl": "Gdzie jest Rynek Główny?"
+},
+{
+"ko": "직진하다가 왼쪽이요.",
+"pl": "Prosto, a potem w lewo."
+},
+{
+"ko": "걸어서 몇 분이에요?",
+"pl": "Ile minut pieszo?"
+},
+{
+"ko": "별말씀을요.",
+"pl": "Nie ma za co."
+},
+{
+"ko": "식당·수 일치"
+},
+{
+"ko": "Stolik dla + 소유격 = ~명 자리(dla dwóch osób / dla jednej osoby) / pierogi z mięsem = 고기 피에로기(z + 조격) / woda gazowana 탄산수 · niegazowana 무탄산 — 주문할 땐 대격 -ą / są = (복수) ~이다 / na pewno = 꼭·분명히"
+},
+{
+"ko": "두 분 자리요?",
+"pl": "Stolik dla dwóch osób?"
+},
+{
+"ko": "고기 피에로기 주세요.",
+"pl": "Poproszę pierogi z mięsem."
+},
+{
+"ko": "무탄산으로 주세요.",
+"pl": "Niegazowaną, proszę."
+},
+{
+"ko": "그럼 꼭 주문할게요.",
+"pl": "To na pewno zamawiam."
+},
+{
+"ko": "약속·요일·시간"
+},
+{
+"ko": "Masz czas w sobotę? = 토요일에 시간 있어?(w + 대격: w sobotę · w niedzielę) / O której? = 몇 시에? → o szóstej(6시에, 서수 처격) / Może ~? = ~어때? / Chętnie = 기꺼이·좋아 / mam urodziny = 생일이야 / u babci = 할머니 댁에서 / Do zobaczenia = 또 봐"
+},
+{
+"ko": "토요일에 시간 있어?",
+"pl": "Masz czas w sobotę?"
+},
+{
+"ko": "몇 시에? — 저녁 6시에.",
+"pl": "O której? — O szóstej wieczorem."
+},
+{
+"ko": "그럼 일요일은 어때?",
+"pl": "To może w niedzielę?"
+},
+{
+"ko": "또 봐!",
+"pl": "Do zobaczenia!"
+},
+{
+"ko": "방문·과거형 성별"
+},
+{
+"ko": "Wejdź = 들어와(명령) · Zdejmij buty = 신발 벗어 / Chcesz A czy B? = A 할래, B 할래? / 과거형 어미는 화자 성별: Przyniosłem(남)·Przyniosłam(여) 가져왔어, Pamiętałeś(남에게)·Pamiętałaś(여에게) 기억했어? / twój·twoja ulubiony = 네가 제일 좋아하는 / Smacznego! = 맛있게 먹어"
+},
+{
+"ko": "들어와! 신발은 벗어 줘.",
+"pl": "Wejdź! Zdejmij buty, proszę."
+},
+{
+"ko": "케이크 가져왔어.(남성 화자)",
+"pl": "Przyniosłem ciasto."
+},
+{
+"ko": "기억했어?(남성에게)",
+"pl": "Pamiętałeś?"
+},
+{
+"ko": "맛있게 먹어!",
+"pl": "Smacznego!"
+},
+{
+"ko": "언어감각 익히기"
+},
+{
+"ko": "정규과정 · 영상 → 대화 통째로 외우기 → 참고"
+},
+{
+"ko": "「을/를」과 「없다」 (대격·생격)"
+},
+{
+"ko": "파티 장보기"
+},
+{
+"ko": "일부러 규칙을 설명하지 않았어요. 대화를 통째로 외우면 끝이 바뀌는 자리가 저절로 귀에 붙어요."
+},
+{
+"ko": "피자{를|1} 사 올래?",
+"pl": "Kupisz pizz{ę|1}?"
+},
+{
+"ko": "나",
+"pl": "Jasne. I col{ę|1} też?"
+},
+{
+"ko": "물론. 콜라{도|1} 살까?",
+"pl": "Jasne. I col{ę|1} też?"
+},
+{
+"ko": "아니, 콜라{는|2} 사지 마. 주스 있어.",
+"pl": "Nie, col{i|2} nie kupuj. Mam sok."
+},
+{
+"ko": "빵은? 빵{이|2} 없잖아.",
+"pl": "A chleb? Nie mamy chleb{a|2}."
+},
+{
+"ko": "빵이랑 치즈 사 와.",
+"pl": "Kup chleb i ser."
+},
+{
+"ko": "치즈{는|2} 안 좋아해.",
+"pl": "Ser{a|2} nie lubię."
+},
+{
+"ko": "진짜? 그럼 햄{을|1} 사.",
+"pl": "Serio? To kup szynk{ę|1}."
+},
+{
+"ko": "좋아. 목록{을|1} 써 줄래?",
+"pl": "Dobrze. Napiszesz list{ę|1}?"
+},
+{
+"ko": "볼펜{이|2} 없어.",
+"pl": "Nie mam długopis{u|2}."
+},
+{
+"ko": "알았어, 외울게. 피자, 빵, 햄!",
+"pl": "Dobra, zapamiętam. Pizza, chleb, szynka!"
+},
+{
+"ko": "-ę — -a 로 끝나는 여성 명사가 「~을/를」 자리에 오면 -a → -ę (pizza → pizzę, lista → listę)."
+},
+{
+"ko": "남성 사물 명사(chleb, ser)는 「~을/를」 자리에서도 모양이 그대로예요."
+},
+{
+"ko": "「없다·안 ~해」(nie …) 문장이면 그 자리가 생격으로 바뀌어요: 여성 -y/-i (cola → coli), 남성 -a/-u (ser → sera, długopis → długopisu)."
+},
+{
+"ko": "격 한눈에 (주격·대격·생격)"
+},
+{
+"ko": "주격  ~이/가"
+},
+{
+"ko": "문장의 주어. 사전에 실린 모양 그대로."
+},
+{
+"ko": "커피가 뜨거워요.",
+"pl": "Kawa jest gorąca."
+},
+{
+"ko": "카시아는 집에 있어요.",
+"pl": "Kasia jest w domu."
+},
+{
+"ko": "대격  ~을/를"
+},
+{
+"ko": "여성 -a → -ę. 남성 사물·중성은 그대로. 남성 사람·동물은 -a (brat → brata)."
+},
+{
+"ko": "커피를 마셔요.",
+"pl": "Piję kawę."
+},
+{
+"ko": "형(오빠)이 있어요.",
+"pl": "Mam brata."
+},
+{
+"ko": "생격  ~이 없다 / ~의"
+},
+{
+"ko": "부정문의 목적어·「없다」·수량(dużo)·「~의」. 여성 -y/-i, 남성 -a/-u."
+},
+{
+"ko": "시간이 없어요.",
+"pl": "Nie mam czasu."
+},
+{
+"ko": "이건 카시아의 집이에요.",
+"pl": "To dom Kasi."
+},
+{
+"ko": "누가 하느냐로 바뀌는 동사 (현재형)"
+},
+{
+"ko": "피에로기 만들기"
+},
+{
+"ko": "{너|1} 뭐 해?",
+"pl": "Co rob{isz|1}?"
+},
+{
+"ko": "{나|2} 책 읽어. 너는?",
+"pl": "Czyt{am|2}. A ty?"
+},
+{
+"ko": "{나|2} 점심 만들어. {너|1} 배고파?",
+"pl": "Gotuj{ę|2} obiad. Jest{eś|1} głodny?"
+},
+{
+"ko": "엄청! {너|1} 뭐 만드는데?",
+"pl": "Bardzo! Co gotuj{esz|1}?"
+},
+{
+"ko": "피에로기. 카시아랑 올라, {걔네|3}도 와.",
+"pl": "Pierogi. Kasia i Ola też przychodz{ą|3}."
+},
+{
+"ko": "좋다. {내가|2} 도와줘도 돼?",
+"pl": "Super. Mog{ę|2} pomóc?"
+},
+{
+"ko": "응. {너는|1} 양파 썰고, {나는|2} 빚을게.",
+"pl": "Tak. Ty kroi{sz|1} cebulę, ja lepi{ę|2}."
+},
+{
+"ko": "{나|2} 운다! 이 양파 무서워!",
+"pl": "Płacz{ę|2}! Ta cebula jest straszna!"
+},
+{
+"ko": "{우리|4} 다 울어. 전통이야.",
+"pl": "Wszyscy płacz{emy|4}. To tradycja."
+},
+{
+"ko": "여자애들 벌써 {왔어|3}! {너가|1} 열래?",
+"pl": "Dziewczyny już {są|3}! Otworzy{sz|1}?"
+},
+{
+"ko": "한국어는 「나·너·우리」가 바뀌어도 동사가 그대로지만, 폴란드어는 동사 끝이 주어를 알려 줘요: -ę/-am(나) · -esz/-isz/-asz(너) · -emy/-imy/-amy(우리) · -ą/-ają(그들)."
+},
+{
+"ko": "그래서 ja(나)·ty(너)를 자주 빼요 (Czytam = 나는 읽어)."
+},
+{
+"ko": "być(이다·있다): jestem · jesteś · jest · jesteśmy · jesteście · są."
+},
+{
+"ko": "현재형 끝 한눈에"
+},
+{
+"ko": "-am 꼴 (czytać 읽다)"
+},
+{
+"ko": "책을 읽어요.",
+"pl": "Czytam książkę."
+},
+{
+"ko": "그들은 신문을 읽어요.",
+"pl": "Czytają gazetę."
+},
+{
+"ko": "-ę / -esz 꼴 (pisać 쓰다)"
+},
+{
+"ko": "piszę · piszesz · pisze · piszemy · piszecie · piszą — 어간 소리가 바뀌기도 해요(s → sz)."
+},
+{
+"ko": "편지를 써요.",
+"pl": "Piszę list."
+},
+{
+"ko": "뭐 써?",
+"pl": "Co piszesz?"
+},
+{
+"ko": "-ę / -isz 꼴 (mówić 말하다)"
+},
+{
+"ko": "폴란드어로 말해요.",
+"pl": "Mówię po polsku."
+},
+{
+"ko": "한국어 할 줄 알아?",
+"pl": "Mówisz po koreańsku?"
+},
+{
+"ko": "남자냐 여자냐로 바뀌는 과거형"
+},
+{
+"ko": "어제 어디 있었어?"
+},
+{
+"ko": "쿠바, 어제 어디 {있었어|1}?",
+"pl": "Kuba, gdzie by{łeś|1} wczoraj?"
+},
+{
+"ko": "영화관에 {있었어|2}.",
+"pl": "By{łem|2} w kinie."
+},
+{
+"ko": "혼자?",
+"pl": "Sam?"
+},
+{
+"ko": "아니. 카시아랑 {갔었어|2}.",
+"pl": "Nie. By{łem|2} z Kasią."
+},
+{
+"ko": "카시아랑? 카시아가 아프다고 {했는데|3}!",
+"pl": "Z Kasią? Kasia mówi{ła|3}, że by{ła|3} chora!"
+},
+{
+"ko": "음… 아{팠|3}지. 그다음에 {나았어|3}.",
+"pl": "No… by{ła|3} chora. Potem wyzdrowia{ła|3}."
+},
+{
+"ko": "두 시간 만에?",
+"pl": "W dwie godziny?"
+},
+{
+"ko": "영화가 아주 좋{았|4}거든.",
+"pl": "Film by{ł|4} bardzo dobry."
+},
+{
+"ko": "나는 카페에서 너희를 {기다렸는데|5}!",
+"pl": "A ja czeka{łam|5} na was w kawiarni!"
+},
+{
+"ko": "미안… {깜빡했어|2}.",
+"pl": "Przepraszam… Zapomnia{łem|2}."
+},
+{
+"ko": "과거형은 말하는 사람의 성별로 끝이 달라요: 남자 「나」 -łem, 여자 「나」 -łam (byłem / byłam)."
+},
+{
+"ko": "그·그녀·그것: 남 -ł (był) · 여 -ła (była) · 중성 -ło (było)."
+},
+{
+"ko": "「너」에게 물을 때: 남 -łeś, 여 -łaś (Gdzie byłeś? / Gdzie byłaś?)."
+},
+{
+"ko": "앱의 회화도 이 규칙대로 학습자 성별에 맞춰 바꿔 보여 줘요(「나라면?」 칩)."
+},
+{
+"ko": "과거형 한눈에"
+},
+{
+"ko": "나 (남·여)"
+},
+{
+"ko": "남 -łem · 여 -łam"
+},
+{
+"ko": "(남) 피곤했어요.",
+"pl": "Byłem zmęczony."
+},
+{
+"ko": "(여) 피곤했어요.",
+"pl": "Byłam zmęczona."
+},
+{
+"ko": "그 · 그녀 · 그것"
+},
+{
+"ko": "남 -ł · 여 -ła · 중성 -ło"
+},
+{
+"ko": "그는 잤어요.",
+"pl": "On spał."
+},
+{
+"ko": "그녀는 잤어요.",
+"pl": "Ona spała."
+},
+{
+"ko": "그건 쉬웠어요.",
+"pl": "To było łatwe."
+},
+{
+"ko": "우리 · 그들"
+},
+{
+"ko": "남자가 한 명이라도 있으면 -liśmy/-li, 여자들만이면 -łyśmy/-ły"
+},
+{
+"ko": "우리는 크라쿠프에 있었어요.",
+"pl": "Byliśmy w Krakowie."
+},
+{
+"ko": "여자애들은 집에 있었어요.",
+"pl": "Dziewczyny były w domu."
+},
+{
+"ko": "「~에 있다」와 「~로 가다」 (w·na·do)"
+},
+{
+"ko": "크라쿠프에서 만나기"
+},
+{
+"ko": "너 어디야?",
+"pl": "Gdzie jesteś?"
+},
+{
+"ko": "중앙 광장{에|1} 있어.",
+"pl": "Jestem na Rynk{u|1}."
+},
+{
+"ko": "좋아! 성당 옆 카페{로|2} 가.",
+"pl": "Super! Idź do kawiarn{i|2} obok kościoła."
+},
+{
+"ko": "벌써 카페{에|1} 있어.",
+"pl": "Już jestem w kawiarn{i|1}."
+},
+{
+"ko": "진짜? 나는 집{에|1} 있어.",
+"pl": "Serio? Ja jestem w dom{u|1}."
+},
+{
+"ko": "그럼 카페{로|2} 와!",
+"pl": "To przyjdź do kawiarn{i|2}!"
+},
+{
+"ko": "알았어, 트램{으로|3} 갈게.",
+"pl": "Dobrze, jadę tramwaj{em|3}."
+},
+{
+"ko": "창가{에서|1} 기다릴게.",
+"pl": "Czekam przy okn{ie|1}."
+},
+{
+"ko": "벌써 정류장{에|1} 있어!",
+"pl": "Jestem już na przystank{u|1}!"
+},
+{
+"ko": "나는 화장실{에|2} 갈게. 금방 올게!",
+"pl": "A ja idę do toalet{y|2}. Zaraz wracam!"
+},
+{
+"ko": "「~에 있다」 = w/na + 처소격: 끝이 -e/-u/-i 로 바뀌어요 (dom → w domu, okno → przy oknie, kawiarnia → w kawiarni)."
+},
+{
+"ko": "「~로 가다」 = do + 생격 (do kawiarni, do toalety). 같은 장소라도 「있다」와 「가다」의 끝이 달라요."
+},
+{
+"ko": "w = 안에(건물·도시), na = 열린 곳·위(광장·정류장·행사)."
+},
+{
+"ko": "「~(으)로(수단)」 = 기구격 -em/-ą (tramwajem, taksówką)."
+},
+{
+"ko": "w · na · do 한눈에"
+},
+{
+"ko": "w + 처소격  ~안에"
+},
+{
+"ko": "건물·도시·나라 안."
+},
+{
+"ko": "크라쿠프에 살아요.",
+"pl": "Mieszkam w Krakowie."
+},
+{
+"ko": "회사에 있어요.",
+"pl": "Jestem w pracy."
+},
+{
+"ko": "na + 처소격  ~에(열린 곳)"
+},
+{
+"ko": "광장·역·정류장·행사."
+},
+{
+"ko": "역에 있어요.",
+"pl": "Jestem na dworcu."
+},
+{
+"ko": "광장에서 만나요.",
+"pl": "Spotkajmy się na rynku."
+},
+{
+"ko": "do + 생격  ~로"
+},
+{
+"ko": "어디로 가는지."
+},
+{
+"ko": "바르샤바에 가요.",
+"pl": "Jadę do Warszawy."
+},
+{
+"ko": "가게에 가요.",
+"pl": "Idę do sklepu."
+},
+{
+"ko": "한국어 「썼어」 하나, 폴란드어 둘 (동사의 상)"
+},
+{
+"ko": "사장님께 메일"
+},
+{
+"ko": "사장님한테 이메일 {쓰는 중이야|1}.",
+"pl": "{Piszę|1} e-mail do szefa."
+},
+{
+"ko": "오래 걸려?",
+"pl": "Długo?"
+},
+{
+"ko": "하루 종일 {썼어|1}…",
+"pl": "{Pisałem|1} cały dzień…"
+},
+{
+"ko": "그래서 {다 썼어|2}?",
+"pl": "I {napisałeś|2}?"
+},
+{
+"ko": "아니. 아직 {쓰고 있어|1}.",
+"pl": "Nie. Ciągle {piszę|1}."
+},
+{
+"ko": "줘 봐, 내가 {써 줄게|2}. 2분이면 돼.",
+"pl": "Daj, ja {napiszę|2}. Dwie minuty."
+},
+{
+"ko": "진짜? 알았어… {보냈어|2}?",
+"pl": "Serio? Dobra… {Wysłałaś|2}?"
+},
+{
+"ko": "응, {보냈어|2}. 너 내일 쉰다고 썼어.",
+"pl": "Tak, {wysłałam|2}. Napisałam, że jutro masz wolne."
+},
+{
+"ko": "뭐?! 나는 그런 메일 안 {보내|1}!",
+"pl": "Co?! Ja nie {wysyłam|1} takich maili!"
+},
+{
+"ko": "폴란드어 동사는 대개 짝이 있어요: 불완료상 = 하는 중·여러 번(pisać, wysyłać), 완료상 = 한 번에 끝냄(napisać, wysłać)."
+},
+{
+"ko": "한국어 「썼어」 하나가 pisałem(쓰긴 썼어, 계속) / napisałem(다 썼어) 둘로 나뉘어요."
+},
+{
+"ko": "완료상의 현재 모양은 미래 뜻이에요: napiszę = 다 써 줄게."
+},
+{
+"ko": "상(相) 짝 한눈에"
+},
+{
+"ko": "앞에 붙여 완료상"
+},
+{
+"ko": "많은 짝은 앞에 붙여요: pisać → napisać, robić → zrobić, czytać → przeczytać."
+},
+{
+"ko": "(남) 숙제를 다 했어요.",
+"pl": "Zrobiłem zadanie."
+},
+{
+"ko": "(여) 이 책을 다 읽었어요.",
+"pl": "Przeczytałam tę książkę."
+},
+{
+"ko": "모양이 다른 짝"
+},
+{
+"ko": "brać → wziąć(챙기다) · mówić → powiedzieć(말하다) · oglądać → obejrzeć(보다)"
+},
+{
+"ko": "사실대로 말해!",
+"pl": "Powiedz prawdę!"
+},
+{
+"ko": "(남) 우산 챙겼어요.",
+"pl": "Wziąłem parasol."
+},
+{
+"ko": "높임말 익히기 (pan·pani)"
+},
+{
+"ko": "약국에서"
+},
+{
+"ko": "안녕하세요. 두통약 {있으세요|2}?",
+"pl": "Dzień dobry. Czy {pani|1} {ma|2} coś na ból głowy?"
+},
+{
+"ko": "네. 혹시 알레르기 {있으세요|2}?",
+"pl": "Tak. Czy {pan|1} {jest|2} na coś uczulony?"
+},
+{
+"ko": "아니요, 없어요.",
+"pl": "Nie, nie jestem."
+},
+{
+"ko": "아침에 한 알씩 {드세요|3}.",
+"pl": "{Proszę|3} brać jedną tabletkę rano."
+},
+{
+"ko": "감사합니다. 얼마예요?",
+"pl": "Dziękuję. Ile płacę?"
+},
+{
+"ko": "12즐로티예요. 카드로 하{시|2}나요?",
+"pl": "Dwanaście złotych. {Płaci|2} {pan|1} kartą?"
+},
+{
+"ko": "네. 실례지만, 우체국이 어디 있는지 {아세요|2}?",
+"pl": "Tak. Przepraszam, czy {pani|1} {wie|2}, gdzie jest poczta?"
+},
+{
+"ko": "모퉁이 돌면 있어요. 아, 한국에서 {오셨어요|2}?",
+"pl": "Za rogiem. A, {pan|1} {jest|2} z Korei?"
+},
+{
+"ko": "네! 어떻게 {아셨어요|2}?",
+"pl": "Tak! Skąd {pani|1} {wie|2}?"
+},
+{
+"ko": "우리 아들이 한국 드라마를 봐요. 하루 종일요!",
+"pl": "Mój syn ogląda koreańskie seriale. Całe dnie!"
+},
+{
+"ko": "처음 보는 어른·직원에게는 ty(너) 대신 pan(남)·pani(여) — 동사는 그/그녀 모양(ma, jest, wie)을 써요."
+},
+{
+"ko": "한국어 「-(으)세요」가 하는 일을 「pan/pani + 3인칭」이 해요."
+},
+{
+"ko": "「Proszę + 동사원형」 = 정중한 부탁 (Proszę usiąść = 앉으세요)."
+},
+{
+"ko": "여럿이면 państwo (Czy państwo mają rezerwację? = 예약하셨어요?)."
+},
+{
+"ko": "높임말 한눈에"
+},
+{
+"ko": "남 pan · 여 pani · 여럿 państwo. 동사는 그/그녀/그들 모양."
+},
+{
+"ko": "(남자분께) 시장하세요?",
+"pl": "Czy pan jest głodny?"
+},
+{
+"ko": "(여자분께) 영어 하세요?",
+"pl": "Czy pani mówi po angielsku?"
+},
+{
+"ko": "Proszę + 동사원형"
+},
+{
+"ko": "정중하게 권하거나 부탁할 때."
+},
+{
+"ko": "들어오세요.",
+"pl": "Proszę wejść."
+},
+{
+"ko": "잠깐 기다려 주세요.",
+"pl": "Proszę poczekać chwilę."
+},
+{
+"ko": "부탁하고 허락받기 (명령형)"
+},
+{
+"ko": "카페 창가 자리"
+},
+{
+"ko": "실례합니다, 여기 앉아{도 돼요|1}?",
+"pl": "Przepraszam, {czy mogę|1} tu usiąść?"
+},
+{
+"ko": "네, {앉으세요|2}.",
+"pl": "Tak, {proszę|2}."
+},
+{
+"ko": "창문 열어{도 될까요|1}?",
+"pl": "{Można|1} otworzyć okno?"
+},
+{
+"ko": "안 여는 게 좋겠어요. 추워요.",
+"pl": "Lepiej nie. Jest zimno."
+},
+{
+"ko": "야! 휴대폰 좀 {줘|3}!",
+"pl": "Hej! {Daj|3} mi swój telefon!"
+},
+{
+"ko": "왜?",
+"pl": "Po co?"
+},
+{
+"ko": "창가에서 내 사진 {찍어 줘|3}.",
+"pl": "{Zrób|3} mi zdjęcie przy oknie."
+},
+{
+"ko": "좀 가만히 있어 {줄래|1}?",
+"pl": "{Możesz|1} się nie ruszać?"
+},
+{
+"ko": "{보여 줘|3}! … 아 안 돼. 한 번 더 {찍어|3}.",
+"pl": "{Pokaż|3}! … O nie. {Zrób|3} jeszcze raz."
+},
+{
+"ko": "휴대폰 {주세요|2}. 제가 두 분 찍어 드릴게요.",
+"pl": "{Proszę|2} dać mi telefon. Ja zrobię wam zdjęcie."
+},
+{
+"ko": "「~해도 돼요?」 = Czy mogę + 동사원형? / Można + 동사원형? (아무나 해도 되는지)."
+},
+{
+"ko": "「~해 줄래?」 = Możesz + 동사원형? — 친구 사이 부드러운 부탁."
+},
+{
+"ko": "친구에게 명령: daj(줘), zrób(해), pokaż(보여 줘). 정중하게는 Proszę + 동사원형."
+},
+{
+"ko": "「~하지 마」는 보통 불완료상 명령: nie ruszaj się(움직이지 마)."
+},
+{
+"ko": "명령과 허락 한눈에"
+},
+{
+"ko": "명령형 만들기"
+},
+{
+"ko": "현재 3인칭에서 끝을 떼요: robi → rób, pisze → pisz, czyta → czytaj. 「같이 ~하자」 = -my (chodźmy)."
+},
+{
+"ko": "크게 읽어.",
+"pl": "Czytaj głośno."
+},
+{
+"ko": "커피 마시러 가자!",
+"pl": "Chodźmy na kawę!"
+},
+{
+"ko": "허락 묻기"
+},
+{
+"ko": "카드로 계산해도 돼요?",
+"pl": "Czy mogę zapłacić kartą?"
+},
+{
+"ko": "여기서 사진 찍어도 돼요?",
+"pl": "Można tu robić zdjęcia?"
+},
+{
+"ko": "이유와 경험 말하기"
+},
+{
+"ko": "산에 가자고?"
+},
+{
+"ko": "자코파네 가 본 {적 있어|1}?",
+"pl": "Byłeś {kiedyś|1} w Zakopanem?"
+},
+{
+"ko": "아니, 한 번{도|1} 안 가 봤어.",
+"pl": "Nie, {nigdy|1} nie byłem."
+},
+{
+"ko": "꼭 가 봐, 거기 산이 있{거든|2}!",
+"pl": "Musisz pojechać, {bo|2} tam są góry!"
+},
+{
+"ko": "나 산 안 좋아해, 높은 데가 무섭{거든|2}.",
+"pl": "Nie lubię gór, {bo|2} boję się wysokości."
+},
+{
+"ko": "진짜? {그래서|3} 스키 안 타?",
+"pl": "Serio? {Dlatego|3} nie jeździsz na nartach?"
+},
+{
+"ko": "못 타{서|2} 안 타.",
+"pl": "Nie jeżdżę, {bo|2} nie umiem."
+},
+{
+"ko": "나도 {예전엔|1} 못 탔어.",
+"pl": "Ja też {kiedyś|1} nie umiałem."
+},
+{
+"ko": "그래서?",
+"pl": "I co?"
+},
+{
+"ko": "세 번 넘어지고 다리가 부러졌어. {그래서|3} 이제는 구운 치즈만 먹어.",
+"pl": "Spadłem trzy razy i złamałem nogę. {Dlatego|3} teraz tylko jem ser z grilla."
+},
+{
+"ko": "그거 좋은 계획이다! 자코파네 가자!",
+"pl": "To jest plan! Jedziemy do Zakopanego!"
+},
+{
+"ko": "bo = 「~거든 / ~니까」 (뒤에 이유). dlatego = 「그래서」 (앞이 이유)."
+},
+{
+"ko": "「~해 본 적 있어?」 = 과거형 + kiedyś. 「한 번도 없어」 = nigdy nie + 과거형 — 부정이 두 번 들어가도 돼요."
+},
+{
+"ko": "ponieważ(왜냐하면)는 글말, bo 는 입말."
+},
+{
+"ko": "이유와 경험 한눈에"
+},
+{
+"ko": "bo/ponieważ 뒤에 이유, dlatego 앞에 이유."
+},
+{
+"ko": "(여) 아파서 못 왔어.",
+"pl": "Nie przyszłam, bo byłam chora."
+},
+{
+"ko": "비가 와서 집에 있을게.",
+"pl": "Pada deszcz, dlatego zostaję w domu."
+},
+{
+"ko": "경험 묻기"
+},
+{
+"ko": "과거형 + kiedyś? / nigdy nie + 과거형"
+},
+{
+"ko": "(남자에게) 피에로기 먹어 본 적 있어?",
+"pl": "Jadłeś kiedyś pierogi?"
+},
+{
+"ko": "(여) 폴란드에 한 번도 안 가 봤어.",
+"pl": "Nigdy nie byłam w Polsce."
+},
+{
+"ko": "Dlaczego? 왜?"
+},
+{
+"ko": "대답은 보통 bo 로 시작해요."
+},
+{
+"ko": "왜 웃어?",
+"pl": "Dlaczego się śmiejesz?"
+},
+{
+"ko": "네가 웃기니까.",
+"pl": "Bo jesteś śmieszny."
+},
+{
+"ko": "생각과 조건 말하기"
+},
+{
+"ko": "마지막 피자 조각"
+},
+{
+"ko": "쿠바가 너 좋아하는 {것 같아|1}.",
+"pl": "{Myślę, że|1} Kuba cię lubi."
+},
+{
+"ko": "뭐? 왜 그렇게 생각해?",
+"pl": "Co? Dlaczego tak myślisz?"
+},
+{
+"ko": "맨날 너한테 피자 마지막 조각을 주잖아.",
+"pl": "Bo zawsze daje ci ostatni kawałek pizzy."
+},
+{
+"ko": "그게 사실{이면|2}, 나 충격이야.",
+"pl": "{Jeśli|2} to prawda, to jestem w szoku."
+},
+{
+"ko": "원하{면|2} 내가 물어볼게.",
+"pl": "{Jeśli|2} chcesz, zapytam go."
+},
+{
+"ko": "안 돼! 알았{더라면|3} 그 피자 안 먹었을 거야!",
+"pl": "Nie! {Gdybym|3} wiedział, nie jadłbym tej pizzy!"
+},
+{
+"ko": "쟤도 충격받은 {것 같아|1}. 우리 쳐다봐.",
+"pl": "{Myślę, że|1} on też jest w szoku. Patrzy na nas."
+},
+{
+"ko": "어떡해?",
+"pl": "Co robić?"
+},
+{
+"ko": "내가 너{라면|3}, 쟤한테 가겠어.",
+"pl": "{Gdybym|3} była tobą, poszłabym do niego."
+},
+{
+"ko": "알았어… 간다. 내가 도망치기 시작하{면|2}, 보지 마!",
+"pl": "Dobra… Idę. {Jeśli|2} zacznę uciekać, nie patrz!"
+},
+{
+"ko": "Myślę, że … = 「~인 것 같아 / ~라고 생각해」. że 뒤는 보통 문장 그대로."
+},
+{
+"ko": "jeśli(입말 jak) = 「~면」 — 정말 일어날 수 있는 일."
+},
+{
+"ko": "gdyby + -bym = 「~였다면 / ~라면(가정)」. 뒤 동사도 -łbym(남) / -łabym(여) 꼴로 바뀌어요."
+},
+{
+"ko": "생각과 조건 한눈에"
+},
+{
+"ko": "jeśli  ~면"
+},
+{
+"ko": "일어날 수 있는 일."
+},
+{
+"ko": "날씨가 좋으면 산책 가자.",
+"pl": "Jeśli będzie ładnie, pójdziemy na spacer."
+},
+{
+"ko": "원하면 와.",
+"pl": "Jak chcesz, to chodź."
+},
+{
+"ko": "gdyby  ~라면(가정)"
+},
+{
+"ko": "사실이 아닌 일. 동사 -łbym(남)·-łabym(여)."
+},
+{
+"ko": "(남) 시간이 있으면 더 공부할 텐데.",
+"pl": "Gdybym miał czas, uczyłbym się więcej."
+},
+{
+"ko": "(여) 부자라면 집을 살 텐데.",
+"pl": "Gdybym była bogata, kupiłabym dom."
+},
+{
+"ko": "chyba · może  아마"
+},
+{
+"ko": "짐작할 때."
+},
+{
+"ko": "비 오나 봐.",
+"pl": "Chyba pada."
+},
+{
+"ko": "내일은 어때?",
+"pl": "Może jutro?"
+},
+{
+"ko": "숫자 뒤에서 바뀌는 끝"
+},
+{
+"ko": "맥주 다섯 잔"
+},
+{
+"ko": "뭐 드릴까요?",
+"pl": "Co podać?"
+},
+{
+"ko": "맥주 두 {잔|1} 주세요.",
+"pl": "Dwa piw{a|1}, proszę."
+},
+{
+"ko": "잠깐. 올라, 쿠바, 마레크도 올 거야.",
+"pl": "Poczekaj. Przyjdą jeszcze Ola, Kuba i Marek."
+},
+{
+"ko": "그럼 맥주 다섯 {잔|2}?",
+"pl": "To pięć {piw|2}?"
+},
+{
+"ko": "맥주 다섯 잔이랑…?",
+"pl": "Pięć piw i…?"
+},
+{
+"ko": "그리고 피에로기 세 {접시|1}.",
+"pl": "I trzy porcj{e|1} pierogów."
+},
+{
+"ko": "세 접시요. 더 필요하신 건요?",
+"pl": "Trzy porcje. Coś jeszcze?"
+},
+{
+"ko": "그리고 마지막에 커피 다섯 {잔|2}.",
+"pl": "I pięć {kaw|2} na koniec."
+},
+{
+"ko": "맥주 한 {잔|3}, 두 {잔|1}, 다섯 {잔|2}. 셈을 잘하시네요!",
+"pl": "Jedno piw{o|3}, dwa piw{a|1}, pięć {piw|2}. Pan dobrze liczy!"
+},
+{
+"ko": "맥주랑 피에로기만 셀 줄 알아요.",
+"pl": "Liczę tylko piwa i pierogi."
+},
+{
+"ko": "1 = 사전 모양 (jedno piwo) · 2·3·4 = 복수 주격 (dwa piwa, trzy kawy) · 5 이상 = 복수 생격 (pięć piw, pięć kaw)."
+},
+{
+"ko": "22·23·24 는 2·3·4 처럼, 12·13·14 는 5 이상처럼 (dwanaście piw)."
+},
+{
+"ko": "「몇 개?」 Ile? 뒤도 생격 (Ile kaw? = 커피 몇 잔?)."
+},
+{
+"ko": "숫자와 끝 한눈에"
+},
+{
+"ko": "한국어는 단위만 붙지만 폴란드어는 숫자에 따라 명사 끝이 바뀌어요."
+},
+{
+"ko": "표 한 장 · 두 장 · 다섯 장",
+"pl": "jeden bilet · dwa bilety · pięć biletów"
+},
+{
+"ko": "커피 한 잔 · 세 잔 · 여섯 잔",
+"pl": "jedna kawa · trzy kawy · sześć kaw"
+},
+{
+"ko": "Ile?  얼마나·몇"
+},
+{
+"ko": "값·나이·개수."
+},
+{
+"ko": "표가 얼마예요?",
+"pl": "Ile kosztuje bilet?"
+},
+{
+"ko": "몇 살이야?",
+"pl": "Ile masz lat?"
+}
+]

@@ -1,6 +1,9 @@
 import 'dart:convert';
+import 'dart:io';
 
 import 'package:flutter/foundation.dart';
+import 'package:http/http.dart' as http;
+import 'package:path_provider/path_provider.dart';
 
 import '../services/script_sync.dart';
 import 'prefs.dart';
@@ -128,7 +131,7 @@ class UiLang {
     _t = t;
   }
 
-  static Future<void> _load() async {
+  static Future<void> _load({bool fetch = true}) async {
     _memo.clear();
     _s = const {};
     _t = const [];
@@ -137,7 +140,35 @@ class UiLang {
     try {
       texts.add(await ScriptSync.instance.load('i18n/$code.json'));
     } catch (_) {}
+    try {
+      final f = await _contentFile(code);
+      if (f.existsSync()) texts.add(await f.readAsString());
+    } catch (_) {}
     apply(code, texts);
+    if (fetch) _fetchContent(code).ignore();
+  }
+
+  /// 학습 자료 뜻풀이 묶음(회화 뜻·낱말 뜻·문법 설명) — 언어마다 크므로 고른 언어 것만, 서버 자리
+  /// `script/pl/i18n_content/<코드>.json` 에서 받는다. 서버 파일이 바뀌면(ETag) 다시 받아 다음 화면부터 쓴다.
+  static Future<File> _contentFile(String c) async =>
+      File('${(await getApplicationSupportDirectory()).path}/i18n_content_$c.json');
+
+  static Future<void> _fetchContent(String c) async {
+    try {
+      final p = await Prefs.getInstance();
+      final tagKey = 'i18n_content_etag_$c';
+      final f = await _contentFile(c);
+      final r = await http.get(
+        Uri.parse('${ScriptSync.root}/i18n_content/$c.json'),
+        headers: {if (f.existsSync() && p.getString(tagKey) != null) 'If-None-Match': p.getString(tagKey)!},
+      ).timeout(const Duration(seconds: 40));
+      if (r.statusCode != 200) return;
+      json.decode(utf8.decode(r.bodyBytes)); // 깨진 것은 쓰지 않는다
+      await f.writeAsBytes(r.bodyBytes, flush: true);
+      final tag = r.headers['etag'];
+      if (tag != null) await p.setString(tagKey, tag);
+      if (c == code) await _load(fetch: false); // 다음에 그리는 화면부터 쓴다(앱을 새로 그리면 하던 학습이 끊긴다)
+    } catch (_) {/* 없거나 끊기면 다음에 */}
   }
 
   /// 한국어 문장을 고른 화면 언어로. 표에 없으면 그대로.
