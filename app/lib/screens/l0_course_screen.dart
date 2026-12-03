@@ -1,9 +1,7 @@
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart' show rootBundle;
 
-import '../core/embed_env.dart';
 import '../core/l10n.dart';
 import '../core/pane.dart';
 import '../core/platform.dart';
@@ -11,6 +9,7 @@ import '../core/prefs.dart';
 import '../core/theme.dart';
 import '../services/ko_reading.dart';
 import '../services/learner_prefs.dart';
+import '../services/script_sync.dart';
 import '../services/tts_service.dart';
 import '../services/usage.dart';
 
@@ -42,7 +41,7 @@ class L0Data {
   static Future<List<L0Item>> load() async {
     final female = LearnerPrefs.isFemale;
     if (_cache == null || _cacheFemale != female) {
-      _cache = parse(await rootBundle.loadString(assetPath('assets/data/sentences/pl_l0_sentences.json')), female: female);
+      _cache = parse(await ScriptSync.instance.load('sentences/pl_l0_sentences.json'), female: female);
       _cacheFemale = female;
     }
     return _cache!;

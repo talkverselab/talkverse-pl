@@ -4,6 +4,7 @@
 // ignore_for_file: lines_longer_than_80_chars
 
 const Map<String, String> kDictEn = {
+  '건너뛰기': 'Skip',
   // 이용권·결제(2026-11-09 가격 확정)
   '1개월': '1 month',
   '1개월 · 3개월 · 1년 · 평생': '1 month · 3 months · 1 year · lifetime',
@@ -315,6 +316,7 @@ const Map<String, String> kDictEn = {
 };
 
 const Map<String, String> kDictJa = {
+  '건너뛰기': 'スキップ',
   // 이용권·결제(2026-11-09 가격 확정)
   '1개월': '1か月',
   '1개월 · 3개월 · 1년 · 평생': '1か月・3か月・1年・永久',
@@ -545,6 +547,7 @@ const Map<String, String> kDictJa = {
 };
 
 const Map<String, String> kDictZh = {
+  '건너뛰기': '跳过',
   // 이용권·결제(2026-11-09 가격 확정)
   '1개월': '1个月',
   '1개월 · 3개월 · 1년 · 평생': '1个月 · 3个月 · 1年 · 终身',
