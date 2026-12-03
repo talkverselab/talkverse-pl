@@ -1,0 +1,235 @@
+{
+ "id": "r2_friends_n01",
+ "level": "R2",
+ "island": "friends",
+ "kind": "long",
+ "title": "그 사진 속 사람",
+ "emoji": "🤝",
+ "scene": "Daria가 올린 사진에 낯선 사람이 있어 Alex가 은근히 묻는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Daria"
+ },
+ "register": "반말(친구)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "표현: O to ci chodzi · Z ciekawości · Byłeś zazdrosny?",
+ "expressions": [
+  "o to ci chodzi",
+  "z ciekawości",
+  "byłeś zazdrosny?",
+  "skąd"
+ ],
+ "inflect": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Widziałem twoje zdjęcie z wyjazdu w góry.",
+   "rd": "비지아웸 트포예 즈디엥치에 즈 비야즈두 브 구리.",
+   "ko": "산에서 찍은 사진 봤어.",
+   "note": "",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "zdjęcie",
+     "zdjąć",
+     ""
+    ]
+   ],
+   "es_f": "Widziałam twoje zdjęcie z wyjazdu w góry.",
+   "rd_f": "비지아왐 트포예 즈디엥치에 즈 비야즈두 브 구리."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "I jak? Ładne, co?",
+   "rd": "이 약? 와드네, 초?",
+   "ko": "어때? 예쁘지?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Ładne. A kto tam stoi obok ciebie?",
+   "rd": "와드네. 아 크토 탐 스토이 오복 치에비에?",
+   "ko": "예뻐. 근데 옆에 서 있는 사람은 누구야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "No tak. O to ci chodzi.",
+   "rd": "노 탁. 오 토 치 호지.",
+   "ko": "아하. 그게 궁금했구나.",
+   "note": "O to ci chodzi = 그게 궁금했구나(상대 속마음을 알아챘을 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Po prostu pytam. Z ciekawości.",
+   "rd": "포 프로스투 피탐. 스 치에카보시치.",
+   "ko": "그냥 묻는 거야. 궁금해서.",
+   "note": "Z ciekawości = 궁금해서(별뜻 없이 묻는다고 할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "To mój brat, ma na imię Piotrek.",
+   "rd": "토 무이 브라트, 마 나 이미에 피오트렉.",
+   "ko": "내 남동생이야. 이름은 피오트레크.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Brat. No, rozumiem.",
+   "rd": "브라트. 노, 로주미엠.",
+   "ko": "남동생. 그렇구나.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "rozumiem",
+     "rozumieć",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Byłeś zazdrosny?",
+   "rd": "비웨시 자즈드로스니?",
+   "ko": "질투했어?",
+   "note": "Byłeś zazdrosny? = 질투했어?(상대를 살짝 놀릴 때)",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": [],
+   "es_f": "Byłaś zazdrosna?",
+   "rd_f": "비와시 자즈드로스나?"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Ja? Skąd. Może odrobinę.",
+   "rd": "야? 스콩트. 모제 오드로비네.",
+   "ko": "내가? 무슨. 아주 조금은.",
+   "note": "Skąd = 무슨, 전혀(강하게 아니라고 할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Skąd",
+     "skąd",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "To miłe. Lubię, jak tak pytasz.",
+   "rd": "토 미웨. 루비에, 약 탁 피타슈.",
+   "ko": "기분 좋네. 네가 물어봐 주는 거 좋아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "miłe",
+     "miły",
+     ""
+    ],
+    [
+     "Lubię",
+     "lubić",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "To następnym razem jedź ze mną.",
+   "rd": "토 나스템프님 라젬 예치 제 므농.",
+   "ko": "그럼 다음엔 나랑 가.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "razem",
+     "razem",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Czekałam, aż w końcu zaproponujesz.",
+   "rd": "체카왐, 아슈 프 콘추 자프로포누예슈.",
+   "ko": "네가 말 꺼내기만 기다렸어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "free": false,
+ "src": "L2-03",
+ "written_by": "cg"
+}

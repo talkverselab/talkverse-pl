@@ -1,0 +1,149 @@
+{
+ "id": "r1_friends_n06",
+ "level": "R1",
+ "island": "friends",
+ "kind": "short",
+ "title": "연락이 늦은 이유",
+ "emoji": "🤝",
+ "scene": "하루 종일 연락이 없던 Karolina에게 Alex가 전화로 살짝 서운한 티를 낸다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Karolina"
+ },
+ "register": "반말(친구)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "표현: Żyjesz? · ciężki dzień · Głupio mi",
+ "expressions": [
+  "żyjesz?",
+  "ciężki dzień",
+  "głupio mi"
+ ],
+ "inflect": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Hej, żyjesz?",
+   "rd": "헤이, 지예슈?",
+   "ko": "야. 살아 있어?",
+   "note": "Żyjesz? = 살아 있어?(한동안 연락 없던 사람에게 장난스럽게)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Przepraszam, to był ciężki dzień.",
+   "rd": "프셰프라샴, 토 비우 치엥슈키 지엔.",
+   "ko": "미안. 힘든 하루였어.",
+   "note": "ciężki dzień = 힘든 하루(바빴다고 설명할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Czekałem na ciebie cały dzień.",
+   "rd": "체카웸 나 치에비에 차위 지엔.",
+   "ko": "하루 종일 너 기다렸어.",
+   "note": "",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad",
+   "lemmas": [],
+   "es_f": "Czekałam na ciebie cały dzień.",
+   "rd_f": "체카왐 나 치에비에 차위 지엔."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Serio? Na mnie?",
+   "rd": "세리오? 나 므니에?",
+   "ko": "정말? 나를?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "No a na kogo?",
+   "rd": "노 아 나 코고?",
+   "ko": "그럼 누구를?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Głupio mi teraz.",
+   "rd": "그우피오 미 테라스.",
+   "ko": "이제 미안해지네.",
+   "note": "Głupio mi = 민망해, 미안해(내 잘못이 머쓱할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "To jutro zadzwoń pierwsza.",
+   "rd": "토 유트로 자즈본 피에르프샤.",
+   "ko": "그럼 내일은 네가 먼저 전화해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "jutro",
+     "jutro",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Obiecuję. Zaraz z samego rana.",
+   "rd": "오비에추예. 자라스 스 사메고 라나.",
+   "ko": "약속할게. 아침 일찍.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "free": false,
+ "src": "L1-13",
+ "written_by": "cg"
+}

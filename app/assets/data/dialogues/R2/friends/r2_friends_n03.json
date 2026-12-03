@@ -1,0 +1,218 @@
+{
+ "id": "r2_friends_n03",
+ "level": "R2",
+ "island": "friends",
+ "kind": "long",
+ "title": "먼저 사과하기",
+ "emoji": "🤝",
+ "scene": "어제 다툰 뒤 Alex가 먼저 Sylwia를 찾아가 사과한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Sylwia"
+ },
+ "register": "반말(친구)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "표현: na chwilę · Powiedziałem za dużo · kłócić się",
+ "expressions": [
+  "na chwilę",
+  "powiedziałem za dużo",
+  "kłócić się",
+  "no chodź tu"
+ ],
+ "inflect": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Mogę wejść na chwilę?",
+   "rd": "모게 베이시치 나 흐필레?",
+   "ko": "잠깐 들어가도 돼?",
+   "note": "na chwilę = 잠깐(오래 안 걸린다고 할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Wejdź. Nie spodziewałam się ciebie.",
+   "rd": "베이치. 니에 스포지에바왐 시엥 치에비에.",
+   "ko": "들어와. 올 줄 몰랐어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Wejdź",
+     "wejść",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Nie mogłem spać po wczorajszym.",
+   "rd": "니에 모그웸 스파치 포 프초라이심.",
+   "ko": "어제 일 때문에 잠을 못 잤어.",
+   "note": "",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad",
+   "lemmas": [],
+   "es_f": "Nie mogłam spać po wczorajszym.",
+   "rd_f": "니에 모그왐 스파치 포 프초라이심."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Ja też nie mogłam.",
+   "rd": "야 테슈 니에 모그왐.",
+   "ko": "나도.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Przepraszam. Powiedziałem za dużo.",
+   "rd": "프셰프라샴. 포비에지아웸 자 두조.",
+   "ko": "미안해. 내가 말이 심했어.",
+   "note": "Powiedziałem za dużo = 내가 말이 심했어(다툰 뒤 사과할 때)",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad",
+   "lemmas": [],
+   "es_f": "Przepraszam. Powiedziałam za dużo.",
+   "rd_f": "프셰프라샴. 포비에지아왐 자 두조."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Ja też nie byłam zbyt miła.",
+   "rd": "야 테슈 니에 비왐 즈비트 미와.",
+   "ko": "나도 잘한 건 없어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Nie chcę się z tobą kłócić.",
+   "rd": "니에 흐체 시엥 스 토봉 크우치치.",
+   "ko": "너랑 싸우고 싶지 않아.",
+   "note": "kłócić się = 다투다(말다툼을 가리킬 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "To po co w ogóle przyszedłeś?",
+   "rd": "토 포 초 브 오굴레 프시셰드웨시?",
+   "ko": "그럼 왜 왔어?",
+   "note": "",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": [],
+   "es_f": "To po co w ogóle przyszłaś?",
+   "rd_f": "토 포 초 브 오굴레 프시슈와시?"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Żeby cię zobaczyć. I przytulić.",
+   "rd": "제비 치에 조바치치. 이 프시툴리치.",
+   "ko": "널 보려고. 그리고 안아 주려고.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Najpierw powiedz, że za mną tęskniłeś.",
+   "rd": "나이피에르프 포비에츠, 제 자 므농 텡스크니웨시.",
+   "ko": "먼저 보고 싶었다고 말해.",
+   "note": "",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": [],
+   "es_f": "Najpierw powiedz, że za mną tęskniłaś.",
+   "rd_f": "나이피에르프 포비에츠, 제 자 므농 텡스크니와시."
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Tęskniłem. Przez całą noc.",
+   "rd": "텡스크니웸. 프셰스 차웡 노츠.",
+   "ko": "보고 싶었어. 밤새.",
+   "note": "",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": [],
+   "es_f": "Tęskniłam. Przez całą noc.",
+   "rd_f": "텡스크니왐. 프셰스 차웡 노츠."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "No chodź tu wreszcie.",
+   "rd": "노 호치 투 브레슈치에.",
+   "ko": "이제 좀 이리 와.",
+   "note": "No chodź tu = 이리 와(화해하며 부를 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "free": false,
+ "src": "L2-05",
+ "written_by": "cg"
+}

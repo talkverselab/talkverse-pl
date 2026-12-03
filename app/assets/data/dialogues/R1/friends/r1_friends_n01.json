@@ -1,0 +1,166 @@
+{
+ "id": "r1_friends_n01",
+ "level": "R1",
+ "island": "friends",
+ "kind": "short",
+ "title": "우산 하나",
+ "emoji": "🤝",
+ "scene": "비 오는 정류장에서 Zuza가 우산이 없는 Alex에게 같이 쓰자고 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Zuza"
+ },
+ "register": "반말(친구)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "표현: Chodź pod mój · Na pewno? · Jeszcze trochę",
+ "expressions": [
+  "chodź pod mój",
+  "na pewno?",
+  "jeszcze trochę"
+ ],
+ "inflect": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Hej, nie masz parasola?",
+   "rd": "헤이, 니에 마슈 파라솔라?",
+   "ko": "저기, 우산 없어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Nie mam. Zapomniałem go.",
+   "rd": "니에 맘. 자폼니아웸 고.",
+   "ko": "없어. 깜빡했어.",
+   "note": "",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "lemmas": [],
+   "es_f": "Nie mam. Zapomniałam go.",
+   "rd_f": "니에 맘. 자폼니아왐 고."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Chodź pod mój.",
+   "rd": "호치 포트 무이.",
+   "ko": "내 우산으로 들어와.",
+   "note": "Chodź pod mój = 내 우산 밑으로 와(우산을 같이 쓰자고 할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Na pewno? Jest za mały.",
+   "rd": "나 페브노? 예스트 자 마위.",
+   "ko": "정말? 우산이 너무 작은데.",
+   "note": "Na pewno? = 정말? 괜찮겠어?(되물어 확인할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "pewno",
+     "pewno",
+     ""
+    ],
+    [
+     "mały",
+     "mały",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "To stań trochę bliżej.",
+   "rd": "토 스탄 트로헤 블리제이.",
+   "ko": "그럼 조금 더 가까이 서.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "bliżej",
+     "blisko",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Tak jest dobrze?",
+   "rd": "탁 예스트 도브제?",
+   "ko": "이 정도면 돼?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Jeszcze trochę.",
+   "rd": "예슈체 트로헤.",
+   "ko": "조금만 더.",
+   "note": "Jeszcze trochę = 조금만 더(조금 더 해 달라고 할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Lubię taki deszcz.",
+   "rd": "루비에 타키 데슈치.",
+   "ko": "이런 비 좋다.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Lubię",
+     "lubić",
+     ""
+    ]
+   ]
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "free": false,
+ "src": "L1-06",
+ "written_by": "cg"
+}

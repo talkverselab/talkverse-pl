@@ -1,0 +1,208 @@
+{
+ "id": "r2_love_n06",
+ "level": "R2",
+ "island": "love",
+ "kind": "long",
+ "title": "너 요즘 달라졌어",
+ "emoji": "💘",
+ "scene": "친구 Justyna가 Alex에게 애인이 생겼냐고 캐묻는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Justyna"
+ },
+ "register": "반말(썸)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "love"
+ ],
+ "goal": "표현: Wydaje ci się · Opowiadaj · dopiero teraz",
+ "expressions": [
+  "wydaje ci się",
+  "opowiadaj",
+  "dopiero teraz",
+  "nie chcę zapeszyć"
+ ],
+ "inflect": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Ostatnio ciągle się uśmiechasz.",
+   "rd": "오스타트니오 치옹글레 시엥 우시미에하슈.",
+   "ko": "너 요즘 계속 웃고 다닌다.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Ja? Wydaje ci się.",
+   "rd": "야? 비다예 치 시엥.",
+   "ko": "내가? 네 착각이야.",
+   "note": "Wydaje ci się = 네 착각이야(상대의 짐작을 부정할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Nie. I ciągle patrzysz w ten telefon.",
+   "rd": "니에. 이 치옹글레 파트시슈 프 텐 텔레폰.",
+   "ko": "아니야. 그리고 계속 휴대폰만 보잖아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Czekam na ważną wiadomość.",
+   "rd": "체캄 나 바즈농 비아도모시치.",
+   "ko": "중요한 연락을 기다리는 거야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Czekam",
+     "czekać",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Co dwie minuty? Od kogo?",
+   "rd": "초 드비에 미누티? 오트 코고?",
+   "ko": "2분마다? 누구한테서?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Od nikogo. To znaczy... od kogoś.",
+   "rd": "오트 니코고. 토 즈나치... 오트 코고시.",
+   "ko": "아무도 아니야. 그러니까... 누가 있긴 해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Wiedziałam! Opowiadaj.",
+   "rd": "비에지아왐! 오포비아다이.",
+   "ko": "그럴 줄 알았어! 얘기해 봐.",
+   "note": "Opowiadaj = 얘기해 봐(자세히 들려 달라고 조를 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Poznaliśmy się miesiąc temu.",
+   "rd": "포즈날리시미 시엥 미에시옹츠 테무.",
+   "ko": "한 달 전에 만났어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "miesiąc",
+     "miesiąc",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Mówisz mi o tym dopiero teraz?",
+   "rd": "무비슈 미 오 팀 도피에로 테라스?",
+   "ko": "그걸 이제야 말해?",
+   "note": "dopiero teraz = 이제야(너무 늦게 알았을 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Nie chciałem zapeszyć.",
+   "rd": "니에 흐치아웸 자페시치.",
+   "ko": "부정 탈까 봐.",
+   "note": "Nie chcę zapeszyć = 부정 탈까 봐(잘되던 일을 미리 말하기 조심스러울 때)",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": [],
+   "es_f": "Nie chciałam zapeszyć.",
+   "rd_f": "니에 흐치아왐 자페시치."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "To coś poważnego?",
+   "rd": "토 초시 포바즈네고?",
+   "ko": "진지한 사이야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Myślę, że tak. Pierwszy raz od dawna.",
+   "rd": "미시레, 제 탁. 피에르프시 라스 오트 다브나.",
+   "ko": "그런 것 같아. 정말 오랜만에.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "free": false,
+ "src": "L2-15",
+ "written_by": "cg"
+}

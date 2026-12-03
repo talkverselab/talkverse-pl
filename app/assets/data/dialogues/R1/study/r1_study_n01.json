@@ -1,0 +1,150 @@
+{
+ "id": "r1_study_n01",
+ "level": "R1",
+ "island": "study",
+ "kind": "short",
+ "title": "언어교류 앱 첫 통화",
+ "emoji": "📚",
+ "scene": "Alex와 언어교류 앱에서 처음 연결된 Ola가 음성 통화를 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ola"
+ },
+ "register": "반말(친구)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "study"
+ ],
+ "goal": "표현: Masz miły głos · Jak masz na imię? · Trochę się stresuję",
+ "expressions": [
+  "masz miły głos",
+  "jak masz na imię?",
+  "trochę się stresuję"
+ ],
+ "inflect": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Hej! Słyszysz mnie?",
+   "rd": "헤이! 스위시슈 므니에?",
+   "ko": "안녕! 내 말 들려?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "No tak, słyszę. Masz miły głos.",
+   "rd": "노 탁, 스위셰. 마슈 미위 그워스.",
+   "ko": "응, 들려. 목소리 좋다.",
+   "note": "Masz miły głos = 목소리 좋다(처음 통화할 때 건네는 칭찬)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Dzięki. Jak masz na imię?",
+   "rd": "지엥키. 약 마슈 나 이미에?",
+   "ko": "고마워. 이름이 뭐야?",
+   "note": "Jak masz na imię? = 이름이 뭐야?(또래에게 편하게 물을 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Ola, a ty?",
+   "rd": "올라, 아 티?",
+   "ko": "올라. 너는?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "{name}. Uczę się polskiego.",
+   "rd": "{name}. 우체 시엥 폴스키에고.",
+   "ko": "{name}. 폴란드어 배우고 있어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Uczę",
+     "uczyć",
+     ""
+    ],
+    [
+     "polskiego",
+     "polski",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Bardzo ładnie mówisz.",
+   "rd": "바르조 와드니에 무비슈.",
+   "ko": "말 정말 예쁘게 한다.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Serio? Trochę się stresuję.",
+   "rd": "세리오? 트로헤 시엥 스트레수예.",
+   "ko": "진짜? 조금 긴장돼.",
+   "note": "Trochę się stresuję = 조금 긴장돼(떨린다고 솔직히 말할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Nie stresuj się, mamy czas.",
+   "rd": "니에 스트레수이 시엥, 마미 차스.",
+   "ko": "긴장하지 마, 우리 시간 많아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "free": true,
+ "src": "L1-01",
+ "written_by": "cg"
+}

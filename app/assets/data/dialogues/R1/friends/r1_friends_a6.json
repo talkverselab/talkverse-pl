@@ -191,5 +191,6 @@
  ],
  "region": "Kraków",
  "variant": "pl_PL",
- "free": false
+ "free": true,
+ "written_by": "x"
 }

@@ -1,0 +1,224 @@
+{
+ "id": "r2_study_n01",
+ "level": "R2",
+ "island": "study",
+ "kind": "long",
+ "title": "시험 전날 도서관",
+ "emoji": "📚",
+ "scene": "시험 전날 도서관에서 같이 공부하던 Alex와 Marcelina의 쉬는 시간",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marcelina"
+ },
+ "register": "반말(친구)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "study"
+ ],
+ "goal": "표현: Głowa mi pęka · Ktoś musi · Słucham?",
+ "expressions": [
+  "głowa mi pęka",
+  "ktoś musi",
+  "słucham?",
+  "jestem ciekawa"
+ ],
+ "inflect": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Zróbmy przerwę. Głowa mi pęka.",
+   "rd": "즈루브미 프셰르베. 그워바 미 펭카.",
+   "ko": "좀 쉬자. 머리가 터질 것 같아.",
+   "note": "Głowa mi pęka = 머리가 터질 것 같아(머리가 아프거나 너무 지쳤을 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Tylko pięć minut, potem wracamy.",
+   "rd": "틸코 피엥치 미누트, 포템 브라차미.",
+   "ko": "5분. 그다음에 다시 하는 거야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "pięć",
+     "pięć",
+     ""
+    ],
+    [
+     "minut",
+     "minuta",
+     ""
+    ],
+    [
+     "potem",
+     "potem",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Ale jesteś surowa.",
+   "rd": "알레 예스테시 수로바.",
+   "ko": "엄격하네.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Ktoś musi. Ile stron ci zostało?",
+   "rd": "크토시 무시. 일레 스트론 치 조스타워?",
+   "ko": "누군가는 그래야지. 몇 쪽 남았어?",
+   "note": "Ktoś musi = 누군가는 해야지(내가 맡는다고 할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Ile",
+     "ile",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Czterdzieści. A tobie?",
+   "rd": "치테르지에시치. 아 토비에?",
+   "ko": "40쪽. 너는?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Dziesięć. Uczyłam się wczoraj.",
+   "rd": "지에시엥치. 우치왐 시엥 프초라이.",
+   "ko": "10쪽. 난 어제 공부했거든.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Dziesięć",
+     "dziesięć",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "A ja wczoraj o tobie myślałem.",
+   "rd": "아 야 프초라이 오 토비에 미시라웸.",
+   "ko": "난 어제 네 생각 했는데.",
+   "note": "",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": [],
+   "es_f": "A ja wczoraj o tobie myślałam.",
+   "rd_f": "아 야 프초라이 오 토비에 미시라왐."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Słucham?",
+   "rd": "스우함?",
+   "ko": "뭐라고?",
+   "note": "Słucham? = 뭐라고?(잘못 들었나 싶어 되물을 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "O twoich notatkach. Są świetne.",
+   "rd": "오 트포이흐 노타트카흐. 송 시피에트네.",
+   "ko": "네 노트 생각. 진짜 잘 썼더라.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Aha. Już myślałam, że coś innego.",
+   "rd": "아하. 유슈 미시라왐, 제 초시 인네고.",
+   "ko": "아. 난 또 다른 얘긴 줄 알았네.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Powiem ci o tym po egzaminie.",
+   "rd": "포비엠 치 오 팀 포 에그자미니에.",
+   "ko": "그 얘긴 시험 끝나고 할게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "To ucz się szybciej. Jestem ciekawa.",
+   "rd": "토 우치 시엥 시프치에이. 예스템 치에카바.",
+   "ko": "그럼 빨리 공부해. 궁금하니까.",
+   "note": "Jestem ciekawa = 궁금해(뒷얘기가 듣고 싶을 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "free": true,
+ "src": "L2-21",
+ "written_by": "cg"
+}

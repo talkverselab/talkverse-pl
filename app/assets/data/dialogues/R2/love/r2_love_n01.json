@@ -1,0 +1,220 @@
+{
+ "id": "r2_love_n01",
+ "level": "R2",
+ "island": "love",
+ "kind": "long",
+ "title": "말할까 말까",
+ "emoji": "💘",
+ "scene": "저녁 강변을 걷던 Alex가 Kinga에게 좋아한다는 말을 망설이다 결국 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kinga"
+ },
+ "register": "반말(썸)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "love"
+ ],
+ "goal": "표현: Chcę ci coś powiedzieć · Brzmi poważnie · innym razem",
+ "expressions": [
+  "chcę ci coś powiedzieć",
+  "brzmi poważnie",
+  "innym razem",
+  "długo na to czekałam"
+ ],
+ "inflect": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Jest tu ładnie wieczorem, nie?",
+   "rd": "예스트 투 와드니에 비에초렘, 니에?",
+   "ko": "저녁엔 여기 예쁘다, 그치?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "wieczorem",
+     "wieczór",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Bardzo. Ale jesteś dziś taki cichy.",
+   "rd": "바르조. 알레 예스테시 지시 타키 치히.",
+   "ko": "응. 근데 너 오늘 좀 조용하다.",
+   "note": "",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "lemmas": [],
+   "es_f": "Bardzo. Ale jesteś dziś taka cicha.",
+   "rd_f": "바르조. 알레 예스테시 지시 타카 치하."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Bo chcę ci coś powiedzieć.",
+   "rd": "보 흐체 치 초시 포비에지에치.",
+   "ko": "너한테 할 말이 있어서.",
+   "note": "Chcę ci coś powiedzieć = 너한테 할 말이 있어(중요한 말을 꺼낼 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Brzmi poważnie. Słucham.",
+   "rd": "브즈미 포바즈니에. 스우함.",
+   "ko": "진지하게 들리네. 말해 봐.",
+   "note": "Brzmi poważnie = 진지하게 들리네(상대 말투가 무거울 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Nieważne. Może innym razem.",
+   "rd": "니에바즈네. 모제 인님 라젬.",
+   "ko": "아니야. 다음에 할게.",
+   "note": "innym razem = 다음에(지금은 미룰 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "razem",
+     "razem",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "O nie. Teraz musisz to powiedzieć.",
+   "rd": "오 니에. 테라스 무시슈 토 포비에지에치.",
+   "ko": "안 돼. 이제 말해야 해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Dobra. Lubię z tobą spędzać czas.",
+   "rd": "도브라. 루비에 스 토봉 스펭자치 차스.",
+   "ko": "좋아. 너랑 시간 보내는 게 좋아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Lubię",
+     "lubić",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Ja z tobą też. I to wszystko?",
+   "rd": "야 스 토봉 테슈. 이 토 프시스트코?",
+   "ko": "나도 그래. 그게 다야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Nie. Lubię cię. Bardziej niż trochę.",
+   "rd": "니에. 루비에 치에. 바르지에이 니슈 트로헤.",
+   "ko": "아니. 널 좋아해. 조금보다 훨씬 더.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Lubię",
+     "lubić",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Długo na to czekałam.",
+   "rd": "드우고 나 토 체카왐.",
+   "ko": "그 말 오래 기다렸어.",
+   "note": "Długo na to czekałam = 그 말 오래 기다렸어(바라던 말을 들었을 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Serio? Czemu nic nie mówiłaś?",
+   "rd": "세리오? 체무 니츠 니에 무비와시?",
+   "ko": "정말? 왜 아무 말 안 했어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Chciałam to usłyszeć od ciebie.",
+   "rd": "흐치아왐 토 우스위셰치 오트 치에비에.",
+   "ko": "너한테서 듣고 싶었거든.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "free": false,
+ "src": "L2-01",
+ "written_by": "cg"
+}

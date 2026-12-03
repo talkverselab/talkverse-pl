@@ -1,0 +1,147 @@
+{
+ "id": "r1_study_n03",
+ "level": "R1",
+ "island": "study",
+ "kind": "short",
+ "title": "우연히 다시",
+ "emoji": "📚",
+ "scene": "Alex가 예전에 수업을 같이 들은 Magda를 서점에서 우연히 다시 만난다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Magda"
+ },
+ "register": "반말(친구)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "study"
+ ],
+ "goal": "표현: Ale niespodzianka! · Dawno cię nie widziałem · Na to liczyłam",
+ "expressions": [
+  "ale niespodzianka!",
+  "dawno cię nie widziałem",
+  "na to liczyłam"
+ ],
+ "inflect": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Magda? To naprawdę ty?",
+   "rd": "마그다? 토 나프라브데 티?",
+   "ko": "마그다? 정말 너야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "{name}! Ale niespodzianka!",
+   "rd": "{name}! 알레 니에스포지안카!",
+   "ko": "{name}! 이게 웬일이야!",
+   "note": "Ale niespodzianka! = 이게 웬일이야!(뜻밖에 만나 반가울 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Dawno cię nie widziałem.",
+   "rd": "다브노 치에 니에 비지아웸.",
+   "ko": "오랜만이다.",
+   "note": "Dawno cię nie widziałem = 오랜만이야(오랜만에 본 사람에게)",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": [],
+   "es_f": "Dawno cię nie widziałam.",
+   "rd_f": "다브노 치에 니에 비지아왐."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Rok? Nic się nie zmieniłeś, wyglądasz tak samo.",
+   "rd": "록? 니츠 시엥 니에 즈미에니웨시, 비글롱다슈 탁 사모.",
+   "ko": "1년 됐나? 너 하나도 안 변했네, 그대로야.",
+   "note": "",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": [],
+   "es_f": "Rok? Nic się nie zmieniłaś, wyglądasz tak samo.",
+   "rd_f": "록? 니츠 시엥 니에 즈미에니와시, 비글롱다슈 탁 사모."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Ty też. Co tam czytasz?",
+   "rd": "티 테슈. 초 탐 치타슈?",
+   "ko": "너도. 뭐 읽어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Szukam jakiejś książki o miłości.",
+   "rd": "슈캄 야키에이시 크시옹슈키 오 미워시치.",
+   "ko": "사랑에 관한 책을 찾고 있어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Pomogę ci poszukać.",
+   "rd": "포모게 치 포슈카치.",
+   "ko": "찾는 거 도와줄게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Na to liczyłam.",
+   "rd": "나 토 리치왐.",
+   "ko": "그 말 기다렸어.",
+   "note": "Na to liczyłam = 그러길 바랐어(기대하던 말을 들었을 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "free": false,
+ "src": "L1-07",
+ "written_by": "cg"
+}

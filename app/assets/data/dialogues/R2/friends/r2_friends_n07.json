@@ -1,0 +1,209 @@
+{
+ "id": "r2_friends_n07",
+ "level": "R2",
+ "island": "friends",
+ "kind": "long",
+ "title": "소개해 줄 사람이 있어",
+ "emoji": "🤝",
+ "scene": "친구 Wojtek가 Alex에게 누군가를 소개해 주겠다고 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Wojtek"
+ },
+ "register": "반말(친구)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "표현: Masz kogoś? · Tym razem serio · Jaka ona jest?",
+ "expressions": [
+  "masz kogoś?",
+  "tym razem serio",
+  "jaka ona jest?",
+  "gdzie jest haczyk?"
+ ],
+ "inflect": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Słuchaj, masz kogoś?",
+   "rd": "스우하이, 마슈 코고시?",
+   "ko": "야, 너 만나는 사람 있어?",
+   "note": "Masz kogoś? = 만나는 사람 있어?(애인이 있는지 물을 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Nie. A czemu pytasz?",
+   "rd": "니에. 아 체무 피타슈?",
+   "ko": "아니. 근데 왜 물어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Bo znam kogoś dla ciebie.",
+   "rd": "보 즈남 코고시 들라 치에비에.",
+   "ko": "너한테 딱 맞는 사람을 알거든.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "O nie. Znowu to samo?",
+   "rd": "오 니에. 즈노부 토 사모?",
+   "ko": "아 제발. 또?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Tym razem serio. Jest naprawdę super.",
+   "rd": "팀 라젬 세리오. 예스트 나프라브데 수페르.",
+   "ko": "이번엔 진짜야. 정말 괜찮아.",
+   "note": "Tym razem serio = 이번엔 진짜야(이번은 다르다고 할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "razem",
+     "razem",
+     ""
+    ],
+    [
+     "super",
+     "super",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Ostatnio też tak mówiłeś.",
+   "rd": "오스타트니오 테슈 탁 무비웨시.",
+   "ko": "저번에도 그렇게 말했잖아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Tamto to był błąd. Przyznaję.",
+   "rd": "탐토 토 비우 브웡트. 프시즈나예.",
+   "ko": "그때는 내 실수였어. 인정해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "No dobra. Jaka ona jest?",
+   "rd": "노 도브라. 야카 오나 예스트?",
+   "ko": "알았어. 어떤 사람인데?",
+   "note": "Jaka ona jest? = 어떤 사람이야?(사람 됨됨이를 물을 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Spokojna, zabawna i kocha psy.",
+   "rd": "스포코이나, 자바브나 이 코하 프시.",
+   "ko": "차분하고 재미있고 강아지를 엄청 좋아해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Brzmi za dobrze. Gdzie jest haczyk?",
+   "rd": "브즈미 자 도브제. 그지에 예스트 하칙?",
+   "ko": "너무 좋게 들리는데. 함정이 뭐야?",
+   "note": "Gdzie jest haczyk? = 함정이 뭐야?(너무 좋은 얘기가 의심스러울 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Nie ma. Już o ciebie pytała.",
+   "rd": "니에 마. 유슈 오 치에비에 피타와.",
+   "ko": "없어. 걔가 벌써 너에 대해 물어봤어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Pytała? To podaj jej mój numer.",
+   "rd": "피타와? 토 포다이 예이 무이 누메르.",
+   "ko": "물어봤다고? 그럼 내 번호 줘.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "podaj",
+     "podać",
+     ""
+    ]
+   ]
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "free": false,
+ "src": "L2-13",
+ "written_by": "cg"
+}

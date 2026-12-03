@@ -1,0 +1,156 @@
+{
+ "id": "r1_life_n03",
+ "level": "R1",
+ "island": "life",
+ "kind": "short",
+ "title": "빵집 단골",
+ "emoji": "🏠",
+ "scene": "자주 가는 빵집에서 일하는 Ewa가 Alex의 얼굴을 알아보고 빵을 권한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ewa"
+ },
+ "register": "반말(친구)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "표현: To co zwykle? · Co polecasz? · Spróbuj tego",
+ "expressions": [
+  "to co zwykle?",
+  "co polecasz?",
+  "spróbuj tego"
+ ],
+ "inflect": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Cześć! To co zwykle?",
+   "rd": "체시치! 토 초 즈비클레?",
+   "ko": "안녕! 늘 먹던 걸로?",
+   "note": "To co zwykle? = 늘 먹던 걸로?(단골에게 주문을 물을 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Cześć",
+     "cześć",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Cześć. Pamiętasz mnie jeszcze?",
+   "rd": "체시치. 파미엥타슈 므니에 예슈체?",
+   "ko": "안녕. 나 아직 기억해?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Cześć",
+     "cześć",
+     ""
+    ],
+    [
+     "Pamiętasz",
+     "pamiętać",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "No jasne. Bułka z serem?",
+   "rd": "노 야스네. 부우카 스 세렘?",
+   "ko": "그럼. 치즈 빵?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Tak. A co polecasz?",
+   "rd": "탁. 아 초 폴레차슈?",
+   "ko": "응. 근데 뭐 추천해?",
+   "note": "Co polecasz? = 뭐 추천해?(가게에서 추천을 받을 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Spróbuj tego. Jest jeszcze ciepłe.",
+   "rd": "스프루부이 테고. 예스트 예슈체 치에프웨.",
+   "ko": "이거 먹어 봐. 아직 따뜻해.",
+   "note": "Spróbuj tego = 이거 먹어 봐(권할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Świetnie pachnie. Biorę dwa.",
+   "rd": "시피에트니에 파흐니에. 비오레 드바.",
+   "ko": "냄새 좋다. 두 개 살게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Dwa? A drugie dla kogo?",
+   "rd": "드바? 아 드루기에 들라 코고?",
+   "ko": "두 개? 하나는 누구 거야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Dla ciebie. Masz teraz przerwę?",
+   "rd": "들라 치에비에. 마슈 테라스 프셰르베?",
+   "ko": "네 거. 지금 쉬는 시간이야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": []
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "free": false,
+ "src": "L1-15",
+ "written_by": "cg"
+}

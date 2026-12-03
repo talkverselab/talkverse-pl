@@ -1,0 +1,227 @@
+{
+ "id": "r2_friends_n09",
+ "level": "R2",
+ "island": "friends",
+ "kind": "long",
+ "title": "같이 뛰자",
+ "emoji": "🤝",
+ "scene": "Dominika가 Alex에게 아침 달리기를 같이 시작하자고 설득한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Dominika"
+ },
+ "register": "반말(친구)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "표현: Raz możesz spróbować · Nie mam kondycji · w zamian",
+ "expressions": [
+  "raz możesz spróbować",
+  "nie mam kondycji",
+  "w zamian",
+  "ja stawiam"
+ ],
+ "inflect": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Wstajesz jutro o szóstej.",
+   "rd": "프스타예슈 유트로 오 슈스테이.",
+   "ko": "너 내일 6시에 일어나는 거야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "jutro",
+     "jutro",
+     ""
+    ],
+    [
+     "szóstej",
+     "szósty",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Słucham? A po co?",
+   "rd": "스우함? 아 포 초?",
+   "ko": "뭐라고? 왜?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Idziemy pobiegać. Razem.",
+   "rd": "이지에미 포비에가치. 라젬.",
+   "ko": "달리러 가자. 같이.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "Razem",
+     "razem",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "O szóstej zawsze śpię.",
+   "rd": "오 슈스테이 자프셰 시피에.",
+   "ko": "6시엔 자. 언제나.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "szóstej",
+     "szósty",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Raz możesz spróbować.",
+   "rd": "라스 모제슈 스프루보바치.",
+   "ko": "한 번은 해 볼 수 있잖아.",
+   "note": "Raz możesz spróbować = 한 번은 해 볼 수 있잖아(가볍게 권할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Nie mam kondycji. Szybko padnę.",
+   "rd": "니에 맘 콘디츠이. 시프코 파드네.",
+   "ko": "나 체력 없어. 금방 쓰러질걸.",
+   "note": "Nie mam kondycji = 체력이 없어(운동을 사양할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "To zaczniemy powoli. Będę obok.",
+   "rd": "토 자치니에미 포볼리. 벵데 오복.",
+   "ko": "그럼 천천히 시작하자. 내가 옆에 있을게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "A co dostanę w zamian?",
+   "rd": "아 초 도스타네 브 자미안?",
+   "ko": "대신 난 뭘 얻는데?",
+   "note": "w zamian = 그 대신(대가를 물을 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Śniadanie. Ja stawiam.",
+   "rd": "시니아다니에. 야 스타비암.",
+   "ko": "아침밥. 내가 살게.",
+   "note": "Ja stawiam = 내가 살게(한턱낼 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "A kawę też?",
+   "rd": "아 카베 테슈?",
+   "ko": "커피도?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "kawę",
+     "kawa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "I kawę. I mój podziw.",
+   "rd": "이 카베. 이 무이 포지프.",
+   "ko": "커피도. 내 존경도.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "kawę",
+     "kawa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Dobrze. Tylko obudź mnie delikatnie.",
+   "rd": "도브제. 틸코 오부치 므니에 델리카트니에.",
+   "ko": "알았어. 대신 살살 깨워 줘.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": []
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "free": false,
+ "src": "L2-18",
+ "written_by": "cg"
+}

@@ -1,0 +1,164 @@
+{
+ "id": "r1_love_n02",
+ "level": "R1",
+ "island": "love",
+ "kind": "short",
+ "title": "다음에 또",
+ "emoji": "💘",
+ "scene": "헤어지면서 Alex가 Dawid에게 다음에 또 볼 수 있는지 묻는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Dawid"
+ },
+ "register": "반말(썸)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "love"
+ ],
+ "goal": "표현: Muszę już iść · Szkoda · Zobaczymy się jeszcze?",
+ "expressions": [
+  "muszę już iść",
+  "szkoda",
+  "zobaczymy się jeszcze?"
+ ],
+ "inflect": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Muszę już iść.",
+   "rd": "무셰 유슈 이시치.",
+   "ko": "나 이제 가야 해.",
+   "note": "Muszę już iść = 이제 가야 해(자리를 뜰 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Szkoda. Było naprawdę miło.",
+   "rd": "슈코다. 비워 나프라브데 미워.",
+   "ko": "아쉽다. 정말 좋았어.",
+   "note": "Szkoda = 아쉽다(아쉬움을 한마디로)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Szkoda",
+     "szkoda",
+     ""
+    ],
+    [
+     "miło",
+     "miło",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Mnie też. Zobaczymy się jeszcze?",
+   "rd": "므니에 테슈. 조바치미 시엥 예슈체?",
+   "ko": "나도. 우리 또 볼 수 있을까?",
+   "note": "Zobaczymy się jeszcze? = 우리 또 볼까?(다음 만남을 물을 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "A chcesz się spotkać?",
+   "rd": "아 흐체슈 시엥 스포트카치?",
+   "ko": "만나고 싶어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Bardzo chcę.",
+   "rd": "바르조 흐체.",
+   "ko": "정말 그러고 싶어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Napisz, jak będziesz wolny.",
+   "rd": "나피슈, 약 벵지에슈 볼니.",
+   "ko": "시간 나면 연락해.",
+   "note": "",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": [],
+   "es_f": "Napisz, jak będziesz wolna.",
+   "rd_f": "나피슈, 약 벵지에슈 볼나."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Mam czas jutro.",
+   "rd": "맘 차스 유트로.",
+   "ko": "나 내일 시간 돼.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "jutro",
+     "jutro",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Ale jesteś szybki. Podoba mi się.",
+   "rd": "알레 예스테시 시프키. 포도바 미 시엥.",
+   "ko": "진짜 빠르네. 마음에 들어.",
+   "note": "",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": [],
+   "es_f": "Ale jesteś szybka. Podoba mi się.",
+   "rd_f": "알레 예스테시 시프카. 포도바 미 시엥."
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "free": false,
+ "src": "L1-14",
+ "written_by": "cg"
+}

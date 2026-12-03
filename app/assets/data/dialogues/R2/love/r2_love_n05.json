@@ -1,0 +1,206 @@
+{
+ "id": "r2_love_n05",
+ "level": "R2",
+ "island": "love",
+ "kind": "long",
+ "title": "연애 상담",
+ "emoji": "💘",
+ "scene": "Alex가 친구 Bartek에게 좋아하는 사람이 생겼다고 털어놓는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Bartek"
+ },
+ "register": "반말(썸)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "love"
+ ],
+ "goal": "표현: Masz chwilę? · Zakochałem się · Co masz do stracenia?",
+ "expressions": [
+  "masz chwilę?",
+  "zakochałem się",
+  "co masz do stracenia?",
+  "no widzisz"
+ ],
+ "inflect": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Masz chwilę? Chcę ci coś powiedzieć.",
+   "rd": "마슈 흐필레? 흐체 치 초시 포비에지에치.",
+   "ko": "시간 있어? 너한테 할 말이 있어.",
+   "note": "Masz chwilę? = 잠깐 시간 돼?(이야기를 꺼내기 전에)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Mów. O co chodzi?",
+   "rd": "무프. 오 초 호지?",
+   "ko": "말해. 무슨 일이야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Chyba się zakochałem.",
+   "rd": "히바 시엥 자코하웸.",
+   "ko": "나 사랑에 빠진 것 같아.",
+   "note": "Zakochałem się = 사랑에 빠졌어(좋아하는 사람이 생겼을 때)",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": [],
+   "es_f": "Chyba się zakochałam.",
+   "rd_f": "히바 시엥 자코하왐."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Co? W kim?",
+   "rd": "초? 프 킴?",
+   "ko": "뭐? 누구한테?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "W koleżance z kursu, nazywa się Nina.",
+   "rd": "프 콜레잔체 스 쿠르수, 나지바 시엥 니나.",
+   "ko": "수업 같이 듣는 친구. 이름은 니나야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "A ona o tym wie?",
+   "rd": "아 오나 오 팀 비에?",
+   "ko": "걔도 알아?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Nie. Boję się do niej odezwać.",
+   "rd": "니에. 보예 시엥 도 니에이 오데즈바치.",
+   "ko": "아니. 말 걸기가 무서워.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Czemu? Co masz do stracenia?",
+   "rd": "체무? 초 마슈 도 스트라체니아?",
+   "ko": "왜? 잃을 게 뭐 있어?",
+   "note": "Co masz do stracenia? = 잃을 게 뭐 있어?(용기를 북돋울 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Będzie mi głupio, jak powie „nie”.",
+   "rd": "벵지에 미 그우피오, 약 포비에 니에.",
+   "ko": "싫다고 하면 민망하잖아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "A jak powie „tak”?",
+   "rd": "아 약 포비에 탁?",
+   "ko": "좋다고 하면?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Nie pomyślałem o tym.",
+   "rd": "니에 포미시라웸 오 팀.",
+   "ko": "그건 생각 못 했네.",
+   "note": "",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": [],
+   "es_f": "Nie pomyślałam o tym.",
+   "rd_f": "니에 포미시라왐 오 팀."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "No widzisz. Zadzwoń do niej dzisiaj.",
+   "rd": "노 비지슈. 자즈본 도 니에이 지시아이.",
+   "ko": "거봐. 오늘 걔한테 전화해.",
+   "note": "No widzisz = 거봐(내 말이 맞다고 짚을 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "dzisiaj",
+     "dzisiaj",
+     ""
+    ]
+   ]
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "free": false,
+ "src": "L2-11",
+ "written_by": "cg"
+}

@@ -1,0 +1,242 @@
+{
+ "id": "r2_life_n06",
+ "level": "R2",
+ "island": "life",
+ "kind": "long",
+ "title": "늘 같은 걸로요?",
+ "emoji": "🏠",
+ "scene": "단골 카페 직원 Milena가 Alex의 주문을 외우고 있다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Milena"
+ },
+ "register": "반말(친구)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "표현: Skąd wiesz? · Zaskoczę cię · Co podać?",
+ "expressions": [
+  "skąd wiesz?",
+  "zaskoczę cię",
+  "co podać?",
+  "od czego to zależy?"
+ ],
+ "inflect": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Cześć! Duża czarna, bez cukru, tak?",
+   "rd": "체시치! 두자 차르나, 베스 추크루, 탁?",
+   "ko": "안녕! 큰 블랙커피, 설탕 없이?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Cześć",
+     "cześć",
+     ""
+    ],
+    [
+     "Duża",
+     "duży",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Skąd wiesz?",
+   "rd": "스콩트 비에슈?",
+   "ko": "어떻게 알아?",
+   "note": "Skąd wiesz? = 어떻게 알아?(상대가 알고 있어 놀랐을 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Skąd",
+     "skąd",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Zamawiasz to samo codziennie o ósmej.",
+   "rd": "자마비아슈 토 사모 초지엔니에 오 우스메이.",
+   "ko": "매일 8시에 그걸 시키잖아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Naprawdę jestem taki przewidywalny?",
+   "rd": "나프라브데 예스템 타키 프셰비디발니?",
+   "ko": "내가 그렇게 뻔해?",
+   "note": "",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "lemmas": [],
+   "es_f": "Naprawdę jestem taka przewidywalna?",
+   "rd_f": "나프라브데 예스템 타카 프셰비디발나?"
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Trochę. Ale to miłe.",
+   "rd": "트로헤. 알레 토 미웨.",
+   "ko": "조금. 근데 그게 좋아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "miłe",
+     "miły",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "To dzisiaj cię zaskoczę.",
+   "rd": "토 지시아이 치에 자스코체.",
+   "ko": "그럼 오늘은 놀라게 해 줄게.",
+   "note": "Zaskoczę cię = 놀라게 해 줄게(뜻밖의 일을 예고할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "dzisiaj",
+     "dzisiaj",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Tak? Co podać?",
+   "rd": "탁? 초 포다치?",
+   "ko": "그래? 뭐 줄까?",
+   "note": "Co podać? = 뭐 드릴까요?(가게에서 주문을 받을 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "podać",
+     "podać",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Kawę z mlekiem i coś słodkiego.",
+   "rd": "카베 즈 므레키엠 이 초시 스워트키에고.",
+   "ko": "우유 넣은 커피. 그리고 달콤한 것도.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Kawę",
+     "kawa",
+     ""
+    ],
+    [
+     "mlekiem",
+     "mleko",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Coś się stało? Masz dobry dzień?",
+   "rd": "초시 시엥 스타워? 마슈 도브리 지엔?",
+   "ko": "무슨 일 있어? 좋은 날이야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Jeszcze nie. Ale może być.",
+   "rd": "예슈체 니에. 알레 모제 비치.",
+   "ko": "아직은. 근데 그렇게 될 수도 있어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Od czego to zależy?",
+   "rd": "오트 체고 토 잘레지?",
+   "ko": "뭐에 달렸는데?",
+   "note": "Od czego to zależy? = 뭐에 달렸는데?(조건을 물을 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Od tego, kiedy kończysz.",
+   "rd": "오트 테고, 키에디 콘치슈.",
+   "ko": "네가 몇 시에 끝나는지에.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": []
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "free": false,
+ "src": "L2-30",
+ "written_by": "cg"
+}

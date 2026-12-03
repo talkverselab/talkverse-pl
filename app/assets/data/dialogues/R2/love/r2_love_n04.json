@@ -1,0 +1,192 @@
+{
+ "id": "r2_love_n04",
+ "level": "R2",
+ "island": "love",
+ "kind": "long",
+ "title": "손잡아도 돼?",
+ "emoji": "💘",
+ "scene": "추운 저녁 거리에서 Alex가 Ada에게 손을 잡아도 되는지 묻는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ada"
+ },
+ "register": "반말(썸)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "love"
+ ],
+ "goal": "표현: Nie czuję palców · Jak zwykle · wziąć kogoś za rękę",
+ "expressions": [
+  "nie czuję palców",
+  "jak zwykle",
+  "wziąć kogoś za rękę",
+  "wolę zapytać"
+ ],
+ "inflect": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Ale zimno dziś, co?",
+   "rd": "알레 짐노 지시, 초?",
+   "ko": "오늘 진짜 춥다.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Strasznie. Nie czuję palców.",
+   "rd": "스트라슈니에. 니에 추예 팔추프.",
+   "ko": "엄청. 손가락에 감각이 없어.",
+   "note": "Nie czuję palców = 손가락에 감각이 없어(너무 추울 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Nie wzięłaś rękawiczek?",
+   "rd": "니에 브지엥와시 렝카비첵?",
+   "ko": "장갑 없어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Zostawiłam je w domu. Jak zwykle.",
+   "rd": "조스타비왐 예 브 도무. 약 즈비클레.",
+   "ko": "집에 두고 왔어. 늘 그렇듯.",
+   "note": "Jak zwykle = 늘 그렇듯(자주 있는 일이라고 할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Pokaż ręce. O, lodowate!",
+   "rd": "포카슈 렝체. 오, 로도바테!",
+   "ko": "손 줘 봐. 와, 얼음장이다.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Przecież mówiłam.",
+   "rd": "프셰치에슈 무비왐.",
+   "ko": "내가 말했잖아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Mogę cię wziąć za rękę?",
+   "rd": "모게 치에 브지옹치 자 렝케?",
+   "ko": "손잡아도 돼?",
+   "note": "wziąć kogoś za rękę = 누구의 손을 잡다(손을 잡자고 할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Już prawie trzymasz.",
+   "rd": "유슈 프라비에 트시마슈.",
+   "ko": "이미 거의 잡고 있잖아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Wolę zapytać.",
+   "rd": "볼레 자피타치.",
+   "ko": "그래도 물어보고 싶어서.",
+   "note": "Wolę zapytać = 그래도 물어보는 게 좋아서(조심스럽게 확인할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Jasne, że możesz.",
+   "rd": "야스네, 제 모제슈.",
+   "ko": "그럼 응. 잡아도 돼.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Lepiej?",
+   "rd": "레피에이?",
+   "ko": "좀 나아?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Dużo. Nie puszczaj aż do domu.",
+   "rd": "두조. 니에 푸슈차이 아슈 도 도무.",
+   "ko": "훨씬. 집에 갈 때까지 놓지 마.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "free": false,
+ "src": "L2-07",
+ "written_by": "cg"
+}

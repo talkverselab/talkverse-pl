@@ -1,0 +1,200 @@
+{
+ "id": "r2_travel_n03",
+ "level": "R2",
+ "island": "travel",
+ "kind": "long",
+ "title": "발표를 망친 날",
+ "emoji": "🧳",
+ "scene": "발표를 망친 Alex를 Klaudia가 위로한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Klaudia"
+ },
+ "register": "반말(친구)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "goal": "표현: Jak poszło? · Fatalnie · Każdemu się zdarza",
+ "expressions": [
+  "jak poszło?",
+  "fatalnie",
+  "każdemu się zdarza",
+  "zabieram cię na..."
+ ],
+ "inflect": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Hej. Jak poszło?",
+   "rd": "헤이. 약 포슈워?",
+   "ko": "야. 어떻게 됐어?",
+   "note": "Jak poszło? = 어떻게 됐어?(시험·발표 결과를 물을 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Fatalnie. Zapomniałem połowy.",
+   "rd": "파탈니에. 자폼니아웸 포워비.",
+   "ko": "최악이야. 절반을 까먹었어.",
+   "note": "Fatalnie = 최악이야(아주 안 좋았다고 할 때)",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad",
+   "lemmas": [],
+   "es_f": "Fatalnie. Zapomniałam połowy.",
+   "rd_f": "파탈니에. 자폼니아왐 포워비."
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Nie mogło być aż tak źle.",
+   "rd": "니에 모그워 비치 아슈 탁 즈레.",
+   "ko": "아마 그렇게 나쁘진 않았을 거야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Było. Trzęsły mi się ręce.",
+   "rd": "비워. 트솅스위 미 시엥 렝체.",
+   "ko": "나빴어. 손이 덜덜 떨렸어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Każdemu się zdarza. Mnie też.",
+   "rd": "카즈데무 시엥 즈다자. 므니에 테슈.",
+   "ko": "누구나 그럴 때 있어. 나도.",
+   "note": "Każdemu się zdarza = 누구나 그럴 때 있어(실수한 사람을 위로할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Tobie? Przecież zawsze jesteś spokojna.",
+   "rd": "토비에? 프셰치에슈 자프셰 예스테시 스포코이나.",
+   "ko": "네가? 넌 늘 차분하잖아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Tylko tak wyglądam. W środku umieram.",
+   "rd": "틸코 탁 비글롱담. 프 시로트쿠 우미에람.",
+   "ko": "겉보기만 그래. 속으론 죽을 맛이야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Nie wiedziałem o tym.",
+   "rd": "니에 비에지아웸 오 팀.",
+   "ko": "몰랐네.",
+   "note": "",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "lemmas": [],
+   "es_f": "Nie wiedziałam o tym.",
+   "rd_f": "니에 비에지아왐 오 팀."
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Bo dobrze udaję. Też się nauczysz.",
+   "rd": "보 도브제 우다예. 테슈 시엥 나우치슈.",
+   "ko": "연기를 잘하니까. 너도 배우게 될 거야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Dzięki. Jest mi już trochę lepiej.",
+   "rd": "지엥키. 예스트 미 유슈 트로헤 레피에이.",
+   "ko": "고마워. 벌써 좀 낫다.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "To chodź. Idziemy na ciastko.",
+   "rd": "토 호치. 이지에미 나 치아스트코.",
+   "ko": "그럼 가자. 케이크 먹으러 가자.",
+   "note": "Zabieram cię na... = ~ 먹으러/하러 데려갈게(기분 풀어 주려고 데려갈 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Na dwa. To był ciężki dzień.",
+   "rd": "나 드바. 토 비우 치엥슈키 지엔.",
+   "ko": "두 개. 힘든 하루였으니까.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": []
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "free": false,
+ "src": "L2-24",
+ "written_by": "cg"
+}

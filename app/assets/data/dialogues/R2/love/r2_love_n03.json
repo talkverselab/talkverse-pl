@@ -1,0 +1,222 @@
+{
+ "id": "r2_love_n03",
+ "level": "R2",
+ "island": "love",
+ "kind": "long",
+ "title": "우리 무슨 사이야?",
+ "emoji": "💘",
+ "scene": "몇 주째 만나는 Alex와 Mateusz가 사귀는 사이인지 확인한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Mateusz"
+ },
+ "register": "반말(썸)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "love"
+ ],
+ "goal": "표현: Mogę cię o coś zapytać? · O co chodzi? · Jesteśmy razem",
+ "expressions": [
+  "mogę cię o coś zapytać?",
+  "o co chodzi?",
+  "jesteśmy razem",
+  "od pierwszego spotkania"
+ ],
+ "inflect": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Mogę cię o coś zapytać?",
+   "rd": "모게 치에 오 초시 자피타치?",
+   "ko": "뭐 하나 물어봐도 돼?",
+   "note": "Mogę cię o coś zapytać? = 뭐 하나 물어봐도 돼?(조심스러운 질문을 꺼낼 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Pewnie, zawsze. O co chodzi?",
+   "rd": "페브니에, 자프셰. 오 초 호지?",
+   "ko": "언제든. 뭔데?",
+   "note": "O co chodzi? = 뭔데? 무슨 일인데?(용건을 물을 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Spotykamy się już miesiąc.",
+   "rd": "스포티카미 시엥 유슈 미에시옹츠.",
+   "ko": "우리 만난 지 벌써 한 달이야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "miesiąc",
+     "miesiąc",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Najlepszy miesiąc w roku.",
+   "rd": "나이레프시 미에시옹츠 브 로쿠.",
+   "ko": "올해 제일 좋은 한 달이었어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "miesiąc",
+     "miesiąc",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Mój też. Ale kim dla siebie jesteśmy?",
+   "rd": "무이 테슈. 알레 킴 들라 시에비에 예스테시미?",
+   "ko": "나도. 근데 우리 무슨 사이야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "A kim chcesz, żebyśmy byli?",
+   "rd": "아 킴 흐체슈, 제비시미 빌리?",
+   "ko": "넌 우리가 무슨 사이였으면 좋겠어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Nie odpowiadaj pytaniem na pytanie.",
+   "rd": "니에 오트포비아다이 피타니엠 나 피타니에.",
+   "ko": "질문으로 대답하지 마.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Ok. Dla mnie jesteśmy razem.",
+   "rd": "옥. 들라 므니에 예스테시미 라젬.",
+   "ko": "알았어. 난 우리가 사귄다고 생각해.",
+   "note": "Jesteśmy razem = 우리 사귀는 사이야(연인 사이라고 말할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "razem",
+     "razem",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Razem? Oficjalnie?",
+   "rd": "라젬? 오피츠얄니에?",
+   "ko": "사귄다고? 그렇게 정식으로?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "lemmas": [
+    [
+     "Razem",
+     "razem",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Tak, jeśli ty też chcesz.",
+   "rd": "탁, 예시리 티 테슈 흐체슈.",
+   "ko": "응. 너도 원한다면.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Chcę, i to od pierwszego spotkania.",
+   "rd": "흐체, 이 토 오트 피에르프셰고 스포트카니아.",
+   "ko": "원해. 처음 만난 날부터.",
+   "note": "od pierwszego spotkania = 처음 만난 날부터(언제부터인지 말할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "To czemu czekaliśmy aż miesiąc?",
+   "rd": "토 체무 체칼리시미 아슈 미에시옹츠?",
+   "ko": "그럼 우린 왜 한 달을 기다렸지?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "miesiąc",
+     "miesiąc",
+     ""
+    ]
+   ]
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "free": false,
+ "src": "L2-06",
+ "written_by": "cg"
+}

@@ -2,7 +2,7 @@
 """젬마 바꿔쓰기 학습셋 — 새 회화 50편의 밑글·젬마 변형·확정 문장을 한 줄(턴)씩 JSONL 로(uk 공지 12-03).
   python3 tools/paraphrase_trainset_pl.py → ../data/train/paraphrase/pl.jsonl (+ M6 ~/talkverse/train/paraphrase/pl.jsonl)
 원본: data/review/new/draft(밑글) · gemma(변형) · picks.tsv(고른 것) · repair_reasons.tsv(고친 사유) · check_prompts(제미나이 2차에 보낸 문장) · check_log.tsv(반영)."""
-import glob, json, os, re, shutil
+import difflib, glob, json, os, re, shutil
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 N = f'{R}/data/review/new'
 strip = lambda s: re.sub(r'\s+', ' ', s).strip()
@@ -48,6 +48,7 @@ for (ep, n), f in final.items():
     cnt['dropped'] += len(dropped)
     row = {'lang': 'pl', 'dialogue': ep, 'turn': int(n), 'level': ep[:2], 'speaker': b['sp'], 'base': b['pl'], 'ko': f['ko'], 'variants': var,
            'final': f['pl'], 'source': s, 'dropped': dropped, 'model': 'gemma4:31b-it-qat', 'date': '2026-12-03'}
+    if s == 'gc' and var: row['edited_from'] = max(var, key=lambda v: difflib.SequenceMatcher(None, v, f['pl']).ratio())   # 고치기 전 변형(확정문과 가장 가까운 쪽)
     if f['pl_f'] != '-': row['final_f'] = f['pl_f']
     if (ep, n) in applied and (ep, n) in sent and strip(sent[(ep, n)]) != strip(f['pl']): row['review'] = sent[(ep, n)]
     if (ep, n) in applied: row['review_note'] = applied[(ep, n)]   # 제미나이 지적(고치기 전 문장을 못 찾은 줄은 이것만)

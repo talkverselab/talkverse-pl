@@ -1,0 +1,156 @@
+{
+ "id": "r1_travel_n01",
+ "level": "R1",
+ "island": "travel",
+ "kind": "short",
+ "title": "같은 방향",
+ "emoji": "🧳",
+ "scene": "Alex가 길을 물은 Ania와 같은 방향이라 잠깐 함께 걷는다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ania"
+ },
+ "register": "반말(친구)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "goal": "표현: Prosto i w lewo · Jasne · Całe życie",
+ "expressions": [
+  "prosto i w lewo",
+  "jasne",
+  "całe życie"
+ ],
+ "inflect": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Przepraszam, jak dojść na Rynek?",
+   "rd": "프셰프라샴, 약 도이시치 나 리넥?",
+   "ko": "저기, 광장에 어떻게 가?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Prosto i w lewo. Też tam idę.",
+   "rd": "프로스토 이 브 레보. 테슈 탐 이데.",
+   "ko": "쭉 가서 왼쪽. 나도 거기 가.",
+   "note": "Prosto i w lewo = 쭉 가서 왼쪽(길을 알려 줄 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Prosto",
+     "prosto",
+     ""
+    ],
+    [
+     "lewo",
+     "lewo",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Mogę pójść z tobą?",
+   "rd": "모게 푸이시치 스 토봉?",
+   "ko": "같이 가도 돼?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Jasne. Chodźmy.",
+   "rd": "야스네. 호지미.",
+   "ko": "그럼. 가자.",
+   "note": "Jasne = 그럼, 물론(흔쾌히 좋다고 할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Długo tu mieszkasz?",
+   "rd": "드우고 투 미에슈카슈?",
+   "ko": "여기 오래 살았어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "mieszkasz",
+     "mieszkać",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Całe życie. A ty zwiedzasz miasto?",
+   "rd": "차웨 지치에. 아 티 즈비에자슈 미아스토?",
+   "ko": "평생. 너는 구경 중이야?",
+   "note": "Całe życie = 평생, 쭉(얼마나 오래인지 강조할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Trochę. Tak, z tobą jest łatwiej.",
+   "rd": "트로헤. 탁, 스 토봉 예스트 와트피에이.",
+   "ko": "조금. 너랑 가니까 더 쉽네.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "To pokażę ci coś więcej.",
+   "rd": "토 포카제 치 초시 비엥체이.",
+   "ko": "그럼 더 보여 줄게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "free": true,
+ "src": "L1-04",
+ "written_by": "cg"
+}

@@ -1,0 +1,232 @@
+{
+ "id": "r2_work_n01",
+ "level": "R2",
+ "island": "work",
+ "kind": "long",
+ "title": "새 동료",
+ "emoji": "💼",
+ "scene": "Alex가 새로 온 동료 Beata의 일을 칭찬하며 가까워진다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Beata"
+ },
+ "register": "반말(친구)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "work"
+ ],
+ "goal": "표현: Nie było widać · dopiero tydzień · Nie przesadzaj",
+ "expressions": [
+  "nie było widać",
+  "dopiero tydzień",
+  "nie przesadzaj",
+  "mogę cię oprowadzić"
+ ],
+ "inflect": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Widziałem twoją prezentację. Świetnie wyszła.",
+   "rd": "비지아웸 트포용 프레젠타츠예. 시피에트니에 비슈와.",
+   "ko": "네 발표 봤어. 정말 좋았어.",
+   "note": "",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": [],
+   "es_f": "Widziałam twoją prezentację. Świetnie wyszła.",
+   "rd_f": "비지아왐 트포용 프레젠타츠예. 시피에트니에 비슈와."
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Naprawdę? Strasznie się denerwowałam.",
+   "rd": "나프라브데? 스트라슈니에 시엥 데네르보바왐.",
+   "ko": "정말? 엄청 긴장했는데.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Nie było widać. Brzmiałaś bardzo spokojnie.",
+   "rd": "니에 비워 비다치. 브즈미아와시 바르조 스포코이니에.",
+   "ko": "티 안 났어. 아주 차분하게 말하던데.",
+   "note": "Nie było widać = 티 안 났어(겉으로 드러나지 않았다고 할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "To miłe. Jestem tu dopiero tydzień.",
+   "rd": "토 미웨. 예스템 투 도피에로 티지엔.",
+   "ko": "고마워. 나 여기 온 지 일주일밖에 안 됐어.",
+   "note": "dopiero tydzień = 이제 겨우 일주일(얼마 안 됐다고 할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "miłe",
+     "miły",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "I już wiesz tu więcej ode mnie.",
+   "rd": "이 유슈 비에슈 투 비엥체이 오데 므니에.",
+   "ko": "근데 벌써 나보다 다 잘 알잖아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Nie przesadzaj. Wciąż gubię się w biurze.",
+   "rd": "니에 프셰사자이. 프치옹슈 구비에 시엥 브 비우제.",
+   "ko": "과장하지 마. 아직도 사무실에서 길을 잃어.",
+   "note": "Nie przesadzaj = 과장하지 마(칭찬이 지나치다고 할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Mogę cię oprowadzić.",
+   "rd": "모게 치에 오프로바지치.",
+   "ko": "내가 안내해 줄 수 있어.",
+   "note": "Mogę cię oprowadzić = 내가 구경시켜 줄게(장소를 안내하겠다고 할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Serio? A gdzie tu jest najlepsza kawa?",
+   "rd": "세리오? 아 그지에 투 예스트 나이레프샤 카바?",
+   "ko": "그래? 그럼 제일 맛있는 커피는 어디야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "kawa",
+     "kawa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Nie u nas. Dwie ulice dalej.",
+   "rd": "니에 우 나스. 드비에 울리체 달레이.",
+   "ko": "여기 말고. 두 블록 떨어진 곳.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "u",
+     "u",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "To dość daleko od biura.",
+   "rd": "토 도시치 달레코 오트 비우라.",
+   "ko": "사무실에서 머네.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "daleko",
+     "daleko",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "No właśnie. Idealnie na przerwę.",
+   "rd": "노 브와시니에. 이데알니에 나 프셰르베.",
+   "ko": "그러니까. 쉬는 시간에 딱이지.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Idealnie",
+     "idealnie",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Dobra. Zaprowadź mnie tam jutro.",
+   "rd": "도브라. 자프로바치 므니에 탐 유트로.",
+   "ko": "좋아. 내일 거기 데려가 줘.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "jutro",
+     "jutro",
+     ""
+    ]
+   ]
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "free": false,
+ "src": "L2-22",
+ "written_by": "cg"
+}

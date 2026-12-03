@@ -1,0 +1,254 @@
+{
+ "id": "r2_love_n02",
+ "level": "R2",
+ "island": "love",
+ "kind": "long",
+ "title": "잘 들어갔어?",
+ "emoji": "💘",
+ "scene": "첫 데이트를 마친 밤, 집에 도착한 Alex가 Marek에게 전화한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marek"
+ },
+ "register": "반말(썸)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "love"
+ ],
+ "goal": "표현: Właśnie wszedłem · Miło, że dzwonisz · Dobrze się bawiłem",
+ "expressions": [
+  "właśnie wszedłem",
+  "miło, że dzwonisz",
+  "dobrze się bawiłem",
+  "następnym razem"
+ ],
+ "inflect": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Halo? Dotarłeś już do domu?",
+   "rd": "할로? 도타르웨시 유슈 도 도무?",
+   "ko": "여보세요? 집에 도착했어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Właśnie wszedłem. A u ciebie?",
+   "rd": "브와시니에 프셰드웸. 아 우 치에비에?",
+   "ko": "방금 들어왔어. 너는?",
+   "note": "Właśnie wszedłem = 방금 들어왔어(막 도착했을 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "u",
+     "u",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Ja też. Tak tylko sprawdzam.",
+   "rd": "야 테슈. 탁 틸코 스프라브잠.",
+   "ko": "나도. 그냥 확인해 보는 거야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Miło, że dzwonisz.",
+   "rd": "미워, 제 즈보니슈.",
+   "ko": "전화해 줘서 좋다.",
+   "note": "Miło, że dzwonisz = 전화해 줘서 좋다(연락이 반가울 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "Miło",
+     "miło",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Super się dziś bawiłem.",
+   "rd": "수페르 시엥 지시 바비웸.",
+   "ko": "오늘 정말 즐거웠어.",
+   "note": "Dobrze się bawiłem = 즐거웠어(만남이 좋았다고 할 때)",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Super",
+     "super",
+     ""
+    ]
+   ],
+   "es_f": "Super się dziś bawiłam.",
+   "rd_f": "수페르 시엥 지시 바비왐."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Ja też. Szkoda, że tak krótko.",
+   "rd": "야 테슈. 슈코다, 제 탁 크루트코.",
+   "ko": "나도. 너무 짧아서 아쉬워.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Szkoda",
+     "szkoda",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Trzy godziny to dla ciebie krótko?",
+   "rd": "치 고지니 토 들라 치에비에 크루트코?",
+   "ko": "세 시간이 짧아?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Trzy",
+     "trzy",
+     ""
+    ],
+    [
+     "godziny",
+     "godzina",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Z tobą tak. Nawet nie zauważyłem.",
+   "rd": "스 토봉 탁. 나베트 니에 자우바지웸.",
+   "ko": "너랑은 그래. 시간 가는 줄도 몰랐어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "To następnym razem posiedzimy dłużej.",
+   "rd": "토 나스템프님 라젬 포시에지미 드우제이.",
+   "ko": "그럼 다음엔 더 오래 있자.",
+   "note": "następnym razem = 다음번에(다음 약속을 말할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "razem",
+     "razem",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "A kiedy ten następny raz?",
+   "rd": "아 키에디 텐 나스템프니 라스?",
+   "ko": "다음이 언제인데?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Jutro to nie za wcześnie?",
+   "rd": "유트로 토 니에 자 프체시니에?",
+   "ko": "내일은 너무 이른가?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Jutro",
+     "jutro",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Jutro jest idealnie.",
+   "rd": "유트로 예스트 이데알니에.",
+   "ko": "내일이 딱 좋아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Jutro",
+     "jutro",
+     ""
+    ],
+    [
+     "idealnie",
+     "idealnie",
+     ""
+    ]
+   ]
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "free": false,
+ "src": "L2-02",
+ "written_by": "cg"
+}

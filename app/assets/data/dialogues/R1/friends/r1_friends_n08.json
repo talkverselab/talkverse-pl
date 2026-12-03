@@ -1,0 +1,151 @@
+{
+ "id": "r1_friends_n08",
+ "level": "R1",
+ "island": "friends",
+ "kind": "short",
+ "title": "무슨 영화 볼까",
+ "emoji": "🤝",
+ "scene": "영화관 앞에서 Alex와 Kamil이 영화를 고른다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kamil"
+ },
+ "register": "반말(친구)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "표현: Na co idziemy? · Nie bardzo · Może być",
+ "expressions": [
+  "na co idziemy?",
+  "nie bardzo",
+  "może być"
+ ],
+ "inflect": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Na co idziemy?",
+   "rd": "나 초 이지에미?",
+   "ko": "우리 뭐 볼까?",
+   "note": "Na co idziemy? = 뭐 보러 갈까?(영화·공연을 고를 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Lubisz horrory?",
+   "rd": "루비슈 호르로리?",
+   "ko": "공포 영화 좋아해?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Lubisz",
+     "lubić",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Nie bardzo. Boję się.",
+   "rd": "니에 바르조. 보예 시엥.",
+   "ko": "별로. 무서워.",
+   "note": "Nie bardzo = 별로(부드럽게 싫다고 할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "To dobrze. Będę obok.",
+   "rd": "토 도브제. 벵데 오복.",
+   "ko": "잘됐네. 내가 옆에 있을게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "A może jakaś komedia?",
+   "rd": "아 모제 야카시 코메디아?",
+   "ko": "코미디는 어때?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "To też może być.",
+   "rd": "토 테슈 모제 비치.",
+   "ko": "그것도 괜찮아.",
+   "note": "Może być = 괜찮아, 그것도 좋아(무난하게 동의할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "To wybierz miejsca.",
+   "rd": "토 비비에슈 미에이스차.",
+   "ko": "그럼 자리 골라.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "miejsca",
+     "miejsce",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Zawsze ostatni rząd.",
+   "rd": "자프셰 오스타트니 종트.",
+   "ko": "언제나 맨 뒷줄.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "free": false,
+ "src": "L1-17",
+ "written_by": "cg"
+}

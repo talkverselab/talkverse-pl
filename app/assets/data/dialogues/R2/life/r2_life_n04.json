@@ -1,0 +1,223 @@
+{
+ "id": "r2_life_n04",
+ "level": "R2",
+ "island": "life",
+ "kind": "long",
+ "title": "거기 진짜 맛있어",
+ "emoji": "🏠",
+ "scene": "Krzysiek가 단골 식당을 추천하고 Alex와 같이 가기로 한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Krzysiek"
+ },
+ "register": "반말(친구)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "표현: To tajemnica · Co tam dają? · Palce lizać",
+ "expressions": [
+  "to tajemnica",
+  "co tam dają?",
+  "palce lizać",
+  "nie trafisz"
+ ],
+ "inflect": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Polecisz jakieś dobre miejsce na obiad?",
+   "rd": "폴레치슈 야키에시 도브레 미에이스체 나 오비아트?",
+   "ko": "점심 먹기 좋은 데 알아?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "miejsce",
+     "miejsce",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Znam jedno. Ale to tajemnica.",
+   "rd": "즈남 예드노. 알레 토 타옘니차.",
+   "ko": "한 군데. 근데 비밀이야.",
+   "note": "To tajemnica = 비밀이야(뜸을 들이며 말할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "A dlaczego to tajemnica?",
+   "rd": "아 들라체고 토 타옘니차?",
+   "ko": "왜 비밀이야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Bo jest małe, a prowadzi je moja ciocia.",
+   "rd": "보 예스트 마웨, 아 프로바지 예 모야 치오치아.",
+   "ko": "작은 곳이라. 그리고 우리 이모가 하는 데야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "małe",
+     "mały",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Nie powiem nikomu. Co tam dają?",
+   "rd": "니에 포비엠 니코무. 초 탐 다용?",
+   "ko": "아무한테도 말 안 할게. 뭐가 나와?",
+   "note": "Co tam dają? = 거기 뭐가 나와?(식당 메뉴를 편하게 물을 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Najlepsze pierogi w całym mieście. Palce lizać.",
+   "rd": "나이레프셰 피에로기 프 차윔 미에시치에. 팔체 리자치.",
+   "ko": "이 도시 최고의 피에로기. 진짜 맛있어.",
+   "note": "Palce lizać = 손가락을 빨 만큼 맛있어(아주 맛있다고 할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "pierogi",
+     "pieróg",
+     ""
+    ],
+    [
+     "mieście",
+     "miasto",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Muszę tam teraz iść.",
+   "rd": "무셰 탐 테라스 이시치.",
+   "ko": "이제 꼭 가 봐야겠네.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Sam nie trafisz. Nie ma szyldu.",
+   "rd": "삼 니에 트라피슈. 니에 마 실두.",
+   "ko": "혼자서는 못 찾아. 간판이 없거든.",
+   "note": "Nie trafisz = 못 찾아갈걸(길이 어렵다고 할 때)",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": [],
+   "es_f": "Sama nie trafisz. Nie ma szyldu.",
+   "rd_f": "사마 니에 트라피슈. 니에 마 실두."
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "To jak mam je znaleźć?",
+   "rd": "토 약 맘 예 즈날레시치?",
+   "ko": "그럼 어떻게 찾아?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Chodź ze mną, zabiorę cię tam.",
+   "rd": "호치 제 므농, 자비오레 치에 탐.",
+   "ko": "나랑 가자. 내가 데려갈게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Kiedy? Jestem głodny już w tej chwili.",
+   "rd": "키에디? 예스템 그워드니 유슈 프 테이 흐필리.",
+   "ko": "언제? 나 지금 배고픈데.",
+   "note": "",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": [],
+   "es_f": "Kiedy? Jestem głodna już w tej chwili.",
+   "rd_f": "키에디? 예스템 그워드나 유슈 프 테이 흐필리."
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "No to chodź. Mój stolik jest przy oknie.",
+   "rd": "노 토 호치. 무이 스톨릭 예스트 프시 오크니에.",
+   "ko": "그럼 가자. 내 자리는 창가야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "free": false,
+ "src": "L2-28",
+ "written_by": "cg"
+}

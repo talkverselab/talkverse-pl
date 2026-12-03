@@ -1,0 +1,210 @@
+{
+ "id": "r2_life_n01",
+ "level": "R2",
+ "island": "life",
+ "kind": "long",
+ "title": "내가 해 줄게",
+ "emoji": "🏠",
+ "scene": "Alex가 저녁을 해 주겠다고 Emilia를 집에 초대한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Emilia"
+ },
+ "register": "반말(친구)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "표현: Nic szczególnego · U mnie · Od kiedy?",
+ "expressions": [
+  "nic szczególnego",
+  "u mnie",
+  "od kiedy?",
+  "mam coś przynieść?"
+ ],
+ "inflect": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Co robisz w piątek wieczorem?",
+   "rd": "초 로비슈 프 피옹텍 비에초렘?",
+   "ko": "금요일 저녁에 뭐 해?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "wieczorem",
+     "wieczór",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Nic szczególnego. Co proponujesz?",
+   "rd": "니츠 슈체굴네고. 초 프로포누예슈?",
+   "ko": "특별한 건 없어. 뭐 하자는 건데?",
+   "note": "Nic szczególnego = 특별한 건 없어(별일 없다고 할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Kolację. U mnie. Ja gotuję.",
+   "rd": "콜라츠예. 우 므니에. 야 고투예.",
+   "ko": "저녁. 우리 집에서. 내가 요리해.",
+   "note": "U mnie = 우리 집에서(집으로 초대할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "U",
+     "u",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Serio gotujesz? Od kiedy?",
+   "rd": "세리오 고투예슈? 오트 키에디?",
+   "ko": "네가 요리를? 언제부터?",
+   "note": "Od kiedy? = 언제부터?(뜻밖이라 되물을 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Od piątku. Szybko się uczę.",
+   "rd": "오트 피옹트쿠. 시프코 시엥 우체.",
+   "ko": "금요일부터. 나 빨리 배워.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "uczę",
+     "uczyć",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "A co będzie w menu?",
+   "rd": "아 초 벵지에 브 메뉴?",
+   "ko": "메뉴는 뭔데?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Makaron. I deser-niespodzianka.",
+   "rd": "마카론. 이 데세르-니에스포지안카.",
+   "ko": "파스타. 그리고 디저트는 비밀.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Brzmi trochę ryzykownie. Mam coś przynieść?",
+   "rd": "브즈미 트로헤 리지코브니에. 맘 초시 프시니에시치?",
+   "ko": "위험하게 들리네. 뭐 가져갈까?",
+   "note": "Mam coś przynieść? = 뭐 가져갈까?(초대받았을 때 묻는 말)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Tylko siebie i dobry humor.",
+   "rd": "틸코 시에비에 이 도브리 후모르.",
+   "ko": "너만 오면 돼. 좋은 기분이랑.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "To akurat zawsze mam.",
+   "rd": "토 아쿠라트 자프셰 맘.",
+   "ko": "그건 늘 있지.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Wiem. Dlatego właśnie zapraszam.",
+   "rd": "비엠. 들라테고 브와시니에 자프라샴.",
+   "ko": "알아. 그래서 초대하는 거야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Wpadnę o siódmej. Nie spal tego makaronu.",
+   "rd": "프파드네 오 시우드메이. 니에 스팔 테고 마카로누.",
+   "ko": "7시에 갈게. 파스타 태우지 마.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "free": false,
+ "src": "L2-10",
+ "written_by": "cg"
+}

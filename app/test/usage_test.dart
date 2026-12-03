@@ -18,7 +18,7 @@ void main() {
       expect(tier[d['id']], d['free'] == true ? 'free' : 'pro', reason: '${d['id']}');
       if (d['free'] == true) free++;
     }
-    expect(free, 56);
+    expect(free, 66);
     expect(tier['sense/L5-talk'], 'free');
     expect(tier['sense/L6-talk'], 'pro');
     expect(tier['grammar/step1'], 'free');

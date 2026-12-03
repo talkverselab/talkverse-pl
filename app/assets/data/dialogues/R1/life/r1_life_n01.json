@@ -1,0 +1,155 @@
+{
+ "id": "r1_life_n01",
+ "level": "R1",
+ "island": "life",
+ "kind": "short",
+ "title": "엘리베이터에서 만난 이웃",
+ "emoji": "🏠",
+ "scene": "Alex와 같은 건물에 사는 Marta가 엘리베이터에서 처음 인사한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marta"
+ },
+ "register": "반말(친구)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "표현: od tygodnia · Miło mi · Wpadnij kiedyś",
+ "expressions": [
+  "od tygodnia",
+  "miło mi",
+  "wpadnij kiedyś"
+ ],
+ "inflect": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Hej. Na które?",
+   "rd": "헤이. 나 크투레?",
+   "ko": "안녕. 몇 층?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Na czwarte, dzięki. Mieszkasz tu?",
+   "rd": "나 치파르테, 지엥키. 미에슈카슈 투?",
+   "ko": "4층, 고마워. 여기 살아?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Mieszkasz",
+     "mieszkać",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "No, od tygodnia.",
+   "rd": "노, 오트 티고드니아.",
+   "ko": "응, 일주일 됐어.",
+   "note": "od tygodnia = 일주일 전부터(얼마나 됐는지 말할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Czyli jesteśmy sąsiadami.",
+   "rd": "칠리 예스테시미 송시아다미.",
+   "ko": "그럼 우리 이웃이네.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Miło mi. Mam na imię {name}.",
+   "rd": "미워 미. 맘 나 이미에 {name}.",
+   "ko": "반가워. 내 이름은 Alex야.",
+   "note": "Miło mi = 반가워(처음 인사할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Miło",
+     "miło",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Marta. Jestem pod siódemką.",
+   "rd": "마르타. 예스템 포트 시우뎀콩.",
+   "ko": "마르타야. 7호에 살아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Będę pamiętał.",
+   "rd": "벵데 파미엥타우.",
+   "ko": "기억해 둘게.",
+   "note": "",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": [],
+   "es_f": "Będę pamiętała.",
+   "rd_f": "벵데 파미엥타와."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Wpadnij kiedyś do mnie na herbatę.",
+   "rd": "프파드니 키에디시 도 므니에 나 헤르바테.",
+   "ko": "언제 우리 집에 차 마시러 와.",
+   "note": "Wpadnij kiedyś = 언제 한번 들러(가볍게 초대할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "free": false,
+ "src": "L1-02",
+ "written_by": "cg"
+}

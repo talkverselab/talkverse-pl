@@ -1,0 +1,210 @@
+{
+ "id": "r2_friends_n05",
+ "level": "R2",
+ "island": "friends",
+ "kind": "long",
+ "title": "며칠 못 보는 전날",
+ "emoji": "🤝",
+ "scene": "Igor가 일주일 출장을 떠나기 전날 저녁, Alex와 이야기한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Igor"
+ },
+ "register": "반말(친구)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "표현: Szybko minie · co wieczór · Właśnie o to chodzi",
+ "expressions": [
+  "szybko minie",
+  "co wieczór",
+  "właśnie o to chodzi",
+  "tęsknię za tobą"
+ ],
+ "inflect": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "O której masz jutro pociąg?",
+   "rd": "오 크투레이 마슈 유트로 포치옹크?",
+   "ko": "내일 기차 몇 시야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "jutro",
+     "jutro",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "O szóstej rano. No niestety.",
+   "rd": "오 슈스테이 라노. 노 니에스테티.",
+   "ko": "아침 6시. 아쉽게도.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "szóstej",
+     "szósty",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Cały tydzień. To dość długo.",
+   "rd": "차위 티지엔. 토 도시치 드우고.",
+   "ko": "일주일 내내. 길다.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Szybko minie. Zobaczysz.",
+   "rd": "시프코 미니에. 조바치슈.",
+   "ko": "금방 갈 거야. 두고 봐.",
+   "note": "Szybko minie = 금방 지나갈 거야(기다림을 달랠 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Tobie może tak. Ja tu zostaję.",
+   "rd": "토비에 모제 탁. 야 투 조스타예.",
+   "ko": "너한테는 그럴지도. 난 여기 남잖아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Będę dzwonił co wieczór.",
+   "rd": "벵데 즈보니우 초 비에추르.",
+   "ko": "매일 저녁 전화할게.",
+   "note": "co wieczór = 매일 저녁(되풀이되는 때를 말할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "wieczór",
+     "wieczór",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Obiecujesz? Nawet jak będziesz zmęczony?",
+   "rd": "오비에추예슈? 나베트 약 벵지에슈 즈멩초니?",
+   "ko": "약속해? 피곤해도?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Zwłaszcza wtedy. Chcę słyszeć twój głos.",
+   "rd": "즈브와슈차 프테디. 흐체 스위셰치 트푸이 그워스.",
+   "ko": "그럴 때일수록. 네 목소리 듣고 싶어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Weź mój szalik. Tam jest zimno.",
+   "rd": "베시 무이 샬릭. 탐 예스트 짐노.",
+   "ko": "내 목도리 가져가. 거긴 추워.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Będzie pachniał tobą.",
+   "rd": "벵지에 파흐니아우 토봉.",
+   "ko": "너 냄새가 나겠네.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Właśnie o to chodzi.",
+   "rd": "브와시니에 오 토 호지.",
+   "ko": "바로 그러라고 주는 거야.",
+   "note": "Właśnie o to chodzi = 바로 그거야(의도가 그것이라고 할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Już za tobą tęsknię.",
+   "rd": "유슈 자 토봉 텡스크니에.",
+   "ko": "벌써 보고 싶다.",
+   "note": "Tęsknię za tobą = 보고 싶어(그리울 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "free": false,
+ "src": "L2-09",
+ "written_by": "cg"
+}

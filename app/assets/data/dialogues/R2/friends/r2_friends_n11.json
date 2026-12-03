@@ -1,0 +1,204 @@
+{
+ "id": "r2_friends_n11",
+ "level": "R2",
+ "island": "friends",
+ "kind": "long",
+ "title": "사진 찍어 줄게",
+ "emoji": "🤝",
+ "scene": "공원에서 Nikola가 Alex의 사진을 찍어 주며 자세를 잡아 준다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Nikola"
+ },
+ "register": "반말(친구)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "표현: Zrobię ci zdjęcie · Po prostu · Pokażę ci",
+ "expressions": [
+  "zrobię ci zdjęcie",
+  "po prostu",
+  "pokażę ci",
+  "uśmiechnij się"
+ ],
+ "inflect": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Stań tam pod drzewem. Zrobię ci zdjęcie.",
+   "rd": "스탄 탐 포트 드제벰. 즈로비에 치 즈디엥치에.",
+   "ko": "저기 나무 밑에 서 봐. 사진 찍어 줄게.",
+   "note": "Zrobię ci zdjęcie = 사진 찍어 줄게(사진을 찍어 주겠다고 할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "zdjęcie",
+     "zdjąć",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Tu? Nie umiem pozować.",
+   "rd": "투? 니에 우미엠 포조바치.",
+   "ko": "여기? 나 포즈 못 잡아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Nie pozuj. Po prostu stój.",
+   "rd": "니에 포주이. 포 프로스투 스투이.",
+   "ko": "포즈 잡지 마. 그냥 서 있어.",
+   "note": "Po prostu = 그냥(복잡하게 생각하지 말라고 할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Co mam zrobić z rękami?",
+   "rd": "초 맘 즈로비치 즈 렝카미?",
+   "ko": "손은 어떻게 해?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Poczekaj, zaraz ci pokażę.",
+   "rd": "포체카이, 자라스 치 포카제.",
+   "ko": "기다려, 내가 보여 줄게.",
+   "note": "Pokażę ci = 내가 보여 줄게(직접 해 보이며 알려 줄 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Tak jest dobrze?",
+   "rd": "탁 예스트 도브제?",
+   "ko": "이렇게 하면 돼?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Prawie. Głowa trochę wyżej.",
+   "rd": "프라비에. 그워바 트로헤 비제이.",
+   "ko": "거의. 고개 조금만 더 들어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Stoisz bardzo blisko.",
+   "rd": "스토이슈 바르조 블리스코.",
+   "ko": "너 엄청 가까이 서 있다.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "blisko",
+     "blisko",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Muszę. Inaczej nie widzę.",
+   "rd": "무셰. 이나체이 니에 비제.",
+   "ko": "그래야 돼. 안 그러면 안 보여.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "A czego nie widzisz?",
+   "rd": "아 체고 니에 비지슈?",
+   "ko": "뭐가 안 보이는데?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Twoich oczu. Teraz się uśmiechnij.",
+   "rd": "트포이흐 오추. 테라스 시엥 우시미에흐니.",
+   "ko": "네 눈. 이제 웃어 봐.",
+   "note": "Uśmiechnij się = 웃어 봐(사진 찍을 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Przy tobie to łatwe.",
+   "rd": "프시 토비에 토 와트페.",
+   "ko": "네 앞에선 그게 쉽네.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "free": false,
+ "src": "L2-20",
+ "written_by": "cg"
+}

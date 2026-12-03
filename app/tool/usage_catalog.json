@@ -127,12 +127,12 @@
   },
   {
    "page": "r1_friends_a6",
-   "tier": "pro",
+   "tier": "free",
    "title": "작은 모자 착각"
   },
   {
    "page": "r1_friends_b1",
-   "tier": "pro",
+   "tier": "free",
    "title": "멀쩡한 카메라"
   },
   {
@@ -197,12 +197,12 @@
   },
   {
    "page": "r1_life_b2",
-   "tier": "pro",
+   "tier": "free",
    "title": "야쿠프가 누구야"
   },
   {
    "page": "r1_life_b3",
-   "tier": "pro",
+   "tier": "free",
    "title": "내가 고칠게"
   },
   {
@@ -257,12 +257,12 @@
   },
   {
    "page": "r1_love_b2",
-   "tier": "pro",
+   "tier": "free",
    "title": "딱 한 장"
   },
   {
    "page": "r1_love_b3",
-   "tier": "pro",
+   "tier": "free",
    "title": "새벽 두 시 자피에칸카"
   },
   {
@@ -317,7 +317,7 @@
   },
   {
    "page": "r1_study_c2",
-   "tier": "pro",
+   "tier": "free",
    "title": "지금 어디야"
   },
   {
@@ -347,7 +347,7 @@
   },
   {
    "page": "r1_travel_c2",
-   "tier": "pro",
+   "tier": "free",
    "title": "담요 말고"
   },
   {
@@ -547,7 +547,7 @@
   },
   {
    "page": "r2_work_b1",
-   "tier": "free",
+   "tier": "pro",
    "title": "전자레인지 비고스 대소동"
   },
   {
@@ -749,6 +749,256 @@
    "page": "r4_culture_a1",
    "tier": "free",
    "title": "욕조 친구 제네크"
+  },
+  {
+   "page": "r1_friends_n01",
+   "tier": "pro",
+   "title": "우산 하나"
+  },
+  {
+   "page": "r1_friends_n02",
+   "tier": "pro",
+   "title": "끊기 아쉬운 통화"
+  },
+  {
+   "page": "r1_friends_n03",
+   "tier": "pro",
+   "title": "토요일에 시간 돼?"
+  },
+  {
+   "page": "r1_friends_n04",
+   "tier": "pro",
+   "title": "처음 얼굴을 본 날"
+  },
+  {
+   "page": "r1_friends_n05",
+   "tier": "pro",
+   "title": "오늘 좀 달라 보여"
+  },
+  {
+   "page": "r1_friends_n06",
+   "tier": "pro",
+   "title": "연락이 늦은 이유"
+  },
+  {
+   "page": "r1_friends_n07",
+   "tier": "pro",
+   "title": "저녁 뭐 먹지"
+  },
+  {
+   "page": "r1_friends_n08",
+   "tier": "pro",
+   "title": "무슨 영화 볼까"
+  },
+  {
+   "page": "r1_friends_n09",
+   "tier": "pro",
+   "title": "아픈 날 걸려 온 전화"
+  },
+  {
+   "page": "r1_friends_n10",
+   "tier": "pro",
+   "title": "발음 한 번만 더"
+  },
+  {
+   "page": "r1_life_n01",
+   "tier": "pro",
+   "title": "엘리베이터에서 만난 이웃"
+  },
+  {
+   "page": "r1_life_n02",
+   "tier": "pro",
+   "title": "카페 옆자리"
+  },
+  {
+   "page": "r1_life_n03",
+   "tier": "pro",
+   "title": "빵집 단골"
+  },
+  {
+   "page": "r1_love_n01",
+   "tier": "pro",
+   "title": "집 앞에서"
+  },
+  {
+   "page": "r1_love_n02",
+   "tier": "pro",
+   "title": "다음에 또"
+  },
+  {
+   "page": "r1_love_n03",
+   "tier": "pro",
+   "title": "작은 선물"
+  },
+  {
+   "page": "r1_study_n01",
+   "tier": "free",
+   "title": "언어교류 앱 첫 통화"
+  },
+  {
+   "page": "r1_study_n02",
+   "tier": "pro",
+   "title": "언어교류 모임 첫날"
+  },
+  {
+   "page": "r1_study_n03",
+   "tier": "pro",
+   "title": "우연히 다시"
+  },
+  {
+   "page": "r1_travel_n01",
+   "tier": "free",
+   "title": "같은 방향"
+  },
+  {
+   "page": "r2_friends_n01",
+   "tier": "pro",
+   "title": "그 사진 속 사람"
+  },
+  {
+   "page": "r2_friends_n02",
+   "tier": "pro",
+   "title": "또 늦었네"
+  },
+  {
+   "page": "r2_friends_n03",
+   "tier": "pro",
+   "title": "먼저 사과하기"
+  },
+  {
+   "page": "r2_friends_n04",
+   "tier": "pro",
+   "title": "뭐라고 소개할까"
+  },
+  {
+   "page": "r2_friends_n05",
+   "tier": "pro",
+   "title": "며칠 못 보는 전날"
+  },
+  {
+   "page": "r2_friends_n06",
+   "tier": "pro",
+   "title": "한동안 연락 없던 친구"
+  },
+  {
+   "page": "r2_friends_n07",
+   "tier": "pro",
+   "title": "소개해 줄 사람이 있어"
+  },
+  {
+   "page": "r2_friends_n08",
+   "tier": "pro",
+   "title": "이사 도와줄래?"
+  },
+  {
+   "page": "r2_friends_n09",
+   "tier": "pro",
+   "title": "같이 뛰자"
+  },
+  {
+   "page": "r2_friends_n10",
+   "tier": "pro",
+   "title": "빌려준 책"
+  },
+  {
+   "page": "r2_friends_n11",
+   "tier": "pro",
+   "title": "사진 찍어 줄게"
+  },
+  {
+   "page": "r2_life_n01",
+   "tier": "pro",
+   "title": "내가 해 줄게"
+  },
+  {
+   "page": "r2_life_n02",
+   "tier": "pro",
+   "title": "어느 쪽이 나아?"
+  },
+  {
+   "page": "r2_life_n03",
+   "tier": "pro",
+   "title": "한 치수 큰 걸로"
+  },
+  {
+   "page": "r2_life_n04",
+   "tier": "pro",
+   "title": "거기 진짜 맛있어"
+  },
+  {
+   "page": "r2_life_n05",
+   "tier": "pro",
+   "title": "잘못 나온 음식"
+  },
+  {
+   "page": "r2_life_n06",
+   "tier": "pro",
+   "title": "늘 같은 걸로요?"
+  },
+  {
+   "page": "r2_love_n01",
+   "tier": "pro",
+   "title": "말할까 말까"
+  },
+  {
+   "page": "r2_love_n02",
+   "tier": "pro",
+   "title": "잘 들어갔어?"
+  },
+  {
+   "page": "r2_love_n03",
+   "tier": "pro",
+   "title": "우리 무슨 사이야?"
+  },
+  {
+   "page": "r2_love_n04",
+   "tier": "pro",
+   "title": "손잡아도 돼?"
+  },
+  {
+   "page": "r2_love_n05",
+   "tier": "pro",
+   "title": "연애 상담"
+  },
+  {
+   "page": "r2_love_n06",
+   "tier": "pro",
+   "title": "너 요즘 달라졌어"
+  },
+  {
+   "page": "r2_love_n07",
+   "tier": "pro",
+   "title": "시장에서 고른 선물"
+  },
+  {
+   "page": "r2_study_n01",
+   "tier": "free",
+   "title": "시험 전날 도서관"
+  },
+  {
+   "page": "r2_travel_n01",
+   "tier": "pro",
+   "title": "이어폰 한쪽"
+  },
+  {
+   "page": "r2_travel_n02",
+   "tier": "pro",
+   "title": "산이 좋아, 바다가 좋아?"
+  },
+  {
+   "page": "r2_travel_n03",
+   "tier": "pro",
+   "title": "발표를 망친 날"
+  },
+  {
+   "page": "r2_work_n01",
+   "tier": "pro",
+   "title": "새 동료"
+  },
+  {
+   "page": "r2_work_n02",
+   "tier": "pro",
+   "title": "퇴근하고 저녁 어때?"
   },
   {
    "page": "sense/L1-talk",

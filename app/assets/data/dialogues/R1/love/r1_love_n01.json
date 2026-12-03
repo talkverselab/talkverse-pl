@@ -1,0 +1,145 @@
+{
+ "id": "r1_love_n01",
+ "level": "R1",
+ "island": "love",
+ "kind": "short",
+ "title": "집 앞에서",
+ "emoji": "💘",
+ "scene": "Alex가 Iga를 집 앞까지 데려다주고 헤어지기 직전 머뭇거린다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Iga"
+ },
+ "register": "반말(썸)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "love"
+ ],
+ "goal": "표현: Szybko minęło · Dziękuję za dziś · To ja dziękuję",
+ "expressions": [
+  "szybko minęło",
+  "dziękuję za dziś",
+  "to ja dziękuję"
+ ],
+ "inflect": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Już jesteśmy. Te zielone drzwi.",
+   "rd": "유슈 예스테시미. 테 지엘로네 드즈비.",
+   "ko": "다 왔어. 저 초록색 문.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Szybko minęło.",
+   "rd": "시프코 미넹워.",
+   "ko": "금방 왔네.",
+   "note": "Szybko minęło = 시간이 금방 갔다(즐거운 시간이 끝나 아쉬울 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Za szybko.",
+   "rd": "자 시프코.",
+   "ko": "너무 금방.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Dziękuję za dziś.",
+   "rd": "지엥쿠예 자 지시.",
+   "ko": "오늘 고마웠어.",
+   "note": "Dziękuję za dziś = 오늘 고마웠어(헤어질 때 하는 인사)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "To ja dziękuję.",
+   "rd": "토 야 지엥쿠예.",
+   "ko": "내가 고맙지.",
+   "note": "To ja dziękuję = 내가 더 고맙지(고맙다는 말을 되돌려 줄 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Więc... dobranoc?",
+   "rd": "비엥츠... 도브라노츠?",
+   "ko": "그럼... 잘 자?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Czekaj. Jeszcze chwilę.",
+   "rd": "체카이. 예슈체 흐필레.",
+   "ko": "기다려. 조금만 더.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Czekaj",
+     "czekać",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Nie uciekam nigdzie.",
+   "rd": "니에 우치에캄 니그지에.",
+   "ko": "나 어디 안 도망가.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "free": false,
+ "src": "L1-12",
+ "written_by": "cg"
+}

@@ -1,0 +1,240 @@
+{
+ "id": "r2_friends_n06",
+ "level": "R2",
+ "island": "friends",
+ "kind": "long",
+ "title": "한동안 연락 없던 친구",
+ "emoji": "🤝",
+ "scene": "몇 달 연락이 끊겼던 친구 Gosia에게 Alex가 전화한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Gosia"
+ },
+ "register": "반말(친구)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "표현: nie odzywać się · Co się z tobą działo? · Im dłużej, tym trudniej",
+ "expressions": [
+  "nie odzywać się",
+  "co się z tobą działo?",
+  "im dłużej, tym trudniej",
+  "to co, ...?"
+ ],
+ "inflect": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Hej, Gosia. To ja. Pamiętasz mnie jeszcze?",
+   "rd": "헤이, 고시아. 토 야. 파미엥타슈 므니에 예슈체?",
+   "ko": "안녕, 고시아. 나야. 아직 나 기억해?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Pamiętasz",
+     "pamiętać",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "{name}! Myślałam, że zmieniłeś numer telefonu.",
+   "rd": "{name}! 미시라왐, 제 즈미에니웨시 누메르 텔레포누.",
+   "ko": "{name}! 번호 바꾼 줄 알았어.",
+   "note": "",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "lemmas": [],
+   "es_f": "{name}! Myślałam, że zmieniłaś numer telefonu.",
+   "rd_f": "{name}! 미시라왐, 제 즈미에니와시 누메르 텔레포누."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Nie. Po prostu dawno się nie odzywałem.",
+   "rd": "니에. 포 프로스투 다브노 시엥 니에 오지바웸.",
+   "ko": "아니. 그냥 오래 연락을 못 했어.",
+   "note": "nie odzywać się = 연락을 안 하다(소식이 끊겼을 때)",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad",
+   "lemmas": [],
+   "es_f": "Nie. Po prostu dawno się nie odzywałam.",
+   "rd_f": "니에. 포 프로스투 다브노 시엥 니에 오지바왐."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Dokładnie pół roku. Liczyłam.",
+   "rd": "도크와드니에 푸우 로쿠. 리치왐.",
+   "ko": "반년이야. 세어 봤어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "pół",
+     "pół",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Wiem. Jest mi głupio.",
+   "rd": "비엠. 예스트 미 그우피오.",
+   "ko": "알아. 미안해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Co się z tobą działo?",
+   "rd": "초 시엥 스 토봉 지아워?",
+   "ko": "그동안 어떻게 지냈어?",
+   "note": "Co się z tobą działo? = 그동안 어떻게 지냈어?(오래 못 본 사람에게)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Miałem dużo pracy. I trochę się wstydziłem.",
+   "rd": "미아웸 두조 프라치. 이 트로헤 시엥 프스티지웸.",
+   "ko": "일이 많았어. 그리고 좀 창피했어.",
+   "note": "",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "pracy",
+     "praca",
+     ""
+    ]
+   ],
+   "es_f": "Miałam dużo pracy. I trochę się wstydziłam.",
+   "rd_f": "미아왐 두조 프라치. 이 트로헤 시엥 프스티지왐."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Czego? Tego, że nie dzwonisz?",
+   "rd": "체고? 테고, 제 니에 즈보니슈?",
+   "ko": "뭐가? 전화 안 한 게?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "No tak. Im dłużej, tym trudniej.",
+   "rd": "노 탁. 임 드우제이, 팀 트루드니에이.",
+   "ko": "응. 시간이 갈수록 더 어렵더라.",
+   "note": "Im dłużej, tym trudniej = 오래될수록 더 어렵다(미룰수록 힘들어질 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Głuptas. Wystarczyło po prostu napisać „cześć”.",
+   "rd": "그우프타스. 비스타르치워 포 프로스투 나피사치 체시치.",
+   "ko": "바보야. 「안녕」 한마디면 됐는데.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "cześć",
+     "cześć",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "To jak, idziemy na kawę w tym tygodniu?",
+   "rd": "토 약, 이지에미 나 카베 프 팀 티고드니우?",
+   "ko": "그럼, 이번 주에 커피 어때?",
+   "note": "To co, ...? = 그럼, ~ 어때?(다음 할 일을 제안할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "kawę",
+     "kawa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Jutro. Zanim znowu znikniesz.",
+   "rd": "유트로. 자님 즈노부 즈니크니에슈.",
+   "ko": "내일. 네가 또 사라지기 전에.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "Jutro",
+     "jutro",
+     ""
+    ]
+   ]
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "free": false,
+ "src": "L2-12",
+ "written_by": "cg"
+}

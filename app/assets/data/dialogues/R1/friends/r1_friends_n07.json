@@ -1,0 +1,164 @@
+{
+ "id": "r1_friends_n07",
+ "level": "R1",
+ "island": "friends",
+ "kind": "short",
+ "title": "저녁 뭐 먹지",
+ "emoji": "🤝",
+ "scene": "Alex와 Lena가 저녁에 뭘 먹을지 정한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Lena"
+ },
+ "register": "반말(친구)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "표현: Na co masz ochotę? · Niech będzie · Mówisz moim językiem",
+ "expressions": [
+  "na co masz ochotę?",
+  "niech będzie",
+  "mówisz moim językiem"
+ ],
+ "inflect": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Ale jestem głodny. A ty?",
+   "rd": "알레 예스템 그워드니. 아 티?",
+   "ko": "나 진짜 배고파. 너는?",
+   "note": "",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "lemmas": [],
+   "es_f": "Ale jestem głodna. A ty?",
+   "rd_f": "알레 예스템 그워드나. 아 티?"
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Bardzo. Na co masz ochotę?",
+   "rd": "바르조. 나 초 마슈 오호테?",
+   "ko": "엄청. 뭐 먹고 싶어?",
+   "note": "Na co masz ochotę? = 뭐 먹고 싶어?(먹고 싶은 것·하고 싶은 것을 물을 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "A może pierogi?",
+   "rd": "아 모제 피에로기?",
+   "ko": "피에로기 어때?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "pierogi",
+     "pieróg",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Znowu? Przecież jadłeś wczoraj.",
+   "rd": "즈노부? 프셰치에슈 야드웨시 프초라이.",
+   "ko": "또? 어제도 먹었잖아.",
+   "note": "",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": [],
+   "es_f": "Znowu? Przecież jadłaś wczoraj.",
+   "rd_f": "즈노부? 프셰치에슈 야드와시 프초라이."
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "No bo są pyszne.",
+   "rd": "노 보 송 피슈네.",
+   "ko": "맛있으니까.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Dobra, niech będzie.",
+   "rd": "도브라, 니에흐 벵지에.",
+   "ko": "알았어, 그러자.",
+   "note": "Niech będzie = 그러자, 그렇게 하지 뭐(져 주며 받아들일 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "A potem film i lody?",
+   "rd": "아 포템 필름 이 로디?",
+   "ko": "그다음엔 영화랑 아이스크림?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "potem",
+     "potem",
+     ""
+    ],
+    [
+     "film",
+     "film",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "O, teraz mówisz moim językiem.",
+   "rd": "오, 테라스 무비슈 모임 옝지키엠.",
+   "ko": "오, 이제야 말이 통하네.",
+   "note": "Mówisz moim językiem = 이제야 말이 통하네(딱 내 마음에 드는 말을 들었을 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "lemmas": []
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "free": false,
+ "src": "L1-16",
+ "written_by": "cg"
+}

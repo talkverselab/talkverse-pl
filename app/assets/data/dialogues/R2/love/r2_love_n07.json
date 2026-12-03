@@ -1,0 +1,258 @@
+{
+ "id": "r2_love_n07",
+ "level": "R2",
+ "island": "love",
+ "kind": "long",
+ "title": "시장에서 고른 선물",
+ "emoji": "💘",
+ "scene": "Alex와 Patrycja가 시장에서 Patrycja의 어머니께 드릴 선물을 고른다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Patrycja"
+ },
+ "register": "반말(썸)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "love"
+ ],
+ "goal": "표현: Ile kosztuje? · Weźmy go · od siebie",
+ "expressions": [
+  "ile kosztuje?",
+  "weźmy go",
+  "od siebie",
+  "chciałbym poznać"
+ ],
+ "inflect": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Mama ma w niedzielę urodziny. Pomożesz mi?",
+   "rd": "마마 마 브 니에지엘레 우로지니. 포모제슈 미?",
+   "ko": "엄마 생신이 일요일이야. 도와줄래?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Mama",
+     "mama",
+     ""
+    ],
+    [
+     "niedzielę",
+     "niedziela",
+     ""
+    ],
+    [
+     "urodziny",
+     "urodziny",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Jasne. Co mama lubi?",
+   "rd": "야스네. 초 마마 루비?",
+   "ko": "그럼. 어머니는 뭘 좋아하셔?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "mama",
+     "mama",
+     ""
+    ],
+    [
+     "lubi",
+     "lubić",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Lubi kwiaty, herbatę i ładne kubki.",
+   "rd": "루비 크피아티, 헤르바테 이 와드네 쿠프키.",
+   "ko": "꽃, 차, 그리고 예쁜 머그컵.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Lubi",
+     "lubić",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "A może ten niebieski kubek?",
+   "rd": "아 모제 텐 니에비에스키 쿠벡?",
+   "ko": "그럼 이 파란 머그컵은 어때?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Ładny. Ile kosztuje?",
+   "rd": "와드니. 일레 코슈투예?",
+   "ko": "예쁘다. 얼마야?",
+   "note": "Ile kosztuje? = 얼마야?(값을 물을 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "Ile",
+     "ile",
+     ""
+    ],
+    [
+     "kosztuje",
+     "kosztować",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Trzydzieści złotych. Nie jest drogi.",
+   "rd": "치지에시치 즈워티흐. 니에 예스트 드로기.",
+   "ko": "30즈워티. 안 비싸네.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "złotych",
+     "złoty",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Weźmy go. Do tego jeszcze herbatę.",
+   "rd": "베즈미 고. 도 테고 예슈체 헤르바테.",
+   "ko": "이걸로 하자. 거기에 차도.",
+   "note": "Weźmy go = 이걸로 하자(함께 고르다가 정할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Mogę coś dodać od siebie?",
+   "rd": "모게 초시 도다치 오트 시에비에?",
+   "ko": "나도 뭐 하나 보태도 돼?",
+   "note": "od siebie = 내 몫으로, 내가 따로(내 마음을 보탤 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Od siebie? Przecież jej nie znasz.",
+   "rd": "오트 시에비에? 프셰치에슈 예이 니에 즈나슈.",
+   "ko": "네가? 우리 엄마 알지도 못하잖아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Na razie nie. Ale chciałbym ją poznać.",
+   "rd": "나 라지에 니에. 알레 흐치아우빔 용 포즈나치.",
+   "ko": "아직은. 근데 뵙고 싶어.",
+   "note": "Chciałbym poznać = 만나 뵙고 싶어(누군가를 소개받고 싶을 때)",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": [],
+   "es_f": "Na razie nie. Ale chciałabym ją poznać.",
+   "rd_f": "나 라지에 니에. 알레 흐치아와빔 용 포즈나치."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "To przyjdź w niedzielę. Poznasz rodzinę.",
+   "rd": "토 프시이치 브 니에지엘레. 포즈나슈 로지네.",
+   "ko": "그럼 일요일에 와. 우리 가족 다 만나게 될 거야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "niedzielę",
+     "niedziela",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Naprawdę? To kupię największy bukiet.",
+   "rd": "나프라브데? 토 쿠피에 나이비엥크시 부키에트.",
+   "ko": "정말? 그럼 제일 큰 꽃다발을 살게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "lemmas": [
+    [
+     "kupię",
+     "kupić",
+     ""
+    ]
+   ]
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "free": false,
+ "src": "L2-27",
+ "written_by": "cg"
+}

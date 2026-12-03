@@ -1,0 +1,247 @@
+{
+ "id": "r2_friends_n02",
+ "level": "R2",
+ "island": "friends",
+ "kind": "long",
+ "title": "또 늦었네",
+ "emoji": "🤝",
+ "scene": "약속마다 늦는 Kuba에게 Alex가 서운함을 차분히 말한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kuba"
+ },
+ "register": "반말(친구)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "표현: Przykro mi · Zależy mi · Masz rację",
+ "expressions": [
+  "przykro mi",
+  "zależy mi",
+  "masz rację",
+  "z kwiatami"
+ ],
+ "inflect": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Już jestem! Przepraszam, znowu ten autobus.",
+   "rd": "유슈 예스템! 프셰프라샴, 즈노부 텐 아우토부스.",
+   "ko": "왔어! 미안, 또 버스 때문에.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Dwadzieścia minut, Kuba.",
+   "rd": "드바지에시치아 미누트, 쿠바.",
+   "ko": "20분이야, 쿠바.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "annoyed",
+   "lemmas": [
+    [
+     "minut",
+     "minuta",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Wiem. Jesteś na mnie zły?",
+   "rd": "비엠. 예스테시 나 므니에 즈위?",
+   "ko": "알아. 화났어?",
+   "note": "",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "zły",
+     "zły",
+     ""
+    ]
+   ],
+   "es_f": "Wiem. Jesteś na mnie zła?",
+   "rd_f": "비엠. 예스테시 나 므니에 즈와?"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Nie jestem zły. Trochę mi przykro.",
+   "rd": "니에 예스템 즈위. 트로헤 미 프시크로.",
+   "ko": "화난 건 아니야. 좀 서운해.",
+   "note": "Przykro mi = 서운해, 속상해(마음이 상했다고 할 때)",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "zły",
+     "zły",
+     ""
+    ]
+   ],
+   "es_f": "Nie jestem zła. Trochę mi przykro.",
+   "rd_f": "니에 예스템 즈와. 트로헤 미 프시크로."
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Przykro? A czemu?",
+   "rd": "프시크로? 아 체무?",
+   "ko": "서운해? 왜?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Bo czekam i myślę, że ci nie zależy.",
+   "rd": "보 체캄 이 미시레, 제 치 니에 잘레지.",
+   "ko": "기다리다 보면 네가 나한테 마음이 없나 싶어서.",
+   "note": "Zależy mi = 나한테 소중해, 마음이 있어(상대나 일이 중요하다고 할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "czekam",
+     "czekać",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Zależy mi. Naprawdę. Słowo.",
+   "rd": "잘레지 미. 나프라브데. 스워보.",
+   "ko": "마음 있어. 많이. 정말이야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "To pokaż mi to czasem.",
+   "rd": "토 포카슈 미 토 차셈.",
+   "ko": "그럼 가끔은 보여 줘.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Masz rację. Poprawię się, będę się starał.",
+   "rd": "마슈 라츠예. 포프라비에 시엥, 벵데 시엥 스타라우.",
+   "ko": "네 말이 맞아. 고칠게.",
+   "note": "Masz rację = 네 말이 맞아(상대 말을 인정할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Następnym razem przyjdź wcześniej.",
+   "rd": "나스템프님 라젬 프시이치 프체시니에이.",
+   "ko": "다음엔 일찍 와.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "razem",
+     "razem",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Przyjdę godzinę wcześniej. Z kwiatami.",
+   "rd": "프시이데 고지네 프체시니에이. 스 크피아타미.",
+   "ko": "한 시간 일찍 올게. 꽃 들고.",
+   "note": "Z kwiatami = 꽃을 들고(미안함·호감을 보일 때 덧붙이는 말)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "godzinę",
+     "godzina",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "Wystarczy pięć minut. Ale weź kwiaty.",
+   "rd": "비스타르치 피엥치 미누트. 알레 베시 크피아티.",
+   "ko": "5분이면 돼. 근데 꽃은 가져와.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "pięć",
+     "pięć",
+     ""
+    ],
+    [
+     "minut",
+     "minuta",
+     ""
+    ]
+   ]
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "free": false,
+ "src": "L2-04",
+ "written_by": "cg"
+}

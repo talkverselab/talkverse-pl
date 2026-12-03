@@ -1,0 +1,216 @@
+{
+ "id": "r2_friends_n08",
+ "level": "R2",
+ "island": "friends",
+ "kind": "long",
+ "title": "이사 도와줄래?",
+ "emoji": "🤝",
+ "scene": "Alex가 주말 이사를 도와 달라고 친구 Monika에게 부탁한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Monika"
+ },
+ "register": "반말(친구)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "표현: Co kombinujesz? · Przeprowadzam się · Wiedziałam",
+ "expressions": [
+  "co kombinujesz?",
+  "przeprowadzam się",
+  "wiedziałam",
+  "zgoda"
+ ],
+ "inflect": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Masz jakieś plany na sobotę?",
+   "rd": "마슈 야키에시 플라니 나 소보테?",
+   "ko": "토요일에 약속 있어?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "sobotę",
+     "sobota",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Zależy. Co kombinujesz?",
+   "rd": "잘레지. 초 콤비누예슈?",
+   "ko": "상황 봐서. 무슨 꿍꿍이야?",
+   "note": "Co kombinujesz? = 무슨 꿍꿍이야?(속셈이 있어 보일 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Przeprowadzam się. Przydałaby mi się pomoc.",
+   "rd": "프셰프로바잠 시엥. 프시다와비 미 시엥 포모츠.",
+   "ko": "나 이사해. 도움이 필요해.",
+   "note": "Przeprowadzam się = 나 이사해(이사한다고 알릴 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Wiedziałam. Ile masz tych kartonów?",
+   "rd": "비에지아왐. 일레 마슈 티흐 카르토누프?",
+   "ko": "그럴 줄 알았어. 상자가 몇 개야?",
+   "note": "Wiedziałam = 그럴 줄 알았어(짐작이 맞았을 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "Ile",
+     "ile",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Parę. Może z dziesięć.",
+   "rd": "파레. 모제 즈 지에시엥치.",
+   "ko": "몇 개. 한 열 개.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "dziesięć",
+     "dziesięć",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "A na którym piętrze?",
+   "rd": "아 나 크투림 피엥트셰?",
+   "ko": "몇 층인데?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Czwarte. Bez windy.",
+   "rd": "치파르테. 베스 빈디.",
+   "ko": "4층. 엘리베이터 없어.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "{name}! To nie jest „parę”.",
+   "rd": "{name}! 토 니에 예스트 파레.",
+   "ko": "{name}! 그건 「몇 개」가 아니잖아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Zapłacę ci pizzą. Dużą.",
+   "rd": "자프와체 치 피즈종. 두종.",
+   "ko": "피자로 갚을게. 큰 걸로.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Dużą",
+     "duży",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "I lody. Wtedy przyjdę.",
+   "rd": "이 로디. 프테디 프시이데.",
+   "ko": "아이스크림도. 그럼 갈게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Zgoda. Jesteś kochana.",
+   "rd": "즈고다. 예스테시 코하나.",
+   "ko": "좋아. 역시 너밖에 없어.",
+   "note": "Zgoda = 좋아, 그렇게 하자(조건을 받아들일 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "No wiem. Zapamiętaj to.",
+   "rd": "노 비엠. 자파미엥타이 토.",
+   "ko": "알아. 잘 기억해 둬.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": []
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "free": false,
+ "src": "L2-14",
+ "written_by": "cg"
+}

@@ -1,0 +1,169 @@
+{
+ "id": "r1_friends_n03",
+ "level": "R1",
+ "island": "friends",
+ "kind": "short",
+ "title": "토요일에 시간 돼?",
+ "emoji": "🤝",
+ "scene": "Alex가 Maja에게 주말에 커피 마시자고 처음 말을 꺼낸다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Maja"
+ },
+ "register": "반말(친구)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "표현: Co robisz w sobotę? · A co? · Może pójdziemy na kawę?",
+ "expressions": [
+  "co robisz w sobotę?",
+  "a co?",
+  "może pójdziemy na kawę?"
+ ],
+ "inflect": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Co robisz w sobotę?",
+   "rd": "초 로비슈 프 소보테?",
+   "ko": "토요일에 뭐 해?",
+   "note": "Co robisz w sobotę? = 토요일에 뭐 해?(약속을 잡기 전에 떠볼 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "sobotę",
+     "sobota",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Nie wiem jeszcze. A co?",
+   "rd": "니에 비엠 예슈체. 아 초?",
+   "ko": "아직 몰라. 왜?",
+   "note": "A co? = 왜?(왜 묻는지 되물을 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Może pójdziemy na kawę?",
+   "rd": "모제 푸이지에미 나 카베?",
+   "ko": "커피 마시러 갈까?",
+   "note": "Może pójdziemy na kawę? = 커피 마시러 갈까?(가볍게 만나자고 할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "kawę",
+     "kawa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Tylko na kawę?",
+   "rd": "틸코 나 카베?",
+   "ko": "커피만?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": [
+    [
+     "kawę",
+     "kawa",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "I na spacer. Jak chcesz.",
+   "rd": "이 나 스파체르. 약 흐체슈.",
+   "ko": "산책도. 네가 좋다면.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Chętnie. O której?",
+   "rd": "헹트니에. 오 크투레이?",
+   "ko": "좋아. 몇 시에?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Chętnie",
+     "chętnie",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "O piątej. Przyjdę po ciebie.",
+   "rd": "오 피옹테이. 프시이데 포 치에비에.",
+   "ko": "다섯 시. 데리러 갈게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Będę czekać.",
+   "rd": "벵데 체카치.",
+   "ko": "기다릴게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "czekać",
+     "czekać",
+     ""
+    ]
+   ]
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "free": false,
+ "src": "L1-09",
+ "written_by": "cg"
+}

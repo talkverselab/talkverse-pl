@@ -1,0 +1,226 @@
+{
+ "id": "r2_life_n05",
+ "level": "R2",
+ "island": "life",
+ "kind": "long",
+ "title": "잘못 나온 음식",
+ "emoji": "🏠",
+ "scene": "식당에서 주문과 다른 음식이 나와 Alex가 직원 Hanna에게 말한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Hanna"
+ },
+ "register": "존댓말(pan/pani)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "표현: Bardzo pana przepraszam · Nic się nie stało · Zaraz przyniosę",
+ "expressions": [
+  "bardzo pana przepraszam",
+  "nic się nie stało",
+  "zaraz przyniosę",
+  "to moja ulubiona"
+ ],
+ "inflect": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Przepraszam, mogę o coś zapytać?",
+   "rd": "프셰프라샴, 모게 오 초시 자피타치?",
+   "ko": "저기요, 뭐 하나 여쭤봐도 될까요?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Oczywiście, słucham.",
+   "rd": "오치비시치에, 스우함.",
+   "ko": "물론이죠. 말씀하세요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite",
+   "lemmas": [
+    [
+     "Oczywiście",
+     "oczywiście",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Prosiłem o zupę pomidorową.",
+   "rd": "프로시웸 오 주페 포미도로봉.",
+   "ko": "저는 토마토 수프를 주문했는데요.",
+   "note": "",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite",
+   "lemmas": [],
+   "es_f": "Prosiłam o zupę pomidorową.",
+   "rd_f": "프로시왐 오 주페 포미도로봉."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Tak. A co pan dostał?",
+   "rd": "탁. 아 초 판 도스타우?",
+   "ko": "네. 그런데 뭐가 나왔나요?",
+   "note": "",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "lemmas": [],
+   "es_f": "Tak. A co pani dostała?",
+   "rd_f": "탁. 아 초 파니 도스타와?"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Chyba grzybową.",
+   "rd": "히바 그지보봉.",
+   "ko": "버섯 수프인 것 같아요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Ojej. Bardzo pana przepraszam.",
+   "rd": "오예이. 바르조 파나 프셰프라샴.",
+   "ko": "어머. 정말 죄송합니다.",
+   "note": "Bardzo pana przepraszam = 정말 죄송합니다(손님에게 정중히 사과할 때)",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "lemmas": [
+    [
+     "Ojej",
+     "ojej",
+     ""
+    ]
+   ],
+   "es_f": "Ojej. Bardzo panią przepraszam.",
+   "rd_f": "오예이. 바르조 파니옹 프셰프라샴."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Nic się nie stało. Naprawdę.",
+   "rd": "니츠 시엥 니에 스타워. 나프라브데.",
+   "ko": "괜찮아요. 정말로요.",
+   "note": "Nic się nie stało = 괜찮아요(사과에 답할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Zaraz przyniosę właściwą zupę.",
+   "rd": "자라스 프시니오세 브와시치봉 주페.",
+   "ko": "바로 맞는 걸로 가져다드릴게요.",
+   "note": "Zaraz przyniosę = 바로 가져다드릴게요(가게에서 곧 가져오겠다고 할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "A mogę spróbować tej? Dobrze pachnie.",
+   "rd": "아 모게 스프루보바치 테이? 도브제 파흐니에.",
+   "ko": "그런데 이것도 먹어 봐도 될까요? 냄새가 좋네요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Proszę bardzo. To moja ulubiona.",
+   "rd": "프로셰 바르조. 토 모야 울루비오나.",
+   "ko": "그럼요. 제가 제일 좋아하는 거예요.",
+   "note": "To moja ulubiona = 제가 제일 좋아하는 거예요(좋아하는 것을 말할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Naprawdę smaczna. Wezmę tę.",
+   "rd": "나프라브데 스마치나. 베즈메 테.",
+   "ko": "정말 맛있네요. 이걸로 할게요.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "To pomidorową dostanie pan następnym razem.",
+   "rd": "토 포미도로봉 도스타니에 판 나스템프님 라젬.",
+   "ko": "그럼 토마토 수프는 다음에 드릴게요.",
+   "note": "",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": [
+    [
+     "razem",
+     "razem",
+     ""
+    ]
+   ],
+   "es_f": "To pomidorową dostanie pani następnym razem.",
+   "rd_f": "토 포미도로봉 도스타니에 파니 나스템프님 라젬."
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "free": false,
+ "src": "L2-29",
+ "written_by": "cg"
+}

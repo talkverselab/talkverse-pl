@@ -1,0 +1,200 @@
+{
+ "id": "r2_friends_n04",
+ "level": "R2",
+ "island": "friends",
+ "kind": "long",
+ "title": "뭐라고 소개할까",
+ "emoji": "🤝",
+ "scene": "Paulina의 친구들을 만나러 가는 길, Alex와 Paulina가 서로를 뭐라고 소개할지 이야기한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Paulina"
+ },
+ "register": "반말(친구)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "표현: Polubisz ich · Jak mnie przedstawisz? · Tylko tyle?",
+ "expressions": [
+  "polubisz ich",
+  "jak mnie przedstawisz?",
+  "tylko tyle?",
+  "co mam dodać?"
+ ],
+ "inflect": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Denerwujesz się tym spotkaniem?",
+   "rd": "데네르부예슈 시엥 팀 스포트카니엠?",
+   "ko": "만나기 전이라 긴장돼?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Trochę. Jacy są twoi przyjaciele?",
+   "rd": "트로헤. 야치 송 트포이 프시야치엘레?",
+   "ko": "조금. 네 친구들은 어떤 사람들이야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Są głośni, ale mili. Polubisz ich.",
+   "rd": "송 그워시니, 알레 밀리. 폴루비슈 이흐.",
+   "ko": "시끄럽지만 착해. 너도 좋아하게 될 거야.",
+   "note": "Polubisz ich = 너도 좋아하게 될 거야(사람을 소개하기 전에 안심시킬 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "A jak mnie przedstawisz?",
+   "rd": "아 약 므니에 프셰트스타비슈?",
+   "ko": "근데 나를 뭐라고 소개할 거야?",
+   "note": "Jak mnie przedstawisz? = 나를 뭐라고 소개할 거야?(소개받기 전에 물을 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Po prostu. „To jest {name}”.",
+   "rd": "포 프로스투. 토 예스트 {name}.",
+   "ko": "그냥. 「이쪽은 Alex야.」",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Tylko tyle? Po prostu jako {name}?",
+   "rd": "틸코 틸레? 포 프로스투 야코 {name}?",
+   "ko": "그게 다야? 그냥 {name}?",
+   "note": "Tylko tyle? = 그게 다야?(기대보다 적을 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "A co mam dodać?",
+   "rd": "아 초 맘 도다치?",
+   "ko": "그럼 뭘 덧붙일까?",
+   "note": "Co mam dodać? = 뭘 덧붙일까?(더 말할 것이 있는지 되물을 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Nie wiem. Kolega? Ktoś ważny?",
+   "rd": "니에 비엠. 콜레가? 크토시 바즈니?",
+   "ko": "모르겠어. 친구? 소중한 사람?",
+   "note": "",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "lemmas": [],
+   "es_f": "Nie wiem. Koleżanka? Ktoś ważny?",
+   "rd_f": "니에 비엠. 콜레잔카? 크토시 바즈니?"
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "„Ktoś ważny” brzmi nieźle.",
+   "rd": "크토시 바즈니 브즈미 니에즈레.",
+   "ko": "「소중한 사람」이 듣기 좋네.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "To ja powiem „moja dziewczyna”.",
+   "rd": "토 야 포비엠 모야 지에프치나.",
+   "ko": "그럼 난 「내 여자친구」라고 말할게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Odważnie. Jeszcze mnie nie zapytałeś.",
+   "rd": "오드바즈니에. 예슈체 므니에 니에 자피타웨시.",
+   "ko": "대담하네. 아직 나한테 묻지도 않았잖아.",
+   "note": "",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": [],
+   "es_f": "Odważnie. Jeszcze mnie nie zapytałaś.",
+   "rd_f": "오드바즈니에. 예슈체 므니에 니에 자피타와시."
+  },
+  {
+   "num": 12,
+   "speaker": "A",
+   "es": "To pytam teraz. Zgadzasz się?",
+   "rd": "토 피탐 테라스. 즈가자슈 시엥?",
+   "ko": "그럼 지금 물을게. 좋아?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": []
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "free": false,
+ "src": "L2-08",
+ "written_by": "cg"
+}

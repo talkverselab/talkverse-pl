@@ -1,0 +1,143 @@
+{
+ "id": "r1_friends_n04",
+ "level": "R1",
+ "island": "friends",
+ "kind": "short",
+ "title": "처음 얼굴을 본 날",
+ "emoji": "🤝",
+ "scene": "통화만 하던 Alex와 Hania가 약속 장소에서 처음 마주 본다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Hania"
+ },
+ "register": "반말(친구)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "표현: Wreszcie! · Trochę się denerwuję · Serce mi bije",
+ "expressions": [
+  "wreszcie!",
+  "trochę się denerwuję",
+  "serce mi bije"
+ ],
+ "inflect": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Hania? Hej, to {name}.",
+   "rd": "하니아? 헤이, 토 {name}.",
+   "ko": "하니아? 안녕, 나 Alex야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Wreszcie! Jesteś wyższy, niż myślałam.",
+   "rd": "브레슈치에! 예스테시 비슈시, 니슈 미시라왐.",
+   "ko": "드디어! 생각보다 키가 크네.",
+   "note": "Wreszcie! = 드디어!(기다리던 일이 됐을 때)",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "lemmas": [],
+   "es_f": "Wreszcie! Jesteś wyższa, niż myślałam.",
+   "rd_f": "브레슈치에! 예스테시 비슈샤, 니슈 미시라왐."
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "A ty masz taki sam uśmiech.",
+   "rd": "아 티 마슈 타키 삼 우시미에흐.",
+   "ko": "넌 웃는 게 그대로다.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Jaki uśmiech?",
+   "rd": "야키 우시미에흐?",
+   "ko": "어떤 웃음?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Ładny. Trochę się denerwuję.",
+   "rd": "와드니. 트로헤 시엥 데네르부예.",
+   "ko": "예쁜. 나 조금 떨려.",
+   "note": "Trochę się denerwuję = 조금 떨려(긴장된다고 털어놓을 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Też tak mam. Serce mi bije.",
+   "rd": "테슈 탁 맘. 세르체 미 비예.",
+   "ko": "나도 그래. 심장이 뛰어.",
+   "note": "Serce mi bije = 심장이 뛰어(설레거나 긴장될 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "No to idziemy?",
+   "rd": "노 토 이지에미?",
+   "ko": "그럼, 갈까?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Idziemy. Tylko powoli.",
+   "rd": "이지에미. 틸코 포볼리.",
+   "ko": "가자. 대신 천천히.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "free": false,
+ "src": "L1-10",
+ "written_by": "cg"
+}

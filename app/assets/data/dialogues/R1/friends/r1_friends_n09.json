@@ -1,0 +1,166 @@
+{
+ "id": "r1_friends_n09",
+ "level": "R1",
+ "island": "friends",
+ "kind": "short",
+ "title": "아픈 날 걸려 온 전화",
+ "emoji": "🤝",
+ "scene": "감기에 걸린 Alex에게 Agata가 전화해 걱정한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Agata"
+ },
+ "register": "반말(친구)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "표현: Jak się czujesz? · Nie mam siły · Nie trzeba",
+ "expressions": [
+  "jak się czujesz?",
+  "nie mam siły",
+  "nie trzeba"
+ ],
+ "inflect": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Halo? Jak się czujesz?",
+   "rd": "할로? 약 시엥 추예슈?",
+   "ko": "여보세요? 몸은 어때?",
+   "note": "Jak się czujesz? = 몸은 어때?(아픈 사람의 안부를 물을 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Słabo. Gardło mnie boli.",
+   "rd": "스와보. 가르드워 므니에 볼리.",
+   "ko": "안 좋아. 목이 아파.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Biedny jesteś. Pijesz dużo wody?",
+   "rd": "비에드니 예스테시. 피예슈 두조 보디?",
+   "ko": "불쌍해라. 물은 많이 마시고 있어?",
+   "note": "",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "lemmas": [
+    [
+     "Pijesz",
+     "pić",
+     ""
+    ],
+    [
+     "wody",
+     "woda",
+     ""
+    ]
+   ],
+   "es_f": "Biedna jesteś. Pijesz dużo wody?",
+   "rd_f": "비에드나 예스테시. 피예슈 두조 보디?"
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Piję, ale nie mam siły.",
+   "rd": "피예, 알레 니에 맘 시위.",
+   "ko": "마셔. 근데 기운이 없어.",
+   "note": "Nie mam siły = 기운이 없어(지치거나 아플 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "sad",
+   "lemmas": [
+    [
+     "Piję",
+     "pić",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Przyniosę ci jakąś zupę.",
+   "rd": "프시니오세 치 야콩시 주페.",
+   "ko": "수프 갖다줄게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Nie trzeba. Bo się zarazisz.",
+   "rd": "니에 트셰바. 보 시엥 자라지슈.",
+   "ko": "안 그래도 돼. 옮아.",
+   "note": "Nie trzeba = 안 그래도 돼(호의를 사양할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Trudno. Będę za godzinę.",
+   "rd": "트루드노. 벵데 자 고지네.",
+   "ko": "어쩔 수 없지. 한 시간 뒤에 갈게.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": [
+    [
+     "godzinę",
+     "godzina",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "W sumie to chyba już mi lepiej.",
+   "rd": "프 수미에 토 히바 유슈 미 레피에이.",
+   "ko": "사실 벌써 좀 나아진 것 같아.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": []
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "free": false,
+ "src": "L1-18",
+ "written_by": "cg"
+}

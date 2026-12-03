@@ -1,0 +1,204 @@
+{
+ "id": "r2_travel_n02",
+ "level": "R2",
+ "island": "travel",
+ "kind": "long",
+ "title": "산이 좋아, 바다가 좋아?",
+ "emoji": "🧳",
+ "scene": "Alex와 Szymon이 처음으로 주말 여행 갈 곳을 정한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Szymon"
+ },
+ "register": "반말(친구)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "travel"
+ ],
+ "goal": "표현: Ty wybierasz · To nie fair · Robię to specjalnie",
+ "expressions": [
+  "ty wybierasz",
+  "to nie fair",
+  "robię to specjalnie",
+  "umowa stoi"
+ ],
+ "inflect": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Gdzie jedziemy na weekend?",
+   "rd": "그지에 예지에미 나 베에켄트?",
+   "ko": "그래서 주말에 어디 갈까?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "jedziemy",
+     "jechać",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "W góry czy nad morze? Ty wybierasz.",
+   "rd": "브 구리 치 나트 모제? 티 비비에라슈.",
+   "ko": "산이야 바다야? 네가 골라.",
+   "note": "Ty wybierasz = 네가 골라(선택을 넘길 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Nad morze. Lubię spacery po plaży.",
+   "rd": "나트 모제. 루비에 스파체리 포 플라지.",
+   "ko": "바다. 해변 산책을 좋아해.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Lubię",
+     "lubić",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "W listopadzie? Przecież zmarzniemy.",
+   "rd": "브 리스토파지에? 프셰치에슈 즈마즈니에미.",
+   "ko": "11월에? 얼어 죽겠다.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "To po prostu pójdziemy szybko.",
+   "rd": "토 포 프로스투 푸이지에미 시프코.",
+   "ko": "그럼 그냥 빨리 걷자.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "A w górach masz kominek i herbatę.",
+   "rd": "아 브 구라흐 마슈 코미넥 이 헤르바테.",
+   "ko": "산에는 벽난로랑 차가 있는데.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Kusisz mnie. To nie fair.",
+   "rd": "쿠시슈 므니에. 토 니에 파이르.",
+   "ko": "유혹하네. 반칙이야.",
+   "note": "To nie fair = 반칙이야(상대가 약점을 찌를 때 장난스럽게)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "No wiem. Robię to specjalnie.",
+   "rd": "노 비엠. 로비에 토 스페츠얄니에.",
+   "ko": "알아. 일부러 그러는 거야.",
+   "note": "Robię to specjalnie = 일부러 그러는 거야(의도했다고 털어놓을 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Dobra, góry. Ale latem morze.",
+   "rd": "도브라, 구리. 알레 라템 모제.",
+   "ko": "알았어, 산. 대신 여름엔 바다야.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Umowa stoi. Planujesz już lato?",
+   "rd": "우모바 스토이. 플라누예슈 유슈 라토?",
+   "ko": "약속. 벌써 여름까지 계획해?",
+   "note": "Umowa stoi = 약속한 거야(서로 합의했을 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "A ty nie planujesz?",
+   "rd": "아 티 니에 플라누예슈?",
+   "ko": "넌 아니야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Ja planuję dalej. Ale nie powiem.",
+   "rd": "야 플라누예 달레이. 알레 니에 포비엠.",
+   "ko": "난 더 멀리까지. 근데 말은 안 할래.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "free": false,
+ "src": "L2-17",
+ "written_by": "cg"
+}

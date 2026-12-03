@@ -1,0 +1,165 @@
+{
+ "id": "r1_friends_n05",
+ "level": "R1",
+ "island": "friends",
+ "kind": "short",
+ "title": "오늘 좀 달라 보여",
+ "emoji": "🤝",
+ "scene": "만나자마자 Alex와 Filip이 서로 차림을 칭찬한다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Filip"
+ },
+ "register": "반말(친구)",
+ "twist_type": "emotion",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "표현: Ładnie dziś wyglądasz · Pasuje ci · Może trochę",
+ "expressions": [
+  "ładnie dziś wyglądasz",
+  "pasuje ci",
+  "może trochę"
+ ],
+ "inflect": [],
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Cześć. Ładnie dziś wyglądasz.",
+   "rd": "체시치. 와드니에 지시 비글롱다슈.",
+   "ko": "안녕. 오늘 멋지다.",
+   "note": "Ładnie dziś wyglądasz = 오늘 멋지다/예쁘다(만나자마자 건네는 칭찬)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": [
+    [
+     "Cześć",
+     "cześć",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Dzięki, ty też. Nowa kurtka?",
+   "rd": "지엥키, 티 테슈. 노바 쿠르트카?",
+   "ko": "고마워. 너도. 새 재킷이야?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": [
+    [
+     "Nowa",
+     "nowy",
+     ""
+    ]
+   ]
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Tak, kupiłem ją wczoraj.",
+   "rd": "탁, 쿠피웸 용 프초라이.",
+   "ko": "응. 어제 샀어.",
+   "note": "",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "lemmas": [
+    [
+     "kupiłem",
+     "kupić",
+     ""
+    ]
+   ],
+   "es_f": "Tak, kupiłam ją wczoraj.",
+   "rd_f": "탁, 쿠피왐 용 프초라이."
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Pasuje ci ten kolor.",
+   "rd": "파수예 치 텐 콜로르.",
+   "ko": "그 색 너한테 어울려.",
+   "note": "Pasuje ci = 너한테 어울려(옷·색을 칭찬할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Naprawdę? Długo wybierałem.",
+   "rd": "나프라브데? 드우고 비비에라웸.",
+   "ko": "정말? 한참 골랐어.",
+   "note": "",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "lemmas": [],
+   "es_f": "Naprawdę? Długo wybierałam.",
+   "rd_f": "나프라브데? 드우고 비비에라왐."
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Dla mnie?",
+   "rd": "들라 므니에?",
+   "ko": "나 때문에?",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Może trochę.",
+   "rd": "모제 트로헤.",
+   "ko": "조금은 그럴지도.",
+   "note": "Może trochę = 조금은 그럴지도(반쯤 인정할 때)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shy",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Warto było.",
+   "rd": "바르토 비워.",
+   "ko": "그럼 보람 있었네.",
+   "note": "",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": []
+  }
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "free": false,
+ "src": "L1-11",
+ "written_by": "cg"
+}
