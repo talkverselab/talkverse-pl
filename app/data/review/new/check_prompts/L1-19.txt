@@ -22,7 +22,7 @@
 
 === L1-20 | 발음 한 번만 더 | Zosia가 Alex의 폴란드어 발음을 가까이서 고쳐 준다 | Zosia
 1 | A | Jak to powiedzieć? „Szczęście”? | 이거 어떻게 말해? 「슈쳉시치에」?
-2 | B | Prawie. Popatrz na moje usta. | 거의 됐어. 내 입을 봐.
+2 | B | Prawie. Patrz na moje usta. | 거의 됐어. 내 입을 봐.
 3 | A | No patrzę. | 보고 있어.
 4 | B | „Szczęście”. Powtórz powoli. | 「슈쳉시치에」. 천천히 따라 해.
 5 | A | „Szczęście”. Dobrze? | 「슈쳉시치에」. 맞아?
@@ -36,8 +36,8 @@
 3 | A | Bo chcę ci coś powiedzieć. | 너한테 할 말이 있어서.
 4 | B | Brzmi poważnie. Słucham. | 진지하게 들리네. 말해 봐.
 5 | A | Nieważne. Może innym razem. | 아니야. 다음에 할게.
-6 | B | O nie. Teraz musisz powiedzieć. | 안 돼. 이제 말해야 해.
-7 | A | Dobrze. Lubię z tobą być. | 알았어. 너랑 있는 게 좋아.
+6 | B | O nie. Teraz musisz to powiedzieć. | 안 돼. 이제 말해야 해.
+7 | A | Dobra. Lubię z tobą spędzać czas. | 좋아. 너랑 시간 보내는 게 좋아.
 8 | B | Ja z tobą też. I to wszystko? | 나도 그래. 그게 다야?
 9 | A | Nie. Lubię cię. Bardziej niż trochę. | 아니. 널 좋아해. 조금보다 훨씬 더.
 10 | B | Długo na to czekałam. | 그 말 오래 기다렸어.

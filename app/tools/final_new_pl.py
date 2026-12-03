@@ -26,7 +26,7 @@ for p in sorted(glob.glob(f'{N}/draft/*.md')):
             s, pl, f, ko = picks.get((cur, m.group(1)), ('D', c[2], c[3], '-'))
             if s != 'D':
                 g = json.load(open(f'{N}/gemma/{cur}.json', encoding='utf-8')).get(m.group(1), []) if os.path.exists(f'{N}/gemma/{cur}.json') else []
-                assert s == 'GC' or pl in g, (cur, m.group(1), pl, g)
+                assert s == "GC" or pl in [x.strip() for x in g], (cur, m.group(1), pl, g)
             c[2], c[3] = pl, f
             if ko != '-': c[4] = ko
             key = c[5].split('=')[0].strip()

@@ -14,11 +14,11 @@
 1 | A | Hej, żyjesz? | 야. 살아 있어?
 2 | B | Przepraszam, to był ciężki dzień. | 미안. 힘든 하루였어.
 3 | A | Czekałem na ciebie cały dzień. | (여성 화자판) Czekałam na ciebie cały dzień. | 하루 종일 너 기다렸어.
-4 | B | Naprawdę? Na mnie? | 정말? 나를?
+4 | B | Serio? Na mnie? | 정말? 나를?
 5 | A | No a na kogo? | 그럼 누구를?
 6 | B | Głupio mi teraz. | 이제 미안해지네.
 7 | A | To jutro zadzwoń pierwsza. | 그럼 내일은 네가 먼저 전화해.
-8 | B | Obiecuję. Z samego rana. | 약속할게. 아침 일찍.
+8 | B | Obiecuję. Zaraz z samego rana. | 약속할게. 아침 일찍.
 
 === L1-14 | 다음에 또 | 헤어지면서 Alex가 Dawid에게 다음에 또 볼 수 있는지 묻는다 | Dawid
 1 | A | Muszę już iść. | 나 이제 가야 해.
@@ -26,7 +26,7 @@
 3 | A | Mnie też. Zobaczymy się jeszcze? | 나도. 우리 또 볼 수 있을까?
 4 | B | A chcesz się spotkać? | 만나고 싶어?
 5 | A | Bardzo chcę. | 정말 그러고 싶어.
-6 | B | To napisz, kiedy masz czas. | 그럼 시간 될 때 연락해.
+6 | B | Napisz, jak będziesz wolny. | (여성 화자판) Napisz, jak będziesz wolna. | 시간 나면 연락해.
 7 | A | Mam czas jutro. | 나 내일 시간 돼.
 8 | B | Ale jesteś szybki. Podoba mi się. | (여성 화자판) Ale jesteś szybka. Podoba mi się. | 진짜 빠르네. 마음에 들어.
 
@@ -36,6 +36,6 @@
 3 | B | No jasne. Bułka z serem? | 그럼. 치즈 빵?
 4 | A | Tak. A co polecasz? | 응. 근데 뭐 추천해?
 5 | B | Spróbuj tego. Jest jeszcze ciepłe. | 이거 먹어 봐. 아직 따뜻해.
-6 | A | Pachnie świetnie. Biorę dwa. | 냄새 좋다. 두 개 살게.
-7 | B | Dwa? Dla kogo drugie? | 두 개? 하나는 누구 거야?
+6 | A | Świetnie pachnie. Biorę dwa. | 냄새 좋다. 두 개 살게.
+7 | B | Dwa? A drugie dla kogo? | 두 개? 하나는 누구 거야?
 8 | A | Dla ciebie. Masz teraz przerwę? | 네 거. 지금 쉬는 시간이야?

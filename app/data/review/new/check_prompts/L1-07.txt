@@ -1,0 +1,41 @@
+너는 폴란드어 원어민 교정자다. 아래는 폴란드어 학습 앱에 넣을 짧은 회화 3편이다(A = 외국인 학습자 Alex, 남성. 여성 화자판이 따로 적힌 줄은 A 가 여성일 때의 문장이다. B = 폴란드 사람). 학습자가 듣고 그대로 따라 말할 문장이라 틀린 문장이 있으면 안 된다.
+
+줄마다 살펴서 문제가 있는 줄만 알려 줘: ① 틀린 문법(격·성·수·동사 상·어순) ② 원어민이 실제로 그렇게 말하지 않는 어색한 표현 ③ 폴란드어가 아닌 글자나 다른 언어가 섞인 곳 ④ 한국어 뜻이 폴란드어와 다른 곳 ⑤ 앞뒤 줄과 말이 안 이어지는 곳. 말투는 20대의 편한 구어다 — 구어라서 생기는 생략은 문제가 아니다. 취향 차이는 적지 않는다.
+
+「(여성 화자판)」이 붙은 문장은 A(학습자)가 여자일 때 같은 줄을 바꿔 쓴 것이다. 앞 문장은 A가 남자일 때, 뒤 문장은 A가 여자일 때 쓰므로 두 문장의 성이 다른 것은 문제가 아니다 — 각 문장 안의 문법만 본다.
+
+답은 설명 없이 코드 블록 하나에, 편마다 이 형식으로만:
+@@@ 편 번호
+턴 번호 | 문제 종류(①~⑤) | 무엇이 문제인지 한국어 한 줄 | 고친 폴란드어 문장
+(그 편에 문제가 없으면 「@@@ 편 번호」 다음 줄에 「문제 없음」)
+맨 끝 줄에는 꼭: @@@ 끝 — 검수한 편: L1-07, L1-08, L1-09
+
+=== L1-07 | 우연히 다시 | Alex가 예전에 수업을 같이 들은 Magda를 서점에서 우연히 다시 만난다 | Magda
+1 | A | Magda? To naprawdę ty? | 마그다? 정말 너야?
+2 | B | Alex! Ale niespodzianka! | Alex! 이게 웬일이야!
+3 | A | Dawno cię nie widziałem. | (여성 화자판) Dawno cię nie widziałam. | 오랜만이다.
+4 | B | Rok? Nic się nie zmieniłeś, wyglądasz tak samo. | (여성 화자판) Rok? Nic się nie zmieniłaś, wyglądasz tak samo. | 1년 됐나? 너 하나도 안 변했네, 그대로야.
+5 | A | Ty też. Co tam czytasz? | 너도. 뭐 읽어?
+6 | B | Szukam jakiejś książki o miłości. | 사랑에 관한 책을 찾고 있어.
+7 | A | Pomogę ci poszukać. | 찾는 거 도와줄게.
+8 | B | Na to liczyłam. | 그 말 기다렸어.
+
+=== L1-08 | 끊기 아쉬운 통화 | 밤늦게 통화하는 Alex와 Natalia, 둘 다 먼저 끊지 못한다 | Natalia
+1 | A | Już późno. Pora spać. | 벌써 늦었어. 잘 시간이야.
+2 | B | Wiem, ale nie chcę. | 알아. 근데 싫어.
+3 | A | To jeszcze pięć minut? | 그럼 5분만 더?
+4 | B | Mówiłeś tak godzinę temu. | (여성 화자판) Mówiłaś tak godzinę temu. | 한 시간 전에도 그렇게 말했잖아.
+5 | A | No i co? Było miło. | 그래서? 좋았잖아.
+6 | B | Rozłącz się ty pierwszy. | (여성 화자판) Rozłącz się ty pierwsza. | 네가 먼저 끊어.
+7 | A | Nie, ty pierwsza. | 아니, 네가 먼저.
+8 | B | Dobranoc... Dalej tu jesteś? | 잘 자... 아직 있어?
+
+=== L1-09 | 토요일에 시간 돼? | Alex가 Maja에게 주말에 커피 마시자고 처음 말을 꺼낸다 | Maja
+1 | A | Co robisz w sobotę? | 토요일에 뭐 해?
+2 | B | Nie wiem jeszcze. A co? | 아직 몰라. 왜?
+3 | A | Może pójdziemy na kawę? | 커피 마시러 갈까?
+4 | B | Tylko na kawę? | 커피만?
+5 | A | I na spacer. Jak chcesz. | 산책도. 네가 좋다면.
+6 | B | Chętnie. O której? | 좋아. 몇 시에?
+7 | A | O piątej. Przyjdę po ciebie. | 다섯 시. 데리러 갈게.
+8 | B | Będę czekać. | 기다릴게.

@@ -11,12 +11,12 @@
 맨 끝 줄에는 꼭: @@@ 끝 — 검수한 편: L2-08, L2-09, L2-10
 
 === L2-08 | 뭐라고 소개할까 | Paulina의 친구들을 만나러 가는 길, Alex와 Paulina가 서로를 뭐라고 소개할지 이야기한다 | Paulina
-1 | B | Denerwujesz się przed spotkaniem? | 만나기 전이라 긴장돼?
+1 | B | Denerwujesz się tym spotkaniem? | 만나기 전이라 긴장돼?
 2 | A | Trochę. Jacy są twoi przyjaciele? | 조금. 네 친구들은 어떤 사람들이야?
 3 | B | Są głośni, ale mili. Polubisz ich. | 시끄럽지만 착해. 너도 좋아하게 될 거야.
 4 | A | A jak mnie przedstawisz? | 근데 나를 뭐라고 소개할 거야?
 5 | B | Po prostu. „To jest Alex”. | 그냥. 「이쪽은 Alex야.」
-6 | A | Tylko tyle? Po prostu Alex? | 그게 다야? 그냥 Alex?
+6 | A | Tylko tyle? Po prostu jako Alex? | 그게 다야? 그냥 Alex?
 7 | B | A co mam dodać? | 그럼 뭘 덧붙일까?
 8 | A | Nie wiem. Kolega? Ktoś ważny? | (여성 화자판) Nie wiem. Koleżanka? Ktoś ważny? | 모르겠어. 친구? 소중한 사람?
 9 | B | „Ktoś ważny” brzmi nieźle. | 「소중한 사람」이 듣기 좋네.
@@ -31,8 +31,8 @@
 4 | B | Szybko minie. Zobaczysz. | 금방 갈 거야. 두고 봐.
 5 | A | Tobie może tak. Ja tu zostaję. | 너한테는 그럴지도. 난 여기 남잖아.
 6 | B | Będę dzwonił co wieczór. | 매일 저녁 전화할게.
-7 | A | Obiecujesz? Nawet zmęczony? | 약속해? 피곤해도?
-8 | B | Zwłaszcza zmęczony. Chcę słyszeć twój głos. | 피곤할수록 더. 네 목소리 듣고 싶으니까.
+7 | A | Obiecujesz? Nawet jak będziesz zmęczony? | 약속해? 피곤해도?
+8 | B | Zwłaszcza wtedy. Chcę słyszeć twój głos. | 그럴 때일수록. 네 목소리 듣고 싶어.
 9 | A | Weź mój szalik. Tam jest zimno. | 내 목도리 가져가. 거긴 추워.
 10 | B | Będzie pachniał tobą. | 너 냄새가 나겠네.
 11 | A | Właśnie o to chodzi. | 바로 그러라고 주는 거야.
@@ -45,8 +45,8 @@
 4 | B | Serio gotujesz? Od kiedy? | 네가 요리를? 언제부터?
 5 | A | Od piątku. Szybko się uczę. | 금요일부터. 나 빨리 배워.
 6 | B | A co będzie w menu? | 메뉴는 뭔데?
-7 | A | Makaron. I niespodzianka na deser. | 파스타. 그리고 디저트는 비밀.
-8 | B | Brzmi ryzykownie. Mam coś przynieść? | 위험하게 들리네. 뭐 가져갈까?
+7 | A | Makaron. I deser-niespodzianka. | 파스타. 그리고 디저트는 비밀.
+8 | B | Brzmi trochę ryzykownie. Mam coś przynieść? | 위험하게 들리네. 뭐 가져갈까?
 9 | A | Tylko siebie i dobry humor. | 너만 오면 돼. 좋은 기분이랑.
 10 | B | To akurat zawsze mam. | 그건 늘 있지.
 11 | A | Wiem. Dlatego właśnie zapraszam. | 알아. 그래서 초대하는 거야.

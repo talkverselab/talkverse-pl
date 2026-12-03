@@ -38,4 +38,4 @@
 5 | B | Przyniosę ci jakąś zupę. | 수프 갖다줄게.
 6 | A | Nie trzeba. Bo się zarazisz. | 안 그래도 돼. 옮아.
 7 | B | Trudno. Będę za godzinę. | 어쩔 수 없지. 한 시간 뒤에 갈게.
-8 | A | W sumie to już mi lepiej. | 사실 벌써 좀 나아진 것 같아.
+8 | A | W sumie to chyba już mi lepiej. | 사실 벌써 좀 나아진 것 같아.

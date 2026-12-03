@@ -11,15 +11,15 @@
 맨 끝 줄에는 꼭: @@@ 끝 — 검수한 편: L2-23, L2-24, L2-25
 
 === L2-23 | 퇴근하고 저녁 어때? | 늦게까지 사무실에 남은 Alex가 Robert에게 저녁을 같이 먹자고 한다 | Robert
-1 | A | Ty też jeszcze siedzisz? | 너도 아직 있어?
+1 | A | Też jeszcze siedzisz w pracy? | 너도 아직 있어?
 2 | B | Niestety. Szef czeka na ten raport. | 아쉽게도. 팀장님이 이 보고서를 기다려.
 3 | A | Jest już ósma. Jadłeś coś? | 벌써 8시야. 뭐 좀 먹었어?
 4 | B | Tylko kanapkę w południe. Umieram z głodu. | 낮에 샌드위치. 배고파 죽겠어.
 5 | A | Ja też. Może pójdziemy coś zjeść? | 나도. 뭐 먹으러 갈까?
 6 | B | Teraz? A co z raportem? | 지금? 보고서는?
 7 | A | Raport nie ucieknie. | 보고서는 어디 안 가.
-8 | B | Masz rację. Gdzie proponujesz? | 맞아. 어디로 갈까?
-9 | A | Niedaleko jest mała włoska knajpka. | 근처에 작은 이탈리아 식당이 있어.
+8 | B | Masz rację. Gdzie idziemy? | 네 말이 맞아. 어디로 갈까?
+9 | A | Blisko jest mała włoska knajpka. | 근처에 작은 이탈리아 식당이 있어.
 10 | B | Tylko we dwoje? | 우리 둘이서만?
 11 | A | A widzisz tu jeszcze kogoś? | 여기 다른 사람 보여?
 12 | B | Nie. I bardzo mnie to cieszy. | 아니. 그래서 아주 좋네.
@@ -27,23 +27,23 @@
 === L2-24 | 발표를 망친 날 | 발표를 망친 Alex를 Klaudia가 위로한다 | Klaudia
 1 | B | Hej. Jak poszło? | 야. 어떻게 됐어?
 2 | A | Fatalnie. Zapomniałem połowy. | (여성 화자판) Fatalnie. Zapomniałam połowy. | 최악이야. 절반을 까먹었어.
-3 | B | Pewnie nie było tak źle. | 아마 그렇게 나쁘진 않았을 거야.
+3 | B | Nie mogło być aż tak źle. | 아마 그렇게 나쁘진 않았을 거야.
 4 | A | Było. Trzęsły mi się ręce. | 나빴어. 손이 덜덜 떨렸어.
 5 | B | Każdemu się zdarza. Mnie też. | 누구나 그럴 때 있어. 나도.
-6 | A | Tobie? Przecież jesteś zawsze spokojna. | 네가? 넌 늘 차분하잖아.
+6 | A | Tobie? Przecież zawsze jesteś spokojna. | 네가? 넌 늘 차분하잖아.
 7 | B | Tylko tak wyglądam. W środku umieram. | 겉보기만 그래. 속으론 죽을 맛이야.
 8 | A | Nie wiedziałem o tym. | (여성 화자판) Nie wiedziałam o tym. | 몰랐네.
-9 | B | Bo dobrze udaję. Ty też się nauczysz. | 연기를 잘하니까. 너도 배우게 될 거야.
+9 | B | Bo dobrze udaję. Też się nauczysz. | 연기를 잘하니까. 너도 배우게 될 거야.
 10 | A | Dzięki. Jest mi już trochę lepiej. | 고마워. 벌써 좀 낫다.
-11 | B | To chodź. Zabieram cię na ciastko. | 그럼 가자. 케이크 먹으러 데려갈게.
+11 | B | To chodź. Idziemy na ciastko. | 그럼 가자. 케이크 먹으러 데려갈게.
 12 | A | Na dwa. To był ciężki dzień. | 두 개. 힘든 하루였으니까.
 
 === L2-25 | 어느 쪽이 나아? | 옷가게에서 Iza가 Alex의 셔츠를 골라 준다 | Iza
 1 | A | Niebieska czy szara? Która lepsza? | 파란색 아니면 회색? 어느 게 나아?
 2 | B | Pokaż. Przymierz obie. | 보여 줘. 둘 다 입어 봐.
-3 | A | Najpierw niebieska. I jak? | 먼저 파란색. 어때?
+3 | A | Najpierw niebieska. I co myślisz? | 먼저 파란색. 어때?
 4 | B | Ładna. Ale szara pasuje do twoich oczu. | 예뻐. 근데 회색이 네 눈이랑 어울려.
-5 | A | Patrzysz na moje oczy? | 내 눈을 보고 있었어?
+5 | A | Naprawdę patrzysz na moje oczy? | 내 눈을 보고 있었어?
 6 | B | Na koszulę. No, trochę na oczy też. | 셔츠를. 뭐, 눈도 조금.
 7 | A | W takim razie biorę szarą. | 그럼 회색으로 살게.
 8 | B | Czekaj. Kołnierzyk ci się zagiął. | 잠깐. 깃이 접혔어.

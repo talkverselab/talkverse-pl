@@ -17,13 +17,13 @@
 4 | B | Jaki uśmiech? | 어떤 웃음?
 5 | A | Ładny. Trochę się denerwuję. | 예쁜. 나 조금 떨려.
 6 | B | Też tak mam. Serce mi bije. | 나도 그래. 심장이 뛰어.
-7 | A | To co, idziemy? | 그럼, 갈까?
+7 | A | No to idziemy? | 그럼, 갈까?
 8 | B | Idziemy. Tylko powoli. | 가자. 대신 천천히.
 
 === L1-11 | 오늘 좀 달라 보여 | 만나자마자 Alex와 Filip이 서로 차림을 칭찬한다 | Filip
 1 | A | Cześć. Ładnie dziś wyglądasz. | 안녕. 오늘 멋지다.
 2 | B | Dzięki, ty też. Nowa kurtka? | 고마워. 너도. 새 재킷이야?
-3 | A | No, kupiłem ją wczoraj. | (여성 화자판) No, kupiłam ją wczoraj. | 응. 어제 샀어.
+3 | A | Tak, kupiłem ją wczoraj. | (여성 화자판) Tak, kupiłam ją wczoraj. | 응. 어제 샀어.
 4 | B | Pasuje ci ten kolor. | 그 색 너한테 어울려.
 5 | A | Naprawdę? Długo wybierałem. | (여성 화자판) Naprawdę? Długo wybierałam. | 정말? 한참 골랐어.
 6 | B | Dla mnie? | 나 때문에?
@@ -37,5 +37,5 @@
 4 | A | Dziękuję za dziś. | 오늘 고마웠어.
 5 | B | To ja dziękuję. | 내가 고맙지.
 6 | A | Więc... dobranoc? | 그럼... 잘 자?
-7 | B | Poczekaj. Jeszcze chwilę. | 기다려. 조금만 더.
-8 | A | Nigdzie nie idę. | 나 아무 데도 안 가.
+7 | B | Czekaj. Jeszcze chwilę. | 기다려. 조금만 더.
+8 | A | Nie uciekam nigdzie. | 나 어디 안 도망가.

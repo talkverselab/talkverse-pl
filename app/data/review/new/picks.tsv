@@ -219,3 +219,301 @@ L1-18	8	GC	W sumie to chyba już mi lepiej.	-	사실 벌써 좀 나아진 것 �
 L2-01	6	GC	O nie. Teraz musisz to powiedzieć.	-	-
 L2-24	6	GC	Tobie? Przecież zawsze jesteś spokojna.	-	-
 L2-29	11	GC	Naprawdę smaczna. Wezmę tę.	-	-
+L1-03	6	GC	Prawie codziennie. A ty?	-	-
+L1-04	3	GC	Mogę pójść z tobą?	-	-
+L1-04	7	GC	Trochę. Tak, z tobą jest łatwiej.	-	-
+L1-05	2	GC	Tak, wolne. Siadaj.	-	-
+L1-05	4	GC	Ja też. Trochę się boję.	-	-
+L1-05	5	GC	To boimy się razem.	-	-
+L1-05	8	GC	Zostań tu obok mnie, dobrze?	-	-
+L1-07	3	GC	Dawno cię nie widziałem.	Dawno cię nie widziałam.	-
+L1-07	4	GC	Rok? Nic się nie zmieniłeś, wyglądasz tak samo.	Rok? Nic się nie zmieniłaś, wyglądasz tak samo.	1년 됐나? 너 하나도 안 변했네, 그대로야.
+L1-07	7	GC	Pomogę ci poszukać.	-	-
+L1-07	8	GC	Na to liczyłam.	-	-
+L1-08	4	GC	Mówiłeś tak godzinę temu.	Mówiłaś tak godzinę temu.	-
+L1-08	5	GC	No i co? Było miło.	-	-
+L1-09	7	GC	O piątej. Przyjdę po ciebie.	-	-
+L1-10	2	GC	Wreszcie! Jesteś wyższy, niż myślałam.	Wreszcie! Jesteś wyższa, niż myślałam.	-
+L1-10	5	GC	Ładny. Trochę się denerwuję.	-	-
+L1-10	7	GC	No to idziemy?	-	-
+L1-12	7	GC	Czekaj. Jeszcze chwilę.	-	-
+L1-12	8	G	Nie uciekam nigdzie.	-	나 어디 안 도망가.
+L1-13	4	G	Serio? Na mnie?	-	-
+L1-13	8	GC	Obiecuję. Zaraz z samego rana.	-	-
+L1-14	6	G	Napisz, jak będziesz wolny.	Napisz, jak będziesz wolna.	시간 나면 연락해.
+L1-15	6	GC	Świetnie pachnie. Biorę dwa.	-	-
+L1-15	7	GC	Dwa? A drugie dla kogo?	-	-
+L1-16	2	GC	Bardzo. Na co masz ochotę?	-	-
+L1-16	7	GC	A potem film i lody?	-	-
+L1-17	4	GC	To dobrze. Będę obok.	-	-
+L1-19	5	GC	Otwórz. To nic wielkiego.	-	-
+L1-20	2	GC	Prawie. Patrz na moje usta.	-	-
+L1-20	5	GC	„Szczęście”. Dobrze?	-	-
+L1-20	6	GC	Jeszcze raz. Lubię to słyszeć.	-	-
+L2-01	7	G	Dobra. Lubię z tobą spędzać czas.	-	좋아. 너랑 시간 보내는 게 좋아.
+L2-01	9	GC	Nie. Lubię cię. Bardziej niż trochę.	-	-
+L2-02	1	GC	Halo? Dotarłeś już do domu?	-	-
+L2-02	3	GC	Ja też. Tak tylko sprawdzam.	-	나도. 그냥 확인해 보는 거야.
+L2-02	6	GC	Ja też. Szkoda, że tak krótko.	-	-
+L2-02	8	GC	Z tobą tak. Nawet nie zauważyłem.	-	-
+L2-03	1	GC	Widziałem twoje zdjęcie z wyjazdu w góry.	Widziałam twoje zdjęcie z wyjazdu w góry.	-
+L2-03	2	GC	I jak? Ładne, co?	-	-
+L2-03	3	GC	Ładne. A kto tam stoi obok ciebie?	-	-
+L2-03	6	GC	To mój brat, ma na imię Piotrek.	-	-
+L2-03	7	GC	Brat. No, rozumiem.	-	-
+L2-03	9	GC	Ja? Skąd. Może odrobinę.	-	-
+L2-03	10	GC	To miłe. Lubię, jak tak pytasz.	-	-
+L2-03	12	G	Czekałam, aż w końcu zaproponujesz.	-	네가 말 꺼내기만 기다렸어.
+L2-04	3	GC	Wiem. Jesteś na mnie zły?	Wiem. Jesteś na mnie zła?	-
+L2-04	4	GC	Nie jestem zły. Trochę mi przykro.	Nie jestem zła. Trochę mi przykro.	-
+L2-04	9	GC	Masz rację. Poprawię się, będę się starał.	-	-
+L2-04	10	G	Następnym razem przyjdź wcześniej.	-	다음엔 일찍 와.
+L2-04	11	GC	Przyjdę godzinę wcześniej. Z kwiatami.	-	-
+L2-06	2	GC	Pewnie, zawsze. O co chodzi?	-	-
+L2-06	3	GC	Spotykamy się już miesiąc.	-	-
+L2-06	5	GC	Mój też. Ale kim dla siebie jesteśmy?	-	-
+L2-07	2	GC	Strasznie. Nie czuję palców.	-	-
+L2-07	4	GC	Zostawiłam je w domu. Jak zwykle.	-	-
+L2-07	5	GC	Pokaż ręce. O, lodowate!	-	-
+L2-08	1	GC	Denerwujesz się tym spotkaniem?	-	-
+L2-08	2	GC	Trochę. Jacy są twoi przyjaciele?	-	-
+L2-08	6	G	Tylko tyle? Po prostu jako Alex?	-	-
+L2-08	8	GC	Nie wiem. Kolega? Ktoś ważny?	Nie wiem. Koleżanka? Ktoś ważny?	-
+L2-09	7	GC	Obiecujesz? Nawet jak będziesz zmęczony?	-	-
+L2-09	8	G	Zwłaszcza wtedy. Chcę słyszeć twój głos.	-	그럴 때일수록. 네 목소리 듣고 싶어.
+L2-10	3	GC	Kolację. U mnie. Ja gotuję.	-	-
+L2-10	6	GC	A co będzie w menu?	-	-
+L2-10	7	G	Makaron. I deser-niespodzianka.	-	-
+L2-10	8	GC	Brzmi trochę ryzykownie. Mam coś przynieść?	-	-
+L2-11	1	G	Masz chwilę? Chcę ci coś powiedzieć.	-	시간 있어? 너한테 할 말이 있어.
+L2-11	3	GC	Chyba się zakochałem.	Chyba się zakochałam.	-
+L2-11	7	G	Nie. Boję się do niej odezwać.	-	아니. 말 걸기가 무서워.
+L2-11	9	GC	Będzie mi głupio, jak powie „nie”.	-	-
+L2-11	12	G	No widzisz. Zadzwoń do niej dzisiaj.	-	-
+L2-12	1	G	Hej, Gosia. To ja. Pamiętasz mnie jeszcze?	-	-
+L2-12	3	G	Nie. Po prostu dawno się nie odzywałem.	Nie. Po prostu dawno się nie odzywałam.	-
+L2-12	8	G	Czego? Tego, że nie dzwonisz?	-	-
+L2-12	10	GC	Głuptas. Wystarczyło po prostu napisać „cześć”.	-	-
+L2-13	4	G	O nie. Znowu to samo?	-	-
+L2-13	9	GC	Spokojna, zabawna i kocha psy.	-	-
+L2-14	1	GC	Masz jakieś plany na sobotę?	-	-
+L2-14	3	G	Przeprowadzam się. Przydałaby mi się pomoc.	-	-
+L2-14	5	GC	Parę. Może z dziesięć.	-	-
+L2-14	9	GC	Zapłacę ci pizzą. Dużą.	-	-
+L2-14	10	GC	I lody. Wtedy przyjdę.	-	-
+L2-14	11	G	Zgoda. Jesteś kochana.	-	좋아. 역시 너밖에 없어.
+L2-15	3	GC	Nie. I ciągle patrzysz w ten telefon.	-	-
+L2-15	4	GC	Czekam na ważną wiadomość.	-	-
+L2-15	5	GC	Co dwie minuty? Od kogo?	-	-
+L2-15	11	GC	To coś poważnego?	-	-
+L2-15	12	GC	Myślę, że tak. Pierwszy raz od dawna.	-	-
+L2-16	1	GC	Czego słuchasz?	-	-
+L2-16	4	GC	Masz, trzymaj słuchawkę. Usiądź bliżej.	-	-
+L2-16	5	GC	O tak?	-	-
+L2-16	7	GC	Ładna. Trochę smutna.	-	-
+L2-16	8	GC	Bo ta historia opowiada o kimś, kto odszedł.	-	-
+L2-16	9	GC	Słuchasz jej często?	-	-
+L2-16	10	GC	Tylko w pociągu. Pasuje do widoku z okna.	-	-
+L2-16	11	G	Puścimy to jeszcze raz?	-	-
+L2-17	3	GC	Nad morze. Lubię spacery po plaży.	-	-
+L2-17	5	G	To po prostu pójdziemy szybko.	-	그럼 그냥 빨리 걷자.
+L2-17	11	G	A ty nie planujesz?	-	-
+L2-17	12	GC	Ja planuję dalej. Ale nie powiem.	-	-
+L2-18	1	GC	Wstajesz jutro o szóstej.	-	-
+L2-18	3	G	Idziemy pobiegać. Razem.	-	-
+L2-18	6	G	Nie mam kondycji. Szybko padnę.	-	나 체력 없어. 금방 쓰러질걸.
+L2-18	7	G	To zaczniemy powoli. Będę obok.	-	-
+L2-18	10	GC	A kawę też?	-	-
+L2-18	12	GC	Dobrze. Tylko obudź mnie delikatnie.	-	-
+L2-19	1	GC	Przeczytałem już twoją książkę.	Przeczytałam już twoją książkę.	-
+L2-19	3	GC	Bardzo. Ale coś tam w środku znalazłem.	Bardzo. Ale coś tam w środku znalazłam.	-
+L2-19	4	G	W środku? Co tam jest?	-	-
+L2-19	5	GC	Twoje notatki. Na marginesach.	-	-
+L2-19	6	G	O nie. Zapomniałem o tym.	-	-
+L2-19	9	GC	Wcale nie. Na jednej stronie naprawdę płakałeś?	-	-
+L2-19	11	GC	Nie powiem. Pożyczysz mi następną?	-	-
+L2-19	12	G	Jasne. Ale też z notatkami.	-	-
+L2-20	5	GC	Poczekaj, zaraz ci pokażę.	-	-
+L2-20	6	GC	Tak jest dobrze?	-	-
+L2-22	1	GC	Widziałem twoją prezentację. Świetnie wyszła.	Widziałam twoją prezentację. Świetnie wyszła.	-
+L2-22	2	GC	Naprawdę? Strasznie się denerwowałam.	-	-
+L2-22	3	G	Nie było widać. Brzmiałaś bardzo spokojnie.	-	-
+L2-22	6	G	Nie przesadzaj. Wciąż gubię się w biurze.	-	-
+L2-22	9	G	Nie u nas. Dwie ulice dalej.	-	-
+L2-23	1	GC	Też jeszcze siedzisz w pracy?	-	-
+L2-23	2	GC	Niestety. Szef czeka na ten raport.	-	-
+L2-23	8	G	Masz rację. Gdzie idziemy?	-	네 말이 맞아. 어디로 갈까?
+L2-23	9	GC	Blisko jest mała włoska knajpka.	-	-
+L2-24	3	G	Nie mogło być aż tak źle.	-	-
+L2-24	7	GC	Tylko tak wyglądam. W środku umieram.	-	-
+L2-24	9	G	Bo dobrze udaję. Też się nauczysz.	-	-
+L2-24	11	G	To chodź. Idziemy na ciastko.	-	그럼 가자. 케이크 먹으러 가자.
+L2-25	3	G	Najpierw niebieska. I co myślisz?	-	-
+L2-25	4	GC	Ładna. Ale szara pasuje do twoich oczu.	-	-
+L2-25	5	G	Naprawdę patrzysz na moje oczy?	-	-
+L2-26	1	GC	Dzień dobry. Kupiłem u was wczoraj sweter.	Dzień dobry. Kupiłam u was wczoraj sweter.	-
+L2-26	2	GC	Dzień dobry. Coś nie pasuje?	-	-
+L2-26	3	GC	Jest za mały. Mogę go wymienić?	-	-
+L2-26	4	GC	Oczywiście. Ma pan paragon?	Oczywiście. Ma pani paragon?	-
+L2-26	6	GC	Dziękuję. Jaki rozmiar pan potrzebuje?	Dziękuję. Jaki rozmiar pani potrzebuje?	-
+L2-26	7	G	Poproszę o jeden większy.	-	-
+L2-27	2	G	Jasne. Co mama lubi?	-	-
+L2-27	3	GC	Lubi kwiaty, herbatę i ładne kubki.	-	-
+L2-27	10	GC	Na razie nie. Ale chciałbym ją poznać.	Na razie nie. Ale chciałabym ją poznać.	-
+L2-27	11	GC	To przyjdź w niedzielę. Poznasz rodzinę.	-	-
+L2-27	12	GC	Naprawdę? To kupię największy bukiet.	-	정말? 그럼 제일 큰 꽃다발을 살게.
+L2-28	1	GC	Polecisz jakieś dobre miejsce na obiad?	-	-
+L2-28	10	GC	Chodź ze mną, zabiorę cię tam.	-	나랑 가자. 내가 데려갈게.
+L2-28	11	GC	Kiedy? Jestem głodny już w tej chwili.	Kiedy? Jestem głodna już w tej chwili.	-
+L2-29	2	GC	Oczywiście, słucham.	-	-
+L2-29	5	GC	Chyba grzybową.	-	-
+L2-29	7	GC	Nic się nie stało. Naprawdę.	-	-
+L2-29	9	GC	A mogę spróbować tej? Dobrze pachnie.	-	-
+L2-30	3	GC	Zamawiasz to samo codziennie o ósmej.	-	-
+L2-30	4	G	Naprawdę jestem taki przewidywalny?	Naprawdę jestem taka przewidywalna?	-
+L2-30	5	GC	Trochę. Ale to miłe.	-	-
+L2-30	6	G	To dzisiaj cię zaskoczę.	-	-
+L2-30	8	GC	Kawę z mlekiem i coś słodkiego.	-	-
+L1-03	3	G	Ratujesz mi życie.	-	-
+L1-03	4	G	Nie ma sprawy.	-	-
+L1-04	5	G	Długo tu mieszkasz?	-	-
+L1-05	1	G	Cześć. To miejsce jest wolne?	-	-
+L1-05	7	G	Alex. Miło cię poznać.	-	-
+L1-06	1	G	Hej, nie masz parasola?	-	-
+L1-06	3	G	Chodź pod mój.	-	-
+L1-06	7	G	Jeszcze trochę.	-	-
+L1-07	2	G	Alex! Ale niespodzianka!	-	-
+L1-08	3	G	To jeszcze pięć minut?	-	-
+L1-08	7	G	Nie, ty pierwsza.	-	-
+L1-09	1	G	Co robisz w sobotę?	-	-
+L1-09	3	G	Może pójdziemy na kawę?	-	-
+L1-09	4	G	Tylko na kawę?	-	-
+L1-09	5	G	I na spacer. Jak chcesz.	-	-
+L1-09	8	G	Będę czekać.	-	-
+L1-11	1	G	Cześć. Ładnie dziś wyglądasz.	-	-
+L1-11	4	G	Pasuje ci ten kolor.	-	-
+L1-11	5	G	Naprawdę? Długo wybierałem.	Naprawdę? Długo wybierałam.	-
+L1-11	6	G	Dla mnie?	-	-
+L1-11	7	G	Może trochę.	-	-
+L1-12	2	G	Szybko minęło.	-	-
+L1-12	3	G	Za szybko.	-	-
+L1-12	4	G	Dziękuję za dziś.	-	-
+L1-12	5	G	To ja dziękuję.	-	-
+L1-14	1	G	Muszę już iść.	-	-
+L1-14	3	G	Mnie też. Zobaczymy się jeszcze?	-	-
+L1-14	7	G	Mam czas jutro.	-	-
+L1-15	4	G	Tak. A co polecasz?	-	-
+L1-16	6	G	Dobra, niech będzie.	-	-
+L1-17	1	G	Na co idziemy?	-	-
+L1-17	2	G	Lubisz horrory?	-	-
+L1-17	3	G	Nie bardzo. Boję się.	-	-
+L1-18	1	G	Halo? Jak się czujesz?	-	-
+L1-18	7	G	Trudno. Będę za godzinę.	-	-
+L1-19	1	G	Wszystkiego najlepszego!	-	-
+L1-19	3	G	Mam coś dla ciebie.	-	-
+L1-19	6	GC	Jest piękne. Skąd wiedziałeś?	Jest piękne. Skąd wiedziałaś?	-
+L1-20	1	G	Jak to powiedzieć? „Szczęście”?	-	-
+L1-20	4	G	„Szczęście”. Powtórz powoli.	-	-
+L2-01	3	G	Bo chcę ci coś powiedzieć.	-	-
+L2-01	4	G	Brzmi poważnie. Słucham.	-	-
+L2-01	5	G	Nieważne. Może innym razem.	-	-
+L2-01	10	G	Długo na to czekałam.	-	-
+L2-01	12	G	Chciałam to usłyszeć od ciebie.	-	-
+L2-02	4	G	Miło, że dzwonisz.	-	-
+L2-02	12	G	Jutro jest idealnie.	-	-
+L2-03	8	G	Byłeś zazdrosny?	Byłaś zazdrosna?	-
+L2-03	11	G	To następnym razem jedź ze mną.	-	-
+L2-04	2	G	Dwadzieścia minut, Kuba.	-	-
+L2-04	6	G	Bo czekam i myślę, że ci nie zależy.	-	-
+L2-04	8	G	To pokaż mi to czasem.	-	-
+L2-05	1	G	Mogę wejść na chwilę?	-	-
+L2-05	2	G	Wejdź. Nie spodziewałam się ciebie.	-	-
+L2-05	3	G	Nie mogłem spać po wczorajszym.	Nie mogłam spać po wczorajszym.	-
+L2-05	5	G	Przepraszam. Powiedziałem za dużo.	Przepraszam. Powiedziałam za dużo.	-
+L2-05	7	G	Nie chcę się z tobą kłócić.	-	-
+L2-05	9	G	Żeby cię zobaczyć. I przytulić.	-	-
+L2-05	12	G	No chodź tu wreszcie.	-	-
+L2-06	1	G	Mogę cię o coś zapytać?	-	-
+L2-06	6	G	A kim chcesz, żebyśmy byli?	-	-
+L2-07	7	G	Mogę cię wziąć za rękę?	-	-
+L2-07	8	G	Już prawie trzymasz.	-	-
+L2-07	9	G	Wolę zapytać.	-	-
+L2-07	11	G	Lepiej?	-	-
+L2-08	4	G	A jak mnie przedstawisz?	-	-
+L2-08	7	G	A co mam dodać?	-	-
+L2-08	10	G	To ja powiem „moja dziewczyna”.	-	-
+L2-08	11	G	Odważnie. Jeszcze mnie nie zapytałeś.	Odważnie. Jeszcze mnie nie zapytałaś.	-
+L2-08	12	G	To pytam teraz. Zgadzasz się?	-	-
+L2-09	1	G	O której masz jutro pociąg?	-	-
+L2-09	4	G	Szybko minie. Zobaczysz.	-	-
+L2-09	6	G	Będę dzwonił co wieczór.	-	-
+L2-09	9	G	Weź mój szalik. Tam jest zimno.	-	-
+L2-09	10	G	Będzie pachniał tobą.	-	-
+L2-09	11	G	Właśnie o to chodzi.	-	-
+L2-09	12	G	Już za tobą tęsknię.	-	-
+L2-10	1	G	Co robisz w piątek wieczorem?	-	-
+L2-11	4	G	Co? W kim?	-	-
+L2-12	6	G	Co się z tobą działo?	-	-
+L2-12	12	G	Jutro. Zanim znowu znikniesz.	-	-
+L2-13	1	G	Słuchaj, masz kogoś?	-	-
+L2-13	3	G	Bo znam kogoś dla ciebie.	-	-
+L2-13	6	G	Ostatnio też tak mówiłeś.	-	-
+L2-13	7	G	Tamto to był błąd. Przyznaję.	-	-
+L2-13	10	G	Brzmi za dobrze. Gdzie jest haczyk?	-	-
+L2-13	11	G	Nie ma. Już o ciebie pytała.	-	-
+L2-14	2	G	Zależy. Co kombinujesz?	-	-
+L2-14	7	G	Czwarte. Bez windy.	-	-
+L2-15	2	G	Ja? Wydaje ci się.	-	-
+L2-15	7	G	Wiedziałam! Opowiadaj.	-	-
+L2-15	8	G	Poznaliśmy się miesiąc temu.	-	-
+L2-15	10	G	Nie chciałem zapeszyć.	Nie chciałam zapeszyć.	-
+L2-16	6	G	Tak. I co myślisz?	-	-
+L2-17	10	G	Umowa stoi. Planujesz już lato?	-	-
+L2-18	5	G	Raz możesz spróbować.	-	-
+L2-18	8	G	A co dostanę w zamian?	-	-
+L2-18	9	G	Śniadanie. Ja stawiam.	-	-
+L2-18	11	G	I kawę. I mój podziw.	-	-
+L2-19	10	G	Może. Nikomu nie mów.	-	-
+L2-20	3	G	Nie pozuj. Po prostu stój.	-	-
+L2-20	4	G	Co mam zrobić z rękami?	-	-
+L2-20	7	G	Prawie. Głowa trochę wyżej.	-	-
+L2-20	8	G	Stoisz bardzo blisko.	-	-
+L2-20	9	G	Muszę. Inaczej nie widzę.	-	-
+L2-20	11	G	Twoich oczu. Teraz się uśmiechnij.	-	-
+L2-20	12	G	Przy tobie to łatwe.	-	-
+L2-21	1	G	Zróbmy przerwę. Głowa mi pęka.	-	-
+L2-21	4	G	Ktoś musi. Ile stron ci zostało?	-	-
+L2-21	5	G	Czterdzieści. A tobie?	-	-
+L2-21	6	G	Dziesięć. Uczyłam się wczoraj.	-	-
+L2-21	8	G	Słucham?	-	-
+L2-21	9	G	O twoich notatkach. Są świetne.	-	-
+L2-21	10	G	Aha. Już myślałam, że coś innego.	-	-
+L2-21	12	G	To ucz się szybciej. Jestem ciekawa.	-	-
+L2-22	4	G	To miłe. Jestem tu dopiero tydzień.	-	-
+L2-22	7	G	Mogę cię oprowadzić.	-	-
+L2-23	5	G	Ja też. Może pójdziemy coś zjeść?	-	-
+L2-23	7	G	Raport nie ucieknie.	-	-
+L2-23	10	G	Tylko we dwoje?	-	-
+L2-23	12	G	Nie. I bardzo mnie to cieszy.	-	-
+L2-24	1	G	Hej. Jak poszło?	-	-
+L2-24	5	G	Każdemu się zdarza. Mnie też.	-	-
+L2-24	12	G	Na dwa. To był ciężki dzień.	-	-
+L2-25	1	G	Niebieska czy szara? Która lepsza?	-	-
+L2-25	2	G	Pokaż. Przymierz obie.	-	-
+L2-25	8	G	Czekaj. Kołnierzyk ci się zagiął.	-	-
+L2-25	12	G	Bo chcę, żeby było idealnie.	-	-
+L2-26	9	G	Zielony? Nie wiem, czy mi pasuje.	-	-
+L2-27	5	G	Ładny. Ile kosztuje?	-	-
+L2-27	6	G	Trzydzieści złotych. Nie jest drogi.	-	-
+L2-27	8	G	Mogę coś dodać od siebie?	-	-
+L2-28	8	G	Sam nie trafisz. Nie ma szyldu.	Sama nie trafisz. Nie ma szyldu.	-
+L2-28	9	G	To jak mam je znaleźć?	-	-
+L2-29	1	G	Przepraszam, mogę o coś zapytać?	-	-
+L2-29	4	G	Tak. A co pan dostał?	Tak. A co pani dostała?	-
+L2-29	6	G	Ojej. Bardzo pana przepraszam.	Ojej. Bardzo panią przepraszam.	-
+L2-29	10	G	Proszę bardzo. To moja ulubiona.	-	-
+L2-29	12	G	To pomidorową dostanie pan następnym razem.	To pomidorową dostanie pani następnym razem.	-
+L2-30	2	G	Skąd wiesz?	-	-
+L2-30	7	G	Tak? Co podać?	-	-
+L2-30	10	G	Jeszcze nie. Ale może być.	-	-
+L2-30	11	G	Od czego to zależy?	-	-

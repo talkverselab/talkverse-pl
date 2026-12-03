@@ -12,27 +12,27 @@
 
 === L2-29 | 잘못 나온 음식 | 식당에서 주문과 다른 음식이 나와 Alex가 직원 Hanna에게 말한다 | Hanna
 1 | A | Przepraszam, mogę o coś zapytać? | 저기요, 뭐 하나 여쭤봐도 될까요?
-2 | B | Oczywiście. Słucham. | 물론이죠. 말씀하세요.
+2 | B | Oczywiście, słucham. | 물론이죠. 말씀하세요.
 3 | A | Prosiłem o zupę pomidorową. | (여성 화자판) Prosiłam o zupę pomidorową. | 저는 토마토 수프를 주문했는데요.
 4 | B | Tak. A co pan dostał? | (여성 화자판) Tak. A co pani dostała? | 네. 그런데 뭐가 나왔나요?
-5 | A | Chyba grzybową. | 버섯 수프인 것 같아요.
+5 | A | Chyba przyszła grzybowa. | 버섯 수프인 것 같아요.
 6 | B | Ojej. Bardzo pana przepraszam. | (여성 화자판) Ojej. Bardzo panią przepraszam. | 어머. 정말 죄송합니다.
 7 | A | Nic się nie stało. Naprawdę. | 괜찮아요. 정말로요.
 8 | B | Zaraz przyniosę właściwą zupę. | 바로 맞는 걸로 가져다드릴게요.
-9 | A | A mogę spróbować tej? Ładnie pachnie. | 그런데 이것도 먹어 봐도 될까요? 냄새가 좋네요.
+9 | A | A mogę spróbować tej? Dobrze pachnie. | 그런데 이것도 먹어 봐도 될까요? 냄새가 좋네요.
 10 | B | Proszę bardzo. To moja ulubiona. | 그럼요. 제가 제일 좋아하는 거예요.
-11 | A | Naprawdę smaczna. Zostawię ją. | 정말 맛있네요. 이걸로 할게요.
+11 | A | Naprawdę smaczna. Wezmę tę. | 정말 맛있네요. 이걸로 할게요.
 12 | B | To pomidorową dostanie pan następnym razem. | (여성 화자판) To pomidorową dostanie pani następnym razem. | 그럼 토마토 수프는 다음에 드릴게요.
 
 === L2-30 | 늘 같은 걸로요? | 단골 카페 직원 Milena가 Alex의 주문을 외우고 있다 | Milena
 1 | B | Cześć! Duża czarna, bez cukru, tak? | 안녕! 큰 블랙커피, 설탕 없이?
 2 | A | Skąd wiesz? | 어떻게 알아?
-3 | B | Zamawiasz to codziennie o ósmej. | 매일 8시에 그걸 시키잖아.
-4 | A | Jestem aż tak przewidywalny? | (여성 화자판) Jestem aż tak przewidywalna? | 내가 그렇게 뻔해?
+3 | B | Zamawiasz to samo codziennie o ósmej. | 매일 8시에 그걸 시키잖아.
+4 | A | Naprawdę jestem taki przewidywalny? | (여성 화자판) Naprawdę jestem taka przewidywalna? | 내가 그렇게 뻔해?
 5 | B | Trochę. Ale to miłe. | 조금. 근데 그게 좋아.
-6 | A | To dziś cię zaskoczę. | 그럼 오늘은 놀라게 해 줄게.
+6 | A | To dzisiaj cię zaskoczę. | 그럼 오늘은 놀라게 해 줄게.
 7 | B | Tak? Co podać? | 그래? 뭐 줄까?
-8 | A | Kawę z mlekiem. I coś słodkiego. | 우유 넣은 커피. 그리고 달콤한 것도.
+8 | A | Kawę z mlekiem i coś słodkiego. | 우유 넣은 커피. 그리고 달콤한 것도.
 9 | B | Coś się stało? Masz dobry dzień? | 무슨 일 있어? 좋은 날이야?
 10 | A | Jeszcze nie. Ale może być. | 아직은. 근데 그렇게 될 수도 있어.
 11 | B | Od czego to zależy? | 뭐에 달렸는데?

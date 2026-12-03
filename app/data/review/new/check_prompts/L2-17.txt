@@ -13,41 +13,41 @@
 === L2-17 | 산이 좋아, 바다가 좋아? | Alex와 Szymon이 처음으로 주말 여행 갈 곳을 정한다 | Szymon
 1 | A | Gdzie jedziemy na weekend? | 그래서 주말에 어디 갈까?
 2 | B | W góry czy nad morze? Ty wybierasz. | 산이야 바다야? 네가 골라.
-3 | A | Morze. Lubię spacery po plaży. | 바다. 해변 산책을 좋아해.
+3 | A | Nad morze. Lubię spacery po plaży. | 바다. 해변 산책을 좋아해.
 4 | B | W listopadzie? Przecież zmarzniemy. | 11월에? 얼어 죽겠다.
-5 | A | To będziemy chodzić szybko. | 그럼 빨리 걷지 뭐.
+5 | A | To po prostu pójdziemy szybko. | 그럼 그냥 빨리 걷자.
 6 | B | A w górach masz kominek i herbatę. | 산에는 벽난로랑 차가 있는데.
 7 | A | Kusisz mnie. To nie fair. | 유혹하네. 반칙이야.
 8 | B | No wiem. Robię to specjalnie. | 알아. 일부러 그러는 거야.
 9 | A | Dobra, góry. Ale latem morze. | 알았어, 산. 대신 여름엔 바다야.
 10 | B | Umowa stoi. Planujesz już lato? | 약속. 벌써 여름까지 계획해?
-11 | A | A ty nie? | 넌 아니야?
+11 | A | A ty nie planujesz? | 넌 아니야?
 12 | B | Ja planuję dalej. Ale nie powiem. | 난 더 멀리까지. 근데 말은 안 할래.
 
 === L2-18 | 같이 뛰자 | Dominika가 Alex에게 아침 달리기를 같이 시작하자고 설득한다 | Dominika
 1 | B | Wstajesz jutro o szóstej. | 너 내일 6시에 일어나는 거야.
 2 | A | Słucham? A po co? | 뭐라고? 왜?
-3 | B | Idziemy biegać. Razem. | 달리러 가자. 같이.
+3 | B | Idziemy pobiegać. Razem. | 달리러 가자. 같이.
 4 | A | O szóstej zawsze śpię. | 6시엔 자. 언제나.
 5 | B | Raz możesz spróbować. | 한 번은 해 볼 수 있잖아.
-6 | A | Nie mam kondycji. Padnę po minucie. | 체력이 없어. 1분 만에 쓰러질걸.
-7 | B | To zaczniemy wolno. Będę obok. | 그럼 천천히 시작하자. 내가 옆에 있을게.
+6 | A | Nie mam kondycji. Szybko padnę. | 나 체력 없어. 금방 쓰러질걸.
+7 | B | To zaczniemy powoli. Będę obok. | 그럼 천천히 시작하자. 내가 옆에 있을게.
 8 | A | A co dostanę w zamian? | 대신 난 뭘 얻는데?
 9 | B | Śniadanie. Ja stawiam. | 아침밥. 내가 살게.
-10 | A | I kawę? | 커피도?
+10 | A | A kawę też? | 커피도?
 11 | B | I kawę. I mój podziw. | 커피도. 내 존경도.
-12 | A | Dobrze. Ale obudź mnie delikatnie. | 알았어. 대신 살살 깨워 줘.
+12 | A | Dobrze. Tylko obudź mnie delikatnie. | 알았어. 대신 살살 깨워 줘.
 
 === L2-19 | 빌려준 책 | Adam이 빌려준 책 안에서 Alex가 메모를 발견하고 이야기한다 | Adam
-1 | A | Przeczytałem twoją książkę. | (여성 화자판) Przeczytałam twoją książkę. | 네 책 다 읽었어.
+1 | A | Przeczytałem już twoją książkę. | (여성 화자판) Przeczytałam już twoją książkę. | 네 책 다 읽었어.
 2 | B | Już? Jak ci się podobała? | 벌써? 어땠어?
-3 | A | Bardzo. Ale znalazłem coś w środku. | (여성 화자판) Bardzo. Ale znalazłam coś w środku. | 정말 좋았어. 근데 안에서 뭘 발견했어.
-4 | B | W środku? Co takiego? | 안에서? 뭘?
+3 | A | Bardzo. Ale coś tam w środku znalazłem. | (여성 화자판) Bardzo. Ale coś tam w środku znalazłam. | 정말 좋았어. 근데 안에서 뭘 발견했어.
+4 | B | W środku? Co tam jest? | 안에서? 뭘?
 5 | A | Twoje notatki. Na marginesach. | 네 메모. 여백에.
-6 | B | O nie. Zapomniałem o nich. | 아, 이런. 잊고 있었네.
+6 | B | O nie. Zapomniałem o tym. | 아, 이런. 잊고 있었네.
 7 | A | Są nawet lepsze niż książka. | 책보다 메모가 더 좋던데.
 8 | B | Przestań. Pisałem to dla siebie. | 그만해. 나 혼자 보려고 쓴 거야.
-9 | A | Wcale nie. Na jednej stronie płakałeś? | 전혀. 어떤 쪽에서는 울었어?
+9 | A | Wcale nie. Na jednej stronie naprawdę płakałeś? | 전혀. 어떤 쪽에서는 울었어?
 10 | B | Może. Nikomu nie mów. | 그럴지도. 아무한테도 말하지 마.
 11 | A | Nie powiem. Pożyczysz mi następną? | 말 안 할게. 다음 책도 빌려줄래?
-12 | B | Tak. Ale tę też z notatkami. | 응. 대신 그것도 메모 있는 걸로.
+12 | B | Jasne. Ale też z notatkami. | 응. 대신 그것도 메모 있는 걸로.

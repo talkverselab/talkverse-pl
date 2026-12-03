@@ -11,9 +11,9 @@
 맨 끝 줄에는 꼭: @@@ 끝 — 검수한 편: L2-02, L2-03, L2-04
 
 === L2-02 | 잘 들어갔어? | 첫 데이트를 마친 밤, 집에 도착한 Alex가 Marek에게 전화한다 | Marek
-1 | A | Halo? Jesteś już w domu? | 여보세요? 집에 도착했어?
+1 | A | Halo? Dotarłeś już do domu? | 여보세요? 집에 도착했어?
 2 | B | Właśnie wszedłem. A u ciebie? | 방금 들어왔어. 너는?
-3 | A | Ja też. Chciałem tylko sprawdzić. | (여성 화자판) Ja też. Chciałam tylko sprawdzić. | 나도. 그냥 확인하고 싶어서.
+3 | A | Ja też. Tak tylko sprawdzam. | 나도. 그냥 확인해 보는 거야.
 4 | B | Miło, że dzwonisz. | 전화해 줘서 좋다.
 5 | A | Super się dziś bawiłem. | (여성 화자판) Super się dziś bawiłam. | 오늘 정말 즐거웠어.
 6 | B | Ja też. Szkoda, że tak krótko. | 나도. 너무 짧아서 아쉬워.
@@ -25,29 +25,29 @@
 12 | B | Jutro jest idealnie. | 내일이 딱 좋아.
 
 === L2-03 | 그 사진 속 사람 | Daria가 올린 사진에 낯선 사람이 있어 Alex가 은근히 묻는다 | Daria
-1 | A | Widziałem twoje zdjęcie z gór. | (여성 화자판) Widziałam twoje zdjęcie z gór. | 산에서 찍은 사진 봤어.
+1 | A | Widziałem twoje zdjęcie z wyjazdu w góry. | (여성 화자판) Widziałam twoje zdjęcie z wyjazdu w góry. | 산에서 찍은 사진 봤어.
 2 | B | I jak? Ładne, co? | 어때? 예쁘지?
-3 | A | Ładne. A kto stoi obok ciebie? | 예뻐. 근데 옆에 서 있는 사람은 누구야?
+3 | A | Ładne. A kto tam stoi obok ciebie? | 예뻐. 근데 옆에 서 있는 사람은 누구야?
 4 | B | No tak. O to ci chodzi. | 아하. 그게 궁금했구나.
 5 | A | Po prostu pytam. Z ciekawości. | 그냥 묻는 거야. 궁금해서.
-6 | B | To mój brat. Ma na imię Piotrek. | 내 남동생이야. 이름은 피오트레크.
-7 | A | Brat. Rozumiem. | 남동생. 그렇구나.
+6 | B | To mój brat, ma na imię Piotrek. | 내 남동생이야. 이름은 피오트레크.
+7 | A | Brat. No, rozumiem. | 남동생. 그렇구나.
 8 | B | Byłeś zazdrosny? | (여성 화자판) Byłaś zazdrosna? | 질투했어?
 9 | A | Ja? Skąd. Może odrobinę. | 내가? 무슨. 아주 조금은.
-10 | B | To miłe. Lubię, jak pytasz. | 기분 좋네. 네가 물어봐 주는 거 좋아.
+10 | B | To miłe. Lubię, jak tak pytasz. | 기분 좋네. 네가 물어봐 주는 거 좋아.
 11 | A | To następnym razem jedź ze mną. | 그럼 다음엔 나랑 가.
-12 | B | Myślałam, że nigdy nie zaproponujesz. | 네가 영영 말 안 할 줄 알았어.
+12 | B | Czekałam, aż w końcu zaproponujesz. | 네가 말 꺼내기만 기다렸어.
 
 === L2-04 | 또 늦었네 | 약속마다 늦는 Kuba에게 Alex가 서운함을 차분히 말한다 | Kuba
 1 | B | Już jestem! Przepraszam, znowu ten autobus. | 왔어! 미안, 또 버스 때문에.
 2 | A | Dwadzieścia minut, Kuba. | 20분이야, 쿠바.
-3 | B | Wiem. Jesteś zły? | (여성 화자판) Wiem. Jesteś zła? | 알아. 화났어?
-4 | A | Nie zły. Trochę mi przykro. | (여성 화자판) Nie zła. Trochę mi przykro. | 화난 건 아니야. 좀 서운해.
+3 | B | Wiem. Jesteś na mnie zły? | (여성 화자판) Wiem. Jesteś na mnie zła? | 알아. 화났어?
+4 | A | Nie jestem zły. Trochę mi przykro. | (여성 화자판) Nie jestem zła. Trochę mi przykro. | 화난 건 아니야. 좀 서운해.
 5 | B | Przykro? A czemu? | 서운해? 왜?
 6 | A | Bo czekam i myślę, że ci nie zależy. | 기다리다 보면 네가 나한테 마음이 없나 싶어서.
 7 | B | Zależy mi. Naprawdę. Słowo. | 마음 있어. 많이. 정말이야.
 8 | A | To pokaż mi to czasem. | 그럼 가끔은 보여 줘.
-9 | B | Masz rację. Poprawię się. | 네 말이 맞아. 고칠게.
-10 | A | Następnym razem przyjdź pierwszy. | 다음엔 네가 먼저 와.
+9 | B | Masz rację. Poprawię się, będę się starał. | 네 말이 맞아. 고칠게.
+10 | A | Następnym razem przyjdź wcześniej. | 다음엔 일찍 와.
 11 | B | Przyjdę godzinę wcześniej. Z kwiatami. | 한 시간 일찍 올게. 꽃 들고.
 12 | A | Wystarczy pięć minut. Ale weź kwiaty. | 5분이면 돼. 근데 꽃은 가져와.

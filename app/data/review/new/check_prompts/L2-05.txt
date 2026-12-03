@@ -26,10 +26,10 @@
 
 === L2-06 | 우리 무슨 사이야? | 몇 주째 만나는 Alex와 Mateusz가 사귀는 사이인지 확인한다 | Mateusz
 1 | A | Mogę cię o coś zapytać? | 뭐 하나 물어봐도 돼?
-2 | B | Zawsze. O co chodzi? | 언제든. 뭔데?
+2 | B | Pewnie, zawsze. O co chodzi? | 언제든. 뭔데?
 3 | A | Spotykamy się już miesiąc. | 우리 만난 지 벌써 한 달이야.
 4 | B | Najlepszy miesiąc w roku. | 올해 제일 좋은 한 달이었어.
-5 | A | Mój też. Ale kim my jesteśmy? | 나도. 근데 우리 무슨 사이야?
+5 | A | Mój też. Ale kim dla siebie jesteśmy? | 나도. 근데 우리 무슨 사이야?
 6 | B | A kim chcesz, żebyśmy byli? | 넌 우리가 무슨 사이였으면 좋겠어?
 7 | A | Nie odpowiadaj pytaniem na pytanie. | 질문으로 대답하지 마.
 8 | B | Ok. Dla mnie jesteśmy razem. | 알았어. 난 우리가 사귄다고 생각해.
@@ -42,8 +42,8 @@
 1 | A | Ale zimno dziś, co? | 오늘 진짜 춥다.
 2 | B | Strasznie. Nie czuję palców. | 엄청. 손가락에 감각이 없어.
 3 | A | Nie wzięłaś rękawiczek? | 장갑 없어?
-4 | B | Zostawiłam w domu. Jak zwykle. | 집에 두고 왔어. 늘 그렇듯.
-5 | A | Pokaż ręce. O, lodowate. | 손 줘 봐. 와, 얼음장이다.
+4 | B | Zostawiłam je w domu. Jak zwykle. | 집에 두고 왔어. 늘 그렇듯.
+5 | A | Pokaż ręce. O, lodowate! | 손 줘 봐. 와, 얼음장이다.
 6 | B | Przecież mówiłam. | 내가 말했잖아.
 7 | A | Mogę cię wziąć za rękę? | 손잡아도 돼?
 8 | B | Już prawie trzymasz. | 이미 거의 잡고 있잖아.

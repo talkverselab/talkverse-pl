@@ -11,30 +11,30 @@
 맨 끝 줄에는 꼭: @@@ 끝 — 검수한 편: L2-11, L2-12, L2-13
 
 === L2-11 | 연애 상담 | Alex가 친구 Bartek에게 좋아하는 사람이 생겼다고 털어놓는다 | Bartek
-1 | A | Masz chwilę? Muszę ci coś powiedzieć. | 시간 돼? 할 말이 있어.
+1 | A | Masz chwilę? Chcę ci coś powiedzieć. | 시간 있어? 너한테 할 말이 있어.
 2 | B | Mów. O co chodzi? | 말해. 무슨 일이야?
 3 | A | Chyba się zakochałem. | (여성 화자판) Chyba się zakochałam. | 나 사랑에 빠진 것 같아.
 4 | B | Co? W kim? | 뭐? 누구한테?
 5 | A | W koleżance z kursu, nazywa się Nina. | 수업 같이 듣는 친구. 이름은 니나야.
 6 | B | A ona o tym wie? | 걔도 알아?
-7 | A | Nie. Boję się z nią porozmawiać. | 아니. 걔랑 얘기하기가 겁나.
+7 | A | Nie. Boję się do niej odezwać. | 아니. 말 걸기가 무서워.
 8 | B | Czemu? Co masz do stracenia? | 왜? 잃을 게 뭐 있어?
-9 | A | Jeśli powie „nie”, będzie mi głupio. | 싫다고 하면 민망하잖아.
+9 | A | Będzie mi głupio, jak powie „nie”. | 싫다고 하면 민망하잖아.
 10 | B | A jak powie „tak”? | 좋다고 하면?
 11 | A | Nie pomyślałem o tym. | (여성 화자판) Nie pomyślałam o tym. | 그건 생각 못 했네.
-12 | B | No widzisz. Zadzwoń do niej dziś. | 거봐. 오늘 걔한테 전화해.
+12 | B | No widzisz. Zadzwoń do niej dzisiaj. | 거봐. 오늘 걔한테 전화해.
 
 === L2-12 | 한동안 연락 없던 친구 | 몇 달 연락이 끊겼던 친구 Gosia에게 Alex가 전화한다 | Gosia
-1 | A | Cześć, Gosia. To ja. Pamiętasz mnie jeszcze? | 안녕, 고시아. 나야. 아직 나 기억해?
+1 | A | Hej, Gosia. To ja. Pamiętasz mnie jeszcze? | 안녕, 고시아. 나야. 아직 나 기억해?
 2 | B | Alex! Myślałam, że zmieniłeś numer telefonu. | (여성 화자판) Alex! Myślałam, że zmieniłaś numer telefonu. | Alex! 번호 바꾼 줄 알았어.
-3 | A | Nie. Po prostu długo się nie odzywałem. | (여성 화자판) Nie. Po prostu długo się nie odzywałam. | 아니. 그냥 오래 연락을 못 했어.
+3 | A | Nie. Po prostu dawno się nie odzywałem. | (여성 화자판) Nie. Po prostu dawno się nie odzywałam. | 아니. 그냥 오래 연락을 못 했어.
 4 | B | Dokładnie pół roku. Liczyłam. | 반년이야. 세어 봤어.
 5 | A | Wiem. Jest mi głupio. | 알아. 미안해.
 6 | B | Co się z tobą działo? | 그동안 어떻게 지냈어?
 7 | A | Miałem dużo pracy. I trochę się wstydziłem. | (여성 화자판) Miałam dużo pracy. I trochę się wstydziłam. | 일이 많았어. 그리고 좀 창피했어.
-8 | B | Czego? Że nie dzwonisz? | 뭐가? 전화 안 한 게?
+8 | B | Czego? Tego, że nie dzwonisz? | 뭐가? 전화 안 한 게?
 9 | A | No tak. Im dłużej, tym trudniej. | 응. 시간이 갈수록 더 어렵더라.
-10 | B | Głuptas. Wystarczyło napisać „cześć”. | 바보야. 「안녕」 한마디면 됐는데.
+10 | B | Głuptas. Wystarczyło po prostu napisać „cześć”. | 바보야. 「안녕」 한마디면 됐는데.
 11 | A | To jak, idziemy na kawę w tym tygodniu? | 그럼, 이번 주에 커피 어때?
 12 | B | Jutro. Zanim znowu znikniesz. | 내일. 네가 또 사라지기 전에.
 
@@ -42,12 +42,12 @@
 1 | B | Słuchaj, masz kogoś? | 야, 너 만나는 사람 있어?
 2 | A | Nie. A czemu pytasz? | 아니. 근데 왜 물어?
 3 | B | Bo znam kogoś dla ciebie. | 너한테 딱 맞는 사람을 알거든.
-4 | A | O nie. Znowu? | 아 제발. 또?
+4 | A | O nie. Znowu to samo? | 아 제발. 또?
 5 | B | Tym razem serio. Jest naprawdę super. | 이번엔 진짜야. 정말 괜찮아.
 6 | A | Ostatnio też tak mówiłeś. | 저번에도 그렇게 말했잖아.
 7 | B | Tamto to był błąd. Przyznaję. | 그때는 내 실수였어. 인정해.
 8 | A | No dobra. Jaka ona jest? | 알았어. 어떤 사람인데?
-9 | B | Spokojna, zabawna i uwielbia psy. | 차분하고 재미있고 강아지를 엄청 좋아해.
+9 | B | Spokojna, zabawna i kocha psy. | 차분하고 재미있고 강아지를 엄청 좋아해.
 10 | A | Brzmi za dobrze. Gdzie jest haczyk? | 너무 좋게 들리는데. 함정이 뭐야?
 11 | B | Nie ma. Już o ciebie pytała. | 없어. 걔가 벌써 너에 대해 물어봤어.
 12 | A | Pytała? To podaj jej mój numer. | 물어봤다고? 그럼 내 번호 줘.

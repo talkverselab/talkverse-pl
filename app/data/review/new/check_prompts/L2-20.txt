@@ -15,8 +15,8 @@
 2 | A | Tu? Nie umiem pozować. | 여기? 나 포즈 못 잡아.
 3 | B | Nie pozuj. Po prostu stój. | 포즈 잡지 마. 그냥 서 있어.
 4 | A | Co mam zrobić z rękami? | 손은 어떻게 해?
-5 | B | Poczekaj, pokażę ci. | 기다려, 내가 보여 줄게.
-6 | A | Dobrze tak? | 이렇게 하면 돼?
+5 | B | Poczekaj, zaraz ci pokażę. | 기다려, 내가 보여 줄게.
+6 | A | Tak jest dobrze? | 이렇게 하면 돼?
 7 | B | Prawie. Głowa trochę wyżej. | 거의. 고개 조금만 더 들어.
 8 | A | Stoisz bardzo blisko. | 너 엄청 가까이 서 있다.
 9 | B | Muszę. Inaczej nie widzę. | 그래야 돼. 안 그러면 안 보여.
@@ -39,15 +39,15 @@
 12 | B | To ucz się szybciej. Jestem ciekawa. | 그럼 빨리 공부해. 궁금하니까.
 
 === L2-22 | 새 동료 | Alex가 새로 온 동료 Beata의 일을 칭찬하며 가까워진다 | Beata
-1 | A | Widziałem twoją prezentację. Była świetna. | (여성 화자판) Widziałam twoją prezentację. Była świetna. | 네 발표 봤어. 정말 좋았어.
-2 | B | Naprawdę? Strasznie się stresowałam. | 정말? 엄청 긴장했는데.
-3 | A | Nie było widać. Mówiłaś bardzo spokojnie. | 티 안 났어. 아주 차분하게 말하던데.
+1 | A | Widziałem twoją prezentację. Świetnie wyszła. | (여성 화자판) Widziałam twoją prezentację. Świetnie wyszła. | 네 발표 봤어. 정말 좋았어.
+2 | B | Naprawdę? Strasznie się denerwowałam. | 정말? 엄청 긴장했는데.
+3 | A | Nie było widać. Brzmiałaś bardzo spokojnie. | 티 안 났어. 아주 차분하게 말하던데.
 4 | B | To miłe. Jestem tu dopiero tydzień. | 고마워. 나 여기 온 지 일주일밖에 안 됐어.
 5 | A | I już wiesz tu więcej ode mnie. | 근데 벌써 나보다 다 잘 알잖아.
-6 | B | Nie przesadzaj. Ciągle gubię się w biurze. | 과장하지 마. 아직도 사무실에서 길을 잃어.
+6 | B | Nie przesadzaj. Wciąż gubię się w biurze. | 과장하지 마. 아직도 사무실에서 길을 잃어.
 7 | A | Mogę cię oprowadzić. | 내가 안내해 줄 수 있어.
 8 | B | Serio? A gdzie tu jest najlepsza kawa? | 그래? 그럼 제일 맛있는 커피는 어디야?
-9 | A | Nie tutaj. Dwie ulice dalej. | 여기 말고. 두 블록 떨어진 곳.
+9 | A | Nie u nas. Dwie ulice dalej. | 여기 말고. 두 블록 떨어진 곳.
 10 | B | To dość daleko od biura. | 사무실에서 머네.
 11 | A | No właśnie. Idealnie na przerwę. | 그러니까. 쉬는 시간에 딱이지.
 12 | B | Dobra. Zaprowadź mnie tam jutro. | 좋아. 내일 거기 데려가 줘.
