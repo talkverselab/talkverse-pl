@@ -57,7 +57,7 @@ for p in sorted(glob.glob(f'{N}/final/*.md')):
     d = {'id': f'{lv.lower()}_{isl}_n{n_by[(lv, isl)]:02d}', 'level': lv, 'island': isl, 'kind': 'short' if lv == 'R1' else 'long', 'title': title, 'emoji': EMOJI[isl],
          'scene': scene, 'speakers': {'A': '{name}', 'B': b}, 'register': '존댓말(pan/pani)' if formal else ('반말(썸)' if isl == 'love' else '반말(친구)'),
          'twist_type': 'emotion', 'purpose': ['daily'], 'domain': [isl], 'goal': '표현: ' + ' · '.join(keys[:3]), 'expressions': [k.lower() for k in keys],
-         'inflect': [], 'turns': turns, 'region': 'Kraków', 'variant': 'pl_PL', 'free': False, 'src': ep, 'written_by': 'cg'}   # 글쓴이 표시(학습자 화면에는 안 보임): cg = Claude 밑글 + 바꿔쓰기 모델
+         'inflect': [], 'turns': turns, 'region': 'Kraków', 'variant': 'pl_PL', 'free': False, 'src': ep}   # 글쓴이 표시는 앱 자료에 넣지 않는다(M6 ~/talkverse/train/written_by/pl.tsv 에만)
     dst = f'{R}/assets/data/dialogues/{lv}/{isl}'
     os.makedirs(dst, exist_ok=True)
     json.dump(d, open(f"{dst}/{d['id']}.json", 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
