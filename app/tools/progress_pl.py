@@ -267,7 +267,7 @@ sS = f"""<section><h2>지금 상태 — 무료 범위 · 화면 언어 · 음성
 <tr><th style="text-align:left">음성 — 회화</th><td class="tx">{N(len(dl) + len(dl_f))}줄(여성 화자판 {len(dl_f)}줄 포함) 가운데 녹음 {rec_d}줄 · 기기 음성 {N(len(dl) + len(dl_f) - rec_d)}줄</td><td class="tx">회화 본문을 확정한 뒤 녹음(지금은 대기에 넣지 않음)</td></tr>
 <tr><th style="text-align:left">음성 — L0 문장</th><td class="tx">{len(l0l)}줄(여성 화자판 {len(l0l) - len(l0s)}줄 포함) 가운데 녹음 {rec_l0}줄 · 기기 음성 {len(l0l) - rec_l0}줄</td><td class="tx">녹음 대기 {len(l0l) - rec_l0}줄(차례를 기다리는 중) · 녹음이 올라오면 앱이 저절로 씀</td></tr>
 <tr><th style="text-align:left">낱말 그림</th><td class="tx">낱말표 {N(w_all)}개 가운데 그림 있음 {N(w_pic)} · 없음 {N(w_all - w_pic)}</td><td class="tx">회화 장면 그림 {len(sm['items'])}장 · L0 그림은 아직 그리지 않음</td></tr>
-<tr><th style="text-align:left">마지막 빌드</th><td class="tx">빌드 10 · 2026-11-22(안드로이드 시험 배포 · iOS 시험 배포)</td><td class="tx">그 뒤 바뀐 것(무료 범위·잠금·L0 문장·화면 언어·녹음 재생)은 아직 빌드하지 않음 — 기기 확인 전</td></tr>
+<tr><th style="text-align:left">마지막 빌드</th><td class="tx">빌드 12 · 2026-12-03(안드로이드 시험 배포) · iOS 는 빌드 10(11-22)</td><td class="tx">빌드 12 에 무료 범위·잠금·L0 문장·화면 언어·녹음 재생·새 회화 50편이 들어감 — 기기 확인 전, iOS 는 아직 만들지 않음</td></tr>
 </tbody></table></div>
 <h2 style="margin-top:22px">사용자가 정할 것</h2>
 <ul class="mut" style="line-height:1.9">
