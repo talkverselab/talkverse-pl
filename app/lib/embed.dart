@@ -8,6 +8,7 @@ import 'screens/ui_lang_select_screen.dart';
 import 'screens/main_screen.dart';
 import 'screens/sync_screen.dart';
 import 'services/content_sync.dart';
+import 'services/recorded_audio.dart';
 import 'services/ko_reading.dart';
 import 'core/l10n.dart';
 import 'data/account.dart';
@@ -68,6 +69,7 @@ Future<void> embedInit({bool standalone = false}) async {
   final v = WidgetsBinding.instance.platformDispatcher.views.first;
   final wide = v.physicalSize.shortestSide / v.devicePixelRatio >= 600;
   _syncFirst = await ContentSync.instance.init(large: wide);
+  await RecordedAudio.instance.init(); // 서버 녹음 목록(저장분 먼저, 새 목록은 뒤에서) — 없는 문장은 기기 음성
 }
 
 /// runApp 에 넘기는 위젯. [onSwitchLanguage] 가 있으면 설정 맨 위에 「다른 언어 배우기」.

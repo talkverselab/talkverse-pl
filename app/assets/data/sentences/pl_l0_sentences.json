@@ -2,7 +2,7 @@
  "_meta": {
   "lang": "pl",
   "name": "L0 자주 쓰는 문장",
-  "status": "Claude 초안 2026-12-02, 스스로 한 번 훑어 고친 뒤 바로 게시(사용자 12-02) — 원어민·Gemini·Grok 검수 전. 12-02 저녁: 출신 문장(Jestem z Korei)을 「Nie jestem stąd」로 바꿈(전 언어 공통: 나라 언급 없음).",
+  "status": "Claude 초안 2026-12-02, 스스로 한 번 훑어 고친 뒤 바로 게시(사용자 12-02) — Gemini 검수 12-03(지적 19 · 반영 1, data/review/l0check/) — 원어민·Grok 검수 전. 12-02 저녁: 출신 문장(Jestem z Korei)을 「Nie jestem stąd」로 바꿈(전 언어 공통: 나라 언급 없음).",
   "l0_words": "기본형 1~116위(data/cliff, 기본형 5,000개 기준)",
   "covered": "116/116",
   "missing": [],
@@ -1164,8 +1164,8 @@
   },
   {
    "id": "s189",
-   "pl": "Nie powinno tak być.",
-   "rd": "니에 포빈노 탁 비치.",
+   "pl": "Tak nie powinno być.",
+   "rd": "탁 니에 포빈노 비치.",
    "ko": "이러면 안 되는데."
   },
   {

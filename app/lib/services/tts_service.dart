@@ -5,6 +5,8 @@ import '../core/platform.dart';
 ///
 /// 화자별 음성: 기기에 남/여 de 보이스가 있으면 voice 전환,
 /// 없으면 피치(남 0.72 / 여 1.12)로 구분한다.
+import 'recorded_audio.dart';
+
 class TtsService {
   TtsService._();
   static final TtsService instance = TtsService._();
@@ -72,11 +74,25 @@ class TtsService {
 
   bool isSpeaking(String text) => _speaking == text;
 
-  Future<void> speak(String text) => _speakWith(text, null, 1.0);
+  Future<void> speak(String text) async {
+    if (await _recorded(text, null, null)) return;
+    await _speakWith(text, null, 1.0);
+  }
+
+  /// 서버 녹음이 있으면 그것으로(없거나 실패하면 false → 기기 음성). 속도는 기기 음성 기본 0.45 를 1배로 본다.
+  Future<bool> _recorded(String text, String? voice, double? rate) async {
+    if (RecordedAudio.instance.find(text, voice: voice) == null) return false;
+    await _tts.stop();
+    _speaking = text;
+    final ok = await RecordedAudio.instance.play(text, voice: voice, rate: ((rate ?? 0.45) / 0.45).clamp(0.5, 2.0));
+    if (_speaking == text) _speaking = null;
+    return ok;
+  }
 
   /// 화자 성별에 맞춰 읽기. gender: 'male' | 'female'
   /// rate: 말 속도(기본 0.45) — 회화 재생 패널의 속도 칩이 바꾼다.
   Future<void> speakAs(String text, {required String gender, double? rate}) async {
+    if (await _recorded(text, gender == 'male' ? 'm' : 'f', rate)) return;
     await _scanVoices();
     final male = gender == 'male';
     final voice = male ? _maleVoice : _femaleVoice;
@@ -87,6 +103,7 @@ class TtsService {
   Future<void> _speakWith(
       String text, Map<String, String>? voice, double pitch, {double? rate}) async {
     await _ensureInit();
+    await RecordedAudio.instance.stop();
     await _tts.stop();
     await _tts.setSpeechRate(rate ?? 0.45);
     if (voice != null) {
@@ -100,6 +117,7 @@ class TtsService {
   }
 
   Future<void> stop() async {
+    await RecordedAudio.instance.stop();
     await _tts.stop();
     _speaking = null;
   }

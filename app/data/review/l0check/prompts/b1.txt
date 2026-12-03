@@ -1,0 +1,81 @@
+너는 폴란드어 원어민 교정자다. 아래는 폴란드어 학습 앱의 왕초보 단계에 넣을 「자주 쓰는 문장」 70개다. 가장 흔한 낱말만으로 만든 짧은 문장이고, 형식은 「번호 | 폴란드어 | 한국어 뜻」이다. 이 문장들은 원어민 음성으로 녹음해 따라 말하기에 쓴다.
+
+문장마다 살펴서 문제가 있는 것만 알려 줘: ① 틀린 문법(격·성·수·동사 상·어순) ② 원어민이 실제로 그렇게 말하지 않는 어색한 표현 ③ 철자·부호(ą ę ł ń ó ś ź ż) 오류 ④ 한국어 뜻이 폴란드어와 안 맞음 ⑤ 왕초보에게 맞지 않는 무례하거나 이상한 말.
+
+「(여성 화자판)」이 붙은 문장은 말하는 사람이 여자일 때 같은 문장을 바꿔 쓴 것이다. 앞 문장은 남자가, 뒤 문장은 여자가 말하므로 두 문장의 성이 다른 것은 오류가 아니다. 문맥 없이 한 문장씩 따로 쓰는 것이니 짧다는 것만으로는 지적하지 않는다.
+
+답은 설명 없이 코드 블록 하나에 이 형식으로만:
+번호 | 문제 종류(①~⑤) | 무엇이 문제인지 한국어 한 줄 | 고친 폴란드어 문장(뜻만 문제면 고친 한국어 뜻)
+(문제가 하나도 없으면 「문제 없음」 한 줄)
+맨 끝 줄에는 꼭: @@@ 끝 — 검수한 문장: s001~s070
+
+s001 | Tak. | 네.
+s002 | Nie. | 아니요.
+s003 | Dobrze. | 좋아요. / 알겠어요.
+s004 | Dziękuję. | 감사합니다.
+s005 | Dziękuję bardzo. | 정말 감사합니다.
+s006 | Proszę. | 여기요. / 천만에요. / 부탁해요.
+s007 | Przepraszam. | 죄송합니다. / 실례합니다.
+s008 | Dzień dobry. | 안녕하세요.
+s009 | Cześć! | 안녕! (만날 때·헤어질 때)
+s010 | Nie wiem. | 몰라요.
+s011 | Wiem. | 알아요.
+s012 | No dobra. | 그래, 알았어.
+s013 | Co to jest? | 이게 뭐예요?
+s014 | Kto to jest? | 이 사람 누구예요?
+s015 | Gdzie jesteś? | 어디야?
+s016 | Jestem tutaj. | 나 여기 있어.
+s017 | Jestem w domu. | 나 집에 있어.
+s018 | Wszystko w porządku? | 다 괜찮아?
+s019 | Nic się nie stało. | 괜찮아요, 별일 아니에요.
+s020 | Naprawdę? | 정말?
+s021 | Mam czas. | 시간 있어.
+s022 | Nie mam czasu. | 시간 없어.
+s023 | Co robisz? | 뭐 해?
+s024 | Nic nie robię. | 아무것도 안 해.
+s025 | Co chcesz robić? | 뭐 하고 싶어?
+s026 | Chcę iść do domu. | 집에 가고 싶어.
+s027 | Muszę już iść. | 이제 가야 해.
+s028 | Idę do domu. | 집에 가.
+s029 | Gdzie idziesz? | 어디 가?
+s030 | Kiedy? | 언제?
+s031 | Teraz? | 지금?
+s032 | Jeszcze nie. | 아직 아니야.
+s033 | Już nie. | 이제는 아니야.
+s034 | Może. | 아마도.
+s035 | Może tak, może nie. | 그럴 수도 있고 아닐 수도 있어.
+s036 | Tak myślę. | 그렇게 생각해.
+s037 | Ja tak nie myślę. | 난 그렇게 생각 안 해.
+s038 | Co o tym myślisz? | 그거 어떻게 생각해?
+s039 | To prawda. | 맞아, 사실이야.
+s040 | To nieprawda. | 사실이 아니야.
+s041 | Jak się masz? | 어떻게 지내?
+s042 | Bardzo dobrze, a ty? | 아주 잘 지내, 너는?
+s043 | Co u ciebie? | 넌 요즘 어때?
+s044 | Nic nowego. | 별일 없어.
+s045 | Jak masz na imię? | 이름이 뭐야?
+s046 | Nie jestem stąd. | 저는 여기 사람이 아니에요.
+s047 | Kim jesteś? | 넌 누구야?
+s048 | Znasz go? | 그 사람 알아?
+s049 | Nie znam go. | 그 사람 몰라.
+s050 | Znam ją bardzo dobrze. | 그 여자 아주 잘 알아.
+s051 | To mój dom. | 여기가 내 집이야.
+s052 | To jest moje. | 이거 내 거야.
+s053 | To twoje? | 이거 네 거야?
+s054 | To nie moje. | 내 거 아니야.
+s055 | Czy to prawda? | 그게 사실이에요?
+s056 | Czy pan to wie? | 선생님은 그걸 아세요?
+s057 | Mówisz po polsku? | 폴란드어 해?
+s058 | Nie mówię dobrze po polsku. | 폴란드어 잘 못해요.
+s059 | Co to znaczy? | 그게 무슨 뜻이에요?
+s060 | Jak to powiedzieć? | 이걸 어떻게 말해요?
+s061 | Powiedz mi. | 말해 줘.
+s062 | Co mówisz? | 뭐라고?
+s063 | Nic nie mówiłem. | (여성 화자판) Nic nie mówiłam. | 난 아무 말도 안 했어.
+s064 | Już ci mówiłem. | (여성 화자판) Już ci mówiłam. | 이미 말했잖아.
+s065 | Powiem ci coś. | 뭐 하나 말해 줄게.
+s066 | Mogę coś powiedzieć? | 뭐 좀 말해도 돼?
+s067 | Nie wiem, co powiedzieć. | 뭐라고 말해야 할지 모르겠어.
+s068 | Wiesz, co to jest? | 이게 뭔지 알아?
+s069 | Wiesz, gdzie on jest? | 그 사람 어디 있는지 알아?
+s070 | Nie wiem, gdzie to jest. | 그게 어디 있는지 몰라.

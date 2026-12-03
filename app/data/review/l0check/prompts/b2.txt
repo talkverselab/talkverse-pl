@@ -1,0 +1,81 @@
+너는 폴란드어 원어민 교정자다. 아래는 폴란드어 학습 앱의 왕초보 단계에 넣을 「자주 쓰는 문장」 70개다. 가장 흔한 낱말만으로 만든 짧은 문장이고, 형식은 「번호 | 폴란드어 | 한국어 뜻」이다. 이 문장들은 원어민 음성으로 녹음해 따라 말하기에 쓴다.
+
+문장마다 살펴서 문제가 있는 것만 알려 줘: ① 틀린 문법(격·성·수·동사 상·어순) ② 원어민이 실제로 그렇게 말하지 않는 어색한 표현 ③ 철자·부호(ą ę ł ń ó ś ź ż) 오류 ④ 한국어 뜻이 폴란드어와 안 맞음 ⑤ 왕초보에게 맞지 않는 무례하거나 이상한 말.
+
+「(여성 화자판)」이 붙은 문장은 말하는 사람이 여자일 때 같은 문장을 바꿔 쓴 것이다. 앞 문장은 남자가, 뒤 문장은 여자가 말하므로 두 문장의 성이 다른 것은 오류가 아니다. 문맥 없이 한 문장씩 따로 쓰는 것이니 짧다는 것만으로는 지적하지 않는다.
+
+답은 설명 없이 코드 블록 하나에 이 형식으로만:
+번호 | 문제 종류(①~⑤) | 무엇이 문제인지 한국어 한 줄 | 고친 폴란드어 문장(뜻만 문제면 고친 한국어 뜻)
+(문제가 하나도 없으면 「문제 없음」 한 줄)
+맨 끝 줄에는 꼭: @@@ 끝 — 검수한 문장: s071~s140
+
+s071 | Nie wiem, dlaczego. | 왜인지 몰라.
+s072 | Dlaczego nie? | 왜 안 돼? / 안 될 거 없지.
+s073 | Dlaczego tak myślisz? | 왜 그렇게 생각해?
+s074 | Bo tak. | 그냥.
+s075 | Bo nie chcę. | 하기 싫으니까.
+s076 | Wiem, że to prawda. | 그게 사실이라는 걸 알아.
+s077 | Myślę, że tak. | 그런 것 같아.
+s078 | Myślę, że nie. | 아닌 것 같아.
+s079 | Masz rację. | 네 말이 맞아.
+s080 | Nie jestem pewien. | (여성 화자판) Nie jestem pewna. | 확실하지 않아.
+s081 | Mogę? | 해도 돼요?
+s082 | Możesz mi pomóc? | 나 좀 도와줄래?
+s083 | Nie mogę. | 못 해. / 안 돼.
+s084 | Nie mogę teraz. | 지금은 안 돼.
+s085 | Możemy już iść? | 이제 가도 돼?
+s086 | Musisz to zobaczyć. | 너 이거 꼭 봐야 해.
+s087 | Muszę to zrobić. | 이거 해야 해.
+s088 | Nie musisz tego robić. | 그거 안 해도 돼.
+s089 | Co mam zrobić? | 내가 뭘 해야 해?
+s090 | Co teraz zrobimy? | 이제 우리 어떻게 하지?
+s091 | Zrobię to. | 내가 할게.
+s092 | Zrobię to sam. | (여성 화자판) Zrobię to sama. | 나 혼자 할게.
+s093 | Już to zrobiłem. | (여성 화자판) Już to zrobiłam. | 이미 했어.
+s094 | Co ty robisz? | 너 뭐 하는 거야?
+s095 | Daj mi to. | 그거 줘.
+s096 | Daj mi jeszcze jeden dzień. | 하루만 더 줘.
+s097 | Dam ci znać. | 알려 줄게.
+s098 | Daj spokój. | 그만해. / 됐어.
+s099 | Chodź tutaj. | 이리 와.
+s100 | Chodźmy. | 가자.
+s101 | Chodź ze mną. | 나랑 같이 가자.
+s102 | Idziesz z nami? | 우리랑 갈래?
+s103 | Idę z tobą. | 너랑 같이 갈게.
+s104 | Zostań tutaj. | 여기 있어.
+s105 | Zostanę w domu. | 집에 있을게.
+s106 | Zostań ze mną. | 나랑 있어 줘.
+s107 | Stój! | 멈춰!
+s108 | Co się stało? | 무슨 일 있었어?
+s109 | Co się dzieje? | 무슨 일이야?
+s110 | Widzisz to? | 저거 보여?
+s111 | Nic nie widzę. | 아무것도 안 보여.
+s112 | Nie widzę go. | 그 사람 안 보여.
+s113 | Zobaczymy. | 두고 보자.
+s114 | Do zobaczenia. | 또 봐요.
+s115 | Do widzenia. | 안녕히 가세요. / 안녕히 계세요.
+s116 | Zobacz, co mam. | 봐, 나 이거 있어.
+s117 | Chcę cię zobaczyć. | 너를 만나고 싶어.
+s118 | Miło cię widzieć. | 만나서 반가워.
+s119 | Znalazłem to. | (여성 화자판) Znalazłam to. | 찾았어.
+s120 | Nie mogę tego znaleźć. | 그걸 못 찾겠어.
+s121 | Kocham cię. | 사랑해.
+s122 | Ja też cię kocham. | 나도 사랑해.
+s123 | Ja też. | 나도.
+s124 | Ja też nie. | 나도 아니야.
+s125 | Ty i ja. | 너와 나.
+s126 | Bardzo cię przepraszam. | 정말 미안해.
+s127 | Przepraszam za to. | 그건 미안해.
+s128 | Dziękuję za wszystko. | 다 고마워.
+s129 | Nie ma za co. | 천만에요.
+s130 | Proszę bardzo. | 여기 있어요. / 천만에요.
+s131 | Proszę pana! | 저기요! (남자분께)
+s132 | Proszę pani! | 저기요! (여자분께)
+s133 | Potrzebuję cię. | 네가 필요해.
+s134 | Czego potrzebujesz? | 뭐가 필요해?
+s135 | Nie potrzebuję tego. | 그건 필요 없어.
+s136 | Potrzebuję jeszcze dwóch dni. | 이틀 더 필요해.
+s137 | Mam dwoje dzieci. | 아이가 둘 있어요.
+s138 | To jeszcze dziecko. | 아직 애잖아.
+s139 | To dobry człowiek. | 좋은 사람이야.
+s140 | Jesteś dobrym człowiekiem. | 넌 좋은 사람이야.
