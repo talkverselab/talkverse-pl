@@ -78,11 +78,14 @@ def literals(src):
 def main():
     S, T = {}, {}
     for p in sorted(glob.glob(str(ROOT / 'lib/**/*.dart'), recursive=True)):
+        if p.endswith('gender_form.dart'): continue   # 한글 독음 바꾸기 규칙 — 화면 문구가 아니다
+        phon = p.endswith('pl_phonetics.dart')         # 한글 독음을 만드는 자료(낱자·소리 조각)와 소리 설명이 같이 있다 — 설명 문장만 뽑는다
         if p.endswith('l10n_dict.dart'): continue   # 12개 앱 공용 옛 사전 — 다른 언어앱 문구가 섞여 있다. 쓰는 문구는 화면 코드에서 뽑힌다
         for g in literals(Path(p).read_text(encoding='utf-8')):
             flat = [x for parts in g for x in parts]
             text = ''.join('\0' if x is None else x for x in flat)
             if not HAN.search(text): continue
+            if phon and (' ' not in text or len(text) < 8): continue
             if '\0' not in text:
                 S.setdefault(text, Path(p).name)
             else:
