@@ -14,10 +14,19 @@ class KoReadingPrefs {
 
   static Future<void> load() async {
     final p = await Prefs.getInstance();
-    show.value = p.getBool(_key) ?? false;
+    // 한글 독음은 한국어 화면에서만 — 번역 언어에서는 숨긴다(설정값은 그대로 두고 화면에서만 끈다)
+    void sync() => show.value = UiLang.code == 'ko' && (p.getBool(_key) ?? false);
+    sync();
+    if (!_bound) {
+      _bound = true;
+      UiLang.notifier.addListener(sync);
+    }
   }
 
+  static bool _bound = false;
+
   static Future<void> toggle() async {
+    if (UiLang.code != 'ko') return;
     show.value = !show.value;
     final p = await Prefs.getInstance();
     await p.setBool(_key, show.value);

@@ -137,15 +137,21 @@ class UiLang {
     _t = const [];
     if (code == 'ko') return;
     final texts = <String>[];
-    try {
-      texts.add(await ScriptSync.instance.load('i18n/$code.json'));
-    } catch (_) {}
-    try {
-      final f = await _contentFile(code);
-      if (f.existsSync()) texts.add(await f.readAsString());
-    } catch (_) {}
+    // 영어를 밑에 깔고 고른 언어를 얹는다 — 고른 언어에 아직 없는 문장(뜻풀이 번역 전)은 영어로 나온다
+    for (final c in {'en', code}) {
+      try {
+        texts.add(await ScriptSync.instance.load('i18n/$c.json'));
+      } catch (_) {}
+      try {
+        final f = await _contentFile(c);
+        if (f.existsSync()) texts.add(await f.readAsString());
+      } catch (_) {}
+    }
     apply(code, texts);
-    if (fetch) _fetchContent(code).ignore();
+    if (fetch) {
+      _fetchContent(code).ignore();
+      if (code != 'en') _fetchContent('en').ignore();
+    }
   }
 
   /// 학습 자료 뜻풀이 묶음(회화 뜻·낱말 뜻·문법 설명) — 언어마다 크므로 고른 언어 것만, 서버 자리
@@ -167,7 +173,7 @@ class UiLang {
       await f.writeAsBytes(r.bodyBytes, flush: true);
       final tag = r.headers['etag'];
       if (tag != null) await p.setString(tagKey, tag);
-      if (c == code) await _load(fetch: false); // 다음에 그리는 화면부터 쓴다(앱을 새로 그리면 하던 학습이 끊긴다)
+      if (c == code || c == 'en') await _load(fetch: false); // 다음에 그리는 화면부터 쓴다(앱을 새로 그리면 하던 학습이 끊긴다)
     } catch (_) {/* 없거나 끊기면 다음에 */}
   }
 
