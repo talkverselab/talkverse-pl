@@ -421,7 +421,7 @@ class _MenuGrid extends StatelessWidget {
           builder: (_) => const SentenceFlashcardScreen()),
       ]),
       (tr('단어'), [
-        _MenuItem(label: tr('절벽 단어'), sub: 'L0A~L3', badge: 'F', color: AppColors.lusa,
+        _MenuItem(label: tr('절벽 단어'), sub: 'L0~L3', badge: 'F', color: AppColors.lusa,
           builder: (_) => const WordFreqScreen()),
         _MenuItem(label: tr('주제별 단어'), sub: 'Słownictwo', badge: 'W', color: AppColors.oliva,
           builder: (_) => const TopicVocabScreen()),

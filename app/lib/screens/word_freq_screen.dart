@@ -29,7 +29,7 @@ const int kUnit = 20;
 const List<int> kWordCliffs = [136, 218, 594, 1939];
 
 /// 화면 이름: 절벽 구간 R1~R5 → L0A·L0B·L1·L2·L3(사용자 12-01, 기준 vi 579c4b4). 내부 키는 R1~R5 그대로.
-const kCliffNames = ['L0A', 'L0B', 'L1', 'L2', 'L3'];
+const kCliffNames = ['L0', 'L0', 'L1', 'L2', 'L3']; // 12-03: L0A·L0B 구분을 화면에서 없앰(vi 458595c) — 내부 키 R1·R2 는 그대로
 String cliffLabel(String region) => region.startsWith('R') ? kCliffNames[int.parse(region.substring(1)) - 1] : region;
 
 class _WordFreqScreenState extends State<WordFreqScreen> {

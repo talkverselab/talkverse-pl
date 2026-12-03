@@ -31,7 +31,7 @@ class AboutScreen extends StatelessWidget {
       body: ListView(
         padding: EdgeInsets.fromLTRB(16, 12, 16, 24 + bottomInset(context)),
         children: [
-          _Lead(text: tr('영화·드라마 대사에서 자주 나오는 말은 아주 적습니다. 폴란드어는 기본형으로 세면 처음 136개 단어가 대사의 55%를 차지하고, 1,939개면 80%입니다. 그 뒤로는 단어를 아무리 더 외워도 들리는 비율이 조금씩만 오릅니다 — 이 급한 경사를 「절벽」이라 부르고, 절벽이 끝나는 자리마다 구간(L0A·L0B·L1~L3)을 나눕니다.')),
+          _Lead(text: tr('영화·드라마 대사에서 자주 나오는 말은 아주 적습니다. 폴란드어는 기본형으로 세면 처음 136개 단어가 대사의 55%를 차지하고, 1,939개면 80%입니다. 그 뒤로는 단어를 아무리 더 외워도 들리는 비율이 조금씩만 오릅니다 — 이 급한 경사를 「절벽」이라 부르고, 절벽이 끝나는 자리마다 구간(L0~L3)을 나눕니다.')),
           const SizedBox(height: 18),
           _H(tr('1. 단어 기준')),
           _CliffTable(
@@ -45,10 +45,10 @@ class AboutScreen extends StatelessWidget {
           _H(tr('2. 산출 방식')),
           _Para(tr('말뭉치 — 폴란드어 영화·드라마의 대사 자막, 약 2억 4천만 토큰. 상위 4만 낱말을 기본형으로 묶어 셌습니다.')),
           _Para(tr('빈도 — 각 단어의 등장 횟수 ÷ 전체 등장 횟수. 가중치 없음.')),
-          _Para(tr('구간 — 빈도순으로 누적해 55%·60%·70%·80%에 처음 닿는 순위가 L0A·L0B·L1·L2 의 끝. 80% 밖은 L3. 이 네 비율은 Talkverse 언어 앱 공통 기준입니다(2026-11-03).')),
+          _Para(tr('구간 — 빈도순으로 누적해 60%·70%·80%에 처음 닿는 순위가 L0·L1·L2 의 끝. 80% 밖은 L3. 이 세 비율은 Talkverse 언어 앱 공통 기준입니다(2026-11-03).')),
           const SizedBox(height: 18),
           _H(tr('3. 앱에서 쓰는 곳')),
-          _Para(tr('절벽 단어 — L0A→L3 순서로 20어씩 한 단원. 「회화 단어 포함」을 누르면 회화에 나오지만 3,000위 밖인 단어가 「회화」 구간으로 뒤에 붙습니다.')),
+          _Para(tr('절벽 단어 — L0→L3 순서로 20어씩 한 단원. 「회화 단어 포함」을 누르면 회화에 나오지만 3,000위 밖인 단어가 「회화」 구간으로 뒤에 붙습니다.')),
           _Para(tr('회화 — 문장의 낱말을 누르면 기본형과 뜻이 나옵니다.')),
           const SizedBox(height: 24),
           const BandDivider(),
@@ -114,7 +114,7 @@ class _CliffTable extends StatelessWidget {
   Widget build(BuildContext context) {
     final rows = <(String, String, String, String)>[];
     var prev = 0;
-    for (var i = 0; i < 4; i++) {
+    for (var i = 1; i < 4; i++) { // L0 = 내부 R1+R2 를 한 줄로
       final end = cliffs[i];
       rows.add((kCliffNames[i], '${prev + 1}-$end', '${end - prev}$unit', '${_pct[i]}%'));
       prev = end;

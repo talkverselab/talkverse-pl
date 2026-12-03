@@ -39,7 +39,7 @@ void main() {
       addTearDown(t.view.reset);
       await t.pumpWidget(const MaterialApp(home: AboutScreen()));
       await t.pump();
-      expect(find.text('1-136'), findsOneWidget);
+      expect(find.text('1-218'), findsOneWidget);
       expect(find.text('1940-3000'), findsOneWidget);
       expect(t.takeException(), isNull);
     });
