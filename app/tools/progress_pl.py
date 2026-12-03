@@ -5,6 +5,7 @@
 소수언어라 L3 까지. 구간은 사용자 확정 전 — POP(모집단) 을 바꿔 다시 돌리면 된다. 끊는 법은 vi 도구(cliff_levels.py)를 그대로 부른다.
 자료: ../data/cliff/pl_lemma_levels_20261201.csv(기본형 빈도) · ../data/cliff/form_lemma_pl.json(회화·L0 문장 어형 → 기본형).
 """
+import collections
 import csv, glob, html, json, os, re, sys, datetime
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.expanduser('~/talkverse/vi/tools/freq')); sys.path.insert(0, f'{R}/tools')
@@ -220,13 +221,67 @@ cc = {'L0': 'c0', 'L1': 'c2', 'L2': 'c3', 'L3': 'c5'}
 cov_rows = ''.join(f'<tr><th><span class="dot {cc[b["band"]]}"></span>{b["band"]}</th><td>{N(b["words"])}</td>' + meter(cc[b['band']], b['new'], b['words']) + meter(cc[b['band']], b['with_l0'], b['words']) + '</tr>' for b in ncov['bands'])
 sR = f'''<section><h2>새 회화 — 쓴 편과 검수</h2>
 <div class="tw"><table><thead><tr><th>레벨</th><th style="text-align:left">형식</th><th style="text-align:left">써서 저장한 편 / 목표</th><th>줄 수</th><th>젬마 그대로 · 젬마를 고침 · 밑글</th><th style="text-align:left">Gemini 검수를 마친 편</th><th>Gemini 지적 · 반영</th><th>앱에 넣은 편</th></tr></thead><tbody>
-<tr><th><span class="dot c0"></span>L0</th><td class="tx">자주 쓰는 문장</td><td class="m"><span class="mv">문장 {len(l0s)}개</span></td><td>—</td><td>—</td><td class="m"><span class="mv">Claude가 한 번 훑음</span></td><td>—</td><td>{len(l0s)}문장</td></tr>
+<tr><th><span class="dot c0"></span>L0</th><td class="tx">자주 쓰는 문장</td><td class="m"><span class="mv">문장 {len(l0s)}개</span></td><td>—</td><td>—</td><td class="m"><span class="mv">Gemini 검수 끝</span></td><td>19줄 · 2줄</td><td>{len(l0s)}문장</td></tr>
 {rrow('L1', 'c2', '짧은 채팅(8턴)', 20)}{rrow('L2', 'c3', '연애 위주의 긴 채팅·대화(12턴)', 30)}</tbody></table></div>
 <p class="mut" style="margin-top:10px">새 회화 {tot_n}편은 Claude가 밑글을 쓰고, 젬마가 줄마다 두 가지로 바꿔 쓴 것 가운데 뜻과 핵심 표현이 그대로인 쪽을 골랐습니다. 쓸 만한 변형이 없는 줄은 밑글을 그대로 두었습니다. 그 뒤 Gemini가 원어민 교정자 역할로 전편을 검수했습니다. 편마다 남성 화자판(Alex)과 여성 화자판(Stella)이 있습니다. 아직 저장만 했고 앱·음성에는 넣지 않았습니다.</p>
 <h2 style="margin-top:22px">구간별 커버률</h2>
 <div class="tw"><table><thead><tr><th>구간</th><th>낱말 수</th><th style="text-align:left">새 회화 {ncov['episodes']}편에 나온 낱말</th><th style="text-align:left">L0 자주 쓰는 문장까지 합쳐</th></tr></thead><tbody>{cov_rows}</tbody></table></div>
 <p class="mut" style="margin-top:10px">구간 낱말(기본형) 가운데 한 번이라도 나온 것의 몫입니다. 새 회화는 L1·L2 수준으로 썼기 때문에 L3 낱말은 우연히 들어간 것뿐입니다.</p></section>'''
-out = head + s1 + '\n' + sR + '\n' + s2 + '\n' + s3 + '\n' + s4 + '\n' + s5 + '\n</main></body></html>\n'
+
+# ── 지금 상태(무료 범위·화면 언어·음성·그림·빌드·정할 것) — uk 공지 12-03 저녁 ──
+import urllib.request
+def _get(u):
+    try: return json.load(urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'curl/8'}), timeout=20))
+    except Exception: return None
+cat = json.load(open(f'{R}/tool/usage_catalog.json', encoding='utf-8'))['pages']
+n_free = sum(x['tier'] == 'free' for x in cat); n_pro = sum(x['tier'] == 'pro' for x in cat); n_exam = sum(x['tier'] == 'exam' for x in cat)
+_lv = [q.split('/dialogues/')[1].split('/')[0] for q in sorted(glob.glob(f'{R}/assets/data/dialogues/R*/*/*.json'))]
+free_ep = collections.Counter(k for k, e in zip(_lv, eps) if e.get('free'))
+all_ep = collections.Counter(_lv)
+LV = {'R0': 'L0', 'R1': 'L1', 'R2': 'L2', 'R3': 'L3', 'R4': 'L4'}
+free_txt = ' · '.join(f'{LV.get(k, k)} {free_ep[k]}/{all_ep[k]}편' for k in sorted(all_ep))
+ui = sorted(glob.glob(f'{R}/assets/data/i18n/*.json'))
+ui_n = [len(json.load(open(q, encoding='utf-8'))['s']) for q in ui]
+ui_src = len(json.load(open(f'{R}/data/i18n/ui_src.json', encoding='utf-8'))['s'])
+ct_src = sum(len(json.load(open(q, encoding='utf-8'))) for q in glob.glob(f'{R}/data/i18n/content_src/*.json'))
+ct_done = {os.path.basename(d): sum(sum(1 for v in json.load(open(q, encoding='utf-8')).values() if v) for q in glob.glob(d + '/*.json')) for d in glob.glob(f'{R}/data/i18n/content_tr/*')}
+norm = lambda t: re.sub(r'[\W_]+', '', t.lower())
+am = _get('https://auth.talkverse.uk/art/pl/audio/manifest') or {'items': []}
+rec = {norm(i.get('text', '')) for i in am['items']}
+def _turns(e): return e.get('turns') or e.get('lines') or []
+dl = [t.get('es') or t.get('pl') or '' for e in eps for t in _turns(e)]
+dl_f = [t.get('es_f') or t.get('pl_f') for e in eps for t in _turns(e) if t.get('es_f') or t.get('pl_f')]
+l0l = [x['pl'] for x in l0s] + [x['pl_f'] for x in l0s if x.get('pl_f')]
+rec_d = sum(norm(x) in rec for x in dl + dl_f); rec_l0 = sum(norm(x) in rec for x in l0l)
+wm = _get('https://auth.talkverse.uk/art/pl/manifest') or {'items': []}
+pics = {i.get('word') for i in wm['items']}
+words = [r['word'] for r in csv.DictReader(open(f'{R}/assets/data/freq/cliff_words_pl.csv', encoding='utf-8'))]
+w_pic = sum(w in pics for w in set(words)); w_all = len(set(words))
+sm = _get('https://auth.talkverse.uk/art/pl/scene/manifest') or {'items': []}
+sS = f"""<section><h2>지금 상태 — 무료 범위 · 화면 언어 · 음성 · 그림 · 빌드</h2>
+<div class="tw"><table><thead><tr><th style="text-align:left">항목</th><th style="text-align:left">지금</th><th style="text-align:left">남은 것</th></tr></thead><tbody>
+<tr><th style="text-align:left">무료 범위</th><td class="tx">회화 {free_txt} 무료 · L0 자주 쓰는 문장·단어·표현·문법은 모두 무료</td><td class="tx">잠긴 편은 여는 화면에서 이용권 안내 — 새 빌드에 들어감</td></tr>
+<tr><th style="text-align:left">화면 목록</th><td class="tx">{len(cat)}쪽 — 무료 {n_free} · 이용권 {n_pro} · 시험 {n_exam}</td><td class="tx">시험(OPI) 메뉴는 아직 없음</td></tr>
+<tr><th style="text-align:left">화면 언어 — 화면 문구</th><td class="tx">한국어 + {len(ui)}개 언어 · 언어마다 {min(ui_n)}~{max(ui_n)}문구(원문 {ui_src}문구)</td><td class="tx">한 글자 문구 몇 개는 한국어 그대로 · 원어민 검수 전</td></tr>
+<tr><th style="text-align:left">화면 언어 — 뜻풀이</th><td class="tx">원문 {N(ct_src)}문장 · 끝난 언어 {len(ct_done)}개({' · '.join(f'{k} {N(v)}문장' for k, v in sorted(ct_done.items())) or '없음'})</td><td class="tx">나머지 {len(ui) - len(ct_done)}개 언어</td></tr>
+<tr><th style="text-align:left">음성 — 회화</th><td class="tx">{N(len(dl) + len(dl_f))}줄(여성 화자판 {len(dl_f)}줄 포함) 가운데 녹음 {rec_d}줄 · 기기 음성 {N(len(dl) + len(dl_f) - rec_d)}줄</td><td class="tx">회화 본문을 확정한 뒤 녹음(지금은 대기에 넣지 않음)</td></tr>
+<tr><th style="text-align:left">음성 — L0 문장</th><td class="tx">{len(l0l)}줄(여성 화자판 {len(l0l) - len(l0s)}줄 포함) 가운데 녹음 {rec_l0}줄 · 기기 음성 {len(l0l) - rec_l0}줄</td><td class="tx">녹음 대기 {len(l0l) - rec_l0}줄(차례를 기다리는 중) · 녹음이 올라오면 앱이 저절로 씀</td></tr>
+<tr><th style="text-align:left">낱말 그림</th><td class="tx">낱말표 {N(w_all)}개 가운데 그림 있음 {N(w_pic)} · 없음 {N(w_all - w_pic)}</td><td class="tx">회화 장면 그림 {len(sm['items'])}장 · L0 그림은 아직 그리지 않음</td></tr>
+<tr><th style="text-align:left">마지막 빌드</th><td class="tx">빌드 10 · 2026-11-22(안드로이드 시험 배포 · iOS 시험 배포)</td><td class="tx">그 뒤 바뀐 것(무료 범위·잠금·L0 문장·화면 언어·녹음 재생)은 아직 빌드하지 않음 — 기기 확인 전</td></tr>
+</tbody></table></div>
+<h2 style="margin-top:22px">사용자가 정할 것</h2>
+<ul class="mut" style="line-height:1.9">
+<li>절벽구간 기준(낱말 2,000 · 3,000 · 5,000 가운데)</li>
+<li>L1 커버률을 올리는 방법(L1 편을 더 쓰기 / L2 회화에 L1 낱말 넣기)</li>
+<li>새 회화 {tot_n}편을 앱과 검토 페이지에 넣을지</li>
+<li>시험(OPI) 메뉴를 만들지</li>
+<li>그림·영상이 없는 항목을 코드만 먼저 넣을지</li>
+<li>Apple 로그인 켜기(개발자 계정에서)</li>
+</ul></section>"""
+
+out = head + s1 + '\n' + sS + '\n' + sR + '\n' + s2 + '\n' + s3 + '\n' + s4 + '\n' + s5 + '\n</main></body></html>\n'
 dst = f'{R}/../data/cliff/artifact/index.html'
+for x, y in (('젬마가', '바꿔쓰기 모델이'), ('젬마를 고침', '바꿔쓰기 모델을 고침'), ('젬마+Claude', '바꿔쓰기 모델을 고침'), ('젬마', '바꿔쓰기 모델'), ('Gemini가', '검수 모델이'), ('Gemini', '검수 모델'), ('Claude가', '글쓰기 모델이'), ('Claude', '글쓰기 모델')):
+    out = out.replace(x, y)
 open(dst, 'w', encoding='utf-8').write(out)
 print('ends', ends, 'size', len(out), 'conv tokens', len(conv), 'drop', n_drop)
