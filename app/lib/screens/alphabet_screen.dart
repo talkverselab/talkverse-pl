@@ -46,7 +46,7 @@ class _AlphabetScreenState extends State<AlphabetScreen> {
           ],
         ),
         actions: [
-          IconButton(
+          if (UiLang.code == 'ko') IconButton(
             tooltip: tr('한글 보조 표기'),
             icon: Text('가', style: TextStyle(fontWeight: FontWeight.w900, color: _showRd ? AppColors.beni : AppColors.sumiLight)),
             onPressed: () => setState(() => _showRd = !_showRd),
@@ -142,7 +142,8 @@ class _Cell extends StatelessWidget {
               fit: BoxFit.scaleDown,
               child: Text('[${sound.ipa}]', style: TextStyle(fontSize: 11, color: color, fontWeight: FontWeight.w700)),
             ),
-            if (showRd)
+            // 한글 근사 표기는 한국어 화면에서만. 다른 화면은 번역된 표기(ah·oh)가 있을 때만 보인다
+            if (showRd && (UiLang.code == 'ko' || UiLang.tr(sound.rd) != sound.rd))
               FittedBox(
                 fit: BoxFit.scaleDown,
                 child: Text(sound.rd, style: const TextStyle(fontSize: 11, color: AppColors.sumiLight)),

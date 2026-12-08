@@ -145,7 +145,7 @@ class _IslandGrid extends StatelessWidget {
     return GridView.builder(
       shrinkWrap: true,
       physics: const NeverScrollableScrollPhysics(),
-      gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount: columns, mainAxisSpacing: 10, crossAxisSpacing: 10, mainAxisExtent: 182 + (maxRows > 4 ? (maxRows - 4) * 22.0 : 0)),
+      gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount: columns, mainAxisSpacing: 10, crossAxisSpacing: 10, mainAxisExtent: 182 + (maxRows > 4 ? (maxRows - 4) * 22.0 : 0) + (UiLang.code == 'ko' ? 0 : 16)),
       itemCount: islands.length,
       itemBuilder: (context, i) {
         final isl = islands[i];
@@ -164,7 +164,9 @@ class _IslandGrid extends StatelessWidget {
           rows.add(Padding(
             padding: const EdgeInsets.only(bottom: 6),
             child: Row(children: [
-              SizedBox(width: 38, child: Text(tr(DialogueService.levelKo[r] ?? r), style: const TextStyle(fontSize: 9.5, fontWeight: FontWeight.w700, color: AppColors.muted))),
+              // 한국어 밖 화면은 단계 이름이 길다(Absolute beginner) — 칸을 넓히고 한 줄에 맞춰 줄인다
+              SizedBox(width: UiLang.code == 'ko' ? 38 : 78, child: FittedBox(fit: BoxFit.scaleDown, alignment: Alignment.centerLeft, child: Text(tr(DialogueService.levelKo[r] ?? r), maxLines: 1, style: const TextStyle(fontSize: 9.5, fontWeight: FontWeight.w700, color: AppColors.muted)))),
+              const SizedBox(width: 4),
               Expanded(
                 child: Stack(children: [
                   Container(height: 7, decoration: BoxDecoration(color: AppColors.line, borderRadius: BorderRadius.circular(4))),
@@ -182,7 +184,7 @@ class _IslandGrid extends StatelessWidget {
             const SizedBox(height: 8),
             ...rows,
             const Spacer(),
-            Text(exprTotal > 0 ? trf('핵심 표현 {0}/{1} 기억', [exprRight, exprTotal]) : tr('그림 카드로 표현을 확인해 보세요'), style: const TextStyle(fontSize: 10, fontWeight: FontWeight.w700, color: AppColors.ai)),
+            Text(exprTotal > 0 ? trf('핵심 표현 {0}/{1} 기억', [exprRight, exprTotal]) : tr('그림 카드로 표현을 확인해 보세요'), maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 10, fontWeight: FontWeight.w700, color: AppColors.ai)),
           ]),
         );
       },
