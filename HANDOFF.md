@@ -3,6 +3,15 @@
 _전체 다시 씀 2026-11-03, 상태 표 2026-11-06 갱신. 공통 절차 = `~/talkverse/LANG_APP_REPLICATE_PROMPT.md`(①캐릭터 → ②UX/UI → ③아이패드 빌드 → ④회화는 사용자 지시 뒤). 앱 규칙 = `app/CLAUDE.md`._
 
 
+## 2026-12-08 다시 시작 — 뜻풀이 21개 언어 끝 · 빌드 14 · 화면 찍기만 남음
+- 뜻풀이 번역(6,669문장) 21개 화면 언어 모두 끝, 서버 `script/pl/i18n_content/<코드>.json` 에 올림. `~/talkverse/TR_DONE.tsv` 기록. 원어민 검수 없음.
+- 올리기 `python3 tools/i18n/pack_content.py [코드…] --upload` — 묶음 10개가 안 찬 언어는 건너뜀, 색칠 표시가 둘로 나뉜 줄(분리 동사)은 받음.
+- 빌드 14(Android) https://apps.talkverse.uk/PIaqQ/1041 — 평생 65,000 · 12+ 숨김 낱말 7개(`word_freq_screen.dart` `_kHidden`) · 공용 메뉴 번역표. 기기에서 직접 열어 보지 않음.
+- 심사 점검표 `~/talkverse/READY/pl.md`(uk 판정은 그 파일 맨 아래).
+- **남은 것: 화면 찍기** — `~/talkverse/READY/shots/wait_turn.sh pl` 로 줄을 서 있다(직접 만든 `until mkdir` 대기는 금지). 차례가 오면
+  `SHOT_DISPLAY=1 python3 tools/pane_shots.py <iPhone UDID> <출력폴더> integration_test/review_shots_test.dart` (27컷) → JPG 로 줄여 `READY/shots/pl/` + `sheet_N.jpg` + `README.md` → 시뮬레이터 끄고 `wait_turn.sh pl done` → uk 에 한 줄.
+- 정해 달라고 한 것(답 없음): 「jestem gorący」 장면을 12+ 에서 뺄지.
+
 ## ★ 지금 상태 (2026-11-28, 세션 닫음 — uk: 베트남어·일본어만 남기고 언어 세션 닫기). 다시 열면 `~/talkverse/CHANGES.md` 먼저
 - **12-03 밤 마무리(NOTICES 「회화만 쓰고 빌드로 마무리」) — 끝, 대기.** 새 회화 목표 50편(L1 20 · L2 30) 다 쓰고 앱·서버 반영(rev 20), 빌드 12 https://apps.talkverse.uk/PIaqQ/938 , `~/talkverse/BUILD_DONE.tsv` 에 한 줄 넣음, 사용자 알림 2건 보냄, `flutter clean` 함. 메뉴 다시 옮기기·음성·뜻풀이 번역은 아래 줄에 적힌 자리에서 멈춘 그대로.
 - **12-03 밤 MOSS 는 표시만(NOTICES 58b2f1a1)**: 만들 줄 795줄을 `~/talkverse/train/moss_pending/pl.tsv` 에 적음(L0 문장 220 · 새 회화 575, 전부 new) — 지금은 만들지 않는다. 앱은 녹음이 없는 줄을 기기 TTS 로 읽는다(`tts_service.dart` `_recorded` 가 없으면 `_speakWith`). 며칠 뒤 uk 가 모아 돌림.
