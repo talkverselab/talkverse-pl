@@ -17,6 +17,7 @@ import 'package:polish_universe/screens/paywall_screen.dart';
 import 'package:polish_universe/screens/sense_course_screen.dart';
 import 'package:polish_universe/screens/speaking_practice_screen.dart';
 import 'package:polish_universe/screens/ui_lang_select_screen.dart';
+import 'package:polish_universe/screens/sync_screen.dart';
 import 'package:polish_universe/screens/word_flashcard_screen.dart';
 import 'package:polish_universe/screens/word_freq_screen.dart';
 import 'package:polish_universe/services/achievement_service.dart';
@@ -95,6 +96,7 @@ void main() {
     final svc = DialogueService.instance;
     final oldEp = svc.byId('r0_friends_a1')!; // 장면 그림 있는 편
     final newEp = svc.byId('r1_friends_n01')!; // 12-03 새 회화
+    final newFree = svc.all.where((d) => RegExp(r'_n\d+$').hasMatch(d.id) && !Entitlement.dialogueLocked(d.id, d.region, d.free)).firstOrNull; // 열려 있는 새 회화(대사 화면)
     final locked = svc.all.firstWhere((d) => Entitlement.dialogueLocked(d.id, d.region, d.free));
 
     await t.pumpWidget(const PolishUniverseApp());
@@ -109,6 +111,7 @@ void main() {
     await open(t, '07_dialogue_list_ko', const DialogueHomeScreen());
     await open(t, '08_dialogue_old_ko', DialogueScreen(dialogue: oldEp));
     await open(t, '09_dialogue_new_ko', DialogueScreen(dialogue: newEp));
+    if (newFree != null) await open(t, '09b_dialogue_new_free_ko', DialogueScreen(dialogue: newFree));
     await open(t, '10_word_list_ko', const WordFreqScreen());
     await open(t, '11_word_card_ko', const WordFlashcardScreen());
     await open(t, '12_alphabet_ko', const AlphabetScreen());
@@ -119,6 +122,7 @@ void main() {
     await paywall(t, '18_paywall_top_ko', '18b_paywall_bottom_ko');
     await open(t, '19_locked_episode_ko', DialogueScreen(dialogue: locked));
     await open(t, '20_login_ko', const LoginScreen());
+    await open(t, '20a_first_run_download_ko', const SyncScreen(next: UiLangSelectScreen(first: true)));
     await open(t, '20b_first_run_ko', const UiLangSelectScreen(first: true));
 
     await UiLang.set('en');
@@ -136,7 +140,10 @@ void main() {
     await open(t, '31_l0_sentences_en', const L0CourseScreen());
     await open(t, '32_login_en', const LoginScreen());
     await tab(t, 'Study', '33_tab_study_en');
+    await tab(t, 'Progress', '34a_tab_progress_en');
     await tab(t, 'Profile', '34_tab_profile_en');
+    if (newFree != null) await open(t, '35_dialogue_new_free_en', DialogueScreen(dialogue: newFree));
+    await open(t, '36_alphabet_en', const AlphabetScreen());
     await UiLang.set('ko');
     await wait(t, 1000);
   });

@@ -662,7 +662,9 @@
   "🔥 {0}일 연속": "🔥 Ketma-ket {0} kun",
   "문법 {0}단계부터": "Grammatika {0}-bosqichdan boshlab",
   "언어감각 익히기 {0}단계부터": "Til sezgisi {0}-bosqichdan boshlab",
-  "그림을 내려받는 중": "Rasmlar yuklab olinmoqda"
+  "그림을 내려받는 중": "Rasmlar yuklab olinmoqda",
+  "오늘도 시작해요": "Bugun ham boshlaymiz",
+  "평생": "Umrbod"
  },
  "t": {
   "Achievement: load 실패 {0}": "",

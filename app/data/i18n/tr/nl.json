@@ -662,7 +662,9 @@
   "🔥 {0}일 연속": "🔥 {0} dagen op rij",
   "문법 {0}단계부터": "Grammatica vanaf fase {0}",
   "언어감각 익히기 {0}단계부터": "Taalgevoel vanaf fase {0}",
-  "그림을 내려받는 중": "Afbeeldingen downloaden"
+  "그림을 내려받는 중": "Afbeeldingen downloaden",
+  "오늘도 시작해요": "Vandaag gaan we weer van start!",
+  "평생": "Levenslang"
  },
  "t": {
   "Achievement: load 실패 {0}": "",

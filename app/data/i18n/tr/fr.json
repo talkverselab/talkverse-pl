@@ -662,7 +662,9 @@
   "🔥 {0}일 연속": "🔥 {0} jours d'affilée",
   "문법 {0}단계부터": "Grammaire à partir de l’étape {0}",
   "언어감각 익히기 {0}단계부터": "Sens de la langue à partir de l’étape {0}",
-  "그림을 내려받는 중": "Téléchargement des images"
+  "그림을 내려받는 중": "Téléchargement des images",
+  "오늘도 시작해요": "C'est parti pour une nouvelle journée d'étude",
+  "평생": "À vie"
  },
  "t": {
   "Achievement: load 실패 {0}": "",

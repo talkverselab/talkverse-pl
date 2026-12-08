@@ -662,7 +662,9 @@
   "🔥 {0}일 연속": "🔥 {0} araw na sunod-sunod",
   "문법 {0}단계부터": "Gramatika mula yugto {0}",
   "언어감각 익히기 {0}단계부터": "Pakiramdam sa wika mula yugto {0}",
-  "그림을 내려받는 중": "Dina-download ang mga larawan"
+  "그림을 내려받는 중": "Dina-download ang mga larawan",
+  "오늘도 시작해요": "Simulan natin ulit ngayong araw",
+  "평생": "Panghabambuhay"
  },
  "t": {
   "Achievement: load 실패 {0}": "",

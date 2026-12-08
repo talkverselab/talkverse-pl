@@ -197,7 +197,7 @@ class HomeScreen extends StatelessWidget {
                           ),
                           const SizedBox(height: 2),
                           Text(
-                            tr('한국 학습자, 오늘도 시작해요'),
+                            tr('오늘도 시작해요'),
                             style: TextStyle(
                               fontSize: 13,
                               color: AppColors.tintaLight,
@@ -348,7 +348,7 @@ class _TodayMissionState extends State<_TodayMission> {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Text(
-              meta.level == 'L1' ? 'L1 · POCZĄTEK' : meta.level,
+              meta.level,
               style: const TextStyle(
                 color: AppColors.gualdaBright,
                 fontSize: 11,
@@ -358,7 +358,7 @@ class _TodayMissionState extends State<_TodayMission> {
             ),
             const SizedBox(height: 6),
             Text(
-              '${meta.level} · ${meta.title}',
+              tr(meta.title),
               style: const TextStyle(
                 color: AppColors.cal,
                 fontSize: 19,
@@ -400,17 +400,17 @@ class _MenuGrid extends StatelessWidget {
       (tr('기초'), [
         _MenuItem(label: tr('L0 자주 쓰는 문장'), sub: tr('하루 20문장 · 누적 복습'), badge: 'L0', color: AppColors.beni,
           builder: (_) => const L0CourseScreen()),
-        _MenuItem(label: tr('문자와 발음'), sub: 'Alfabet i wymowa', badge: 'Ł', color: AppColors.er,
+        _MenuItem(label: tr('문자와 발음'), sub: tr('탭하면 발음·IPA 상세'), badge: 'Ł', color: AppColors.er,
           builder: (_) => const AlphabetScreen()),
       ]),
       (tr('문법'), [
-        _MenuItem(label: tr('문법'), sub: 'Gramatyka', badge: 'G', color: AppColors.rojoDeep,
+        _MenuItem(label: tr('문법'), sub: tr('표현'), badge: 'G', color: AppColors.rojoDeep,
           builder: (_) => const GrammarHubScreen()),
         _MenuItem(label: tr('언어감각 익히기'), sub: tr('S1~S10 · 대화 통째로 외우기'), badge: '感', color: AppColors.ai,
           builder: (_) => const SenseCourseScreen()),
       ]),
       (tr('회화'), [
-        _MenuItem(label: tr('회화'), sub: 'Rozmowa', badge: 'Ch', color: AppColors.rojo,
+        _MenuItem(label: tr('회화'), sub: tr('회화 장면'), badge: 'Ch', color: AppColors.rojo,
           builder: (_) => const DialogueHomeScreen()),
         // AI 회화 작성(맞춤 회화, 일본어앱과 같게) — 작성기가 켜지고 사용자가 정할 때까지 숨김(kCustomScriptLive=false, 2026-11-22)
         if (kCustomScriptLive)

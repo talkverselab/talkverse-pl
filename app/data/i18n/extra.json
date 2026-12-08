@@ -333,5 +333,28 @@
  "{0}문제 중 {1}개 맞힘 · {2}점": {
   "es": "{1} aciertos de {0} preguntas · {2} puntos",
   "en": "{1} of {0} correct · {2} points"
+ },
+ "나": {
+  "de": "Ich",
+  "en": "Me",
+  "es": "Yo",
+  "fil": "Ako",
+  "fr": "Moi",
+  "hi": "मैं",
+  "id": "Saya",
+  "it": "Io",
+  "ja": "私",
+  "kk": "Мен",
+  "km": "ខ្ញុំ",
+  "lo": "ຂ້ອຍ",
+  "mn": "Би",
+  "ms": "Saya",
+  "my": "ကျွန်ုပ်",
+  "nl": "Ik",
+  "pt": "Eu",
+  "th": "ฉัน",
+  "uz": "Men",
+  "vi": "Tôi",
+  "zh-Hant": "我"
  }
 }

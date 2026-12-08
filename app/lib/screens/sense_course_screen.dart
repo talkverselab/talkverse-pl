@@ -119,7 +119,7 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
       final locked = Entitlement.senseLevelLocked(lvIdx); // 이용권: 앞 freeSenseLevels 급만 무료(PAYWALL_SPEC)
       children.add(Padding(
         padding: const EdgeInsets.fromLTRB(2, 18, 2, 8),
-        child: Text('${locked ? '🔒 ' : ''}${senseName(lv['id'] as String)}  ${lv['title']}',
+        child: Text('${locked ? '🔒 ' : ''}${senseName(lv['id'] as String)}  ${tr(lv['title'] as String)}',
             style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w800, color: AppColors.sumi)),
       ));
       var n = 1;
@@ -159,12 +159,13 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
                 padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 12),
                 child: Row(children: [
                   SizedBox(
-                    width: 44,
+                    width: UiLang.code == 'ko' ? 44 : 84,
                     child: Text(isRef(ls) ? tr('참고') : trf('{0}회', [n]),
+                        maxLines: 1, softWrap: false, overflow: TextOverflow.fade,
                         style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.ai)),
                   ),
                   Expanded(
-                    child: Text(ls['title'] as String,
+                    child: Text(tr(ls['title'] as String),
                         style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w700, color: AppColors.sumi)),
                   ),
                   if (locked)
@@ -255,7 +256,7 @@ class _SenseLessonScreenState extends State<SenseLessonScreen> {
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(
-        title: Text('${senseName(lv['id'] as String)} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${ls['title']}', overflow: TextOverflow.ellipsis),
+        title: Text('${senseName(lv['id'] as String)} · ${isRef ? tr('참고') : trf('{0}회', [n])}  ${tr(ls['title'] as String)}', overflow: TextOverflow.ellipsis),
         actions: const [KoReadingToggleAction()],
       ),
       body: ListView(

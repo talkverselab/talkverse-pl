@@ -150,7 +150,7 @@
   "길거리 음식 추천받기": "Getting street food recommendations",
   "길을 잃어서 역을 물어봄": "Lost and asking the way to the station",
   "끝! 맞음 {0} / {1}": "Done! Correct {0} / {1}",
-  "나": "I",
+  "나": "Me",
   "나가기": "Exit",
   "나만의 회화 만들기": "Create your own dialogue",
   "나중에": "Later",
@@ -662,7 +662,9 @@
   "🔥 {0}일 연속": "🔥 {0}-day streak",
   "문법 {0}단계부터": "Grammar from stage {0}",
   "언어감각 익히기 {0}단계부터": "Language Sense from stage {0}",
-  "그림을 내려받는 중": "Downloading pictures"
+  "그림을 내려받는 중": "Downloading pictures",
+  "오늘도 시작해요": "Let's start again today",
+  "평생": "Lifetime"
  },
  "t": {
   "Achievement: load 실패 {0}": "",

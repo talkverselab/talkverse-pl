@@ -662,7 +662,9 @@
   "🔥 {0}일 연속": "🔥 {0} hari berturut-turut",
   "문법 {0}단계부터": "Tatabahasa dari peringkat {0}",
   "언어감각 익히기 {0}단계부터": "Rasa bahasa dari peringkat {0}",
-  "그림을 내려받는 중": "Memuat turun gambar"
+  "그림을 내려받는 중": "Memuat turun gambar",
+  "오늘도 시작해요": "Jom mula lagi hari ini",
+  "평생": "Seumur hidup"
  },
  "t": {
   "Achievement: load 실패 {0}": "",

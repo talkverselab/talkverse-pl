@@ -331,10 +331,7 @@ class _AccountSection extends StatelessWidget {
                       '이용 중 — 모든 단계가 열려 있습니다',
                       'Active — every stage is unlocked',
                     )
-                  : tk(
-                      '2단계 이상·문법 3스텝 이후·언어감각 S6 이상을 엽니다',
-                      'Unlocks stage 2+, grammar step 3+ and sense S6+',
-                    ),
+                  : [tr('1개월'), tr('3개월'), tr('1년'), tr('평생')].join(' · '),
               onTap: Entitlement.premium
                   ? null
                   : () => Entitlement.showPaywall(context),

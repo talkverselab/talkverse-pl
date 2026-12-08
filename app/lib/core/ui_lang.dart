@@ -70,7 +70,8 @@ class UiLang {
       if (old != null) c = old == 'zh' ? 'zh-Hant' : old;
     }
     chosen = c != null;
-    if (c != null && langs.any((l) => l.$1 == c)) {
+    c ??= guess(); // 고르기 전 화면(내려받기)은 기기 언어로
+    if (langs.any((l) => l.$1 == c)) {
       code = c;
       await _load();
     }

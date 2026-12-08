@@ -107,9 +107,18 @@ class PolishUniverseApp extends StatelessWidget {
             child: child ?? const SizedBox.shrink(),
           );
         },
-        // 처음 켜면 화면 언어부터 고른다(43개국 출시, 2026-12-03) — 고르면 notifier 가 바뀌어 여기로 다시 온다
-        home: !UiLang.chosen ? const UiLangSelectScreen(first: true) : syncFirst ? const SyncScreen(next: MainScreen()) : const MainScreen(),
+        // 첫 실행 = 내려받기 → 화면 언어 → 홈(공통 12-08). 언어를 고르면 notifier 가 바뀌어 여기로 다시 온다
+        home: syncFirst && !SyncScreen.passed
+            ? const SyncScreen(next: _AfterSync())
+            : const _AfterSync(),
       ),
     );
   }
+}
+
+/// 내려받기 다음 화면 — 화면 언어를 아직 안 골랐으면 고르기, 골랐으면 홈.
+class _AfterSync extends StatelessWidget {
+  const _AfterSync();
+  @override
+  Widget build(BuildContext context) => !UiLang.chosen ? const UiLangSelectScreen(first: true) : const MainScreen();
 }

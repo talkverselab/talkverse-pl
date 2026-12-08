@@ -163,7 +163,7 @@ class _LetterSoundSheetState extends State<LetterSoundSheet> {
                 ),
             ],
             const SizedBox(height: 14),
-            _section(tr('🇰🇷 한국어와 비교'), trf('비슷한 소리: {0}\n\n{1}', [s.korSim, s.korDiff]), color),
+            if (UiLang.code == 'ko') _section(tr('🇰🇷 한국어와 비교'), trf('비슷한 소리: {0}\n\n{1}', [s.korSim, s.korDiff]), color),
           ],
         ),
       ),

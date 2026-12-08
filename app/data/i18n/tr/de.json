@@ -662,7 +662,9 @@
   "🔥 {0}일 연속": "🔥 {0} Tage in Folge",
   "문법 {0}단계부터": "Grammatik ab Stufe {0}",
   "언어감각 익히기 {0}단계부터": "Sprachgefühl ab Stufe {0}",
-  "그림을 내려받는 중": "Bilder werden heruntergeladen"
+  "그림을 내려받는 중": "Bilder werden heruntergeladen",
+  "오늘도 시작해요": "Los geht's, auch heute wird gelernt",
+  "평생": "Lebenslang"
  },
  "t": {
   "Achievement: load 실패 {0}": "",

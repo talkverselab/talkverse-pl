@@ -5,6 +5,7 @@ import 'package:flutter/services.dart' show AssetManifest, rootBundle;
 
 import '../core/embed_env.dart';
 import '../core/prefs.dart';
+import '../core/ui_lang.dart';
 import 'gender_form.dart';
 import 'learner_prefs.dart';
 import 'script_sync.dart';
@@ -174,7 +175,15 @@ class Dialogue {
   DialogueTurn view(DialogueTurn t) => t;
 
   /// 장면 설명의 「A」(학습자)를 이름(없으면 「나」)으로(일본어앱 빌드 111, 사용자 지시 2026-11-17).
-  String get sceneShown => scene.replaceAllMapped(RegExp(r'(?<![A-Za-z])A(?![A-Za-z]) ?(?=[가-힣])'), (_) => speakerName('A'));
+  String get sceneShown {
+    if (UiLang.code != 'ko') return UiLang.tr(scene); // 번역은 「A」를 읽는 사람(you)으로 옮겨 둔다
+    final named = LearnerPrefs.name.value.isNotEmpty;
+    return scene.replaceAllMapped(RegExp(r'(?<![A-Za-z])A(?![A-Za-z]) ?(가|의)?(?=[가-힣])'), (m) {
+      final p = m[1] ?? '';
+      if (named) return '${speakerName('A')}$p';
+      return p == '가' ? '내가' : p == '의' ? '내' : '나';
+    });
+  }
 
   /// 편 순서 키: survival → a → b → c, 번호 순.
   String get orderKey {
@@ -187,7 +196,7 @@ class Dialogue {
   /// 화자 표시 이름. `{name}` 자리는 학습자 이름(없으면 「나」).
   String speakerName(String sp) {
     final raw = speakers[sp] ?? sp;
-    if (raw.contains('{name}')) return LearnerPrefs.name.value.isNotEmpty ? LearnerPrefs.name.value : '나';
+    if (raw.contains('{name}')) return LearnerPrefs.name.value.isNotEmpty ? LearnerPrefs.name.value : UiLang.tr('나');
     return raw.replaceAll(RegExp(r'[{}]'), '');
   }
 
