@@ -348,7 +348,7 @@ class _TodayMissionState extends State<_TodayMission> {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Text(
-              meta.level,
+              EpisodeCatalog.shortLabel(meta.level),
               style: const TextStyle(
                 color: AppColors.gualdaBright,
                 fontSize: 11,

@@ -80,7 +80,7 @@ class ProfileScreen extends StatelessWidget {
                       ),
                       SizedBox(height: 4),
                       Text(
-                        tr('L1 · 입문'),
+                        tr('L1 · 입문').replaceFirst(RegExp(r'^L\d+\s*·\s*'), ''),
                         style: TextStyle(
                           color: AppColors.gualdaBright,
                           fontSize: 13,

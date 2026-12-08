@@ -43,11 +43,16 @@ class EpisodeCatalog {
 
   static const List<String> levels = ['L1', 'L2', 'L3'];
 
+  // 화면에는 「L1」 같은 안쪽 표시 없이 이름만(리뷰 2차). 번역 열쇠는 그대로 두고 앞머리만 뗀다.
+  static String _noLv(String s) => s.replaceFirst(RegExp(r'^L\d+\s*[·:]?\s*'), '');
   static Map<String, String> get levelLabels => {
-    'L1': tr('L1 스토리 — 첫 만남'),
-    'L2': tr('L2 일상 챗'),
-    'L3': tr('L3 내러티브'),
+    'L1': _noLv(tr('L1 스토리 — 첫 만남')),
+    'L2': _noLv(tr('L2 일상 챗')),
+    'L3': _noLv(tr('L3 내러티브')),
   };
+
+  /// 짧은 이름(「스토리」) — 카드 머리·목록 줄에 쓴다.
+  static String shortLabel(String level) => (levelLabels[level] ?? level).split(' — ').first;
 
   List<EpisodeMeta> forLevel(String level) => _byLevel[level] ?? const [];
   List<EpisodeMeta> get all => levels.expand(forLevel).toList(growable: false);
@@ -164,7 +169,7 @@ class _EpisodeScreenState extends State<EpisodeScreen> {
     return Scaffold(
       backgroundColor: AppColors.cal,
       appBar: AppBar(
-        title: Text('${widget.meta.level} · ${tr(widget.meta.title)}'),
+        title: Text(tr(widget.meta.title)),
         actions: [
           IconButton(
             tooltip: tr('문장 카드로 연습'),

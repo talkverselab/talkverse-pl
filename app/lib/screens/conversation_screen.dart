@@ -4,7 +4,6 @@ import '../core/tr_text.dart';
 import '../data/entitlement.dart';
 import '../core/theme.dart';
 import '../embed.dart';
-import '../widgets/spanish_decor.dart';
 import 'episode_screen.dart';
 import '../core/l10n.dart';
 
@@ -56,8 +55,6 @@ class _ConversationScreenState extends State<ConversationScreen> {
                 for (final level in EpisodeCatalog.levels) if (catalog.forLevel(level).isNotEmpty) ...[
                   Row(
                     children: [
-                      TileBadge(text: level, size: 28),
-                      const SizedBox(width: 8),
                       Text(
                         EpisodeCatalog.levelLabels[level] ?? level,
                         style: const TextStyle(

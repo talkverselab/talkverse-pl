@@ -188,7 +188,7 @@ class _SenseCourseScreenState extends State<SenseCourseScreen> {
 }
 
 /// 화면 이름 S1~S10(S = Session, VI_STANDARD §2). 내부 id 는 L1~L10 그대로.
-String senseName(String id) => id.startsWith('L') ? 'S${id.substring(1)}' : id;
+String senseName(String id) => id.startsWith('L') ? trf('{0}단계', [id.substring(1)]) : id;
 
 /// 한 회차 — 문법 설명 → 문장. 아래 「마침 · 다음 회」 버튼.
 class SenseLessonScreen extends StatefulWidget {

@@ -517,5 +517,28 @@
   "it": "Visita a casa",
   "nl": "Op bezoek thuis",
   "vi": "Đến thăm nhà"
+ },
+ "무료: 커리큘럼·회화 1단계 · 언어감각 {0}단계까지": {
+  "en": "Free: Curriculum·dialogue stage 1 · Language Sense up to stage {0}",
+  "ja": "無料：カリキュラム・会話 1段階 · 言語感覚 {0}段階まで",
+  "zh-Hant": "免費：課程·會話第 1 階段 · 語感到第 {0} 階段",
+  "th": "ฟรี: หลักสูตร·บทสนทนา ขั้นที่ 1 · สัมผัสภาษาถึงขั้นที่ {0}",
+  "id": "Gratis: Kurikulum·percakapan tahap 1 · Rasa bahasa sampai tahap {0}",
+  "ms": "Percuma: Kurikulum·perbualan tahap 1 · Rasa bahasa hingga tahap {0}",
+  "fil": "Libre: Kurikulum·usapan yugto 1 · Pakiramdam sa wika hanggang yugto {0}",
+  "my": "အခမဲ့: သင်ရိုး·စကားပြော အဆင့် 1 · ဘာသာစကားအာရုံ အဆင့် {0} အထိ",
+  "km": "ឥតគិតថ្លៃ៖ កម្មវិធីសិក្សា·ការសន្ទនា កម្រិត 1 · អារម្មណ៍ភាសា ដល់កម្រិត {0}",
+  "lo": "ຟຣີ: ຫຼັກສູດ·ບົດສົນທະນາ ຂັ້ນທີ 1 · ຄວາມຮູ້ສຶກທາງພາສາ ເຖິງຂັ້ນທີ {0}",
+  "hi": "मुफ़्त: पाठ्यक्रम·संवाद चरण 1 · भाषा-बोध चरण {0} तक",
+  "uz": "Bepul: O'quv dasturi·suhbat 1-bosqich · Til sezgisi {0}-bosqichgacha",
+  "kk": "Тегін: Оқу бағдарламасы·диалог 1-кезең · Тіл сезімі {0}-кезеңге дейін",
+  "mn": "Үнэгүй: Хөтөлбөр·харилцан яриа 1-р шат · Хэлний мэдрэмж {0}-р шат хүртэл",
+  "es": "Gratis: Currículo·diálogos etapa 1 · Sentido del idioma hasta la etapa {0}",
+  "pt": "Grátis: Currículo·diálogos etapa 1 · Sentido da língua até a etapa {0}",
+  "de": "Kostenlos: Curriculum·Dialoge Stufe 1 · Sprachgefühl bis Stufe {0}",
+  "fr": "Gratuit : Programme·dialogues étape 1 · Sens de la langue jusqu'à l'étape {0}",
+  "it": "Gratis: Curriculum·dialoghi fase 1 · Senso della lingua fino alla fase {0}",
+  "nl": "Gratis: Curriculum·dialogen fase 1 · Taalgevoel t/m fase {0}",
+  "vi": "Miễn phí: Giáo trình·hội thoại giai đoạn 1 · Cảm nhận ngôn ngữ đến giai đoạn {0}"
  }
 }

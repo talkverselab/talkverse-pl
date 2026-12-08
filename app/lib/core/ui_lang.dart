@@ -187,7 +187,8 @@ class UiLang {
   }
 
   /// 낱말 뜻(학습 자료)을 고른 화면 언어로 — 같은 한국어가 화면 문구에도 있으면 학습 자료 쪽 번역을 쓴다.
-  static String trWord(String ko) => code == 'ko' ? ko : (_c[ko] ?? tr(ko));
+  /// [word] = 그 뜻이 붙은 폴란드어 낱말. 한국어 뜻이 같은 다른 낱말(거리 = ulica·odległość)은 「낱말|뜻」 열쇠로 따로 싣는다.
+  static String trWord(String ko, [String? word]) => code == 'ko' ? ko : ((word == null ? null : _c['$word|$ko']) ?? _c[ko] ?? tr(ko));
 
   /// 한국어 문장을 고른 화면 언어로. 표에 없으면 그대로.
   static String tr(String ko) {
