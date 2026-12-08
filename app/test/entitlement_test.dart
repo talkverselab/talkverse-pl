@@ -61,8 +61,8 @@ void main() {
     expect(Purchase.mergeExpiry(7, 5), 7);
   });
 
-  test('화면 이름: 절벽 R1~R5 → L0·L0·L1·L2·L3, 언어감각 L<n> → n단계(내부 키 그대로)', () {
+  test('화면 이름: 절벽 R1~R5 → L0·L0·L1·L2·L3, 언어감각 L<n> → S<n>(내부 키 그대로)', () {
     expect(['R1', 'R2', 'R3', 'R4', 'R5', 'C'].map(cliffLabel), ['L0', 'L0', 'L1', 'L2', 'L3', 'C']);
-    expect([senseName('L1'), senseName('L10')], ['1단계', '10단계']);
+    expect([senseName('L1'), senseName('L10')], ['S1', 'S10']);
   });
 }
