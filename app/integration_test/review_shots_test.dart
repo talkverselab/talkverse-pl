@@ -17,7 +17,6 @@ import 'package:polish_universe/screens/paywall_screen.dart';
 import 'package:polish_universe/screens/sense_course_screen.dart';
 import 'package:polish_universe/screens/speaking_practice_screen.dart';
 import 'package:polish_universe/screens/ui_lang_select_screen.dart';
-import 'package:polish_universe/screens/verb_screen.dart';
 import 'package:polish_universe/screens/word_flashcard_screen.dart';
 import 'package:polish_universe/screens/word_freq_screen.dart';
 import 'package:polish_universe/services/achievement_service.dart';
@@ -52,6 +51,24 @@ void main() {
     } catch (e) {
       // ignore: avoid_print
       print('SKIP:$name $e');
+    }
+    nav(t).popUntil((r) => r.isFirst);
+    await wait(t, 800);
+  }
+
+  // 이용권은 앱에서처럼 시트로 열고(전체 화면으로 열면 바탕이 검다) 위·아래 두 장
+  Future<void> paywall(WidgetTester t, String top, String bottom) async {
+    try {
+      PaywallScreen.show(nav(t).context);
+      await shot(t, top);
+      final sc = find.descendant(of: find.byType(PaywallScreen), matching: find.byType(SingleChildScrollView));
+      if (sc.evaluate().isNotEmpty) {
+        await t.drag(sc.first, const Offset(0, -1400));
+        await shot(t, bottom);
+      }
+    } catch (e) {
+      // ignore: avoid_print
+      print('SKIP:$top $e');
     }
     nav(t).popUntil((r) => r.isFirst);
     await wait(t, 800);
@@ -97,12 +114,12 @@ void main() {
     await open(t, '12_alphabet_ko', const AlphabetScreen());
     await open(t, '13_sense_ko', const SenseCourseScreen());
     await open(t, '14_grammar_ko', const GrammarHubScreen());
-    await open(t, '15_verbs_ko', const VerbScreen());
     await open(t, '16_speaking_ko', const SpeakingPracticeScreen());
     await open(t, '17_ui_lang_ko', const UiLangSelectScreen());
-    await open(t, '18_paywall_ko', const PaywallScreen());
+    await paywall(t, '18_paywall_top_ko', '18b_paywall_bottom_ko');
     await open(t, '19_locked_episode_ko', DialogueScreen(dialogue: locked));
     await open(t, '20_login_ko', const LoginScreen());
+    await open(t, '20b_first_run_ko', const UiLangSelectScreen(first: true));
 
     await UiLang.set('en');
     await wait(t, 3000);
@@ -111,8 +128,15 @@ void main() {
     await open(t, '23_dialogue_old_en', DialogueScreen(dialogue: oldEp));
     await open(t, '24_dialogue_new_en', DialogueScreen(dialogue: newEp));
     await open(t, '25_word_list_en', const WordFreqScreen());
-    await open(t, '26_paywall_en', const PaywallScreen());
+    await paywall(t, '26_paywall_top_en', '26b_paywall_bottom_en');
     await open(t, '27_locked_episode_en', DialogueScreen(dialogue: locked));
+    await open(t, '28_word_card_en', const WordFlashcardScreen());
+    await open(t, '29_grammar_en', const GrammarHubScreen());
+    await open(t, '30_sense_en', const SenseCourseScreen());
+    await open(t, '31_l0_sentences_en', const L0CourseScreen());
+    await open(t, '32_login_en', const LoginScreen());
+    await tab(t, 'Study', '33_tab_study_en');
+    await tab(t, 'Profile', '34_tab_profile_en');
     await UiLang.set('ko');
     await wait(t, 1000);
   });

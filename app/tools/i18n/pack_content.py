@@ -26,6 +26,9 @@ def ph_key(x):
 
 def main():
     ui = set(json.loads((ROOT / 'data/i18n/ui_src.json').read_text(encoding='utf-8'))['s'])
+    import csv
+    words = {r[2] for r in csv.reader((ROOT / 'assets/data/freq/cliff_words_pl.csv').open(encoding='utf-8')) if len(r) > 2}
+    words |= {w.get('ko', '') for w in json.loads((ROOT / 'assets/data/freq/conv_words_pl.json').read_text(encoding='utf-8'))['words']}
     out_dir = ROOT / 'build/i18n_content'
     out_dir.mkdir(parents=True, exist_ok=True)
     for d in sorted((ROOT / 'data/i18n/content_tr').iterdir()):
@@ -35,10 +38,13 @@ def main():
         n_chunks = len(list((ROOT / 'data/i18n/content_chunks').glob('c*.json')))
         if len(list(d.glob('c*.json'))) < n_chunks:   # 번역 중인 언어는 싸지도 올리지도 않는다
             print(f'{d.name}: 묶음 {len(list(d.glob("c*.json")))}/{n_chunks} — 건너뜀'); continue
-        s, t, empty, han, ph = {}, [], 0, 0, 0
+        s, t, c, empty, han, ph = {}, [], {}, 0, 0, 0
         for p in sorted(d.glob('*.json')):
             for ko, tr in json.loads(p.read_text(encoding='utf-8')).items():
-                if ko in ui: continue
+                if ko in ui:
+                    # 화면 문구가 이긴다. 다만 낱말 뜻은 따로 실어 낱말 화면에서만 쓴다(「나」= Me / I)
+                    if ko in words and tr and not HAN.search(tr): c[ko] = tr
+                    continue
                 if not tr: empty += 1; continue
                 if HAN.search(PH.sub('', tr)): han += 1; continue
                 kph = [x for x in PH.findall(ko) if '|' not in x] if '|' not in tr else PH.findall(ko)   # 색칠 표시 {글자|번호} 는 번역문에서 빼도 된다
@@ -51,8 +57,8 @@ def main():
                 else:
                     s[ko] = tr
         f = out_dir / f'{d.name}.json'
-        f.write_text(json.dumps({'s': s, 't': t}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
-        print(f'{d.name}: 문장 {len(s)} · 이름 틀 {len(t)} · 빈 값 {empty} · 한글 남아 뺌 {han} · 자리표 달라 뺌 {ph} · {f.stat().st_size // 1024}KB')
+        f.write_text(json.dumps({'s': s, 't': t, 'c': c}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+        print(f'{d.name}: 문장 {len(s)} · 겹친 낱말 뜻 {len(c)} · 이름 틀 {len(t)} · 빈 값 {empty} · 한글 남아 뺌 {han} · 자리표 달라 뺌 {ph} · {f.stat().st_size // 1024}KB')
         if '--upload' in sys.argv:
             r = subprocess.run(['npx', '-y', 'wrangler@4', 'r2', 'object', 'put', f'talkverse-art/script/pl/i18n_content/{d.name}.json', '--file', str(f),
                                 '--content-type', 'application/json; charset=utf-8', '--remote'], cwd=ROOT, capture_output=True, text=True)

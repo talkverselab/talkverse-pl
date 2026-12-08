@@ -6,6 +6,7 @@ import '../core/platform.dart';
 import '../data/account.dart';
 import '../data/purchase.dart';
 import '../core/theme.dart';
+import '../services/curriculum_catalog.dart';
 import '../widgets/legal_links.dart';
 import 'custom_script_screen.dart' show kCustomScriptLive;
 import 'login_screen.dart';
@@ -88,7 +89,8 @@ class _PaywallScreenState extends State<PaywallScreen> {
                     const SizedBox(height: 10),
                     // 혜택 = PAYWALL_SPEC §2 유료 목록 그대로
                     _row(Icons.check_circle, tr('커리큘럼·회화 2단계 이상 전부')),
-                    _row(Icons.check_circle, tr('문법 3스텝 이후 · 언어감각 S6 이상')),
+                    _row(Icons.check_circle, trf('문법 {0}단계부터', [CurriculumCatalog.instance.freeSteps + 1])),
+                    _row(Icons.check_circle, trf('언어감각 익히기 {0}단계부터', [CurriculumCatalog.instance.freeSenseLevels + 1])),
                     if (kCustomScriptLive) _row(Icons.check_circle, tr('맞춤 회화 만들기')),
                     _row(Icons.check_circle, isIOS ? tr('로그인하면 아이폰·아이패드 어디서나') : tr('로그인하면 다른 기기에서도')),
                     const SizedBox(height: 10),

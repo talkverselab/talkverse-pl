@@ -118,7 +118,7 @@ class _LevelHeader extends StatelessWidget {
   Widget build(BuildContext context) => Padding(
         padding: const EdgeInsets.fromLTRB(4, 10, 4, 6),
         child: Row(children: [
-          GradText(lv, style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900)),
+          GradText(lv.replaceFirst('R', 'L'), style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w900)),
           const SizedBox(width: 8),
           Text(tr(DialogueService.levelKo[lv] ?? lv), style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.sumi)),
           const SizedBox(width: 8),
@@ -234,7 +234,7 @@ class _DialogueScreenState extends State<DialogueScreen> {
         title: Column(mainAxisSize: MainAxisSize.min, children: [
           Text('${d.emoji} ${d.title}', style: const TextStyle(color: AppColors.sumi, fontWeight: FontWeight.w800, fontSize: 15)),
           const SizedBox(height: 2),
-          Text('${tr(DialogueService.levelKo[d.region] ?? d.region)} · ${tr(DialogueService.islandKo[d.island] ?? d.island)} · ${d.turns.length}${tr('턴')}',
+          Text('${tr(DialogueService.levelKo[d.region] ?? d.region)} · ${tr(DialogueService.islandKo[d.island] ?? d.island)} · ${trf('{0}턴', [d.turns.length])}',
               style: const TextStyle(color: AppColors.muted, fontSize: 10, letterSpacing: 1)),
         ]),
         actions: [

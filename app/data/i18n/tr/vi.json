@@ -659,7 +659,10 @@
   "👏 달성률 {0}% 달성! 지난번보다 더 많이 말했어요.": "👏 Đạt tỷ lệ hoàn thành {0}%! Bạn nói được nhiều hơn lần trước.",
   "👏 오늘도 복습했어요. 꾸준함이 실력이에요.": "👏 Hôm nay bạn cũng đã ôn tập. Kiên trì chính là thực lực.",
   "📍 모음 위치 — 폴란드어 vs 한국어": "📍 Vị trí nguyên âm — tiếng Ba Lan vs tiếng Hàn",
-  "🔥 {0}일 연속": "🔥 {0} ngày liên tiếp"
+  "🔥 {0}일 연속": "🔥 {0} ngày liên tiếp",
+  "문법 {0}단계부터": "Ngữ pháp từ giai đoạn {0}",
+  "언어감각 익히기 {0}단계부터": "Cảm giác ngôn ngữ từ giai đoạn {0}",
+  "그림을 내려받는 중": "Đang tải hình ảnh"
  },
  "t": {
   "Achievement: load 실패 {0}": "",

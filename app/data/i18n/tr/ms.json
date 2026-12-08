@@ -659,7 +659,10 @@
   "👏 달성률 {0}% 달성! 지난번보다 더 많이 말했어요.": "👏 Kemajuan mencapai {0}%! Anda menyebut lebih banyak daripada sebelumnya.",
   "👏 오늘도 복습했어요. 꾸준함이 실력이에요.": "👏 Hari ini pun anda telah mengulang kaji. Ketekunan itulah kemahiran.",
   "📍 모음 위치 — 폴란드어 vs 한국어": "📍 Kedudukan vokal — bahasa Poland vs bahasa Korea",
-  "🔥 {0}일 연속": "🔥 {0} hari berturut-turut"
+  "🔥 {0}일 연속": "🔥 {0} hari berturut-turut",
+  "문법 {0}단계부터": "Tatabahasa dari peringkat {0}",
+  "언어감각 익히기 {0}단계부터": "Rasa bahasa dari peringkat {0}",
+  "그림을 내려받는 중": "Memuat turun gambar"
  },
  "t": {
   "Achievement: load 실패 {0}": "",

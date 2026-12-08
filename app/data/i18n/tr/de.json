@@ -659,7 +659,10 @@
   "👏 달성률 {0}% 달성! 지난번보다 더 많이 말했어요.": "👏 {0} % Fortschritt erreicht! Du hast mehr gesprochen als beim letzten Mal.",
   "👏 오늘도 복습했어요. 꾸준함이 실력이에요.": "👏 Auch heute hast du wiederholt. Beständigkeit ist Können.",
   "📍 모음 위치 — 폴란드어 vs 한국어": "📍 Vokalpositionen — Polnisch vs. Koreanisch",
-  "🔥 {0}일 연속": "🔥 {0} Tage in Folge"
+  "🔥 {0}일 연속": "🔥 {0} Tage in Folge",
+  "문법 {0}단계부터": "Grammatik ab Stufe {0}",
+  "언어감각 익히기 {0}단계부터": "Sprachgefühl ab Stufe {0}",
+  "그림을 내려받는 중": "Bilder werden heruntergeladen"
  },
  "t": {
   "Achievement: load 실패 {0}": "",

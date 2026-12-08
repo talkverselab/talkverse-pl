@@ -53,6 +53,8 @@ class UiLang {
   static const _oldKey = 'app_lang'; // 옛 4개 언어 설정(ko·en·ja·zh)
   static Map<String, String> _s = const {};
   static List<(RegExp, String)> _t = const [];
+  static Map<String, String> _c = const {}; // 화면 문구와 한국어가 겹치는 낱말 뜻(「나」= Me / I, 「금」= Fri / gold)
+  static final _lead = RegExp(r'^([^\p{L}\p{N}]+)(\p{L}[\s\S]*)$', unicode: true);
   static final Map<String, String> _memo = {};
   static final _hangul = RegExp('[가-힣]');
 
@@ -98,12 +100,16 @@ class UiLang {
     code = c;
     _memo.clear();
     final s = <String, String>{};
+    final cw = <String, String>{};
     final t = <(RegExp, String)>[];
     for (final text in texts) {
       try {
         final j = json.decode(text) as Map<String, dynamic>;
         (j['s'] as Map<String, dynamic>? ?? const {}).forEach((k, v) {
           if (v is String && v.isNotEmpty) s[k] = v;
+        });
+        (j['c'] as Map<String, dynamic>? ?? const {}).forEach((k, v) {
+          if (v is String && v.isNotEmpty) cw[k] = v;
         });
         for (final e in (j['t'] as List? ?? const [])) {
           final ko = e[0] as String, tr = e[1] as String;
@@ -129,12 +135,14 @@ class UiLang {
     }
     _s = s;
     _t = t;
+    _c = cw;
   }
 
   static Future<void> _load({bool fetch = true}) async {
     _memo.clear();
     _s = const {};
     _t = const [];
+    _c = const {};
     if (code == 'ko') return;
     final texts = <String>[];
     // 영어를 밑에 깔고 고른 언어를 얹는다 — 고른 언어에 아직 없는 문장(뜻풀이 번역 전)은 영어로 나온다
@@ -177,6 +185,9 @@ class UiLang {
     } catch (_) {/* 없거나 끊기면 다음에 */}
   }
 
+  /// 낱말 뜻(학습 자료)을 고른 화면 언어로 — 같은 한국어가 화면 문구에도 있으면 학습 자료 쪽 번역을 쓴다.
+  static String trWord(String ko) => code == 'ko' ? ko : (_c[ko] ?? tr(ko));
+
   /// 한국어 문장을 고른 화면 언어로. 표에 없으면 그대로.
   static String tr(String ko) {
     if (code == 'ko' || ko.isEmpty || !_hangul.hasMatch(ko)) return ko;
@@ -198,6 +209,14 @@ class UiLang {
           (x) => tr(mm.group(int.parse(x[1]!) + 1) ?? ''),
         );
         break;
+      }
+      // 「💡 jasne = 그래」「☕ 수업 끝나고」처럼 앞에 그림 글자·기호가 붙은 내용 — 앞을 떼고 뒤만 옮긴다
+      if (identical(out, ko)) {
+        final pm = _lead.firstMatch(trimmed);
+        if (pm != null) {
+          final rest = tr(pm[2]!);
+          if (rest != pm[2]) out = ko.replaceFirst(trimmed, '${pm[1]}$rest');
+        }
       }
     }
     if (_memo.length > 4000) _memo.clear();

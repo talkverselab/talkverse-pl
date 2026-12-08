@@ -65,7 +65,7 @@ class _WordQuizScreenState extends State<WordQuizScreen> {
         for (final s in (t['sections'] as List? ?? const []).whereType<Map>()) {
           for (final w in (s['words'] as List? ?? const []).whereType<Map>()) {
             final tx = '${w['tx'] ?? ''}', ko = '${w['ko'] ?? ''}';
-            if (tx.isNotEmpty && ko.isNotEmpty) _all.add(QuizWord(tx, '${w['rd'] ?? ''}', ko, ti));
+            if (tx.isNotEmpty && ko.isNotEmpty) _all.add(QuizWord(tx, '${w['rd'] ?? ''}', UiLang.trWord(ko), ti));
           }
         }
         ti++;

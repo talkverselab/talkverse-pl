@@ -59,7 +59,7 @@ class _WordFlashcardScreenState extends State<WordFlashcardScreen> {
           for (final w in (s['words'] as List? ?? const []).whereType<Map>()) {
             final tx = '${w['tx'] ?? ''}';
             if (tx.isEmpty) continue;
-            _all.add(_Word('${w['ko'] ?? ''}', tx, '${w['rd'] ?? ''}', '${w['ic'] ?? ''}', title));
+            _all.add(_Word(UiLang.trWord('${w['ko'] ?? ''}'), tx, '${w['rd'] ?? ''}', '${w['ic'] ?? ''}', title));
           }
         }
       }
