@@ -30,6 +30,11 @@ def main():
     out_dir.mkdir(parents=True, exist_ok=True)
     for d in sorted((ROOT / 'data/i18n/content_tr').iterdir()):
         if not d.is_dir(): continue
+        only = [a for a in sys.argv[1:] if not a.startswith('--')]
+        if only and d.name not in only: continue
+        n_chunks = len(list((ROOT / 'data/i18n/content_chunks').glob('c*.json')))
+        if len(list(d.glob('c*.json'))) < n_chunks:   # 번역 중인 언어는 싸지도 올리지도 않는다
+            print(f'{d.name}: 묶음 {len(list(d.glob("c*.json")))}/{n_chunks} — 건너뜀'); continue
         s, t, empty, han, ph = {}, [], 0, 0, 0
         for p in sorted(d.glob('*.json')):
             for ko, tr in json.loads(p.read_text(encoding='utf-8')).items():
@@ -37,7 +42,10 @@ def main():
                 if not tr: empty += 1; continue
                 if HAN.search(PH.sub('', tr)): han += 1; continue
                 kph = [x for x in PH.findall(ko) if '|' not in x] if '|' not in tr else PH.findall(ko)   # 색칠 표시 {글자|번호} 는 번역문에서 빼도 된다
-                if sorted(map(ph_key, kph)) != sorted(map(ph_key, PH.findall(tr))): ph += 1; continue
+                ka, ta = list(map(ph_key, kph)), list(map(ph_key, PH.findall(tr)))
+                # 색칠 표시는 같은 번호가 둘로 나뉘어도 된다(독일어 분리 동사 「habe … gewartet」) — 번호 집합만 견준다
+                if sorted(x for x in ka if not x.startswith('|')) != sorted(x for x in ta if not x.startswith('|')) \
+                        or {x for x in ka if x.startswith('|')} != {x for x in ta if x.startswith('|')}: ph += 1; continue
                 if '{name}' in ko:
                     t.append([ko.replace('{name}', '{0}'), tr.replace('{name}', '{0}')])
                 else:
