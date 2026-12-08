@@ -5,7 +5,7 @@
  "kind": "short",
  "title": "언어교류 모임 첫날",
  "emoji": "📚",
- "scene": "언어교류 모임에 처음 온 Alex가 Tomek 옆자리에 앉는다",
+ "scene": "언어교류 모임에 처음 온 {name}가 Tomek 옆자리에 앉는다",
  "speakers": {
   "A": "{name}",
   "B": "Tomek"
@@ -126,7 +126,7 @@
    "speaker": "A",
    "es": "{name}. Miło cię poznać.",
    "rd": "{name}. 미워 치에 포즈나치.",
-   "ko": "Alex야. 만나서 반가워.",
+   "ko": "{name}야. 만나서 반가워.",
    "note": "",
    "tags": [],
    "twist": false,

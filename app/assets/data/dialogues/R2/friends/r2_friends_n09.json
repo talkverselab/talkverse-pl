@@ -5,7 +5,7 @@
  "kind": "long",
  "title": "같이 뛰자",
  "emoji": "🤝",
- "scene": "Dominika가 Alex에게 아침 달리기를 같이 시작하자고 설득한다",
+ "scene": "Dominika가 {name}에게 아침 달리기를 같이 시작하자고 설득한다",
  "speakers": {
   "A": "{name}",
   "B": "Dominika"

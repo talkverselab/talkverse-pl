@@ -5,7 +5,7 @@
  "kind": "short",
  "title": "빵집 단골",
  "emoji": "🏠",
- "scene": "자주 가는 빵집에서 일하는 Ewa가 Alex의 얼굴을 알아보고 빵을 권한다",
+ "scene": "자주 가는 빵집에서 일하는 Ewa가 {name}의 얼굴을 알아보고 빵을 권한다",
  "speakers": {
   "A": "{name}",
   "B": "Ewa"

@@ -5,7 +5,7 @@
  "kind": "short",
  "title": "끊기 아쉬운 통화",
  "emoji": "🤝",
- "scene": "밤늦게 통화하는 Alex와 Natalia, 둘 다 먼저 끊지 못한다",
+ "scene": "밤늦게 통화하는 {name}와 Natalia, 둘 다 먼저 끊지 못한다",
  "speakers": {
   "A": "{name}",
   "B": "Natalia"

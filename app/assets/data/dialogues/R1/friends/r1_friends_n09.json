@@ -5,7 +5,7 @@
  "kind": "short",
  "title": "아픈 날 걸려 온 전화",
  "emoji": "🤝",
- "scene": "감기에 걸린 Alex에게 Agata가 전화해 걱정한다",
+ "scene": "감기에 걸린 {name}에게 Agata가 전화해 걱정한다",
  "speakers": {
   "A": "{name}",
   "B": "Agata"

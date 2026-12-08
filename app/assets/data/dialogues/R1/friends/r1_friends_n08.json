@@ -5,7 +5,7 @@
  "kind": "short",
  "title": "무슨 영화 볼까",
  "emoji": "🤝",
- "scene": "영화관 앞에서 Alex와 Kamil이 영화를 고른다",
+ "scene": "영화관 앞에서 {name}와 Kamil이 영화를 고른다",
  "speakers": {
   "A": "{name}",
   "B": "Kamil"

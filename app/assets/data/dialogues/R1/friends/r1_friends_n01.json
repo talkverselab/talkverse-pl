@@ -5,7 +5,7 @@
  "kind": "short",
  "title": "우산 하나",
  "emoji": "🤝",
- "scene": "비 오는 정류장에서 Zuza가 우산이 없는 Alex에게 같이 쓰자고 한다",
+ "scene": "비 오는 정류장에서 Zuza가 우산이 없는 {name}에게 같이 쓰자고 한다",
  "speakers": {
   "A": "{name}",
   "B": "Zuza"

@@ -5,7 +5,7 @@
  "kind": "long",
  "title": "연애 상담",
  "emoji": "💘",
- "scene": "Alex가 친구 Bartek에게 좋아하는 사람이 생겼다고 털어놓는다",
+ "scene": "{name}가 친구 Bartek에게 좋아하는 사람이 생겼다고 털어놓는다",
  "speakers": {
   "A": "{name}",
   "B": "Bartek"

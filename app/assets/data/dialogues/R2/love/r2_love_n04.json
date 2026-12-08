@@ -5,7 +5,7 @@
  "kind": "long",
  "title": "손잡아도 돼?",
  "emoji": "💘",
- "scene": "추운 저녁 거리에서 Alex가 Ada에게 손을 잡아도 되는지 묻는다",
+ "scene": "추운 저녁 거리에서 {name}가 Ada에게 손을 잡아도 되는지 묻는다",
  "speakers": {
   "A": "{name}",
   "B": "Ada"

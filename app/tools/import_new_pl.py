@@ -18,7 +18,7 @@ EMOJI = {'love': '💘', 'travel': '🧳', 'work': '💼', 'study': '📚', 'lif
 f2l = json.load(open(f'{R}/../data/cliff/form_lemma_pl.json', encoding='utf-8'))['map']
 rank = {r['word']: int(r['rank']) for r in csv.DictReader(open(f'{R}/../data/cliff/pl_lemma_levels_20261201.csv', encoding='utf-8'))}
 vocab = {r['word'].lower() for r in csv.DictReader(open(f'{R}/assets/data/freq/lang_es_top.csv', encoding='utf-8'))}
-name = lambda s: re.sub(r'\bAlex(a|em|owi|ie|u)?\b', '{name}', s)
+name = lambda s: re.sub(r'(?<![A-Za-z])Alex(a|em|owi|ie|u)?(?![A-Za-ząćęłńóśźż])', '{name}', s)   # 뒤에 한글 조사가 붙어도 바꾼다
 
 
 def rd(s):

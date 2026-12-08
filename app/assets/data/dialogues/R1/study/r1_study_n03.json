@@ -5,7 +5,7 @@
  "kind": "short",
  "title": "우연히 다시",
  "emoji": "📚",
- "scene": "Alex가 예전에 수업을 같이 들은 Magda를 서점에서 우연히 다시 만난다",
+ "scene": "{name}가 예전에 수업을 같이 들은 Magda를 서점에서 우연히 다시 만난다",
  "speakers": {
   "A": "{name}",
   "B": "Magda"

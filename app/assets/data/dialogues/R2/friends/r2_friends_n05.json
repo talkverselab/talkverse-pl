@@ -5,7 +5,7 @@
  "kind": "long",
  "title": "며칠 못 보는 전날",
  "emoji": "🤝",
- "scene": "Igor가 일주일 출장을 떠나기 전날 저녁, Alex와 이야기한다",
+ "scene": "Igor가 일주일 출장을 떠나기 전날 저녁, {name}와 이야기한다",
  "speakers": {
   "A": "{name}",
   "B": "Igor"

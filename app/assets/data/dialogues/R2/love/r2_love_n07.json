@@ -5,7 +5,7 @@
  "kind": "long",
  "title": "시장에서 고른 선물",
  "emoji": "💘",
- "scene": "Alex와 Patrycja가 시장에서 Patrycja의 어머니께 드릴 선물을 고른다",
+ "scene": "{name}와 Patrycja가 시장에서 Patrycja의 어머니께 드릴 선물을 고른다",
  "speakers": {
   "A": "{name}",
   "B": "Patrycja"

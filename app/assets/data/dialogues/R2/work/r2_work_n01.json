@@ -5,7 +5,7 @@
  "kind": "long",
  "title": "새 동료",
  "emoji": "💼",
- "scene": "Alex가 새로 온 동료 Beata의 일을 칭찬하며 가까워진다",
+ "scene": "{name}가 새로 온 동료 Beata의 일을 칭찬하며 가까워진다",
  "speakers": {
   "A": "{name}",
   "B": "Beata"

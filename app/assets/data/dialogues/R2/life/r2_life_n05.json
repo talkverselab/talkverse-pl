@@ -5,7 +5,7 @@
  "kind": "long",
  "title": "잘못 나온 음식",
  "emoji": "🏠",
- "scene": "식당에서 주문과 다른 음식이 나와 Alex가 직원 Hanna에게 말한다",
+ "scene": "식당에서 주문과 다른 음식이 나와 {name}가 직원 Hanna에게 말한다",
  "speakers": {
   "A": "{name}",
   "B": "Hanna"

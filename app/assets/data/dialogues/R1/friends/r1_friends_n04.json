@@ -5,7 +5,7 @@
  "kind": "short",
  "title": "처음 얼굴을 본 날",
  "emoji": "🤝",
- "scene": "통화만 하던 Alex와 Hania가 약속 장소에서 처음 마주 본다",
+ "scene": "통화만 하던 {name}와 Hania가 약속 장소에서 처음 마주 본다",
  "speakers": {
   "A": "{name}",
   "B": "Hania"
@@ -31,7 +31,7 @@
    "speaker": "A",
    "es": "Hania? Hej, to {name}.",
    "rd": "하니아? 헤이, 토 {name}.",
-   "ko": "하니아? 안녕, 나 Alex야.",
+   "ko": "하니아? 안녕, 나 {name}야.",
    "note": "",
    "tags": [],
    "twist": false,

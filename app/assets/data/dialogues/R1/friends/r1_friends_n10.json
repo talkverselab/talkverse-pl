@@ -5,7 +5,7 @@
  "kind": "short",
  "title": "발음 한 번만 더",
  "emoji": "🤝",
- "scene": "Zosia가 Alex의 폴란드어 발음을 가까이서 고쳐 준다",
+ "scene": "Zosia가 {name}의 폴란드어 발음을 가까이서 고쳐 준다",
  "speakers": {
   "A": "{name}",
   "B": "Zosia"

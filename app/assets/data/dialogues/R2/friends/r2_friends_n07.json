@@ -5,7 +5,7 @@
  "kind": "long",
  "title": "소개해 줄 사람이 있어",
  "emoji": "🤝",
- "scene": "친구 Wojtek가 Alex에게 누군가를 소개해 주겠다고 한다",
+ "scene": "친구 Wojtek가 {name}에게 누군가를 소개해 주겠다고 한다",
  "speakers": {
   "A": "{name}",
   "B": "Wojtek"

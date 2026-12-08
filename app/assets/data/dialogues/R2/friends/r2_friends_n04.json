@@ -5,7 +5,7 @@
  "kind": "long",
  "title": "뭐라고 소개할까",
  "emoji": "🤝",
- "scene": "Paulina의 친구들을 만나러 가는 길, Alex와 Paulina가 서로를 뭐라고 소개할지 이야기한다",
+ "scene": "Paulina의 친구들을 만나러 가는 길, {name}와 Paulina가 서로를 뭐라고 소개할지 이야기한다",
  "speakers": {
   "A": "{name}",
   "B": "Paulina"
@@ -84,7 +84,7 @@
    "speaker": "B",
    "es": "Po prostu. „To jest {name}”.",
    "rd": "포 프로스투. 토 예스트 {name}.",
-   "ko": "그냥. 「이쪽은 Alex야.」",
+   "ko": "그냥. 「이쪽은 {name}야.」",
    "note": "",
    "tags": [],
    "twist": false,

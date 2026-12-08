@@ -5,7 +5,7 @@
  "kind": "short",
  "title": "같은 방향",
  "emoji": "🧳",
- "scene": "Alex가 길을 물은 Ania와 같은 방향이라 잠깐 함께 걷는다",
+ "scene": "{name}가 길을 물은 Ania와 같은 방향이라 잠깐 함께 걷는다",
  "speakers": {
   "A": "{name}",
   "B": "Ania"

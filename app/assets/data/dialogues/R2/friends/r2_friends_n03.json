@@ -5,7 +5,7 @@
  "kind": "long",
  "title": "먼저 사과하기",
  "emoji": "🤝",
- "scene": "어제 다툰 뒤 Alex가 먼저 Sylwia를 찾아가 사과한다",
+ "scene": "어제 다툰 뒤 {name}가 먼저 Sylwia를 찾아가 사과한다",
  "speakers": {
   "A": "{name}",
   "B": "Sylwia"

@@ -5,7 +5,7 @@
  "kind": "short",
  "title": "저녁 뭐 먹지",
  "emoji": "🤝",
- "scene": "Alex와 Lena가 저녁에 뭘 먹을지 정한다",
+ "scene": "{name}와 Lena가 저녁에 뭘 먹을지 정한다",
  "speakers": {
   "A": "{name}",
   "B": "Lena"

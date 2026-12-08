@@ -5,7 +5,7 @@
  "kind": "short",
  "title": "토요일에 시간 돼?",
  "emoji": "🤝",
- "scene": "Alex가 Maja에게 주말에 커피 마시자고 처음 말을 꺼낸다",
+ "scene": "{name}가 Maja에게 주말에 커피 마시자고 처음 말을 꺼낸다",
  "speakers": {
   "A": "{name}",
   "B": "Maja"

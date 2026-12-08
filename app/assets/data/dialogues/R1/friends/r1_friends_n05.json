@@ -5,7 +5,7 @@
  "kind": "short",
  "title": "오늘 좀 달라 보여",
  "emoji": "🤝",
- "scene": "만나자마자 Alex와 Filip이 서로 차림을 칭찬한다",
+ "scene": "만나자마자 {name}와 Filip이 서로 차림을 칭찬한다",
  "speakers": {
   "A": "{name}",
   "B": "Filip"

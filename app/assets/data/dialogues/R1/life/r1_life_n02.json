@@ -5,7 +5,7 @@
  "kind": "short",
  "title": "카페 옆자리",
  "emoji": "🏠",
- "scene": "카페에서 옆자리에 앉은 Julia가 Alex에게 충전기를 빌려 달라고 말을 건다",
+ "scene": "카페에서 옆자리에 앉은 Julia가 {name}에게 충전기를 빌려 달라고 말을 건다",
  "speakers": {
   "A": "{name}",
   "B": "Julia"

@@ -5,7 +5,7 @@
  "kind": "long",
  "title": "그 사진 속 사람",
  "emoji": "🤝",
- "scene": "Daria가 올린 사진에 낯선 사람이 있어 Alex가 은근히 묻는다",
+ "scene": "Daria가 올린 사진에 낯선 사람이 있어 {name}가 은근히 묻는다",
  "speakers": {
   "A": "{name}",
   "B": "Daria"

@@ -5,7 +5,7 @@
  "kind": "long",
  "title": "사진 찍어 줄게",
  "emoji": "🤝",
- "scene": "공원에서 Nikola가 Alex의 사진을 찍어 주며 자세를 잡아 준다",
+ "scene": "공원에서 Nikola가 {name}의 사진을 찍어 주며 자세를 잡아 준다",
  "speakers": {
   "A": "{name}",
   "B": "Nikola"

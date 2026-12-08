@@ -5,7 +5,7 @@
  "kind": "short",
  "title": "작은 선물",
  "emoji": "💘",
- "scene": "Weronika의 생일에 Alex가 작은 선물을 건넨다",
+ "scene": "Weronika의 생일에 {name}가 작은 선물을 건넨다",
  "speakers": {
   "A": "{name}",
   "B": "Weronika"

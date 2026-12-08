@@ -5,7 +5,7 @@
  "kind": "long",
  "title": "시험 전날 도서관",
  "emoji": "📚",
- "scene": "시험 전날 도서관에서 같이 공부하던 Alex와 Marcelina의 쉬는 시간",
+ "scene": "시험 전날 도서관에서 같이 공부하던 {name}와 Marcelina의 쉬는 시간",
  "speakers": {
   "A": "{name}",
   "B": "Marcelina"

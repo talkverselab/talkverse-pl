@@ -5,7 +5,7 @@
  "kind": "long",
  "title": "이어폰 한쪽",
  "emoji": "🧳",
- "scene": "기차 안에서 Alex와 Oliwia가 이어폰을 한쪽씩 나눠 끼고 음악을 듣는다",
+ "scene": "기차 안에서 {name}와 Oliwia가 이어폰을 한쪽씩 나눠 끼고 음악을 듣는다",
  "speakers": {
   "A": "{name}",
   "B": "Oliwia"

@@ -5,7 +5,7 @@
  "kind": "long",
  "title": "한 치수 큰 걸로",
  "emoji": "🏠",
- "scene": "Alex가 옷가게 직원 Ela에게 스웨터 치수를 바꿔 달라고 한다",
+ "scene": "{name}가 옷가게 직원 Ela에게 스웨터 치수를 바꿔 달라고 한다",
  "speakers": {
   "A": "{name}",
   "B": "Ela"

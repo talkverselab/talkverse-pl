@@ -5,7 +5,7 @@
  "kind": "long",
  "title": "말할까 말까",
  "emoji": "💘",
- "scene": "저녁 강변을 걷던 Alex가 Kinga에게 좋아한다는 말을 망설이다 결국 한다",
+ "scene": "저녁 강변을 걷던 {name}가 Kinga에게 좋아한다는 말을 망설이다 결국 한다",
  "speakers": {
   "A": "{name}",
   "B": "Kinga"

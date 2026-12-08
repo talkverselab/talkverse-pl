@@ -5,7 +5,7 @@
  "kind": "long",
  "title": "우리 무슨 사이야?",
  "emoji": "💘",
- "scene": "몇 주째 만나는 Alex와 Mateusz가 사귀는 사이인지 확인한다",
+ "scene": "몇 주째 만나는 {name}와 Mateusz가 사귀는 사이인지 확인한다",
  "speakers": {
   "A": "{name}",
   "B": "Mateusz"

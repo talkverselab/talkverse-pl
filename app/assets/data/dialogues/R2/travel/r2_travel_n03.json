@@ -5,7 +5,7 @@
  "kind": "long",
  "title": "발표를 망친 날",
  "emoji": "🧳",
- "scene": "발표를 망친 Alex를 Klaudia가 위로한다",
+ "scene": "발표를 망친 {name}를 Klaudia가 위로한다",
  "speakers": {
   "A": "{name}",
   "B": "Klaudia"

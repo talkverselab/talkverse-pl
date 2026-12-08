@@ -5,7 +5,7 @@
  "kind": "long",
  "title": "늘 같은 걸로요?",
  "emoji": "🏠",
- "scene": "단골 카페 직원 Milena가 Alex의 주문을 외우고 있다",
+ "scene": "단골 카페 직원 Milena가 {name}의 주문을 외우고 있다",
  "speakers": {
   "A": "{name}",
   "B": "Milena"

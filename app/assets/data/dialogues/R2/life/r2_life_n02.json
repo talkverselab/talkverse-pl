@@ -5,7 +5,7 @@
  "kind": "long",
  "title": "어느 쪽이 나아?",
  "emoji": "🏠",
- "scene": "옷가게에서 Iza가 Alex의 셔츠를 골라 준다",
+ "scene": "옷가게에서 Iza가 {name}의 셔츠를 골라 준다",
  "speakers": {
   "A": "{name}",
   "B": "Iza"

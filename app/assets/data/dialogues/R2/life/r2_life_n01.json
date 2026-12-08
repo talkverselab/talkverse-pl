@@ -5,7 +5,7 @@
  "kind": "long",
  "title": "내가 해 줄게",
  "emoji": "🏠",
- "scene": "Alex가 저녁을 해 주겠다고 Emilia를 집에 초대한다",
+ "scene": "{name}가 저녁을 해 주겠다고 Emilia를 집에 초대한다",
  "speakers": {
   "A": "{name}",
   "B": "Emilia"

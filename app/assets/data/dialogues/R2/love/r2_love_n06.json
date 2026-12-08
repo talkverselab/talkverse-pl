@@ -5,7 +5,7 @@
  "kind": "long",
  "title": "너 요즘 달라졌어",
  "emoji": "💘",
- "scene": "친구 Justyna가 Alex에게 애인이 생겼냐고 캐묻는다",
+ "scene": "친구 Justyna가 {name}에게 애인이 생겼냐고 캐묻는다",
  "speakers": {
   "A": "{name}",
   "B": "Justyna"

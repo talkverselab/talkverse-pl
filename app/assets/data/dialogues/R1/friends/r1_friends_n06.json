@@ -5,7 +5,7 @@
  "kind": "short",
  "title": "연락이 늦은 이유",
  "emoji": "🤝",
- "scene": "하루 종일 연락이 없던 Karolina에게 Alex가 전화로 살짝 서운한 티를 낸다",
+ "scene": "하루 종일 연락이 없던 Karolina에게 {name}가 전화로 살짝 서운한 티를 낸다",
  "speakers": {
   "A": "{name}",
   "B": "Karolina"

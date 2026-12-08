@@ -5,7 +5,7 @@
  "kind": "long",
  "title": "잘 들어갔어?",
  "emoji": "💘",
- "scene": "첫 데이트를 마친 밤, 집에 도착한 Alex가 Marek에게 전화한다",
+ "scene": "첫 데이트를 마친 밤, 집에 도착한 {name}가 Marek에게 전화한다",
  "speakers": {
   "A": "{name}",
   "B": "Marek"

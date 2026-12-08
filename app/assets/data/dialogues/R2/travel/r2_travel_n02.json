@@ -5,7 +5,7 @@
  "kind": "long",
  "title": "산이 좋아, 바다가 좋아?",
  "emoji": "🧳",
- "scene": "Alex와 Szymon이 처음으로 주말 여행 갈 곳을 정한다",
+ "scene": "{name}와 Szymon이 처음으로 주말 여행 갈 곳을 정한다",
  "speakers": {
   "A": "{name}",
   "B": "Szymon"

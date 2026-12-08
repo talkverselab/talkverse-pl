@@ -5,7 +5,7 @@
  "kind": "long",
  "title": "빌려준 책",
  "emoji": "🤝",
- "scene": "Adam이 빌려준 책 안에서 Alex가 메모를 발견하고 이야기한다",
+ "scene": "Adam이 빌려준 책 안에서 {name}가 메모를 발견하고 이야기한다",
  "speakers": {
   "A": "{name}",
   "B": "Adam"

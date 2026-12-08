@@ -5,7 +5,7 @@
  "kind": "short",
  "title": "엘리베이터에서 만난 이웃",
  "emoji": "🏠",
- "scene": "Alex와 같은 건물에 사는 Marta가 엘리베이터에서 처음 인사한다",
+ "scene": "{name}와 같은 건물에 사는 Marta가 엘리베이터에서 처음 인사한다",
  "speakers": {
   "A": "{name}",
   "B": "Marta"
@@ -89,7 +89,7 @@
    "speaker": "A",
    "es": "Miło mi. Mam na imię {name}.",
    "rd": "미워 미. 맘 나 이미에 {name}.",
-   "ko": "반가워. 내 이름은 Alex야.",
+   "ko": "반가워. 내 이름은 {name}야.",
    "note": "Miło mi = 반가워(처음 인사할 때)",
    "tags": [],
    "twist": false,

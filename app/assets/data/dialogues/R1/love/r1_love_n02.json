@@ -5,7 +5,7 @@
  "kind": "short",
  "title": "다음에 또",
  "emoji": "💘",
- "scene": "헤어지면서 Alex가 Dawid에게 다음에 또 볼 수 있는지 묻는다",
+ "scene": "헤어지면서 {name}가 Dawid에게 다음에 또 볼 수 있는지 묻는다",
  "speakers": {
   "A": "{name}",
   "B": "Dawid"

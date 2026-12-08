@@ -5,7 +5,7 @@
  "kind": "short",
  "title": "집 앞에서",
  "emoji": "💘",
- "scene": "Alex가 Iga를 집 앞까지 데려다주고 헤어지기 직전 머뭇거린다",
+ "scene": "{name}가 Iga를 집 앞까지 데려다주고 헤어지기 직전 머뭇거린다",
  "speakers": {
   "A": "{name}",
   "B": "Iga"

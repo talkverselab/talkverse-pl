@@ -5,7 +5,7 @@
  "kind": "long",
  "title": "거기 진짜 맛있어",
  "emoji": "🏠",
- "scene": "Krzysiek가 단골 식당을 추천하고 Alex와 같이 가기로 한다",
+ "scene": "Krzysiek가 단골 식당을 추천하고 {name}와 같이 가기로 한다",
  "speakers": {
   "A": "{name}",
   "B": "Krzysiek"

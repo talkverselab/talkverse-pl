@@ -5,7 +5,7 @@
  "kind": "long",
  "title": "또 늦었네",
  "emoji": "🤝",
- "scene": "약속마다 늦는 Kuba에게 Alex가 서운함을 차분히 말한다",
+ "scene": "약속마다 늦는 Kuba에게 {name}가 서운함을 차분히 말한다",
  "speakers": {
   "A": "{name}",
   "B": "Kuba"

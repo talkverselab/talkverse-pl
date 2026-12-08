@@ -5,7 +5,7 @@
  "kind": "short",
  "title": "언어교류 앱 첫 통화",
  "emoji": "📚",
- "scene": "Alex와 언어교류 앱에서 처음 연결된 Ola가 음성 통화를 한다",
+ "scene": "{name}와 언어교류 앱에서 처음 연결된 Ola가 음성 통화를 한다",
  "speakers": {
   "A": "{name}",
   "B": "Ola"

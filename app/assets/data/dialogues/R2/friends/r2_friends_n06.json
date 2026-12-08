@@ -5,7 +5,7 @@
  "kind": "long",
  "title": "한동안 연락 없던 친구",
  "emoji": "🤝",
- "scene": "몇 달 연락이 끊겼던 친구 Gosia에게 Alex가 전화한다",
+ "scene": "몇 달 연락이 끊겼던 친구 Gosia에게 {name}가 전화한다",
  "speakers": {
   "A": "{name}",
   "B": "Gosia"
