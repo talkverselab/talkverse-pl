@@ -63,6 +63,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
     for (var i = 1; i < rows.length; i++) {
       final r = rows[i];
       if (r.length < 4) continue;
+      if (_kHidden.contains('${r[1]}'.toLowerCase())) continue;
       entries.add(WordEntry(rank: int.tryParse('${r[0]}') ?? 0, word: '${r[1]}', ko: '${r[2]}', region: '${r[3]}'.trim()));
     }
     final conv = <WordEntry>[];
@@ -70,6 +71,7 @@ class _WordFreqScreenState extends State<WordFreqScreen> {
       final j = json.decode(await rootBundle.loadString(assetPath('assets/data/freq/conv_words_pl.json'))) as Map<String, dynamic>;
       var n = 0;
       for (final w in (j['words'] as List).cast<Map<String, dynamic>>()) {
+        if (_kHidden.contains((w['word'] as String).toLowerCase())) continue;
         conv.add(WordEntry(rank: ++n, word: w['word'] as String, ko: (w['ko'] as String?) ?? '', region: 'C'));
       }
     } catch (_) {}
@@ -199,6 +201,9 @@ class _ModeButton extends StatelessWidget {
 }
 
 /// 한 단원 = 20어. 머리줄(단원 번호·순위 범위·구간) + 네모 타일 격자.
+/// 12+ 기준(_uk_common 10번)으로 화면에서 빼는 낱말 — 취함·클럽·성적 낱말·비속어·마약.
+const _kHidden = {'pijany', 'klub', 'seks', 'seksowny', 'cholera', 'narkotyk', 'tyłek'};
+
 class _UnitBlock extends StatelessWidget {
   final int index, cols;
   final List<WordEntry> words;
