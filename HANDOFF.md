@@ -165,3 +165,10 @@ _전체 다시 씀 2026-11-03, 상태 표 2026-11-06 갱신. 공통 절차 = `~/
 - **11-25 낮(uk 전달, 사용자 「그록도 짐프리 문법 베트남어 그리고 니꺼 빼고는 다 꺼」)**: pl 은 Grok 사용 금지(크롬 켜지 말 것, 언어별 자리 배정 없음) — 풀리면 uk 가 알림. pl Grok 크롬은 M4·PC 모두 꺼져 있음. 밀린 Grok 일 = 65편 밖 57편(원래 출시 뒤).
 - **11-25 낮 「데이팅앱」→「언어교류앱」(uk 전달, 사용자 — 12세 등급)**: 앱·서버 원고 한국어 2곳(scene: `r1_love_c2`·`r2_friends_c6`) + 작성 지침 `tools/prompts/dialogue_pl.md` 1곳 바꿈, 서버 원고 rev 14. 화면 글자·제목·ko·note·커리큘럼에는 없었음. 대사는 안 고침 — Grok 이 켜지면 볼 후보 2줄(uk 에 보냄): `r2_friends_c6` 1턴 「Słuchaj, wreszcie mam matcha!」, 12턴 「I co teraz? Już dałam serce Kubie.」. 작업 기록(data/review 의 옛 답·검수 글)은 그대로 둠.
 - **11-26(uk 전달, 사용자 「모든세션전달 그록 작업 중지」)**: Grok 작업 전부 중지 — 다시 시작은 사용자가 말할 때만. pl 은 이미 멈춰 있음(크롬·루프·대기열·예약 없음).
+
+## 12-08 저녁 — 찍기 전 공통 지적 반영, 빌드 15
+- 고친 것은 `~/talkverse/READY/pl.md` 「반영 2」에 적음(나=I, 레벨 L 표시, 이용권 혜택 문구, 내려받기 문구, 뜻풀이 10줄). 커밋 39575c1, 빌드 15 https://apps.talkverse.uk/PIaqQ/1050 , 서버 원고 rev 25, 뜻풀이 묶음 21개 다시 올림.
+- **남은 것 = 화면 찍기.** 줄 대기는 백그라운드 `~/talkverse/READY/shots/wait_turn.sh pl`(세션이 바뀌면 다시 돌린다). 차례가 오면:
+  `cd app && SHOT_DISPLAY=1 python3 tools/pane_shots.py F31F852B-262C-4F8C-9AF6-801243D48582 <출력폴더> integration_test/review_shots_test.dart`
+  → JPG(1600px 이하)로 `~/talkverse/READY/shots/pl/` + sheet_N.jpg + README.md → 시뮬레이터 끄기(`.lock/owner` 가 pl 일 때만) → `wait_turn.sh pl done` → uk 에 한 줄.
+- 실기기 확인은 아직 못 함(빌드 15 설치 후 영어 화면 낱말 목록에서 ja = I 확인).
