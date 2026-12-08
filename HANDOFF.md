@@ -172,3 +172,8 @@ _전체 다시 씀 2026-11-03, 상태 표 2026-11-06 갱신. 공통 절차 = `~/
   `cd app && SHOT_DISPLAY=1 python3 tools/pane_shots.py F31F852B-262C-4F8C-9AF6-801243D48582 <출력폴더> integration_test/review_shots_test.dart`
   → JPG(1600px 이하)로 `~/talkverse/READY/shots/pl/` + sheet_N.jpg + README.md → 시뮬레이터 끄기(`.lock/owner` 가 pl 일 때만) → `wait_turn.sh pl done` → uk 에 한 줄.
 - 실기기 확인은 아직 못 함(빌드 15 설치 후 영어 화면 낱말 목록에서 ja = I 확인).
+
+## 2026-12-08 밤 — 화면 리뷰 1차 반영(빌드 16), 2차 컷 대기
+- 1차 컷 36장 `~/talkverse/READY/shots/pl/`(빌드 15) → uk REVIEW.md 6가지 + 공지(20:20·22:40·22:50) 반영: 커밋 4acb62b·e21db3d, 빌드 16, 서버 원고 rev 26, 뜻풀이 묶음 21개 다시 올림. 내용은 `READY/pl.md` 「반영 3」.
+- 남은 것: 시뮬레이터 차례(`wait_turn.sh pl` 대기 중)가 오면 2차 컷 → 같은 폴더에 덮어쓰기(모음판에 컷 번호) → 시뮬레이터 끄고 `wait_turn.sh pl done` → uk 에 한 줄. iPhone Duo 는 꺼져 있으면 먼저 켜야 한다(`xcrun simctl boot`), 변환은 `/usr/bin/python3`(PIL 있음).
+- 장면 설명 다시 옮긴 작업 파일 `app/data/i18n/scene_you/`(커밋 안 함, 지워도 됨).
