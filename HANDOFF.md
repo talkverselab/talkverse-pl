@@ -5,8 +5,9 @@ _전체 다시 씀 2026-11-03, 상태 표 2026-11-06 갱신. 공통 절차 = `~/
 
 ## ★ 지금 상태 (2026-12-10, 세션 닫음 — uk: 화면 리뷰 끝난 세션은 일단 닫기, 사용자 지시)
 다시 열기 `~/logs/rc/start_pl_lab.sh`. 열면 `~/talkverse/CHANGES.md`·`NOTICES.md` 먼저.
-- **최종 빌드 19**(Android) https://apps.talkverse.uk/PIaqQ/1223 — 커밋 6d8c31a, PC 백업 `polish_universe-latest.apk`·`-b19.apk`, `~/talkverse/BUILD_DONE.tsv` 기록. **서버 원고 rev 29**, 뜻풀이 묶음 21개 언어 12-10 다시 올림.
+- **최종 빌드 20**(Android) https://apps.talkverse.uk/PIaqQ/1240 — 커밋 40eaad0, PC 백업 `polish_universe-latest.apk`·`-b20.apk`, `~/talkverse/BUILD_DONE.tsv` 기록. **서버 원고 rev 30**, 뜻풀이 묶음 21개 언어 12-10 다시 올림.
 - **화면 리뷰 통과**(uk 2차, `~/talkverse/READY/shots/pl/REVIEW.md`, 컷은 빌드 17 기준 + 로그인 ko 한 장은 빌드 19 코드로 다시). 점검표 `~/talkverse/READY/pl.md`.
+- 빌드 20 에 더 들어간 것(uk 12-10 둘째 확인): 로그인 동의 문구·약관 링크를 버튼 바로 밑으로(영어 화면에서 링크가 스크롤 아래로 밀려 있었음), 문법 예문 머리 「회화N · 제목」을 화면 언어로, 글자 설명 시트의 예시 낱말 뜻(16개는 `word_fix.json` 에 추가)을 화면 언어로·「한글 표기」 줄은 한국어 화면에서만. 문법·언어감각·글자 설명 본문은 21개 언어 다 있음(한글 독음 rd 는 한국어 화면에서만 보임).
 - 빌드 18 → 19 에 들어간 것: 언어감각 이름 S1~S10 되돌림(uk 정정), 로그인 화면 동의 문구 + 이용약관·개인정보처리방침 링크(NOTICES 12-10 00:00), 접미사 owi 뜻 20개 언어 바로잡음.
 - 닫기 전 확인(uk 12-10): 이용권 창은 열 때 상품을 받고(이미 받았으면 건너뜀) 스토어 확인 5초+10초 제한·「다시 시도/닫기」 있음 / 아래 탭 이름은 `tr()` 로 영어 화면에서 Home·Study… 확인 / 화면 언어를 바꿔도 내려받기 화면이 다시 안 나옴(`SyncScreen.passed`, 4acb62b).
 - **다시 열면 할 일**: ① 실제 기기 확인(한 번도 안 함) ② 사용자 답 기다리는 것: 「jestem gorący」 장면을 12+ 에서 뺄지.
