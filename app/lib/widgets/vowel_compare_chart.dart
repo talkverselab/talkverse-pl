@@ -33,8 +33,11 @@ class VowelCompareChart extends StatelessWidget {
         Row(
           children: [
             _legendDot(AppColors.beni, tr('폴란드어')),
-            const SizedBox(width: 12),
-            _legendDot(AppColors.ai, tr('한국어')),
+            // 한국어 모음 점은 한국어 화면에서만(uk 12-10)
+            if (UiLang.code == 'ko') ...[
+              const SizedBox(width: 12),
+              _legendDot(AppColors.ai, tr('한국어')),
+            ],
           ],
         ),
         const SizedBox(height: 4),
@@ -102,7 +105,7 @@ class _TrapezoidPainter extends CustomPainter {
 
     // 폴란드어 ↔ 한국어 연결 점선
     final pl = _map(data.pl.x, data.pl.y, size);
-    for (final e in data.ko) {
+    for (final e in (UiLang.code == 'ko' ? data.ko : const <Never>[])) {
       final p = _map(e.x, e.y, size);
       _dashedLine(canvas, pl, p,
           Paint()
@@ -111,7 +114,7 @@ class _TrapezoidPainter extends CustomPainter {
     }
 
     // 한국어 점 (파랑)
-    for (final e in data.ko) {
+    for (final e in (UiLang.code == 'ko' ? data.ko : const <Never>[])) {
       final p = _map(e.x, e.y, size);
       canvas.drawCircle(p, 5, Paint()..color = AppColors.ai);
       _pointLabel(canvas, size, p, '${e.ipa} ${e.label}', AppColors.ai);

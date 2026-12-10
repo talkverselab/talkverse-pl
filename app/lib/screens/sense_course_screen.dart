@@ -312,8 +312,8 @@ class _Point extends StatelessWidget {
                       style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: AppColors.sumi, height: 1.35)),
                   if (s['rd'] != null)
                     KoReadingText(s['rd'] as String, style: const TextStyle(fontSize: 11.5, color: AppColors.sumiLight)),
-                  Text(s['ko'] as String,
-                      style: const TextStyle(fontSize: 13, color: AppColors.ai, fontWeight: FontWeight.w600)),
+                  Text.rich(TextSpan(style: const TextStyle(fontSize: 13, color: AppColors.ai, fontWeight: FontWeight.w600),
+                      children: markedSpans(s['ko'] as String, const TextStyle(fontSize: 13, color: AppColors.ai, fontWeight: FontWeight.w600)))),
                 ]),
               ),
               IconButton(
@@ -368,11 +368,14 @@ class _Memorize extends StatelessWidget {
     const koStyle = TextStyle(fontSize: 14, color: AppColors.sumi, height: 1.45);
     return Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
       LessonVideo(url: video),
+      // 영상 자막은 한국어로 박혀 있다 — 사용자 결정 전까지 다른 화면 언어에는 한 줄 안내(uk 12-10)
+      if (UiLang.code != 'ko' && video.isNotEmpty)
+        Padding(padding: const EdgeInsets.only(top: 6), child: Text(tr('영상 자막은 한국어예요'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 11.5, color: AppColors.sumiLight))),
       const SizedBox(height: 12),
       Container(
         padding: const EdgeInsets.all(12),
         decoration: BoxDecoration(color: AppColors.washiDeep, borderRadius: BorderRadius.circular(10)),
-        child: Text('💡 ${lesson['note'] ?? ''}', style: const TextStyle(fontSize: 13.5, fontWeight: FontWeight.w700, color: AppColors.sumi, height: 1.45)),
+        child: Text('💡 ${tr('${lesson['note'] ?? ''}')}', style: const TextStyle(fontSize: 13.5, fontWeight: FontWeight.w700, color: AppColors.sumi, height: 1.45)),
       ),
       const SizedBox(height: 6),
       for (var i = 0; i < sentences.length; i++)
@@ -407,7 +410,7 @@ class _Memorize extends StatelessWidget {
         for (final f in (lesson['footnotes'] as List).cast<String>())
           Padding(
             padding: const EdgeInsets.only(top: 3),
-            child: Text('· $f', style: const TextStyle(fontSize: 11.5, color: AppColors.sumiLight, height: 1.45)),
+            child: Text('· ${tr(f)}', style: const TextStyle(fontSize: 11.5, color: AppColors.sumiLight, height: 1.45)),
           ),
       ],
     ]);

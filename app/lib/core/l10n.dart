@@ -25,8 +25,13 @@ String trf(String template, List<Object?> args) {
   for (var i = 0; i < args.length; i++) {
     s = s.replaceAll('{$i}', '${args[i]}');
   }
-  return s;
+  return UiLang.code == 'en' ? _enCount(s) : s;
 }
+
+/// 영어 화면의 수 맞춤: 「1 episodes」→「1 episode」, 「every 1 month」→「every month」(리뷰 공통 지적).
+String _enCount(String s) => s
+    .replaceAllMapped(RegExp(r'\bevery 1 (month|year|week|day)\b'), (m) => 'every ${m[1]}')
+    .replaceAllMapped(RegExp(r'(?<![\d.,])\b1 (episode|session|day|sentence|item|month|card|word|pattern|example|turn|minute|hour|stage|lesson)s\b'), (m) => '1 ${m[1]}');
 
 /// 계정·결제 화면 문구(한자앱에서 옮긴 ko/en 쌍) — 한국어면 ko, 번역 묶음에 있으면 그 번역, 없으면 en.
 String tk(String ko, String en) {

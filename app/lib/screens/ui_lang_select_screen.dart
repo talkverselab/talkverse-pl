@@ -26,7 +26,7 @@ class _UiLangSelectScreenState extends State<UiLangSelectScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: AppColors.washi,
-      appBar: widget.first ? null : AppBar(title: const Text('화면 언어')),
+      appBar: widget.first ? null : AppBar(title: Text(UiLang.tr('화면 언어'))),
       body: SafeArea(
         child: Column(
           children: [
