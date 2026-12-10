@@ -5,8 +5,10 @@ _전체 다시 씀 2026-11-03, 상태 표 2026-11-06 갱신. 공통 절차 = `~/
 
 ## ★ 지금 상태 (2026-12-10, 세션 닫음 — uk: 화면 리뷰 끝난 세션은 일단 닫기, 사용자 지시)
 다시 열기 `~/logs/rc/start_pl_lab.sh`. 열면 `~/talkverse/CHANGES.md`·`NOTICES.md` 먼저.
-- **최종 빌드 21**(Android) https://apps.talkverse.uk/PIaqQ/1245 — 커밋 b700a68, PC 백업 `polish_universe-latest.apk`·`-b21.apk`, `~/talkverse/BUILD_DONE.tsv` 기록. **서버 원고 rev 31**, 뜻풀이 묶음 21개 언어 12-10 다시 올림.
+- **최종 빌드 23**(Android) https://apps.talkverse.uk/PIaqQ/1316, PC 백업 `polish_universe-latest.apk`·`-b23.apk`(빌드 22 는 PC 가 꺼져 백업 없음), `~/talkverse/BUILD_DONE.tsv` 기록. **서버 원고 rev 32**, 뜻풀이 묶음 21개 언어 12-10 다시 올림.
 - **화면 리뷰 통과**(uk 2차, `~/talkverse/READY/shots/pl/REVIEW.md`, 컷은 빌드 17 기준 + 로그인 ko 한 장은 빌드 19 코드로 다시). 점검표 `~/talkverse/READY/pl.md`.
+- 빌드 22·23(uk 12-10 영어 화면 네 곳, `READY/EN_SCREEN_CHECK.md`): 언어감각 💡 설명·뜻 줄·각주를 tr() 로, 영상 아래 「자막은 한국어」 안내(한국어 화면 제외), 모음 그림의 한국어 점·범례·「vs 한국어」 제목과 「한」 독음 단추는 한국어 화면에서만, 영어 「1 episodes」→「1 episode」·「every 1 month」→「every month」(`l10n.dart` `_enCount`), 화면 언어 제목 번역. 어근·접사 메뉴는 없음. 컷 `READY/shots/pl/en_check/`, 확인용 시험 `integration_test/en_check_test.dart`.
+  - 사용자 결정 남음: 언어감각 영상에 한국어 자막이 박혀 있음(안내 한 줄만 넣음). 모음 그림 내용(폴란드어 vs 한국어 비교) 자체는 손대지 않음.
 - 빌드 21 에 더 들어간 것(uk 12-10 셋째, NOTICES 10:55): 토크버스 커리큘럼 단계 설명 4개·단계 이름 1~10단계를 21개 언어로(`curriculum_pl.json` desc 는 뜻풀이 검사가 안 읽는 파일 — 설명을 바꾸면 `extra.json` 에도 넣을 것). 로그인 en·커리큘럼 en 컷으로 확인(`READY/shots/pl/` 32·37).
 - 빌드 20 에 더 들어간 것(uk 12-10 둘째 확인): 로그인 동의 문구·약관 링크를 버튼 바로 밑으로(영어 화면에서 링크가 스크롤 아래로 밀려 있었음), 문법 예문 머리 「회화N · 제목」을 화면 언어로, 글자 설명 시트의 예시 낱말 뜻(16개는 `word_fix.json` 에 추가)을 화면 언어로·「한글 표기」 줄은 한국어 화면에서만. 문법·언어감각·글자 설명 본문은 21개 언어 다 있음(한글 독음 rd 는 한국어 화면에서만 보임).
 - 빌드 18 → 19 에 들어간 것: 언어감각 이름 S1~S10 되돌림(uk 정정), 로그인 화면 동의 문구 + 이용약관·개인정보처리방침 링크(NOTICES 12-10 00:00), 접미사 owi 뜻 20개 언어 바로잡음.
