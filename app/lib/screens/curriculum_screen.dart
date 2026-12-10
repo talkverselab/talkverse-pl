@@ -191,7 +191,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
             Expanded(
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Text(_svc.stageMode ? tr(_svc.levelTitle(lv)) : tr(DialogueService.levelKo[lv] ?? lv), style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.sumi)),
-                if (_svc.levelDesc(lv).isNotEmpty) Text(_svc.levelDesc(lv), style: const TextStyle(fontSize: 12, color: AppColors.sumiLight)),
+                if (_svc.levelDesc(lv).isNotEmpty) Text(tr(_svc.levelDesc(lv)), style: const TextStyle(fontSize: 12, color: AppColors.sumiLight)),
                 Text(
                   trf('{0}편 · 통과 {1}', [_svc.levelList(lv).length, _svc.levelList(lv).where((d) => _st.passedDialogues.contains(d.id)).length]),
                   style: const TextStyle(fontSize: 12, color: AppColors.gualdaDeep),
