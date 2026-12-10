@@ -76,7 +76,7 @@ class _LoginScreenState extends State<LoginScreen> {
             child: ConstrainedBox(
               constraints: const BoxConstraints(maxWidth: 420),
               child: ListView(
-                padding: const EdgeInsets.fromLTRB(24, 32, 24, 24),
+                padding: const EdgeInsets.fromLTRB(24, 20, 24, 24),
                 shrinkWrap: true,
                 children: [
                   Text(tk('Talkverse 계정', 'Talkverse account'),
@@ -88,7 +88,7 @@ class _LoginScreenState extends State<LoginScreen> {
                     textAlign: TextAlign.center,
                     style: const TextStyle(fontSize: 14, color: AppColors.tintaLight, height: 1.5),
                   ),
-                  const SizedBox(height: 28),
+                  const SizedBox(height: 20),
                   if (providers == null)
                     const Center(child: Padding(padding: EdgeInsets.all(24), child: CircularProgressIndicator()))
                   else
@@ -98,6 +98,9 @@ class _LoginScreenState extends State<LoginScreen> {
                     const SizedBox(height: 8),
                     Text(error!, textAlign: TextAlign.center, style: const TextStyle(color: Colors.redAccent, fontSize: 13)),
                   ],
+                  // 심사: 로그인 동의 문구 + 이용약관·개인정보처리방침(NOTICES 12-10 00:00) — 버튼 바로 밑에 둬서 스크롤 없이 보이게
+                  const SizedBox(height: 6),
+                  LegalLinks(lead: tr('로그인하면 이용약관에 동의하고, 개인정보처리방침에 따른 정보(이메일·이름·계정 ID) 수집에 동의하는 것으로 봅니다.')),
                   // 이메일 로그인 — App Store 심사자용 데모 계정 등 서버가 허용한 계정만(사용자 지시 2026-11-02). 항상 작게 둔다.
                   const SizedBox(height: 18),
                   Center(
@@ -113,9 +116,6 @@ class _LoginScreenState extends State<LoginScreen> {
                     const SizedBox(height: 10),
                     FilledButton(onPressed: busy != null ? null : _goEmail, child: Text(tk('로그인', 'Sign in'))),
                   ],
-                  // 심사: 로그인 동의 문구 + 이용약관·개인정보처리방침(NOTICES 12-10 00:00)
-                  const SizedBox(height: 22),
-                  LegalLinks(lead: tr('로그인하면 이용약관에 동의하고, 개인정보처리방침에 따른 정보(이메일·이름·계정 ID) 수집에 동의하는 것으로 봅니다.')),
                 ],
               ),
             ),

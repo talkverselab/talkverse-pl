@@ -99,9 +99,9 @@ class _LetterSoundSheetState extends State<LetterSoundSheet> {
                     children: [
                       Text('IPA [${s.ipa}]', style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: AppColors.sumi)),
                       const SizedBox(height: 4),
-                      Text('${s.example} · ${s.exampleKo}',
+                      Text('${s.example} · ${UiLang.trWord(s.exampleKo, s.example)}',
                           style: TextStyle(fontSize: 15, fontWeight: FontWeight.w700, color: color)),
-                      Text(trf('한글 표기 {0}', [s.rd]), style: const TextStyle(fontSize: 12, color: AppColors.sumiLight)),
+                      if (UiLang.code == 'ko') Text(trf('한글 표기 {0}', [s.rd]), style: const TextStyle(fontSize: 12, color: AppColors.sumiLight)),
                     ],
                   ),
                 ),

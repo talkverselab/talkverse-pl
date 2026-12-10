@@ -187,7 +187,7 @@ class _PatternCard extends StatelessWidget {
               style: const TextStyle(
                   fontSize: 20, fontWeight: FontWeight.w900, color: AppColors.rojoDeep)),
           if ((p['label'] as String? ?? '').isNotEmpty)
-            Text(p['label'] as String,
+            Text(_label(p['label'] as String),
                 style: const TextStyle(
                     fontSize: 13, fontWeight: FontWeight.w700, color: AppColors.tinta)),
           if (expl != null && expl.isNotEmpty) ...[
@@ -234,4 +234,11 @@ class _PatternCard extends StatelessWidget {
       ),
     );
   }
+}
+
+/// 예문 머리 「회화3 · 카페」를 화면 언어로 — 번호는 두고 「회화 {0}」 틀과 편 제목을 따로 옮긴다.
+String _label(String ko) {
+  final m = RegExp(r'^회화(\d+) · (.+)$').firstMatch(ko);
+  if (m == null) return tr(ko);
+  return '${trf('회화 {0}', [m[1]])} · ${tr(m[2]!)}';
 }
