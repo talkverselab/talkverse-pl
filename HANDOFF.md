@@ -5,14 +5,16 @@ _전체 다시 씀 2026-11-03, 상태 표 2026-11-06 갱신. 공통 절차 = `~/
 
 ## ★ 지금 상태 (2026-12-10, 세션 닫음 — uk: 화면 리뷰 끝난 세션은 일단 닫기, 사용자 지시)
 다시 열기 `~/logs/rc/start_pl_lab.sh`. 열면 `~/talkverse/CHANGES.md`·`NOTICES.md` 먼저.
-- **최종 빌드 18**(Android) https://apps.talkverse.uk/PIaqQ/1167 — 커밋 3bebfc1, PC 백업 `polish_universe-latest.apk`·`-b18.apk`, `~/talkverse/BUILD_DONE.tsv` 기록. **서버 원고 rev 28**, 뜻풀이 묶음 21개 언어(`script/pl/i18n_content/`) 12-09 올림.
-- **화면 리뷰 통과**(uk 2차, `~/talkverse/READY/shots/pl/REVIEW.md`, 컷 41장·모음판 4장은 빌드 17 기준). 점검표 `~/talkverse/READY/pl.md`.
-- **빌드 18 뒤 커밋만 된 것**(0b9bd88, uk 정정): 언어감각 이름 S1~S10 으로 되돌림(목록 머리·이용권 혜택 「언어감각 익히기 S6부터」·무료 줄 「…언어감각 S5까지」). 빌드 18 은 아직 「1단계」로 나온다.
-- **다시 열면 할 일**: ① 빌드 19(`flutter build apk --release --build-number=19` → `bash tools/zealot_push.sh "…"` → PC 백업 → BUILD_DONE → `flutter clean`)로 위 S 이름 넣기 — 화면 다시 찍을 필요 없음(uk) ② 실제 기기 확인 아직 한 번도 안 함 ③ 사용자 답 기다리는 것: 「jestem gorący」 장면을 12+ 에서 뺄지.
-- **남은 작은 것**: 영어 「First meeting」(홈 카드)/「First Meeting」(학습 탭 머리) 대소문자. 「(접미) 그」(owi) 뜻은 영어만 고침, 다른 언어는 「that」 계열 그대로. 첫 실행 내려받기 화면은 시뮬레이터에서 못 찍음(그림이 이미 있어 넘어감).
+- **최종 빌드 19**(Android) https://apps.talkverse.uk/PIaqQ/1223 — 커밋 6d8c31a, PC 백업 `polish_universe-latest.apk`·`-b19.apk`, `~/talkverse/BUILD_DONE.tsv` 기록. **서버 원고 rev 29**, 뜻풀이 묶음 21개 언어 12-10 다시 올림.
+- **화면 리뷰 통과**(uk 2차, `~/talkverse/READY/shots/pl/REVIEW.md`, 컷은 빌드 17 기준 + 로그인 ko 한 장은 빌드 19 코드로 다시). 점검표 `~/talkverse/READY/pl.md`.
+- 빌드 18 → 19 에 들어간 것: 언어감각 이름 S1~S10 되돌림(uk 정정), 로그인 화면 동의 문구 + 이용약관·개인정보처리방침 링크(NOTICES 12-10 00:00), 접미사 owi 뜻 20개 언어 바로잡음.
+- 닫기 전 확인(uk 12-10): 이용권 창은 열 때 상품을 받고(이미 받았으면 건너뜀) 스토어 확인 5초+10초 제한·「다시 시도/닫기」 있음 / 아래 탭 이름은 `tr()` 로 영어 화면에서 Home·Study… 확인 / 화면 언어를 바꿔도 내려받기 화면이 다시 안 나옴(`SyncScreen.passed`, 4acb62b).
+- **다시 열면 할 일**: ① 실제 기기 확인(한 번도 안 함) ② 사용자 답 기다리는 것: 「jestem gorący」 장면을 12+ 에서 뺄지.
+- **남은 작은 것**: 영어 「First meeting」(홈 카드)/「First Meeting」(학습 탭 머리) 대소문자. 첫 실행 내려받기 화면은 시뮬레이터에서 못 찍음(그림이 이미 있어 넘어감). 화면 문구 틀 16개(개발용 로그 「…실패 {0}」·「{0}요일」)는 번역 없음 — 화면에 안 나옴.
+- **번역 상태(12-10)**: 뜻풀이 6,669문장·화면 문구 660줄 21개 언어 빈 곳 없음. 원어민 검수 없음.
 - **동음이의어 구조**(12-09): 한국어 뜻이 같은 다른 낱말은 `app/data/i18n/word_fix.json`(「낱말|뜻」 열쇠 20개 × 21언어) → `pack_content.py` 가 묶음 `c` 에 넣고 앱은 `UiLang.trWord(뜻, 낱말)`. 대조표·지적은 `app/data/i18n/hom_check/`(커밋 안 함, 버려도 됨).
 - **커밋 안 한 파일**(이 세션 것 아님·버려도 되는 작업 파일): `app/data/review/grok/first.txt`·`app/data/review/new/page/index.html`·iOS `Package.resolved` 둘(이전부터 있던 변경), `RELAY_from_hanja.md`, `app/data/i18n/gloss_fix/`·`scene_you/`·`hom_check/`(번역 작업 파일), `app/data/review/scenes/rejected/`, `data/review/art/cast_town_v1*`·`ref/`(그림 세션 것).
-- 빌드 산출물은 `flutter clean` 으로 지움. 시뮬레이터는 쓰지 않는 중(지금 켜진 iPhone Duo 는 tr 세션 차례).
+- 빌드 산출물은 `flutter clean` 으로 지움. 시뮬레이터는 쓰고 끔.
 
 _아래는 지난 기록._
 
