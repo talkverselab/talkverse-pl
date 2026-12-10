@@ -1069,5 +1069,28 @@
   "it": "Bassa",
   "nl": "Laag",
   "vi": "Thấp"
+ },
+ "📍 모음 위치": {
+  "en": "📍 Vowel position",
+  "ja": "📍 母音の位置",
+  "zh-Hant": "📍 母音位置",
+  "th": "📍 ตำแหน่งสระ",
+  "id": "📍 Posisi vokal",
+  "ms": "📍 Kedudukan vokal",
+  "fil": "📍 Posisyon ng patinig",
+  "my": "📍 သရ တည်နေရာ",
+  "km": "📍 ទីតាំងស្រៈ",
+  "lo": "📍 ຕຳແໜ່ງສະຫຼະ",
+  "hi": "📍 स्वर की स्थिति",
+  "uz": "📍 Unli o‘rni",
+  "kk": "📍 Дауысты дыбыс орны",
+  "mn": "📍 Эгшгийн байрлал",
+  "es": "📍 Posición de la vocal",
+  "pt": "📍 Posição da vogal",
+  "de": "📍 Vokalposition",
+  "fr": "📍 Position de la voyelle",
+  "it": "📍 Posizione della vocale",
+  "nl": "📍 Klinkerpositie",
+  "vi": "📍 Vị trí nguyên âm"
  }
 }

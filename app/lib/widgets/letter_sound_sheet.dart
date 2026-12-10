@@ -129,7 +129,7 @@ class _LetterSoundSheetState extends State<LetterSoundSheet> {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(tr('📍 모음 위치 — 폴란드어 vs 한국어'),
+                    Text(UiLang.code == 'ko' ? tr('📍 모음 위치 — 폴란드어 vs 한국어') : tr('📍 모음 위치'),
                         style: TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: color)),
                     const SizedBox(height: 10),
                     VowelCompareChart(data: vc),
