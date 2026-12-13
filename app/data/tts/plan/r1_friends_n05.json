@@ -1,0 +1,88 @@
+{
+ "ep": "r1_friends_n05",
+ "cast": {
+  "B": "kuba"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shy",
+     "Cześć. Ładnie dziś wyglądasz."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Dzięki, ty też. Nowa kurtka?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Tak, kupiłem ją wczoraj."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "neutral",
+      "Tak, kupiłam ją wczoraj."
+     ]
+    ]
+   }
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Pasuje ci ten kolor."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Naprawdę? Długo wybierałem."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "flustered",
+      "Naprawdę? Długo wybierałam."
+     ]
+    ]
+   }
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Dla mnie?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Może trochę."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Warto było."
+    ]
+   ]
+  }
+ }
+}

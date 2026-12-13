@@ -1,0 +1,104 @@
+{
+ "ep": "r2_work_n02",
+ "cast": {
+  "B": "marek"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "surprised",
+     "Też jeszcze siedzisz w pracy?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "Niestety. Szef czeka na ten raport."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Jest już ósma. Jadłeś coś?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "Tylko kanapkę w południe. Umieram z głodu."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Ja też. Może pójdziemy coś zjeść?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Teraz? A co z raportem?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Raport nie ucieknie."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Masz rację. Gdzie idziemy?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "Blisko jest mała włoska knajpka."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Tylko we dwoje?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "A widzisz tu jeszcze kogoś?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Nie. I bardzo mnie to cieszy."
+    ]
+   ]
+  }
+ }
+}

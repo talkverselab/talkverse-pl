@@ -1,0 +1,112 @@
+{
+ "ep": "r2_love_n02",
+ "cast": {
+  "B": "marek"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "gentle",
+     "Halo? Dotarłeś już do domu?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Właśnie wszedłem. A u ciebie?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shy",
+     "Ja też. Tak tylko sprawdzam."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Miło, że dzwonisz."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Super się dziś bawiłem."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "cheerful",
+      "Super się dziś bawiłam."
+     ]
+    ]
+   }
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "Ja też. Szkoda, że tak krótko."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Trzy godziny to dla ciebie krótko?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Z tobą tak. Nawet nie zauważyłem."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "To następnym razem posiedzimy dłużej."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "A kiedy ten następny raz?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "flustered",
+     "Jutro to nie za wcześnie?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Jutro jest idealnie."
+    ]
+   ]
+  }
+ }
+}

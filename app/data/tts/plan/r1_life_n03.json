@@ -1,0 +1,72 @@
+{
+ "ep": "r1_life_n03",
+ "cast": {
+  "B": "ola"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Cześć! To co zwykle?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Cześć. Pamiętasz mnie jeszcze?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "No jasne. Bułka z serem?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Tak. A co polecasz?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Spróbuj tego. Jest jeszcze ciepłe."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Świetnie pachnie. Biorę dwa."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Dwa? A drugie dla kogo?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Dla ciebie. Masz teraz przerwę?"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "ep": "r2_work_n01",
+ "cast": {
+  "B": "kasia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Widziałem twoją prezentację. Świetnie wyszła."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "cheerful",
+      "Widziałam twoją prezentację. Świetnie wyszła."
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Naprawdę? Strasznie się denerwowałam."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Nie było widać. Brzmiałaś bardzo spokojnie."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "To miłe. Jestem tu dopiero tydzień."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "I już wiesz tu więcej ode mnie."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Nie przesadzaj. Wciąż gubię się w biurze."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Mogę cię oprowadzić."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Serio? A gdzie tu jest najlepsza kawa?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "neutral",
+     "Nie u nas. Dwie ulice dalej."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "To dość daleko od biura."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "No właśnie. Idealnie na przerwę."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Dobra. Zaprowadź mnie tam jutro."
+    ]
+   ]
+  }
+ }
+}

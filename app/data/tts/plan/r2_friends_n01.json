@@ -1,0 +1,120 @@
+{
+ "ep": "r2_friends_n01",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Widziałem twoje zdjęcie z wyjazdu w góry."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "neutral",
+      "Widziałam twoje zdjęcie z wyjazdu w góry."
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "I jak? Ładne, co?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Ładne. A kto tam stoi obok ciebie?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "No tak. O to ci chodzi."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Po prostu pytam. Z ciekawości."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "To mój brat, ma na imię Piotrek."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Brat. No, rozumiem."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Byłeś zazdrosny?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "teasing",
+      "Byłaś zazdrosna?"
+     ]
+    ]
+   }
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Ja? Skąd. Może odrobinę."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "To miłe. Lubię, jak tak pytasz."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "To następnym razem jedź ze mną."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Czekałam, aż w końcu zaproponujesz."
+    ]
+   ]
+  }
+ }
+}

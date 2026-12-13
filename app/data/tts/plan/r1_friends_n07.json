@@ -1,0 +1,88 @@
+{
+ "ep": "r1_friends_n07",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Ale jestem głodny. A ty?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "neutral",
+      "Ale jestem głodna. A ty?"
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Bardzo. Na co masz ochotę?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "A może pierogi?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Znowu? Przecież jadłeś wczoraj."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "amused",
+      "Znowu? Przecież jadłaś wczoraj."
+     ]
+    ]
+   }
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "No bo są pyszne."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "gentle",
+     "Dobra, niech będzie."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "A potem film i lody?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "excited",
+     "O, teraz mówisz moim językiem."
+    ]
+   ]
+  }
+ }
+}

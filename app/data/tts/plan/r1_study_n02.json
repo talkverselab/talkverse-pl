@@ -1,0 +1,72 @@
+{
+ "ep": "r1_study_n02",
+ "cast": {
+  "B": "kuba"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Cześć. To miejsce jest wolne?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Tak, wolne. Siadaj."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shy",
+     "Dzięki. To mój pierwszy raz."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Ja też. Trochę się boję."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "To boimy się razem."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Dobry plan. Mam na imię Tomek."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "{name}. Miło cię poznać."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Zostań tu obok mnie, dobrze?"
+    ]
+   ]
+  }
+ }
+}

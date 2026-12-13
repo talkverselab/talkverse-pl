@@ -1,0 +1,112 @@
+{
+ "ep": "r2_love_n01",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "gentle",
+     "Jest tu ładnie wieczorem, nie?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Bardzo. Ale jesteś dziś taki cichy."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "worried",
+      "Bardzo. Ale jesteś dziś taka cicha."
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "shy",
+     "Bo chcę ci coś powiedzieć."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Brzmi poważnie. Słucham."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Nieważne. Może innym razem."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "O nie. Teraz musisz to powiedzieć."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Dobra. Lubię z tobą spędzać czas."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Ja z tobą też. I to wszystko?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "shy",
+     "Nie. Lubię cię. Bardziej niż trochę."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Długo na to czekałam."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "surprised",
+     "Serio? Czemu nic nie mówiłaś?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Chciałam to usłyszeć od ciebie."
+    ]
+   ]
+  }
+ }
+}

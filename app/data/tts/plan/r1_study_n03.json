@@ -1,0 +1,88 @@
+{
+ "ep": "r1_study_n03",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "surprised",
+     "Magda? To naprawdę ty?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "{name}! Ale niespodzianka!"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Dawno cię nie widziałem."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "cheerful",
+      "Dawno cię nie widziałam."
+     ]
+    ]
+   }
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "Rok? Nic się nie zmieniłeś, wyglądasz tak samo."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "gentle",
+      "Rok? Nic się nie zmieniłaś, wyglądasz tak samo."
+     ]
+    ]
+   }
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Ty też. Co tam czytasz?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Szukam jakiejś książki o miłości."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Pomogę ci poszukać."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Na to liczyłam."
+    ]
+   ]
+  }
+ }
+}

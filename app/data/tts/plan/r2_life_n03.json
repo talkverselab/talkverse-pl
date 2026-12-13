@@ -1,0 +1,136 @@
+{
+ "ep": "r2_life_n03",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Dzień dobry. Kupiłem u was wczoraj sweter."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "polite",
+      "Dzień dobry. Kupiłam u was wczoraj sweter."
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Dzień dobry. Coś nie pasuje?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "Jest za mały. Mogę go wymienić?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "Oczywiście. Ma pan paragon?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "polite",
+      "Oczywiście. Ma pani paragon?"
+     ]
+    ]
+   }
+  },
+  "5": {
+   "segs": [
+    [
+     "polite",
+     "Mam, proszę."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "polite",
+     "Dziękuję. Jaki rozmiar pan potrzebuje?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "polite",
+      "Dziękuję. Jaki rozmiar pani potrzebuje?"
+     ]
+    ]
+   }
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Poproszę o jeden większy."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "Mam już tylko zielony. Nie ma niebieskich."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "Zielony? Nie wiem, czy mi pasuje."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Proszę go przymierzyć. Moim zdaniem jest lepszy."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Naprawdę? No dobra, zaufam pani."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "Nie będzie pan żałował. Lustro jest tam."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "cheerful",
+      "Nie będzie pani żałowała. Lustro jest tam."
+     ]
+    ]
+   }
+  }
+ }
+}

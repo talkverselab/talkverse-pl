@@ -1,0 +1,112 @@
+{
+ "ep": "r2_study_n01",
+ "cast": {
+  "B": "kasia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "sad",
+     "Zróbmy przerwę. Głowa mi pęka."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "neutral",
+     "Tylko pięć minut, potem wracamy."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Ale jesteś surowa."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Ktoś musi. Ile stron ci zostało?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Czterdzieści. A tobie?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Dziesięć. Uczyłam się wczoraj."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "A ja wczoraj o tobie myślałem."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "shy",
+      "A ja wczoraj o tobie myślałam."
+     ]
+    ]
+   }
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Słucham?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "O twoich notatkach. Są świetne."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Aha. Już myślałam, że coś innego."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Powiem ci o tym po egzaminie."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "To ucz się szybciej. Jestem ciekawa."
+    ]
+   ]
+  }
+ }
+}

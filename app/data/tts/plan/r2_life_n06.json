@@ -1,0 +1,112 @@
+{
+ "ep": "r2_life_n06",
+ "cast": {
+  "B": "ola"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Cześć! Duża czarna, bez cukru, tak?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Skąd wiesz?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Zamawiasz to samo codziennie o ósmej."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Naprawdę jestem taki przewidywalny?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "flustered",
+      "Naprawdę jestem taka przewidywalna?"
+     ]
+    ]
+   }
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Trochę. Ale to miłe."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "To dzisiaj cię zaskoczę."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Tak? Co podać?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Kawę z mlekiem i coś słodkiego."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Coś się stało? Masz dobry dzień?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Jeszcze nie. Ale może być."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Od czego to zależy?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "Od tego, kiedy kończysz."
+    ]
+   ]
+  }
+ }
+}

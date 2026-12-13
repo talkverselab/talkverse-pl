@@ -1,0 +1,80 @@
+{
+ "ep": "r1_friends_n01",
+ "cast": {
+  "B": "kasia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Hej, nie masz parasola?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Nie mam. Zapomniałem go."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "flustered",
+      "Nie mam. Zapomniałam go."
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Chodź pod mój."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "Na pewno? Jest za mały."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "To stań trochę bliżej."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Tak jest dobrze?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "Jeszcze trochę."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Lubię taki deszcz."
+    ]
+   ]
+  }
+ }
+}

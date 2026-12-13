@@ -1,0 +1,120 @@
+{
+ "ep": "r2_friends_n04",
+ "cast": {
+  "B": "ola"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "gentle",
+     "Denerwujesz się tym spotkaniem?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Trochę. Jacy są twoi przyjaciele?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "cheerful",
+     "Są głośni, ale mili. Polubisz ich."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "shy",
+     "A jak mnie przedstawisz?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Po prostu. „To jest {name}”."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Tylko tyle? Po prostu jako {name}?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "A co mam dodać?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "flustered",
+     "Nie wiem. Kolega? Ktoś ważny?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "flustered",
+      "Nie wiem. Koleżanka? Ktoś ważny?"
+     ]
+    ]
+   }
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "„Ktoś ważny” brzmi nieźle."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "To ja powiem „moja dziewczyna”."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Odważnie. Jeszcze mnie nie zapytałeś."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "amused",
+      "Odważnie. Jeszcze mnie nie zapytałaś."
+     ]
+    ]
+   }
+  },
+  "12": {
+   "segs": [
+    [
+     "shy",
+     "To pytam teraz. Zgadzasz się?"
+    ]
+   ]
+  }
+ }
+}

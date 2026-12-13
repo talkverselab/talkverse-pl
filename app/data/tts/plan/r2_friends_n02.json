@@ -1,0 +1,120 @@
+{
+ "ep": "r2_friends_n02",
+ "cast": {
+  "B": "kuba"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "flustered",
+     "Już jestem! Przepraszam, znowu ten autobus."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "annoyed",
+     "Dwadzieścia minut, Kuba."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Wiem. Jesteś na mnie zły?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "worried",
+      "Wiem. Jesteś na mnie zła?"
+     ]
+    ]
+   }
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "Nie jestem zły. Trochę mi przykro."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "sad",
+      "Nie jestem zła. Trochę mi przykro."
+     ]
+    ]
+   }
+  },
+  "5": {
+   "segs": [
+    [
+     "surprised",
+     "Przykro? A czemu?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "sad",
+     "Bo czekam i myślę, że ci nie zależy."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Zależy mi. Naprawdę. Słowo."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "To pokaż mi to czasem."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Masz rację. Poprawię się, będę się starał."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "Następnym razem przyjdź wcześniej."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Przyjdę godzinę wcześniej. Z kwiatami."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Wystarczy pięć minut. Ale weź kwiaty."
+    ]
+   ]
+  }
+ }
+}

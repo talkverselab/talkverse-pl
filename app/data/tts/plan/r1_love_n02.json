@@ -1,0 +1,88 @@
+{
+ "ep": "r1_love_n02",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "sad",
+     "Muszę już iść."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Szkoda. Było naprawdę miło."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shy",
+     "Mnie też. Zobaczymy się jeszcze?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "A chcesz się spotkać?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Bardzo chcę."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Napisz, jak będziesz wolny."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "cheerful",
+      "Napisz, jak będziesz wolna."
+     ]
+    ]
+   }
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "Mam czas jutro."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "amused",
+     "Ale jesteś szybki. Podoba mi się."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "amused",
+      "Ale jesteś szybka. Podoba mi się."
+     ]
+    ]
+   }
+  }
+ }
+}

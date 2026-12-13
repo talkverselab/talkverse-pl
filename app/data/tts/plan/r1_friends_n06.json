@@ -1,0 +1,80 @@
+{
+ "ep": "r1_friends_n06",
+ "cast": {
+  "B": "ola"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "teasing",
+     "Hej, żyjesz?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "Przepraszam, to był ciężki dzień."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Czekałem na ciebie cały dzień."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "sad",
+      "Czekałam na ciebie cały dzień."
+     ]
+    ]
+   }
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Serio? Na mnie?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "No a na kogo?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Głupio mi teraz."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "teasing",
+     "To jutro zadzwoń pierwsza."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Obiecuję. Zaraz z samego rana."
+    ]
+   ]
+  }
+ }
+}

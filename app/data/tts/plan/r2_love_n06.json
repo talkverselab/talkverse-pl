@@ -1,0 +1,112 @@
+{
+ "ep": "r2_love_n06",
+ "cast": {
+  "B": "ola"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "teasing",
+     "Ostatnio ciągle się uśmiechasz."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Ja? Wydaje ci się."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "Nie. I ciągle patrzysz w ten telefon."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Czekam na ważną wiadomość."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "Co dwie minuty? Od kogo?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Od nikogo. To znaczy... od kogoś."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "Wiedziałam! Opowiadaj."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Poznaliśmy się miesiąc temu."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "annoyed",
+     "Mówisz mi o tym dopiero teraz?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Nie chciałem zapeszyć."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "shy",
+      "Nie chciałam zapeszyć."
+     ]
+    ]
+   }
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "To coś poważnego?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Myślę, że tak. Pierwszy raz od dawna."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "ep": "r1_friends_n04",
+ "cast": {
+  "B": "kasia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shy",
+     "Hania? Hej, to {name}."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "excited",
+     "Wreszcie! Jesteś wyższy, niż myślałam."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "excited",
+      "Wreszcie! Jesteś wyższa, niż myślałam."
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "A ty masz taki sam uśmiech."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "teasing",
+     "Jaki uśmiech?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Ładny. Trochę się denerwuję."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Też tak mam. Serce mi bije."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "No to idziemy?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Idziemy. Tylko powoli."
+    ]
+   ]
+  }
+ }
+}

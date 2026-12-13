@@ -1,0 +1,80 @@
+{
+ "ep": "r1_friends_n09",
+ "cast": {
+  "B": "kasia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Halo? Jak się czujesz?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "Słabo. Gardło mnie boli."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "worried",
+     "Biedny jesteś. Pijesz dużo wody?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "worried",
+      "Biedna jesteś. Pijesz dużo wody?"
+     ]
+    ]
+   }
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "Piję, ale nie mam siły."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Przyniosę ci jakąś zupę."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Nie trzeba. Bo się zarazisz."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Trudno. Będę za godzinę."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "W sumie to chyba już mi lepiej."
+    ]
+   ]
+  }
+ }
+}

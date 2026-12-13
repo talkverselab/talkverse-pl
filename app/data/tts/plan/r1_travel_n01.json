@@ -1,0 +1,72 @@
+{
+ "ep": "r1_travel_n01",
+ "cast": {
+  "B": "ola"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Przepraszam, jak dojść na Rynek?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Prosto i w lewo. Też tam idę."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shy",
+     "Mogę pójść z tobą?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Jasne. Chodźmy."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Długo tu mieszkasz?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "amused",
+     "Całe życie. A ty zwiedzasz miasto?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Trochę. Tak, z tobą jest łatwiej."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "To pokażę ci coś więcej."
+    ]
+   ]
+  }
+ }
+}

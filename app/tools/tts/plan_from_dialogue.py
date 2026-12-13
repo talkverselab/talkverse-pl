@@ -8,6 +8,8 @@ import json, os, sys
 import ttslib as L
 CAST = {'Kasia': 'kasia', 'Ola': 'ola', 'Kuba': 'kuba', 'Marek': 'marek', 'Babcia': 'babcia', 'Zofia': 'babcia', 'Halina': 'woman_o', 'Tomasz': 'man_m', 'Jerzy': 'man_o',
         'Agnieszka': 'woman_m', 'Wojtek': 'man_y', 'Krzysztof': 'man_m', 'Magda': 'woman_y', 'Sprzedawczyni': 'woman_m', 'Kelner': 'man_m', 'Kelnerka': 'woman_y'}
+# 12-13 새 회화 50편(r?_*_n??)의 B 이름표 45개(VoxCPM2 준비 때 보충) — 모두 20대 또래: 여자 kasia·ola·woman_y, 남자 kuba·marek·man_y 를 편 순서대로 돌려 씀
+CAST.update({'Zuza': 'kasia', 'Natalia': 'ola', 'Maja': 'woman_y', 'Hania': 'kasia', 'Filip': 'kuba', 'Karolina': 'ola', 'Lena': 'woman_y', 'Kamil': 'marek', 'Agata': 'kasia', 'Zosia': 'ola', 'Marta': 'woman_y', 'Julia': 'kasia', 'Ewa': 'ola', 'Iga': 'woman_y', 'Dawid': 'man_y', 'Weronika': 'kasia', 'Tomek': 'kuba', 'Ania': 'ola', 'Daria': 'woman_y', 'Sylwia': 'kasia', 'Paulina': 'ola', 'Igor': 'marek', 'Gosia': 'woman_y', 'Monika': 'kasia', 'Dominika': 'ola', 'Adam': 'man_y', 'Nikola': 'woman_y', 'Emilia': 'kasia', 'Iza': 'ola', 'Ela': 'woman_y', 'Krzysiek': 'kuba', 'Hanna': 'kasia', 'Milena': 'ola', 'Kinga': 'woman_y', 'Mateusz': 'marek', 'Ada': 'kasia', 'Bartek': 'man_y', 'Justyna': 'ola', 'Patrycja': 'woman_y', 'Marcelina': 'kasia', 'Oliwia': 'ola', 'Szymon': 'kuba', 'Klaudia': 'woman_y', 'Beata': 'kasia', 'Robert': 'marek'})
 
 
 def cast(d):

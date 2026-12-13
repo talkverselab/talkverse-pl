@@ -1,0 +1,80 @@
+{
+ "ep": "r1_life_n01",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Hej. Na które?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Na czwarte, dzięki. Mieszkasz tu?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "No, od tygodnia."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Czyli jesteśmy sąsiadami."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "polite",
+     "Miło mi. Mam na imię {name}."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Marta. Jestem pod siódemką."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "shy",
+     "Będę pamiętał."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "shy",
+      "Będę pamiętała."
+     ]
+    ]
+   }
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Wpadnij kiedyś do mnie na herbatę."
+    ]
+   ]
+  }
+ }
+}

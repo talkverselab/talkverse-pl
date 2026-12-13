@@ -1,0 +1,88 @@
+{
+ "ep": "r1_friends_n02",
+ "cast": {
+  "B": "ola"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "gentle",
+     "Już późno. Pora spać."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "shy",
+     "Wiem, ale nie chcę."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "To jeszcze pięć minut?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "amused",
+     "Mówiłeś tak godzinę temu."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "amused",
+      "Mówiłaś tak godzinę temu."
+     ]
+    ]
+   }
+  },
+  "5": {
+   "segs": [
+    [
+     "teasing",
+     "No i co? Było miło."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "shy",
+     "Rozłącz się ty pierwszy."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "shy",
+      "Rozłącz się ty pierwsza."
+     ]
+    ]
+   }
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Nie, ty pierwsza."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Dobranoc... Dalej tu jesteś?"
+    ]
+   ]
+  }
+ }
+}

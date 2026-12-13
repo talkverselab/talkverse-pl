@@ -1,0 +1,136 @@
+{
+ "ep": "r2_life_n05",
+ "cast": {
+  "B": "kasia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Przepraszam, mogę o coś zapytać?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Oczywiście, słucham."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "Prosiłem o zupę pomidorową."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "polite",
+      "Prosiłam o zupę pomidorową."
+     ]
+    ]
+   }
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "Tak. A co pan dostał?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "worried",
+      "Tak. A co pani dostała?"
+     ]
+    ]
+   }
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Chyba grzybową."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "Ojej. Bardzo pana przepraszam."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "flustered",
+      "Ojej. Bardzo panią przepraszam."
+     ]
+    ]
+   }
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Nic się nie stało. Naprawdę."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "polite",
+     "Zaraz przyniosę właściwą zupę."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "cheerful",
+     "A mogę spróbować tej? Dobrze pachnie."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "cheerful",
+     "Proszę bardzo. To moja ulubiona."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Naprawdę smaczna. Wezmę tę."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "To pomidorową dostanie pan następnym razem."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "amused",
+      "To pomidorową dostanie pani następnym razem."
+     ]
+    ]
+   }
+  }
+ }
+}

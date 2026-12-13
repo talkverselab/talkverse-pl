@@ -1,0 +1,120 @@
+{
+ "ep": "r2_love_n05",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Masz chwilę? Chcę ci coś powiedzieć."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "worried",
+     "Mów. O co chodzi?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shy",
+     "Chyba się zakochałem."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "shy",
+      "Chyba się zakochałam."
+     ]
+    ]
+   }
+  },
+  "4": {
+   "segs": [
+    [
+     "surprised",
+     "Co? W kim?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "W koleżance z kursu, nazywa się Nina."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "A ona o tym wie?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "worried",
+     "Nie. Boję się do niej odezwać."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Czemu? Co masz do stracenia?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "Będzie mi głupio, jak powie „nie”."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "teasing",
+     "A jak powie „tak”?"
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "amused",
+     "Nie pomyślałem o tym."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "amused",
+      "Nie pomyślałam o tym."
+     ]
+    ]
+   }
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "No widzisz. Zadzwoń do niej dzisiaj."
+    ]
+   ]
+  }
+ }
+}

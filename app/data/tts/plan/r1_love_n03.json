@@ -1,0 +1,96 @@
+{
+ "ep": "r1_love_n03",
+ "cast": {
+  "B": "kasia"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Wszystkiego najlepszego!"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "O, pamiętałeś!"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "surprised",
+      "O, pamiętałaś!"
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "shy",
+     "Mam coś dla ciebie."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "flustered",
+     "Nie musiałeś. Co to jest?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "flustered",
+      "Nie musiałaś. Co to jest?"
+     ]
+    ]
+   }
+  },
+  "5": {
+   "segs": [
+    [
+     "shy",
+     "Otwórz. To nic wielkiego."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "Jest piękne. Skąd wiedziałeś?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "excited",
+      "Jest piękne. Skąd wiedziałaś?"
+     ]
+    ]
+   }
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Po prostu cię słucham."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "No chodź. Dziękuję!"
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+ "ep": "r2_love_n03",
+ "cast": {
+  "B": "marek"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shy",
+     "Mogę cię o coś zapytać?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Pewnie, zawsze. O co chodzi?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Spotykamy się już miesiąc."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "cheerful",
+     "Najlepszy miesiąc w roku."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "worried",
+     "Mój też. Ale kim dla siebie jesteśmy?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "A kim chcesz, żebyśmy byli?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Nie odpowiadaj pytaniem na pytanie."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Ok. Dla mnie jesteśmy razem."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Razem? Oficjalnie?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Tak, jeśli ty też chcesz."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "shy",
+     "Chcę, i to od pierwszego spotkania."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "To czemu czekaliśmy aż miesiąc?"
+    ]
+   ]
+  }
+ }
+}

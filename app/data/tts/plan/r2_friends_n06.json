@@ -1,0 +1,128 @@
+{
+ "ep": "r2_friends_n06",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "shy",
+     "Hej, Gosia. To ja. Pamiętasz mnie jeszcze?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "{name}! Myślałam, że zmieniłeś numer telefonu."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "surprised",
+      "{name}! Myślałam, że zmieniłaś numer telefonu."
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "sad",
+     "Nie. Po prostu dawno się nie odzywałem."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "sad",
+      "Nie. Po prostu dawno się nie odzywałam."
+     ]
+    ]
+   }
+  },
+  "4": {
+   "segs": [
+    [
+     "annoyed",
+     "Dokładnie pół roku. Liczyłam."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "Wiem. Jest mi głupio."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "worried",
+     "Co się z tobą działo?"
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "sad",
+     "Miałem dużo pracy. I trochę się wstydziłem."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "sad",
+      "Miałam dużo pracy. I trochę się wstydziłam."
+     ]
+    ]
+   }
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Czego? Tego, że nie dzwonisz?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "sad",
+     "No tak. Im dłużej, tym trudniej."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Głuptas. Wystarczyło po prostu napisać „cześć”."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "To jak, idziemy na kawę w tym tygodniu?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "teasing",
+     "Jutro. Zanim znowu znikniesz."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "ep": "r1_friends_n10",
+ "cast": {
+  "B": "ola"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "worried",
+     "Jak to powiedzieć? „Szczęście”?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "gentle",
+     "Prawie. Patrz na moje usta."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "shy",
+     "No patrzę."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "gentle",
+     "„Szczęście”. Powtórz powoli."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "flustered",
+     "„Szczęście”. Dobrze?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "teasing",
+     "Jeszcze raz. Lubię to słyszeć."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "A co to właściwie znaczy?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "gentle",
+     "Szczęście? To właśnie ta chwila."
+    ]
+   ]
+  }
+ }
+}

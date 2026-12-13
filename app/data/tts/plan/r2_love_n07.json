@@ -1,0 +1,112 @@
+{
+ "ep": "r2_love_n07",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Mama ma w niedzielę urodziny. Pomożesz mi?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "cheerful",
+     "Jasne. Co mama lubi?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "neutral",
+     "Lubi kwiaty, herbatę i ładne kubki."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "A może ten niebieski kubek?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Ładny. Ile kosztuje?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "cheerful",
+     "Trzydzieści złotych. Nie jest drogi."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "cheerful",
+     "Weźmy go. Do tego jeszcze herbatę."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Mogę coś dodać od siebie?"
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "surprised",
+     "Od siebie? Przecież jej nie znasz."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Na razie nie. Ale chciałbym ją poznać."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "shy",
+      "Na razie nie. Ale chciałabym ją poznać."
+     ]
+    ]
+   }
+  },
+  "11": {
+   "segs": [
+    [
+     "gentle",
+     "To przyjdź w niedzielę. Poznasz rodzinę."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "excited",
+     "Naprawdę? To kupię największy bukiet."
+    ]
+   ]
+  }
+ }
+}

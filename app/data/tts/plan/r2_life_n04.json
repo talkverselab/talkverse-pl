@@ -1,0 +1,120 @@
+{
+ "ep": "r2_life_n04",
+ "cast": {
+  "B": "kuba"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "neutral",
+     "Polecisz jakieś dobre miejsce na obiad?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "teasing",
+     "Znam jedno. Ale to tajemnica."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "amused",
+     "A dlaczego to tajemnica?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "neutral",
+     "Bo jest małe, a prowadzi je moja ciocia."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Nie powiem nikomu. Co tam dają?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "excited",
+     "Najlepsze pierogi w całym mieście. Palce lizać."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "excited",
+     "Muszę tam teraz iść."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "teasing",
+     "Sam nie trafisz. Nie ma szyldu."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "teasing",
+      "Sama nie trafisz. Nie ma szyldu."
+     ]
+    ]
+   }
+  },
+  "9": {
+   "segs": [
+    [
+     "worried",
+     "To jak mam je znaleźć?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Chodź ze mną, zabiorę cię tam."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "teasing",
+     "Kiedy? Jestem głodny już w tej chwili."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "teasing",
+      "Kiedy? Jestem głodna już w tej chwili."
+     ]
+    ]
+   }
+  },
+  "12": {
+   "segs": [
+    [
+     "cheerful",
+     "No to chodź. Mój stolik jest przy oknie."
+    ]
+   ]
+  }
+ }
+}

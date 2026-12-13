@@ -6,6 +6,12 @@ R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 V = json.load(open(f'{R}/data/tts/voices.json', encoding='utf-8'))
 EP = {os.path.basename(p)[:-5]: p for p in glob.glob(f'{R}/assets/data/dialogues/*/*/*.json')}
 SIL = re.compile(r'[\s….,!?~]|\([^)]*\)')
+ENGINE = os.environ.get('TTS_ENGINE', 'moss')   # vox = 문장도 2060 VoxCPM2(참고 음성 복제, 언어 칸 없음) — 12-13 hi 85149f4·tr 8e8bb89·pt 503f922 이식
+
+
+def lang():
+    """문장 작업의 언어 칸 — MOSS 는 'Polish', VoxCPM2(TTS_ENGINE=vox)는 없음."""
+    return {} if ENGINE == 'vox' else {'language': 'Polish'}
 
 
 def fill(s, g, key):

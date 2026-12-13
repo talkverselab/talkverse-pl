@@ -1,0 +1,120 @@
+{
+ "ep": "r2_friends_n10",
+ "cast": {
+  "B": "man_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Przeczytałem już twoją książkę."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "cheerful",
+      "Przeczytałam już twoją książkę."
+     ]
+    ]
+   }
+  },
+  "2": {
+   "segs": [
+    [
+     "surprised",
+     "Już? Jak ci się podobała?"
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "teasing",
+     "Bardzo. Ale coś tam w środku znalazłem."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "teasing",
+      "Bardzo. Ale coś tam w środku znalazłam."
+     ]
+    ]
+   }
+  },
+  "4": {
+   "segs": [
+    [
+     "worried",
+     "W środku? Co tam jest?"
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "amused",
+     "Twoje notatki. Na marginesach."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "flustered",
+     "O nie. Zapomniałem o tym."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "gentle",
+     "Są nawet lepsze niż książka."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "shy",
+     "Przestań. Pisałem to dla siebie."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "gentle",
+     "Wcale nie. Na jednej stronie naprawdę płakałeś?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "shy",
+     "Może. Nikomu nie mów."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Nie powiem. Pożyczysz mi następną?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Jasne. Ale też z notatkami."
+    ]
+   ]
+  }
+ }
+}

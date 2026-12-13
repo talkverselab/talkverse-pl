@@ -1,0 +1,120 @@
+{
+ "ep": "r2_travel_n03",
+ "cast": {
+  "B": "woman_y"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Hej. Jak poszło?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "sad",
+     "Fatalnie. Zapomniałem połowy."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "sad",
+      "Fatalnie. Zapomniałam połowy."
+     ]
+    ]
+   }
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Nie mogło być aż tak źle."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "sad",
+     "Było. Trzęsły mi się ręce."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "gentle",
+     "Każdemu się zdarza. Mnie też."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "surprised",
+     "Tobie? Przecież zawsze jesteś spokojna."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "amused",
+     "Tylko tak wyglądam. W środku umieram."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "surprised",
+     "Nie wiedziałem o tym."
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "surprised",
+      "Nie wiedziałam o tym."
+     ]
+    ]
+   }
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Bo dobrze udaję. Też się nauczysz."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "gentle",
+     "Dzięki. Jest mi już trochę lepiej."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "To chodź. Idziemy na ciastko."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "amused",
+     "Na dwa. To był ciężki dzień."
+    ]
+   ]
+  }
+ }
+}
