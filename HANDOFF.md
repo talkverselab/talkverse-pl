@@ -10,6 +10,7 @@ _전체 다시 씀 2026-11-03, 상태 표 2026-11-06 갱신. 공통 절차 = `~/
 - 남김(사용자·uk 결정): 구독 기한을 기기에서 계산(서버 확인 구조 — ko·vi 도 그대로), 이메일 로그인 노출(사용자 11-02 지시로 둠), PrivacyInfo.xcprivacy(pbxproj 등록 필요 — 통합 앱 uk), 내려받기 「나중에」가 뒤에서 계속 받음(사용자 11-04 지시), 릴리스 디버그 키 폴백(새 키 금지 — 스토어 키 결정).
 - **L0 동네 지도**: L0 문장 207개를 17개 상황 묶음(`assets/data/sentences/pl_l0_bundles.json`, 12~15문장)으로 나눔 — 문장·음성은 그대로, 「n일차」 = n번째 묶음. 옛 일차 기록은 `L0Progress.migrate` 가 한 번 옮김(l0_days_v1 → v2). 장소 10곳(`assets/data/map_places.json` = ko 의 id·ix·iy 그대로, 편의점→가게·버스 정류장→트램 정류장), 그림 = 서버 `art/map/pl/l0_town.jpg`(12-13 학교 깃발 지움·초록 십자 판)를 `assets/images/map/l0_town.jpg` 로. 지도 위젯 `lib/widgets/l0_map.dart`(핀 44pt, 장소 점 한가운데, 가로 500 미만이면 이름표 숨김 — 듀오 컷 `READY/shots/pl/l0_map_en.jpg`). 화면 찍기 도구 `tools/pane_shots.py` 는 ko 판(새 Flutter 는 print 가 안 넘어와 시뮬레이터 로그를 읽음), 시뮬레이터 이름이 바뀜(TV-Duo 500B59CE…).
 - 다시 열리면: 실기기 확인(안드로이드 마이크 권한 창·결제창 X), 「jestem gorący」 12+ 사용자 답.
+- **2026-12-13 18:57 새 회화 50편 VoxCPM2 음성 생성 시작(문법 세션)**: r1_*_n 20·r2_*_n 30(520턴·1,040줄·808조각), 2060, 후처리 2단계, `~/tts_work/pl/run_1213/`(go.sh·run.log·done.txt, 멈춤 PAUSE), 52286c5(vox 경로·계획 50·CAST 이름표 45). 학습자 여자판 이름은 voices.json 대로 Emma(앱 기본 Stella 와 다름 — 사용자 결정 전 그대로). 끝나면 실패 편 다시 묶기(`cd app && TTS_ENGINE=vox TTS_POST=2 ~/.venvs/tts_zh/bin/python tools/tts/pack.py ~/tts_work/pl/run_1213/wav <편> --upload`) 뒤 `app/data/tts/audio_pl.json` 커밋([skip ci]). 그 전에는 audio_pl.json 커밋하지 말 것.
 
 _아래는 지난 기록._
 
