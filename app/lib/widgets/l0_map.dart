@@ -40,24 +40,27 @@ class L0PlaceMap extends StatelessWidget {
   @override
   Widget build(BuildContext context) => AspectRatio(
         aspectRatio: _aspect,
-        child: Container(
-          clipBehavior: Clip.antiAlias,
-          decoration: BoxDecoration(borderRadius: BorderRadius.circular(18), border: Border.all(color: AppColors.line)),
-          child: LayoutBuilder(builder: (context, c) {
-            final pin = (c.maxWidth / 10).clamp(44.0, 58.0); // 핀 44pt 이상(외부 리뷰: 작은 핀)
-            return Stack(children: [
-              Positioned.fill(
+        child: LayoutBuilder(builder: (context, c) {
+          // 핀은 장소 점 한가운데에 44pt(외부 리뷰: 작은 핀·가려진 이름표). 좁은 화면(가로 500 미만)에서는 이름표를 숨긴다 —
+          // 핀끼리 가장 가까운 거리가 48pt 라 이름표가 이웃 핀을 덮는다. 이름은 핀을 누르면 뜨는 창 머리에 나온다.
+          final pin = (c.maxWidth / 11).clamp(44.0, 56.0);
+          final labels = c.maxWidth >= 500;
+          return Stack(clipBehavior: Clip.none, children: [
+            Positioned.fill(
+              child: Container(
+                clipBehavior: Clip.antiAlias,
+                decoration: BoxDecoration(borderRadius: BorderRadius.circular(18), border: Border.all(color: AppColors.line)),
                 child: Image.asset('assets/images/map/l0_town.jpg', fit: BoxFit.cover, errorBuilder: (_, _, _) => const CustomPaint(painter: _TownPainter())),
               ),
-              for (final p in places)
-                Positioned(
-                  left: p.x * c.maxWidth - pin / 2,
-                  top: p.y * c.maxHeight - pin * 0.9,
-                  child: _Pin(place: p, size: pin, done: done[p.id] ?? 0, total: total[p.id] ?? 0, onTap: () => onTap(p)),
-                ),
-            ]);
-          }),
-        ),
+            ),
+            for (final p in places)
+              Positioned(
+                left: p.x * c.maxWidth - pin / 2,
+                top: p.y * c.maxHeight - pin / 2,
+                child: _Pin(place: p, size: pin, label: labels, done: done[p.id] ?? 0, total: total[p.id] ?? 0, onTap: () => onTap(p)),
+              ),
+          ]);
+        }),
       );
 }
 
@@ -133,9 +136,10 @@ class _TownPainter extends CustomPainter {
 class _Pin extends StatelessWidget {
   final L0Place place;
   final double size;
+  final bool label;
   final int done, total;
   final VoidCallback onTap;
-  const _Pin({required this.place, required this.size, required this.done, required this.total, required this.onTap});
+  const _Pin({required this.place, required this.size, required this.label, required this.done, required this.total, required this.onTap});
 
   @override
   Widget build(BuildContext context) {
@@ -171,8 +175,8 @@ class _Pin extends StatelessWidget {
                 ),
               ),
           ]),
-          const SizedBox(height: 2),
-          Container(
+          if (label) const SizedBox(height: 2),
+          if (label) Container(
             padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 1),
             decoration: BoxDecoration(color: Colors.white.withValues(alpha: 0.92), borderRadius: BorderRadius.circular(8)),
             child: Text(tr(place.name), maxLines: 1, style: TextStyle(fontSize: (size * 0.24).clamp(9.5, 12.5), fontWeight: FontWeight.w800, color: AppColors.sumi)),
