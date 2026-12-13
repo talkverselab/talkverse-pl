@@ -3,6 +3,16 @@
 _전체 다시 씀 2026-11-03, 상태 표 2026-11-06 갱신. 공통 절차 = `~/talkverse/LANG_APP_REPLICATE_PROMPT.md`(①캐릭터 → ②UX/UI → ③아이패드 빌드 → ④회화는 사용자 지시 뒤). 앱 규칙 = `app/CLAUDE.md`._
 
 
+## ★ 지금 상태 (2026-12-13, uk 「외부 앱 리뷰 수정 + L0 동네 지도」 끝 — uk 가 닫을 때까지 대기)
+- **최종 빌드 25**(Android) https://apps.talkverse.uk/PIaqQ/1410 — 커밋 abd71b9, 서버 원고 rev 33, PC 백업 `-b25.apk`(빌드 24 = 1406 은 지도 핀이 좁은 화면에서 겹치던 판). iOS 는 올리지 않음(통합 앱은 uk).
+- 고친 것(외부 리뷰 `READY/app_review_26_20261213.md` 의 pl high·mid): 구매 예외·복원 30초 제한·기한 지난 구독은 「복원됨」 아님·영수증 400 만 버림·안드로이드 구독 바꿀 때 옛 구독 넘김(kk 본보기)·결제창 X·해지 안내 「설정」·상품 못 받으면 구매 단추 숨김·무료 범위 문구를 실제 잠금대로(왕초보 전부·초보 절반·중급부터 다섯 편)·탈퇴 창에 「구독은 스토어에서 따로 해지」·로그인/탈퇴 20초 제한·이용 기록은 공용 원본 복사(로그인 때만, 로그아웃·탈퇴 때 clear)·마이크 권한+음성 인식 선언·음성 인식 실패를 기억하지 않음·뒤로 갈 때 소리·마이크·영상 멈춤·시작 그림 목록 10초 제한·듀오 좌우 여백(vi 의 DisplayFeatureInset)·문제 풀이 중 뒤로 가기 확인(LeaveGuard)·연속 학습 칩 실제 일수·APK 설치 권한·FileProvider·자체 업데이트 코드 뺌·Gradle 9.3.1/AGP 9.1.1/Kotlin 2.4.0·`docs/store/data_safety.md` 를 사실대로(이용 기록·음성 인식 경로).
+- 해당 없음: 종합 이용권 저장 칸 덮어쓰기(pl 은 이미 합침), 「N% 열람하면 환불 불가」 문구(pl 에 없음).
+- 남김(사용자·uk 결정): 구독 기한을 기기에서 계산(서버 확인 구조 — ko·vi 도 그대로), 이메일 로그인 노출(사용자 11-02 지시로 둠), PrivacyInfo.xcprivacy(pbxproj 등록 필요 — 통합 앱 uk), 내려받기 「나중에」가 뒤에서 계속 받음(사용자 11-04 지시), 릴리스 디버그 키 폴백(새 키 금지 — 스토어 키 결정).
+- **L0 동네 지도**: L0 문장 207개를 17개 상황 묶음(`assets/data/sentences/pl_l0_bundles.json`, 12~15문장)으로 나눔 — 문장·음성은 그대로, 「n일차」 = n번째 묶음. 옛 일차 기록은 `L0Progress.migrate` 가 한 번 옮김(l0_days_v1 → v2). 장소 10곳(`assets/data/map_places.json` = ko 의 id·ix·iy 그대로, 편의점→가게·버스 정류장→트램 정류장), 그림 = 서버 `art/map/pl/l0_town.jpg`(12-13 학교 깃발 지움·초록 십자 판)를 `assets/images/map/l0_town.jpg` 로. 지도 위젯 `lib/widgets/l0_map.dart`(핀 44pt, 장소 점 한가운데, 가로 500 미만이면 이름표 숨김 — 듀오 컷 `READY/shots/pl/l0_map_en.jpg`). 화면 찍기 도구 `tools/pane_shots.py` 는 ko 판(새 Flutter 는 print 가 안 넘어와 시뮬레이터 로그를 읽음), 시뮬레이터 이름이 바뀜(TV-Duo 500B59CE…).
+- 다시 열리면: 실기기 확인(안드로이드 마이크 권한 창·결제창 X), 「jestem gorący」 12+ 사용자 답.
+
+_아래는 지난 기록._
+
 ## ★ 지금 상태 (2026-12-10, 세션 닫음 — uk: 화면 리뷰 끝난 세션은 일단 닫기, 사용자 지시)
 다시 열기 `~/logs/rc/start_pl_lab.sh`. 열면 `~/talkverse/CHANGES.md`·`NOTICES.md` 먼저.
 - **최종 빌드 23**(Android) https://apps.talkverse.uk/PIaqQ/1316, PC 백업 `polish_universe-latest.apk`·`-b23.apk`(빌드 22 는 PC 가 꺼져 백업 없음), `~/talkverse/BUILD_DONE.tsv` 기록. **서버 원고 rev 32**, 뜻풀이 묶음 21개 언어 12-10 다시 올림.
