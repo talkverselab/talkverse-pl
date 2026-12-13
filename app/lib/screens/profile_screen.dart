@@ -364,7 +364,7 @@ class _AccountSection extends StatelessWidget {
           tk(
             'Talkverse 계정과 이름·이메일·로그인 정보가 지워지고 모든 기기에서 로그아웃됩니다. 이 기기의 학습 기록은 그대로 남습니다. 되돌릴 수 없습니다.',
             'Your Talkverse account, name, email and sign-in methods will be erased and you will be signed out on every device. Study progress on this device stays. This cannot be undone.',
-          ),
+          ) + '\n\n' + tr('구독은 계정을 지워도 해지되지 않습니다. 스토어에서 따로 해지해 주세요.'), // 외부 리뷰 12-13
         ),
         actions: [
           TextButton(

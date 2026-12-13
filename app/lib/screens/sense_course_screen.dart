@@ -425,7 +425,7 @@ class LessonVideo extends StatefulWidget {
   State<LessonVideo> createState() => _LessonVideoState();
 }
 
-class _LessonVideoState extends State<LessonVideo> {
+class _LessonVideoState extends State<LessonVideo> with WidgetsBindingObserver {
   VideoPlayerController? _c;
   bool _failed = false;
 
@@ -433,6 +433,7 @@ class _LessonVideoState extends State<LessonVideo> {
   void initState() {
     super.initState();
     if (widget.url.isEmpty) return;
+    WidgetsBinding.instance.addObserver(this);
     final c = VideoPlayerController.networkUrl(Uri.parse(widget.url));
     _c = c;
     c.initialize().then((_) {
@@ -446,8 +447,15 @@ class _LessonVideoState extends State<LessonVideo> {
     });
   }
 
+  // 앱이 뒤로 가면 영상을 멈춘다(외부 리뷰 12-13)
+  @override
+  void didChangeAppLifecycleState(AppLifecycleState state) {
+    if (state == AppLifecycleState.paused || state == AppLifecycleState.inactive) _c?.pause();
+  }
+
   @override
   void dispose() {
+    WidgetsBinding.instance.removeObserver(this);
     _c?.dispose();
     super.dispose();
   }

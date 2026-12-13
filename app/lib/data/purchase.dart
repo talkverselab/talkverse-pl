@@ -5,6 +5,8 @@ import 'dart:math';
 import 'package:flutter/foundation.dart';
 import 'package:http/http.dart' as http;
 import 'package:in_app_purchase/in_app_purchase.dart';
+import 'package:in_app_purchase_android/billing_client_wrappers.dart' show ReplacementMode;
+import 'package:in_app_purchase_android/in_app_purchase_android.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import '../core/prefs.dart';
 
@@ -48,6 +50,8 @@ class Purchase {
   /// 통합 앱의 공용 결제가 스트림 하나를 듣고 [onPurchaseUpdates] 로 넘기며, completePurchase 도 통합 앱이 한다.
   static bool ownStream = true;
   static bool _restoring = false, _restoredAny = false;
+  /// 안드로이드 구독 거래(상품 ID → 마지막 거래) — 다른 기간 구독으로 바꿀 때 옛 구독을 넘긴다(외부 리뷰 12-13, kk 본보기).
+  static final _androidSubs = <String, GooglePlayPurchaseDetails>{};
   /// 옛 평생 상품 ID(2026-11-02 첫 판) — 복원·영수증에 오면 `lang_<코드>_life` 로 친다.
   static const _legacy = {'lang_pl': 'lang_pl_life', 'com.talkverse.pl.lifetime': 'lang_pl_life'};
 
@@ -116,7 +120,29 @@ class Purchase {
     }
     status.value = 'pending';
     // 자동 갱신 구독도 이 호출로 산다(in_app_purchase 는 구독·비소모성을 같은 경로로 처리).
-    return InAppPurchase.instance.buyNonConsumable(purchaseParam: PurchaseParam(productDetails: d));
+    try {
+      final ok = await InAppPurchase.instance.buyNonConsumable(purchaseParam: _param(d));
+      if (!ok) status.value = 'error';
+      return ok;
+    } catch (_) {
+      status.value = 'error'; // 스토어 호출 예외 — 'pending' 에 멈추지 않게(외부 리뷰 12-13)
+      return false;
+    }
+  }
+
+  /// 안드로이드에서 이 언어의 다른 구독(1개월↔3개월↔1년)을 이미 갖고 있으면 그 구독을 바꾸는 것으로 넘긴다 — 두 구독이 겹쳐 청구되지 않게.
+  static PurchaseParam _param(ProductDetails d) {
+    final sub = plan(d.id)?.months != 0;
+    if (isAndroid && sub && !d.id.startsWith('all_')) {
+      final old = _androidSubs.entries.where((e) => e.key != d.id && e.key.startsWith('lang_${lang}_') && plan(e.key)?.months != 0).firstOrNull;
+      if (old != null) {
+        return GooglePlayPurchaseParam(
+          productDetails: d,
+          changeSubscriptionParam: ChangeSubscriptionParam(oldPurchaseDetails: old.value, replacementMode: ReplacementMode.withTimeProration),
+        );
+      }
+    }
+    return PurchaseParam(productDetails: d);
   }
 
   /// 구매 복원(스토어 심사 요구). 결과는 [status] 로: 'restored' 또는 'nothing'.
@@ -124,7 +150,13 @@ class Purchase {
     _restoring = true;
     _restoredAny = false;
     status.value = 'pending';
-    await InAppPurchase.instance.restorePurchases();
+    try {
+      await InAppPurchase.instance.restorePurchases().timeout(const Duration(seconds: 30));
+    } catch (_) {
+      _restoring = false;
+      status.value = _restoredAny ? 'restored' : 'error'; // 예외·시간 초과 — 'pending' 에 멈추지 않게
+      return;
+    }
     // 복원할 것이 없으면 스트림에 아무것도 안 오는 플랫폼이 있다 — 잠시 뒤 결과를 정한다
     Future.delayed(const Duration(seconds: 4), () {
       if (_restoring) {
@@ -153,7 +185,14 @@ class Purchase {
         case PurchaseStatus.purchased:
         case PurchaseStatus.restored:
           if (id != null) {
+            if (isAndroid && pd is GooglePlayPurchaseDetails) _androidSubs[id] = pd;
             await _grant(id, pd);
+            final exp = owned.value[id] ?? 0;
+            if (pd.status == PurchaseStatus.restored && exp != 0 && exp <= DateTime.now().millisecondsSinceEpoch) {
+              // 기한 지난 구독은 「복원됨」으로 세지 않는다(외부 리뷰 12-13)
+              if (ownStream && pd.pendingCompletePurchase) await InAppPurchase.instance.completePurchase(pd);
+              continue;
+            }
             _restoredAny = true;
             if (!_silent || pd.status == PurchaseStatus.purchased) status.value = pd.status == PurchaseStatus.restored ? 'restored' : 'done';
             if (_restoring) _restoring = false;
@@ -230,9 +269,9 @@ class Purchase {
             body: jsonEncode({...jsonDecode(s) as Map<String, dynamic>, 'client_id': Account.clientId})).timeout(const Duration(seconds: 15));
         if (r.statusCode == 200) {
           sent = true;
-        } else if (r.statusCode >= 500 || r.statusCode == 401) {
-          left.add(s); // 서버 준비 전·일시 오류 → 다시
-        } // 400(잘못된 영수증)은 버린다
+        } else if (r.statusCode != 400) {
+          left.add(s); // 401·403·404·409·429·5xx 등 → 남겨 두고 다시
+        } // 400(잘못된 영수증)만 버린다
       } catch (_) {
         left.add(s);
       }

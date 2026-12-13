@@ -3,6 +3,7 @@ import 'dart:math';
 
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
+import '../widgets/leave_guard.dart';
 import 'package:flutter/services.dart' show rootBundle;
 
 import '../core/embed_env.dart';
@@ -78,14 +79,20 @@ class _WordQuizScreenState extends State<WordQuizScreen> {
     final p = await Prefs.getInstance();
     final wrong = (p.getStringList(_kWrong) ?? const []).toSet();
     final limit = _stages[_stage].$1;
-    final pool = <String, QuizWord>{for (final w in _all) if (w.theme < limit) w.tx: w}.values.toList()..shuffle(_rnd);
+    final pool = <String, QuizWord>{
+      for (final w in _all)
+        if (w.theme < limit) w.tx: w,
+    }.values.toList()..shuffle(_rnd);
     pool.sort((a, b) => (wrong.contains(b.tx) ? 1 : 0) - (wrong.contains(a.tx) ? 1 : 0));
     final picked = pool.take(kWordQuizSize).toList()..shuffle(_rnd);
     final qs = <_Q>[];
     for (var k = 0; k < picked.length; k++) {
       final w = picked[k];
       final polish = k.isEven;
-      final others = ({for (final o in pool) if ((polish ? o.tx : o.ko) != (polish ? w.tx : w.ko) && o.ko != w.ko) polish ? o.tx : o.ko}.toList()..shuffle(_rnd)).take(3);
+      final others = ({
+        for (final o in pool)
+          if ((polish ? o.tx : o.ko) != (polish ? w.tx : w.ko) && o.ko != w.ko) polish ? o.tx : o.ko,
+      }.toList()..shuffle(_rnd)).take(3);
       qs.add(_Q(w, polish, [polish ? w.tx : w.ko, ...others]..shuffle(_rnd)));
     }
     if (mounted) setState(() => _qs = qs);
@@ -99,129 +106,171 @@ class _WordQuizScreenState extends State<WordQuizScreen> {
   }
 
   void _restart({int? stage}) => setState(() {
-        if (stage != null) _stage = stage;
-        _qs = null;
-        _i = 0;
-        _picked = null;
-        _right = 0;
-        _missed.clear();
-        _build();
-      });
+    if (stage != null) _stage = stage;
+    _qs = null;
+    _i = 0;
+    _picked = null;
+    _right = 0;
+    _missed.clear();
+    _build();
+  });
 
   @override
   Widget build(BuildContext context) {
     final qs = _qs;
-    return Scaffold(
-      backgroundColor: AppColors.washi,
-      appBar: AppBar(title: Text(tr('단어 퀴즈'))),
-      body: qs == null
-          ? const Center(child: CircularProgressIndicator())
-          : qs.isEmpty
-              ? Center(child: Text(tr('단어를 불러오지 못했어요')))
-              : _i >= qs.length
-                  ? _summary(qs.length)
-                  : _question(qs[_i], qs.length),
+    return LeaveGuard(
+      active: qs != null && (_i > 0 || _picked != null) && _i < qs.length,
+      child: Scaffold(
+        backgroundColor: AppColors.washi,
+        appBar: AppBar(title: Text(tr('단어 퀴즈'))),
+        body: qs == null
+            ? const Center(child: CircularProgressIndicator())
+            : qs.isEmpty
+            ? Center(child: Text(tr('단어를 불러오지 못했어요')))
+            : _i >= qs.length
+            ? _summary(qs.length)
+            : _question(qs[_i], qs.length),
+      ),
     );
   }
 
-  Widget _stageChips() => Wrap(spacing: 8, children: [
-        for (var k = 0; k < _stages.length; k++)
-          ChoiceChip(
-            key: ValueKey('wq-stage-$k'),
-            label: Text('${k + 1}${tr('단계')} · ${tr(_stages[k].$2)}'),
-            selected: _stage == k,
-            onSelected: (_) => _restart(stage: k),
-          ),
-      ]);
+  Widget _stageChips() => Wrap(
+    spacing: 8,
+    children: [
+      for (var k = 0; k < _stages.length; k++)
+        ChoiceChip(
+          key: ValueKey('wq-stage-$k'),
+          label: Text('${k + 1}${tr('단계')} · ${tr(_stages[k].$2)}'),
+          selected: _stage == k,
+          onSelected: (_) => _restart(stage: k),
+        ),
+    ],
+  );
 
   Widget _summary(int n) => Center(
-        child: SingleChildScrollView(
-          padding: const EdgeInsets.all(20),
-          child: Column(mainAxisSize: MainAxisSize.min, children: [
-            const Text('🎉', style: TextStyle(fontSize: 44)),
+    child: SingleChildScrollView(
+      padding: const EdgeInsets.all(20),
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          const Text('🎉', style: TextStyle(fontSize: 44)),
+          const SizedBox(height: 10),
+          Text(
+            trf('{0}문제 중 {1}개 맞힘', [n, _right]),
+            style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: AppColors.sumi),
+          ),
+          if (_missed.isNotEmpty) ...[
             const SizedBox(height: 10),
-            Text(trf('{0}문제 중 {1}개 맞힘', [n, _right]), style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: AppColors.sumi)),
-            if (_missed.isNotEmpty) ...[
-              const SizedBox(height: 10),
-              Text(tr('틀린 단어 — 다음 복습에 먼저 나와요'), style: const TextStyle(fontSize: 12, color: AppColors.sumiLight)),
-              const SizedBox(height: 6),
-              for (final w in _missed)
-                Padding(
-                  padding: const EdgeInsets.symmetric(vertical: 2),
-                  child: Text('${w.tx}  ·  ${w.ko}', textAlign: TextAlign.center, style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w700, color: AppColors.sumi)),
+            Text(tr('틀린 단어 — 다음 복습에 먼저 나와요'), style: const TextStyle(fontSize: 12, color: AppColors.sumiLight)),
+            const SizedBox(height: 6),
+            for (final w in _missed)
+              Padding(
+                padding: const EdgeInsets.symmetric(vertical: 2),
+                child: Text(
+                  '${w.tx}  ·  ${w.ko}',
+                  textAlign: TextAlign.center,
+                  style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w700, color: AppColors.sumi),
                 ),
-            ],
-            const SizedBox(height: 16),
-            _stageChips(),
-            const SizedBox(height: 12),
-            Row(mainAxisAlignment: MainAxisAlignment.center, children: [
+              ),
+          ],
+          const SizedBox(height: 16),
+          _stageChips(),
+          const SizedBox(height: 12),
+          Row(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
               OutlinedButton(key: const ValueKey('wq-again'), onPressed: _restart, child: Text(tr('한 번 더'))),
               const SizedBox(width: 10),
-              FilledButton(onPressed: () => Navigator.of(context).maybePop(), style: FilledButton.styleFrom(backgroundColor: AppColors.sumi), child: Text(tr('나가기'))),
-            ]),
-          ]),
-        ),
-      );
+              FilledButton(
+                onPressed: () => Navigator.of(context).maybePop(),
+                style: FilledButton.styleFrom(backgroundColor: AppColors.sumi),
+                child: Text(tr('나가기')),
+              ),
+            ],
+          ),
+        ],
+      ),
+    ),
+  );
 
   Widget _question(_Q q, int n) {
     final w = q.w;
     return SingleChildScrollView(
       padding: EdgeInsets.fromLTRB(16, 12, 16, 16 + bottomInset(context)),
-      child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-        if (_i == 0 && _picked == null) ...[_stageChips(), const SizedBox(height: 10)],
-        Text('${tr(q.pickPolish ? '폴란드어 고르기' : '뜻 고르기')} · ${_i + 1} / $n', style: const TextStyle(fontSize: 12, color: AppColors.sumiLight)),
-        const SizedBox(height: 14),
-        Text(
-          q.pickPolish ? w.ko : w.tx,
-          key: const ValueKey('wq-stem'),
-          style: const TextStyle(fontSize: 28, fontWeight: FontWeight.w900, color: AppColors.sumi),
-        ),
-        if (_picked != null && w.rd.isNotEmpty) ...[
-          const SizedBox(height: 4),
-          Text('${w.tx} · ${w.rd}', style: const TextStyle(fontSize: 13, color: AppColors.ai, fontWeight: FontWeight.w700)),
-        ],
-        const SizedBox(height: 8),
-        Text(tr(q.pickPolish ? '폴란드어로 맞는 것을 고르세요.' : '뜻으로 맞는 것을 고르세요.'), style: const TextStyle(fontSize: 14, color: AppColors.sumi)),
-        const SizedBox(height: 14),
-        for (var k = 0; k < q.options.length; k++)
-          Padding(
-            padding: const EdgeInsets.only(bottom: 10),
-            child: OutlinedButton(
-              key: ValueKey('wq-opt-$k'),
-              style: OutlinedButton.styleFrom(
-                alignment: Alignment.centerLeft,
-                padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
-                backgroundColor: _picked == null ? null : (q.options[k] == q.answer ? const Color(0x3336A35B) : (q.options[k] == _picked ? const Color(0x33D83A3A) : null)),
-                side: BorderSide(color: _picked != null && q.options[k] == q.answer ? AppColors.matcha : AppColors.line, width: 1.4),
-              ),
-              onPressed: _picked != null
-                  ? null
-                  : () {
-                      final ok = q.options[k] == q.answer;
-                      TtsService.instance.speak(w.tx);
-                      _record(w.tx, ok);
-                      setState(() {
-                        _picked = q.options[k];
-                        ok ? _right++ : _missed.add(w);
-                      });
-                    },
-              child: Row(children: [
-                SizedBox(width: 26, child: Text('${k + 1}', style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumiLight))),
-                Expanded(child: Text(q.options[k], style: TextStyle(fontSize: q.pickPolish ? 19 : 16, fontWeight: FontWeight.w800, color: AppColors.sumi))),
-              ]),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          if (_i == 0 && _picked == null) ...[_stageChips(), const SizedBox(height: 10)],
+          Text('${tr(q.pickPolish ? '폴란드어 고르기' : '뜻 고르기')} · ${_i + 1} / $n', style: const TextStyle(fontSize: 12, color: AppColors.sumiLight)),
+          const SizedBox(height: 14),
+          Text(
+            q.pickPolish ? w.ko : w.tx,
+            key: const ValueKey('wq-stem'),
+            style: const TextStyle(fontSize: 28, fontWeight: FontWeight.w900, color: AppColors.sumi),
+          ),
+          if (_picked != null && w.rd.isNotEmpty) ...[
+            const SizedBox(height: 4),
+            Text(
+              '${w.tx} · ${w.rd}',
+              style: const TextStyle(fontSize: 13, color: AppColors.ai, fontWeight: FontWeight.w700),
             ),
-          ),
-        if (_picked != null)
-          FilledButton(
-            key: const ValueKey('wq-next'),
-            style: FilledButton.styleFrom(backgroundColor: AppColors.sumi, minimumSize: const Size.fromHeight(48)),
-            onPressed: () => setState(() {
-              _i++;
-              _picked = null;
-            }),
-            child: Text(tr('다음 →')),
-          ),
-      ]),
+          ],
+          const SizedBox(height: 8),
+          Text(tr(q.pickPolish ? '폴란드어로 맞는 것을 고르세요.' : '뜻으로 맞는 것을 고르세요.'), style: const TextStyle(fontSize: 14, color: AppColors.sumi)),
+          const SizedBox(height: 14),
+          for (var k = 0; k < q.options.length; k++)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 10),
+              child: OutlinedButton(
+                key: ValueKey('wq-opt-$k'),
+                style: OutlinedButton.styleFrom(
+                  alignment: Alignment.centerLeft,
+                  padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 12),
+                  backgroundColor: _picked == null ? null : (q.options[k] == q.answer ? const Color(0x3336A35B) : (q.options[k] == _picked ? const Color(0x33D83A3A) : null)),
+                  side: BorderSide(color: _picked != null && q.options[k] == q.answer ? AppColors.matcha : AppColors.line, width: 1.4),
+                ),
+                onPressed: _picked != null
+                    ? null
+                    : () {
+                        final ok = q.options[k] == q.answer;
+                        TtsService.instance.speak(w.tx);
+                        _record(w.tx, ok);
+                        setState(() {
+                          _picked = q.options[k];
+                          ok ? _right++ : _missed.add(w);
+                        });
+                      },
+                child: Row(
+                  children: [
+                    SizedBox(
+                      width: 26,
+                      child: Text(
+                        '${k + 1}',
+                        style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumiLight),
+                      ),
+                    ),
+                    Expanded(
+                      child: Text(
+                        q.options[k],
+                        style: TextStyle(fontSize: q.pickPolish ? 19 : 16, fontWeight: FontWeight.w800, color: AppColors.sumi),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          if (_picked != null)
+            FilledButton(
+              key: const ValueKey('wq-next'),
+              style: FilledButton.styleFrom(backgroundColor: AppColors.sumi, minimumSize: const Size.fromHeight(48)),
+              onPressed: () => setState(() {
+                _i++;
+                _picked = null;
+              }),
+              child: Text(tr('다음 →')),
+            ),
+        ],
+      ),
     );
   }
 }

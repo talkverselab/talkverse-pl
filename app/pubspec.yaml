@@ -39,6 +39,7 @@ dependencies:
   crypto: ^3.0.8
   video_player: ^2.14.1
   in_app_purchase: ^3.3.1
+  in_app_purchase_android: ^0.5.5
   url_launcher: ^6.3.3
   in_app_purchase_storekit: ^0.4.16
 
@@ -61,6 +62,7 @@ flutter:
     - assets/curriculum_pl.json
     - assets/data/audio_manifest.json
     - assets/data/version.json
+    - assets/data/map_places.json
     - assets/data/sentences/
     - assets/data/i18n/
     - assets/data/dialogues/
@@ -86,6 +88,7 @@ flutter:
     - assets/data/script_rev.json
     - assets/data/freq/
     - assets/images/ipa/
+    - assets/images/map/
     - assets/data/grammar/
     - assets/data/vocab/
 

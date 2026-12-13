@@ -91,17 +91,21 @@ class _PaywallScreenState extends State<PaywallScreen> {
                 child: SingleChildScrollView(
                   padding: EdgeInsets.fromLTRB(20, 0, 20, 16 + bottomInset(context)),
                   child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
-                    Text(tr('폴란드어유니버스'), style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.rojo)),
+                    Row(children: [
+                      Expanded(child: Text(tr('폴란드어유니버스'), style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w800, color: AppColors.rojo))),
+                      // 닫기 단추는 언제나 보이게(외부 리뷰 12-13 — 끌어내리기만으로 닫히지 않게)
+                      IconButton(tooltip: tr('닫기'), icon: const Icon(Icons.close, color: AppColors.tinta), onPressed: () => Navigator.maybePop(context)),
+                    ]),
                     Text(tr('이용권 선택'), style: const TextStyle(fontSize: 22, fontWeight: FontWeight.w900, color: AppColors.tinta)),
                     const SizedBox(height: 10),
                     // 혜택 = PAYWALL_SPEC §2 유료 목록 그대로
-                    _row(Icons.check_circle, tr('커리큘럼·회화 2단계 이상 전부')),
+                    _row(Icons.check_circle, tr('회화 전체 · 커리큘럼 2단계 이상')),
                     if (_grammarSteps > CurriculumCatalog.instance.freeSteps) _row(Icons.check_circle, trf('문법 {0}단계부터', [CurriculumCatalog.instance.freeSteps + 1])),
                     _row(Icons.check_circle, trf('언어감각 익히기 S{0}부터', [CurriculumCatalog.instance.freeSenseLevels + 1])),
                     if (kCustomScriptLive) _row(Icons.check_circle, tr('맞춤 회화 만들기')),
                     _row(Icons.check_circle, isIOS ? tr('로그인하면 아이폰·아이패드 어디서나') : tr('로그인하면 다른 기기에서도')),
                     const SizedBox(height: 4),
-                    Text(trf('무료: 커리큘럼·회화 1단계 · 언어감각 S{0}까지', [CurriculumCatalog.instance.freeSenseLevels]), style: const TextStyle(fontSize: 12, color: AppColors.tintaLight, height: 1.4)),
+                    Text(trf('무료: 회화 왕초보 전부 · 초보 절반 · 중급부터 다섯 편씩 · 커리큘럼 1단계 · 언어감각 S{0}까지', [CurriculumCatalog.instance.freeSenseLevels]), style: const TextStyle(fontSize: 12, color: AppColors.tintaLight, height: 1.4)),
                     const SizedBox(height: 10),
                     Text(tr('폴란드어유니버스'), style: const TextStyle(fontSize: 12.5, fontWeight: FontWeight.w800, color: AppColors.tintaLight)),
                     const SizedBox(height: 6),
@@ -137,6 +141,7 @@ class _PaywallScreenState extends State<PaywallScreen> {
                           style: const TextStyle(fontSize: 12, color: AppColors.tinta, height: 1.45, fontWeight: FontWeight.w600),
                         ),
                       ),
+                    if (_loaded == true) ...[
                     FilledButton(
                       style: FilledButton.styleFrom(backgroundColor: AppColors.rojo, foregroundColor: Colors.white, minimumSize: const Size.fromHeight(54), textStyle: const TextStyle(fontSize: 16.5, fontWeight: FontWeight.w900), shape: const StadiumBorder()),
                       onPressed: busy || sel == null || selPrice == null ? null : () => Purchase.buy(sel.id),
@@ -146,10 +151,11 @@ class _PaywallScreenState extends State<PaywallScreen> {
                     ),
                     const SizedBox(height: 8),
                     Text(
-                      isIOS ? trf('구독 해지: 아이폰 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소', ['Talkverse']) : trf('구독 해지: Google Play → 프로필 → 결제 및 정기 결제 → 정기 결제 → {0} → 해지', ['Talkverse']),
+                      isIOS ? trf('구독 해지: 설정 → 내 이름(Apple ID) → 구독 → {0} → 구독 취소', ['Talkverse']) : trf('구독 해지: Google Play → 프로필 → 결제 및 정기 결제 → 정기 결제 → {0} → 해지', ['Talkverse']),
                       textAlign: TextAlign.center,
                       style: const TextStyle(fontSize: 11.5, color: AppColors.tintaLight, height: 1.4),
                     ),
+                    ],
                     const SizedBox(height: 6),
                     OutlinedButton(
                       style: OutlinedButton.styleFrom(shape: const StadiumBorder(), side: const BorderSide(color: _line), minimumSize: const Size.fromHeight(44)),

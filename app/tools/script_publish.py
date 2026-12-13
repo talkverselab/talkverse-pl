@@ -30,7 +30,7 @@ PREFIX = 'script/pl'
 
 def current():
     paths = sorted(glob.glob(str(DATA / 'dialogues/R[0-4]/*/*.json'))) + sorted(glob.glob(str(DATA / 'grammar/*.json')))  # 문법 전부(steps·lessonN·sense_course, 2026-11-23)
-    paths += sorted(glob.glob(str(DATA / 'sentences/*.json'))) + sorted(glob.glob(str(DATA / 'freq/*.json'))) + sorted(glob.glob(str(DATA / 'i18n/*.json')))  # 자주 쓰는 문장·절벽 자료(12-03 vi 체크리스트 1-3). 실전연습(opi)·지도 장소는 생기면 여기에 더한다
+    paths += sorted(glob.glob(str(DATA / 'sentences/*.json'))) + sorted(glob.glob(str(DATA / 'freq/*.json'))) + sorted(glob.glob(str(DATA / 'i18n/*.json'))) + sorted(glob.glob(str(DATA / 'map_places.json')))  # (지도 장소 12-13) 자주 쓰는 문장·절벽 자료(12-03 vi 체크리스트 1-3). 실전연습(opi)·지도 장소는 생기면 여기에 더한다
     out = {}
     for p in paths:
         b = Path(p).read_bytes()

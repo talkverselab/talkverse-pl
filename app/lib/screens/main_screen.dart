@@ -1,3 +1,4 @@
+import '../services/curriculum_service.dart';
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
 
@@ -207,7 +208,15 @@ class HomeScreen extends StatelessWidget {
                         ],
                       ),
                     ),
-                    const StreakChip(days: 1),
+                    // 연속 학습 칩 — 늘 1 이던 것을 실제 연속 일수로, 0 이면 숨김(외부 리뷰 12-13)
+                    FutureBuilder<void>(
+                      future: CurriculumService.instance.ensureLoaded(),
+                      builder: (c, _) {
+                        final svc = CurriculumService.instance;
+                        final n = svc.state.streakShown(svc.today);
+                        return n > 0 ? StreakChip(days: n) : const SizedBox.shrink();
+                      },
+                    ),
                     const SizedBox(width: 8),
                     Container(
                       width: 36,

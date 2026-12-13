@@ -2,6 +2,7 @@ import 'dart:math';
 
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
+import '../widgets/leave_guard.dart';
 
 import '../core/theme.dart';
 import '../services/ko_reading.dart';
@@ -84,25 +85,25 @@ class _GrammarTestScreenState extends State<GrammarTestScreen> {
   }
 
   void _next() => setState(() {
-        _i++;
-        _picked = null;
-      });
+    _i++;
+    _picked = null;
+  });
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      backgroundColor: AppColors.cal,
-      appBar: AppBar(
-        title: Text(trf('{0} · 테스트', [widget.lesson.title])),
-        actions: const [KoReadingToggleAction()],
+    return LeaveGuard(
+      active: (_i > 0 || _picked != null) && _i < _qs.length,
+      child: Scaffold(
+        backgroundColor: AppColors.cal,
+        appBar: AppBar(title: Text(trf('{0} · 테스트', [widget.lesson.title])), actions: const [KoReadingToggleAction()]),
+        body: _qs.length < 2
+            ? Center(
+                child: Text(tr('예문이 부족해 테스트를 만들 수 없습니다.'), style: TextStyle(color: AppColors.tintaLight)),
+              )
+            : _i >= _qs.length
+            ? _summary()
+            : _question(),
       ),
-      body: _qs.length < 2
-          ? Center(
-              child: Text(tr('예문이 부족해 테스트를 만들 수 없습니다.'),
-                  style: TextStyle(color: AppColors.tintaLight)))
-          : _i >= _qs.length
-              ? _summary()
-              : _question(),
     );
   }
 
@@ -113,28 +114,31 @@ class _GrammarTestScreenState extends State<GrammarTestScreen> {
       children: [
         Row(
           children: [
-            Text('${_i + 1} / ${_qs.length}',
-                style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.tintaLight)),
+            Text(
+              '${_i + 1} / ${_qs.length}',
+              style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.tintaLight),
+            ),
             const Spacer(),
-            Text(trf('맞힌 수 {0}', [_score]),
-                style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.oliva)),
+            Text(
+              trf('맞힌 수 {0}', [_score]),
+              style: const TextStyle(fontWeight: FontWeight.w800, color: AppColors.oliva),
+            ),
           ],
         ),
         const SizedBox(height: 18),
-        Text(q.ko,
-            style: const TextStyle(
-                fontSize: 22, height: 1.4, fontWeight: FontWeight.w900, color: AppColors.tinta)),
+        Text(
+          q.ko,
+          style: const TextStyle(fontSize: 22, height: 1.4, fontWeight: FontWeight.w900, color: AppColors.tinta),
+        ),
         const SizedBox(height: 6),
-        Text(trf('패턴 · {0}', [q.label]),
-            style: const TextStyle(fontSize: 12, color: AppColors.tintaLight)),
+        Text(trf('패턴 · {0}', [q.label]), style: const TextStyle(fontSize: 12, color: AppColors.tintaLight)),
         const SizedBox(height: 18),
         for (final c in q.choices) _choice(q, c),
         if (_picked != null) ...[
           if (q.rd.isNotEmpty)
             Padding(
               padding: const EdgeInsets.only(top: 6),
-              child: KoReadingText(trf('정답 독음 · {0}', [q.rd]),
-                  style: const TextStyle(fontSize: 13, color: AppColors.rojoDeep)),
+              child: KoReadingText(trf('정답 독음 · {0}', [q.rd]), style: const TextStyle(fontSize: 13, color: AppColors.rojoDeep)),
             ),
           const SizedBox(height: 14),
           SizedBox(
@@ -142,8 +146,7 @@ class _GrammarTestScreenState extends State<GrammarTestScreen> {
             child: FilledButton(
               style: FilledButton.styleFrom(backgroundColor: AppColors.rojo),
               onPressed: _next,
-              child: Text(_i == _qs.length - 1 ? tr('결과 보기') : tr('다음'),
-                  style: const TextStyle(fontWeight: FontWeight.w800)),
+              child: Text(_i == _qs.length - 1 ? tr('결과 보기') : tr('다음'), style: const TextStyle(fontWeight: FontWeight.w800)),
             ),
           ),
         ],
@@ -158,8 +161,8 @@ class _GrammarTestScreenState extends State<GrammarTestScreen> {
     final Color border = !picked
         ? AppColors.tintaLight.withValues(alpha: 0.3)
         : isAns
-            ? AppColors.oliva
-            : (isMine ? AppColors.rojo : AppColors.tintaLight.withValues(alpha: 0.2));
+        ? AppColors.oliva
+        : (isMine ? AppColors.rojo : AppColors.tintaLight.withValues(alpha: 0.2));
     return Padding(
       padding: const EdgeInsets.only(bottom: 8),
       child: InkWell(
@@ -175,9 +178,10 @@ class _GrammarTestScreenState extends State<GrammarTestScreen> {
           child: Row(
             children: [
               Expanded(
-                child: Text(c,
-                    style: const TextStyle(
-                        fontSize: 16, fontWeight: FontWeight.w700, color: AppColors.tinta)),
+                child: Text(
+                  c,
+                  style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w700, color: AppColors.tinta),
+                ),
               ),
               if (picked && isAns) const Icon(Icons.check_circle, color: AppColors.oliva),
               if (picked && isMine && !isAns) const Icon(Icons.cancel, color: AppColors.rojo),
@@ -193,21 +197,24 @@ class _GrammarTestScreenState extends State<GrammarTestScreen> {
       padding: const EdgeInsets.all(20),
       children: [
         const SizedBox(height: 12),
-        Text('$_score / ${_qs.length}',
-            textAlign: TextAlign.center,
-            style: const TextStyle(fontSize: 44, fontWeight: FontWeight.w900, color: AppColors.rojo)),
+        Text(
+          '$_score / ${_qs.length}',
+          textAlign: TextAlign.center,
+          style: const TextStyle(fontSize: 44, fontWeight: FontWeight.w900, color: AppColors.rojo),
+        ),
         const SizedBox(height: 6),
-        Text(_score == _qs.length ? tr('전부 맞혔어요!') : tr('틀린 문제를 다시 확인해 보세요'),
-            textAlign: TextAlign.center,
-            style: const TextStyle(color: AppColors.tintaLight)),
+        Text(
+          _score == _qs.length ? tr('전부 맞혔어요!') : tr('틀린 문제를 다시 확인해 보세요'),
+          textAlign: TextAlign.center,
+          style: const TextStyle(color: AppColors.tintaLight),
+        ),
         const SizedBox(height: 20),
         for (final (q, mine) in _wrong)
           Card(
             color: Colors.white,
             child: ListTile(
               title: Text(q.answer, style: const TextStyle(fontWeight: FontWeight.w700)),
-              subtitle: Text(trf('{0}\n내 답: {1}', [q.ko, mine]),
-                  style: const TextStyle(fontSize: 12, height: 1.4)),
+              subtitle: Text(trf('{0}\n내 답: {1}', [q.ko, mine]), style: const TextStyle(fontSize: 12, height: 1.4)),
               isThreeLine: true,
               trailing: IconButton(
                 icon: const Icon(Icons.volume_up, color: AppColors.rojo),

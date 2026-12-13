@@ -1,3 +1,4 @@
+import 'core/display_feature_inset.dart';
 import 'package:flutter/material.dart';
 import 'services/curriculum_catalog.dart';
 
@@ -68,7 +69,12 @@ Future<void> embedInit({bool standalone = false}) async {
   // 그림(단어 그림·장면 컷) 기기 내려받기: 버전이 다르면 로딩 화면에서 받고 시작(사용자 지시 2026-11-04 공통)
   final v = WidgetsBinding.instance.platformDispatcher.views.first;
   final wide = v.physicalSize.shortestSide / v.devicePixelRatio >= 600;
-  _syncFirst = await ContentSync.instance.init(large: wide);
+  // 그림 목록 확인은 10초까지만(외부 리뷰 12-13 — 느린 망·오류에서 시작 화면에 멈추지 않게). 넘거나 실패하면 그냥 연다.
+  try {
+    _syncFirst = await ContentSync.instance.init(large: wide).timeout(const Duration(seconds: 10));
+  } catch (_) {
+    _syncFirst = false;
+  }
   await RecordedAudio.instance.init(); // 서버 녹음 목록(저장분 먼저, 새 목록은 뒤에서) — 없는 문장은 기기 음성
 }
 
@@ -104,7 +110,8 @@ class PolishUniverseApp extends StatelessWidget {
             data: mq.copyWith(
               textScaler: mq.textScaler.clamp(maxScaleFactor: 1.2),
             ),
-            child: child ?? const SizedBox.shrink(),
+            // 두 화면 기기(듀오) 가림·좌우 시스템 여백 — 모든 화면 공통(외부 리뷰 12-13, vi 와 같은 틀)
+            child: DisplayFeatureInset(child: child ?? const SizedBox.shrink()),
           );
         },
         // 첫 실행 = 내려받기 → 화면 언어 → 홈(공통 12-08). 언어를 고르면 notifier 가 바뀌어 여기로 다시 온다
