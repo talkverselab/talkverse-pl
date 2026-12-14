@@ -3,6 +3,11 @@
 _전체 다시 씀 2026-11-03, 상태 표 2026-11-06 갱신. 공통 절차 = `~/talkverse/LANG_APP_REPLICATE_PROMPT.md`(①캐릭터 → ②UX/UI → ③아이패드 빌드 → ④회화는 사용자 지시 뒤). 앱 규칙 = `app/CLAUDE.md`._
 
 
+## ★ 필수 회화 5편 (2026-12-14, uk 사용자 지시 — 절차 `~/talkverse/READY/TV_ESSENTIAL_ROLLOUT_20261214.md`)
+- **원고 못 씀**: 작성은 Fable 하위 에이전트만(사용자 지시). 12-14 호출이 Fable 월 한도로 실패(12-19 13시 풀림) → Opus 로 대신 쓰지 않고 uk 에 「Fable 호출 실패」 알림. uk 지시를 기다림.
+- **앱 코드 끝(827a639, 아직 빌드 안 함)**: `Dialogue.series`/`essential`, `DialogueService.essentials(lv)`, 회화 홈 레벨 맨 위 「⭐ 토크버스 필수 회화 ★필수」 줄(주제 줄에서는 그 편 뺌), 편 목록 뱃지. 뱃지 두 문구는 vi b8ba227d 의 20개 언어(vi 화면 언어만 번역 남음 — 번역 정지 중).
+- 남은 순서: Fable 원고 → `assets/data/dialogues/R1/<주제>/tv_01~05.json`(`"series": "토크버스 필수 회화"`) → 제미나이 검수(Opus 하위 에이전트) → 서버 원고 올림 → 빌드 1회(df 12GB·flutter clean 규칙) → 그림 요청서 → uk 보고.
+
 ## ★ 지금 상태 (2026-12-13, uk 「외부 앱 리뷰 수정 + L0 동네 지도」 끝 — uk 가 닫을 때까지 대기)
 - **최종 빌드 25**(Android) https://apps.talkverse.uk/PIaqQ/1410 — 커밋 abd71b9, 서버 원고 rev 33, PC 백업 `-b25.apk`(빌드 24 = 1406 은 지도 핀이 좁은 화면에서 겹치던 판). iOS 는 올리지 않음(통합 앱은 uk).
 - 고친 것(외부 리뷰 `READY/app_review_26_20261213.md` 의 pl high·mid): 구매 예외·복원 30초 제한·기한 지난 구독은 「복원됨」 아님·영수증 400 만 버림·안드로이드 구독 바꿀 때 옛 구독 넘김(kk 본보기)·결제창 X·해지 안내 「설정」·상품 못 받으면 구매 단추 숨김·무료 범위 문구를 실제 잠금대로(왕초보 전부·초보 절반·중급부터 다섯 편)·탈퇴 창에 「구독은 스토어에서 따로 해지」·로그인/탈퇴 20초 제한·이용 기록은 공용 원본 복사(로그인 때만, 로그아웃·탈퇴 때 clear)·마이크 권한+음성 인식 선언·음성 인식 실패를 기억하지 않음·뒤로 갈 때 소리·마이크·영상 멈춤·시작 그림 목록 10초 제한·듀오 좌우 여백(vi 의 DisplayFeatureInset)·문제 풀이 중 뒤로 가기 확인(LeaveGuard)·연속 학습 칩 실제 일수·APK 설치 권한·FileProvider·자체 업데이트 코드 뺌·Gradle 9.3.1/AGP 9.1.1/Kotlin 2.4.0·`docs/store/data_safety.md` 를 사실대로(이용 기록·음성 인식 경로).
