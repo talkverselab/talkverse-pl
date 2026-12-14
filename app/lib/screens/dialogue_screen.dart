@@ -56,13 +56,22 @@ class _DialogueHomeScreenState extends State<DialogueHomeScreen> {
                 for (final lv in svc.regions)
                   if (svc.count(lv) > 0) ...[
                     _LevelHeader(lv: lv, count: svc.count(lv)),
-                    for (final isl in svc.islandsOf(lv))
+                    // 맨 위 줄 = 「토크버스 필수 회화」(서버 원고의 series 가 있는 편). 주제 줄에서는 그 편을 뺀다.
+                    if (svc.essentials(lv).isNotEmpty)
                       _IslandRow(
                         lv: lv,
-                        island: isl,
-                        count: svc.list(region: lv, island: isl).length,
-                        onTap: () => openPane(context, (_) => DialogueListScreen(region: lv, island: isl)),
+                        island: null,
+                        count: svc.essentials(lv).length,
+                        onTap: () => openPane(context, (_) => DialogueListScreen(region: lv, island: null)),
                       ),
+                    for (final isl in svc.islandsOf(lv))
+                      if (svc.list(region: lv, island: isl).any((d) => !d.essential))
+                        _IslandRow(
+                          lv: lv,
+                          island: isl,
+                          count: svc.list(region: lv, island: isl).where((d) => !d.essential).length,
+                          onTap: () => openPane(context, (_) => DialogueListScreen(region: lv, island: isl)),
+                        ),
                     const SizedBox(height: 10),
                   ],
               ],
@@ -129,7 +138,7 @@ class _LevelHeader extends StatelessWidget {
 
 class _IslandRow extends StatelessWidget {
   final String lv;
-  final String island;
+  final String? island; // null = 「토크버스 필수 회화」 줄
   final int count;
   final VoidCallback onTap;
   const _IslandRow({required this.lv, required this.island, required this.count, required this.onTap});
@@ -141,8 +150,14 @@ class _IslandRow extends StatelessWidget {
           color: Colors.transparent,
           child: ListTile(
             onTap: onTap,
-            leading: Text(DialogueService.islandEmoji[island] ?? '💬', style: const TextStyle(fontSize: 26)),
-            title: Text(tr(DialogueService.islandKo[island] ?? island), style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+            leading: Text(island == null ? '⭐' : DialogueService.islandEmoji[island] ?? '💬', style: const TextStyle(fontSize: 26)),
+            title: island == null
+                ? Row(children: [
+                    Flexible(child: Text(tr('토크버스 필수 회화'), style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi))),
+                    const SizedBox(width: 6),
+                    const EssentialBadge(),
+                  ])
+                : Text(tr(DialogueService.islandKo[island] ?? island!), style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi)),
             subtitle: Text(trf('{0}편', [count]), style: const TextStyle(fontSize: 11, color: AppColors.muted)),
             trailing: const Icon(Icons.chevron_right, color: AppColors.muted),
           ),
@@ -150,19 +165,31 @@ class _IslandRow extends StatelessWidget {
       );
 }
 
-/// 주제의 편 목록.
+/// 「★ 필수」 뱃지 — 토크버스 필수 회화 편.
+class EssentialBadge extends StatelessWidget {
+  const EssentialBadge({super.key});
+  @override
+  Widget build(BuildContext context) => Container(
+        padding: const EdgeInsets.symmetric(horizontal: 7, vertical: 2),
+        decoration: BoxDecoration(color: const Color(0xFFC44536), borderRadius: BorderRadius.circular(10)),
+        child: Text(tr('★ 필수'), style: const TextStyle(color: Colors.white, fontSize: 11, fontWeight: FontWeight.w800)),
+      );
+}
+
+/// 주제의 편 목록. [island] 가 null 이면 「토크버스 필수 회화」 편 목록.
 class DialogueListScreen extends StatelessWidget {
   final String region;
-  final String island;
+  final String? island;
   const DialogueListScreen({super.key, required this.region, required this.island});
 
   @override
   Widget build(BuildContext context) {
-    final list = DialogueService.instance.list(region: region, island: island);
+    final svc = DialogueService.instance;
+    final list = island == null ? svc.essentials(region) : svc.list(region: region, island: island).where((d) => !d.essential).toList();
     return Scaffold(
       backgroundColor: AppColors.washi,
       appBar: AppBar(
-        title: Text('${DialogueService.islandEmoji[island] ?? ''} ${tr(DialogueService.islandKo[island] ?? island)} · ${tr(DialogueService.levelKo[region] ?? region)}',
+        title: Text(island == null ? '⭐ ${tr('토크버스 필수 회화')} · ${tr(DialogueService.levelKo[region] ?? region)}' : '${DialogueService.islandEmoji[island] ?? ''} ${tr(DialogueService.islandKo[island] ?? island!)} · ${tr(DialogueService.levelKo[region] ?? region)}',
             style: const TextStyle(color: AppColors.sumi, fontWeight: FontWeight.w800, fontSize: 15)),
       ),
       body: ListView.separated(
@@ -179,7 +206,9 @@ class DialogueListScreen extends StatelessWidget {
                 // 이용권: 무료 단계(1단계 = R0·R1) 밖 편은 자물쇠 → 결제 화면(PAYWALL_SPEC)
                 onTap: () => Entitlement.dialogueLocked(d.id, d.region, d.free) ? Entitlement.showPaywall(context) : openPane(context, (_) => DialogueScreen(dialogue: d)),
                 leading: Text(d.emoji, style: const TextStyle(fontSize: 24)),
-                title: Text(d.title, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+                title: d.essential
+                    ? Row(children: [const EssentialBadge(), const SizedBox(width: 6), Expanded(child: Text(d.title, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi)))])
+                    : Text(d.title, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi)),
                 subtitle: Text(d.sceneShown, maxLines: 2, overflow: TextOverflow.ellipsis, style: const TextStyle(fontSize: 11, color: AppColors.muted, height: 1.3)),
                 trailing: Entitlement.dialogueLocked(d.id, d.region, d.free)
                     ? const Icon(Icons.lock, color: AppColors.muted, size: 18)

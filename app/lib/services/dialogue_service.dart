@@ -131,6 +131,9 @@ class Dialogue {
   final String? art;
   final String kind; // survival short long chat
   final bool? free; // 이용권 없이 열림(편 파일의 free — 서버 원고로 바뀜). 없으면 단계로 판단
+  /// 묶음 이름(편 파일의 `series`, 서버 원고로 바뀜) — 「토크버스 필수 회화」 편은 레벨 맨 위 줄에 ★필수 뱃지와 함께 보인다(ko 68c3d3e).
+  final String series;
+  bool get essential => series.isNotEmpty;
   const Dialogue({
     required this.id,
     required this.region,
@@ -145,6 +148,7 @@ class Dialogue {
     this.art,
     this.kind = 'long',
     this.free,
+    this.series = '',
   });
 
   /// 남자 이름·남자 직업(그 밖은 여자 목소리).
@@ -166,6 +170,7 @@ class Dialogue {
       expressions: (j['expressions'] as List?)?.map((e) => '$e').toList() ?? const [],
       turns: ((j['turns'] as List?) ?? const []).map((t) => DialogueTurn.fromJson(t as Map<String, dynamic>)).toList(),
       art: j['art'] as String?,
+      series: j['series'] is String ? j['series'] as String : '',
     );
   }
 
@@ -312,6 +317,9 @@ class DialogueService {
     out.sort((a, b) => a.orderKey.compareTo(b.orderKey));
     return out;
   }
+
+  /// 「토크버스 필수 회화」 편 — 편 id 순. 편 id 를 코드에 두지 않고 서버 원고의 `series` 로만 고른다.
+  List<Dialogue> essentials(String region) => _byId.values.where((d) => d.essential && d.region == region).toList()..sort((a, b) => a.id.compareTo(b.id));
 
   List<String> islandsOf(String region) {
     final has = _byId.values.where((d) => d.region == region).map((d) => d.island).toSet();
