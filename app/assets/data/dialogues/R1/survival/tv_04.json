@@ -1,0 +1,237 @@
+{
+ "id": "tv_04",
+ "level": "R1",
+ "island": "survival",
+ "kind": "short",
+ "title": "돈 필수 회화 · 잔돈 없으세요",
+ "emoji": "🥨",
+ "scene": "크라쿠프 중앙 광장의 파란 오브바자네크(고리 빵) 수레. 5즈워티짜리 빵 하나를 사려는데 A의 지갑에는 100즈워티 지폐뿐이다",
+ "speakers": {
+  "A": "{name}",
+  "C": "Sprzedawczyni"
+ },
+ "register": "존칭(가게, pan/pani)",
+ "twist_type": "slip",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "돈: Ile kosztuje? · 2~4 złote / 5 이상 złotych · grosz(1즈워티 = 100 groszy) · drobne(잔돈) · reszta(거스름돈)",
+ "expressions": [
+  "dzień dobry",
+  "poproszę",
+  "proszę bardzo"
+ ],
+ "inflect": [
+  [
+   "złoty",
+   "cztery złote",
+   "pięć złotych"
+  ],
+  [
+   "drobne",
+   "drobnych",
+   "drobne"
+  ]
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "series": "토크버스 필수 회화",
+ "free": true,
+ "by": "fable 2026-12-19",
+ "draft": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Dzień dobry. Ile kosztuje obwarzanek?",
+   "rd": "지엔 도브리. 일레 코슈투예 오브바자네크?",
+   "ko": "안녕하세요. 오브바자네크 얼마예요?",
+   "note": "Ile kosztuje…? = ~ 얼마예요?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "C",
+   "es": "Dzień dobry. Cztery złote.",
+   "rd": "지엔 도브리. 치테리 즈워테.",
+   "ko": "안녕하세요. 4즈워티예요.",
+   "note": "2·3·4 뒤에는 złote",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "A obwarzanek z serem?",
+   "rd": "아 오브바자네크 스 세렘?",
+   "ko": "치즈 얹은 건요?",
+   "note": "z serem = 치즈를 얹은",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "C",
+   "es": "Z serem pięć złotych.",
+   "rd": "스 세렘 피엥치 즈워티흐.",
+   "ko": "치즈 얹은 건 5즈워티요.",
+   "note": "5부터는 złotych",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Poproszę jeden z serem.",
+   "rd": "포프로셰 예덴 스 세렘.",
+   "ko": "치즈 얹은 거 하나 주세요.",
+   "note": "poproszę = ~ 주세요",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "es": "Proszę bardzo. Pięć złotych.",
+   "rd": "프로셰 바르조. 피엥치 즈워티흐.",
+   "ko": "여기요. 5즈워티입니다.",
+   "note": "proszę bardzo = 여기 있어요",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Proszę. Mam sto złotych.",
+   "rd": "프로셰. 맘 스토 즈워티흐.",
+   "ko": "여기요. 100즈워티짜리예요.",
+   "note": "sto = 100",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "C",
+   "es": "Sto złotych? Nie ma pan drobnych?",
+   "rd": "스토 즈워티흐? 니에 마 판 드로브니흐?",
+   "ko": "100즈워티요? 잔돈 없으세요?",
+   "note": "가게에서 정말 자주 듣는 말 · drobne = 잔돈",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "es_f": "Sto złotych? Nie ma pani drobnych?",
+   "rd_f": "스토 즈워티흐? 니에 마 파니 드로브니흐?",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Mam dwa złote i pięćdziesiąt groszy.",
+   "rd": "맘 드바 즈워테 이 피엥치지에숑트 그로시.",
+   "ko": "2즈워티 50그로시 있어요.",
+   "note": "pięćdziesiąt groszy = 50그로시",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "es": "Dwa pięćdziesiąt? To za mało.",
+   "rd": "드바 피엥치지에숑트? 토 자 마워.",
+   "ko": "2.50요? 그건 모자라요.",
+   "note": "값은 단위 없이 dwa pięćdziesiąt 로도 말한다",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Przepraszam. To co robimy?",
+   "rd": "프셰프라샴. 토 초 로비미?",
+   "ko": "죄송해요. 그럼 어떡하죠?",
+   "note": "przepraszam = 죄송합니다",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "C",
+   "es": "Dobrze, wydam resztę. Dziewięćdziesiąt pięć złotych.",
+   "rd": "도브제, 비담 레슈테. 지에비엥치지에숑트 피엥치 즈워티흐.",
+   "ko": "좋아요, 거슬러 드릴게요. 95즈워티.",
+   "note": "wydam resztę = 거스름돈을 줄게요",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Dziękuję. Ojej, same monety?",
+   "rd": "지엥쿠예. 오예이, 사메 모네티?",
+   "ko": "감사합니다. 어머, 전부 동전이에요?",
+   "note": "same monety = 동전뿐",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "C",
+   "es": "Tak. Teraz ma pan drobne!",
+   "rd": "타크. 테라스 마 판 드로브네!",
+   "ko": "네. 이제 잔돈 있으시네요!",
+   "note": "ma pan = (손님이) 가지고 계시다",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": true,
+   "flags": [],
+   "emotion": "teasing",
+   "es_f": "Tak. Teraz ma pani drobne!",
+   "rd_f": "타크. 테라스 마 파니 드로브네!",
+   "lemmas": []
+  }
+ ]
+}

@@ -1,0 +1,255 @@
+{
+ "id": "tv_02",
+ "level": "R1",
+ "island": "friends",
+ "kind": "short",
+ "title": "시간 필수 회화 · 여덟 시 반이 아니야",
+ "emoji": "🕢",
+ "scene": "카시아와 영화를 보기로 한 저녁. 약속은 「wpół do ósmej」. A는 극장 앞에서 기다리며 계속 전화를 건다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kasia"
+ },
+ "register": "반말(친구)",
+ "twist_type": "reveal",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "시간: Która godzina? · Jest ósma · o ósmej(여덟 시에) · wpół do ósmej = 7시 30분(여덟 시를 향한 반) · za piętnaście ósma = 7시 45분 · za pięć minut",
+ "expressions": [
+  "czyli",
+  "serio",
+  "spokojnie"
+ ],
+ "inflect": [
+  [
+   "ósma",
+   "ósma",
+   "ósmej"
+  ],
+  [
+   "spóźniać się",
+   "spóźnij",
+   "spóźniam"
+  ]
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "series": "토크버스 필수 회화",
+ "free": true,
+ "by": "fable 2026-12-19",
+ "draft": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Kasia, o której jest film?",
+   "rd": "카시아, 오 크투레이 예스트 필름?",
+   "ko": "카시아, 영화 몇 시야?",
+   "note": "o której? = 몇 시에?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "O ósmej. Spotkajmy się wpół do ósmej.",
+   "rd": "오 우스메이. 스포트카이미 시엥 프푸우 도 우스메이.",
+   "ko": "여덟 시. 일곱 시 반에 만나자.",
+   "note": "o ósmej = 8시에 · wpół do ósmej = 7시 반",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Wpół do ósmej? Czyli ósma trzydzieści?",
+   "rd": "프푸우 도 우스메이? 칠리 우스마 트시지에시치?",
+   "ko": "「프푸우 도 우스메이」? 그러니까 여덟 시 삼십 분?",
+   "note": "czyli = 그러니까 · trzydzieści = 30",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Nie! Wpół do ósmej to siódma trzydzieści.",
+   "rd": "니에! 프푸우 도 우스메이 토 시우드마 트시지에시치.",
+   "ko": "아니! 그건 일곱 시 삼십 분이야.",
+   "note": "wpół do + 다음 시각 = 그 시각 30분 전",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Aha. Siódma trzydzieści, pod kinem.",
+   "rd": "아하. 시우드마 트시지에시치, 폿 키넴.",
+   "ko": "아하. 일곱 시 삼십 분, 극장 앞.",
+   "note": "pod kinem = 극장 앞에서",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Tak. Tylko się nie spóźnij!",
+   "rd": "타크. 틸코 시엥 니에 스푸지니!",
+   "ko": "응. 늦지나 마!",
+   "note": "nie spóźnij się = 늦지 마",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Halo, Kasia? Gdzie jesteś?",
+   "rd": "할로, 카시아? 그지에 예스테시?",
+   "ko": "여보세요, 카시아? 어디야?",
+   "note": "gdzie jesteś? = 어디야?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "W domu. A która godzina?",
+   "rd": "브 도무. 아 크투라 고지나?",
+   "ko": "집. 근데 몇 시야?",
+   "note": "Która godzina? = 지금 몇 시야?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Jest siódma trzydzieści!",
+   "rd": "예스트 시우드마 트시지에시치!",
+   "ko": "일곱 시 삼십 분이야!",
+   "note": "jest + 시각 = 지금 ~시야",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Ojej! Będę za pięć minut.",
+   "rd": "오예이! 벵데 자 피엥치 미누트.",
+   "ko": "어머! 오 분 뒤에 갈게.",
+   "note": "za pięć minut = 5분 뒤에",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Kasia, jest za piętnaście ósma!",
+   "rd": "카시아, 예스트 자 피엥트나시치에 우스마!",
+   "ko": "카시아, 여덟 시 십오 분 전이야!",
+   "note": "za piętnaście ósma = 7시 45분",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Jeszcze pięć minut, serio.",
+   "rd": "예슈체 피엥치 미누트, 세리오.",
+   "ko": "오 분만 더, 진짜야.",
+   "note": "jeszcze = 더, 아직",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Jest ósma! Film się zaczyna.",
+   "rd": "예스트 우스마! 필름 시엥 자치나.",
+   "ko": "여덟 시야! 영화 시작해.",
+   "note": "zaczyna się = 시작한다",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "shout",
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Spokojnie. Film jest o dziewiątej.",
+   "rd": "스포코이니에. 필름 예스트 오 지에비옹테이.",
+   "ko": "진정해. 영화는 아홉 시야.",
+   "note": "o dziewiątej = 9시에",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 15,
+   "speaker": "A",
+   "es": "Co? Mówiłaś, że o ósmej!",
+   "rd": "초? 무비와시, 제 오 우스메이!",
+   "ko": "뭐? 여덟 시라고 했잖아!",
+   "note": "mówiłaś = 네가 말했잖아(카시아에게, 여성형)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 16,
+   "speaker": "B",
+   "es": "Tak. Bo zawsze się spóźniam.",
+   "rd": "타크. 보 자프셰 시엥 스푸지니암.",
+   "ko": "응. 내가 늘 늦으니까.",
+   "note": "zawsze = 항상 · spóźniam się = 나는 늦는다",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  }
+ ]
+}

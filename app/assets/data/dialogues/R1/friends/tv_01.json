@@ -1,0 +1,243 @@
+{
+ "id": "tv_01",
+ "level": "R1",
+ "island": "friends",
+ "kind": "short",
+ "title": "숫자 필수 회화 · 그건 누구 번호야",
+ "emoji": "📱",
+ "scene": "크라쿠프 카지미에시의 카페. 카시아가 A의 새 폴란드 번호를 묻는데, A는 번호를 못 외워 휴대폰 연락처를 보고 세 자리씩 불러 준다. 옆에는 쿠바가 앉아 있다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kasia",
+  "C": "Kuba"
+ },
+ "register": "반말(친구)",
+ "twist_type": "reveal",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "숫자 0~9: zero · jeden · dwa · trzy · cztery · pięć · sześć · siedem · osiem · dziewięć — 전화번호는 세 자리씩 끊어 부른다",
+ "expressions": [
+  "jasne",
+  "dalej",
+  "spoko"
+ ],
+ "inflect": [
+  [
+   "numer",
+   "numer",
+   "numeru"
+  ],
+  [
+   "dzwonić",
+   "dzwonię",
+   "dzwoni"
+  ]
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "series": "토크버스 필수 회화",
+ "free": true,
+ "by": "fable 2026-12-19",
+ "draft": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Daj mi swój numer telefonu.",
+   "rd": "다이 미 스푸이 누메르 텔레포누.",
+   "ko": "네 전화번호 좀 줘.",
+   "note": "numer telefonu = 전화번호",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Jasne. Ale nie pamiętam numeru.",
+   "rd": "야스네. 알레 니에 파미엥탐 누메루.",
+   "ko": "그럼. 근데 번호가 기억 안 나.",
+   "note": "nie pamiętam + 생격(numeru)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Nic nie szkodzi. Zobacz w telefonie.",
+   "rd": "니츠 니에 슈코지. 조바치 프 텔레포니에.",
+   "ko": "괜찮아. 휴대폰에서 봐.",
+   "note": "nic nie szkodzi = 괜찮아",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Mam! Zero, jeden, dwa.",
+   "rd": "맘! 제로, 예덴, 드바.",
+   "ko": "찾았다! 영, 일, 이.",
+   "note": "zero 0 · jeden 1 · dwa 2",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "B",
+   "es": "Zero, jeden, dwa. Dalej?",
+   "rd": "제로, 예덴, 드바. 달레이?",
+   "ko": "영, 일, 이. 다음은?",
+   "note": "dalej = 계속, 그다음",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Trzy, cztery, pięć.",
+   "rd": "트시, 치테리, 피엥치.",
+   "ko": "삼, 사, 오.",
+   "note": "trzy 3 · cztery 4 · pięć 5",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "B",
+   "es": "Trzy, cztery, pięć. I co dalej?",
+   "rd": "트시, 치테리, 피엥치. 이 초 달레이?",
+   "ko": "삼, 사, 오. 그리고 그다음은?",
+   "note": "폴란드 휴대폰 번호는 아홉 자리",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Sześć, siedem, osiem.",
+   "rd": "셰시치, 시에뎀, 오시엠.",
+   "ko": "육, 칠, 팔.",
+   "note": "sześć 6 · siedem 7 · osiem 8",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Sześć, siedem, osiem. A dziewięć?",
+   "rd": "셰시치, 시에뎀, 오시엠. 아 지에비엥치?",
+   "ko": "육, 칠, 팔. 구는?",
+   "note": "dziewięć 9",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "A",
+   "es": "Dziewięć? Nie ma. To już koniec.",
+   "rd": "지에비엥치? 니에 마. 토 유슈 코니에츠.",
+   "ko": "구? 없어. 이게 끝이야.",
+   "note": "nie ma = 없어 · koniec = 끝",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "Dobrze, dzwonię do ciebie.",
+   "rd": "도브제, 즈보니에 도 치에비에.",
+   "ko": "좋아, 너한테 전화 건다.",
+   "note": "dzwonię do ciebie = 너에게 전화해",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "C",
+   "es": "O, ktoś do mnie dzwoni.",
+   "rd": "오, 크토시 도 므니에 즈보니.",
+   "ko": "어, 누가 나한테 전화하네.",
+   "note": "ktoś = 누군가 · do mnie = 나에게",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Kuba, to ja dzwonię!",
+   "rd": "쿠바, 토 야 즈보니에!",
+   "ko": "쿠바, 전화 거는 건 나야!",
+   "note": "to ja = 그건 나야",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "A",
+   "es": "Jak to? Mam ten numer pod \"Ja\"!",
+   "rd": "야크 토? 맘 텐 누메르 폿 야!",
+   "ko": "어떻게 된 거야? 이 번호 「나(Ja)」로 저장돼 있는데!",
+   "note": "ja = 나 · pod \"Ja\" = 「나」라는 이름으로",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 15,
+   "speaker": "C",
+   "es": "Spoko. Sam to wpisałem. \"Ja\" to ja!",
+   "rd": "스포코. 삼 토 프피사웸. 야 토 야!",
+   "ko": "괜찮아. 내가 직접 넣었거든. 「나」는 나야!",
+   "note": "sam wpisałem = 내가 직접 입력했어(쿠바 본인 과거형)",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": []
+  }
+ ]
+}

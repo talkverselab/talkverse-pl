@@ -1,0 +1,229 @@
+{
+ "id": "tv_05",
+ "level": "R1",
+ "island": "life",
+ "kind": "short",
+ "title": "큰 숫자 필수 회화 · 천 즈워티짜리 집",
+ "emoji": "🏠",
+ "scene": "크라쿠프에서 살 집을 구하는 A. 올라가 휴대폰으로 월세 광고를 하나씩 읽어 준다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Ola"
+ },
+ "register": "반말(친구)",
+ "twist_type": "reveal",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "큰 숫자: tysiąc(1,000) · 2~4 tysiące · 5 이상 tysięcy · milion(백만) — 월세 묻기 za miesiąc · za drogo",
+ "expressions": [
+  "dobra",
+  "czekaj",
+  "biorę"
+ ],
+ "inflect": [
+  [
+   "tysiąc",
+   "trzy tysiące",
+   "pięć tysięcy"
+  ],
+  [
+   "milion",
+   "milion",
+   "miliona"
+  ]
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "series": "토크버스 필수 회화",
+ "free": true,
+ "by": "fable 2026-12-19",
+ "draft": true,
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Ola, szukam mieszkania w Krakowie.",
+   "rd": "올라, 슈캄 미에슈카니아 프 크라코비에.",
+   "ko": "올라, 나 크라쿠프에서 집 구하고 있어.",
+   "note": "szukam + 생격(mieszkania)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Kupić? Mieszkanie kosztuje milion!",
+   "rd": "쿠피치? 미에슈카니에 코슈투예 밀리온!",
+   "ko": "사려고? 집 한 채가 백만이야!",
+   "note": "kupić = 사다 · milion = 백만",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Nie kupić, wynająć! Nie mam miliona.",
+   "rd": "니에 쿠피치, 비나용치! 니에 맘 밀리오나.",
+   "ko": "사는 게 아니라 빌리는 거야! 백만은 없어.",
+   "note": "wynająć = 세 들다 · nie mam + 생격(miliona)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Dobra. To kosztuje pięć tysięcy.",
+   "rd": "도브라. 토 코슈투예 피엥치 티시엥치.",
+   "ko": "알았어. 이건 오천이야.",
+   "note": "5부터는 tysięcy",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Pięć tysięcy? Za drogo!",
+   "rd": "피엥치 티시엥치? 자 드로고!",
+   "ko": "오천? 너무 비싸!",
+   "note": "za drogo = 너무 비싸",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "A to? Trzy tysiące za miesiąc.",
+   "rd": "아 토? 트시 티시옹체 자 미에숑츠.",
+   "ko": "그럼 이건? 한 달에 삼천.",
+   "note": "2·3·4 뒤에는 tysiące · za miesiąc = 한 달에",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Trzy tysiące złotych? Lepiej.",
+   "rd": "트시 티시옹체 즈워티흐? 레피에이.",
+   "ko": "삼천 즈워티? 좀 낫네.",
+   "note": "lepiej = 더 낫다",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Plus czynsz i prąd. Razem cztery tysiące.",
+   "rd": "플루스 친슈 이 프론트. 라젬 치테리 티시옹체.",
+   "ko": "관리비랑 전기는 따로야. 다 해서 사천.",
+   "note": "폴란드 월세 광고는 관리비(czynsz)·공과금이 따로 붙는 일이 많다",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Cztery tysiące? Też za drogo!",
+   "rd": "치테리 티시옹체? 테슈 자 드로고!",
+   "ko": "사천? 그것도 너무 비싸!",
+   "note": "też = ~도",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Czekaj. Tu jest za tysiąc!",
+   "rd": "체카이. 투 예스트 자 티시옹츠!",
+   "ko": "잠깐. 여기 천짜리가 있어!",
+   "note": "tysiąc = 1,000 · za tysiąc = 천 즈워티에",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Tysiąc złotych? Biorę! Gdzie to jest?",
+   "rd": "티시옹츠 즈워티흐? 비오레! 그지에 토 예스트?",
+   "ko": "천 즈워티? 할래! 어디야?",
+   "note": "biorę = 내가 할게(가져갈게)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "W centrum. Piętnaście metrów, duże drzwi.",
+   "rd": "프 첸트룸. 피엥트나시치에 메트루프, 두제 드즈비.",
+   "ko": "시내야. 15제곱미터에 큰 문.",
+   "note": "piętnaście = 15 · 집 넓이는 metrów 로 말한다",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Duże drzwi? Dlaczego duże?",
+   "rd": "두제 드즈비? 들라체고 두제?",
+   "ko": "큰 문? 왜 커?",
+   "note": "dlaczego? = 왜?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Bo to jest garaż.",
+   "rd": "보 토 예스트 가라슈.",
+   "ko": "차고거든.",
+   "note": "bo = 왜냐하면 · garaż = 차고",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  }
+ ]
+}
