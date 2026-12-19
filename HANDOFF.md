@@ -3,11 +3,14 @@
 _전체 다시 씀 2026-11-03, 상태 표 2026-11-06 갱신. 공통 절차 = `~/talkverse/LANG_APP_REPLICATE_PROMPT.md`(①캐릭터 → ②UX/UI → ③아이패드 빌드 → ④회화는 사용자 지시 뒤). 앱 규칙 = `app/CLAUDE.md`._
 
 
-## ★ 필수 회화 5편 (2026-12-14, uk 사용자 지시 — 절차 `~/talkverse/READY/TV_ESSENTIAL_ROLLOUT_20261214.md`)
-- **원고 못 씀**: 작성은 Fable 하위 에이전트만(사용자 지시). 12-14 호출이 Fable 월 한도로 실패(12-19 13시 풀림) → Opus 로 대신 쓰지 않고 uk 에 「Fable 호출 실패」 알림. uk 지시를 기다림.
-- **앱 코드 끝(827a639, 아직 빌드 안 함)**: `Dialogue.series`/`essential`, `DialogueService.essentials(lv)`, 회화 홈 레벨 맨 위 「⭐ 토크버스 필수 회화 ★필수」 줄(주제 줄에서는 그 편 뺌), 편 목록 뱃지. 뱃지 두 문구는 vi b8ba227d 의 20개 언어(vi 화면 언어만 번역 남음 — 번역 정지 중).
-- **uk 답(NOTICES 12-14 12:00)**: 12-19 13:00 Fable 이 풀리면 같은 Fable 에이전트(12-14 실패한 것)를 이어 돌려 쓴다. pl 은 Opus 판이 없다(서버에도 없음). 이 세션에 12-19 13:07 한 번 알림을 걸어 둠 — 세션이 그 사이 재시작되면 새 Fable 에이전트로 같은 지시를 내린다(지시문은 이 세션 기록 12-14 의 「Write 5 Polish essential dialogues」).
-- 남은 순서: Fable 원고 → `assets/data/dialogues/R1/<주제>/tv_01~05.json`(`"series": "토크버스 필수 회화"`) → 제미나이 검수(Opus 하위 에이전트) → 서버 원고 올림 → 그림 요청서 → (빌드·화면 컷은 사용자가 말할 때 일괄, NOTICES 12-14 12:20) → uk 보고.
+## ★ 필수 회화 5편 (2026-12-19 끝 — 빌드만 남음, 절차 `~/talkverse/READY/TV_ESSENTIAL_ROLLOUT_20261214.md`)
+- **원고 = Fable 하위 에이전트 작성**(12-19, 12-14 은 Fable 한도로 실패): `app/assets/data/dialogues/R1/friends/tv_01·02`, `life/tv_03·05`, `survival/tv_04`(`series: 토크버스 필수 회화`, `free: true`). 커밋 8af641c, 서버 원고 rev 34(12-14 뱃지 문구 20개 언어도 함께).
+  1 숫자 · 그건 누구 번호야 / 2 시간 · 여덟 시 반이 아니야 / 3 요일 · 그럼 언제 만들어 / 4 돈 · 잔돈 없으세요 / 5 큰 숫자 · 천 즈워티짜리 집.
+- 검사기 남은 오류 = 「R1 에 복수(수사)」·「턴 수 6~8」뿐 — 시리즈 사양(숫자 주제·14줄 안팎)이라 예외로 둠. `pubspec.yaml` 에 `R1/survival/` 자산 추가, `test/usage_test.dart` 무료 편 66 → 71, `tool/usage_catalog.json` 다시 만듦.
+- **제미나이 검수 못 함**: pl 크롬(M4 9249, `~/chrome-grok-pl`)이 꺼져 있고 구글 로그인 전. 로그인되면 Opus 하위 에이전트로 1회(Fable 이 짚은 자신 없는 곳: tv_01 10·14턴, tv_02 2·11턴, tv_03 14턴 일요일 가게, tv_04 값, tv_05 8턴 czynsz). `tools/gemini_send.py` 는 vi 의 블록별 답 읽기 식으로 고침.
+- **그림 요청서** `~/talkverse/READY/pl_tv_scene_request_20261219.md`(5편 38컷, 「Fable 작성 원고」 표시).
+- **앱 코드**(827a639): series → R1 맨 위 「⭐ 토크버스 필수 회화 ★필수」 줄. **빌드는 사용자 일괄 때**(빌드 25 에는 코드가 없어 지금은 각 주제 줄에 섞여 보임). 화면 컷도 그때.
+- 번역 남음: 5편 제목·장면·뜻 20개 언어, 뱃지 문구 vi 화면 언어(번역 정지 중).
 
 ## ★ 지금 상태 (2026-12-13, uk 「외부 앱 리뷰 수정 + L0 동네 지도」 끝 — uk 가 닫을 때까지 대기)
 - **최종 빌드 25**(Android) https://apps.talkverse.uk/PIaqQ/1410 — 커밋 abd71b9, 서버 원고 rev 33, PC 백업 `-b25.apk`(빌드 24 = 1406 은 지도 핀이 좁은 화면에서 겹치던 판). iOS 는 올리지 않음(통합 앱은 uk).
