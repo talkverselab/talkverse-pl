@@ -1,0 +1,249 @@
+{
+ "id": "tv_10",
+ "level": "R1",
+ "island": "survival",
+ "kind": "short",
+ "title": "없다 필수 회화 · 쿠바가 다녀갔다",
+ "emoji": "☕",
+ "scene": "오후, 마레크가 일하는 카페. A가 진열장을 보며 이것저것 달라고 하는데 마레크의 대답은 번번이 「nie ma」다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Marek",
+  "C": "Kuba"
+ },
+ "register": "반말(친구)",
+ "twist_type": "reveal",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "survival"
+ ],
+ "goal": "있다 / 없다: Jest sernik? → Nie ma sernika · Są pączki? → Nie ma pączków — nie ma 뒤에서는 낱말 끝이 바뀐다(생격): kanapka → kanapki · ciasto → ciasta · kawa → kawy · mleko → mleka",
+ "expressions": [
+  "niestety",
+  "szkoda",
+  "poproszę"
+ ],
+ "inflect": [
+  [
+   "sernik",
+   "sernik",
+   "sernika"
+  ],
+  [
+   "kawa",
+   "kawa",
+   "kawy"
+  ],
+  [
+   "mleko",
+   "mlekiem",
+   "mleka"
+  ]
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "series": "토크버스 필수 회화",
+ "free": true,
+ "by": "fable 2026-12-21",
+ "draft": true,
+ "why": "폴란드어의 일곱 격 가운데 학습자가 맨 먼저, 가장 자주 부딪히는 것이 「없다·안 ~하다」 뒤의 생격이다(jest kawa ↔ nie ma kawy). 한국어는 「커피 있어요 / 커피 없어요」로 낱말이 그대로라서 꼭 틀리고, 가게·식당에서 날마다 듣는 말이다.",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "A",
+   "es": "Cześć, Marek! Jest sernik?",
+   "rd": "체시치, 마레크! 예스트 세르니크?",
+   "ko": "안녕, 마레크! 치즈케이크 있어?",
+   "note": "jest …? = … 있어? · sernik = 폴란드식 치즈케이크",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "B",
+   "es": "Cześć! Niestety, nie ma sernika.",
+   "rd": "체시치! 니에스테티, 니에 마 세르니카.",
+   "ko": "안녕! 아쉽지만 치즈케이크는 없어.",
+   "note": "nie ma = 없다 · sernik → sernika · niestety = 아쉽게도",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "A",
+   "es": "Szkoda. A pączki? Są pączki?",
+   "rd": "슈코다. 아 폰치키? 송 폰치키?",
+   "ko": "아쉽네. 도넛은? 도넛 있어?",
+   "note": "여러 개면 są …? · pączki = 폴란드식 도넛 · szkoda = 아쉽다",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "B",
+   "es": "Nie ma pączków.",
+   "rd": "니에 마 폰치쿠프.",
+   "ko": "도넛 없어.",
+   "note": "없을 때는 하나든 여럿이든 nie ma · pączki → pączków",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "A kanapka? Jest kanapka z serem?",
+   "rd": "아 카나프카? 예스트 카나프카 스 세렘?",
+   "ko": "샌드위치는? 치즈 샌드위치 있어?",
+   "note": "kanapka z serem = 치즈 샌드위치",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "B",
+   "es": "Nie ma kanapki. I nie ma sera.",
+   "rd": "니에 마 카나프키. 이 니에 마 세라.",
+   "ko": "샌드위치 없어. 치즈도 없어.",
+   "note": "kanapka → kanapki · ser → sera",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "A ciasto? Jest jakieś ciasto?",
+   "rd": "아 치아스토? 예스트 야키에시 치아스토?",
+   "ko": "케이크는? 케이크 아무거나 있어?",
+   "note": "jakieś = 아무거나, 어떤",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Nie ma ciasta. Nic nie ma.",
+   "rd": "니에 마 치아스타. 니츠 니에 마.",
+   "ko": "케이크 없어. 아무것도 없어.",
+   "note": "ciasto → ciasta · nic nie ma = 아무것도 없다",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "Jak to nic nie ma? Dlaczego?",
+   "rd": "야크 토 니츠 니에 마? 들라체고?",
+   "ko": "아무것도 없다니? 왜?",
+   "note": "jak to? = 그게 무슨 말이야?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "B",
+   "es": "Bo rano był tu Kuba.",
+   "rd": "보 라노 비우 투 쿠바.",
+   "ko": "아침에 쿠바가 왔다 갔거든.",
+   "note": "rano = 아침에 · był tu = 여기 있었다(왔다 갔다)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Aha… A kawa? Jest kawa?",
+   "rd": "아하… 아 카바? 예스트 카바?",
+   "ko": "아하… 커피는? 커피 있어?",
+   "note": "kawa = 커피",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "B",
+   "es": "Kawa jest! Kuba nie pije kawy.",
+   "rd": "카바 예스트! 쿠바 니에 피예 카비.",
+   "ko": "커피는 있어! 쿠바는 커피를 안 마시거든.",
+   "note": "nie pije kawy: 「안 ~하다」 뒤에서도 kawa → kawy",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "A",
+   "es": "Super. Poproszę kawę z mlekiem.",
+   "rd": "수페르. 포프로셰 카베 즈 믈레키엠.",
+   "ko": "좋아. 우유 넣은 커피 줘.",
+   "note": "달라고 할 때는 kawę · z mlekiem = 우유를 넣은",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "B",
+   "es": "Kawa jest. Mleka nie ma.",
+   "rd": "카바 예스트. 믈레카 니에 마.",
+   "ko": "커피는 있어. 우유는 없어.",
+   "note": "mleko → mleka · 순서를 바꿔 Mleka nie ma 라고도 한다",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "stiff",
+   "lemmas": []
+  },
+  {
+   "num": 15,
+   "speaker": "C",
+   "es": "Cześć! Marek, jest jeszcze sernik?",
+   "rd": "체시치! 마레크, 예스트 예슈체 세르니크?",
+   "ko": "안녕! 마레크, 치즈케이크 더 있어?",
+   "note": "jeszcze = 더, 아직",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  }
+ ]
+}

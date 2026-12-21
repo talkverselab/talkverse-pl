@@ -1,0 +1,277 @@
+{
+ "id": "tv_09",
+ "level": "R1",
+ "island": "friends",
+ "kind": "short",
+ "title": "과거형 필수 회화 · 나도 「비왐」",
+ "emoji": "🍿",
+ "scene": "월요일, 마레크의 카페 구석 자리. 카시아와 쿠바가 주말에 뭐 했는지 묻고 답하고, A는 들은 대로 따라 말하다가 남녀 꼴을 바꿔 말해 버린다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kasia",
+  "C": "Kuba"
+ },
+ "register": "반말(친구)",
+ "twist_type": "slip",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "friends"
+ ],
+ "goal": "과거형은 말하는 사람의 성에 따라 다르다: 남 byłem · spałem · jadłem / 여 byłam · spałam · jadłam — 「너」도 byłeś / byłaś",
+ "expressions": [
+  "brawo",
+  "super",
+  "ojej"
+ ],
+ "inflect": [
+  [
+   "być",
+   "byłem",
+   "byłam"
+  ],
+  [
+   "spać",
+   "spałem",
+   "spałam"
+  ],
+  [
+   "robić",
+   "robiłeś",
+   "robiłam"
+  ]
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "series": "토크버스 필수 회화",
+ "free": true,
+ "by": "fable 2026-12-21",
+ "draft": true,
+ "why": "한국어 과거형 「-었어」에는 성이 없어서, 한국어 화자는 들은 꼴을 그대로 따라 하다 남자가 byłam, 여자가 byłem 이라고 말하는 실수를 가장 오래 한다. 「어제 뭐 했어」는 날마다 하는 말이라 일찍 굳혀야 한다.",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "B",
+   "es": "Kuba, gdzie byłeś w sobotę?",
+   "rd": "쿠바, 그지에 비웨시 프 소보테?",
+   "ko": "쿠바, 토요일에 어디 있었어?",
+   "note": "byłeś = (남자인 너) 있었어",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "C",
+   "es": "Byłem w domu. Spałem cały dzień. A ty, gdzie byłaś?",
+   "rd": "비웸 브 도무. 스파웸 차위 지엔. 아 티, 그지에 비와시?",
+   "ko": "집에 있었어. 하루 종일 잤어. 너는 어디 있었어?",
+   "note": "남자는 byłem · spałem — 여자인 카시아에게는 byłaś",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Byłam w kinie. A potem jadłam ciasto u babci.",
+   "rd": "비왐 프 키니에. 아 포템 야드왐 치아스토 우 밥치.",
+   "ko": "영화관에 있었어. 그러고 나서 할머니 집에서 케이크 먹었어.",
+   "note": "여자는 byłam · jadłam · potem = 그다음에",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "C",
+   "es": "A ty? Też byłeś w kinie?",
+   "rd": "아 티? 테슈 비웨시 프 키니에?",
+   "ko": "너는? 너도 영화관에 있었어?",
+   "note": "묻는 상대의 성에 맞춘다: byłeś(남) / byłaś(여)",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": [],
+   "es_f": "A ty? Też byłaś w kinie?",
+   "rd_f": "아 티? 테슈 비와시 프 키니에?"
+  },
+  {
+   "num": 5,
+   "speaker": "A",
+   "es": "Tak, ja też byłam w kinie.",
+   "rd": "타크, 야 테슈 비왐 프 키니에.",
+   "ko": "응, 나도 영화관에 있었어.",
+   "note": "A 의 실수: 남자는 byłem, 여자는 byłam 인데 반대로 말했다",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": [],
+   "es_f": "Tak, ja też byłem w kinie.",
+   "rd_f": "타크, 야 테슈 비웸 프 키니에."
+  },
+  {
+   "num": 6,
+   "speaker": "C",
+   "es": "Byłam? Nie! Kasia mówi: byłam. Ty mówisz: byłem.",
+   "rd": "비왐? 니에! 카시아 무비: 비왐. 티 무비슈: 비웸.",
+   "ko": "어? 아니지! 그건 네가 쓰는 꼴이 아니야. 꼴을 바꿔서 말해.",
+   "note": "남자가 말하면 -łem, 여자가 말하면 -łam",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": [],
+   "es_f": "Byłem? Nie! Ja mówię: byłem. Ty mówisz: byłam.",
+   "rd_f": "비웸? 니에! 야 무비에: 비웸. 티 무비슈: 비왐."
+  },
+  {
+   "num": 7,
+   "speaker": "A",
+   "es": "Aha! Byłem w kinie. I jadłem popcorn.",
+   "rd": "아하! 비웸 프 키니에. 이 야드웸 폽코른.",
+   "ko": "아하! 영화관에 있었어. 그리고 팝콘 먹었어.",
+   "note": "이번에는 맞게: być 도 jeść 도 같은 끝(-łem / -łam)",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "lemmas": [],
+   "es_f": "Aha! Byłam w kinie. I jadłam popcorn.",
+   "rd_f": "아하! 비왐 프 키니에. 이 야드왐 폽코른."
+  },
+  {
+   "num": 8,
+   "speaker": "B",
+   "es": "Brawo! A co robiłeś w niedzielę?",
+   "rd": "브라보! 아 초 로비웨시 브 니에지엘레?",
+   "ko": "잘했어! 일요일에는 뭐 했어?",
+   "note": "co robiłeś / robiłaś? = 뭐 했어?",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": [],
+   "es_f": "Brawo! A co robiłaś w niedzielę?",
+   "rd_f": "브라보! 아 초 로비와시 브 니에지엘레?"
+  },
+  {
+   "num": 9,
+   "speaker": "A",
+   "es": "W niedzielę spałem. Jak Kuba.",
+   "rd": "브 니에지엘레 스파웸. 야크 쿠바.",
+   "ko": "일요일에는 잤어. 쿠바처럼.",
+   "note": "jak Kuba = 쿠바처럼",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": [],
+   "es_f": "W niedzielę spałam. Jak Kuba.",
+   "rd_f": "브 니에지엘레 스파왐. 야크 쿠바."
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "es": "Spałeś? Super. Ja też spałem.",
+   "rd": "스파웨시? 수페르. 야 테슈 스파웸.",
+   "ko": "잤어? 좋네. 나도 잤어.",
+   "note": "쿠바 본인은 늘 spałem",
+   "tags": [
+    "gender_m"
+   ],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": [],
+   "es_f": "Spałaś? Super. Ja też spałem.",
+   "rd_f": "스파와시? 수페르. 야 테슈 스파웸."
+  },
+  {
+   "num": 11,
+   "speaker": "B",
+   "es": "A ja nie spałam. Robiłam pierogi.",
+   "rd": "아 야 니에 스파왐. 로비왐 피에로기.",
+   "ko": "나는 안 잤어. 피에로기 만들었어.",
+   "note": "robiłam = (여자인 내가) 만들었어",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "neutral",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "C",
+   "es": "Pierogi? Sama? Dlaczego nie dzwoniłaś?",
+   "rd": "피에로기? 사마? 들라체고 니에 즈보니와시?",
+   "ko": "피에로기? 혼자서? 왜 전화 안 했어?",
+   "note": "sama = 혼자서(여자) · 남자는 sam",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Dzwoniłam! Pięć razy. Spałeś.",
+   "rd": "즈보니왐! 피엥치 라지. 스파웨시.",
+   "ko": "했어! 다섯 번이나. 너 자고 있었잖아.",
+   "note": "pięć razy = 다섯 번",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "C",
+   "es": "Ojej. A są jeszcze pierogi?",
+   "rd": "오예이. 아 송 예슈체 피에로기?",
+   "ko": "이런. 피에로기 아직 있어?",
+   "note": "są jeszcze…? = 아직 … 있어?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "es": "Nie ma. Zjadłam wszystko. Sama.",
+   "rd": "니에 마. 즈야드왐 프슈스트코. 사마.",
+   "ko": "없어. 내가 다 먹었어. 혼자서.",
+   "note": "zjadłam = 다 먹어 버렸어(jadłam 에 z- 가 붙으면 「끝까지」) · wszystko = 전부",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  }
+ ]
+}

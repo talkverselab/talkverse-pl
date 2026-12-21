@@ -1,0 +1,257 @@
+{
+ "id": "tv_07",
+ "level": "R1",
+ "island": "life",
+ "kind": "short",
+ "title": "호칭 필수 회화 · 케이크를 준 사람만",
+ "emoji": "🔧",
+ "scene": "A의 셋집 부엌. 수도꼭지가 새는데 옆집 사는 집주인 예지 아저씨가 인사하러 온다. A는 친구에게 하듯 말을 걸고, 옆에서 카시아가 고쳐 준다",
+ "speakers": {
+  "A": "{name}",
+  "B": "Kasia",
+  "C": "pan Jerzy"
+ },
+ "register": "존대(pan) ↔ 반말(ty)",
+ "twist_type": "reveal",
+ "purpose": [
+  "daily"
+ ],
+ "domain": [
+  "life"
+ ],
+ "goal": "ty 와 pan/pani: 친구에게는 masz · chcesz, 어른·처음 보는 사람에게는 ma pan · chce pan(동사는 3인칭) — 말 놓기는 mówmy sobie na ty",
+ "expressions": [
+  "to znaczy",
+  "chętnie",
+  "brawo"
+ ],
+ "inflect": [
+  [
+   "mieć",
+   "masz",
+   "ma"
+  ],
+  [
+   "chcieć",
+   "chcesz",
+   "chce"
+  ]
+ ],
+ "region": "Kraków",
+ "variant": "pl_PL",
+ "series": "토크버스 필수 회화",
+ "free": true,
+ "by": "fable 2026-12-21",
+ "draft": true,
+ "why": "한국어 화자는 존댓말을 어미로 만드는 데 익숙해서, 폴란드어 존대가 「pan/pani + 3인칭 동사」라는 데서 꼭 걸린다(masz → ma pan). 어른에게 ty 로 말하면 실례라서 생존에 직결되고, 말을 놓자는 제안은 윗사람이 먼저 한다는 관행도 같이 익힌다.",
+ "turns": [
+  {
+   "num": 1,
+   "speaker": "C",
+   "es": "Dzień dobry! Jestem Jerzy, mieszkam obok.",
+   "rd": "지엔 도브리! 예스템 예지, 미에슈캄 오보크.",
+   "ko": "안녕하세요! 예지라고 해요, 옆집에 살아요.",
+   "note": "mieszkam obok = 옆에 살아요",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 2,
+   "speaker": "A",
+   "es": "Cześć! Masz chwilę? Mój kran cieknie.",
+   "rd": "체시치! 마슈 흐필레? 무이 크란 치에크니에.",
+   "ko": "안녕! 잠깐 시간 있어? 우리 집 수도꼭지가 새.",
+   "note": "cześć · masz 는 친구에게 쓰는 말(ty) · kran cieknie = 수도꼭지가 샌다",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 3,
+   "speaker": "B",
+   "es": "Psst! Nie ty. Do pana Jerzego mówisz: pan.",
+   "rd": "프스트! 니에 티. 도 파나 예제고 무비슈: 판.",
+   "ko": "쉿! 「ty」 아니야. 예지 아저씨한테는 「pan」이라고 해.",
+   "note": "어른·처음 보는 사람에게는 pan(남) / pani(여)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "worried",
+   "lemmas": []
+  },
+  {
+   "num": 4,
+   "speaker": "A",
+   "es": "Przepraszam! Dzień dobry. Ma pan chwilę?",
+   "rd": "프셰프라샴! 지엔 도브리. 마 판 흐필레?",
+   "ko": "죄송합니다! 안녕하세요. 잠깐 시간 있으세요?",
+   "note": "masz → ma pan: pan 뒤 동사는 3인칭(그가 ~하다)과 같은 꼴",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 5,
+   "speaker": "C",
+   "es": "Mam. Co się stało?",
+   "rd": "맘. 초 시엥 스타워?",
+   "ko": "있지요. 무슨 일이에요?",
+   "note": "co się stało? = 무슨 일이에요?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "gentle",
+   "lemmas": []
+  },
+  {
+   "num": 6,
+   "speaker": "A",
+   "es": "Kran cieknie. Masz… to znaczy, ma pan klucz?",
+   "rd": "크란 치에크니에. 마슈… 토 즈나치, 마 판 클루치?",
+   "ko": "수도꼭지가 새요. 렌치 있… 아니, 있으세요?",
+   "note": "to znaczy = 그러니까, 아니 · klucz = 열쇠, 여기서는 렌치(스패너)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "flustered",
+   "lemmas": []
+  },
+  {
+   "num": 7,
+   "speaker": "C",
+   "es": "Mam klucz. Zawsze mam. Już naprawiam.",
+   "rd": "맘 클루치. 자프셰 맘. 유슈 나프라비암.",
+   "ko": "렌치 있지요. 늘 가지고 다녀요. 바로 고칠게요.",
+   "note": "zawsze = 항상 · już naprawiam = 지금 바로 고쳐요",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 8,
+   "speaker": "A",
+   "es": "Dziękuję! Chce pan herbaty?",
+   "rd": "지엥쿠예! 흐체 판 헤르바티?",
+   "ko": "감사합니다! 차 드시겠어요?",
+   "note": "chcesz → chce pan · herbaty = 차 좀(생격)",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "polite",
+   "lemmas": []
+  },
+  {
+   "num": 9,
+   "speaker": "B",
+   "es": "Brawo! Chce pan, nie chcesz.",
+   "rd": "브라보! 흐체 판, 니에 흐체슈.",
+   "ko": "잘했어! 「chcesz」가 아니라 「chce pan」.",
+   "note": "brawo = 잘했어",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "amused",
+   "lemmas": []
+  },
+  {
+   "num": 10,
+   "speaker": "C",
+   "es": "Chętnie. I mówmy sobie na ty. Jurek jestem!",
+   "rd": "헨트니에. 이 무프미 소비에 나 티. 유레크 예스템!",
+   "ko": "좋지요. 그리고 우리 말 놓자. 난 유레크야!",
+   "note": "mówić sobie na ty = 서로 말을 놓다 — 보통 나이 많은 쪽이 먼저 권한다 · Jurek = Jerzy 의 애칭",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 11,
+   "speaker": "A",
+   "es": "Naprawdę? To… Jurku, chcesz też ciasto?",
+   "rd": "나프라브데? 토… 유르쿠, 흐체슈 테슈 치아스토?",
+   "ko": "정말요? 그럼… 유레크, 케이크도 먹을래?",
+   "note": "말을 놓았으니 chcesz 로 돌아간다 · Jurek → 부를 때 Jurku",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "excited",
+   "lemmas": []
+  },
+  {
+   "num": 12,
+   "speaker": "C",
+   "es": "Chcę! No, kran gotowy.",
+   "rd": "흐체! 노, 크란 고토비.",
+   "ko": "먹을래! 자, 수도꼭지 다 됐다.",
+   "note": "chcę = 나는 원한다 · gotowy = 다 된",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "cheerful",
+   "lemmas": []
+  },
+  {
+   "num": 13,
+   "speaker": "B",
+   "es": "Panie Jerzy, a ja? Znam pana od dziecka!",
+   "rd": "파니에 예지, 아 야? 즈남 파나 오드 지에츠카!",
+   "ko": "예지 아저씨, 저는요? 저는 아저씨를 어릴 때부터 알았잖아요!",
+   "note": "pan → 부를 때 panie · znam pana = 아저씨를 알아요 · od dziecka = 어릴 때부터",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "annoyed",
+   "lemmas": []
+  },
+  {
+   "num": 14,
+   "speaker": "C",
+   "es": "Ty, Kasiu, dalej mów: pan.",
+   "rd": "티, 카시우, 달레이 무프: 판.",
+   "ko": "너는, 카시아야, 계속 「pan」이라고 해.",
+   "note": "dalej = 계속",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  },
+  {
+   "num": 15,
+   "speaker": "B",
+   "es": "Dlaczego?",
+   "rd": "들라체고?",
+   "ko": "왜요?",
+   "note": "dlaczego? = 왜?",
+   "tags": [],
+   "twist": false,
+   "flags": [],
+   "emotion": "surprised",
+   "lemmas": []
+  },
+  {
+   "num": 16,
+   "speaker": "C",
+   "es": "Bo od ciebie nigdy nie dostałem ciasta.",
+   "rd": "보 오드 치에비에 니그디 니에 도스타웸 치아스타.",
+   "ko": "너한테서는 케이크를 한 번도 못 받았으니까.",
+   "note": "od ciebie = 너한테서 · nigdy nie = 한 번도 ~ 않다 · nie dostałem + 생격(ciasta)",
+   "tags": [],
+   "twist": true,
+   "flags": [],
+   "emotion": "teasing",
+   "lemmas": []
+  }
+ ]
+}
