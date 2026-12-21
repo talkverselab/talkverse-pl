@@ -13,7 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 I = ROOT / 'data/i18n'
 VI = Path.home() / 'talkverse/vi/data/i18n/tr'
-CODES = 'en ja zh-Hant es vi th id ms fil my km lo hi uz kk mn pt de fr it nl'.split()
+CODES = 'en ja zh-Hant es vi th id ms fil my km lo hi uz kk mn pt de fr it nl zh-Hans ru tr hu el ar fa'.split()   # 12-13 7개 더함(폴란드어는 가르치는 말)
 
 
 def load(p):

@@ -22,9 +22,27 @@ void main() {
     expect(tk('없는 말', 'Fallback'), 'Fallback');
   });
 
-  test('목록 22개 — 한국어 + 번역 21개, 코드가 겹치지 않음', () {
-    expect(UiLang.langs.length, 22);
-    expect(UiLang.langs.map((l) => l.$1).toSet().length, 22);
-    expect(UiLang.langs.first.$1, 'ko');
+  test('목록 29개 — 한국어 + 번역 28개(12-13 7개 더함), 코드가 겹치지 않음, 폴란드어는 없음', () {
+    final codes = UiLang.langs.map((l) => l.$1).toList();
+    expect(codes.length, 29);
+    expect(codes.toSet().length, 29);
+    expect(codes.first, 'ko');
+    expect(codes.sublist(22), ['zh-Hans', 'ru', 'tr', 'hu', 'el', 'ar', 'fa']);
+    expect(codes, isNot(contains('pl'))); // 가르치는 말
+  });
+
+  test('아랍어·페르시아어만 오른쪽에서 왼쪽, 화살표도 따라감', () {
+    expect(UiLang.langs.map((l) => l.$1).where(UiLang.isRtl).toList(), ['ar', 'fa']);
+    UiLang.apply('fa', const []);
+    expect(UiLang.rtl, isTrue);
+    expect(arrowFwd, '←');
+    UiLang.apply('de', const []);
+    expect(UiLang.rtl, isFalse);
+    expect(arrowFwd, '→');
+  });
+
+  test('간체 화면은 묶음에 없으면 옛 간체 사전', () {
+    UiLang.apply('zh-Hans', const []);
+    expect(tr('새 단어'), '新词');
   });
 }
