@@ -9,7 +9,7 @@
    "segs": [
     [
      "excited",
-     "Patrz, jaki śnieg! Chodź na Planty!"
+     "Patrz, śniegu jest masa! Idziemy na Planty!"
     ]
    ]
   },
@@ -17,7 +17,7 @@
    "segs": [
     [
      "stiff",
-     "Dobra. Ale ja nic nie robię."
+     "Dobra. Ale ja niczym nie rzucam."
     ]
    ]
   },
@@ -25,7 +25,7 @@
    "segs": [
     [
      "teasing",
-     "Masz! To za wszystko!"
+     "Łap, no! To za wszystko!"
     ]
    ]
   },
@@ -33,7 +33,7 @@
    "segs": [
     [
      "shout",
-     "Ej! No to ty też masz!"
+     "Ej! No to ty też teraz łap!"
     ]
    ]
   },
@@ -41,7 +41,7 @@
    "segs": [
     [
      "annoyed",
-     "Au! Kto to był?"
+     "Auć! A kto to był?!"
     ]
    ]
   },
@@ -49,7 +49,7 @@
    "segs": [
     [
      "flustered",
-     "Nie ja! To była Kasia!"
+     "Przepraszam! To była Kasia!"
     ]
    ]
   },
@@ -57,19 +57,15 @@
    "segs": [
     [
      "shout",
-     "Dobra. Ludzie! Wszyscy na Kasię!"
+     "Dobra. Wszyscy na Kasię!"
     ]
    ]
   },
   "8": {
    "segs": [
     [
-     "shout",
-     "Czekaj! Ja ich nie znam!"
-    ],
-    [
      "surprised",
-     "Mama?!"
+     "Czekaj no! Ja ich w ogóle nie znam! Mama?!"
     ]
    ]
   }

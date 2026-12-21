@@ -9,7 +9,7 @@
    "segs": [
     [
      "teasing",
-     "Słuchaj, płyniesz z szefem. W jednym kajaku. Powodzenia."
+     "Słuchaj, ej, ty płyniesz z szefem. Jeden kajak, cała godzina. Powodzenia."
     ]
    ]
   },
@@ -17,7 +17,7 @@
    "segs": [
     [
      "worried",
-     "Z szefem? Na całą godzinę? Magdo, zamień się ze mną!"
+     "Serio z szefem? Całą godzinę? Magdo, weź się zamień ze mną!"
     ]
    ]
   },
@@ -25,7 +25,7 @@
    "segs": [
     [
      "amused",
-     "Nigdy w życiu. Ja płynę z chłopakami. Oni mają kiełbasę."
+     "Nigdy w życiu. Ja płynę z chłopakami – mają kiełbasę."
     ]
    ]
   },
@@ -33,14 +33,14 @@
    "segs": [
     [
      "cheerful",
-     "Pan siada tutaj. Ja prowadzę. Znam to jezioro od dziecka."
+     "Pan siada z przodu. Ja z tyłu, prowadzę. Znam to jezioro od dziecka."
     ]
    ],
    "f": {
     "segs": [
      [
       "cheerful",
-      "Pani siada tutaj. Ja prowadzę. Znam to jezioro od dziecka."
+      "Pani siada z przodu. Ja z tyłu, prowadzę. Znam to jezioro od dziecka."
      ]
     ]
    }
@@ -49,7 +49,7 @@
    "segs": [
     [
      "polite",
-     "Dobrze, panie Krzysztofie. A w którą stronę płyniemy?"
+     "Dobrze, panie Krzysztofie. W którą stronę płyniemy?"
     ]
    ]
   },
@@ -57,7 +57,7 @@
    "segs": [
     [
      "excited",
-     "Prosto do wyspy. Wiosłujemy razem: raz, dwa! Raz, dwa!"
+     "Prosto na wyspę. Wiosłujemy razem: raz, dwa! Raz, dwa!"
     ]
    ]
   },
@@ -65,7 +65,7 @@
    "segs": [
     [
      "worried",
-     "Panie Krzysztofie... wyspa jest coraz dalej."
+     "Panie Krzysztofie… wyspa jest coraz dalej."
     ]
    ]
   },
@@ -73,14 +73,14 @@
    "segs": [
     [
      "annoyed",
-     "Bo pan wiosłuje tylko z jednej strony!"
+     "Bo pan wiosłuje tylko jedną stroną!"
     ]
    ],
    "f": {
     "segs": [
      [
       "annoyed",
-      "Bo pani wiosłuje tylko z jednej strony!"
+      "Bo pani wiosłuje tylko jedną stroną!"
      ]
     ]
    }
@@ -89,19 +89,15 @@
    "segs": [
     [
      "shout",
-     "Szefie! Państwo płyną w złą stronę! Wyspa jest tam!"
+     "Szefie! Płyną państwo w złą stronę! Wyspa jest tam!"
     ]
    ]
   },
   "10": {
    "segs": [
     [
-     "annoyed",
-     "Wiem, gdzie jest wyspa!"
-    ],
-    [
-     "stiff",
-     "My tylko sprawdzamy wodę."
+     "neutral",
+     "Wiem, gdzie jest wyspa. My tylko sprawdzamy wodę."
     ]
    ]
   },
@@ -109,19 +105,15 @@
    "segs": [
     [
      "shout",
-     "Uwaga, łabędź! Bardzo duży łabędź!"
+     "Uwaga! Łabędź! Ogromny łabędź!"
     ]
    ]
   },
   "12": {
    "segs": [
     [
-     "stiff",
-     "Spokojnie, łabędzie są miłe..."
-    ],
-    [
-     "surprised",
-     "On leci na nas! Płyniemy! Szybko!"
+     "neutral",
+     "Spokojnie, łabędzie są miłe… Lecą na nas! Płyniemy szybko!"
     ]
    ]
   },

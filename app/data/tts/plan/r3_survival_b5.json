@@ -10,23 +10,39 @@
    "segs": [
     [
      "stiff",
-     "Następny, proszę. Co państwo wysyłają?"
+     "Proszę, następny. Co państwo dziś wysyłają?"
     ]
-   ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "stiff",
+      "Proszę, następna. Co panie dziś wysyłają?"
+     ]
+    ]
+   }
   },
   "2": {
    "segs": [
     [
      "polite",
-     "Dzień dobry. Paczkę do domu. Do mamy."
+     "Dzień dobry. Chciałbym wysłać paczkę do mamy."
     ]
-   ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "polite",
+      "Dzień dobry. Chciałabym wysłać paczkę do mamy."
+     ]
+    ]
+   }
   },
   "3": {
    "segs": [
     [
      "stiff",
-     "Co jest w środku?"
+     "A co jest w tej paczce?"
     ]
    ]
   },
@@ -34,7 +50,7 @@
    "segs": [
     [
      "cheerful",
-     "Prezenty od mojej babci. Ogórki, bigos i sernik."
+     "Prezenty od babci. Ogórki kiszone, bigos i sernik."
     ]
    ]
   },
@@ -42,15 +58,23 @@
    "segs": [
     [
      "surprised",
-     "Bigos? W paczce? Proszę pani, to waży dziewięć kilo."
+     "Bigos? Proszę pana, ta paczka waży dziewięć kilo."
     ]
-   ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "surprised",
+      "Bigos? Proszę pani, ta paczka waży dziewięć kilo."
+     ]
+    ]
+   }
   },
   "6": {
    "segs": [
     [
      "worried",
-     "Dziewięć? Ile to kosztuje?"
+     "Kurczę, dziewięć? Ile to w ogóle kosztuje?"
     ]
    ]
   },
@@ -58,7 +82,7 @@
    "segs": [
     [
      "stiff",
-     "Dużo. I jedzenie musi być w innym pudełku."
+     "Sporo. Jedzenie musi iść w osobnej paczce."
     ]
    ]
   },
@@ -66,15 +90,23 @@
    "segs": [
     [
      "cheerful",
-     "Przepraszam. Dokąd państwo wysyłają? Mój syn też mieszka za granicą."
+     "Przepraszam. Dokąd państwo to wysyłają? Mój syn też jest za granicą."
     ]
-   ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "cheerful",
+      "Przepraszam. Dokąd panie to wysyłają? Mój syn też jest za granicą."
+     ]
+    ]
+   }
   },
   "9": {
    "segs": [
     [
      "polite",
-     "Bardzo daleko. Na drugi koniec świata."
+     "Bardzo daleko. Aż na drugi koniec świata."
     ]
    ]
   },
@@ -82,7 +114,7 @@
    "segs": [
     [
      "excited",
-     "To może dorzucę coś dla syna? Zapłacimy razem, będzie taniej!"
+     "To może coś dorzucę dla niego? Zapłacimy razem, będzie taniej!"
     ]
    ]
   },
@@ -90,7 +122,7 @@
    "segs": [
     [
      "excited",
-     "Dobry pomysł! Babcia ma jeszcze dużo w samochodzie."
+     "No dobra! Babcia ma jeszcze pełno jedzenia w aucie."
     ]
    ]
   },
@@ -98,15 +130,23 @@
    "segs": [
     [
      "shout",
-     "Proszę państwa! Co wy robicie? Cała kolejka coś dorzuca!"
+     "Proszę państwa! Co państwo wyprawiają? Cała kolejka coś dorzuca!"
     ]
-   ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "shout",
+      "Proszę panie! Co panie wyprawiają? Cała kolejka coś dorzuca!"
+     ]
+    ]
+   }
   },
   "13": {
    "segs": [
     [
      "flustered",
-     "O matko, ja nie znam tych ludzi!"
+     "O matko, ja tych ludzi w ogóle nie znam!"
     ]
    ]
   },

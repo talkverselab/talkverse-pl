@@ -8,7 +8,7 @@
    "segs": [
     [
      "excited",
-     "Hej! Chodź tu, no już!"
+     "Ej, no wstawaj! Chodź tu zaraz!"
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "annoyed",
-     "Co? Teraz? Po co?"
+     "Co się dzieje? Teraz? Po co?"
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "teasing",
-     "Nie gadaj. Patrz tam."
+     "Nie gadaj. Popatrz tylko przez okno."
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "surprised",
-     "O rany... Pierwszy raz widzę śnieg!"
+     "O rany... Taki śnieg widzę pierwszy raz!"
     ]
    ]
   },
@@ -40,14 +40,14 @@
    "segs": [
     [
      "gentle",
-     "Wiem. Mówiłeś mi to raz."
+     "Wiem. Raz mówiłeś mi o tym."
     ]
    ],
    "f": {
     "segs": [
      [
       "gentle",
-      "Wiem. Mówiłaś mi to raz."
+      "Wiem. Raz mówiłaś mi o tym."
      ]
     ]
    }
@@ -56,7 +56,7 @@
    "segs": [
     [
      "shy",
-     "Raz? I ty to jeszcze wiesz?"
+     "Raz? A skąd ty to wiesz?"
     ]
    ]
   },
@@ -64,19 +64,15 @@
    "segs": [
     [
      "gentle",
-     "No ba. Weź moją czapkę. Brzydka, ale dobra."
+     "No ba. Weź moją czapkę. Trochę brzydka, ale ciepła."
     ]
    ]
   },
   "8": {
    "segs": [
     [
-     "excited",
-     "Już idę!"
-    ],
-    [
      "amused",
-     "O matko, ta czapka jest naprawdę brzydka."
+     "Już idę! O matko, ta czapka kiepsko wygląda."
     ]
    ]
   }

@@ -16,7 +16,7 @@
    "segs": [
     [
      "surprised",
-     "Za co? Nie mam dziś imienin."
+     "A czemu? Nie mam dziś żadnych imienin."
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "teasing",
-     "Teraz masz imieniny! Mam dla ciebie imię."
+     "Od dziś masz. Mam dla ciebie nowe imię."
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "excited",
-     "Jakie imię? Dobre?"
+     "Jakie? Ładne chociaż?"
     ]
    ]
   },
@@ -40,14 +40,14 @@
    "segs": [
     [
      "amused",
-     "Bonifacy. Dobre, prawda?"
+     "Bonifacy. Fajne, no nie?"
     ]
    ],
    "f": {
     "segs": [
      [
       "amused",
-      "Bonifacja. Dobre, prawda?"
+      "Bonifacja. Fajne, no nie?"
      ]
     ]
    }
@@ -56,14 +56,14 @@
    "segs": [
     [
      "tsukkomi",
-     "Bonifacy? Serio? Dlaczego?"
+     "Bonifacy? Serio? Czemu akurat to?"
     ]
    ],
    "f": {
     "segs": [
      [
       "tsukkomi",
-      "Bonifacja? Serio? Dlaczego?"
+      "Bonifacja? Serio? Czemu akurat to?"
      ]
     ]
    }
@@ -72,7 +72,7 @@
    "segs": [
     [
      "shy",
-     "Bo jego dzień jest... ten sam co mój."
+     "Bo ma imieniny tego samego dnia co ja."
     ]
    ]
   },
@@ -80,7 +80,7 @@
    "segs": [
     [
      "gentle",
-     "To co roku... z tobą."
+     "Czyli co roku z tobą."
     ]
    ]
   }

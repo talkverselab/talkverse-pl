@@ -8,7 +8,7 @@
    "segs": [
     [
      "cheerful",
-     "Hej, {name}! Co słychać?"
+     "Cześć {name}! Co słychać?"
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "cheerful",
-     "Dobrze. A u ciebie?"
+     "No spoko, a u ciebie?"
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "excited",
-     "Tak, kocham!"
+     "Tak! Kocham cię... znaczy kawę!"
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "teasing",
-     "Kochasz mnie? Już?"
+     "Ej, kochasz mnie? Serio już?"
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "flustered",
-     "Nie! Kawa! Kocham kawę!"
+     "Nie! Kawę! Kocham kawę!"
     ]
    ]
   }

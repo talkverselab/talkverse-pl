@@ -8,7 +8,7 @@
    "segs": [
     [
      "excited",
-     "Gdzie jesteś? Tu jest masakra."
+     "Ej, gdzie jesteś? Tu masakra totalna."
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "worried",
-     "W tramwaju. Co się dzieje?"
+     "W tramwaju. Co się tam dzieje?"
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "amused",
-     "Drukarka nie działa. A szef na nią krzyczy."
+     "Drukarka padła. Szef na nią wrzeszczy."
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "amused",
-     "Serio? Krzyczy na drukarkę?"
+     "Serio? Na drukarkę krzyczy?"
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "annoyed",
-     "Serio. A teraz kawa też nie działa."
+     "Serio. I kawa też już nie działa."
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "worried",
-     "O nie. Bez kawy nie jestem człowiekiem."
+     "Kurczę. Bez kawy ja nie żyję."
     ]
    ]
   },
@@ -56,7 +56,7 @@
    "segs": [
     [
      "surprised",
-     "Czekaj. Internet też nie działa."
+     "Czekaj. Internet też siadł."
     ]
    ]
   },
@@ -64,7 +64,7 @@
    "segs": [
     [
      "teasing",
-     "To może dziś praca z domu?"
+     "To może dziś z domu?"
     ]
    ]
   },
@@ -72,7 +72,7 @@
    "segs": [
     [
      "shout",
-     "Za późno. A szef utknął w windzie. Z drukarką."
+     "Za późno. Szef utknął w windzie z drukarką."
     ]
    ]
   },
@@ -88,14 +88,14 @@
    "segs": [
     [
      "teasing",
-     "Nie. I chce, żebyś mu kupił kawę."
+     "Nie. Chce, żebyś mu kupił kawę."
     ]
    ],
    "f": {
     "segs": [
      [
       "teasing",
-      "Nie. I chce, żebyś mu kupiła kawę."
+      "Nie. Chce, żebyś mu kupiła kawę."
      ]
     ]
    }

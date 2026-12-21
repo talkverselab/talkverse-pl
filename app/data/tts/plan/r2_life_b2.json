@@ -8,7 +8,7 @@
    "segs": [
     [
      "surprised",
-     "Ej! Kto zgasił światło?"
+     "Ej! Kto wyłączył światło?"
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "worried",
-     "Nie ja! Nigdzie nie ma światła."
+     "Nie ja! W ogóle nie ma światła nigdzie."
     ]
    ]
   },
@@ -24,15 +24,15 @@
    "segs": [
     [
      "amused",
-     "Spoko. Ale lodówka nie działa. Trzeba wszystko zjeść."
+     "Spoko. Ale lodówka padła. Trzeba wszystko zjeść."
     ]
    ]
   },
   "4": {
    "segs": [
     [
-     "tsukkomi",
-     "Kubo, serio? Najpierw światło!"
+     "annoyed",
+     "Kubo, serio? Najpierw daj światło!"
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "stiff",
-     "Dobra, dobra. Masz telefon?"
+     "Dobra, dobra. Masz komórkę?"
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "sad",
-     "Bateria pusta. Masakra."
+     "Bateria na zero. Masakra."
     ]
    ]
   },
@@ -56,7 +56,7 @@
    "segs": [
     [
      "worried",
-     "Kubo, masz śliwkę? Szybko, daj śliwkę!"
+     "Kubo, masz śliwkę? Szybko, daj mi śliwkę!"
     ]
    ]
   },
@@ -64,19 +64,15 @@
    "segs": [
     [
      "surprised",
-     "Śliwkę? Teraz? No... masz, trzymaj."
+     "Śliwkę? Teraz? No... trzymaj."
     ]
    ]
   },
   "9": {
    "segs": [
     [
-     "surprised",
-     "Co to jest? Mokre!"
-    ],
-    [
-     "shout",
-     "Nie śliwka! Świeczka!"
+     "flustered",
+     "Co to? Mokre! Nie śliwka, tylko świeczka!"
     ]
    ]
   },
@@ -84,7 +80,7 @@
    "segs": [
     [
      "amused",
-     "Aaa, świeczka. Szkoda. W ciemności wszystko smakuje lepiej."
+     "Aaa, świeczka. Szkoda. W ciemności wszystko lepsze."
     ]
    ]
   },

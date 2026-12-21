@@ -8,7 +8,7 @@
    "segs": [
     [
      "cheerful",
-     "Hej, {name}! Jak tam?"
+     "Ej, {name}! No jak leci?"
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "excited",
-     "Super! Bardzo tu fajnie."
+     "Super, mega fajnie tu."
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "worried",
-     "Tak? Chcesz moją czapkę?"
+     "Tak? Weź moją czapkę."
     ]
    ]
   },
@@ -32,14 +32,14 @@
    "segs": [
     [
      "cheerful",
-     "Nie, dzięki. Ja jestem zimny."
+     "Dzięki, ale jestem zimny."
     ]
    ],
    "f": {
     "segs": [
      [
       "cheerful",
-      "Nie, dzięki. Ja jestem zimna."
+      "Dzięki, ale jestem zimna."
      ]
     ]
    }
@@ -64,7 +64,7 @@
    "segs": [
     [
      "flustered",
-     "Nie! Zimno mi! Gdzie czapka?!"
+     "Nie! Zimno mi! Gdzie ta czapka?!"
     ]
    ]
   }

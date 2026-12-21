@@ -9,7 +9,7 @@
    "segs": [
     [
      "cheerful",
-     "Dzień dobry. Poproszę kwiaty na imieniny. Dla babci mojej koleżanki."
+     "Dzień dobry. Poproszę kwiaty na imieniny babci koleżanki."
     ]
    ]
   },
@@ -17,7 +17,7 @@
    "segs": [
     [
      "polite",
-     "Bardzo ładnie. Dla starszej pani? To może róże albo tulipany?"
+     "Świetnie. Dla babci? To może róże albo goździki?"
     ]
    ]
   },
@@ -25,7 +25,7 @@
    "segs": [
     [
      "teasing",
-     "Weź te białe. Są duże i tanie."
+     "Weź te białe. Duże i w promocji."
     ]
    ]
   },
@@ -33,7 +33,7 @@
    "segs": [
     [
      "polite",
-     "Dobra. Poproszę te białe chryzantemy. Cztery."
+     "Dobra, biorę. Poproszę te białe chryzantemy. Cztery sztuki."
     ]
    ]
   },
@@ -41,14 +41,14 @@
    "segs": [
     [
      "worried",
-     "Chryzantemy? Na imieniny? Pan jest pewien?"
+     "Chryzantemy na imieniny? Pan jest pewien?"
     ]
    ],
    "f": {
     "segs": [
      [
       "worried",
-      "Chryzantemy? Na imieniny? Pani jest pewna?"
+      "Chryzantemy na imieniny? Pani jest pewna?"
      ]
     ]
    }
@@ -57,7 +57,7 @@
    "segs": [
     [
      "surprised",
-     "A co? Są ładne."
+     "A dlaczego nie? Ładnie wyglądają."
     ]
    ]
   },
@@ -65,7 +65,7 @@
    "segs": [
     [
      "stiff",
-     "Bardzo ładne. Mówię ci."
+     "No, naprawdę ładne. Serio."
     ]
    ]
   },
@@ -73,7 +73,7 @@
    "segs": [
     [
      "stiff",
-     "Chryzantemy nosimy na cmentarz. Pierwszego listopada."
+     "Chryzantemy nosi się na cmentarz. Szczególnie pierwszego listopada."
     ]
    ]
   },
@@ -81,7 +81,7 @@
    "segs": [
     [
      "shout",
-     "Kuba! Ty to wiesz od początku!"
+     "Kuba! Ty od początku wiedziałeś!"
     ]
    ]
   },
@@ -89,7 +89,7 @@
    "segs": [
     [
      "amused",
-     "Spoko, spoko. Weź róże."
+     "Spoko, spoko. Weź lepiej róż."
     ]
    ]
   },
@@ -97,7 +97,7 @@
    "segs": [
     [
      "polite",
-     "Dobrze. To proszę cztery czerwone róże."
+     "No to w takim razie poproszę cztery czerwone róże."
     ]
    ]
   },
@@ -105,22 +105,22 @@
    "segs": [
     [
      "worried",
-     "Cztery? Parzysta liczba też jest na pogrzeb. U nas dajemy trzy, pięć albo siedem."
+     "Cztery? Parzysta liczba też jest na pogrzeb. U nas daje się nieparzystą: trzy, pięć, siedem."
     ]
    ]
   },
   "13": {
    "segs": [
     [
-     "tsukkomi",
-     "Czyli prawie przyniosłem babci pogrzeb. Dwa razy."
+     "amused",
+     "Czyli prawie zaniósłbym babci pogrzeb. Dwa razy."
     ]
    ],
    "f": {
     "segs": [
      [
-      "tsukkomi",
-      "Czyli prawie przyniosłam babci pogrzeb. Dwa razy."
+      "amused",
+      "Czyli prawie zaniosłabym babci pogrzeb. Dwa razy."
      ]
     ]
    }
@@ -129,7 +129,7 @@
    "segs": [
     [
      "amused",
-     "Babcia Zofia ma poczucie humoru. Ale nie aż takie."
+     "Babcia Zofia lubi żarty. Ale nie aż takie."
     ]
    ]
   },

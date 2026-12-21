@@ -8,7 +8,7 @@
    "segs": [
     [
      "cheerful",
-     "Daj, wydrukuję ci to."
+     "Daj mi to, weź. Już ci jedną robię."
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "cheerful",
-     "Dzięki! Tylko jedną, dobrze?"
+     "Dzięki! Tylko jedną proszę."
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "amused",
-     "Jasne, jasne. Już."
+     "Jasne. Czekaj, ustawiam liczbę."
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "worried",
-     "Czekaj... Co to jest?"
+     "Czekaj... Ej, znowu coś?"
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "stiff",
-     "Nic. Tylko jeszcze jedna."
+     "Nic takiego. Wyszła jedna więcej."
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "shout",
-     "I jeszcze jedna! I jeszcze!"
+     "Jeszcze jedna! Kurczę, no nie!"
     ]
    ]
   },
@@ -56,7 +56,7 @@
    "segs": [
     [
      "surprised",
-     "O matko. Drukuje dla całej szkoły!"
+     "O matko. To dla szkoły, dla całej?"
     ]
    ]
   },
@@ -64,7 +64,7 @@
    "segs": [
     [
      "amused",
-     "Spoko. Teraz cała szkoła ma twoje zadanie."
+     "Spoko. Cała szkoła dostanie twoje zadanie."
     ]
    ]
   }

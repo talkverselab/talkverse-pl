@@ -8,14 +8,14 @@
    "segs": [
     [
      "excited",
-     "Słyszałeś? Jest ktoś nowy w dziale."
+     "Ej, słyszałeś? Nowy gość się pojawił w dziale."
     ]
    ],
    "f": {
     "segs": [
      [
       "excited",
-      "Słyszałaś? Jest ktoś nowy w dziale."
+      "Ej, słyszałaś? Nowy gość się pojawił w dziale."
      ]
     ]
    }
@@ -24,7 +24,7 @@
    "segs": [
     [
      "amused",
-     "Już wiesz? Jak?"
+     "Już wiesz? A skąd wiesz?"
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "cheerful",
-     "No i? Jaki jest?"
+     "No i? Jaki on jest?"
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "amused",
-     "Duży facet. Cały czas coś je."
+     "Duży koleś. Ciągle coś je."
     ]
    ]
   },
@@ -64,7 +64,7 @@
    "segs": [
     [
      "amused",
-     "Na wszystko mówi: spoko."
+     "Na wszystko odpowiada spoko."
     ]
    ]
   },
@@ -72,7 +72,7 @@
    "segs": [
     [
      "surprised",
-     "Czekaj. Taki z brodą?"
+     "Czekaj. To ten z brodą?"
     ]
    ]
   },
@@ -80,7 +80,7 @@
    "segs": [
     [
      "excited",
-     "Tak! Znasz go?!"
+     "No! Ty go znasz?!"
     ]
    ]
   },
@@ -88,7 +88,7 @@
    "segs": [
     [
      "surprised",
-     "Znam. To Kuba. Mieszkam z nim."
+     "Znam go. To Kuba. Mieszkam z nim."
     ]
    ]
   },
@@ -96,7 +96,7 @@
    "segs": [
     [
      "excited",
-     "Serio?! To mów wszystko. Ma dziewczynę?"
+     "Serio?! Mów wszystko. Ma dziewczynę?"
     ]
    ]
   },
@@ -104,7 +104,7 @@
    "segs": [
     [
      "amused",
-     "Ma. Ale to chleb. Długa historia."
+     "Ma. Ale to skomplikowane. Długa historia."
     ]
    ]
   }

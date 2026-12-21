@@ -8,7 +8,7 @@
    "segs": [
     [
      "cheerful",
-     "Hej! Mam twoją rękawiczkę."
+     "Hej, mam twoją rękawiczkę."
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "cheerful",
-     "Czerwona, mała. Jutro, okej?"
+     "Ta mała czerwona. Oddam jutro, okej?"
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "shy",
-     "Jutro... albo teraz?"
+     "Jutro... a może teraz?"
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "teasing",
-     "Jestem pod twoim oknem."
+     "Stoję pod twoim oknem."
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "surprised",
-     "Ola?! Bez rękawiczki?!"
+     "Ola?! Bez rękawiczki na dworze?!"
     ]
    ]
   }

@@ -8,7 +8,7 @@
    "segs": [
     [
      "cheerful",
-     "Kubo, pierogi? Teraz?"
+     "Ej, pierogi o tej porze? Serio?"
     ]
    ]
   },
@@ -16,15 +16,15 @@
    "segs": [
     [
      "stiff",
-     "Nie mogę. Mam swoje rzeczy."
+     "Nie dam rady. Mam swoje sprawy."
     ]
    ]
   },
   "3": {
    "segs": [
     [
-     "tsukkomi",
-     "Zawsze to samo. Co ty robisz?"
+     "annoyed",
+     "Znowu to samo. Co ty właściwie robisz?"
     ]
    ]
   },
@@ -32,15 +32,15 @@
    "segs": [
     [
      "stiff",
-     "Nic. Takie tam."
+     "Nic specjalnego. Takie tam."
     ]
    ]
   },
   "5": {
    "segs": [
     [
-     "tsukkomi",
-     "Kubo. Od roku tak mówisz."
+     "annoyed",
+     "Od roku tak mówisz."
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "shy",
-     "Dobra. Pracuję. Z dziećmi."
+     "Dobra. Pracuję z dziećmi."
     ]
    ]
   },
@@ -56,7 +56,7 @@
    "segs": [
     [
      "surprised",
-     "Z dziećmi? Ty? Co robisz?"
+     "Z dziećmi? Ty? I co tam robisz?"
     ]
    ]
   },
@@ -64,7 +64,7 @@
    "segs": [
     [
      "stiff",
-     "Tylko nikomu."
+     "Tylko nikomu nie mów."
     ]
    ]
   },
@@ -72,7 +72,7 @@
    "segs": [
     [
      "gentle",
-     "Nikomu. Mów."
+     "Nikomu. No mów."
     ]
    ]
   },
@@ -88,7 +88,7 @@
    "segs": [
     [
      "shout",
-     "Co?! Ty uczysz? Taki duży?"
+     "Co?! Ty uczysz? Przy twoim wzroście?"
     ]
    ]
   },
@@ -96,7 +96,7 @@
    "segs": [
     [
      "teasing",
-     "Chodź ze mną. Zobaczysz."
+     "Chodź ze mną. Sam zobaczysz."
     ]
    ]
   }

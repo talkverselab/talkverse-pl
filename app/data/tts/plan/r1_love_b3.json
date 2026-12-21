@@ -8,7 +8,7 @@
    "segs": [
     [
      "gentle",
-     "Hej. Ty jeszcze tu?"
+     "Hej. Ty wciąż tu siedzisz o tej porze?"
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "sad",
-     "Mam egzamin. Masakra."
+     "Kurczę, mam egzamin jutro. Masakra."
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "cheerful",
-     "Wiem. Masz. Zapiekanka."
+     "Wiem. Masz, zapiekanka."
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "surprised",
-     "O rany! Teraz? Dla mnie?"
+     "O rany! O tej porze? Dla mnie?"
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "stiff",
-     "Nie dla ciebie. Dla siebie."
+     "Nie dla ciebie. Raczej dla siebie."
     ]
    ]
   },
@@ -48,19 +48,15 @@
    "segs": [
     [
      "teasing",
-     "Jasne. To dlaczego jesteś tu?"
+     "Jasne. To czemu tu jesteś?"
     ]
    ]
   },
   "7": {
    "segs": [
     [
-     "shy",
-     "Dobra. Chciałam cię zobaczyć."
-    ],
-    [
-     "flustered",
-     "Masz."
+     "neutral",
+     "No dobra. Chciałam cię zobaczyć. Trzymaj."
     ]
    ]
   },
@@ -68,7 +64,7 @@
    "segs": [
     [
      "gentle",
-     "Z zapiekanką chyba dam radę."
+     "Z zapiekanką jakoś dam radę."
     ]
    ]
   }

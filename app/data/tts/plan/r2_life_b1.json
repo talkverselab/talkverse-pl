@@ -8,7 +8,7 @@
    "segs": [
     [
      "teasing",
-     "Dziś ja. Ty nic nie mówisz."
+     "Ej, dziś ja wszystko biorę. Ty nic nie mówisz, okej?"
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "neutral",
-     "Dobra. Nic nie mówię. Ale trochę, jestem po obiedzie."
+     "Dobra. Ja nic nie mówię. Ale serio, tylko odrobinę, jestem po obiedzie."
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "cheerful",
-     "Spoko. Trochę. Pierogi..."
+     "Spoko. Zaczynamy od pieroga."
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "worried",
-     "Kubo, to już dużo pierogów."
+     "Kubo, to już za dużo pierogów na 'trochę'."
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "cheerful",
-     "...i jeszcze pierogi. Inne. Dla ciebie."
+     "I jeszcze pierogi z kapustą. Dla ciebie."
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "shout",
-     "Dla mnie? Kubo, nie!"
+     "Dla mnie? Kubo, no nie!"
     ]
    ]
   },
@@ -56,7 +56,7 @@
    "segs": [
     [
      "teasing",
-     "Dasz radę. I naleśniki."
+     "Dasz radę. I naleśniki na dokładkę."
     ]
    ]
   },
@@ -64,7 +64,7 @@
    "segs": [
     [
      "shout",
-     "Kubo! Już nie ma miejsca!"
+     "Kubo! Stół już pęka, miejsca brak!"
     ]
    ]
   },
@@ -72,15 +72,15 @@
    "segs": [
     [
      "excited",
-     "Spoko. Tam jest drugi stół. I zaraz będzie deser!"
+     "Spoko. Bierzemy drugi stół. Deser zaraz będzie!"
     ]
    ]
   },
   "10": {
    "segs": [
     [
-     "tsukkomi",
-     "Kubo, każdy to widzi. A ty... nic?"
+     "surprised",
+     "Kubo, wszyscy na nas patrzą. A ty nic nie jesz?"
     ]
    ]
   },

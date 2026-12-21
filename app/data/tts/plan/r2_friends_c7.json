@@ -8,7 +8,7 @@
    "segs": [
     [
      "excited",
-     "Kasiu! Mam nową fryzurę. Co myślisz?"
+     "Kasiu! Właśnie zrobiłam fryzurę. Co o niej myślisz?"
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "cheerful",
-     "O! Czekaj, zaraz zobaczę."
+     "O! Czekaj, zaraz popatrzę."
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "shy",
-     "Tylko szczerze."
+     "Szczerze? Bez ściemy."
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "teasing",
-     "Jasne. Zawsze jestem szczera."
+     "Jasne. Mówię jak jest."
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "cheerful",
-     "Dobra. Już masz."
+     "Dobra. Już masz zdjęcie."
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "worried",
-     "I co?"
+     "No i jak?"
     ]
    ]
   },
@@ -56,7 +56,7 @@
    "segs": [
     [
      "worried",
-     "Kasiu? Widzę, że przeczytałaś..."
+     "Kasiu? Przeczytałaś, widzę..."
     ]
    ]
   },
@@ -64,7 +64,7 @@
    "segs": [
     [
      "sad",
-     "Ta fryzura jest aż tak zła?"
+     "Aż tak zła ta fryzura?"
     ]
    ]
   },
@@ -72,15 +72,15 @@
    "segs": [
     [
      "flustered",
-     "Sorry! Mama myśli, że jest fajna."
+     "Sorry! Mama myśli, że ładna."
     ]
    ]
   },
   "10": {
    "segs": [
     [
-     "tsukkomi",
-     "Cały dzień i tylko fajna?"
+     "annoyed",
+     "Cały dzień roboty i tylko \"ładna\"?"
     ]
    ]
   },
@@ -88,7 +88,7 @@
    "segs": [
     [
      "amused",
-     "No. Tata mówi, że nie."
+     "No. Tata mówi, że nie bardzo."
     ]
    ]
   }

@@ -8,7 +8,7 @@
    "segs": [
     [
      "cheerful",
-     "Masz. Zrób mi zdjęcie. Tylko jedno."
+     "Weź to. Zrób mi jedno zdjęcie, tylko jedno."
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "surprised",
-     "Ja? Serio? Dobra."
+     "Ja? Serio? Dobra, zrobię."
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "teasing",
-     "Wisła i ja. To proste."
+     "Ja i Wisła w tle. Proste."
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "worried",
-     "Czekaj... Coś tu idzie. Do mnie!"
+     "Czekaj, coś tu idzie. W moją stronę!"
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "shout",
-     "To łabędź! Nie patrz! Idź powoli!"
+     "Łabędź! Nie patrz na niego! Cofnij się powoli!"
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "shout",
-     "Nie mogę! Idzie za mną! I jego dzieci!"
+     "Nie dam rady! Idzie za mną, i te małe też!"
     ]
    ]
   },
@@ -56,7 +56,7 @@
    "segs": [
     [
      "sad",
-     "Sorry. Na zdjęciu nie ma ciebie. Tylko łabędź."
+     "Sorry. Na zdjęciu jest tylko łabędź, ciebie nie ma."
     ]
    ]
   },
@@ -64,7 +64,7 @@
    "segs": [
     [
      "gentle",
-     "Nieważne. I tak patrzyłam na ciebie."
+     "Nieważne. I tak patrzyłam tylko na ciebie."
     ]
    ]
   }

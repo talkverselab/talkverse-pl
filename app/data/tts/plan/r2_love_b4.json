@@ -8,7 +8,7 @@
    "segs": [
     [
      "neutral",
-     "Twój przystanek zaraz."
+     "Już zaraz twój stop."
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "gentle",
-     "A twój?"
+     "A twój który?"
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "stiff",
-     "Mój? Daleko. Mieszkam na samym końcu."
+     "Na samym końcu. Mieszkam tam."
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "worried",
-     "Zawsze tak daleko? Sama, w tramwaju?"
+     "Serio? Zawsze sama w tramwaju?"
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "stiff",
-     "Spoko. Lubię tramwaj w nocy."
+     "Spoko. Lubię jeździć tramwajem w nocy."
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "surprised",
-     "Czekaj... Ty mieszkasz z Kasią, prawda?"
+     "Czekaj... mieszkasz z Kasią, prawda?"
     ]
    ]
   },
@@ -56,7 +56,7 @@
    "segs": [
     [
      "flustered",
-     "No... tak. A co?"
+     "No tak. A dlaczego?"
     ]
    ]
   },
@@ -64,15 +64,23 @@
    "segs": [
     [
      "surprised",
-     "A twój dom jest przy Rynku. Tam, gdzie wsiadłaś."
+     "Bo twój dom jest przy Rynku. Tam, gdzie wsiadłeś."
     ]
-   ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "surprised",
+      "Bo twój dom jest przy Rynku. Tam, gdzie wsiadłaś."
+     ]
+    ]
+   }
   },
   "9": {
    "segs": [
     [
      "flustered",
-     "Nie patrz tak na mnie."
+     "Przestań tak na mnie patrzeć."
     ]
    ]
   },
@@ -80,7 +88,7 @@
    "segs": [
     [
      "gentle",
-     "Olu. Zawsze?"
+     "Olu... zawsze tak?"
     ]
    ]
   },
@@ -88,7 +96,7 @@
    "segs": [
     [
      "shy",
-     "Nie zawsze. Tylko z tobą."
+     "Nie zawsze. Tylko kiedy z tobą jadę."
     ]
    ]
   },
@@ -96,7 +104,7 @@
    "segs": [
     [
      "shy",
-     "Twój przystanek. Chcesz iść? ...Nie musisz."
+     "Twój stop. Wysiadziesz? ...Nie musisz."
     ]
    ]
   }

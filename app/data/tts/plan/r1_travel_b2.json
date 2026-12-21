@@ -8,7 +8,7 @@
    "segs": [
     [
      "excited",
-     "Namiot stoi! Teraz robię kiełbasę."
+     "No, namiot już stoi. Zaraz biorę kiełbasę."
     ]
    ]
   },
@@ -16,23 +16,23 @@
    "segs": [
     [
      "worried",
-     "Kubo, patrz tam! To nie jest dobre."
+     "Weź, Kuba, zobacz! Niebo robi się czarne."
     ]
    ]
   },
   "3": {
    "segs": [
     [
-     "stiff",
-     "Spoko. Nic nie będzie."
+     "cheerful",
+     "Spoko. Nic się nie stanie, serio."
     ]
    ]
   },
   "4": {
    "segs": [
     [
-     "tsukkomi",
-     "No i co? Już pada!"
+     "annoyed",
+     "No i co? Już leje jak cholera!"
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "shout",
-     "Kurczę! Trzymaj namiot!"
+     "Kurczę! Trzymaj namiot, no!"
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "shout",
-     "Nie mogę! Sam idzie! I moje rzeczy też!"
+     "Nie da rady! Leci sam! I moje rzeczy też!"
     ]
    ]
   },
@@ -56,15 +56,15 @@
    "segs": [
     [
      "shout",
-     "Nieważne! Gdzie jest kiełbasa?!"
+     "Nieważne! Gdzie ta kiełbasa?!"
     ]
    ]
   },
   "8": {
    "segs": [
     [
-     "tsukkomi",
-     "Super. Jest kiełbasa. Nie ma namiotu."
+     "amused",
+     "Super. Kiełbasa jest. Namiotu nie ma."
     ]
    ]
   }

@@ -8,7 +8,7 @@
    "segs": [
     [
      "worried",
-     "Kubo, daleko jeszcze do jeziora? Idę i idę."
+     "Kubo, widziałeś tablicę? Ile jeszcze do jeziora?"
     ]
    ]
   },
@@ -16,15 +16,15 @@
    "segs": [
     [
      "cheerful",
-     "Spoko. Jezioro jest tuż za rogiem."
+     "Spoko. Jezioro jest tuż za rogiem, max pół godziny."
     ]
    ]
   },
   "3": {
    "segs": [
     [
-     "tsukkomi",
-     "Mówiłeś to godzinę temu."
+     "annoyed",
+     "Kurczę, godzinę temu to samo mówiłeś. Znak pokazuje godzinę."
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "teasing",
-     "Bo jezioro się rusza. Chcesz bułkę?"
+     "Weź, nie marudź. Chcesz bułkę?"
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "amused",
-     "Nie. Ale ten koń chyba chce."
+     "Nie, dzięki. Ale ten koń na nią patrzy."
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "gentle",
-     "Proszę, koniku. Smacznego!"
+     "No to proszę, koniku. Smacznego!"
     ]
    ]
   },
@@ -56,7 +56,7 @@
    "segs": [
     [
      "surprised",
-     "Kubo... on idzie za tobą."
+     "Ej, koń idzie za tobą razem z wozem."
     ]
    ]
   },
@@ -64,7 +64,7 @@
    "segs": [
     [
      "cheerful",
-     "Bo mnie lubi. Każdy mnie lubi."
+     "Bo mnie lubi. Ile by kosztował przejazd koniem?"
     ]
    ]
   },
@@ -72,7 +72,7 @@
    "segs": [
     [
      "shout",
-     "Za koniem jedzie wóz! I turyści! I facet z batem krzyczy!"
+     "Nie wiem! Patrz, facet z batem krzyczy! I turyści!"
     ]
    ]
   },
@@ -80,7 +80,7 @@
    "segs": [
     [
      "excited",
-     "Spoko, mam jeszcze bułki!"
+     "Spoko, mam jeszcze bułki."
     ]
    ]
   },
@@ -88,7 +88,7 @@
    "segs": [
     [
      "shout",
-     "Nie dawaj! Teraz idzie drugi koń!"
+     "Nie karm konia! Drugi koń już idzie!"
     ]
    ]
   },
@@ -96,7 +96,7 @@
    "segs": [
     [
      "cheerful",
-     "Patrz, jezioro! Mówiłem, tuż za rogiem. I nawet jest transport."
+     "Patrz, jezioro! Mówiłem, tuż za rogiem. I mamy transport."
     ]
    ]
   }

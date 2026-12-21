@@ -8,14 +8,14 @@
    "segs": [
     [
      "worried",
-     "Ile proszku dałeś?"
+     "Ile proszku wsypałeś?"
     ]
    ],
    "f": {
     "segs": [
      [
       "worried",
-      "Ile proszku dałaś?"
+      "Ile proszku wsypałaś?"
      ]
     ]
    }
@@ -24,7 +24,7 @@
    "segs": [
     [
      "flustered",
-     "Trochę. Całe pudełko."
+     "Tylko trochę. Całe pudełko."
     ]
    ]
   },
@@ -40,14 +40,14 @@
    "segs": [
     [
      "flustered",
-     "Spokojnie. Piana jest... ładna?"
+     "Spokojnie. Ta piana jest... ładna?"
     ]
    ]
   },
   "5": {
    "segs": [
     [
-     "tsukkomi",
+     "annoyed",
      "Ładna? Jest na podłodze!"
     ]
    ]
@@ -56,7 +56,7 @@
    "segs": [
     [
      "surprised",
-     "I na schodach. I na korytarzu..."
+     "I na schodach. I na korytarzu też..."
     ]
    ]
   },

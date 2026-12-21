@@ -8,7 +8,7 @@
    "segs": [
     [
      "stiff",
-     "Hej. Masz chwilę?"
+     "Hej. Masz sekundę?"
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "stiff",
-     "Tramwaj stoi. Ja tu jestem sam."
+     "Tramwaj stoi. Jestem tu sam."
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "worried",
-     "Gdzie stoi?"
+     "Gdzie dokładnie stoi?"
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "worried",
-     "Nie wiem. Nic nie widzę."
+     "Nie wiem. Nic nie widzę z tramwaju."
     ]
    ]
   },
@@ -56,7 +56,7 @@
    "segs": [
     [
      "stiff",
-     "No. I nie mogę wyjść."
+     "No. I nie mogę wysiąść."
     ]
    ]
   },
@@ -64,7 +64,7 @@
    "segs": [
     [
      "worried",
-     "Ktoś jest w tramwaju?"
+     "Ktoś jeszcze jest w tramwaju?"
     ]
    ]
   },
@@ -72,7 +72,7 @@
    "segs": [
     [
      "shout",
-     "Jest. Duży pies. I facet. I chyba policja."
+     "Jest. Duży pies. Facet. I chyba policja."
     ]
    ]
   },
@@ -88,7 +88,7 @@
    "segs": [
     [
      "amused",
-     "Spoko. Mam pierogi. A pies już mnie lubi."
+     "Spoko. Mam pierogi. Pies już mnie lubi."
     ]
    ]
   },
@@ -96,7 +96,7 @@
    "segs": [
     [
      "amused",
-     "A policja też chce."
+     "Policja też chce."
     ]
    ]
   }

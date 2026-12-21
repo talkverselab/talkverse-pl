@@ -9,7 +9,7 @@
    "segs": [
     [
      "cheerful",
-     "Proszę Państwa, losujemy! Każdy kupuje prezent jednej osobie. W tajemnicy."
+     "Proszę Państwa, zaczynamy losowanie! Każdy kupuje prezent jednej osobie. W tajemnicy."
     ]
    ]
   },
@@ -49,9 +49,17 @@
    "segs": [
     [
      "surprised",
-     "Skąd wiesz, kogo mam?"
+     "Skąd wiesz, kogo wylosowałem?"
     ]
-   ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "surprised",
+      "Skąd wiesz, kogo wylosowałam?"
+     ]
+    ]
+   }
   },
   "6": {
    "segs": [
@@ -65,7 +73,7 @@
    "segs": [
     [
      "cheerful",
-     "Dziękuję Państwu! To otwieram. Pierwsze pudełko... kubek. Piękny."
+     "Dziękuję Państwu! Otwieram pierwsze pudełko… kubek. Ładny."
     ]
    ]
   },
@@ -81,14 +89,14 @@
    "segs": [
     [
      "surprised",
-     "Drugie... kubek. Trzecie... też kubek. Czy Państwo się umówili?"
+     "Drugie… kubek. Trzecie… też kubek. Czy Państwo się umówili?"
     ]
    ]
   },
   "10": {
    "segs": [
     [
-     "tsukkomi",
+     "annoyed",
      "Magdo, serio? Ilu osobom to powiedziałaś?"
     ]
    ]
@@ -105,7 +113,7 @@
    "segs": [
     [
      "shout",
-     "Dziewiąty kubek... dziesiąty! Dziesięć kubków! A ja w ogóle nie piję kawy!"
+     "Dziewiąty kubek… dziesiąty! Dziesięć kubków! A ja w ogóle nie piję kawy!"
     ]
    ]
   },
@@ -129,14 +137,14 @@
    "segs": [
     [
      "flustered",
-     "Nie! Ja kupiłem... podstawkę pod kubek."
+     "Nie! Ja kupiłem… podstawkę pod kubek."
     ]
    ],
    "f": {
     "segs": [
      [
       "flustered",
-      "Nie! Ja kupiłam... podstawkę pod kubek."
+      "Nie! Ja kupiłam… podstawkę pod kubek."
      ]
     ]
    }

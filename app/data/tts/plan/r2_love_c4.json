@@ -8,7 +8,7 @@
    "segs": [
     [
      "cheerful",
-     "Pomożesz? Która? Pierwsza czy druga?"
+     "Pomóż. Która lepsza? Ta czy ta druga?"
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "neutral",
-     "A na co?"
+     "A na co to?"
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "excited",
-     "Mam randkę. W piątek."
+     "Randka. W piątek."
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "stiff",
-     "A... z kim?"
+     "Z kim?"
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "teasing",
-     "Z facetem. Fajny. Trochę głupek."
+     "Z takim facetem. Fajny. Trochę głupek."
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "stiff",
-     "No. Super."
+     "Aha. Super."
     ]
    ]
   },
@@ -72,7 +72,7 @@
    "segs": [
     [
      "stiff",
-     "Nie. Druga. W drugiej wyglądasz bardzo dobrze."
+     "Nie. Druga. W drugiej wyglądasz lepiej."
     ]
    ]
   },
@@ -80,7 +80,7 @@
    "segs": [
     [
      "teasing",
-     "Tylko dobrze?"
+     "Tylko lepiej?"
     ]
    ]
   },
@@ -88,19 +88,15 @@
    "segs": [
     [
      "sad",
-     "Bardzo dobrze. Ten facet ma szczęście."
+     "Znacznie. Temu facetowi się udało."
     ]
    ]
   },
   "11": {
    "segs": [
     [
-     "teasing",
-     "Wiem."
-    ],
-    [
-     "shy",
-     "Ten głupek to ty. W piątek o siódmej."
+     "neutral",
+     "Wiem. Ten głupek to ty. Piątek, siódma."
     ]
    ]
   },

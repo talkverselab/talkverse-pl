@@ -9,7 +9,7 @@
    "segs": [
     [
      "polite",
-     "Dzień dobry. Dokąd Państwo jadą?"
+     "Dzień dobry. A dokąd Panowie jadą tym razem?"
     ]
    ]
   },
@@ -17,7 +17,7 @@
    "segs": [
     [
      "polite",
-     "Dzień dobry. Do Gdańska, jutro rano. Dwa bilety poproszę."
+     "Dzień dobry. Poproszę dwa bilety na jutro rano do Gdańska."
     ]
    ]
   },
@@ -25,7 +25,7 @@
    "segs": [
     [
      "polite",
-     "Mają Państwo legitymacje studenckie?"
+     "Mają Panowie aktualne legitymacje studenckie?"
     ]
    ]
   },
@@ -33,7 +33,7 @@
    "segs": [
     [
      "excited",
-     "Ja mam! Proszę bardzo."
+     "Ja mam! Proszę, tu jest."
     ]
    ]
   },
@@ -41,7 +41,7 @@
    "segs": [
     [
      "stiff",
-     "Ta legitymacja jest z dwa tysiące dwunastego roku."
+     "Ta legitymacja jest stara, z dwa tysiące dwunastego roku."
     ]
    ]
   },
@@ -49,15 +49,15 @@
    "segs": [
     [
      "amused",
-     "Spoko, to były piękne czasy."
+     "Wtedy były lepsze czasy, no."
     ]
    ]
   },
   "7": {
    "segs": [
     [
-     "tsukkomi",
-     "Czyli płacimy jak wszyscy. Dwa bilety."
+     "neutral",
+     "No to bez zniżki. Bierzemy dwa bilety normalne."
     ]
    ]
   },
@@ -65,7 +65,7 @@
    "segs": [
     [
      "cheerful",
-     "Czekaj. Właściwie trzy. Moja ciocia jedzie z nami."
+     "Czekaj. Właściwie trzy. Moja ciocia też jedzie z nami."
     ]
    ]
   },
@@ -73,7 +73,7 @@
    "segs": [
     [
      "surprised",
-     "Twoja ciocia? Od kiedy?"
+     "Twoja ciocia? Od kiedy ma jechać?"
     ]
    ]
   },
@@ -81,7 +81,7 @@
    "segs": [
     [
      "cheerful",
-     "Od wczoraj. I ciocia ma psa. Duży, ale bardzo dobry."
+     "Od wczoraj. I ciocia ma dużego psa, ale bardzo grzecznego."
     ]
    ]
   },
@@ -89,7 +89,7 @@
    "segs": [
     [
      "stiff",
-     "Pies też potrzebuje biletu. Coś jeszcze?"
+     "Pies też musi mieć bilet. Jeszcze coś?"
     ]
    ]
   },
@@ -97,19 +97,15 @@
    "segs": [
     [
      "teasing",
-     "Rower cioci. I kot. Ale kot jest mały, więc się nie liczy, prawda?"
+     "Rower cioci. I kot. Kot jest mały, więc chyba bez biletu, nie?"
     ]
    ]
   },
   "13": {
    "segs": [
     [
-     "stiff",
-     "Liczy się. Czyli trzy bilety, pies, kot i rower do Gdańska."
-    ],
-    [
-     "polite",
-     "Kartą czy gotówką?"
+     "neutral",
+     "Wszystko się liczy. Trzy bilety, pies, kot i rower do Gdańska. Kartą czy gotówką?"
     ]
    ]
   },
@@ -125,7 +121,7 @@
    "segs": [
     [
      "shout",
-     "Kubo, my jedziemy nad morze, nie w góry!"
+     "Kuba, my jedziemy nad morze, nie w góry!"
     ]
    ]
   },
@@ -133,7 +129,7 @@
    "segs": [
     [
      "annoyed",
-     "Proszę Państwa, za Państwem stoi czterdzieści osób."
+     "Proszę Panów, za Panami czeka długa kolejka."
     ]
    ]
   }

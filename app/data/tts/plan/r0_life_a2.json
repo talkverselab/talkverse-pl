@@ -9,7 +9,7 @@
    "segs": [
     [
      "surprised",
-     "Ojej! Nie ma prądu!"
+     "Ojej! Nie ma prądu w całym bloku."
     ]
    ]
   },
@@ -17,7 +17,7 @@
    "segs": [
     [
      "worried",
-     "Lodówka nie działa. Lody!"
+     "Lodówka zdechła. Lody mi się topnieją w oczach!"
     ]
    ]
   },
@@ -25,15 +25,15 @@
    "segs": [
     [
      "excited",
-     "Spoko. Ja ratuję lody!"
+     "Spoko. Trzeba jeść, zanim znikną. Jem na ratunek!"
     ]
    ]
   },
   "4": {
    "segs": [
     [
-     "tsukkomi",
-     "Kuba! Jesz moje lody?!"
+     "annoyed",
+     "Kuba! Jesz moje lody bez pytania?"
     ]
    ]
   },
@@ -41,7 +41,7 @@
    "segs": [
     [
      "shout",
-     "Kuba! Cały blok ma lody. Pomocy!"
+     "Kuba! Cały blok bez prądu, wszystko topnieje! Pomocy!"
     ]
    ]
   },
@@ -49,7 +49,7 @@
    "segs": [
     [
      "excited",
-     "Już idę! Jem wszystko!"
+     "Już lecę! Zaraz wszystko zjem!"
     ]
    ]
   }

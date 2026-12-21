@@ -9,7 +9,7 @@
    "segs": [
     [
      "polite",
-     "Dobry wieczór. Stolik przy oknie, jak zawsze?"
+     "Wieczór dobry. Przy oknie jak zawsze?"
     ]
    ]
   },
@@ -17,7 +17,7 @@
    "segs": [
     [
      "cheerful",
-     "Dobry wieczór. Tak, poproszę. Dzisiaj jesteśmy we dwoje."
+     "Dobry. Tak, poproszę. Dziś we dwoje."
     ]
    ]
   },
@@ -25,7 +25,7 @@
    "segs": [
     [
      "teasing",
-     "Zobaczysz, tu nawet nie trzeba nic mówić. Wszystko wiedzą."
+     "No patrz, ust nawet nie otwierasz, a już wiedzą."
     ]
    ]
   },
@@ -33,14 +33,14 @@
    "segs": [
     [
      "stiff",
-     "Żurek, pierogi z mięsem, kompot. Bez cebuli, bo pan nie lubi."
+     "Żurek, pierogi mięsne, kompot. Cebuli nie ma, pan nie lubi."
     ]
    ],
    "f": {
     "segs": [
      [
       "stiff",
-      "Żurek, pierogi z mięsem, kompot. Bez cebuli, bo pani nie lubi."
+      "Żurek, pierogi mięsne, kompot. Cebuli nie ma, pani nie lubi."
      ]
     ]
    }
@@ -49,7 +49,7 @@
    "segs": [
     [
      "amused",
-     "Widzisz? Wszystko pamięta."
+     "No i co? Wszystko pamięta, nie?"
     ]
    ]
   },
@@ -57,7 +57,7 @@
    "segs": [
     [
      "cheerful",
-     "Panie Tomaszu, a my jutro jedziemy. Na dwa miesiące."
+     "Panie Tomaszu, my jutro jedziemy. Na całe dwa miesiące."
     ]
    ]
   },
@@ -65,7 +65,7 @@
    "segs": [
     [
      "stiff",
-     "Na dwa miesiące. Rozumiem."
+     "Dwa miesiące. No tak, rozumiem."
     ]
    ]
   },
@@ -81,7 +81,7 @@
    "segs": [
     [
      "amused",
-     "Tu nic się nie zmienia od trzydziestu lat. Spokojnie."
+     "Tu od lat nic się nie zmienia. Spokojnie, państwo."
     ]
    ]
   },
@@ -89,7 +89,7 @@
    "segs": [
     [
      "surprised",
-     "Smacznego! Ej, to nie jest żurek. To rosół?"
+     "Smacznego! Ej, to nie żurek. Jakiś rosół?"
     ]
    ]
   },
@@ -97,7 +97,7 @@
    "segs": [
     [
      "gentle",
-     "Rosół na drogę. Moja mama tak robiła, kiedy ktoś wyjeżdżał. Żeby wrócił."
+     "Rosół na drogę. Mama zawsze tak robiła, jak ktoś wyjeżdżał. Żeby wrócił."
     ]
    ]
   },
@@ -105,30 +105,22 @@
    "segs": [
     [
      "shy",
-     "Nie wiem, co powiedzieć."
+     "Kurczę, nie wiem, co powiedzieć."
     ]
    ]
   },
   "13": {
    "segs": [
     [
-     "stiff",
-     "To niech pan je, póki ciepły."
-    ],
-    [
-     "gentle",
-     "I niech pan wraca. Bez pana jest tu za cicho."
+     "neutral",
+     "To niech pan je, póki ciepły. I niech pan wraca. Bez pana tu za cicho."
     ]
    ],
    "f": {
     "segs": [
      [
-      "stiff",
-      "To niech pani je, póki ciepły."
-     ],
-     [
-      "gentle",
-      "I niech pani wraca. Bez pani jest tu za cicho."
+      "neutral",
+      "To niech pani je, póki ciepły. I niech pani wraca. Bez pani tu za cicho."
      ]
     ]
    }
@@ -145,7 +137,7 @@
    "segs": [
     [
      "stiff",
-     "To cebula. Z kuchni."
+     "Cebula. Z kuchni, serio."
     ]
    ]
   }

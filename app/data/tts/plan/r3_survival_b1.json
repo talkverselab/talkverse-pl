@@ -9,7 +9,7 @@
    "segs": [
     [
      "cheerful",
-     "Chodź, pokażę ci najlepsze jabłka w Krakowie. Pani Halina zawsze daje coś gratis."
+     "Chodź, pokażę ci najsmaczniejsze jabłka w Krakowie. Pani Halina zawsze coś dorzuca."
     ]
    ]
   },
@@ -17,7 +17,7 @@
    "segs": [
     [
      "excited",
-     "Serio? To kupujemy dużo. Mamy dzisiaj gości."
+     "Serio? To kupujemy dużo. Mamy dziś gości."
     ]
    ]
   },
@@ -25,7 +25,7 @@
    "segs": [
     [
      "cheerful",
-     "Dzień dobry, kochani! Co dla państwa?"
+     "Dzień dobry! Co dla państwa dzisiaj?"
     ]
    ]
   },
@@ -41,14 +41,14 @@
    "segs": [
     [
      "amused",
-     "O, pan mówi po polsku! Pamiętam pana. Rok temu pan tylko pokazywał palcem."
+     "O, pan już mówi po polsku! Pamiętam pana. Rok temu pan tylko pokazywał palcem."
     ]
    ],
    "f": {
     "segs": [
      [
       "amused",
-      "O, pani mówi po polsku! Pamiętam panią. Rok temu pani tylko pokazywała palcem."
+      "O, pani już mówi po polsku! Pamiętam panią. Rok temu pani tylko pokazywała palcem."
      ]
     ]
    }
@@ -57,14 +57,14 @@
    "segs": [
     [
      "teasing",
-     "Prawda. Pokazywałeś palcem i mówiłeś tylko: to, to, to."
+     "No właśnie. Wtedy tylko pokazywałeś palcem i mówiłeś: to, to, to."
     ]
    ],
    "f": {
     "segs": [
      [
       "teasing",
-      "Prawda. Pokazywałaś palcem i mówiłaś tylko: to, to, to."
+      "No właśnie. Wtedy tylko pokazywałaś palcem i mówiłaś: to, to, to."
      ]
     ]
    }
@@ -73,7 +73,7 @@
    "segs": [
     [
      "flustered",
-     "Kurczę, Kasia, nie wszystko naraz. Ile płacimy?"
+     "Kurczę, Kasia, nie mów wszystkiego od razu. Ile płacimy?"
     ]
    ]
   },
@@ -81,14 +81,14 @@
    "segs": [
     [
      "cheerful",
-     "Dwanaście złotych. A to dla pana, gratis. Miód od mojej siostry."
+     "Dwanaście złotych. A to dla pana gratis. Miód od mojej siostry."
     ]
    ],
    "f": {
     "segs": [
      [
       "cheerful",
-      "Dwanaście złotych. A to dla pani, gratis. Miód od mojej siostry."
+      "Dwanaście złotych. A to dla pani gratis. Miód od mojej siostry."
      ]
     ]
    }
@@ -97,7 +97,7 @@
    "segs": [
     [
      "surprised",
-     "Miód? Za co? Przecież kupujemy tylko jabłka."
+     "Miód? Za co to? Przecież kupujemy tylko kilka jabłek."
     ]
    ]
   },
@@ -105,14 +105,14 @@
    "segs": [
     [
      "gentle",
-     "Mój syn mieszka za granicą. Na początku też tylko pokazywał palcem. Jak pan mówi po polsku, to jakbym słyszała jego."
+     "Mój syn mieszka za granicą. Na początku też tylko palcem pokazywał. Jak pan mówi po polsku, to jakbym jego słyszała."
     ]
    ],
    "f": {
     "segs": [
      [
       "gentle",
-      "Mój syn mieszka za granicą. Na początku też tylko pokazywał palcem. Jak pani mówi po polsku, to jakbym słyszała jego."
+      "Mój syn mieszka za granicą. Na początku też tylko palcem pokazywał. Jak pani mówi po polsku, to jakbym jego słyszała."
      ]
     ]
    }
@@ -121,30 +121,22 @@
    "segs": [
     [
      "shy",
-     "Pani Halino... Nie wiem, co powiedzieć."
+     "Pani Halino... Nie wiem, co mam powiedzieć."
     ]
    ]
   },
   "12": {
    "segs": [
     [
-     "amused",
-     "To niech pan nic nie mówi."
-    ],
-    [
-     "cheerful",
-     "Niech pan przychodzi w każdą sobotę. Po polsku."
+     "neutral",
+     "To niech pan nic nie mówi. Niech pan przychodzi w każdą sobotę i mówi po polsku."
     ]
    ],
    "f": {
     "segs": [
      [
-      "amused",
-      "To niech pani nic nie mówi."
-     ],
-     [
-      "cheerful",
-      "Niech pani przychodzi w każdą sobotę. Po polsku."
+      "neutral",
+      "To niech pani nic nie mówi. Niech pani przychodzi w każdą sobotę i mówi po polsku."
      ]
     ]
    }
@@ -153,7 +145,7 @@
    "segs": [
     [
      "teasing",
-     "Pani Halino, a ja? Ja przychodzę od dziesięciu lat."
+     "Pani Halino, a ja? Przecież ja przychodzę od dziesięciu lat."
     ]
    ]
   },
@@ -161,7 +153,7 @@
    "segs": [
     [
      "amused",
-     "To w sobotę przyjdziemy razem. Kasia też dostanie miód?"
+     "To w sobotę przyjdziemy razem. A Kasia? Też coś dostanie?"
     ]
    ]
   },
@@ -169,7 +161,7 @@
    "segs": [
     [
      "teasing",
-     "Kasia? Jedną śliwkę. Może dwie."
+     "Kasia? Może jedną śliwkę. Albo dwie."
     ]
    ]
   }

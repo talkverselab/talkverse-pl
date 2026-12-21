@@ -8,7 +8,7 @@
    "segs": [
     [
      "worried",
-     "Hej, gdzie jesteś? Już czas!"
+     "Hej, gdzie ty jesteś? Już pora!"
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "flustered",
-     "Sorry! Już idę!"
+     "Sorry! Już idę, serio!"
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "amused",
-     "Serio? To ja jestem tu pierwszy!"
+     "Serio? To ja pierwszy jestem!"
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "annoyed",
-     "Wiem, wiem. Wszystko przez budzik."
+     "Wiem. To wszystko przez ten budzik."
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "neutral",
-     "Dobra. A gdzie teraz jesteś?"
+     "Dobra. A teraz gdzie jesteś?"
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "flustered",
-     "W łóżku! Zaraz jestem!"
+     "W łóżku! Zaraz wychodzę!"
     ]
    ]
   },
@@ -56,7 +56,7 @@
    "segs": [
     [
      "shout",
-     "W TRAMWAJU! W tramwaju!"
+     "W tramwaju! W tramwaju jestem!"
     ]
    ]
   },
@@ -64,7 +64,7 @@
    "segs": [
     [
      "amused",
-     "Spoko. Ja też nie wstałem z łóżka."
+     "Spoko. Ja też z łóżka jeszcze nie wstałem."
     ]
    ]
   }

@@ -9,7 +9,7 @@
    "segs": [
     [
      "stiff",
-     "I dlatego w tym miesiącu mamy siedem nowych tabelek. Pytania?"
+     "Dlatego w tym miesiącu mamy siedem nowych tabelek. Pytania?"
     ]
    ]
   },
@@ -17,27 +17,31 @@
    "segs": [
     [
      "annoyed",
-     "Siedem tabelek. Ja zaraz umrę."
+     "Siedem tabelek. Ja zaraz padnę."
     ]
    ]
   },
   "3": {
    "segs": [
     [
-     "amused",
-     "Ja już nie żyję. Czekaj, nagram ci coś."
-    ],
-    [
-     "teasing",
-     "Magdo, ratuj. Szef kocha swoje tabelki bardziej niż nas."
+     "neutral",
+     "Ja już padłem. Czekaj, nagram ci coś. Magdo, ratuj. Szef kocha tabelki bardziej niż nas."
     ]
-   ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "neutral",
+      "Ja już padłam. Czekaj, nagram ci coś. Magdo, ratuj. Szef kocha tabelki bardziej niż nas."
+     ]
+    ]
+   }
   },
   "4": {
    "segs": [
     [
      "worried",
-     "Nic nie przyszło. Do kogo to poszło?"
+     "Nic nie doszło. Do kogo to poszło?"
     ]
    ]
   },
@@ -45,7 +49,7 @@
    "segs": [
     [
      "stiff",
-     "O, wiadomość głosowa. Przepraszam Państwa, to może być ważne."
+     "O, wiadomość głosowa. Przepraszam Państwa, może to coś ważnego."
     ]
    ]
   },
@@ -53,7 +57,7 @@
    "segs": [
     [
      "flustered",
-     "Nie, nie, panie Krzysztofie, to nic ważnego! Proszę nie słuchać!"
+     "Nie, nie, panie Krzysztofie, to nic! Proszę nie odsłuchiwać!"
     ]
    ]
   },
@@ -68,23 +72,15 @@
   "8": {
    "segs": [
     [
-     "stiff",
-     "Szef kocha swoje tabelki bardziej niż nas."
-    ],
-    [
-     "stiff",
-     "Hm. Pan to nagrał?"
+     "neutral",
+     "Szef kocha tabelki bardziej niż nas. Hm. Pan to nagrał?"
     ]
    ],
    "f": {
     "segs": [
      [
-      "stiff",
-      "Szef kocha swoje tabelki bardziej niż nas."
-     ],
-     [
-      "stiff",
-      "Hm. Pani to nagrała?"
+      "neutral",
+      "Szef kocha tabelki bardziej niż nas. Hm. Pani to nagrała?"
      ]
     ]
    }
@@ -101,7 +97,7 @@
    "segs": [
     [
      "stiff",
-     "Ja nic nie wiem. Ja tu tylko pracuję."
+     "Ja nic nie wiem. Ja tu tylko siedzę."
     ]
    ]
   },
@@ -124,23 +120,15 @@
   "13": {
    "segs": [
     [
-     "stiff",
-     "Nie, ma pan rację."
-    ],
-    [
-     "amused",
-     "Ja też ich nie lubię. To dyrektor mi każe."
+     "neutral",
+     "Nie, ma pan rację. Ja też ich nie lubię. Dyrektor mi każe."
     ]
    ],
    "f": {
     "segs": [
      [
-      "stiff",
-      "Nie, ma pani rację."
-     ],
-     [
-      "amused",
-      "Ja też ich nie lubię. To dyrektor mi każe."
+      "neutral",
+      "Nie, ma pani rację. Ja też ich nie lubię. Dyrektor mi każe."
      ]
     ]
    }
@@ -149,7 +137,7 @@
    "segs": [
     [
      "excited",
-     "Panie Krzysztofie, naprawdę? To najlepsza plotka tego roku!"
+     "Panie Krzysztofie, naprawdę? To najlepsza plotka roku!"
     ]
    ]
   },
@@ -157,7 +145,7 @@
    "segs": [
     [
      "teasing",
-     "Pani Magdo, jeśli to wyjdzie z tego pokoju, tabelka numer osiem będzie pani."
+     "Pani Magdo, jeśli to wyjdzie z pokoju, tabelka numer osiem będzie pani."
     ]
    ]
   }

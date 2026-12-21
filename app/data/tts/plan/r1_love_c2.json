@@ -8,7 +8,7 @@
    "segs": [
     [
      "teasing",
-     "Cześć. Dobre masz zdjęcia."
+     "Cześć. Foty masz naprawdę spoko."
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "amused",
-     "Dzięki! A ty masz tylko aparat."
+     "Dzięki! A ty tylko aparat na profilu?"
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "teasing",
-     "Tak jest lepiej. Co robisz w życiu?"
+     "No, tak wolę. A czym ty się zajmujesz?"
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "cheerful",
-     "Nic. Zawsze jestem z Kubą."
+     "Nic takiego. Non stop jestem z Kubą."
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "teasing",
-     "Wiem. Kuba jest teraz obok ciebie, prawda?"
+     "Wiem. Kuba jest teraz koło ciebie, nie?"
     ]
    ]
   },
@@ -48,19 +48,15 @@
    "segs": [
     [
      "surprised",
-     "Co?! Kim ty jesteś?"
+     "Czekaj, kim ty jesteś?"
     ]
    ]
   },
   "7": {
    "segs": [
     [
-     "teasing",
-     "Patrz za siebie."
-    ],
-    [
-     "shy",
-     "Ja czekam od roku."
+     "neutral",
+     "Weź, zobacz za siebie. Od roku czekam."
     ]
    ]
   },
@@ -68,7 +64,7 @@
    "segs": [
     [
      "flustered",
-     "Olu?! Serio?! To ty?"
+     "Olu?! Serio?! To naprawdę ty?"
     ]
    ]
   }

@@ -9,7 +9,7 @@
    "segs": [
     [
      "polite",
-     "Dzień dobry! Bursztyn prosto z plaży. Czego Państwo szukają?"
+     "Dzień dobry! Świeży bursztyn prosto z plaży. Czego Państwo szukają?"
     ]
    ]
   },
@@ -17,7 +17,7 @@
    "segs": [
     [
      "cheerful",
-     "Szukamy prezentu dla mojej mamy. Coś ładnego, ale nie za drogiego."
+     "Szukamy prezentu dla mamy. Coś ładnego, nie za drogiego."
     ]
    ]
   },
@@ -25,7 +25,7 @@
    "segs": [
     [
      "cheerful",
-     "To mam coś specjalnego. Proszę zobaczyć: w środku jest mucha."
+     "Mam coś specjalnego. Zobaczcie: w środku mucha."
     ]
    ]
   },
@@ -33,7 +33,7 @@
    "segs": [
     [
      "surprised",
-     "Mucha? Prawdziwa?"
+     "Mucha? Serio prawdziwa?"
     ]
    ]
   },
@@ -41,7 +41,7 @@
    "segs": [
     [
      "polite",
-     "Prawdziwa. Ma czterdzieści milionów lat."
+     "Prawdziwa. Ma miliony lat."
     ]
    ]
   },
@@ -49,7 +49,7 @@
    "segs": [
     [
      "teasing",
-     "Starsza niż moja babcia. Ale niewiele."
+     "Starsza od mojej babci. No, prawie."
     ]
    ]
   },
@@ -57,7 +57,7 @@
    "segs": [
     [
      "worried",
-     "Kubo, a skąd wiemy, że to prawdziwy bursztyn?"
+     "Kubo, a jak wiemy, że to prawdziwy bursztyn?"
     ]
    ]
   },
@@ -81,14 +81,14 @@
    "segs": [
     [
      "surprised",
-     "Posmakować? Proszę pana, to nie jest cukierek!"
+     "Posmakować? Proszę pana, to nie cukierek!"
     ]
    ],
    "f": {
     "segs": [
      [
       "surprised",
-      "Posmakować? Proszę pani, to nie jest cukierek!"
+      "Posmakować? Proszę pani, to nie cukierek!"
      ]
     ]
    }
@@ -97,7 +97,7 @@
    "segs": [
     [
      "flustered",
-     "Ale mój kolega mówi, że tak się sprawdza."
+     "Ale kolega mówi, że tak się sprawdza."
     ]
    ]
   },
@@ -105,7 +105,7 @@
    "segs": [
     [
      "amused",
-     "Kolega? Ten pan był tu wczoraj z dwiema dziewczynami. One też chciały spróbować."
+     "Kolega? Ten pan był wczoraj z dwiema dziewczynami. One też chciały spróbować."
     ]
    ]
   },
@@ -113,19 +113,15 @@
    "segs": [
     [
      "amused",
-     "Ja tylko uczę języka. Polskiego i... tego drugiego."
+     "Ja tylko uczę języka. Polskiego i tego drugiego."
     ]
    ]
   },
   "14": {
    "segs": [
     [
-     "annoyed",
-     "Kubo, jesteś okropny."
-    ],
-    [
-     "cheerful",
-     "Dobrze, biorę ten z muchą. Ile płacimy?"
+     "neutral",
+     "Kubo, jesteś okropny. Dobra, biorę ten z muchą. Ile to kosztuje?"
     ]
    ]
   },
@@ -149,7 +145,7 @@
    "segs": [
     [
      "teasing",
-     "Za sto? To jutro przyprowadzę następnych uczniów. Z bursztynem w ustach."
+     "Za sto? To jutro przyprowadzę kolejnych uczniów. Z bursztynem w ustach."
     ]
    ]
   }

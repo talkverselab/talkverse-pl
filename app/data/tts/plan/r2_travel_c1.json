@@ -8,7 +8,7 @@
    "segs": [
     [
      "cheerful",
-     "Hej! Jesteś już w drodze?"
+     "Hej! Jesteś już w tym pociągu?"
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "cheerful",
-     "Spoko. W pociągu. Mam pierogi."
+     "Spoko. Siedzę w pociągu. Mam pierogi."
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "teasing",
-     "Wiadomo. Ile jeszcze?"
+     "Wiadomo. Daleko jeszcze do gór?"
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "surprised",
-     "Chwila. Gdzie te góry?"
+     "Chwila. Gdzie się podziały te góry?"
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "worried",
-     "Co? Nie widzisz gór? Gdzie jesteś?"
+     "Co? Nie widzisz gór? Gdzie ty jesteś?"
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "worried",
-     "Nie wiem. Widzę dużo wody."
+     "Nie mam pojęcia. Widzę tylko wodę."
     ]
    ]
   },
@@ -56,7 +56,7 @@
    "segs": [
     [
      "surprised",
-     "Kubo, jak to dużo wody?"
+     "Kubo, jak to tylko woda?"
     ]
    ]
   },
@@ -64,7 +64,7 @@
    "segs": [
     [
      "surprised",
-     "To chyba morze."
+     "To jest chyba morze."
     ]
    ]
   },
@@ -72,7 +72,7 @@
    "segs": [
     [
      "shout",
-     "Kubo! To jest bardzo, bardzo daleko!"
+     "Kubo! To jest strasznie daleko od gór!"
     ]
    ]
   },
@@ -80,14 +80,14 @@
    "segs": [
     [
      "stiff",
-     "Spoko. Pierogi tu też znajdę."
+     "Spoko. Pierogi i tutaj znajdę."
     ]
    ]
   },
   "11": {
    "segs": [
     [
-     "tsukkomi",
+     "annoyed",
      "Kubo..."
     ]
    ]
@@ -96,7 +96,7 @@
    "segs": [
     [
      "cheerful",
-     "Chodź tu! Tu jest super."
+     "Przyjedź tu! Tu jest lepiej."
     ]
    ]
   }

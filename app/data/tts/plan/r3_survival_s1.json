@@ -8,14 +8,14 @@
    "segs": [
     [
      "polite",
-     "Dzień dobry! Co dla pana?"
+     "Dzień dobry! Co dla pana dzisiaj?"
     ]
    ],
    "f": {
     "segs": [
      [
       "polite",
-      "Dzień dobry! Co dla pani?"
+      "Dzień dobry! Co dla pani dzisiaj?"
      ]
     ]
    }
@@ -24,7 +24,7 @@
    "segs": [
     [
      "stiff",
-     "Dzień dobry. Kawę, proszę."
+     "Dzień dobry. Poproszę kawę."
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "polite",
-     "Duża czy mała kawa? Dzisiaj mamy promocję."
+     "Duża czy mała kawa? Dziś duże są w promocji."
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "stiff",
-     "Tak, proszę."
+     "Tak, proszę. Dużą."
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "polite",
-     "Może coś do kawy? Sernik?"
+     "Może coś jeszcze do tej kawy? Sernik?"
     ]
    ]
   },
@@ -56,7 +56,7 @@
    "segs": [
     [
      "stiff",
-     "Tak, proszę."
+     "Tak, proszę, sernik."
     ]
    ]
   },
@@ -64,7 +64,7 @@
    "segs": [
     [
      "cheerful",
-     "I szarlotkę? Pączki też są dobre."
+     "A szarlotkę pan weźmie? Pączki też świeże."
     ]
    ]
   },
@@ -80,14 +80,14 @@
    "segs": [
     [
      "cheerful",
-     "Pączki mamy z różą i z budyniem. Chce pan oba?"
+     "Pączki mamy z różą i z budyniem. Chce pan oba rodzaje?"
     ]
    ],
    "f": {
     "segs": [
      [
       "cheerful",
-      "Pączki mamy z różą i z budyniem. Chce pani oba?"
+      "Pączki mamy z różą i z budyniem. Chce pani oba rodzaje?"
      ]
     ]
    }
@@ -96,7 +96,7 @@
    "segs": [
     [
      "flustered",
-     "Tak, tak."
+     "Tak, tak. Oba."
     ]
    ]
   },
@@ -104,14 +104,14 @@
    "segs": [
     [
      "polite",
-     "Świetnie. Pan jest sam? Może dla kolegów też?"
+     "Świetnie. Pan jest sam? Może kawy też dla kolegów?"
     ]
    ],
    "f": {
     "segs": [
      [
       "polite",
-      "Świetnie. Pani jest sama? Może dla kolegów też?"
+      "Świetnie. Pani jest sama? Może kawy też dla kolegów?"
      ]
     ]
    }
@@ -127,12 +127,8 @@
   "13": {
    "segs": [
     [
-     "excited",
-     "Super!"
-    ],
-    [
-     "cheerful",
-     "Razem sto złotych. Torbę też?"
+     "neutral",
+     "Super! Razem sto złotych. Torbę też pan chce?"
     ]
    ]
   },

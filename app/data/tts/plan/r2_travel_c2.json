@@ -8,7 +8,7 @@
    "segs": [
     [
      "excited",
-     "Kubo, pomóż! Gdzie dobre pierogi na Kazimierzu?"
+     "Kubo, weź, gdzie tu dobre pierogi na Kazimierzu?"
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "cheerful",
-     "Spoko. Daj mi chwilę."
+     "Spoko. Poczekaj chwilę."
     ]
    ]
   },
@@ -24,14 +24,14 @@
    "segs": [
     [
      "sad",
-     "Jestem głodny jak wilk."
+     "Jestem strasznie głodny."
     ]
    ],
    "f": {
     "segs": [
      [
       "sad",
-      "Jestem głodna jak wilk."
+      "Jestem strasznie głodna."
      ]
     ]
    }
@@ -40,7 +40,7 @@
    "segs": [
     [
      "worried",
-     "Kubo?"
+     "Kubo, no?"
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "annoyed",
-     "Wiem, że to widzisz."
+     "Serio, wiem że to ignorujesz."
     ]
    ]
   },
@@ -56,14 +56,14 @@
    "segs": [
     [
      "annoyed",
-     "Dobra. Sam coś znajdę."
+     "Dobra. To sam coś znajdę."
     ]
    ],
    "f": {
     "segs": [
      [
       "annoyed",
-      "Dobra. Sama coś znajdę."
+      "Dobra. To sama coś znajdę."
      ]
     ]
    }
@@ -72,7 +72,7 @@
    "segs": [
     [
      "cheerful",
-     "Ok. Jestem w jakimś małym miejscu."
+     "No, jestem w jakiejś małej knajpie."
     ]
    ]
   },
@@ -80,7 +80,7 @@
    "segs": [
     [
      "teasing",
-     "Wiem."
+     "No, wiem."
     ]
    ]
   },
@@ -88,7 +88,7 @@
    "segs": [
     [
      "surprised",
-     "Co? Jak to wiesz? Gdzie jesteś?"
+     "Jak to? Skąd ty wiesz? Gdzie jesteś?"
     ]
    ]
   },
@@ -96,7 +96,7 @@
    "segs": [
     [
      "amused",
-     "Jestem tu od godziny. Za tobą."
+     "Jestem tu od godziny. Stoję za tobą."
     ]
    ]
   },
@@ -104,7 +104,7 @@
    "segs": [
     [
      "gentle",
-     "Twoje jedzenie już czeka."
+     "Twoje jedzenie już na ciebie czeka."
     ]
    ]
   }

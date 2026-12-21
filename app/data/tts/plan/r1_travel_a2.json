@@ -8,7 +8,7 @@
    "segs": [
     [
      "excited",
-     "Patrz! Zamek na skale!"
+     "Patrz! Ten zamek na skale!"
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "worried",
-     "Super. Ale czekaj... moja kurtka."
+     "Ładny. Ale czekaj... moja kurtka."
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "flustered",
-     "Nie! Zamek nie działa!"
+     "Nie! Zamek się zepsuł!"
     ]
    ]
   },
@@ -48,15 +48,15 @@
    "segs": [
     [
      "surprised",
-     "Zamek? Stoi tu od zawsze!"
+     "Zamek? Stoi tu od lat!"
     ]
    ]
   },
   "6": {
    "segs": [
     [
-     "tsukkomi",
-     "Nie ten zamek! Ten w kurtce!"
+     "annoyed",
+     "Nie ten! Ten w kurtce!"
     ]
    ]
   },
@@ -64,21 +64,21 @@
    "segs": [
     [
      "teasing",
-     "Aha. To może kanapka pomoże?"
+     "Aha. To może kanapka?"
     ]
    ]
   },
   "8": {
    "segs": [
     [
-     "tsukkomi",
+     "annoyed",
      "Kuba! Zimno mi, nie jestem głodny!"
     ]
    ],
    "f": {
     "segs": [
      [
-      "tsukkomi",
+      "annoyed",
       "Kuba! Zimno mi, nie jestem głodna!"
      ]
     ]

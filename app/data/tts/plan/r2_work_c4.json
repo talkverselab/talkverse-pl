@@ -8,7 +8,7 @@
    "segs": [
     [
      "worried",
-     "Masz tort? A szef będzie za godzinę."
+     "Ej, masz tort? Szef za godzinę wpada."
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "excited",
-     "Mam! Z napisem: Wszystkiego najlepszego, szefie!"
+     "Mam! Z napisem wszystkiego najlepszego, szefie!"
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "cheerful",
-     "Super. Gdzie jesteś?"
+     "Super. A gdzie teraz jesteś?"
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "cheerful",
-     "W tramwaju. Tort jest cały i zdrowy."
+     "W tramwaju. Tort cały i zdrowy."
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "sad",
-     "Był cały."
+     "Był w porządku."
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "surprised",
-     "Co?! Co się stało?"
+     "Co?! Co się stało z tortem?"
     ]
    ]
   },
@@ -56,7 +56,7 @@
    "segs": [
     [
      "flustered",
-     "Tramwaj stanął. Facet obok usiadł na nim."
+     "Tramwaj hamował. Facet obok usiadł na nim."
     ]
    ]
   },
@@ -64,7 +64,7 @@
    "segs": [
     [
      "worried",
-     "No nie... Dobra, kupię coś innego."
+     "No nie... Dobra, coś innego kupię."
     ]
    ]
   },
@@ -72,7 +72,7 @@
    "segs": [
     [
      "shout",
-     "Za późno! A szef już jest. Wcześniej!"
+     "Za późno! Szef już jest. Wcześniej przyszedł!"
     ]
    ]
   },
@@ -80,7 +80,7 @@
    "segs": [
     [
      "worried",
-     "A ty gdzie jesteś?"
+     "A ty gdzie siedzisz?"
     ]
    ]
   },
@@ -88,7 +88,7 @@
    "segs": [
     [
      "worried",
-     "Pod biurkiem. Z balonem. Cały dział też."
+     "Pod biurkiem. Z balonem. Z całym działem."
     ]
    ]
   },
@@ -96,7 +96,7 @@
    "segs": [
     [
      "amused",
-     "Spoko. Wiozę resztę tortu. I tego faceta."
+     "Spoko. Resztę tortu wiozę. I tego faceta."
     ]
    ]
   }

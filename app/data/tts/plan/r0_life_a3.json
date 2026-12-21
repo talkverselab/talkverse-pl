@@ -8,7 +8,7 @@
    "segs": [
     [
      "teasing",
-     "Ej, masz pierogi w lodówce?"
+     "Ej, masz jeszcze te pierogi w lodówce?"
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "cheerful",
-     "Tak, mam. A co?"
+     "Mam, no. A co?"
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "flustered",
-     "Bo... już ich nie masz."
+     "Kurczę... już ich nie masz wcale."
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "stiff",
-     "Spoko."
+     "No dobra, spoko."
     ]
    ]
   },
@@ -40,22 +40,22 @@
    "segs": [
     [
      "shout",
-     "Czekaj... Co?!"
+     "Czekaj no... Co?!"
     ]
    ]
   },
   "6": {
    "segs": [
     [
-     "tsukkomi",
-     "Sam mówisz: spoko!"
+     "amused",
+     "No sam mówiłeś: spoko!"
     ]
    ],
    "f": {
     "segs": [
      [
-      "tsukkomi",
-      "Sama mówisz: spoko!"
+      "amused",
+      "Sama mówiłaś: spoko!"
      ]
     ]
    }

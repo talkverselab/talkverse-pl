@@ -8,7 +8,7 @@
    "segs": [
     [
      "teasing",
-     "No i? Jaki był ten pokój?"
+     "No i jak tam z tym pokojem? Jaki był?"
     ]
    ]
   },
@@ -16,15 +16,15 @@
    "segs": [
     [
      "annoyed",
-     "Mały. A łóżko w kuchni."
+     "Strasznie mały. Łóżko stoi w kuchni."
     ]
    ]
   },
   "3": {
    "segs": [
     [
-     "tsukkomi",
-     "Bez sensu. A ten drugi?"
+     "amused",
+     "Bez sensu. A ten drugi pokój?"
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "amused",
-     "Drogi. I w pokoju był ptak. Żywy."
+     "Drogi. W pokoju był żywy ptak."
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "gentle",
-     "Słuchaj... babcia ma wolny pokój."
+     "Słuchaj, babcia ma wolny pokój."
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "surprised",
-     "Mieszkać z babcią? Serio?"
+     "Z babcią mieszkać? No weź, serio?"
     ]
    ]
   },
@@ -56,7 +56,7 @@
    "segs": [
     [
      "gentle",
-     "Pytała o ciebie. Już kupiła kubek. Dla ciebie."
+     "Pytała, co u ciebie. Kubek już kupiła dla ciebie."
     ]
    ]
   },
@@ -64,7 +64,7 @@
    "segs": [
     [
      "shy",
-     "Nie płaczę. To wiatr."
+     "Nie płaczę. To wiatr, kurczę."
     ]
    ]
   }

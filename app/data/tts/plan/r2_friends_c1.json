@@ -9,7 +9,7 @@
    "segs": [
     [
      "cheerful",
-     "Hej, {name}! W sobotę mam imieniny. Będziesz?"
+     "Siema {name}! W sobotę mam imieniny, wpadasz?"
     ]
    ]
   },
@@ -17,7 +17,7 @@
    "segs": [
     [
      "excited",
-     "No pewnie! Co mam wziąć?"
+     "Co mam wziąć? No pewnie, że będę!"
     ]
    ]
   },
@@ -25,7 +25,7 @@
    "segs": [
     [
      "gentle",
-     "Nic. Tylko siebie."
+     "Nic nie trzeba. Wystarczy, że ty przyjdziesz."
     ]
    ]
   },
@@ -33,7 +33,7 @@
    "segs": [
     [
      "cheerful",
-     "DZIEŃ DOBRY. TU BABCIA."
+     "DZIEŃ DOBRY WSZYSTKIM. TU BABCIA."
     ]
    ]
   },
@@ -41,7 +41,7 @@
    "segs": [
     [
      "flustered",
-     "Babciu?! Co ty tu robisz?"
+     "Babciu?! Co ty tu robisz w ogóle?"
     ]
    ]
   },
@@ -49,14 +49,14 @@
    "segs": [
     [
      "excited",
-     "KTO TO JEST TEN NOWY? MA DZIEWCZYNĘ?"
+     "KTO TO TEN NOWY? MA DZIEWCZYNĘ?"
     ]
    ],
    "f": {
     "segs": [
      [
       "excited",
-      "KTO TO JEST TA NOWA? MA CHŁOPAKA?"
+      "KTO TO TA NOWA? MA CHŁOPAKA?"
      ]
     ]
    }
@@ -65,7 +65,7 @@
    "segs": [
     [
      "shout",
-     "Babciu! Przestań!"
+     "Babciu, przestań już!"
     ]
    ]
   },
@@ -73,7 +73,7 @@
    "segs": [
     [
      "shy",
-     "Dzień dobry! Nie, nie mam."
+     "Dzień dobry! Nie, nie mam nikogo."
     ]
    ]
   },
@@ -81,7 +81,7 @@
    "segs": [
     [
      "excited",
-     "TO DOBRZE. ROBIĘ U MNIE PIEROGI. DLA WSZYSTKICH STĄD."
+     "TO DOBRZE. ROBIĘ PIEROGI U MNIE. DLA WSZYSTKICH STĄD."
     ]
    ]
   },
@@ -97,14 +97,14 @@
    "segs": [
     [
      "cheerful",
-     "TO DOBRZE. ZROBIĘ WIĘCEJ. CAŁY DZIEŃ I CAŁĄ NOC."
+     "SUPER. ZROBIĘ WIĘCEJ. CAŁY DZIEŃ I CAŁĄ NOC."
     ]
    ]
   },
   "12": {
    "segs": [
     [
-     "tsukkomi",
+     "amused",
      "No. Teraz znasz moją babcię."
     ]
    ]

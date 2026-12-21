@@ -8,7 +8,7 @@
    "segs": [
     [
      "annoyed",
-     "O matko, co za upał."
+     "O matko, tu się nie da oddychać."
     ]
    ]
   },
@@ -16,14 +16,14 @@
    "segs": [
     [
      "worried",
-     "Wiem. Pisałem do pana Jerzego."
+     "No. Pisałem właśnie do pana Jerzego."
     ]
    ],
    "f": {
     "segs": [
      [
       "worried",
-      "Wiem. Pisałam do pana Jerzego."
+      "No. Pisałam właśnie do pana Jerzego."
      ]
     ]
    }
@@ -32,7 +32,7 @@
    "segs": [
     [
      "worried",
-     "I co? Co mówi?"
+     "I co? Co napisał pan Jerzy?"
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "amused",
-     "Nic. Pan Jerzy jak zawsze."
+     "Nic nowego. Pan Jerzy jak zwykle nic nie mówi."
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "gentle",
-     "Spoko. Masz, to dla ciebie. Zimne."
+     "Spoko. Weź, to zimne."
     ]
    ]
   },
@@ -56,14 +56,14 @@
    "segs": [
     [
      "cheerful",
-     "Dzięki. Wiesz, jestem bardzo gorący."
+     "Dzięki. No wiesz, jestem mega gorący."
     ]
    ],
    "f": {
     "segs": [
      [
       "cheerful",
-      "Dzięki. Wiesz, jestem bardzo gorąca."
+      "Dzięki. No wiesz, jestem mega gorąca."
      ]
     ]
    }
@@ -71,12 +71,8 @@
   "7": {
    "segs": [
     [
-     "amused",
-     "Serio? Gratulacje."
-    ],
-    [
-     "teasing",
-     "Ale mów: jest mi gorąco."
+     "neutral",
+     "Serio? Gratulacje. Ale mów: jest mi gorąco."
     ]
    ]
   },
@@ -84,7 +80,7 @@
    "segs": [
     [
      "flustered",
-     "Jest mi gorąco... i teraz głupio."
+     "Jest mi gorąco... i trochę głupio teraz."
     ]
    ]
   }

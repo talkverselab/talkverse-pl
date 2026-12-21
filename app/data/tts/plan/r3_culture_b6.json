@@ -9,7 +9,7 @@
    "segs": [
     [
      "cheerful",
-     "Dziś lepimy pierogi. Ręce umyte? To do roboty!"
+     "Dobra, lepimy pierogi razem. Ręce czyste? No to ruszamy!"
     ]
    ]
   },
@@ -17,7 +17,7 @@
    "segs": [
     [
      "polite",
-     "Umyte. Pani mi pokaże, jak to się robi?"
+     "Tak, pani. Czy pokaże mi pani, jak lepić pierogi?"
     ]
    ]
   },
@@ -25,7 +25,7 @@
    "segs": [
     [
      "gentle",
-     "Patrz. Kółko ciasta, łyżka farszu i zamykasz. Mocno, palcami."
+     "Patrz. Bierzesz ciasto, kładziesz farsz i dobrze sklejasz brzegi."
     ]
    ]
   },
@@ -33,7 +33,7 @@
    "segs": [
     [
      "teasing",
-     "Babcia robi sto pierogów na godzinę. Ja dziesięć."
+     "Babcia lepi sto pierogów w godzinę, a ja ledwo kilka."
     ]
    ]
   },
@@ -41,7 +41,7 @@
    "segs": [
     [
      "flustered",
-     "Mój wygląda jak mała poduszka."
+     "Mój pieróg jest jak mała poduszka."
     ]
    ]
   },
@@ -49,7 +49,7 @@
    "segs": [
     [
      "amused",
-     "Nic nie szkodzi. Pierwsze zawsze są brzydkie. Moje też były."
+     "Nic nie szkodzi. Pierwsze pierogi zawsze wychodzą trochę krzywe."
     ]
    ]
   },
@@ -57,7 +57,7 @@
    "segs": [
     [
      "worried",
-     "Tylko nie za dużo farszu, bo w wodzie się otworzą."
+     "Nie wkładaj tyle farszu, bo pierogi pękną w garnku."
     ]
    ]
   },
@@ -65,30 +65,38 @@
    "segs": [
     [
      "stiff",
-     "Za późno. Już są w garnku."
+     "Za późno, wrzuciłem już pierogi do garnka."
     ]
-   ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "stiff",
+      "Za późno, wrzuciłam już pierogi do garnka."
+     ]
+    ]
+   }
   },
   "9": {
    "segs": [
     [
      "surprised",
-     "O matko. Ruskie zrobiły się zupą."
+     "O matko. Zrobiła się z nich zupa."
     ]
    ]
   },
   "10": {
    "segs": [
     [
-     "tsukkomi",
-     "Zrobiłeś nową potrawę. Zupa z pierogów."
+     "amused",
+     "Wymyśliłeś zupę z pierogów."
     ]
    ],
    "f": {
     "segs": [
      [
-      "tsukkomi",
-      "Zrobiłaś nową potrawę. Zupa z pierogów."
+      "amused",
+      "Wymyśliłaś zupę z pierogów."
      ]
     ]
    }
@@ -97,14 +105,14 @@
    "segs": [
     [
      "sad",
-     "Przepraszam, pani Zofio. Zmarnowałem całe ciasto."
+     "Przepraszam, pani Zofio. Wszystkie pierogi zmarnowałem."
     ]
    ],
    "f": {
     "segs": [
      [
       "sad",
-      "Przepraszam, pani Zofio. Zmarnowałam całe ciasto."
+      "Przepraszam, pani Zofio. Wszystkie pierogi zmarnowałam."
      ]
     ]
    }
@@ -113,7 +121,7 @@
    "segs": [
     [
      "gentle",
-     "Nie mów do mnie pani. Kto lepi ze mną pierogi, mówi do mnie babciu."
+     "Nie mów mi pani. Jak ktoś lepi ze mną, mówi babciu."
     ]
    ]
   },
@@ -121,19 +129,15 @@
    "segs": [
     [
      "shy",
-     "Dobrze... babciu."
+     "Dobrze, babciu."
     ]
    ]
   },
   "14": {
    "segs": [
     [
-     "surprised",
-     "Serio?"
-    ],
-    [
-     "teasing",
-     "Mój kuzyn czekał na to pięć lat."
+     "neutral",
+     "Serio? Mój kuzyn pięć lat na to czekał."
     ]
    ]
   },
@@ -141,7 +145,7 @@
    "segs": [
     [
      "cheerful",
-     "Bo twój kuzyn lepi gorzej. No, jeszcze raz. Babcia patrzy."
+     "Bo gorzej lepi. Jeszcze raz. Babcia patrzy na ciebie."
     ]
    ]
   }

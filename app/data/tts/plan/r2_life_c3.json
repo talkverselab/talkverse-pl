@@ -8,14 +8,14 @@
    "segs": [
     [
      "cheerful",
-     "Kubo, powiedz mamie: dziękuję! Już jestem zdrowy."
+     "Kubo, weź powiedz mamie, że dziękuję za zupę! Już jestem zdrowy."
     ]
    ],
    "f": {
     "segs": [
      [
       "cheerful",
-      "Kubo, powiedz mamie: dziękuję! Już jestem zdrowa."
+      "Kubo, weź powiedz mamie, że dziękuję za zupę! Już jestem zdrowa."
      ]
     ]
    }
@@ -24,7 +24,7 @@
    "segs": [
     [
      "cheerful",
-     "Spoko. A zupa? Dobra?"
+     "Spoko. A zupa smakowała ci?"
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "excited",
-     "Bardzo! Najlepsza w moim życiu."
+     "Mega! Najlepsza zupa w moim życiu."
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "cheerful",
-     "Mama mówi: super. Co jeszcze lubisz?"
+     "Mama mówi: super. Co jeszcze lubisz jeść?"
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "cheerful",
-     "Wszystko. Pierogi też."
+     "Wszystko. Pierogi też, no."
     ]
    ]
   },
@@ -56,7 +56,7 @@
    "segs": [
     [
      "neutral",
-     "Wiadomo. Coś jeszcze jej powiedzieć?"
+     "Wiadomo. Chcesz coś jeszcze jej powiedzieć?"
     ]
    ]
   },
@@ -64,15 +64,15 @@
    "segs": [
     [
      "excited",
-     "Tak! Powiedz jej, że ją kocham."
+     "No tak! Powiedz jej, że ją kocham bardzo!"
     ]
    ]
   },
   "8": {
    "segs": [
     [
-     "tsukkomi",
-     "Ją? Czy jej zupę?"
+     "amused",
+     "Ją kochasz? Czy jej zupę?"
     ]
    ]
   },
@@ -80,7 +80,7 @@
    "segs": [
     [
      "flustered",
-     "No zupę! Oczywiście, że zupę!"
+     "Zupę! No oczywiście, że zupę!"
     ]
    ]
   },
@@ -88,7 +88,7 @@
    "segs": [
     [
      "amused",
-     "Za późno. Mama już wie."
+     "Za późno. Ona już wie."
     ]
    ]
   },
@@ -96,7 +96,7 @@
    "segs": [
     [
      "amused",
-     "Mama mówi: ja ciebie też. A tata chce wiedzieć, kim jesteś."
+     "Mama mówi: ja ciebie też. A tata pyta, kim jesteś."
     ]
    ]
   }

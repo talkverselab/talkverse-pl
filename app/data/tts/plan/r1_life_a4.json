@@ -8,7 +8,7 @@
    "segs": [
     [
      "surprised",
-     "Co to jest? To moja koszula?"
+     "Kurczę, to moja koszula?"
     ]
    ]
   },
@@ -16,14 +16,14 @@
    "segs": [
     [
      "cheerful",
-     "Tak! Zrobiłem pranie. Z moją bluzą."
+     "No, zrobiłem pranie z moją bluzą."
     ]
    ],
    "f": {
     "segs": [
      [
       "cheerful",
-      "Tak! Zrobiłam pranie. Z moją bluzą."
+      "No, zrobiłam pranie z moją bluzą."
      ]
     ]
    }
@@ -32,7 +32,7 @@
    "segs": [
     [
      "shout",
-     "Z czerwoną?!"
+     "Z tą czerwoną?!"
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "cheerful",
-     "Nie martw się. Teraz jest taka... nowa."
+     "Nie martw się. Teraz jest jak nowa."
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "surprised",
-     "Czekaj. Nowa?! Jest cała różowa!"
+     "Czekaj. Jak nowa? Cała różowa!"
     ]
    ]
   },
@@ -56,7 +56,7 @@
    "segs": [
     [
      "amused",
-     "No... ale dobrze wygląda, nie?"
+     "No weź, ale wygląda spoko, nie?"
     ]
    ]
   },
@@ -64,7 +64,7 @@
    "segs": [
     [
      "shout",
-     "Każdą koszulę mam różową! Jutro mam rozmowę o pracę!"
+     "Wszystkie koszule mam różowe! Jutro rozmowa o pracę!"
     ]
    ]
   },
@@ -72,7 +72,7 @@
    "segs": [
     [
      "teasing",
-     "Spoko. Nikt cię nie zapomni."
+     "Dobra. Przynajmniej cię zapamiętają."
     ]
    ]
   }

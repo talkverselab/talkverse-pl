@@ -8,7 +8,7 @@
    "segs": [
     [
      "cheerful",
-     "Chcesz jutro do kina?"
+     "Hej, chcesz jutro na film?"
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "excited",
-     "Tak! Ty i ja?"
+     "Tak, chcę! We dwoje?"
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "neutral",
-     "Kuba też chce."
+     "Kuba też chce iść z nami."
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "stiff",
-     "Aha. Spoko."
+     "Aha. No spoko."
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "excited",
-     "Kasia też. I jej babcia!"
+     "Kasia też chce. I jej babcia!"
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "teasing",
-     "Żart! Serio, tylko ty i ja."
+     "Żartuję! Serio, tylko my dwoje."
     ]
    ]
   }

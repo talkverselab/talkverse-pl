@@ -8,15 +8,15 @@
    "segs": [
     [
      "worried",
-     "Kubo, masz wszystko?"
+     "Ej, Kuba, wszystko masz na wyjazd?"
     ]
    ]
   },
   "2": {
    "segs": [
     [
-     "stiff",
-     "Spoko. Mam wszystko, co trzeba."
+     "cheerful",
+     "Spoko, mam wszystko, co trzeba."
     ]
    ]
   },
@@ -24,23 +24,23 @@
    "segs": [
     [
      "surprised",
-     "Czekaj. Co to jest? Pierogi?"
+     "Czekaj, a te pierogi to co?"
     ]
    ]
   },
   "4": {
    "segs": [
     [
-     "excited",
-     "Tak. I jeszcze pierogi. I pierogi."
+     "amused",
+     "No, pierogi. I kolejne pierogi."
     ]
    ]
   },
   "5": {
    "segs": [
     [
-     "worried",
-     "A to? Ojej, co to jest?"
+     "surprised",
+     "A to? Ojej, co to w ogóle jest?"
     ]
    ]
   },
@@ -48,15 +48,15 @@
    "segs": [
     [
      "excited",
-     "Zupa od mamy. Cała."
+     "Zupa od mamy. Cały słoik."
     ]
    ]
   },
   "7": {
    "segs": [
     [
-     "tsukkomi",
-     "Kubo... A gdzie mapa?"
+     "annoyed",
+     "Kuba... A mapa gdzie jest?"
     ]
    ]
   },

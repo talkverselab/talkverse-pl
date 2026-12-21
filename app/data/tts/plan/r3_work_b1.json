@@ -9,7 +9,7 @@
    "segs": [
     [
      "excited",
-     "Patrz, znowu pączki. Co czwartek, od roku. I nikt nie wie, od kogo."
+     "Patrz, znowu te pączki. Co czwartek od roku. I nikt nie wie od kogo."
     ]
    ]
   },
@@ -17,7 +17,7 @@
    "segs": [
     [
      "cheerful",
-     "Może od kogoś z dołu?"
+     "Może ktoś z dołu je zostawia?"
     ]
    ]
   },
@@ -25,7 +25,7 @@
    "segs": [
     [
      "annoyed",
-     "Sprawdziłam. To nie oni. Ja wiem wszystko o wszystkich, a tego nie wiem."
+     "Sprawdziłam już. To nie oni. Ja wiem wszystko, a tego nie wiem."
     ]
    ]
   },
@@ -33,7 +33,7 @@
    "segs": [
     [
      "teasing",
-     "Wszystko? To kto dostanie podwyżkę?"
+     "Wszystko wiesz? To kto dostanie podwyżkę?"
     ]
    ]
   },
@@ -49,7 +49,7 @@
    "segs": [
     [
      "stiff",
-     "Dzień dobry Państwu. Pani Magdo, raport jest gotowy?"
+     "Dzień dobry Państwu. Pani Magdo, raport gotowy?"
     ]
    ]
   },
@@ -57,7 +57,7 @@
    "segs": [
     [
      "flustered",
-     "Prawie, panie Krzysztofie! Jeszcze tylko jedna tabelka."
+     "Prawie, panie Krzysztofie! Została jedna tabelka."
     ]
    ]
   },
@@ -89,7 +89,7 @@
    "segs": [
     [
      "stiff",
-     "Tajemnica. No tak. Proszę jeść, zanim wystygną."
+     "Tajemnica. Rozumiem. Proszę jeść, zanim wystygną."
     ]
    ]
   },
@@ -97,7 +97,7 @@
    "segs": [
     [
      "surprised",
-     "Zanim wystygną? Skąd szef wie, że są ciepłe?"
+     "Zanim wystygną? Skąd pan wie, że są ciepłe?"
     ]
    ]
   },
@@ -105,14 +105,14 @@
    "segs": [
     [
      "surprised",
-     "Czekaj... dziś rano widziałem jego samochód pod biurem. O szóstej."
+     "Czekaj... dziś rano widziałem jego auto pod biurem. O szóstej."
     ]
    ],
    "f": {
     "segs": [
      [
       "surprised",
-      "Czekaj... dziś rano widziałam jego samochód pod biurem. O szóstej."
+      "Czekaj... dziś rano widziałam jego auto pod biurem. O szóstej."
      ]
     ]
    }
@@ -120,12 +120,8 @@
   "13": {
    "segs": [
     [
-     "stiff",
-     "Dobrze. Powiem Państwu prawdę."
-    ],
-    [
-     "gentle",
-     "Moja żona robi je co tydzień. Czterdzieści pączków. Dla nas dwojga."
+     "neutral",
+     "Dobrze. Powiem Państwu prawdę. Moja żona piecze je co tydzień. Czterdzieści pączków. Dla nas dwojga."
     ]
    ]
   },

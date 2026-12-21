@@ -9,7 +9,7 @@
    "segs": [
     [
      "cheerful",
-     "Dobra. Dziś robię pierogi. Ty pomożesz."
+     "No dobra. Dziś robię pierogi. Ty mi pomożesz."
     ]
    ]
   },
@@ -25,7 +25,7 @@
    "segs": [
     [
      "teasing",
-     "Ty robisz małe, ja duże."
+     "Ty robisz małe, ja te większe."
     ]
    ]
   },
@@ -33,7 +33,7 @@
    "segs": [
     [
      "neutral",
-     "Ok. Ile pierogów zrobić?"
+     "Ok. Ile pierogów mam zrobić?"
     ]
    ]
   },
@@ -97,7 +97,7 @@
    "segs": [
     [
      "surprised",
-     "Ej... ten jest jakiś twardy."
+     "Ej... ten jest jakiś twardy. O matko."
     ]
    ]
   }

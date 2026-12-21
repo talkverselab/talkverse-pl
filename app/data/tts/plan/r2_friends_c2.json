@@ -8,7 +8,7 @@
    "segs": [
     [
      "cheerful",
-     "Hej, gdzie jesteś? Ja już na Rynku."
+     "Ej, no gdzie jesteś? Ja tu na Rynku już kwadrans czekam."
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "excited",
-     "Już idę! Chwila!"
+     "Już idę! Chwila, zaraz wychodzę."
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "teasing",
-     "Kasiu... gdzie jest ta twoja chwila?"
+     "Kasiu... ta twoja chwila już się trochę przeciągnęła, nie?"
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "flustered",
-     "Jestem w tramwaju! Stoi i stoi."
+     "Jestem w tramwaju! Stoi i wcale nie rusza."
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "teasing",
-     "Serio? A gdzie teraz ten tramwaj?"
+     "Serio? A w jakim tramwaju? Gdzie stoi?"
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "annoyed",
-     "Nie wiem. Dużo ludzi, nic nie widzę."
+     "Nie wiem. Pełno ludzi, nic nie widzę."
     ]
    ]
   },
@@ -56,7 +56,7 @@
    "segs": [
     [
      "teasing",
-     "Wiesz co? Ola ma nowe story."
+     "Ej, Ola właśnie wrzuciła nowe story."
     ]
    ]
   },
@@ -64,15 +64,15 @@
    "segs": [
     [
      "stiff",
-     "I co?"
+     "No i?"
     ]
    ]
   },
   "9": {
    "segs": [
     [
-     "tsukkomi",
-     "Siedzisz w domu. Z kawą."
+     "amused",
+     "W domu siedzisz. Z kawą w ręku."
     ]
    ]
   },
@@ -80,15 +80,15 @@
    "segs": [
     [
      "stiff",
-     "To... stare story."
+     "To stare story, serio."
     ]
    ]
   },
   "11": {
    "segs": [
     [
-     "tsukkomi",
-     "Stare. Jasne. Ola mówi, że nowe."
+     "amused",
+     "Stare? Ola mówi, że przed chwilą."
     ]
    ]
   },

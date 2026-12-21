@@ -8,7 +8,7 @@
    "segs": [
     [
      "teasing",
-     "Ej, mam coś dla ciebie. Tylko spokój."
+     "Ej, mam coś dla ciebie. Spokój, nie panikuj."
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "surprised",
-     "Co? Kubo, to jest kot!"
+     "Serio, co masz? Kuba, to kot!"
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "sad",
-     "Nie ma domu. Chciał do mnie."
+     "Nie ma domu. Chciał przyjść do mnie."
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "amused",
-     "Dobra. Jeden kot. Może być."
+     "Dobra, jeden kot to spoko."
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "surprised",
-     "Czekaj... Tu jest jeszcze jeden."
+     "Czekaj... o, tu jeszcze jeden."
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "annoyed",
-     "Jeszcze jeden? Kubo, ile masz tych kotów?"
+     "Jeszcze jeden? Ty ile masz kotów?"
     ]
    ]
   },
@@ -56,7 +56,7 @@
    "segs": [
     [
      "flustered",
-     "I jeszcze jeden. I chyba ich mama."
+     "No i jeszcze jeden. Chyba ich mama."
     ]
    ]
   },
@@ -64,7 +64,7 @@
    "segs": [
     [
      "shout",
-     "Kubo... to kot sąsiadki z góry!"
+     "Kuba, to kot sąsiadki z góry! Zapytaj właściciela."
     ]
    ]
   }

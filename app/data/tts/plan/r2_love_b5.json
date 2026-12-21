@@ -8,7 +8,7 @@
    "segs": [
     [
      "cheerful",
-     "Naciśnij szóste. Mam pełne ręce."
+     "Wciśnij szóstkę. Ręce mam pełne."
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "cheerful",
-     "Jasne. Co tam masz?"
+     "Jasne. Co tam niosiesz?"
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "teasing",
-     "Klisze. Nie pytaj."
+     "Negatywy. Nie pytaj."
     ]
    ]
   },
@@ -32,11 +32,7 @@
    "segs": [
     [
      "surprised",
-     "Co to było?"
-    ],
-    [
-     "worried",
-     "Winda stoi!"
+     "Ej, co to? Winda stanęła!"
     ]
    ]
   },
@@ -44,7 +40,7 @@
    "segs": [
     [
      "annoyed",
-     "Super. I jeszcze nie ma światła."
+     "Super. I światła zgasły."
     ]
    ]
   },
@@ -60,7 +56,7 @@
    "segs": [
     [
      "worried",
-     "Nie lubię małych miejsc. Mów coś. Cokolwiek."
+     "Nie lubię ciasnych miejsc. Powiedz coś. Cokolwiek."
     ]
    ]
   },
@@ -68,7 +64,7 @@
    "segs": [
     [
      "flustered",
-     "Dobra... eee... lubię windy?"
+     "Dobra... yyy... lubię windy?"
     ]
    ]
   },
@@ -76,7 +72,7 @@
    "segs": [
     [
      "amused",
-     "Głupek. Lubisz windy? Jeszcze coś."
+     "Głupek. Lubisz windy? Powiedz coś jeszcze."
     ]
    ]
   },
@@ -84,7 +80,7 @@
    "segs": [
     [
      "shy",
-     "Lubię, jak się śmiejesz. Właśnie tak."
+     "Lubię, kiedy się śmiejesz. Tak jak teraz."
     ]
    ]
   },
@@ -99,12 +95,8 @@
   "12": {
    "segs": [
     [
-     "surprised",
-     "O. Światło."
-    ],
-    [
-     "stiff",
-     "Nic nie mówiłam."
+     "neutral",
+     "O, światło wróciło. Nic nie powiedziałam."
     ]
    ]
   }

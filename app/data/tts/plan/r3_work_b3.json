@@ -9,7 +9,7 @@
    "segs": [
     [
      "worried",
-     "Pomocy! Ekspres znowu nie działa. A klienci są za dziesięć minut."
+     "Ratunku! Ekspres znowu padł. Klienci za dziesięć minut."
     ]
    ]
   },
@@ -17,7 +17,7 @@
    "segs": [
     [
      "cheerful",
-     "Spokojnie. Pokaż. Może trzeba go wyłączyć?"
+     "Spokojnie, pokaż. Może go zrestartować?"
     ]
    ]
   },
@@ -25,7 +25,7 @@
    "segs": [
     [
      "annoyed",
-     "Zrobiłam to już trzy razy. On mnie nie lubi."
+     "Już trzy razy. On mnie nie trawi."
     ]
    ]
   },
@@ -33,7 +33,7 @@
    "segs": [
     [
      "excited",
-     "Patrz, coś się dzieje. Działa!"
+     "Patrz, rusza się. Działa!"
     ]
    ]
   },
@@ -41,7 +41,7 @@
    "segs": [
     [
      "worried",
-     "Działa... ale czemu on tak robi?"
+     "Działa... ale czemu tak dziwnie?"
     ]
    ]
   },
@@ -49,7 +49,7 @@
    "segs": [
     [
      "polite",
-     "Proszę Państwa, zapraszam. Tu jest nasza kuchnia. Zaraz będzie kawa."
+     "Proszę Państwa, zapraszam. To nasza kuchnia. Zaraz będzie kawa."
     ]
    ]
   },
@@ -57,7 +57,7 @@
    "segs": [
     [
      "flustered",
-     "Szef z klientami. Już. Teraz."
+     "Szef z klientami. Już tu są."
     ]
    ]
   },
@@ -89,19 +89,15 @@
    "segs": [
     [
      "polite",
-     "Z mlekiem. Nasi goście lubią dużo piany."
+     "Z mlekiem. Goście lubią dużo piany."
     ]
    ]
   },
   "11": {
    "segs": [
     [
-     "stiff",
-     "Dobrze. Mleko, tutaj..."
-    ],
-    [
-     "worried",
-     "Magdo, co on robi?"
+     "neutral",
+     "Dobrze. Mleko tu... Magdo, co on wyprawia?"
     ]
    ]
   },
@@ -128,7 +124,7 @@
   "14": {
    "segs": [
     [
-     "tsukkomi",
+     "surprised",
      "Szefie, krawat! Piana na krawacie!"
     ]
    ]
@@ -137,7 +133,7 @@
    "segs": [
     [
      "surprised",
-     "Klienci mówią, że u nas jest jak w cyrku. I chcą z nami pracować."
+     "Klienci mówią, że u nas jak w cyrku. I chcą z nami pracować."
     ]
    ]
   },
@@ -145,7 +141,7 @@
    "segs": [
     [
      "amused",
-     "Magdo, ekspres dostaje podwyżkę."
+     "Magdo, ekspres zasługuje na podwyżkę."
     ]
    ]
   }

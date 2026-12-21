@@ -8,7 +8,7 @@
    "segs": [
     [
      "teasing",
-     "Cicho! Grzyby lubią ciszę."
+     "Cicho, no. Grzyby nie lubią hałasu."
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "amused",
-     "Serio? A czego ty szukasz?"
+     "Serio? A ty czego właściwie szukasz?"
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "cheerful",
-     "Kurek. Babcia chce kurki na obiad."
+     "Kurka. Babcia prosiła o kurki na obiad."
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "surprised",
-     "Kurki? W lesie? Dobra, czemu nie."
+     "Kurki? W lesie? No dobra, czemu nie."
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "cheerful",
-     "Patrz pod drzewa. Kurka jest mała i żółta."
+     "Patrz pod drzewami. Kurka jest mała i żółta."
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "excited",
-     "Mała i żółta. Jasne, już wiem."
+     "Mała i żółta. Jasne, już łapię."
     ]
    ]
   },
@@ -56,7 +56,7 @@
    "segs": [
     [
      "excited",
-     "Mam! O, tu jest jeszcze jedna!"
+     "Mam kurek! O, tu jeszcze jedna."
     ]
    ]
   },
@@ -71,8 +71,8 @@
   "9": {
    "segs": [
     [
-     "tsukkomi",
-     "Słyszysz grzyba? Gratulacje."
+     "amused",
+     "Słyszysz grzyba? No gratulacje."
     ]
    ]
   },
@@ -88,11 +88,7 @@
    "segs": [
     [
      "surprised",
-     "To jest kura! Żywa!"
-    ],
-    [
-     "tsukkomi",
-     "Babcia chciała grzyby, nie rosół!"
+     "To kura! Żywa! Babcia chciała grzyby, nie rosół!"
     ]
    ]
   },

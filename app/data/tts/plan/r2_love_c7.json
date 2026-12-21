@@ -8,7 +8,7 @@
    "segs": [
     [
      "stiff",
-     "Jestem na dworcu. Zaraz mnie nie ma."
+     "No, jestem na dworcu. Zaraz odjeżdżam."
     ]
    ]
   },
@@ -16,14 +16,14 @@
    "segs": [
     [
      "surprised",
-     "Już? Myślałem, że o dziewiątej."
+     "Co? Myślałem, że dopiero o dziewiątej."
     ]
    ],
    "f": {
     "segs": [
      [
       "surprised",
-      "Już? Myślałam, że o dziewiątej."
+      "Co? Myślałam, że dopiero o dziewiątej."
      ]
     ]
    }
@@ -32,7 +32,7 @@
    "segs": [
     [
      "teasing",
-     "Mówiłam ci. Nie słuchasz mnie."
+     "Mówiłam ci przecież. Wcale nie słuchasz."
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "gentle",
-     "Słucham. Zawsze."
+     "Słucham. Zawsze słucham."
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "sad",
-     "Cały miesiąc, wiesz?"
+     "Cały miesiąc, no nie?"
     ]
    ]
   },
@@ -56,7 +56,7 @@
    "segs": [
     [
      "amused",
-     "Wiem. Kto teraz będzie mi mówić, że jestem głupek?"
+     "Wiem. Kto mi teraz będzie mówić, że gadam głupoty?"
     ]
    ]
   },
@@ -72,7 +72,7 @@
    "segs": [
     [
      "stiff",
-     "Dobra, czas na mnie."
+     "Dobra, lecę już."
     ]
    ]
   },
@@ -96,7 +96,7 @@
    "segs": [
     [
      "shy",
-     "A pociąg jeszcze stoi."
+     "A pociąg jeszcze nie ruszył."
     ]
    ]
   },
@@ -104,7 +104,7 @@
    "segs": [
     [
      "gentle",
-     "Ja też. Od wczoraj."
+     "Ja też. Już od wczoraj."
     ]
    ]
   }

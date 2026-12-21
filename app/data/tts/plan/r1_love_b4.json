@@ -8,7 +8,7 @@
    "segs": [
     [
      "shy",
-     "Słuchaj. Kogoś lubię."
+     "No słuchaj. Mam kogoś na oku."
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "excited",
-     "Serio? Kto to jest? Mów!"
+     "Serio? No kto? Mów!"
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "excited",
-     "Kuba! To jest Kuba!"
+     "Kuba! Na bank Kuba!"
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "teasing",
-     "Nie. I nie zna dobrze polskiego."
+     "Nie. Nie zna dobrze polskiego."
     ]
    ]
   },
@@ -48,19 +48,15 @@
    "segs": [
     [
      "excited",
-     "Wiem! Ten nowy z pracy, tak?"
+     "A! Ten nowy z roboty, nie?"
     ]
    ]
   },
   "7": {
    "segs": [
     [
-     "annoyed",
-     "Głupek."
-    ],
-    [
-     "shy",
-     "Patrz w lustro."
+     "neutral",
+     "Głupek. Zerknij w lustro."
     ]
    ]
   },
@@ -68,7 +64,7 @@
    "segs": [
     [
      "flustered",
-     "W lustrze? Czekaj... ja?"
+     "W lustrze? Czekaj... to ja?"
     ]
    ]
   }

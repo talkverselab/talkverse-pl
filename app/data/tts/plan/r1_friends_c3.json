@@ -8,15 +8,23 @@
    "segs": [
     [
      "worried",
-     "Kasia! Jestem w windzie. Stoi!"
+     "Kasia! Utknąłem w windzie. Winda stoi między piętrami."
     ]
-   ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "worried",
+      "Utknęłam w windzie. Winda stoi między piętrami."
+     ]
+    ]
+   }
   },
   "2": {
    "segs": [
     [
      "surprised",
-     "Serio? Między piętrami?"
+     "Serio? Między jakimi piętrami?"
     ]
    ]
   },
@@ -24,7 +32,7 @@
    "segs": [
     [
      "worried",
-     "Tak. Nie ma światła. Boję się."
+     "Tak. Ciemno jak w grobie. Trochę się boję."
     ]
    ]
   },
@@ -32,7 +40,7 @@
    "segs": [
     [
      "gentle",
-     "Spokojnie. Już idę!"
+     "Spoko, już idę!"
     ]
    ]
   },
@@ -40,7 +48,7 @@
    "segs": [
     [
      "worried",
-     "Kasiu? Jesteś?"
+     "Kasiu? Jesteś tam w ogóle?"
     ]
    ]
   },
@@ -48,7 +56,7 @@
    "segs": [
     [
      "worried",
-     "Halo? Tu jest ciemno!"
+     "Ej? Tu jest strasznie ciemno!"
     ]
    ]
   },
@@ -56,7 +64,7 @@
    "segs": [
     [
      "shout",
-     "Kasiu, odpisz! Proszę!"
+     "Kasiu, odpisz proszę!"
     ]
    ]
   },
@@ -64,7 +72,7 @@
    "segs": [
     [
      "amused",
-     "Sorry! Biegłam. Jestem pod windą. Z sąsiadem i pizzą!"
+     "Sorry! Biegłam. Jestem pod windą z sąsiadem i pizzą!"
     ]
    ]
   }

@@ -9,7 +9,7 @@
    "segs": [
     [
      "polite",
-     "Dobry wieczór, witamy w Gdańsku. Mają Państwo rezerwację?"
+     "Dobry wieczór. Witamy w Gdańsku. Mają Państwo rezerwację na dziś?"
     ]
    ]
   },
@@ -17,7 +17,7 @@
    "segs": [
     [
      "cheerful",
-     "Tak, na nazwisko Nowak. Pokój z widokiem na morze."
+     "Tak, Nowak. Pokój z widokiem na morze, proszę."
     ]
    ]
   },
@@ -25,7 +25,7 @@
    "segs": [
     [
      "polite",
-     "Chwila... Tak, jest. Pokój dla dwóch osób, dwie noce."
+     "Chwila, już sprawdzam... Jest. Pokój dla dwóch osób, dwie noce."
     ]
    ]
   },
@@ -33,7 +33,7 @@
    "segs": [
     [
      "surprised",
-     "Z widokiem na morze? Za te pieniądze? Kubo, jak ty to robisz?"
+     "Widok na morze? Za te pieniądze? Kubo, jak to zrobiłeś?"
     ]
    ]
   },
@@ -49,14 +49,14 @@
    "segs": [
     [
      "polite",
-     "To pokój sto dwa, na parterze. Proszę, to dla pana."
+     "Pokój sto dwa, parter. Proszę, klucz dla pana."
     ]
    ],
    "f": {
     "segs": [
      [
       "polite",
-      "To pokój sto dwa, na parterze. Proszę, to dla pani."
+      "Pokój sto dwa, parter. Proszę, klucz dla pani."
      ]
     ]
    }
@@ -65,7 +65,7 @@
    "segs": [
     [
      "worried",
-     "Na parterze? A morze jest daleko?"
+     "Parter? A morze daleko?"
     ]
    ]
   },
@@ -73,7 +73,7 @@
    "segs": [
     [
      "polite",
-     "Morze jest piętnaście minut tramwajem."
+     "Morze jest jakieś piętnaście minut tramwajem."
     ]
    ]
   },
@@ -81,26 +81,22 @@
    "segs": [
     [
      "flustered",
-     "Tramwajem? Ale było napisane, że widok na morze jest w pokoju."
+     "Tramwajem? A pisało, że w pokoju jest widok."
     ]
    ]
   },
   "10": {
    "segs": [
     [
-     "polite",
-     "Tak, oczywiście."
-    ],
-    [
-     "cheerful",
-     "Nad łóżkiem jest bardzo ładny obraz. Morze w nocy."
+     "neutral",
+     "Oczywiście. Nad łóżkiem wisi obraz. Morze w nocy."
     ]
    ]
   },
   "11": {
    "segs": [
     [
-     "tsukkomi",
+     "amused",
      "Obraz. W sumie mamy widok na obraz."
     ]
    ]
@@ -109,19 +105,15 @@
    "segs": [
     [
      "flustered",
-     "No... to też jest widok na morze."
+     "No... to też jest jakiś widok na morze."
     ]
    ]
   },
   "13": {
    "segs": [
     [
-     "polite",
-     "Jeśli Państwo chcą, za sto złotych więcej mamy pokój na czwartym piętrze."
-    ],
-    [
-     "teasing",
-     "Tam jest okno."
+     "neutral",
+     "Jeśli Państwo chcą, za sto złotych mamy pokój na czwartym. Tam jest okno."
     ]
    ]
   },

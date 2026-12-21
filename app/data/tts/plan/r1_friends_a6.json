@@ -8,7 +8,7 @@
    "segs": [
     [
      "surprised",
-     "Hej! Ty... jesteś smokiem?"
+     "Ej, serio? Przyszedłeś jako smok?"
     ]
    ]
   },
@@ -16,15 +16,15 @@
    "segs": [
     [
      "flustered",
-     "Mówiłaś: Juwenalia, przebranie!"
+     "Kurczę, mówiłaś, że na Juwenalia coś na głowę!"
     ]
    ]
   },
   "3": {
    "segs": [
     [
-     "tsukkomi",
-     "Mówiłam: mały kapelusz. Nie smok!"
+     "annoyed",
+     "No nie, mówiłam tylko o małym kapeluszu, nie żebyś był smokiem!"
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "cheerful",
-     "Za późno. Patrz, każdy robi zdjęcie."
+     "Dobra, ale patrz – wszyscy się gapią."
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "worried",
-     "Czekaj... ten chłopak idzie za tobą."
+     "Czekaj, ten gość idzie za tobą."
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "surprised",
-     "I ta dziewczyna. I pies. I cała ulica!"
+     "I ta z telefonem! I jeszcze jeden!"
     ]
    ]
   },
@@ -56,7 +56,7 @@
    "segs": [
     [
      "shout",
-     "Telewizja! Machaj łapą, smoku!"
+     "Weź, pomachaj łapką, smoku, robią fotki!"
     ]
    ]
   },
@@ -64,7 +64,7 @@
    "segs": [
     [
      "amused",
-     "Dobra. Smok idzie do Wisły."
+     "Spoko. Smok idzie nad Wisłę."
     ]
    ]
   }

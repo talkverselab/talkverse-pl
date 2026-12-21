@@ -10,7 +10,7 @@
    "segs": [
     [
      "surprised",
-     "Dlaczego ci chłopcy mają pistolety na wodę? Wojna?"
+     "Czemu ci chłopcy trzymają pistolety na wodę? Jakaś bitwa?"
     ]
    ]
   },
@@ -18,7 +18,7 @@
    "segs": [
     [
      "stiff",
-     "Nie, nic. Zwykły poniedziałek. Idziemy na spacer?"
+     "Nie, nic takiego. Zwykły poniedziałek. Idziemy na spacer?"
     ]
    ]
   },
@@ -34,7 +34,7 @@
    "segs": [
     [
      "shout",
-     "Hej! Co wy robicie?!"
+     "Ej! Co wy robicie?!"
     ]
    ]
   },
@@ -58,7 +58,7 @@
    "segs": [
     [
      "annoyed",
-     "Tradycja? Kasia, wiedziałaś?"
+     "Tradycja? Kasia, ty o tym wiedziałaś?"
     ]
    ]
   },
@@ -66,7 +66,7 @@
    "segs": [
     [
      "amused",
-     "No... może trochę. W lany poniedziałek wszyscy leją wszystkich."
+     "No... trochę. W lany poniedziałek wszyscy leją wszystkich."
     ]
    ]
   },
@@ -74,7 +74,7 @@
    "segs": [
     [
      "worried",
-     "Wszyscy? Starsi ludzie też?"
+     "Wszyscy? Nawet starsi?"
     ]
    ]
   },
@@ -98,7 +98,7 @@
    "segs": [
     [
      "gentle",
-     "Wesołych Świąt, dziecko! Poczekaj, mam coś dla ciebie."
+     "Wesołych Świąt, dziecko! Poczekaj chwilę, mam coś dla ciebie."
     ]
    ]
   },
@@ -133,7 +133,7 @@
   "15": {
    "segs": [
     [
-     "tsukkomi",
+     "annoyed",
      "Kasia! Miałaś mnie chronić!"
     ]
    ]

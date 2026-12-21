@@ -6,6 +6,7 @@
 import difflib, glob, json, os, re, shutil, subprocess, sys
 import mlx_whisper
 import ttslib as L
+import numread
 M = 'mlx-community/whisper-large-v3-turbo'
 norm = lambda s: re.sub(r'[^a-ząćęłńóśźż]', '', s.lower())   # 폴란드어: 글자만 남겨 견준다(띄어쓰기·문장부호 무시)
 
@@ -28,8 +29,9 @@ def score(f, text):
         return 0.0, d
     if len(w) <= 3:                       # 서너 글자는 받아쓰기를 믿을 수 없다 — 길이만 본다
         return (1.0 if d <= 2.0 else 0.0), d
-    g = norm(mlx_whisper.transcribe(f, path_or_hf_repo=M, language='pl', condition_on_previous_text=False)['text'])
-    return difflib.SequenceMatcher(None, w, g).ratio(), d
+    raw = mlx_whisper.transcribe(f, path_or_hf_repo=M, language='pl', condition_on_previous_text=False)['text']
+    # 받아쓰기의 숫자(25·7:30)를 읽기 후보로 바꿔 가장 가까운 것(12-21, id cefa0c9 와 같은 방식)
+    return max(difflib.SequenceMatcher(None, w, norm(g)).ratio() for g in numread.variants(raw)), d
 
 
 def main():

@@ -9,7 +9,7 @@
    "segs": [
     [
      "worried",
-     "Dobry wieczór! Są jeszcze wolne miejsca?"
+     "Dobry wieczór. Mamy rezerwację. Zostało jeszcze jakieś łóżko?"
     ]
    ]
   },
@@ -17,7 +17,7 @@
    "segs": [
     [
      "amused",
-     "Wolne łóżka? Nie ma. Ale podłoga jest wolna."
+     "Łóżko? Nie. Została tylko podłoga."
     ]
    ]
   },
@@ -25,7 +25,7 @@
    "segs": [
     [
      "sad",
-     "Na podłodze? Jesteśmy cali mokrzy..."
+     "Na podłodze? Jesteśmy cali mokrzy od deszczu..."
     ]
    ]
   },
@@ -33,15 +33,23 @@
    "segs": [
     [
      "gentle",
-     "Na podłodze też się dobrze śpi. Państwo są głodni?"
+     "Na podłodze też się śpi. Panowie są głodni?"
     ]
-   ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "gentle",
+      "Na podłodze też się śpi. Państwo są głodni?"
+     ]
+    ]
+   }
   },
   "5": {
    "segs": [
     [
      "cheerful",
-     "Bardzo. Dwa razy żurek i szarlotka. Spoko, podłoga też jest super."
+     "Bardzo. Poproszę dwa żurki i szarlotkę. Spoko, podłoga też okej."
     ]
    ]
   },
@@ -49,7 +57,7 @@
    "segs": [
     [
      "polite",
-     "Proszę. Tylko szybko, bo zaraz przyjdzie grupa z Warszawy. Dwanaście osób."
+     "Proszę. Tylko szybko, zaraz przyjedzie grupa z Warszawy."
     ]
    ]
   },
@@ -57,7 +65,7 @@
    "segs": [
     [
      "worried",
-     "Dwanaście? A gdzie oni będą spać?"
+     "Grupa? A gdzie oni będą spać?"
     ]
    ]
   },
@@ -65,14 +73,14 @@
    "segs": [
     [
      "teasing",
-     "Też na podłodze. Pan się chyba nie boi ludzi, prawda?"
+     "Też na podłodze. Pan się nie boi tłumu, prawda?"
     ]
    ],
    "f": {
     "segs": [
      [
       "teasing",
-      "Też na podłodze. Pani się chyba nie boi ludzi, prawda?"
+      "Też na podłodze. Pani się nie boi tłumu, prawda?"
      ]
     ]
    }
@@ -81,7 +89,7 @@
    "segs": [
     [
      "worried",
-     "Nie... ale ile jeszcze osób przyjdzie?"
+     "Nie... ale ile ich jeszcze przyjdzie?"
     ]
    ]
   },
@@ -89,7 +97,7 @@
    "segs": [
     [
      "amused",
-     "Jeszcze harcerze. Trzydzieścioro dzieci i dwa psy."
+     "Harcerze. Trzydzieścioro dzieci i dwa psy."
     ]
    ]
   },
@@ -97,19 +105,15 @@
    "segs": [
     [
      "worried",
-     "Czekaj, to te dzieci, co nie śpią całą noc?"
+     "Czekaj, to te dzieci, co całą noc nie śpią?"
     ]
    ]
   },
   "12": {
    "segs": [
     [
-     "amused",
-     "Te same."
-    ],
-    [
-     "stiff",
-     "I jeszcze jedno. Przez burzę zamknęli drogę. Zostajemy tu wszyscy do niedzieli."
+     "neutral",
+     "Te same. I jeszcze jedno. Droga zamknięta przez burzę. Zostajemy tu wszyscy do niedzieli."
     ]
    ]
   },
@@ -117,7 +121,7 @@
    "segs": [
     [
      "shout",
-     "Do niedzieli? Na podłodze, z trzydzieściorgiem dzieci?"
+     "Do niedzieli? Na podłodze, z trzydzieściorgiem dzieci i psami?"
     ]
    ]
   },
@@ -125,7 +129,7 @@
    "segs": [
     [
      "cheerful",
-     "Spoko. Szarlotka jest dobra, a w niedzielę będziemy znać wszystkie dzieci po imieniu."
+     "Spoko. Szarlotka pyszna, a do niedzieli poznamy wszystkie dzieci."
     ]
    ]
   },
@@ -133,14 +137,14 @@
    "segs": [
     [
      "teasing",
-     "Dobra wiadomość: dla pana mam jeszcze miejsce przy ogniu. Między psami."
+     "Dobra wiadomość: dla pana mam jeszcze miejsce przy kominku. Między psami."
     ]
    ],
    "f": {
     "segs": [
      [
       "teasing",
-      "Dobra wiadomość: dla pani mam jeszcze miejsce przy ogniu. Między psami."
+      "Dobra wiadomość: dla pani mam jeszcze miejsce przy kominku. Między psami."
      ]
     ]
    }

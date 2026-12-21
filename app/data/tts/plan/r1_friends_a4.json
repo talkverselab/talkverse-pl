@@ -8,7 +8,7 @@
    "segs": [
     [
      "surprised",
-     "Kasiu? Już jesteś? Naprawdę?"
+     "Kasiu? Już tu jesteś naprawdę?"
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "cheerful",
-     "No pewnie. Jestem tu pierwsza."
+     "No pewnie, jestem pierwsza."
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "teasing",
-     "Ty? Pierwsza? Ty nigdy nie jesteś pierwsza!"
+     "Co? Ty? Ty nigdy nie jesteś pierwsza!"
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "amused",
-     "Wiem. Ale teraz jest nowa Kasia."
+     "Wiem. Ale dziś jestem zupełnie inną Kasią."
     ]
    ]
   },
@@ -40,19 +40,15 @@
    "segs": [
     [
      "amused",
-     "Super! I od kiedy tu jesteś?"
+     "Super! A od kiedy tu jesteś?"
     ]
    ]
   },
   "6": {
    "segs": [
     [
-     "stiff",
-     "Od wczoraj."
-    ],
-    [
-     "annoyed",
-     "Bo to było wczoraj."
+     "neutral",
+     "Od wczoraj. Bo spotkanie było wczoraj."
     ]
    ]
   },
@@ -60,14 +56,14 @@
    "segs": [
     [
      "surprised",
-     "Co?! Czekaj... To ja się spóźniłem?"
+     "Co?! Czekaj... Czyli to ja się spóźniłem?"
     ]
    ],
    "f": {
     "segs": [
      [
       "surprised",
-      "Co?! Czekaj... To ja się spóźniłam?"
+      "Co?! Czekaj... Czyli to ja się spóźniłam?"
      ]
     ]
    }
@@ -76,7 +72,7 @@
    "segs": [
     [
      "teasing",
-     "Tak. Jeden dzień. Teraz wiesz, jak to jest."
+     "Tak. O cały dzień. Teraz wiesz, jak to jest."
     ]
    ]
   }

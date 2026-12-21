@@ -9,7 +9,7 @@
    "segs": [
     [
      "worried",
-     "Ej, ktoś ma zadanie?"
+     "Hej, kto w ogóle ma to zadanie?"
     ]
    ]
   },
@@ -17,7 +17,7 @@
    "segs": [
     [
      "neutral",
-     "Ja mam. A co?"
+     "Mam. A po co?"
     ]
    ]
   },
@@ -25,7 +25,7 @@
    "segs": [
     [
      "excited",
-     "Daj zdjęcie! Tylko dla mnie!"
+     "Rzuć zdjęcie, tylko dla mnie!"
     ]
    ]
   },
@@ -33,7 +33,7 @@
    "segs": [
     [
      "worried",
-     "Dobra... ale to jest grupa."
+     "Dobra, ale tu cała grupa."
     ]
    ]
   },
@@ -41,7 +41,7 @@
    "segs": [
     [
      "stiff",
-     "Spoko, tu nikogo nie ma."
+     "Spoko, nikogo tu nie widać."
     ]
    ]
   },
@@ -49,7 +49,7 @@
    "segs": [
     [
      "surprised",
-     "Wojtek... teraz każdy pisze o zdjęciu."
+     "Wojtek, już wszyscy gadają o zdjęciu."
     ]
    ]
   },
@@ -57,15 +57,15 @@
    "segs": [
     [
      "excited",
-     "No to jedno zdjęcie dla wszystkich!"
+     "No to jedno dla wszystkich!"
     ]
    ]
   },
   "8": {
    "segs": [
     [
-     "polite",
-     "Dzień dobry. Ja też poproszę."
+     "cheerful",
+     "Siema. Ja też poproszę."
     ]
    ]
   }

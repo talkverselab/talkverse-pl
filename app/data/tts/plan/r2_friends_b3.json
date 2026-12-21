@@ -16,7 +16,7 @@
    "segs": [
     [
      "cheerful",
-     "No ba. Całe życie go robi."
+     "No ba. Babcia robi go od zawsze."
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "excited",
-     "Musi mi powiedzieć, jak go robi."
+     "Musi mi powiedzieć, jak się go robi."
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "teasing",
-     "Nawet mama nie wie. To tajemnica rodziny."
+     "Nawet mama nie wie. To tajemnica."
     ]
    ]
   },
@@ -56,7 +56,7 @@
    "segs": [
     [
      "teasing",
-     "Ale ty coś wiesz o serniku. Widzę."
+     "Ale o tym serniku coś wiesz. Widzę."
     ]
    ]
   },
@@ -80,15 +80,15 @@
    "segs": [
     [
      "flustered",
-     "Babcia go nie robi... kupuje."
+     "Babcia go nie piecze... kupuje."
     ]
    ]
   },
   "11": {
    "segs": [
     [
-     "tsukkomi",
-     "Co?! A to całe życie?"
+     "surprised",
+     "Co?! A to \"od zawsze\"?"
     ]
    ]
   },
@@ -96,7 +96,7 @@
    "segs": [
     [
      "amused",
-     "Całe życie kupuje. W tym samym miejscu."
+     "Od zawsze kupuje. Zawsze w tym samym miejscu."
     ]
    ]
   }

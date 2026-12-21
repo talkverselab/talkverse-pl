@@ -8,7 +8,7 @@
    "segs": [
     [
      "cheerful",
-     "W sobotę mam urodziny. Będziesz?"
+     "Hej, w sobotę mam urodziny. Przyjdziesz?"
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "cheerful",
-     "Jasne! Co mam przynieść?"
+     "Jasne! Mogę przyjść z kimś?"
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "gentle",
-     "Nic. Możesz przyjść z kimś."
+     "Spoko, ale z jedną osobą."
     ]
    ]
   },
@@ -56,7 +56,7 @@
    "segs": [
     [
      "cheerful",
-     "Z sąsiadem. I jego psem. I jego mamą."
+     "Z kumplem. I z jego mamą."
     ]
    ]
   },
@@ -64,15 +64,15 @@
    "segs": [
     [
      "surprised",
-     "Czekaj... A ten autobus?"
+     "Czekaj... To dwie osoby?"
     ]
    ]
   },
   "8": {
    "segs": [
     [
-     "tsukkomi",
-     "To chór jego mamy. Sama mówiłaś: z kimś!"
+     "amused",
+     "No, jego mama też. Nie znałem jego mamy. Mówiłaś, że mogę z kimś!"
     ]
    ]
   }

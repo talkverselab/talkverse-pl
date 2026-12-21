@@ -8,7 +8,7 @@
    "segs": [
     [
      "teasing",
-     "Nie masz parasola?"
+     "Ej, parasola w ogóle nie masz?"
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "gentle",
-     "Spoko? Chodź tu. Do mnie."
+     "Spoko? No chodź tu bliżej."
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "shy",
-     "Chwila. Jest tu miejsce?"
+     "Chwila... jest tu miejsce?"
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "shy",
-     "...Olu?"
+     "Olu...?"
     ]
    ]
   }

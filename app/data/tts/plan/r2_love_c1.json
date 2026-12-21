@@ -8,7 +8,7 @@
    "segs": [
     [
      "cheerful",
-     "Hej. Masz dziś czas?"
+     "Hej. Wolny dziś wieczór?"
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "cheerful",
-     "Chyba tak. A co?"
+     "Chyba tak. Co się dzieje?"
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "stiff",
-     "Kasia nie może. Mam jej bilet na koncert."
+     "Kasia odpada. Mam bilet na koncert."
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "flustered",
-     "Szczerze? Ja nie wiem, kto to."
+     "Szczerze? Nie mam pojęcia kto gra."
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "amused",
-     "Nic a nic. Będę stać jak dziecko."
+     "Nic a nic. Będę stał jak głupek."
     ]
    ]
   },
@@ -56,15 +56,15 @@
    "segs": [
     [
      "teasing",
-     "No to dobrze. Ja też nie wiem."
+     "No to super. Ja też nie wiem."
     ]
    ]
   },
   "8": {
    "segs": [
     [
-     "tsukkomi",
-     "Co? To dlaczego chcesz iść?"
+     "surprised",
+     "Co? To po co w ogóle idziesz?"
     ]
    ]
   },
@@ -72,7 +72,7 @@
    "segs": [
     [
      "shy",
-     "A ty jak myślisz? Ten bilet nie jest od Kasi."
+     "A jak myślisz? Ten bilet nie jest od Kasi."
     ]
    ]
   },
@@ -80,7 +80,7 @@
    "segs": [
     [
      "shy",
-     "Olu... ty go kupiłaś? Dla mnie?"
+     "Olu... ty to kupiłaś? Dla mnie?"
     ]
    ]
   },

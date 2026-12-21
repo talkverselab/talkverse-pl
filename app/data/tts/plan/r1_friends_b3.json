@@ -9,7 +9,7 @@
    "segs": [
     [
      "cheerful",
-     "Pomożesz mi? Ten obraz musi być tu."
+     "Ej, pomożesz mi? Ten obraz musi wisieć na tej ścianie."
     ]
    ]
   },
@@ -17,15 +17,23 @@
    "segs": [
     [
      "cheerful",
-     "Jasne. Daj, ja to zrobię."
+     "Jasne. Daj młotek, zrobię to sam."
     ]
-   ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "cheerful",
+      "Jasne. Daj młotek, zrobię to sama."
+     ]
+    ]
+   }
   },
   "3": {
    "segs": [
     [
      "worried",
-     "Wiesz, jak to się robi?"
+     "Czekaj, wiesz, jak to się robi?"
     ]
    ]
   },
@@ -33,14 +41,14 @@
    "segs": [
     [
      "excited",
-     "No pewnie. Robiłem to w domu. Dam radę."
+     "No, robiłem to u siebie. Dam radę."
     ]
    ],
    "f": {
     "segs": [
      [
       "excited",
-      "No pewnie. Robiłam to w domu. Dam radę."
+      "No, robiłam to u siebie. Dam radę."
      ]
     ]
    }
@@ -49,35 +57,31 @@
    "segs": [
     [
      "shout",
-     "Czekaj... Za dużo! Za dużo!"
+     "Czekaj... Za mocno! Zwolnij!"
     ]
    ]
   },
   "6": {
    "segs": [
     [
-     "stiff",
-     "Spoko, to nic..."
-    ],
-    [
-     "surprised",
-     "O rany."
+     "flustered",
+     "Spoko, to nic... O rany, dziura."
     ]
    ]
   },
   "7": {
    "segs": [
     [
-     "amused",
-     "Dzień dobry! Widzę cię. Mam pomóc?"
+     "annoyed",
+     "Dzień dobry! Co tu robicie? Taki hałas! Mam pomóc?"
     ]
    ]
   },
   "8": {
    "segs": [
     [
-     "cheerful",
-     "Nic się nie stało. Zaraz zrobię z tego drzwi."
+     "amused",
+     "Nic się nie stało. Z tego zrobimy półkę."
     ]
    ]
   }

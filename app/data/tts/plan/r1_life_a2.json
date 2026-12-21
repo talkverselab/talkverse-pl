@@ -8,7 +8,7 @@
    "segs": [
     [
      "teasing",
-     "Hej, z kim ty mówisz w nocy?"
+     "Ej, z kim ty gadałeś w nocy?"
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "flustered",
-     "Ja? Z nikim. Nic nie mówię."
+     "Ja? Z nikim. Nic nie mówię, serio."
     ]
    ]
   },
@@ -24,14 +24,14 @@
    "segs": [
     [
      "teasing",
-     "Słyszałem: kocham cię. I jeszcze raz."
+     "Słyszałem „kocham cię”. Dwa razy."
     ]
    ],
    "f": {
     "segs": [
      [
       "teasing",
-      "Słyszałam: kocham cię. I jeszcze raz."
+      "Słyszałam „kocham cię”. Dwa razy."
      ]
     ]
    }
@@ -40,7 +40,7 @@
    "segs": [
     [
      "stiff",
-     "Nikt. Nie twoja sprawa."
+     "No nie. To nie twoja sprawa, daj spokój."
     ]
    ]
   },
@@ -56,14 +56,14 @@
    "segs": [
     [
      "shy",
-     "Nie. Mówię tak do chleba."
+     "Nie no. Mówię do chleba."
     ]
    ]
   },
   "7": {
    "segs": [
     [
-     "tsukkomi",
+     "surprised",
      "Do chleba? Serio?"
     ]
    ]

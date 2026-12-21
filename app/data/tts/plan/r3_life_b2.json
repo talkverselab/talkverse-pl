@@ -9,7 +9,7 @@
    "segs": [
     [
      "gentle",
-     "Idź, twoja kolej. Nie martw się, mów powoli."
+     "Wchodź już. Nie martw się, mów tylko powoli."
     ]
    ]
   },
@@ -17,14 +17,14 @@
    "segs": [
     [
      "polite",
-     "Dzień dobry. Proszę usiąść. Co panu dolega?"
+     "Dzień dobry. Proszę siadać. Co panu dolega?"
     ]
    ],
    "f": {
     "segs": [
      [
       "polite",
-      "Dzień dobry. Proszę usiąść. Co pani dolega?"
+      "Dzień dobry. Proszę siadać. Co pani dolega?"
      ]
     ]
    }
@@ -33,7 +33,7 @@
    "segs": [
     [
      "stiff",
-     "Dzień dobry. Boli mnie głowa i oczy. I ciągle kicham."
+     "Dzień dobry. Boli mnie głowa, a oczy też bolą. Ciągle kicham."
     ]
    ]
   },
@@ -41,15 +41,23 @@
    "segs": [
     [
      "polite",
-     "Od kiedy?"
+     "Od kiedy pan to ma?"
     ]
-   ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "polite",
+      "Od kiedy pani to ma?"
+     ]
+    ]
+   }
   },
   "5": {
    "segs": [
     [
      "polite",
-     "Od tygodnia. Od kiedy mieszkamy z kolegą w nowym mieszkaniu."
+     "Od tygodnia. Odkąd mieszkamy z kolegą w nowym mieszkaniu."
     ]
    ]
   },
@@ -57,15 +65,23 @@
    "segs": [
     [
      "polite",
-     "Proszę otworzyć usta. Gardło czerwone. Coś jeszcze?"
+     "Proszę otworzyć usta. Gardło czerwone. Co jeszcze pana boli?"
     ]
-   ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "polite",
+      "Proszę otworzyć usta. Gardło czerwone. Co jeszcze panią boli?"
+     ]
+    ]
+   }
   },
   "7": {
    "segs": [
     [
      "worried",
-     "Tak. W nocy jest najgorzej."
+     "Tak. Najgorzej jest w nocy."
     ]
    ]
   },
@@ -73,15 +89,23 @@
    "segs": [
     [
      "polite",
-     "Co dzieje się w nocy?"
+     "A co pan odczuwa w nocy?"
     ]
-   ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "polite",
+      "A co pani odczuwa w nocy?"
+     ]
+    ]
+   }
   },
   "9": {
    "segs": [
     [
      "worried",
-     "W nocy ciągle mam kota. Takiego dużego, ciężkiego kota."
+     "W nocy ciągle mam kota. Dużego, ciężkiego kota."
     ]
    ]
   },
@@ -89,7 +113,7 @@
    "segs": [
     [
      "amused",
-     "Kota? U nas mieć kota znaczy być trochę szalonym."
+     "Kota? U nas powiedzieć „mam kota” to znaczyć, że ktoś jest trochę szalony."
     ]
    ]
   },
@@ -129,30 +153,22 @@
    "segs": [
     [
      "stiff",
-     "Kolega ma. Śpi na mojej poduszce."
+     "Kolega ma. Ten kot śpi na mojej poduszce."
     ]
    ]
   },
   "14": {
    "segs": [
     [
-     "amused",
-     "To już wszystko wiem."
-    ],
-    [
-     "polite",
-     "Ma pan alergię na kota. Ten kot to pana choroba."
+     "neutral",
+     "Już wiem. Ma pan alergię na kota. To ten kot pana uczula."
     ]
    ],
    "f": {
     "segs": [
      [
-      "amused",
-      "To już wszystko wiem."
-     ],
-     [
-      "polite",
-      "Ma pani alergię na kota. Ten kot to pani choroba."
+      "neutral",
+      "Już wiem. Ma pani alergię na kota. To ten kot panią uczula."
      ]
     ]
    }
@@ -160,8 +176,8 @@
   "15": {
    "segs": [
     [
-     "tsukkomi",
-     "Co? Alergia na Pączka? To ty się wyprowadzasz, nie Pączek."
+     "amused",
+     "Co? Alergia na Pączka? To ty się wyprowadzasz."
     ]
    ]
   }

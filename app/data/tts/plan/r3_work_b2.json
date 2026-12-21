@@ -9,14 +9,14 @@
    "segs": [
     [
      "teasing",
-     "Ej, szef chce cię widzieć. Coś ty zrobił?"
+     "Ej, szef cię wzywa do gabinetu. Coś ty znowu narobił?"
     ]
    ],
    "f": {
     "segs": [
      [
       "teasing",
-      "Ej, szef chce cię widzieć. Coś ty zrobiła?"
+      "Ej, szef cię wzywa do gabinetu. Coś ty znowu narobiła?"
      ]
     ]
    }
@@ -25,7 +25,7 @@
    "segs": [
     [
      "worried",
-     "Nic! Chyba nic..."
+     "Nic a nic! Chyba naprawdę nic..."
     ]
    ]
   },
@@ -33,14 +33,14 @@
    "segs": [
     [
      "stiff",
-     "Pan pozwoli na chwilę. Proszę usiąść."
+     "Proszę na moment. Niech pan usiądzie."
     ]
    ],
    "f": {
     "segs": [
      [
       "stiff",
-      "Pani pozwoli na chwilę. Proszę usiąść."
+      "Proszę na moment. Niech pani usiądzie."
      ]
     ]
    }
@@ -49,7 +49,7 @@
    "segs": [
     [
      "flustered",
-     "Panie Krzysztofie, jeśli chodzi o ten błąd w tabelce..."
+     "Panie Krzysztofie, to chyba o tej pomyłce w arkuszu..."
     ]
    ]
   },
@@ -57,7 +57,7 @@
    "segs": [
     [
      "stiff",
-     "Jaki błąd? Klient z Gdańska podpisał umowę. Dzisiaj rano."
+     "Jakiej pomyłce? Klient z Gdańska zatwierdził umowę. Rano."
     ]
    ]
   },
@@ -89,14 +89,14 @@
    "segs": [
     [
      "shy",
-     "Po prostu długo ich słuchałem. Mieli dużo problemów."
+     "Po prostu długo ich słuchałem. Mieli masę problemów."
     ]
    ],
    "f": {
     "segs": [
      [
       "shy",
-      "Po prostu długo ich słuchałam. Mieli dużo problemów."
+      "Po prostu długo ich słuchałam. Mieli masę problemów."
      ]
     ]
    }
@@ -105,7 +105,7 @@
    "segs": [
     [
      "sad",
-     "Właśnie. Ja tego nie umiem. Trzydzieści lat w pracy i nie umiem słuchać."
+     "Właśnie. Ja tego nie potrafię. Trzydzieści lat i nie umiem słuchać."
     ]
    ]
   },
@@ -113,14 +113,14 @@
    "segs": [
     [
      "gentle",
-     "Nie, to nie tak. Kiedy byłem nowy, słuchał mnie pan każdego dnia."
+     "Nie, kiedy byłem nowy, pan mnie codziennie słuchał."
     ]
    ],
    "f": {
     "segs": [
      [
       "gentle",
-      "Nie, to nie tak. Kiedy byłam nowa, słuchał mnie pan każdego dnia."
+      "Nie, kiedy byłam nowa, pan mnie codziennie słuchał."
      ]
     ]
    }
@@ -128,23 +128,15 @@
   "11": {
    "segs": [
     [
-     "sad",
-     "Mój syn mieszka daleko. Pan mi go trochę przypomina."
-    ],
-    [
-     "gentle",
-     "Mówmy sobie po imieniu. Krzysztof."
+     "neutral",
+     "Mój syn jest daleko. Pan mi go trochę przypomina. Mówmy sobie po imieniu. Krzysztof."
     ]
    ],
    "f": {
     "segs": [
      [
-      "sad",
-      "Moja córka mieszka daleko. Pani mi ją trochę przypomina."
-     ],
-     [
-      "gentle",
-      "Mówmy sobie po imieniu. Krzysztof."
+      "neutral",
+      "Moja córka jest daleko. Pani mi ją trochę przypomina. Mówmy sobie po imieniu. Krzysztof."
      ]
     ]
    }
@@ -153,7 +145,7 @@
    "segs": [
     [
      "shy",
-     "Krzysztof... To dziwne. Ale miłe."
+     "Krzysztof... dziwnie brzmi. Ale to miłe. {name}."
     ]
    ]
   },
@@ -161,7 +153,7 @@
    "segs": [
     [
      "shout",
-     "Co? Jesteś z szefem na ty? Ja tu pracuję pięć lat i dalej jestem pani Magda!"
+     "Co?! Ty już na ty z szefem? Ja tu pięć lat i wciąż pani Magda!"
     ]
    ]
   },
@@ -176,8 +168,8 @@
   "15": {
    "segs": [
     [
-     "tsukkomi",
-     "Od jutra? Dlaczego nie od dzisiaj?"
+     "annoyed",
+     "Od jutra? Czemu nie od dzisiaj?"
     ]
    ]
   },
@@ -185,7 +177,7 @@
    "segs": [
     [
      "teasing",
-     "Bo dzisiaj jeszcze nie skończyła pani raportu."
+     "Bo dzisiaj pani jeszcze nie oddała raportu."
     ]
    ]
   }

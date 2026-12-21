@@ -9,7 +9,7 @@
    "segs": [
     [
      "cheerful",
-     "Siadaj, siadaj, dziecko! Dwanaście potraw, musisz spróbować każdej."
+     "No siadaj już, dziecko! Mamy dwanaście dań, żadnego nie pominiesz."
     ]
    ]
   },
@@ -17,7 +17,7 @@
    "segs": [
     [
      "surprised",
-     "Wszystkich dwunastu? Pani żartuje."
+     "Całej dwunastki? Pani żartuje."
     ]
    ]
   },
@@ -25,19 +25,15 @@
    "segs": [
     [
      "amused",
-     "Babcia nigdy nie żartuje. Taka tradycja."
+     "Babcia nie żartuje nigdy. Tradycja jest święta."
     ]
    ]
   },
   "4": {
    "segs": [
     [
-     "excited",
-     "Dobrze, dam radę."
-    ],
-    [
-     "surprised",
-     "A czemu przy stole jest jedno puste miejsce?"
+     "neutral",
+     "Dobra, dam radę. A czemu jedno miejsce puste?"
     ]
    ]
   },
@@ -45,30 +41,22 @@
    "segs": [
     [
      "gentle",
-     "Dla niespodziewanego gościa. Zawsze zostawiamy jedno nakrycie więcej."
+     "Na niespodziewanego gościa. Zawsze jedno nakrycie więcej zostawiamy."
     ]
    ]
   },
   "6": {
    "segs": [
     [
-     "cheerful",
-     "Ładnie."
-    ],
-    [
-     "worried",
-     "Aha, a gdzie jest Zenek? Od rana go nie widziałem."
+     "neutral",
+     "Fajnie. Ej, a Zenek gdzie? Od rana go nie widziałem."
     ]
    ],
    "f": {
     "segs": [
      [
-      "cheerful",
-      "Ładnie."
-     ],
-     [
-      "worried",
-      "Aha, a gdzie jest Zenek? Od rana go nie widziałam."
+      "neutral",
+      "Fajnie. Ej, a Zenek gdzie? Od rana go nie widziałam."
      ]
     ]
    }
@@ -77,7 +65,7 @@
    "segs": [
     [
      "surprised",
-     "Jaki Zenek? Nie mamy żadnego Zenka."
+     "Jaki Zenek? Żadnego Zenka tu nie ma."
     ]
    ]
   },
@@ -85,14 +73,14 @@
    "segs": [
     [
      "cheerful",
-     "No ten w wannie. Wczoraj długo z nim rozmawiałem, świetnie słucha."
+     "Ten z wanny. Wczoraj długo z nim rozmawiałem, super słuchał."
     ]
    ],
    "f": {
     "segs": [
      [
       "cheerful",
-      "No ten w wannie. Wczoraj długo z nim rozmawiałam, świetnie słucha."
+      "Ten z wanny. Wczoraj długo z nim rozmawiałam, super słuchał."
      ]
     ]
    }
@@ -117,14 +105,14 @@
    "segs": [
     [
      "excited",
-     "Z tą dużą rybą. Dałem mu imię i uczę go polskiego."
+     "Z tą dużą rybą. Dałem mu imię Zenek i uczę go polskiego."
     ]
    ],
    "f": {
     "segs": [
      [
       "excited",
-      "Z tą dużą rybą. Dałam mu imię i uczę go polskiego."
+      "Z tą dużą rybą. Dałam mu imię Zenek i uczę go polskiego."
      ]
     ]
    }
@@ -149,7 +137,7 @@
    "segs": [
     [
      "gentle",
-     "Zenek leży przed tobą, dziecko. W galarecie."
+     "Zenek jest tu przed tobą, dziecko. W galarecie."
     ]
    ]
   },
@@ -157,7 +145,7 @@
    "segs": [
     [
      "sad",
-     "Zenek?"
+     "Zenek?!"
     ]
    ]
   },
@@ -165,7 +153,7 @@
    "segs": [
     [
      "cheerful",
-     "Jedz, jedz. Zostało jeszcze jedenaście potraw."
+     "Jedz śmiało. Jeszcze jedenaście potraw zostało."
     ]
    ]
   },

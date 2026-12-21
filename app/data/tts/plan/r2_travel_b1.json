@@ -8,7 +8,7 @@
    "segs": [
     [
      "cheerful",
-     "Spoko. Znam skrót. Godzina i jesteś na miejscu."
+     "No spoko. Znam skrót. Godzina i jesteśmy na szczycie."
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "worried",
-     "Serio? Znasz drogę?"
+     "Serio? Znasz tę ścieżkę?"
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "annoyed",
-     "Kubo, idę i idę. Gdzie ten twój skrót?"
+     "Kubo, idę już godzinę. Gdzie ten skrót?"
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "shout",
-     "Kubo! Nie teraz!"
+     "Kubo, weź nie teraz!"
     ]
    ]
   },
@@ -56,7 +56,7 @@
    "segs": [
     [
      "teasing",
-     "Bez tego nie myślę dobrze."
+     "Bez pierogów nie myślę."
     ]
    ]
   },
@@ -64,7 +64,7 @@
    "segs": [
     [
      "worried",
-     "Dobra... to teraz gdzie?"
+     "No dobra... to teraz którędy?"
     ]
    ]
   },
@@ -79,7 +79,7 @@
   "10": {
    "segs": [
     [
-     "tsukkomi",
+     "surprised",
      "Za owcą?! Kubo, serio?"
     ]
    ]
@@ -99,7 +99,7 @@
   "12": {
    "segs": [
     [
-     "tsukkomi",
+     "annoyed",
      "Kubo... owcy też już nie widzę."
     ]
    ]

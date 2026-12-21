@@ -8,7 +8,7 @@
    "segs": [
     [
      "teasing",
-     "Gdzie jesteś? Parapetówka bez ciebie to nie to."
+     "Ej no gdzie jesteś? Bez ciebie ta parapetówka w ogóle się nie liczy."
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "cheerful",
-     "W tramwaju. Mam dla ciebie prezent."
+     "Siedzę w tramwaju z prezentem."
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "excited",
-     "Prezent? Jaki? Nie lubię czekać na prezenty."
+     "Prezent? Jaki prezent? No nie znoszę tak czekać."
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "amused",
-     "Zielony. Duży. Bardzo duży."
+     "Zielony i ogromny. Serio wielki."
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "flustered",
-     "Kwiatek siedzi. Babcia obok stoi."
+     "Kwiatek siedzi na miejscu. Babcia stoi obok."
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "teasing",
-     "Serio? Kup mu bilet."
+     "Serio? Weź mu kup bilet."
     ]
    ]
   },
@@ -56,7 +56,7 @@
    "segs": [
     [
      "worried",
-     "Za późno. Jest kontrola."
+     "Za późno. Kontroler już idzie."
     ]
    ]
   },
@@ -64,7 +64,7 @@
    "segs": [
     [
      "shout",
-     "Kontroler robi zdjęcia kwiatka. Pies je liście. Tramwaj stoi!"
+     "Kontroler cyka foty kwiatka, pies żre liście, tramwaj stoi!"
     ]
    ]
   },
@@ -80,7 +80,7 @@
    "segs": [
     [
      "sad",
-     "Ja wysiadam. Kwiatek jedzie dalej. Kontroler go nie oddaje."
+     "Wysiadam. Kwiatek jedzie dalej. Kontroler nie oddaje kwiatka."
     ]
    ]
   },
@@ -88,7 +88,7 @@
    "segs": [
     [
      "amused",
-     "Kasia już wrzuciła film. Cały Kraków widzi mój prezent."
+     "Kasia już wrzuciła film. Cały Kraków ogląda mój prezent."
     ]
    ]
   },
@@ -96,14 +96,14 @@
    "segs": [
     [
      "gentle",
-     "Bez prezentu też przyjdź. Ty jesteś ważniejszy niż kwiatek."
+     "Przyjdź bez prezentu. Ty jesteś ważniejszy niż kwiatek."
     ]
    ],
    "f": {
     "segs": [
      [
       "gentle",
-      "Bez prezentu też przyjdź. Ty jesteś ważniejsza niż kwiatek."
+      "Przyjdź bez prezentu. Ty jesteś ważniejsza niż kwiatek."
      ]
     ]
    }

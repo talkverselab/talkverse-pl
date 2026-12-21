@@ -8,7 +8,7 @@
    "segs": [
     [
      "cheerful",
-     "Ej, chcesz pączka?"
+     "Cześć, chcesz pączka z tej piekarni?"
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "cheerful",
-     "Jasne! Jednego, dzięki."
+     "Jasne! Dzięki, weź mi jednego."
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "teasing",
-     "Tylko jednego? Weź więcej!"
+     "Jednego? Wezmę więcej, serio!"
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "amused",
-     "Dobra, jeszcze jednego."
+     "Dobra, to jeszcze jednego."
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "excited",
-     "Spoko. Biorę wszystkie pączki."
+     "Spoko. Kupuję wszystkie pączki."
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "amused",
-     "Jeden jest twój. Reszta moja."
+     "Ten pączek jest twój. Reszta dla mnie."
     ]
    ]
   }

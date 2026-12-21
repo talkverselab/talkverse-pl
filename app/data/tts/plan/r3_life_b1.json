@@ -10,7 +10,7 @@
    "segs": [
     [
      "worried",
-     "Ta szafa nie wejdzie. Mówię ci."
+     "Nie da rady. Ta szafa utknie na zakręcie."
     ]
    ]
   },
@@ -18,7 +18,7 @@
    "segs": [
     [
      "stiff",
-     "Wejdzie. Jerzy mówi, że wejdzie."
+     "Przejdzie. Pan Jerzy mówi, że się zmieści."
     ]
    ]
   },
@@ -26,14 +26,14 @@
    "segs": [
     [
      "cheerful",
-     "Panowie, spokojnie! Ja wnosiłem większe rzeczy. Pianino na czwarte piętro!"
+     "Panowie, spokojnie! Wnosiłem większe rzeczy. Pianino na czwarte piętro!"
     ]
    ],
    "f": {
     "segs": [
      [
       "cheerful",
-      "Proszę państwa, spokojnie! Ja wnosiłem większe rzeczy. Pianino na czwarte piętro!"
+      "Proszę państwa, spokojnie! Wnosiłem większe rzeczy. Pianino na czwarte piętro!"
      ]
     ]
    }
@@ -42,7 +42,7 @@
    "segs": [
     [
      "surprised",
-     "Pianino? Sam?"
+     "Pianino? Pan sam jeden?"
     ]
    ]
   },
@@ -50,15 +50,15 @@
    "segs": [
     [
      "amused",
-     "Z sąsiadem. Sąsiad potem miesiąc leżał. Ale pianino stoi do dziś."
+     "Z sąsiadem. Potem leżał miesiąc, ale pianino stoi do dziś."
     ]
    ]
   },
   "6": {
    "segs": [
     [
-     "tsukkomi",
-     "Super. To my też będziemy leżeć miesiąc."
+     "amused",
+     "Super. To my też poleżymy miesiąc."
     ]
    ]
   },
@@ -74,7 +74,7 @@
    "segs": [
     [
      "shout",
-     "Czyje lewo?! Pańskie czy moje?!"
+     "Czyje lewo?! Pana czy moje?!"
     ]
    ]
   },
@@ -82,9 +82,17 @@
    "segs": [
     [
      "polite",
-     "Dzień dobry! Panie Jerzy, czy państwo długo jeszcze? Muszę wyjść z psem."
+     "Dzień dobry! Panie Jerzy, czy panowie długo jeszcze? Muszę wyjść z psem."
     ]
-   ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "polite",
+      "Dzień dobry! Panie Jerzy, czy państwo długo jeszcze? Muszę wyjść z psem."
+     ]
+    ]
+   }
   },
   "10": {
    "segs": [
@@ -98,7 +106,7 @@
    "segs": [
     [
      "shout",
-     "Ojej! Szafa stoi w drzwiach! Nie mogę wyjść z mieszkania!"
+     "Ojej! Szafa blokuje drzwi! Nie mogę wyjść!"
     ]
    ]
   },
@@ -106,7 +114,7 @@
    "segs": [
     [
      "flustered",
-     "I co teraz? Pani jest po tamtej stronie, a my po tej."
+     "I co teraz? Pani po tamtej stronie, a my po tej."
     ]
    ]
   },
@@ -114,7 +122,7 @@
    "segs": [
     [
      "stiff",
-     "Spokojnie. Mam pomysł. Wyjmiemy drzwi z szafy."
+     "Spokojnie. Mam pomysł. Zdejmiemy drzwi z szafy."
     ]
    ]
   },
@@ -122,14 +130,22 @@
    "segs": [
     [
      "surprised",
-     "Panie Jerzy, mój pies już przeszedł przez szafę. Jest u państwa w mieszkaniu."
+     "Panie Jerzy, mój pies przeszedł przez szafę. Jest już u panów."
     ]
-   ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "surprised",
+      "Panie Jerzy, mój pies przeszedł przez szafę. Jest już u państwa."
+     ]
+    ]
+   }
   },
   "15": {
    "segs": [
     [
-     "tsukkomi",
+     "amused",
      "Świetnie. Teraz mamy szafę, przez którą chodzą psy."
     ]
    ]

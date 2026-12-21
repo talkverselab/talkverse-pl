@@ -8,14 +8,14 @@
    "segs": [
     [
      "excited",
-     "Byłem u babci Kasi. Masakra."
+     "Byłem u babci Kasi. Masakra, serio."
     ]
    ],
    "f": {
     "segs": [
      [
       "excited",
-      "Byłam u babci Kasi. Masakra."
+      "Byłam u babci Kasi. Masakra, serio."
      ]
     ]
    }
@@ -24,7 +24,7 @@
    "segs": [
     [
      "surprised",
-     "Masakra? Co się stało?"
+     "Masakra? Ej, co się tam działo?"
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "amused",
-     "No i ciasto, ciasto, jeszcze raz ciasto."
+     "Ciasto non stop, potem znowu ciasto."
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "amused",
-     "Wiadomo. Jeszcze ciasta? Jeszcze jeden kawałek!"
+     "Wiadomo. Jeszcze ciasta? Jeszcze raz?"
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "surprised",
-     "Tak! Ty też to znasz?"
+     "No! Ty też to znasz?"
     ]
    ]
   },
@@ -56,7 +56,7 @@
    "segs": [
     [
      "stiff",
-     "Każdy to zna. I co jeszcze?"
+     "Każdy zna. I co dalej?"
     ]
    ]
   },
@@ -64,14 +64,14 @@
    "segs": [
     [
      "amused",
-     "I zawsze: masz już dziewczynę?"
+     "I ciągle: masz już dziewczynę?"
     ]
    ],
    "f": {
     "segs": [
      [
       "amused",
-      "I zawsze: masz już chłopaka?"
+      "I ciągle: masz już chłopaka?"
      ]
     ]
    }
@@ -80,7 +80,7 @@
    "segs": [
     [
      "stiff",
-     "Wiem. Mnie też. Zawsze."
+     "Wiem. Mnie też pyta. Non stop."
     ]
    ]
   },
@@ -104,7 +104,7 @@
    "segs": [
     [
      "shout",
-     "Co?! Ty i Kasia...?"
+     "Co?! Ty i babcia Kasia...?"
     ]
    ]
   },
@@ -112,7 +112,7 @@
    "segs": [
     [
      "gentle",
-     "No. A teraz ty też jesteś trochę rodzina."
+     "No. Teraz ty też trochę rodzina."
     ]
    ]
   }

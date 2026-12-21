@@ -9,7 +9,7 @@
    "segs": [
     [
      "cheerful",
-     "Państwo do Gdańska? Ja też. Siedem godzin! Może kanapkę?"
+     "Państwo jadą do Gdańska? Ja też. Długie siedem godzin. Może kanapkę?"
     ]
    ]
   },
@@ -17,14 +17,14 @@
    "segs": [
     [
      "polite",
-     "Nie, dziękuję, już jadłem."
+     "Nie, dziękuję, już jadłem w domu."
     ]
    ],
    "f": {
     "segs": [
      [
       "polite",
-      "Nie, dziękuję, już jadłam."
+      "Nie, dziękuję, już jadłam w domu."
      ]
     ]
    }
@@ -33,7 +33,7 @@
    "segs": [
     [
      "cheerful",
-     "To było rano. Proszę, z domu."
+     "To było rano. Proszę, z domu. Jeszcze ciepłe."
     ]
    ]
   },
@@ -41,7 +41,7 @@
    "segs": [
     [
      "excited",
-     "A ja tak! Ja zawsze jestem głodny."
+     "Ja chętnie! Zawsze jestem głodny w pociągu."
     ]
    ]
   },
@@ -49,14 +49,14 @@
    "segs": [
     [
      "worried",
-     "Kolega dobrze je. A pan taki mały, taki biedny... Proszę jeść, proszę jeść!"
+     "Kolega dobrze je. A pan taki chudy... Proszę jeść, proszę jeść!"
     ]
    ],
    "f": {
     "segs": [
      [
       "worried",
-      "Kolega dobrze je. A pani taka mała, taka biedna... Proszę jeść, proszę jeść!"
+      "Kolega dobrze je. A pani taka chuda... Proszę jeść, proszę jeść!"
      ]
     ]
    }
@@ -65,7 +65,7 @@
    "segs": [
     [
      "amused",
-     "No dobrze, jedną. O, dobra!"
+     "No dobra, jedną. O, naprawdę dobra!"
     ]
    ]
   },
@@ -73,7 +73,7 @@
    "segs": [
     [
      "excited",
-     "Wiedziałam! To jeszcze pierogi, jeszcze ciepłe."
+     "Wiedziałam! To jeszcze pierogi, świeże z rana."
     ]
    ]
   },
@@ -81,7 +81,7 @@
    "segs": [
     [
      "excited",
-     "Pani ma pierogi? W pociągu? Pani jest najlepsza."
+     "Pani ma pierogi w pociągu? Pani jest najlepsza."
     ]
    ]
   },
@@ -89,7 +89,7 @@
    "segs": [
     [
      "cheerful",
-     "Mam jeszcze ciasto. Smacznego! Państwo jedzą, ja patrzę."
+     "Mam jeszcze ciasto. Smacznego! Państwo jedzą, ja patrzę i cieszę się."
     ]
    ]
   },
@@ -97,14 +97,14 @@
    "segs": [
     [
      "worried",
-     "Kubo, ja już nie mogę. Najadłem się na tydzień."
+     "Kubo, ja już nie mogę. Najadłem się na cały tydzień."
     ]
    ],
    "f": {
     "segs": [
      [
       "worried",
-      "Kubo, ja już nie mogę. Najadłam się na tydzień."
+      "Kubo, ja już nie mogę. Najadłam się na cały tydzień."
      ]
     ]
    }
@@ -113,7 +113,7 @@
    "segs": [
     [
      "amused",
-     "Spoko, zjem za ciebie."
+     "Spoko, zjem resztę za ciebie."
     ]
    ]
   },
@@ -121,7 +121,7 @@
    "segs": [
     [
      "cheerful",
-     "Za godzinę przyjdzie moja siostra. Z zupą."
+     "Za godzinę przyjdzie moja siostra. Z zupą w termosie."
     ]
    ]
   },
@@ -137,7 +137,7 @@
    "segs": [
     [
      "stiff",
-     "Pomidorową. Bez obiadu nikt z tego pociągu nie wyjdzie."
+     "Pomidorową. Nikt z tego pociągu nie wyjdzie bez obiadu."
     ]
    ]
   },

@@ -8,7 +8,7 @@
    "segs": [
     [
      "worried",
-     "Ej. Jest problem."
+     "Hej. Jest sprawa z Kasią."
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "surprised",
-     "Jaki problem?"
+     "No co? Co się dzieje?"
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "annoyed",
-     "Kasia myśli, że dziś to randka. Ty i ja."
+     "Kasia myśli, że to nasza randka. Dziś."
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "surprised",
-     "Co? Dlaczego?"
+     "Serio? Skąd jej to wzięła?"
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "stiff",
-     "Nie wiem. Powiedziałam jej, że nic nie ma."
+     "Nie wiem. Powiedziałam jej, że to nie randka."
     ]
    ]
   },
@@ -56,7 +56,7 @@
    "segs": [
     [
      "worried",
-     "Powiedziała babci. A potem wszystkim."
+     "Powiedziała babci. A babcia wszystkim."
     ]
    ]
   },
@@ -64,7 +64,7 @@
    "segs": [
     [
      "shout",
-     "Jak to wszystkim?!"
+     "Całej okolicy?!"
     ]
    ]
   },
@@ -72,15 +72,15 @@
    "segs": [
     [
      "shout",
-     "Tak. U babci już jest tort. Na wesele."
+     "No. Babcia już szykuje tort na randkę."
     ]
    ]
   },
   "10": {
    "segs": [
     [
-     "tsukkomi",
-     "Na wesele?! Bez randki?"
+     "surprised",
+     "Tort na randkę? A randki nie ma?"
     ]
    ]
   },
@@ -96,7 +96,7 @@
    "segs": [
     [
      "shy",
-     "Wiesz co? Chodź. Niech będzie randka. Dla babci."
+     "Wiesz co? Przyjdź. Zróbmy to dla babci."
     ]
    ]
   }

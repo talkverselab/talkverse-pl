@@ -16,7 +16,7 @@
    "segs": [
     [
      "cheerful",
-     "Super! Gdzie jesteś?"
+     "Super! Gdzie teraz jesteś?"
     ]
    ]
   },
@@ -24,15 +24,15 @@
    "segs": [
     [
      "stiff",
-     "Przy Wiśle. Chyba."
+     "Chyba nad Wisłą."
     ]
    ]
   },
   "4": {
    "segs": [
     [
-     "tsukkomi",
-     "Chyba? Jak ty jedziesz?"
+     "surprised",
+     "Chyba? Którą drogą jedziesz?"
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "flustered",
-     "Telefon mówi: w lewo. Rower jedzie w prawo."
+     "Telefon mówi w lewo. Rower jedzie w prawo."
     ]
    ]
   },
@@ -56,19 +56,15 @@
    "segs": [
     [
      "shout",
-     "Ola! Gdzie ty płyniesz?!"
+     "Ola! Dokąd płyniesz?!"
     ]
    ]
   },
   "8": {
    "segs": [
     [
-     "amused",
-     "Nie wiem. Kapitan dał mi kawę..."
-    ],
-    [
      "gentle",
-     "Brakuje mi ciebie."
+     "Nie wiem. Kapitan dał kawę... Brakuje mi ciebie."
     ]
    ]
   }

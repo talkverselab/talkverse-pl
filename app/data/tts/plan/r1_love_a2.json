@@ -8,7 +8,7 @@
    "segs": [
     [
      "shy",
-     "Moje pierogi. Pierwszy raz w życiu."
+     "Spójrz, moje pierogi. Pierwszy raz w życiu."
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "teasing",
-     "Serio? Ten jest jak serce."
+     "Serio? Ten wygląda jak serce."
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "excited",
-     "O rany. Dobre! Naprawdę dobre."
+     "O rany. Ale pyszne!"
     ]
    ]
   },
@@ -59,12 +59,8 @@
   "7": {
    "segs": [
     [
-     "teasing",
-     "Już wiem."
-    ],
-    [
      "gentle",
-     "Ten z sercem jest twój."
+     "Już wiem. Ten zrobiony sercem jest twój."
     ]
    ]
   }

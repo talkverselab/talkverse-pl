@@ -8,7 +8,7 @@
    "segs": [
     [
      "annoyed",
-     "Kubo, gdzie moje pierogi?"
+     "Ej Kuba, moje pierogi zniknęły."
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "stiff",
-     "Jakie pierogi?"
+     "Pierogi? Jakie znowu?"
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "annoyed",
-     "W lodówce. Te z kartką."
+     "Te w lodówce. Z kartką."
     ]
    ]
   },
@@ -32,15 +32,15 @@
    "segs": [
     [
      "stiff",
-     "Nie wiem. Może kot?"
+     "Nie wiem. Może kot je zjadł?"
     ]
    ]
   },
   "5": {
    "segs": [
     [
-     "tsukkomi",
-     "Nie mam kota, Kubo."
+     "annoyed",
+     "Nie mam kota."
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "annoyed",
-     "Kubo? Widzę, że czytasz."
+     "Ej, widzę, że to otworzyłeś."
     ]
    ]
   },
@@ -56,15 +56,15 @@
    "segs": [
     [
      "amused",
-     "Sorry. Ale wiesz co? Super pierogi."
+     "Sorry. Ale wiesz co? Były naprawdę dobre."
     ]
    ]
   },
   "8": {
    "segs": [
     [
-     "tsukkomi",
-     "Teraz ty robisz pierogi. Dużo pierogów."
+     "annoyed",
+     "No to teraz ty robisz. Dużo pierogów."
     ]
    ]
   }

@@ -8,7 +8,7 @@
    "segs": [
     [
      "cheerful",
-     "Kubo, co tam?"
+     "Hej, co tam u ciebie?"
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "stiff",
-     "Nic. Spoko."
+     "Spoko, nic ciekawego."
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "worried",
-     "Możesz mi teraz pomóc?"
+     "Słuchaj, możesz mi pomóc z kartonami?"
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "annoyed",
-     "Kubo? Jesteś?"
+     "Kuba, czytasz to w ogóle?"
     ]
    ]
   },
@@ -40,15 +40,23 @@
    "segs": [
     [
      "stiff",
-     "Mam pizzę."
+     "Zamówiłem pizzę."
     ]
-   ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "stiff",
+      "Zamówiłam pizzę."
+     ]
+    ]
+   }
   },
   "6": {
    "segs": [
     [
      "excited",
-     "Mogę! Już idę!"
+     "No mogę! Już idę!"
     ]
    ]
   }

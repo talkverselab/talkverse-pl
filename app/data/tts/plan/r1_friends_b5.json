@@ -9,7 +9,7 @@
    "segs": [
     [
      "cheerful",
-     "Masz! Truskawka prosto z działki."
+     "Bierz no, świeżutka truskawka prosto z krzaka."
     ]
    ]
   },
@@ -17,7 +17,7 @@
    "segs": [
     [
      "cheerful",
-     "Mmm! Słodka! Dziękuję!"
+     "Mmm, pyszna jest! Dziękuję bardzo, babciu."
     ]
    ]
   },
@@ -25,7 +25,7 @@
    "segs": [
     [
      "amused",
-     "Uważaj. Babcia nie przestanie."
+     "Ej, uważaj, babcia nie odpuści."
     ]
    ]
   },
@@ -33,7 +33,7 @@
    "segs": [
     [
      "gentle",
-     "No, jeszcze jedną truskawkę?"
+     "No, weź jeszcze truskawkę."
     ]
    ]
   },
@@ -41,7 +41,7 @@
    "segs": [
     [
      "cheerful",
-     "Nie, dziękuję. Mam dość!"
+     "Nie, dziękuję. Mam już dość!"
     ]
    ]
   },
@@ -49,22 +49,22 @@
    "segs": [
     [
      "shout",
-     "Dość? Mnie masz dość?!"
+     "Dość?! To mnie masz dość?!"
     ]
    ]
   },
   "7": {
    "segs": [
     [
-     "tsukkomi",
-     "O matko! Mówi się: najadłem się!"
+     "surprised",
+     "O matko! Powiedz: najadłem się!"
     ]
    ],
    "f": {
     "segs": [
      [
-      "tsukkomi",
-      "O matko! Mówi się: najadłam się!"
+      "surprised",
+      "O matko! Powiedz: najadłam się!"
      ]
     ]
    }
@@ -73,14 +73,14 @@
    "segs": [
     [
      "teasing",
-     "Najadłeś się? To teraz łopata. Tam."
+     "Najadłeś się? No to bierz łopatę i idź tam."
     ]
    ],
    "f": {
     "segs": [
      [
       "teasing",
-      "Najadłaś się? To teraz łopata. Tam."
+      "Najadłaś się? No to bierz łopatę i idź tam."
      ]
     ]
    }

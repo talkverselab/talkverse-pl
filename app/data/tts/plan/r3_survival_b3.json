@@ -9,7 +9,7 @@
    "segs": [
     [
      "cheerful",
-     "Cześć, Marek! Co tam? Jak zwykle, duża czarna."
+     "Hej Marek! Co tam? Dużą czarną jak zawsze."
     ]
    ]
   },
@@ -17,14 +17,14 @@
    "segs": [
     [
      "stiff",
-     "Dzień dobry. Co podać? Czy pan chce coś do kawy?"
+     "Dzień dobry. Co podać? Może coś do kawy?"
     ]
    ],
    "f": {
     "segs": [
      [
       "stiff",
-      "Dzień dobry. Co podać? Czy pani chce coś do kawy?"
+      "Dzień dobry. Co podać? Może coś do kawy?"
      ]
     ]
    }
@@ -33,14 +33,14 @@
    "segs": [
     [
      "surprised",
-     "Pan? Marek, co ty? Wczoraj graliśmy razem w karty."
+     "Pan? Marek, co ty? Wczoraj graliśmy w karty."
     ]
    ],
    "f": {
     "segs": [
      [
       "surprised",
-      "Pani? Marek, co ty? Wczoraj graliśmy razem w karty."
+      "Pani? Marek, co ty? Wczoraj graliśmy w karty."
      ]
     ]
    }
@@ -49,7 +49,7 @@
    "segs": [
     [
      "worried",
-     "Cicho. Szefowa stoi za mną. W pracy nie mówię do klientów po imieniu."
+     "Cicho. Szefowa stoi z tyłu. W pracy nie mówię na ty."
     ]
    ]
   },
@@ -57,14 +57,14 @@
    "segs": [
     [
      "amused",
-     "Aha. Rozumiem. To ja też będę oficjalny."
+     "Aha. To ja też będę mówił pan."
     ]
    ],
    "f": {
     "segs": [
      [
       "amused",
-      "Aha. Rozumiem. To ja też będę oficjalna."
+      "Aha. To ja też będę mówiła pani."
      ]
     ]
    }
@@ -73,7 +73,7 @@
    "segs": [
     [
      "polite",
-     "Poproszę dużą czarną kawę i ten sernik."
+     "Poproszę dużą czarną kawę i sernik."
     ]
    ]
   },
@@ -89,14 +89,14 @@
    "segs": [
     [
      "polite",
-     "Tak. Ile pan kosztuje?"
+     "Tak. A ile pan bierze?"
     ]
    ],
    "f": {
     "segs": [
      [
       "polite",
-      "Tak. Ile pan kosztuje?"
+      "Tak. A ile pan bierze?"
      ]
     ]
    }
@@ -113,7 +113,7 @@
    "segs": [
     [
      "amused",
-     "Marek nie jest na sprzedaż. Ale sernik kosztuje dwanaście złotych."
+     "Marek nie jest na sprzedaż. Sernik kosztuje dwanaście złotych."
     ]
    ]
   },
@@ -137,7 +137,7 @@
    "segs": [
     [
      "teasing",
-     "Szkoda. Mamy dużo klientek, które pytają o to samo."
+     "Szkoda. Dużo klientek o to samo pyta."
     ]
    ]
   },
@@ -145,7 +145,7 @@
    "segs": [
     [
      "shy",
-     "Pani kierownik, proszę..."
+     "Pani szefowo, proszę..."
     ]
    ]
   },
@@ -153,9 +153,17 @@
    "segs": [
     [
      "cheerful",
-     "Dobra, Marek, możesz mówić do kolegi po imieniu. Tylko nie sprzedawaj się za tanio."
+     "Dobra Marek, do kolegi możesz mówić po imieniu. Tylko nie sprzedawaj się tanio."
     ]
-   ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "cheerful",
+      "Dobra Marek, do koleżanki możesz mówić po imieniu. Tylko nie sprzedawaj się tanio."
+     ]
+    ]
+   }
   },
   "15": {
    "segs": [

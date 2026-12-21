@@ -8,14 +8,14 @@
    "segs": [
     [
      "cheerful",
-     "Hej! Gotowy? Tam jest zimno."
+     "Hej! Gotowy na górę? Tam będzie mróz."
     ]
    ],
    "f": {
     "segs": [
      [
       "cheerful",
-      "Hej! Gotowa? Tam jest zimno."
+      "Hej! Gotowa na górę? Tam będzie mróz."
      ]
     ]
    }
@@ -24,14 +24,14 @@
    "segs": [
     [
      "excited",
-     "Gotowy! Mam wszystko."
+     "Gotowy! Mam wszystko w torbie."
     ]
    ],
    "f": {
     "segs": [
      [
       "excited",
-      "Gotowa! Mam wszystko."
+      "Gotowa! Mam wszystko w torbie."
      ]
     ]
    }
@@ -40,7 +40,7 @@
    "segs": [
     [
      "teasing",
-     "Pamiętasz? Coś ciepłego."
+     "Pamiętasz? Coś ciepłego wziąć."
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "cheerful",
-     "Jasne! Pamiętam. Jest tutaj."
+     "Jasne, pamiętam. O, mam tutaj."
     ]
    ]
   },
@@ -56,7 +56,7 @@
    "segs": [
     [
      "surprised",
-     "A gdzie twoja kurtka?"
+     "A gdzie twoja kurtka? Nie widzę."
     ]
    ]
   },
@@ -64,15 +64,23 @@
    "segs": [
     [
      "cheerful",
-     "Kurtka? Nie mam kurtki. Ale mam to!"
+     "Kurtki nie wziąłem. Ale mam coś lepszego!"
     ]
-   ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "cheerful",
+      "Kurtki nie wzięłam. Ale mam coś lepszego!"
+     ]
+    ]
+   }
   },
   "7": {
    "segs": [
     [
      "excited",
-     "Proszę. Coś ciepłego. Pomidorowa!"
+     "Proszę. Coś ciepłego. Zupa pomidorowa!"
     ]
    ]
   },
@@ -80,7 +88,7 @@
    "segs": [
     [
      "surprised",
-     "Co to jest?!"
+     "Co to w ogóle jest?!"
     ]
    ]
   },
@@ -88,14 +96,14 @@
    "segs": [
     [
      "flustered",
-     "No, coś ciepłego, prawda?"
+     "No coś ciepłego, prawda?"
     ]
    ]
   },
   "10": {
    "segs": [
     [
-     "tsukkomi",
+     "annoyed",
      "Coś ciepłego na siebie! Nie do jedzenia!"
     ]
    ]
@@ -104,7 +112,7 @@
    "segs": [
     [
      "amused",
-     "...Daj. Ja też chcę."
+     "...No daj. Też chcę spróbować."
     ]
    ]
   },
@@ -112,7 +120,7 @@
    "segs": [
     [
      "shout",
-     "Kubo! To dla mnie!"
+     "Kubo! To moja zupa!"
     ]
    ]
   }

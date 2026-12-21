@@ -9,14 +9,14 @@
    "segs": [
     [
      "stiff",
-     "Dobry wieczór, panowie. Mamy problem."
+     "Hej, chłopaki. Coś nie tak."
     ]
    ],
    "f": {
     "segs": [
      [
       "stiff",
-      "Dobry wieczór, proszę państwa. Mamy problem."
+      "Dobry wieczór. Coś nie w porządku."
      ]
     ]
    }
@@ -25,7 +25,7 @@
    "segs": [
     [
      "worried",
-     "Dobry wieczór. Co się stało? Znowu woda?"
+     "Dobry wieczór. Co tym razem? Znowu woda?"
     ]
    ]
   },
@@ -33,7 +33,7 @@
    "segs": [
     [
      "stiff",
-     "Nie. Ktoś u państwa śpiewa w nocy. O drugiej, o trzeciej."
+     "Nie woda. Ktoś u was śpiewa w nocy. O drugiej, o trzeciej."
     ]
    ]
   },
@@ -41,7 +41,7 @@
    "segs": [
     [
      "surprised",
-     "My? Śpiewamy? Panie Jerzy, my w nocy śpimy jak dzieci."
+     "My śpiewamy? No nie, panie Jerzy, my śpimy jak zabici."
     ]
    ]
   },
@@ -49,7 +49,7 @@
    "segs": [
     [
      "stiff",
-     "Słyszę przez ścianę. Piękny głos. Stare piosenki."
+     "Przez ścianę słychać. Głos piękny, stare piosenki."
     ]
    ]
   },
@@ -57,15 +57,15 @@
    "segs": [
     [
      "polite",
-     "To nie my. Ja śpiewam tylko pod prysznicem, a Kuba w ogóle nie umie."
+     "To nie my. Śpiewam tylko pod prysznicem, Kuba wcale nie umie."
     ]
    ]
   },
   "7": {
    "segs": [
     [
-     "tsukkomi",
-     "Dzięki. Ale to prawda."
+     "amused",
+     "Dzięki. Ale to fakt."
     ]
    ]
   },
@@ -73,7 +73,7 @@
    "segs": [
     [
      "teasing",
-     "To kto? Może macie tu kogoś? Dziewczynę?"
+     "No to kto? Macie tu kogoś? Dziewczynę?"
     ]
    ]
   },
@@ -81,7 +81,7 @@
    "segs": [
     [
      "flustered",
-     "Nikogo nie mamy! Proszę wejść i zobaczyć."
+     "Nikogo nie mamy! Niech pan wejdzie i zobaczy."
     ]
    ]
   },
@@ -89,7 +89,7 @@
    "segs": [
     [
      "surprised",
-     "Czekajcie... słyszycie? Teraz ktoś śpiewa."
+     "Czekaj... słyszy pan? Ktoś właśnie śpiewa."
     ]
    ]
   },
@@ -97,7 +97,7 @@
    "segs": [
     [
      "surprised",
-     "To z góry. To pani Zofia!"
+     "To z góry. Pani Zofia!"
     ]
    ]
   },
@@ -117,7 +117,7 @@
    "segs": [
     [
      "teasing",
-     "Panie Jerzy, co z twarzą? Czerwona jak burak."
+     "Panie Jerzy, co panu? Jest pan czerwony jak burak."
     ]
    ]
   },
@@ -125,7 +125,7 @@
    "segs": [
     [
      "shy",
-     "Cicho. Można u państwa posiedzieć? Tylko jedną piosenkę."
+     "Cicho. Mogę u was posiedzieć? Tylko jedną piosenkę."
     ]
    ]
   },
@@ -133,7 +133,7 @@
    "segs": [
     [
      "amused",
-     "Dobra. Ale o czwartej śpiewamy wszyscy razem."
+     "No dobra, panie Jerzy. Ale o czwartej wszyscy śpiewamy razem."
     ]
    ]
   }

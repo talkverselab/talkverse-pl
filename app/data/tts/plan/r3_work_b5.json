@@ -9,15 +9,15 @@
    "segs": [
     [
      "worried",
-     "Słuchaj, mam złą wiadomość. Szef dzisiaj ma ważne spotkanie ze wszystkimi."
+     "Słuchaj, ej, coś jest nie tak. Szef właśnie zapowiedział ważne spotkanie dla całego zespołu."
     ]
    ]
   },
   "2": {
    "segs": [
     [
-     "tsukkomi",
-     "No i co? Mamy spotkania co tydzień."
+     "neutral",
+     "No i co? Spotkania to u nas codzienność."
     ]
    ]
   },
@@ -25,7 +25,7 @@
    "segs": [
     [
      "worried",
-     "Ale tym razem to cały dzień. I był u dyrektora. Dwa razy."
+     "No ale tym razem na cały dzień. I dwa razy był u dyrektora w tym tygodniu."
     ]
    ]
   },
@@ -33,7 +33,7 @@
    "segs": [
     [
      "worried",
-     "Myślisz, że będą zwolnienia?"
+     "Myślisz, że szykują zwolnienia?"
     ]
    ]
   },
@@ -41,7 +41,7 @@
    "segs": [
     [
      "stiff",
-     "Ja nie myślę. Ja wiem. Ja zawsze wiem."
+     "Nie myślę, wiem na pewno. Zawsze mam rację."
     ]
    ]
   },
@@ -49,7 +49,7 @@
    "segs": [
     [
      "stiff",
-     "Dzień dobry Państwu. Proszę wszystkich do sali. Mamy ważną sprawę."
+     "Dzień dobry Państwu. Proszę wszystkich do sali. Jest ważna sprawa."
     ]
    ]
   },
@@ -57,14 +57,14 @@
    "segs": [
     [
      "sad",
-     "Magdo, ja dopiero znalazłem mieszkanie..."
+     "Magdo, dopiero co znalazłem mieszkanie..."
     ]
    ],
    "f": {
     "segs": [
      [
       "sad",
-      "Magdo, ja dopiero znalazłam mieszkanie..."
+      "Magdo, dopiero co znalazłam mieszkanie..."
      ]
     ]
    }
@@ -73,7 +73,7 @@
    "segs": [
     [
      "gentle",
-     "Spokojnie. Jak nas zwolnią, otworzymy razem budkę z zapiekankami."
+     "Spoko, weź spokojnie. Jak nas zwolnią, otworzymy razem budkę z zapiekankami."
     ]
    ]
   },
@@ -81,7 +81,7 @@
    "segs": [
     [
      "stiff",
-     "Proszę Państwa, od jutra nie będzie mnie w pracy."
+     "Proszę Państwa, od jutra nie będzie mnie w biurze."
     ]
    ]
   },
@@ -89,7 +89,7 @@
    "segs": [
     [
      "surprised",
-     "Widzisz? Szefa zwalniają pierwszego!"
+     "No proszę, szefa zwalniają na samym początku!"
     ]
    ]
   },
@@ -97,19 +97,15 @@
    "segs": [
     [
      "worried",
-     "Panie Krzysztofie, czy wszystko w porządku?"
+     "Panie Krzysztofie, wszystko w porządku?"
     ]
    ]
   },
   "12": {
    "segs": [
     [
-     "stiff",
-     "Wszystko w porządku."
-    ],
-    [
-     "gentle",
-     "Zostanę dziadkiem. Biorę dwa tygodnie urlopu. Pierwszy raz od dwunastu lat."
+     "neutral",
+     "Wszystko w porządku. Zostaję dziadkiem. Biorę dwa tygodnie urlopu – pierwszy raz od dwunastu lat."
     ]
    ]
   },
@@ -117,7 +113,7 @@
    "segs": [
     [
      "excited",
-     "Gratulacje! To wspaniała wiadomość!"
+     "Gratulacje! To fantastyczna wiadomość!"
     ]
    ]
   },
@@ -125,7 +121,7 @@
    "segs": [
     [
      "amused",
-     "Dziękuję. Dyrektor ma pięcioro wnuków. Dawał mi rady."
+     "Dziękuję. Dyrektor ma pięcioro wnuków i podzielił się radami."
     ]
    ]
   },
@@ -141,7 +137,7 @@
    "segs": [
     [
      "teasing",
-     "Szkoda. Budka z zapiekankami to był dobry plan."
+     "Ech, szkoda. Budka z zapiekankami to był całkiem dobry pomysł."
     ]
    ]
   }

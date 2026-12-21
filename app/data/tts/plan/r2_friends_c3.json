@@ -8,7 +8,7 @@
    "segs": [
     [
      "gentle",
-     "Śpisz?"
+     "Hej, nie śpisz jeszcze?"
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "worried",
-     "Nie. Mam egzamin. Nic nie wiem."
+     "Nie. Jutro egzamin i nic nie kumam."
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "gentle",
-     "Ja też nie. Mam to samo."
+     "Ja też nie. Mam dokładnie to samo."
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "sad",
-     "Myślę, że nie dam rady."
+     "Kurczę, chyba nie dam rady."
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "gentle",
-     "Dasz radę. Co jeszcze zostało?"
+     "Dasz radę, serio. Co jeszcze zostało?"
     ]
    ]
   },
@@ -48,14 +48,14 @@
    "segs": [
     [
      "sad",
-     "Wszystko. I jestem głodny. Chcę zapiekankę."
+     "Wszystko. I jestem głodny, zjadłbym zapiekankę."
     ]
    ],
    "f": {
     "segs": [
      [
       "sad",
-      "Wszystko. I jestem głodna. Chcę zapiekankę."
+      "Wszystko. I jestem głodna, zjadłabym zapiekankę."
      ]
     ]
    }
@@ -64,7 +64,7 @@
    "segs": [
     [
      "teasing",
-     "Czekaj. Daj mi chwilę."
+     "Czekaj no. Daj mi chwilę."
     ]
    ]
   },
@@ -72,7 +72,7 @@
    "segs": [
     [
      "worried",
-     "Kasiu? Gdzie jesteś?"
+     "Kasiu? Gdzie ty jesteś?"
     ]
    ]
   },
@@ -80,7 +80,7 @@
    "segs": [
     [
      "gentle",
-     "Patrz przez okno."
+     "Spójrz przez okno."
     ]
    ]
   },
@@ -88,7 +88,7 @@
    "segs": [
     [
      "surprised",
-     "Co?! Ty tu jesteś?"
+     "Co?! Ty naprawdę tu jesteś?"
     ]
    ]
   },
@@ -96,7 +96,7 @@
    "segs": [
     [
      "teasing",
-     "Zapiekanka dla ciebie. I druga też dla ciebie."
+     "Zapiekanka dla ciebie. I jeszcze jedna."
     ]
    ]
   },
@@ -104,7 +104,7 @@
    "segs": [
     [
      "shy",
-     "Kasiu... kocham cię. Naprawdę."
+     "Kasiu... kocham cię. Serio, jesteś najlepsza."
     ]
    ]
   }

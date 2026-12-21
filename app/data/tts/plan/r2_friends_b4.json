@@ -8,7 +8,7 @@
    "segs": [
     [
      "cheerful",
-     "Witaj na działce! Tu nie ma internetu."
+     "No weź, wchodź! Na działce dziadka zero internetu."
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "surprised",
-     "Serio? Nic? To co się tu robi?"
+     "Serio? W ogóle nic? To jak się tu w ogóle funkcjonuje?"
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "teasing",
-     "Najpierw pracujesz. Potem leżysz pod drzewem."
+     "Najpierw się tu coś robi w ziemi, a potem leżysz pod drzewem."
     ]
    ]
   },
@@ -32,19 +32,15 @@
    "segs": [
     [
      "cheerful",
-     "Dobra. Co mam robić?"
+     "Dobra. To co ja mam konkretnie robić?"
     ]
    ]
   },
   "5": {
    "segs": [
     [
-     "cheerful",
-     "Wyrwij to zielone."
-    ],
-    [
-     "shout",
-     "Nie, nie to! To marchewka!"
+     "neutral",
+     "Wyrywaj tamte zielone. Czekaj, nie te! To marchewka, zostaw!"
     ]
    ]
   },
@@ -60,7 +56,7 @@
    "segs": [
     [
      "amused",
-     "Spoko. Dziadek kocha tę działkę, ale też tak zaczynał."
+     "Spoko. Dziadek kocha tę działkę, ale na działce też kiedyś tak zaczynał."
     ]
    ]
   },
@@ -68,7 +64,7 @@
    "segs": [
     [
      "surprised",
-     "A to? Tu jest kartka z moim imieniem."
+     "Ej, a to co? Tutaj jest karteczka z moim imieniem."
     ]
    ]
   },
@@ -76,7 +72,7 @@
    "segs": [
     [
      "stiff",
-     "To nic. Nie patrz tam."
+     "To nic takiego. Nie patrz tam."
     ]
    ]
   },
@@ -84,7 +80,7 @@
    "segs": [
     [
      "teasing",
-     "Kasiu. Co tu rośnie?"
+     "Kasiu, no powiedz, co tam rośnie?"
     ]
    ]
   },
@@ -92,14 +88,14 @@
    "segs": [
     [
      "shy",
-     "Truskawki. Dla ciebie. Żebyś miał tu coś swojego."
+     "Truskawki. Posadziłam je dla ciebie. Żebyś miał tu coś swojego."
     ]
    ],
    "f": {
     "segs": [
      [
       "shy",
-      "Truskawki. Dla ciebie. Żebyś miała tu coś swojego."
+      "Truskawki. Posadziłam je dla ciebie. Żebyś miała tu coś swojego."
      ]
     ]
    }
@@ -108,7 +104,7 @@
    "segs": [
     [
      "teasing",
-     "Tylko ich nie wyrywaj, dobra?"
+     "Tylko nie wyrywaj ich przypadkiem, dobra?"
     ]
    ]
   }

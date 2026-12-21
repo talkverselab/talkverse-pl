@@ -10,7 +10,7 @@
    "segs": [
     [
      "cheerful",
-     "Pamiętasz? Dzisiaj imieniny babci. Masz kwiaty?"
+     "Pamiętasz o imieninach babci? Kwiaty masz?"
     ]
    ]
   },
@@ -18,14 +18,14 @@
    "segs": [
     [
      "amused",
-     "Mam. Pięć róż, nie cztery. Nauczyłem się."
+     "Mam. Pięć róż, nie cztery. Nauczyłem się w kwiaciarni."
     ]
    ],
    "f": {
     "segs": [
      [
       "amused",
-      "Mam. Pięć róż, nie cztery. Nauczyłam się."
+      "Mam. Pięć róż, nie cztery. Nauczyłam się w kwiaciarni."
      ]
     ]
    }
@@ -34,7 +34,7 @@
    "segs": [
     [
      "cheerful",
-     "Dziecko, wejdź, wejdź! Jakie piękne róże!"
+     "Wejdź, dziecko! Jakie piękne róże!"
     ]
    ]
   },
@@ -42,7 +42,7 @@
    "segs": [
     [
      "polite",
-     "Wszystkiego najlepszego z okazji imienin! To dla pani."
+     "Wszystkiego najlepszego z okazji imienin! Dla pani."
     ]
    ]
   },
@@ -50,7 +50,7 @@
    "segs": [
     [
      "gentle",
-     "Dziękuję, kochanie. Siadaj, zaraz będzie tort."
+     "Dziękuję, skarbie. Siadaj, tort już idzie."
     ]
    ]
   },
@@ -58,7 +58,7 @@
    "segs": [
     [
      "excited",
-     "Zosiu, sto lat! O, róże! Dla mnie? Ja też jestem Zofia!"
+     "Zosiu, sto lat! O, róże! Dla mnie też? Ja Zofia!"
     ]
    ]
   },
@@ -66,7 +66,7 @@
    "segs": [
     [
      "amused",
-     "To ciocia Zofia. U nas w rodzinie są trzy Zofie."
+     "To ciocia. U nas są trzy Zofie."
     ]
    ]
   },
@@ -74,7 +74,7 @@
    "segs": [
     [
      "surprised",
-     "Trzy? I wszystkie mają dzisiaj imieniny?"
+     "Trzy? Wszystkie mają dzisiaj imieniny?"
     ]
    ]
   },
@@ -82,7 +82,7 @@
    "segs": [
     [
      "teasing",
-     "Wszystkie. I jeszcze sąsiadka z dołu. I jej córka."
+     "Tak. I sąsiadka, i jej córka."
     ]
    ]
   },
@@ -90,7 +90,7 @@
    "segs": [
     [
      "cheerful",
-     "Już są! Zofie, chodźcie, śpiewamy sto lat!"
+     "Są! Zofie, chodźcie, śpiewamy sto lat!"
     ]
    ]
   },
@@ -98,22 +98,22 @@
    "segs": [
     [
      "surprised",
-     "Ej, patrz! Każda Zofia bierze jedną różę!"
+     "Ej, patrz! Każda bierze jedną różę!"
     ]
    ]
   },
   "12": {
    "segs": [
     [
-     "tsukkomi",
-     "Dobrze, że kupiłem pięć, a nie cztery."
+     "amused",
+     "Dobrze, że kupiłem pięć, nie cztery."
     ]
    ],
    "f": {
     "segs": [
      [
-      "tsukkomi",
-      "Dobrze, że kupiłam pięć, a nie cztery."
+      "amused",
+      "Dobrze, że kupiłam pięć, nie cztery."
      ]
     ]
    }
@@ -122,14 +122,14 @@
    "segs": [
     [
      "excited",
-     "A teraz gość! Niech gość zaśpiewa sto lat po polsku. Sam!"
+     "Teraz gość! Niech gość zaśpiewa sto lat po polsku. Sam!"
     ]
    ],
    "f": {
     "segs": [
      [
       "excited",
-      "A teraz gość! Niech pani zaśpiewa sto lat po polsku. Sama!"
+      "Teraz gość! Niech pani zaśpiewa sto lat po polsku. Sama!"
      ]
     ]
    }
@@ -154,7 +154,7 @@
    "segs": [
     [
      "gentle",
-     "Śpiewaj, dziecko. Zofie są cierpliwe."
+     "Śpiewaj, dziecko. Zofie cierpliwe."
     ]
    ]
   }

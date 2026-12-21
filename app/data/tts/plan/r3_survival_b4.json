@@ -9,7 +9,7 @@
    "segs": [
     [
      "sad",
-     "Dzień dobry. Mam katar i boli mnie gardło. Kuba też."
+     "Dzień dobry. Katar mnie męczy od rana, a gardło boli niemiłosiernie. Kuba też padł."
     ]
    ]
   },
@@ -17,7 +17,7 @@
    "segs": [
     [
      "sad",
-     "Ja mam gorzej. Ja chyba już nie żyję."
+     "Ja mam gorzej. Serio, chyba już nie żyję."
     ]
    ]
   },
@@ -25,7 +25,7 @@
    "segs": [
     [
      "polite",
-     "Rozumiem. Od kiedy państwo są chorzy?"
+     "Rozumiem. Od kiedy państwo chorujecie?"
     ]
    ]
   },
@@ -33,7 +33,7 @@
    "segs": [
     [
      "polite",
-     "Ja od tygodnia, Kuba od trzech dni. Mieszkamy razem."
+     "Ja od tygodnia, Kuba od trzech dni. Mieszkamy razem w tym bloku."
     ]
    ]
   },
@@ -41,7 +41,7 @@
    "segs": [
     [
      "polite",
-     "Proszę ten syrop, dwa razy dziennie. I dużo herbaty."
+     "Proszę ten syrop, dwa razy dziennie. I dużo herbaty pijcie."
     ]
    ]
   },
@@ -49,7 +49,7 @@
    "segs": [
     [
      "worried",
-     "A coś lepszego? Żebym jutro był zdrowy?"
+     "A coś mocniejszego? Żebym jutro wstał jak nowy?"
     ]
    ]
   },
@@ -57,14 +57,14 @@
    "segs": [
     [
      "amused",
-     "Jutro? Nie ma takiego leku. A pan niech już nie śpiewa pod prysznicem w nocy. Gardło musi odpocząć."
+     "Jutro? Nie ma czarodziejskiego leku. A pan niech przestanie śpiewać pod prysznicem w nocy. Gardło musi odpocząć."
     ]
    ],
    "f": {
     "segs": [
      [
       "amused",
-      "Jutro? Nie ma takiego leku. A pani niech już nie śpiewa pod prysznicem w nocy. Gardło musi odpocząć."
+      "Jutro? Nie ma czarodziejskiego leku. A pani niech przestanie śpiewać pod prysznicem w nocy. Gardło musi odpocząć."
      ]
     ]
    }
@@ -73,15 +73,15 @@
    "segs": [
     [
      "surprised",
-     "Słucham? Skąd pani wie, że śpiewam?"
+     "Słucham? Skąd pani wie, że śpiewam pod prysznicem?"
     ]
    ]
   },
   "9": {
    "segs": [
     [
-     "tsukkomi",
-     "Wszyscy wiedzą. Cały dom wie."
+     "teasing",
+     "Wszyscy wiedzą. Cały blok wie."
     ]
    ]
   },
@@ -97,7 +97,7 @@
    "segs": [
     [
      "flustered",
-     "Wszystko słychać? Przez ścianę?"
+     "Kurczę, wszystko słychać? Przez ścianę?"
     ]
    ]
   },
@@ -105,7 +105,7 @@
    "segs": [
     [
      "teasing",
-     "Wszystko. Wiem też, kto zjadł jego sernik."
+     "Wszystko. Wiem też, kto śpiewa pod prysznicem i kto zjadł jego sernik."
     ]
    ]
   },
@@ -128,7 +128,7 @@
   "15": {
    "segs": [
     [
-     "tsukkomi",
+     "amused",
      "Kartą. I poproszę jeszcze jeden syrop. Dla Kuby, na kłamstwa."
     ]
    ]

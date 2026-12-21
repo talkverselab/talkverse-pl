@@ -8,7 +8,7 @@
    "segs": [
     [
      "excited",
-     "Masz! Ciasteczko z wróżbą. Otwórz!"
+     "Masz ciasteczko. W środku wróżba. Otwórz no!"
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "teasing",
-     "Ciekawe kto. A w moim ciasteczku nic!"
+     "Ciekawe kto. W moim ciasteczku pusto!"
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "surprised",
-     "Czekaj... to jest pisane ręcznie."
+     "Czekaj, to ktoś ręcznie napisał."
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "stiff",
-     "Serio? Pokaż. Hm, ładne litery."
+     "Serio? Daj zobaczę. Hm, ładne pismo."
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "teasing",
-     "Ola. Kto to napisał?"
+     "Ola, kto to napisał?"
     ]
    ]
   },
@@ -56,7 +56,7 @@
    "segs": [
     [
      "shy",
-     "Nie wiem. Ktoś... blisko ciebie."
+     "Nie wiem kto. Ktoś blisko ciebie..."
     ]
    ]
   },

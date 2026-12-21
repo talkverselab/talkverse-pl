@@ -8,7 +8,7 @@
    "segs": [
     [
      "cheerful",
-     "Słuchaj, robię teraz pierogi. Chcesz?"
+     "Słuchaj, akurat robię pierogi na kolację. Zjesz?"
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "excited",
-     "Jasne! Dużo robisz?"
+     "Jasne! A ile ich robisz?"
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "gentle",
-     "Nie, trochę. Dla ciebie i dla mnie."
+     "Mało, serio. Tylko dla ciebie i dla mnie."
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "surprised",
-     "Kubo? Co tu się stało?"
+     "Kuba, co tu się dzieje?"
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "teasing",
-     "No dobra. Ile jest pierogów?"
+     "No dobra. Ile ich jest?"
     ]
    ]
   },
@@ -56,15 +56,15 @@
    "segs": [
     [
      "excited",
-     "Nie wiem. Cały dom już tu idzie. Z dziećmi."
+     "Nie wiem. Cała klatka już schodzi. Z dziećmi."
     ]
    ]
   },
   "8": {
    "segs": [
     [
-     "tsukkomi",
-     "To jest trochę?!"
+     "shout",
+     "To ma być trochę?!"
     ]
    ]
   }

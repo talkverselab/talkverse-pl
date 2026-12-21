@@ -8,7 +8,7 @@
    "segs": [
     [
      "annoyed",
-     "Kasia, ktoś kradnie moje skarpetki!"
+     "Kasia, ktoś mi ciągle zabiera te skarpetki!"
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "surprised",
-     "Co? Skąd?"
+     "Co? Skąd znikały?"
     ]
    ]
   },
@@ -24,14 +24,14 @@
    "segs": [
     [
      "annoyed",
-     "Z pralni. Wczoraj miałem dużo skarpetek. Dziś nic!"
+     "Z pralni. Wczoraj miałem sporo skarpetek na suszarce. Dziś nie ma ani jednej!"
     ]
    ],
    "f": {
     "segs": [
      [
       "annoyed",
-      "Z pralni. Wczoraj miałam dużo skarpetek. Dziś nic!"
+      "Z pralni. Wczoraj miałam sporo skarpetek na suszarce. Dziś nie ma ani jednej!"
      ]
     ]
    }
@@ -40,7 +40,7 @@
    "segs": [
     [
      "teasing",
-     "Może sąsiad? On wszystko wie."
+     "Może sąsiad z dołu? On wszystko wie."
     ]
    ]
   },
@@ -48,14 +48,14 @@
    "segs": [
     [
      "worried",
-     "Pytałem. Nic nie wie. Kolorowe, w kropki..."
+     "Pytałem go. Nic nie wie. Kolorowe, w kropki były..."
     ]
    ],
    "f": {
     "segs": [
      [
       "worried",
-      "Pytałam. Nic nie wie. Kolorowe, w kropki..."
+      "Pytałam go. Nic nie wie. Kolorowe, w kropki były..."
      ]
     ]
    }

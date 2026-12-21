@@ -8,7 +8,7 @@
    "segs": [
     [
      "teasing",
-     "Hej. Wyglądasz tak sobie. Co jest?"
+     "Ej, wyglądasz tak sobie. Co się dzieje?"
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "worried",
-     "Nic nie wiem. Nic!"
+     "Nic, naprawdę nic nie wiem!"
     ]
    ]
   },
@@ -24,14 +24,14 @@
    "segs": [
     [
      "gentle",
-     "Spoko, dasz radę. Byłeś w domu?"
+     "Spoko, dasz radę. Cały dzień byłeś w domu?"
     ]
    ],
    "f": {
     "segs": [
      [
       "gentle",
-      "Spoko, dasz radę. Byłaś w domu?"
+      "Spoko, dasz radę. Cały dzień byłaś w domu?"
      ]
     ]
    }
@@ -40,14 +40,14 @@
    "segs": [
     [
      "neutral",
-     "Tak. Byłem w domu cały dzień."
+     "Tak, byłem w domu cały dzień."
     ]
    ],
    "f": {
     "segs": [
      [
       "neutral",
-      "Tak. Byłam w domu cały dzień."
+      "Tak, byłam w domu cały dzień."
      ]
     ]
    }
@@ -56,7 +56,7 @@
    "segs": [
     [
      "cheerful",
-     "I co tam w domu?"
+     "No i co tam robiłeś?"
     ]
    ]
   },
@@ -64,14 +64,14 @@
    "segs": [
     [
      "excited",
-     "Bardzo dużo piłem!"
+     "Kurczę, mega dużo piłem!"
     ]
    ],
    "f": {
     "segs": [
      [
       "excited",
-      "Bardzo dużo piłam!"
+      "Kurczę, mega dużo piłam!"
      ]
     ]
    }
@@ -95,15 +95,15 @@
   "8": {
    "segs": [
     [
-     "tsukkomi",
-     "Nie! Nie piłem! Pisałem!"
+     "flustered",
+     "Nie! Nie piłem, pisałem!"
     ]
    ],
    "f": {
     "segs": [
      [
-      "tsukkomi",
-      "Nie! Nie piłam! Pisałam!"
+      "flustered",
+      "Nie! Nie piłam, pisałam!"
      ]
     ]
    }

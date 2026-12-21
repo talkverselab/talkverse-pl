@@ -8,7 +8,7 @@
    "segs": [
     [
      "cheerful",
-     "Hej! Wiesz co? Mam imieniny."
+     "No, wiesz co? Mam dzisiaj imieniny."
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "excited",
-     "Naprawdę? Wszystkiego najlepszego!"
+     "Naprawdę? No, wszystkiego najlepszego!"
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "cheerful",
-     "Dzięki! Masz czas? Chodź do mnie."
+     "Dzięki! No to wpadnij do mnie."
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "cheerful",
-     "Jasne! A kto jeszcze będzie?"
+     "Jasne! A kto jeszcze wpadnie?"
     ]
    ]
   },
@@ -48,15 +48,15 @@
    "segs": [
     [
      "excited",
-     "Super! To ile masz teraz lat?"
+     "Super! No to ile masz lat?"
     ]
    ]
   },
   "7": {
    "segs": [
     [
-     "tsukkomi",
-     "Nie mam urodzin! Mam imieniny!"
+     "annoyed",
+     "Kurczę, nie mam urodzin! Mam imieniny!"
     ]
    ]
   },
@@ -64,7 +64,7 @@
    "segs": [
     [
      "flustered",
-     "To... ile lat ma twoje imię?"
+     "No to... ile lat ma w ogóle twoje imię?"
     ]
    ]
   }

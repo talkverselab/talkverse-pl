@@ -8,7 +8,7 @@
    "segs": [
     [
      "excited",
-     "Słuchaj! Mam match!"
+     "Słuchaj, wreszcie mam matcha!"
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "excited",
-     "Serio? Kto to?"
+     "Serio? A kto tam?"
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "amused",
-     "Nie wiem. Na zdjęciu tylko pierogi."
+     "Nie wiem. Na fotce same pierogi."
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "teasing",
-     "Pierogi? Już go lubię."
+     "Pierogi? Kurczę, już mi się podoba."
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "cheerful",
-     "Mówi, że wie wszystko o pierogach."
+     "Pisze, że zna się na pierogach jak mało kto."
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "teasing",
-     "Czekaj. Mówi dużo spoko?"
+     "Czekaj. Dużo u niego \"spoko\"?"
     ]
    ]
   },
@@ -56,7 +56,7 @@
    "segs": [
     [
      "surprised",
-     "Tak, cały czas! Czemu?"
+     "Tak, non stop! Czemu pytasz?"
     ]
    ]
   },
@@ -64,7 +64,7 @@
    "segs": [
     [
      "worried",
-     "Kasiu... kto to jest? Tak naprawdę?"
+     "Kasiu... a kto to naprawdę?"
     ]
    ]
   },
@@ -72,15 +72,15 @@
    "segs": [
     [
      "stiff",
-     "Jakub. A co?"
+     "Jakub. No i co?"
     ]
    ]
   },
   "10": {
    "segs": [
     [
-     "tsukkomi",
-     "Kasiu. To jest nasz Kuba."
+     "surprised",
+     "Kasiu. To nasz Kuba."
     ]
    ]
   },
@@ -96,7 +96,7 @@
    "segs": [
     [
      "flustered",
-     "I co teraz? Już dałam Kubie serce."
+     "I co teraz? Już dałam serce Kubie."
     ]
    ]
   }

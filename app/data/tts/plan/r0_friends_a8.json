@@ -9,15 +9,15 @@
    "segs": [
     [
      "excited",
-     "Patrz, to mój pies!"
+     "Patrz! To mój nowy pies."
     ]
    ]
   },
   "2": {
    "segs": [
     [
-     "excited",
-     "Ale fajny! Jak ma na imię?"
+     "cheerful",
+     "O, fajny! Jak ma na imię?"
     ]
    ]
   },
@@ -33,7 +33,7 @@
    "segs": [
     [
      "cheerful",
-     "Marek! Chodź tu, Marek!"
+     "Marek! Chodź tu!"
     ]
    ]
   },
@@ -41,7 +41,7 @@
    "segs": [
     [
      "surprised",
-     "Tak? Co? Coś chcesz?"
+     "Tak? Co jest?"
     ]
    ]
   },
@@ -49,7 +49,7 @@
    "segs": [
     [
      "flustered",
-     "Nie! Mówię do psa!"
+     "Nie, do psa mówię!"
     ]
    ]
   }

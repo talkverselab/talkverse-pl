@@ -9,7 +9,7 @@
    "segs": [
     [
      "stiff",
-     "Dzień dobry, kontrola biletów. Bilety proszę."
+     "Dzień dobry, kontrola biletów. Proszę pokazać bilety."
     ]
    ]
   },
@@ -17,7 +17,7 @@
    "segs": [
     [
      "worried",
-     "O matko, kanar. Masz bilet?"
+     "O matko, kanar idzie. Masz w ogóle bilet?"
     ]
    ]
   },
@@ -25,7 +25,7 @@
    "segs": [
     [
      "cheerful",
-     "Mam. Nawet dwa. Proszę bardzo."
+     "Mam, nawet dwa bilety. O, proszę bardzo."
     ]
    ]
   },
@@ -33,7 +33,7 @@
    "segs": [
     [
      "stiff",
-     "Bilety nie są skasowane. Mandat dla Państwa obu."
+     "Te bilety nie są skasowane. Mandat dla obojga."
     ]
    ]
   },
@@ -41,7 +41,7 @@
    "segs": [
     [
      "flustered",
-     "Ale my dopiero weszliśmy! Dwa przystanki temu... to znaczy, przed chwilą."
+     "Ale my dopiero wsiedliśmy! Dwa przystanki temu... znaczy przed chwilą."
     ]
    ]
   },
@@ -49,7 +49,7 @@
    "segs": [
     [
      "stiff",
-     "Dwa przystanki temu. Rozumiem. Dowód proszę."
+     "Dwa przystanki. Rozumiem. Proszę dowód osobisty."
     ]
    ]
   },
@@ -57,14 +57,14 @@
    "segs": [
     [
      "worried",
-     "Przepraszam, jestem w Krakowie od tygodnia. Nie wiedziałem, że trzeba skasować."
+     "Przepraszam, jestem w Krakowie dopiero tydzień. Nie wiedziałem, że trzeba kasować."
     ]
    ],
    "f": {
     "segs": [
      [
       "worried",
-      "Przepraszam, jestem w Krakowie od tygodnia. Nie wiedziałam, że trzeba skasować."
+      "Przepraszam, jestem w Krakowie dopiero tydzień. Nie wiedziałam, że trzeba kasować."
      ]
     ]
    }
@@ -73,14 +73,14 @@
    "segs": [
     [
      "polite",
-     "Pan nie jest stąd?"
+     "Pan nie jest tutejszy?"
     ]
    ],
    "f": {
     "segs": [
      [
       "polite",
-      "Pani nie jest stąd?"
+      "Pani nie jest tutejsza?"
      ]
     ]
    }
@@ -120,23 +120,15 @@
   "11": {
    "segs": [
     [
-     "flustered",
-     "Przepraszam! Mój przyjaciel jest nowy w Polsce."
-    ],
-    [
-     "worried",
-     "Tak się do nich nie mówi!"
+     "neutral",
+     "Przepraszam! Mój kolega jest tu nowy. Do kontrolerów tak się nie mówi!"
     ]
    ],
    "f": {
     "segs": [
      [
-      "flustered",
-      "Przepraszam! Moja przyjaciółka jest nowa w Polsce."
-     ],
-     [
-      "worried",
-      "Tak się do nich nie mówi!"
+      "neutral",
+      "Przepraszam! Moja koleżanka jest tu nowa. Do kontrolerów tak się nie mówi!"
      ]
     ]
    }
@@ -145,38 +137,30 @@
    "segs": [
     [
      "surprised",
-     "Jak to? Przecież to ładne słowo. Taki mały ptaszek."
+     "Jak to? Przecież kanar to ładne słowo, taki mały ptaszek."
     ]
    ]
   },
   "13": {
    "segs": [
     [
-     "tsukkomi",
-     "Ładne. Ale nie do nich."
+     "neutral",
+     "Ładne jest. Ale nie do nich."
     ]
    ]
   },
   "14": {
    "segs": [
     [
-     "stiff",
-     "Dobrze. Mandatu nie będzie."
-    ],
-    [
-     "amused",
-     "Kanar odlatuje. Ale następnym razem kasujemy bilet, panie turysto."
+     "neutral",
+     "Dobrze. Mandatu nie będzie. Kanar odlatuje. Następnym razem kasujemy bilet, panie turysto."
     ]
    ],
    "f": {
     "segs": [
      [
-      "stiff",
-      "Dobrze. Mandatu nie będzie."
-     ],
-     [
-      "amused",
-      "Kanar odlatuje. Ale następnym razem kasujemy bilet, pani turystko."
+      "neutral",
+      "Dobrze. Mandatu nie będzie. Kanar odlatuje. Następnym razem kasujemy bilet, pani turystko."
      ]
     ]
    }

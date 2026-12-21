@@ -8,7 +8,7 @@
    "segs": [
     [
      "excited",
-     "Hej! Wyjdź z domu! Szybko!"
+     "Hej! Wyłaź szybko z domu, bierz rękawiczki!"
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "excited",
-     "Śnieg! Pierwszy raz go widzę!"
+     "Śnieg! Pierwszy raz widzę tyle śniegu!"
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "cheerful",
-     "Serio? To chodź na Planty."
+     "Serio? To lec na Planty, szybko!"
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "cheerful",
-     "Jestem. Ile tu śniegu! Gdzie ty?"
+     "Już jestem. Śniegu pełno! Gdzie jesteś?"
     ]
    ]
   },
@@ -40,15 +40,15 @@
    "segs": [
     [
      "excited",
-     "Tu. Ten wielki bałwan to mój."
+     "Tutaj, przy tym wielkim bałwanie."
     ]
    ]
   },
   "6": {
    "segs": [
     [
-     "tsukkomi",
-     "Wielki? On jest wielki jak dom!"
+     "surprised",
+     "Wielki? On jest prawie jak cały dom!"
     ]
    ]
   },
@@ -56,7 +56,7 @@
    "segs": [
     [
      "cheerful",
-     "Jakieś dziecko, jego mama, jakiś facet... Każdy chce pomóc."
+     "Jakieś dzieciaki z mamą już pomagają."
     ]
    ]
   },
@@ -64,7 +64,7 @@
    "segs": [
     [
      "shout",
-     "Kubo! Tu jest cały Kraków! Każdy robi zdjęcie! Nawet telewizja!"
+     "Kuba! Już pół Plant tu stoi! Wszyscy robią zdjęcia!"
     ]
    ]
   },
@@ -72,15 +72,15 @@
    "segs": [
     [
      "teasing",
-     "Wiem. Dlatego potrzebuje szalika. Daj swój."
+     "Wiem. Dlatego potrzebuję szalika. Daj swój."
     ]
    ]
   },
   "10": {
    "segs": [
     [
-     "tsukkomi",
-     "Mój? A ja?"
+     "annoyed",
+     "Mój szalik? A ja zamarznę!"
     ]
    ]
   },
@@ -88,7 +88,7 @@
    "segs": [
     [
      "gentle",
-     "Spoko. Chodź tu. Jestem duży."
+     "Spoko. Chodź bliżej, razem nam będzie cieplej."
     ]
    ]
   }

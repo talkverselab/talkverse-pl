@@ -8,7 +8,7 @@
    "segs": [
     [
      "worried",
-     "Hej. U ciebie też nie ma światła?"
+     "Hej. U ciebie też prądu nie ma?"
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "surprised",
-     "Nie ma. Cała ulica ciemna."
+     "No, nie ma światła. Cała ulica zgasła."
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "amused",
-     "Mam tylko świeczkę i zimną herbatę."
+     "Została mi tylko jedna świeczka i zimna herbata."
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "gentle",
-     "Ola... boisz się?"
+     "Olu, boisz się?"
     ]
    ]
   },
@@ -55,12 +55,8 @@
   "7": {
    "segs": [
     [
-     "surprised",
-     "Widzę światło... To ty?"
-    ],
-    [
      "gentle",
-     "Już się nie boję."
+     "Widzę światło w twoim oknie. To ty? Już się nie boję."
     ]
    ]
   },
@@ -68,7 +64,7 @@
    "segs": [
     [
      "gentle",
-     "Świecę dla ciebie. Do rana."
+     "Świeczkę trzymam dla ciebie. Aż do rana."
     ]
    ]
   }

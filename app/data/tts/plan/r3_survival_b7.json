@@ -9,14 +9,14 @@
    "segs": [
     [
      "polite",
-     "Dzień dobry, zapraszam. Pan pierwszy raz u nas?"
+     "Dzień dobry, proszę siadać. Pan pierwszy raz u nas?"
     ]
    ],
    "f": {
     "segs": [
      [
       "polite",
-      "Dzień dobry, zapraszam. Pani pierwszy raz u nas?"
+      "Dzień dobry, proszę siadać. Pani pierwszy raz u nas?"
      ]
     ]
    }
@@ -25,7 +25,7 @@
    "segs": [
     [
      "stiff",
-     "Tak, pierwszy raz. Szczerze? Trochę się boję."
+     "No, pierwszy raz. Szczerze? Trochę się denerwuję."
     ]
    ]
   },
@@ -33,7 +33,7 @@
    "segs": [
     [
      "cheerful",
-     "Nie ma czego. To co robimy?"
+     "Spoko, proszę się nie stresować. No to co robimy?"
     ]
    ]
   },
@@ -41,7 +41,7 @@
    "segs": [
     [
      "polite",
-     "Tylko trochę krócej. Z tyłu i z boku."
+     "Tylko o jeden centymetr krócej. Z tyłu i po bokach."
     ]
    ]
   },
@@ -49,7 +49,7 @@
    "segs": [
     [
      "polite",
-     "Dobrze. Ile? Dwa centymetry?"
+     "Dobra. Ile dokładnie? Dwa centymetry?"
     ]
    ]
   },
@@ -57,14 +57,14 @@
    "segs": [
     [
      "teasing",
-     "Ej, w sobotę idziemy do Oli na imprezę. Masz wyglądać dobrze."
+     "Ej, w sobotę idziemy na imprezę do Oli. Masz wyglądać dobrze."
     ]
    ],
    "f": {
     "segs": [
      [
       "teasing",
-      "Ej, w sobotę idziemy do Oli na imprezę. Masz wyglądać ładnie."
+      "Ej, w sobotę idziemy na imprezę do Oli. Masz wyglądać ładnie."
      ]
     ]
    }
@@ -73,7 +73,7 @@
    "segs": [
     [
      "amused",
-     "Spoko. Będę najładniejszy na imprezie."
+     "Spoko. Będę najfajniejszy na imprezie."
     ]
    ],
    "f": {
@@ -89,7 +89,7 @@
    "segs": [
     [
      "polite",
-     "Przepraszam, suszarka. Dwa czy dwanaście?"
+     "Przepraszam, ta suszarka. Dwa czy dwanaście centymetrów?"
     ]
    ]
   },
@@ -105,7 +105,7 @@
    "segs": [
     [
      "teasing",
-     "Patrz, Ola pisze, że będą też chłopaki z jej pracy."
+     "Patrz, Ola pisze, że impreza z chłopakami z jej pracy."
     ]
    ]
   },
@@ -121,7 +121,7 @@
    "segs": [
     [
      "shout",
-     "Gdzie są moje włosy?!"
+     "Kurczę, gdzie moje włosy?!"
     ]
    ]
   },
@@ -144,15 +144,15 @@
   "14": {
    "segs": [
     [
-     "tsukkomi",
-     "Znowu powiedziałeś tak na wszystko?"
+     "teasing",
+     "Znowu na wszystko tylko tak? Serio?"
     ]
    ],
    "f": {
     "segs": [
      [
-      "tsukkomi",
-      "Znowu powiedziałaś tak na wszystko?"
+      "teasing",
+      "Znowu na wszystko tylko tak? Serio?"
      ]
     ]
    }
@@ -161,7 +161,7 @@
    "segs": [
     [
      "sad",
-     "Kasia... może w sobotę zostaniemy w domu."
+     "Kasia... weź, może w sobotę zostaniemy w domu."
     ]
    ]
   }

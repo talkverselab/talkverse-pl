@@ -10,7 +10,7 @@
    "segs": [
     [
      "stiff",
-     "Burek je o ósmej, spacer o dziewiątej. I nigdy nie puszczamy go ze smyczy."
+     "Burek je o ósmej rano, a na spacer idzie o dziewiątej. Zawsze na smyczy."
     ]
    ]
   },
@@ -18,7 +18,7 @@
    "segs": [
     [
      "cheerful",
-     "Rozumiem. Spokojnie, dam radę. Kiedy państwo wracają?"
+     "Dobra. Dam radę, bez problemu. Kiedy państwo wracają?"
     ]
    ]
   },
@@ -26,14 +26,14 @@
    "segs": [
     [
      "gentle",
-     "W niedzielę wieczorem. Żona mówi, że pan jest odpowiedzialny."
+     "W niedzielę wieczorem. Żona mówi, że pan jest solidny."
     ]
    ],
    "f": {
     "segs": [
      [
       "gentle",
-      "W niedzielę wieczorem. Żona mówi, że pani jest odpowiedzialna."
+      "W niedzielę wieczorem. Żona mówi, że pani jest solidna."
      ]
     ]
    }
@@ -42,7 +42,7 @@
    "segs": [
     [
      "shout",
-     "Burek! Burek, stój! O matko..."
+     "Burek! Stój no, Burek! O matko..."
     ]
    ]
   },
@@ -50,14 +50,14 @@
    "segs": [
     [
      "polite",
-     "Dzień dobry. Coś się stało? Pan tak krzyczy."
+     "Dzień dobry. Coś się stało? Pan tak głośno krzyczy."
     ]
    ],
    "f": {
     "segs": [
      [
       "polite",
-      "Dzień dobry. Coś się stało? Pani tak krzyczy."
+      "Dzień dobry. Coś się stało? Pani tak głośno krzyczy."
      ]
     ]
    }
@@ -66,7 +66,7 @@
    "segs": [
     [
      "worried",
-     "Pies mi uciekł. Mały, brązowy, z białym uchem."
+     "Pies mi uciekł. Mały, brązowy, jedno ucho białe."
     ]
    ]
   },
@@ -82,9 +82,17 @@
    "segs": [
     [
      "polite",
-     "Przepraszam, szukają państwo psa? Tam biegnie jakiś brązowy."
+     "Przepraszam, szukają panowie psa? Tam leci jakiś brązowy."
     ]
-   ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "polite",
+      "Przepraszam, szukają państwo psa? Tam leci jakiś brązowy."
+     ]
+    ]
+   }
   },
   "9": {
    "segs": [
@@ -98,7 +106,7 @@
    "segs": [
     [
      "surprised",
-     "Chwila... tu jest drugi brązowy. I trzeci."
+     "Chwila... tu drugi brązowy. I trzeci też."
     ]
    ]
   },
@@ -106,14 +114,14 @@
    "segs": [
     [
      "cheerful",
-     "To cała grupa! Wszystkie psy z Plant biegną do pana!"
+     "To całe stado! Wszystkie psy z Plant biegną do pana!"
     ]
    ],
    "f": {
     "segs": [
      [
       "cheerful",
-      "To cała grupa! Wszystkie psy z Plant biegną do pani!"
+      "To całe stado! Wszystkie psy z Plant biegną do pani!"
      ]
     ]
    }
@@ -146,19 +154,15 @@
    "segs": [
     [
      "cheerful",
-     "Halo? Wszystko dobrze? Wracamy jutro rano. Burek zjadł, śpi?"
+     "Halo? Wszystko w porządku? Wracamy jutro rano. Burek zjadł i śpi?"
     ]
    ]
   },
   "15": {
    "segs": [
     [
-     "stiff",
-     "Tak, tak. Wszystko dobrze."
-    ],
-    [
-     "flustered",
-     "Tylko... ile psów to za dużo?"
+     "neutral",
+     "Tak, tak. Wszystko dobrze. Tylko... ile psów to już za dużo?"
     ]
    ]
   }

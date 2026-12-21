@@ -10,7 +10,7 @@
    "segs": [
     [
      "excited",
-     "To jest prawdziwy bar mleczny. Tanio i jak u babci."
+     "No, to klasyczny bar mleczny. Tanio i jak u babci."
     ]
    ]
   },
@@ -18,14 +18,14 @@
    "segs": [
     [
      "shout",
-     "Następny! Co dla pana?"
+     "Następny proszę! Co dla pana?"
     ]
    ],
    "f": {
     "segs": [
      [
       "shout",
-      "Następny! Co dla pani?"
+      "Następny proszę! Co dla pani?"
      ]
     ]
    }
@@ -34,7 +34,7 @@
    "segs": [
     [
      "polite",
-     "Dzień dobry. Poproszę żurek i pierogi ruskie."
+     "Dzień dobry. Poproszę żurek i ruskie."
     ]
    ]
   },
@@ -42,7 +42,7 @@
    "segs": [
     [
      "stiff",
-     "Dwadzieścia jeden złotych. Proszę czekać, zawołam."
+     "Dwadzieścia jeden. Proszę czekać, zawołam."
     ]
    ]
   },
@@ -50,7 +50,7 @@
    "segs": [
     [
      "cheerful",
-     "A ja to samo, ale podwójne. Dwa żurki i kompot."
+     "A ja to samo, podwójnie. Dwa żurki i kompot."
     ]
    ]
   },
@@ -58,7 +58,7 @@
    "segs": [
     [
      "shout",
-     "Żurek i ruskie!"
+     "Żurek i ruskie gotowe!"
     ]
    ]
   },
@@ -66,7 +66,7 @@
    "segs": [
     [
      "cheerful",
-     "To moje! Dziękuję."
+     "To dla mnie! Dzięki."
     ]
    ]
   },
@@ -74,7 +74,7 @@
    "segs": [
     [
      "worried",
-     "Czekaj, to chyba nie twoje. Ta pani z tyłu też zamówiła żurek."
+     "Czekaj, to chyba nie twoje. Ta pani z tyłu też brała żurek."
     ]
    ]
   },
@@ -82,14 +82,14 @@
    "segs": [
     [
      "annoyed",
-     "Proszę pana, to mój żurek! A pan ma moje ruskie!"
+     "Proszę pana, to mój żurek! Pan wziął moje ruskie!"
     ]
    ],
    "f": {
     "segs": [
      [
       "annoyed",
-      "Proszę pani, to mój żurek! A pani ma moje ruskie!"
+      "Proszę pani, to mój żurek! Pani wzięła moje ruskie!"
      ]
     ]
    }
@@ -98,7 +98,7 @@
    "segs": [
     [
      "flustered",
-     "Przepraszam! Proszę, niech pani weźmie."
+     "Przepraszam! Niech pani weźmie, proszę."
     ]
    ]
   },
@@ -106,7 +106,7 @@
    "segs": [
     [
      "shout",
-     "Kto zabrał bigos ze stolika pięć?! I gdzie są naleśniki dla studentów?!"
+     "Kto zabrał bigos ze stolika?! I naleśniki gdzie poszły?!"
     ]
    ]
   },
@@ -114,7 +114,7 @@
    "segs": [
     [
      "amused",
-     "Patrz, wszyscy zamieniają się talerzami. Przez ciebie."
+     "Patrz, wszyscy nie wiedzą co jeść. Przez ciebie."
     ]
    ]
   },
@@ -122,14 +122,14 @@
    "segs": [
     [
      "cheerful",
-     "Wie pan co? Te naleśniki są lepsze niż mój żurek. Smacznego!"
+     "Wie pan co? Te naleśniki lepsze od żurku. Smacznego!"
     ]
    ],
    "f": {
     "segs": [
      [
       "cheerful",
-      "Wie pani co? Te naleśniki są lepsze niż mój żurek. Smacznego!"
+      "Wie pani co? Te naleśniki lepsze od żurku. Smacznego!"
      ]
     ]
    }
@@ -146,14 +146,14 @@
    "segs": [
     [
      "stiff",
-     "Pan je to, co pan ma. U nas tak zawsze."
+     "Pan je to, co pan ma. U nas zawsze tak."
     ]
    ],
    "f": {
     "segs": [
      [
       "stiff",
-      "Pani je to, co pani ma. U nas tak zawsze."
+      "Pani je to, co pani ma. U nas zawsze tak."
      ]
     ]
    }

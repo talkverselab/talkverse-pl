@@ -9,7 +9,7 @@
    "segs": [
     [
      "cheerful",
-     "Hej, {name}! Co słychać?"
+     "No hej, {name}! Co słychać?"
     ]
    ]
   },
@@ -17,7 +17,7 @@
    "segs": [
     [
      "cheerful",
-     "Wszystko dobrze. A gdzie Ola?"
+     "Spoko, wszystko git. A gdzie Ola się podziała?"
     ]
    ]
   },
@@ -25,7 +25,7 @@
    "segs": [
     [
      "amused",
-     "Ola? Teraz? Olę rano nikt nie widzi."
+     "Ola? Rano? Olę o tej porze nikt nie budzi."
     ]
    ]
   },
@@ -33,7 +33,7 @@
    "segs": [
     [
      "annoyed",
-     "Jestem tu. I wszystko wiem, Kasiu."
+     "Jestem. I wszystko słyszałam, Kasiu."
     ]
    ]
   },
@@ -41,7 +41,7 @@
    "segs": [
     [
      "cheerful",
-     "O, hej! Dobrze wyglądasz."
+     "O, cześć! Świetnie dziś wyglądasz."
     ]
    ]
   },
@@ -49,7 +49,7 @@
    "segs": [
     [
      "teasing",
-     "Jasne, jasne. Ale dzięki."
+     "Jasne, jasne. Dzięki i tak."
     ]
    ]
   },
@@ -57,7 +57,7 @@
    "segs": [
     [
      "cheerful",
-     "Kochanie, chcesz coś? Robię śniadanie."
+     "Kochanie, co ci zrobić na śniadanie?"
     ]
    ]
   },
@@ -65,7 +65,7 @@
    "segs": [
     [
      "shout",
-     "Co?! Kochanie?!"
+     "Co?! Kochanie?! Serio?"
     ]
    ]
   },
@@ -73,7 +73,7 @@
    "segs": [
     [
      "surprised",
-     "Co? To znaczy: przyjaciel, nie?"
+     "No co? Przecież to przyjaciel, nie?"
     ]
    ]
   },
@@ -97,7 +97,7 @@
    "segs": [
     [
      "flustered",
-     "Kasiu... idź stąd. Na chwilę."
+     "Kasiu... wyjdź na chwilę."
     ]
    ]
   }

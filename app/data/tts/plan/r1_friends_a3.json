@@ -8,7 +8,7 @@
    "segs": [
     [
      "cheerful",
-     "Jeździsz na łyżwach?"
+     "Czekaj, a ty w ogóle jeździsz na łyżwach?"
     ]
    ]
   },
@@ -16,14 +16,14 @@
    "segs": [
     [
      "excited",
-     "Jasne. W domu byłem najlepszy."
+     "Jasne! Na osiedlu byłem po prostu najlepszy."
     ]
    ],
    "f": {
     "segs": [
      [
       "excited",
-      "Jasne. W domu byłam najlepsza."
+      "Jasne! Na osiedlu byłam po prostu najlepsza."
      ]
     ]
    }
@@ -32,7 +32,7 @@
    "segs": [
     [
      "teasing",
-     "Serio? No to chodź!"
+     "Serio? No to bierz łyżwy i chodź ze mną!"
     ]
    ]
   },
@@ -40,22 +40,22 @@
    "segs": [
     [
      "flustered",
-     "Czekaj... Jak się tu stoi?"
+     "Kurczę... jak się tu w ogóle stoi na tym?"
     ]
    ]
   },
   "5": {
    "segs": [
     [
-     "tsukkomi",
-     "No weź! Byłeś najlepszy, tak?"
+     "amused",
+     "No weź! Byłeś najlepszy na osiedlu, nie?"
     ]
    ],
    "f": {
     "segs": [
      [
-      "tsukkomi",
-      "No weź! Byłaś najlepsza, tak?"
+      "amused",
+      "No weź! Byłaś najlepsza na osiedlu, nie?"
      ]
     ]
    }
@@ -64,15 +64,23 @@
    "segs": [
     [
      "shout",
-     "Nie mogę stać! Trzymaj mnie!"
+     "Nie dam rady stać! Trzymaj mnie, już upadłem!"
     ]
-   ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "shout",
+      "Nie dam rady stać! Trzymaj mnie, już upadłam!"
+     ]
+    ]
+   }
   },
   "7": {
    "segs": [
     [
      "surprised",
-     "Za tobą dziecko, jego mama i jej mama!"
+     "Za tobą stoi już cała rodzina w kolejce!"
     ]
    ]
   },
@@ -80,7 +88,7 @@
    "segs": [
     [
      "amused",
-     "Spoko. W domu tak się jeździ!"
+     "Spoko. U mnie w domu każdy tak jeździ."
     ]
    ]
   }

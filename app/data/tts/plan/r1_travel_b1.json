@@ -8,14 +8,14 @@
    "segs": [
     [
      "worried",
-     "Kubo, masz plan?"
+     "Kubo, masz jakiś plan?"
     ]
    ]
   },
   "2": {
    "segs": [
     [
-     "stiff",
+     "cheerful",
      "Plan? Spoko. Jakoś to będzie."
     ]
    ]
@@ -24,7 +24,7 @@
    "segs": [
     [
      "worried",
-     "Nie masz planu? Nic a nic?"
+     "Nie masz planu? Wcale?"
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "surprised",
-     "Czekaj. A co to jest?"
+     "Czekaj. Co to za notes?"
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "flustered",
-     "Nic! Nie patrz! Daj mi to!"
+     "Nic! Nie patrz! Oddaj mi to!"
     ]
    ]
   },
@@ -63,7 +63,7 @@
   "8": {
    "segs": [
     [
-     "tsukkomi",
+     "annoyed",
      "No dobra. Jakoś to będzie. Jak w planie."
     ]
    ]

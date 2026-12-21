@@ -8,7 +8,7 @@
    "segs": [
     [
      "gentle",
-     "Masz, kawa. Bez cukru, tak?"
+     "Weź, tu twoja kawa. Bez cukru, no?"
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "surprised",
-     "Tak. Skąd wiesz?"
+     "No. A skąd ty to wiesz?"
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "teasing",
-     "Ja wszystko wiem. Pamiętasz?"
+     "Bo ja wszystko wiem. Pamiętasz?"
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "worried",
-     "Słuchaj, laptop znowu mi nie działa."
+     "Słuchaj, ten laptop znowu mi padł."
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "amused",
-     "Daj. Patrz, kabel. Już działa."
+     "Daj mi. Patrz, kabel. Już śmiga."
     ]
    ]
   },
@@ -48,14 +48,14 @@
    "segs": [
     [
      "cheerful",
-     "Super. Co ja bym bez ciebie zrobił?"
+     "Super. Co ja bym zrobił bez ciebie?"
     ]
    ],
    "f": {
     "segs": [
      [
       "cheerful",
-      "Super. Co ja bym bez ciebie zrobiła?"
+      "Super. Co ja bym zrobiła bez ciebie?"
      ]
     ]
    }
@@ -64,7 +64,7 @@
    "segs": [
     [
      "gentle",
-     "Nic. I zjedz coś. Masz tu kanapkę."
+     "Nic. Weź, zjedz coś. Tu kanapka."
     ]
    ]
   },
@@ -80,7 +80,7 @@
    "segs": [
     [
      "surprised",
-     "Że co? Jaka mama?"
+     "Co? Jaka mama?"
     ]
    ]
   },
@@ -88,14 +88,14 @@
    "segs": [
     [
      "flustered",
-     "Nie, nie! Chciałem powiedzieć: Magdo!"
+     "Nie, nie! Chciałem powiedzieć Magdo!"
     ]
    ],
    "f": {
     "segs": [
      [
       "flustered",
-      "Nie, nie! Chciałam powiedzieć: Magdo!"
+      "Nie, nie! Chciałam powiedzieć Magdo!"
      ]
     ]
    }
@@ -104,7 +104,7 @@
    "segs": [
     [
      "teasing",
-     "Za późno. Teraz mów mi mamo. I umyj kubek."
+     "Za późno. Od teraz mów mi mamo. Umyj kubek."
     ]
    ]
   }

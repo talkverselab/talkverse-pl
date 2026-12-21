@@ -8,7 +8,7 @@
    "segs": [
     [
      "worried",
-     "Kubo, gdzie jesteś?! Jest pociąg!"
+     "Ej Kubo, gdzie jesteś?! Pociąg już tu jest!"
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "stiff",
-     "Spoko. Już idę."
+     "Spoko. Już idę, daj mi chwilę."
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "annoyed",
-     "Gdzie ty jesteś?! Już!"
+     "Gdzie ty jesteś?! Już wychodzi!"
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "surprised",
-     "Już jestem w pociągu! Ale nie widzę cię."
+     "Już jestem w pociągu! Ale ciebie nie ma."
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "worried",
-     "Kurczę. To chyba nie mój."
+     "Kurczę. Chyba nie mój pociąg."
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "shout",
-     "Co?! A ja mam twoje pierogi!"
+     "Co?! A twoje pierogi mam ja!"
     ]
    ]
   },
@@ -64,7 +64,7 @@
    "segs": [
     [
      "worried",
-     "I chyba nie mam biletu."
+     "I chyba nie mam biletu do tego pociągu."
     ]
    ]
   }

@@ -8,7 +8,7 @@
    "segs": [
     [
      "cheerful",
-     "Hej, dzięki! Mój kot jest dobry, nie martw się."
+     "Hej, mega dzięki! Kot jest spokojny, nie martw się."
     ]
    ]
   },
@@ -16,7 +16,7 @@
    "segs": [
     [
      "cheerful",
-     "Spoko. Na razie jest super."
+     "Spoko, na razie wszystko w porządku."
     ]
    ]
   },
@@ -24,7 +24,7 @@
    "segs": [
     [
      "surprised",
-     "Ej. Wziął moje jedzenie. Całe."
+     "Ej. Zabrał mi całe jedzenie."
     ]
    ]
   },
@@ -32,7 +32,7 @@
    "segs": [
     [
      "amused",
-     "No tak. On tak ma."
+     "No tak, on tak ma."
     ]
    ]
   },
@@ -40,7 +40,7 @@
    "segs": [
     [
      "worried",
-     "Teraz stoi na szafie. Cały czas."
+     "Teraz siedzi na szafie i cały czas tam zostaje."
     ]
    ]
   },
@@ -48,7 +48,7 @@
    "segs": [
     [
      "gentle",
-     "Luz. Daj spokój."
+     "Luz. Daj mu spokój."
     ]
    ]
   },
@@ -56,7 +56,7 @@
    "segs": [
     [
      "worried",
-     "Kasiu... nie ma kota."
+     "Kasiu... kota nie ma."
     ]
    ]
   },
@@ -72,7 +72,7 @@
    "segs": [
     [
      "surprised",
-     "Czekaj. Widzę go. Jest u sąsiada."
+     "Czekaj. Widzę go u sąsiada."
     ]
    ]
   },
@@ -80,7 +80,7 @@
    "segs": [
     [
      "flustered",
-     "Sąsiad mówi, że to teraz jego kot."
+     "Sąsiad mówi, że to już jego kot."
     ]
    ]
   },
@@ -96,7 +96,7 @@
    "segs": [
     [
      "amused",
-     "Też u sąsiada. Tu jest lepiej."
+     "Też u sąsiada. Tu lepiej."
     ]
    ]
   }
