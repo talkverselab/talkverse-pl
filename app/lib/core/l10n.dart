@@ -3,10 +3,11 @@ import 'ui_lang.dart';
 
 export 'ui_lang.dart';
 
-/// 옛 사전(영어·일본어) — 번역 묶음(UiLang)에 없는 문장의 예비. 일본어 말고는 영어로 받친다.
+/// 옛 사전(영어·일본어·간체) — 번역 묶음(UiLang)에 없는 문장의 예비. 일본어·간체 말고는 영어로 받친다.
 Map<String, String>? _legacy() => switch (UiLang.code) {
       'ko' => null,
       'ja' => kDictJa,
+      'zh-Hans' => kDictZh, // 옛 「中文」 사전은 간체
       _ => kDictEn,
     };
 

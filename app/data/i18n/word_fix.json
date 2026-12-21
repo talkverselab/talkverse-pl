@@ -20,7 +20,14 @@
   "fr": "distance",
   "it": "distanza",
   "nl": "afstand",
-  "vi": "khoảng cách"
+  "vi": "khoảng cách",
+  "zh-Hans": "距离",
+  "ru": "расстояние",
+  "tr": "mesafe",
+  "hu": "távolság",
+  "el": "απόσταση",
+  "ar": "مسافة",
+  "fa": "فاصله"
  },
  "brzuch|배": {
   "en": "belly",
@@ -43,7 +50,14 @@
   "fr": "ventre",
   "it": "pancia",
   "nl": "buik",
-  "vi": "bụng"
+  "vi": "bụng",
+  "zh-Hans": "肚子",
+  "ru": "живот",
+  "tr": "karın",
+  "hu": "has",
+  "el": "κοιλιά",
+  "ar": "بطن",
+  "fa": "شکم"
  },
  "łódź|배": {
   "en": "boat",
@@ -66,7 +80,14 @@
   "fr": "bateau",
   "it": "barca",
   "nl": "boot",
-  "vi": "thuyền"
+  "vi": "thuyền",
+  "zh-Hans": "船",
+  "ru": "лодка",
+  "tr": "tekne",
+  "hu": "csónak",
+  "el": "βάρκα",
+  "ar": "قارب",
+  "fa": "قایق"
  },
  "butelka|병": {
   "en": "bottle",
@@ -89,7 +110,14 @@
   "fr": "bouteille",
   "it": "bottiglia",
   "nl": "fles",
-  "vi": "chai"
+  "vi": "chai",
+  "zh-Hans": "瓶子",
+  "ru": "бутылка",
+  "tr": "şişe",
+  "hu": "üveg, palack",
+  "el": "μπουκάλι",
+  "ar": "زجاجة",
+  "fa": "بطری"
  },
  "plemię|부족": {
   "en": "tribe",
@@ -112,7 +140,14 @@
   "fr": "tribu",
   "it": "tribù",
   "nl": "stam",
-  "vi": "bộ tộc"
+  "vi": "bộ tộc",
+  "zh-Hans": "部落",
+  "ru": "племя",
+  "tr": "kabile",
+  "hu": "törzs (népcsoport)",
+  "el": "φυλή",
+  "ar": "قبيلة",
+  "fa": "قبیله"
  },
  "wysoko|높이": {
   "en": "high (adverb)",
@@ -135,7 +170,14 @@
   "fr": "haut",
   "it": "in alto",
   "nl": "hoog",
-  "vi": "cao"
+  "vi": "cao",
+  "zh-Hans": "高高地",
+  "ru": "высоко",
+  "tr": "yüksekte",
+  "hu": "magasan",
+  "el": "ψηλά",
+  "ar": "عاليًا",
+  "fa": "بالا، در ارتفاع (قید)"
  },
  "spędzić|보내다": {
   "en": "to spend (time)",
@@ -158,7 +200,14 @@
   "fr": "passer",
   "it": "trascorrere",
   "nl": "doorbrengen",
-  "vi": "trải qua"
+  "vi": "trải qua",
+  "zh-Hans": "度过（时间）",
+  "ru": "проводить (время)",
+  "tr": "(zaman) geçirmek",
+  "hu": "(időt) tölt",
+  "el": "περνώ (χρόνο)",
+  "ar": "قضى (وقتًا)",
+  "fa": "گذراندن (وقت)"
  },
  "pachnieć|냄새가 나다": {
   "en": "to smell (of something)",
@@ -181,7 +230,14 @@
   "fr": "sentir",
   "it": "odorare",
   "nl": "ruiken",
-  "vi": "có mùi"
+  "vi": "có mùi",
+  "zh-Hans": "散发气味",
+  "ru": "пахнуть",
+  "tr": "kokmak",
+  "hu": "illatozik, szaga van",
+  "el": "μυρίζω (κάτι)",
+  "ar": "فاحت رائحته",
+  "fa": "بو دادن، بوی (چیزی) دادن"
  },
  "podłoga|바닥": {
   "en": "floor",
@@ -204,7 +260,14 @@
   "fr": "sol",
   "it": "pavimento",
   "nl": "vloer",
-  "vi": "sàn nhà"
+  "vi": "sàn nhà",
+  "zh-Hans": "地板",
+  "ru": "пол",
+  "tr": "zemin, döşeme",
+  "hu": "padló",
+  "el": "πάτωμα",
+  "ar": "أرضية",
+  "fa": "کف (اتاق)"
  },
  "wydarzyć się|일어나다": {
   "en": "to happen",
@@ -227,7 +290,14 @@
   "fr": "arriver",
   "it": "accadere",
   "nl": "gebeuren",
-  "vi": "xảy ra"
+  "vi": "xảy ra",
+  "zh-Hans": "发生",
+  "ru": "случиться, произойти",
+  "tr": "olmak, meydana gelmek",
+  "hu": "történik",
+  "el": "συμβαίνω",
+  "ar": "حدث",
+  "fa": "رخ دادن"
  },
  "zdarzyć się|일어나다": {
   "en": "to happen",
@@ -250,7 +320,14 @@
   "fr": "arriver",
   "it": "accadere",
   "nl": "gebeuren",
-  "vi": "xảy ra"
+  "vi": "xảy ra",
+  "zh-Hans": "发生",
+  "ru": "случиться",
+  "tr": "olmak, başa gelmek",
+  "hu": "megtörténik, előfordul",
+  "el": "συμβαίνω",
+  "ar": "حدث",
+  "fa": "رخ دادن، پیش آمدن"
  },
  "szukać|찾다": {
   "en": "to look for",
@@ -273,7 +350,14 @@
   "fr": "chercher",
   "it": "cercare",
   "nl": "zoeken",
-  "vi": "tìm kiếm"
+  "vi": "tìm kiếm",
+  "zh-Hans": "寻找",
+  "ru": "искать",
+  "tr": "aramak",
+  "hu": "keres",
+  "el": "ψάχνω",
+  "ar": "بحث عن",
+  "fa": "جست‌وجو کردن، دنبال گشتن"
  },
  "słyszeć|듣다": {
   "en": "to hear",
@@ -296,7 +380,14 @@
   "fr": "entendre",
   "it": "sentire",
   "nl": "horen",
-  "vi": "nghe thấy"
+  "vi": "nghe thấy",
+  "zh-Hans": "听到",
+  "ru": "слышать",
+  "tr": "duymak",
+  "hu": "hall",
+  "el": "ακούω",
+  "ar": "سمع",
+  "fa": "شنیدن"
  },
  "jaki|어떤": {
   "en": "what kind of",
@@ -319,7 +410,14 @@
   "fr": "quel",
   "it": "che tipo di",
   "nl": "wat voor",
-  "vi": "như thế nào"
+  "vi": "như thế nào",
+  "zh-Hans": "什么样的",
+  "ru": "какой",
+  "tr": "nasıl, ne tür",
+  "hu": "milyen",
+  "el": "τι είδους",
+  "ar": "أيّ، ما نوع",
+  "fa": "چه جور، کدام"
  },
  "świętować|축하하다": {
   "en": "to celebrate",
@@ -342,7 +440,14 @@
   "fr": "célébrer",
   "it": "festeggiare",
   "nl": "vieren",
-  "vi": "ăn mừng"
+  "vi": "ăn mừng",
+  "zh-Hans": "庆祝",
+  "ru": "праздновать",
+  "tr": "kutlamak",
+  "hu": "ünnepel",
+  "el": "γιορτάζω",
+  "ar": "احتفل",
+  "fa": "جشن گرفتن"
  },
  "podejrzewać|의심하다": {
   "en": "to suspect",
@@ -365,7 +470,14 @@
   "fr": "soupçonner",
   "it": "sospettare",
   "nl": "verdenken",
-  "vi": "nghi ngờ"
+  "vi": "nghi ngờ",
+  "zh-Hans": "怀疑",
+  "ru": "подозревать",
+  "tr": "şüphelenmek",
+  "hu": "gyanít",
+  "el": "υποψιάζομαι",
+  "ar": "اشتبه",
+  "fa": "مشکوک بودن، گمان بردن"
  },
  "potwierdzać|확인하다": {
   "en": "to confirm",
@@ -388,7 +500,14 @@
   "fr": "confirmer",
   "it": "confermare",
   "nl": "bevestigen",
-  "vi": "xác nhận"
+  "vi": "xác nhận",
+  "zh-Hans": "确认",
+  "ru": "подтверждать",
+  "tr": "doğrulamak",
+  "hu": "megerősít",
+  "el": "επιβεβαιώνω",
+  "ar": "أكّد",
+  "fa": "تأیید کردن"
  },
  "potwierdzić|확인하다": {
   "en": "to confirm",
@@ -411,7 +530,14 @@
   "fr": "confirmer",
   "it": "confermare",
   "nl": "bevestigen",
-  "vi": "xác nhận"
+  "vi": "xác nhận",
+  "zh-Hans": "确认",
+  "ru": "подтвердить",
+  "tr": "doğrulamak",
+  "hu": "megerősít",
+  "el": "επιβεβαιώνω",
+  "ar": "أكّد",
+  "fa": "تأیید کردن"
  },
  "przeprosiny|사과": {
   "en": "apology",
@@ -434,7 +560,14 @@
   "fr": "excuse",
   "it": "scuse",
   "nl": "verontschuldiging",
-  "vi": "lời xin lỗi"
+  "vi": "lời xin lỗi",
+  "zh-Hans": "道歉",
+  "ru": "извинение",
+  "tr": "özür",
+  "hu": "bocsánatkérés",
+  "el": "συγγνώμη",
+  "ar": "اعتذار",
+  "fa": "عذرخواهی"
  },
  "poznać|알게 되다": {
   "en": "to get to know",
@@ -457,7 +590,14 @@
   "fr": "faire la connaissance",
   "it": "conoscere",
   "nl": "leren kennen",
-  "vi": "làm quen"
+  "vi": "làm quen",
+  "zh-Hans": "认识",
+  "ru": "познакомиться, узнать",
+  "tr": "tanışmak, tanımak",
+  "hu": "megismer",
+  "el": "γνωρίζω",
+  "ar": "تعرّف على",
+  "fa": "آشنا شدن، شناختن"
  },
  "są|~이다(그들이)": {
   "en": "(they) are",
@@ -480,7 +620,14 @@
   "fr": "(ils) sont",
   "it": "(loro) sono",
   "nl": "(zij) zijn",
-  "vi": "(họ) là"
+  "vi": "(họ) là",
+  "zh-Hans": "（他们）是",
+  "ru": "(они) есть",
+  "tr": "(onlar) -dir",
+  "hu": "(ők) vannak",
+  "el": "(αυτοί) είναι",
+  "ar": "(هم) يكونون",
+  "fa": "(آن‌ها) هستند"
  },
  "ten|이(것)": {
   "en": "this",
@@ -503,7 +650,14 @@
   "fr": "ce",
   "it": "questo",
   "nl": "deze",
-  "vi": "này"
+  "vi": "này",
+  "zh-Hans": "这个",
+  "ru": "этот",
+  "tr": "bu",
+  "hu": "ez",
+  "el": "αυτός",
+  "ar": "هذا",
+  "fa": "این"
  },
  "ręka|손": {
   "en": "hand",
@@ -526,7 +680,14 @@
   "fr": "main",
   "it": "mano",
   "nl": "hand",
-  "vi": "bàn tay"
+  "vi": "bàn tay",
+  "zh-Hans": "手",
+  "ru": "рука",
+  "tr": "el",
+  "hu": "kéz",
+  "el": "χέρι",
+  "ar": "يد",
+  "fa": "دست"
  },
  "góra|산": {
   "en": "mountain",
@@ -549,7 +710,14 @@
   "fr": "montagne",
   "it": "montagna",
   "nl": "berg",
-  "vi": "núi"
+  "vi": "núi",
+  "zh-Hans": "山",
+  "ru": "гора",
+  "tr": "dağ",
+  "hu": "hegy",
+  "el": "βουνό",
+  "ar": "جبل",
+  "fa": "کوه"
  },
  "ryba|물고기": {
   "en": "fish",
@@ -572,7 +740,14 @@
   "fr": "poisson",
   "it": "pesce",
   "nl": "vis",
-  "vi": "cá"
+  "vi": "cá",
+  "zh-Hans": "鱼",
+  "ru": "рыба",
+  "tr": "balık",
+  "hu": "hal",
+  "el": "ψάρι",
+  "ar": "سمكة",
+  "fa": "ماهی"
  },
  "być|~이다": {
   "en": "to be",
@@ -595,7 +770,14 @@
   "fr": "être",
   "it": "essere",
   "nl": "zijn",
-  "vi": "là"
+  "vi": "là",
+  "zh-Hans": "是",
+  "ru": "быть",
+  "tr": "olmak",
+  "hu": "lenni",
+  "el": "είμαι",
+  "ar": "يكون",
+  "fa": "بودن"
  },
  "herbata|차(茶)": {
   "en": "tea",
@@ -618,7 +800,14 @@
   "fr": "thé",
   "it": "tè",
   "nl": "thee",
-  "vi": "trà"
+  "vi": "trà",
+  "zh-Hans": "茶",
+  "ru": "чай",
+  "tr": "çay",
+  "hu": "tea",
+  "el": "τσάι",
+  "ar": "شاي",
+  "fa": "چای"
  },
  "koń|말(馬)": {
   "en": "horse",
@@ -641,7 +830,14 @@
   "fr": "cheval",
   "it": "cavallo",
   "nl": "paard",
-  "vi": "ngựa"
+  "vi": "ngựa",
+  "zh-Hans": "马",
+  "ru": "конь, лошадь",
+  "tr": "at",
+  "hu": "ló",
+  "el": "άλογο",
+  "ar": "حصان",
+  "fa": "اسب"
  },
  "środa|수요일": {
   "en": "Wednesday",
@@ -664,7 +860,14 @@
   "fr": "mercredi",
   "it": "mercoledì",
   "nl": "woensdag",
-  "vi": "thứ Tư"
+  "vi": "thứ Tư",
+  "zh-Hans": "周三",
+  "ru": "среда",
+  "tr": "çarşamba",
+  "hu": "szerda",
+  "el": "Τετάρτη",
+  "ar": "الأربعاء",
+  "fa": "چهارشنبه"
  },
  "żaba|개구리": {
   "en": "frog",
@@ -687,7 +890,14 @@
   "fr": "grenouille",
   "it": "rana",
   "nl": "kikker",
-  "vi": "con ếch"
+  "vi": "con ếch",
+  "zh-Hans": "青蛙",
+  "ru": "лягушка",
+  "tr": "kurbağa",
+  "hu": "béka",
+  "el": "βάτραχος",
+  "ar": "ضفدع",
+  "fa": "قورباغه"
  },
  "dzwon|종": {
   "en": "bell",
@@ -710,7 +920,14 @@
   "fr": "cloche",
   "it": "campana",
   "nl": "klok",
-  "vi": "chuông"
+  "vi": "chuông",
+  "zh-Hans": "钟",
+  "ru": "колокол",
+  "tr": "çan",
+  "hu": "harang",
+  "el": "καμπάνα",
+  "ar": "جرس",
+  "fa": "زنگ (ناقوس)"
  },
  "dżem|잼": {
   "en": "jam",
@@ -733,7 +950,14 @@
   "fr": "confiture",
   "it": "marmellata",
   "nl": "jam",
-  "vi": "mứt"
+  "vi": "mứt",
+  "zh-Hans": "果酱",
+  "ru": "джем",
+  "tr": "reçel",
+  "hu": "lekvár, dzsem",
+  "el": "μαρμελάδα",
+  "ar": "مربّى",
+  "fa": "مربا"
  },
  "ciasto|케이크": {
   "en": "cake",
@@ -756,7 +980,14 @@
   "fr": "gâteau",
   "it": "torta",
   "nl": "taart",
-  "vi": "bánh ngọt"
+  "vi": "bánh ngọt",
+  "zh-Hans": "蛋糕",
+  "ru": "пирог, тесто",
+  "tr": "kek, pasta",
+  "hu": "sütemény, tészta",
+  "el": "κέικ",
+  "ar": "كعكة",
+  "fa": "کیک"
  },
  "siostra|자매": {
   "en": "sister",
@@ -779,7 +1010,14 @@
   "fr": "sœur",
   "it": "sorella",
   "nl": "zus",
-  "vi": "chị / em gái"
+  "vi": "chị / em gái",
+  "zh-Hans": "姐妹",
+  "ru": "сестра",
+  "tr": "kız kardeş",
+  "hu": "lánytestvér",
+  "el": "αδελφή",
+  "ar": "أخت",
+  "fa": "خواهر"
  },
  "nie|아니": {
   "en": "no / not",
@@ -802,6 +1040,13 @@
   "fr": "non / ne pas",
   "it": "no / non",
   "nl": "nee / niet",
-  "vi": "không"
+  "vi": "không",
+  "zh-Hans": "不",
+  "ru": "нет, не",
+  "tr": "hayır, değil",
+  "hu": "nem",
+  "el": "όχι / δεν",
+  "ar": "لا",
+  "fa": "نه / نَ (نفی)"
  }
 }

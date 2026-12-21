@@ -44,7 +44,7 @@ Future<void> embedInit({bool standalone = false}) async {
   appDb = AppDatabase();
   await SeedLoader(appDb).seedIfNeeded();
   await KoReadingPrefs.load();
-  await UiLang.init(); // 화면 언어(22개) — 번역 묶음은 앱 안 것부터, 서버 판은 아래 ScriptSync 뒤 다시 읽는다
+  await UiLang.init(); // 화면 언어(29개) — 번역 묶음은 앱 안 것부터, 서버 판은 아래 ScriptSync 뒤 다시 읽는다
   await LearnerPrefs.load();
   await AchievementService.instance.load();
   Purchase.ownStream = standalone; // 통합 앱이면 공용 결제가 구매 스트림을 넘겨준다
@@ -110,8 +110,12 @@ class PolishUniverseApp extends StatelessWidget {
             data: mq.copyWith(
               textScaler: mq.textScaler.clamp(maxScaleFactor: 1.2),
             ),
-            // 두 화면 기기(듀오) 가림·좌우 시스템 여백 — 모든 화면 공통(외부 리뷰 12-13, vi 와 같은 틀)
-            child: DisplayFeatureInset(child: child ?? const SizedBox.shrink()),
+            // 아랍어·페르시아어 화면은 오른쪽에서 왼쪽으로 — 대화상자·메뉴도 이 아래라 함께 바뀐다
+            child: Directionality(
+              textDirection: UiLang.isRtl(lang.split('|').first) ? TextDirection.rtl : TextDirection.ltr,
+              // 두 화면 기기(듀오) 가림·좌우 시스템 여백 — 모든 화면 공통(외부 리뷰 12-13, vi 와 같은 틀)
+              child: DisplayFeatureInset(child: child ?? const SizedBox.shrink()),
+            ),
           );
         },
         // 첫 실행 = 내려받기 → 화면 언어 → 홈(공통 12-08). 언어를 고르면 notifier 가 바뀌어 여기로 다시 온다

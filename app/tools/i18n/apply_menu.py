@@ -11,6 +11,7 @@ ex = json.loads((R / 'data/i18n/extra.json').read_text(encoding='utf-8'))
 KEEP = {('ja', '소유격'), ('kk', '확인')}   # 이 앱 번역을 지킴(uk 12-04): 폴란드어 격 이름 生格 · 버튼 OK
 for p in sorted((R / 'data/i18n/tr').glob('*.json')):
     c = p.stem
+    if not (M / f'shared/{c}.json').exists(): print(c, '번역표 없음 — 건너뜀'); continue   # 12-13 새 7개 언어는 표가 없을 수 있다
     tab = json.loads((M / f'shared/{c}.json').read_text(encoding='utf-8'))
     tab.update(json.loads((M / f'app/pl/{c}.json').read_text(encoding='utf-8')))
     d = json.loads(p.read_text(encoding='utf-8'))

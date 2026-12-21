@@ -3,6 +3,11 @@
 _전체 다시 씀 2026-11-03, 상태 표 2026-11-06 갱신. 공통 절차 = `~/talkverse/LANG_APP_REPLICATE_PROMPT.md`(①캐릭터 → ②UX/UI → ③아이패드 빌드 → ④회화는 사용자 지시 뒤). 앱 규칙 = `app/CLAUDE.md`._
 
 
+## ★ 화면 언어 +7 (2026-12-21, 브랜치 ui-lang-8 — PR 전)
+- 간체(zh-Hans)·러·튀·헝·그·아랍·페르시아 = 29개 언어(pl 은 배우는 말이라 화면 언어 아님). 코드 08a2865, 번역 파일은 이 커밋(`app/data/i18n/tr/<7>.json`, `content_tr/<7>/`, `assets/data/i18n/<7>.json`, extra.json·word_fix.json 에 7개 언어 줄만 추가).
+- 앱 이름: 波兰语宇宙 · Польская вселенная · Lehçe Evreni · Lengyel Univerzum · Πολωνικό Σύμπαν · عالم البولندية · جهان لهستانی.
+- 사용자 할 일: `flutter test test/ui_lang_test.dart`·`flutter analyze`, `python3 tools/script_publish.py --publish`(화면 묶음), `python3 tools/i18n/pack_content.py zh-Hans ru tr hu el ar fa --upload`(뜻풀이 묶음 → R2), 빌드.
+
 ## ★ 필수 회화 5편 (2026-12-19 끝 — 빌드만 남음, 절차 `~/talkverse/READY/TV_ESSENTIAL_ROLLOUT_20261214.md`)
 - **원고 = Fable 하위 에이전트 작성**(12-19, 12-14 은 Fable 한도로 실패): `app/assets/data/dialogues/R1/friends/tv_01·02`, `life/tv_03·05`, `survival/tv_04`(`series: 토크버스 필수 회화`, `free: true`). 커밋 8af641c, 서버 원고 rev 34(12-14 뱃지 문구 20개 언어도 함께).
   1 숫자 · 그건 누구 번호야 / 2 시간 · 여덟 시 반이 아니야 / 3 요일 · 그럼 언제 만들어 / 4 돈 · 잔돈 없으세요 / 5 큰 숫자 · 천 즈워티짜리 집.
