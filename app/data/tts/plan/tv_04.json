@@ -1,0 +1,136 @@
+{
+ "ep": "tv_04",
+ "cast": {
+  "C": "woman_m"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "polite",
+     "Dzień dobry. Ile kosztuje obwarzanek?"
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "polite",
+     "Dzień dobry. Cztery złote."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "polite",
+     "A obwarzanek z serem?"
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "polite",
+     "Z serem pięć złotych."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "cheerful",
+     "Poproszę jeden z serem."
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "polite",
+     "Proszę bardzo. Pięć złotych."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "polite",
+     "Proszę. Mam sto złotych."
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "worried",
+     "Sto złotych? Nie ma pan drobnych?"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "worried",
+      "Sto złotych? Nie ma pani drobnych?"
+     ]
+    ]
+   }
+  },
+  "9": {
+   "segs": [
+    [
+     "flustered",
+     "Mam dwa złote i pięćdziesiąt groszy."
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "neutral",
+     "Dwa pięćdziesiąt? To za mało."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "worried",
+     "Przepraszam. To co robimy?"
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "gentle",
+     "Dobrze, wydam resztę. Dziewięćdziesiąt pięć złotych."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "surprised",
+     "Dziękuję. Ojej, same monety?"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "teasing",
+     "Tak. Teraz ma pan drobne!"
+    ]
+   ],
+   "f": {
+    "segs": [
+     [
+      "teasing",
+      "Tak. Teraz ma pani drobne!"
+     ]
+    ]
+   }
+  }
+ }
+}

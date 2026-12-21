@@ -1,0 +1,129 @@
+{
+ "ep": "tv_01",
+ "cast": {
+  "B": "kasia",
+  "C": "kuba"
+ },
+ "turns": {
+  "1": {
+   "segs": [
+    [
+     "cheerful",
+     "Daj mi swój numer telefonu."
+    ]
+   ]
+  },
+  "2": {
+   "segs": [
+    [
+     "flustered",
+     "Jasne. Ale nie pamiętam numeru."
+    ]
+   ]
+  },
+  "3": {
+   "segs": [
+    [
+     "gentle",
+     "Nic nie szkodzi. Zobacz w telefonie."
+    ]
+   ]
+  },
+  "4": {
+   "segs": [
+    [
+     "excited",
+     "Mam! Zero, jeden, dwa."
+    ]
+   ]
+  },
+  "5": {
+   "segs": [
+    [
+     "neutral",
+     "Zero, jeden, dwa. Dalej?"
+    ]
+   ]
+  },
+  "6": {
+   "segs": [
+    [
+     "neutral",
+     "Trzy, cztery, pięć."
+    ]
+   ]
+  },
+  "7": {
+   "segs": [
+    [
+     "neutral",
+     "Trzy, cztery, pięć. I co dalej?"
+    ]
+   ]
+  },
+  "8": {
+   "segs": [
+    [
+     "cheerful",
+     "Sześć, siedem, osiem."
+    ]
+   ]
+  },
+  "9": {
+   "segs": [
+    [
+     "teasing",
+     "Sześć, siedem, osiem. A dziewięć?"
+    ]
+   ]
+  },
+  "10": {
+   "segs": [
+    [
+     "amused",
+     "Dziewięć? Nie ma. To już koniec."
+    ]
+   ]
+  },
+  "11": {
+   "segs": [
+    [
+     "cheerful",
+     "Dobrze, dzwonię do ciebie."
+    ]
+   ]
+  },
+  "12": {
+   "segs": [
+    [
+     "surprised",
+     "O, ktoś do mnie dzwoni."
+    ]
+   ]
+  },
+  "13": {
+   "segs": [
+    [
+     "surprised",
+     "Kuba, to ja dzwonię!"
+    ]
+   ]
+  },
+  "14": {
+   "segs": [
+    [
+     "flustered",
+     "Jak to? Mam ten numer pod \"Ja\"!"
+    ]
+   ]
+  },
+  "15": {
+   "segs": [
+    [
+     "amused",
+     "Spoko. Sam to wpisałem. \"Ja\" to ja!"
+    ]
+   ]
+  }
+ }
+}
