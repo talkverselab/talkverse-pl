@@ -3,6 +3,18 @@
 _전체 다시 씀 2026-11-03, 상태 표 2026-11-06 갱신. 공통 절차 = `~/talkverse/LANG_APP_REPLICATE_PROMPT.md`(①캐릭터 → ②UX/UI → ③아이패드 빌드 → ④회화는 사용자 지시 뒤). 앱 규칙 = `app/CLAUDE.md`._
 
 
+## ★ 필수 회화 10편 검수·번역 (2026-12-25, 번역 정지 풀림·검수 지시 — uk)
+- **검수 끝**: 01~05·06~10 두 건(M6 크롬 9226 `READY/gemini_turn.py`, 프롬프트·답 읽기 Opus 5.6 = `claude -p --model claude-opus-5-6`). 프롬프트·답·판단 `app/data/newdlg/TV/review_*`. 커밋 0c40e1e.
+- **6~10편 앱 자산으로**: `R1/friends/tv_06·09`, `life/tv_07·08`, `survival/tv_10`(무료, `usage_test` 71 → 76). 새로 쓸 편 없음.
+- **⚠ 다시 녹음할 세 줄(음성 = PC 작업, uk 가 사용자에게 묻는 중 — 그 전에는 녹음 걸지 말 것)**: 고친 판은 `app/data/newdlg/TV/reviewed/tv_01·02.json`, 앱·서버는 옛 판 그대로.
+  | 편·줄 | 화자 → 목소리 | 새 대사 | 옛 대사 |
+  |---|---|---|---|
+  | tv_01 14 | A(학습자) → `am`(_m) · `af`(_f) 둘 다 | Jak to? Mam ten numer zapisany jako Ja! | Jak to? Mam ten numer pod "Ja"! |
+  | tv_01 15 | C Kuba → `kuba`(_m·_f 둘 다) | Spoko. Sam go wpisałem. Ja to ja! | Sam to wpisałem. "Ja" to ja! |
+  | tv_02 2 | B Kasia → `kasia`(_m·_f 둘 다) | O ósmej. Spotkajmy się o wpół do ósmej. | O ósmej. Spotkajmy się wpół do ósmej. |
+  녹음이 끝나면 reviewed 판을 `assets/data/dialogues/R1/friends/` 에 덮어 → 바뀐 줄 번역(이미 `content_tr/*/tv*.json` 에 있음) → 서버 올림.
+- 번역: 남은 뜻풀이(필수 회화 10편 + tv_01·02 고친 줄) 21개 언어를 Opus 5.6 으로. vi 화면 언어 뱃지 2문구 `extra.json` 에 넣음.
+
 ## ★ 필수 회화 5편 (2026-12-19 끝 — 빌드만 남음, 절차 `~/talkverse/READY/TV_ESSENTIAL_ROLLOUT_20261214.md`)
 - **원고 = Fable 하위 에이전트 작성**(12-19, 12-14 은 Fable 한도로 실패): `app/assets/data/dialogues/R1/friends/tv_01·02`, `life/tv_03·05`, `survival/tv_04`(`series: 토크버스 필수 회화`, `free: true`). 커밋 8af641c, 서버 원고 rev 34(12-14 뱃지 문구 20개 언어도 함께).
   1 숫자 · 그건 누구 번호야 / 2 시간 · 여덟 시 반이 아니야 / 3 요일 · 그럼 언제 만들어 / 4 돈 · 잔돈 없으세요 / 5 큰 숫자 · 천 즈워티짜리 집.
