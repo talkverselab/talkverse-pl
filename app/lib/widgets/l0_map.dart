@@ -4,6 +4,7 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
 
+import '../core/embed_env.dart';
 import '../core/l10n.dart';
 import '../core/theme.dart';
 import '../services/script_sync.dart';
@@ -50,7 +51,7 @@ class L0PlaceMap extends StatelessWidget {
               child: Container(
                 clipBehavior: Clip.antiAlias,
                 decoration: BoxDecoration(borderRadius: BorderRadius.circular(18), border: Border.all(color: AppColors.line)),
-                child: Image.asset('assets/images/map/l0_town.jpg', fit: BoxFit.cover, errorBuilder: (_, _, _) => const CustomPaint(painter: _TownPainter())),
+                child: Image.asset(assetPath('assets/images/map/l0_town.jpg'), fit: BoxFit.cover, errorBuilder: (_, _, _) => const CustomPaint(painter: _TownPainter())),
               ),
             ),
             for (final p in places)
