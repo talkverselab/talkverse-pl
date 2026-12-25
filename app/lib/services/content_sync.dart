@@ -32,6 +32,7 @@ class ContentSync {
   static const wordsManifestUrl = 'https://auth.talkverse.uk/art/pl/manifest';
   static const sceneManifestUrl = 'https://auth.talkverse.uk/art/pl/scene/manifest';
   static const _prefVersion = 'art_version_v1';
+  static const _prefLater = 'art_later_v1'; // 「나중에」를 고른 그림 버전 — 같은 버전이면 켤 때 다시 묻지 않는다
   static const _prefScene = 'art_scene_manifest_v1';
   static const _concurrency = 6;
 
@@ -72,7 +73,29 @@ class ContentSync {
     final need = missing > 0 && stored != _wantedVersion;
     progress.value = SyncProgress(need ? 'download' : 'done', _wanted.length - missing, _wanted.length, false);
     if (!need && stored != _wantedVersion) await prefs.setString(_prefVersion, _wantedVersion!);
-    return need;
+    return need && prefs.getString(_prefLater) != _wantedVersion;
+  }
+
+  /// 그림 목록을 받아 두었는가(없으면 몇 장인지 모른다).
+  bool get listed => _wantedVersion != null;
+
+  /// 아직 받지 않은 그림 수.
+  int get missing => _wanted.entries.where((e) => _index[e.key] != e.value).length;
+
+  /// 설정 줄에 보일 「받은 수 / 전체」(목록이 없으면 …).
+  String get summary => listed ? '${_wanted.length - missing} / ${_wanted.length}' : '…';
+
+  /// 설정에서 열었는데 켤 때 목록을 못 받았으면 다시 받는다. 받았으면 true.
+  Future<bool> ensureListed() async {
+    if (!listed) await init(large: _large);
+    return listed;
+  }
+
+  /// 「나중에」 — 받기를 멈추고, 이 버전은 켤 때 다시 묻지 않는다(설정에서 이어 받는다).
+  Future<void> later() async {
+    cancel();
+    final v = _wantedVersion;
+    if (v != null) await (await Prefs.getInstance()).setString(_prefLater, v);
   }
 
   Future<bool> _fetchManifests(Prefs prefs) async {
@@ -130,7 +153,14 @@ class ContentSync {
 
   /// 모자란 파일을 내려받는다(여러 번 불러도 한 번만 돈다). 끝나면 버전을 저장.
   Future<void>? _running;
-  Future<void> download() => _running ??= _download().whenComplete(() => _running = null);
+  Future<void> download() async {
+    final r = _running;
+    if (r != null) {
+      if (!_cancel) return r;
+      await r; // 멈추는 중이면 다 멈춘 뒤 새로 시작한다
+    }
+    await (_running ??= _download().whenComplete(() => _running = null));
+  }
 
   Future<void> _download() async {
     _cancel = false;
@@ -230,12 +260,12 @@ class ContentSync {
     }
   }
 
-  /// 이번 버전 그림 수·대략 크기(MB) — 로딩 화면 안내용.
+  /// 앞으로 받을 그림 수·대략 크기(MB, 적어도 1) — 받기 전에 묻는 화면용.
   (int, int) get estimate {
-    final n = _wanted.length;
-    final cuts = _wanted.keys.where((k) => k.startsWith('scene/')).length;
-    final mb = (cuts * (_large ? 120 : 44) + (n - cuts) * 27) ~/ 1024;
-    return (n, mb);
+    final keys = [for (final e in _wanted.entries) if (_index[e.key] != e.value) e.key];
+    final cuts = keys.where((k) => k.startsWith('scene/')).length;
+    final mb = (cuts * (_large ? 120 : 44) + (keys.length - cuts) * 27) / 1024;
+    return (keys.length, keys.isEmpty ? 0 : mb.round().clamp(1, 9999));
   }
 }
 

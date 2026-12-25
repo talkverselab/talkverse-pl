@@ -4,11 +4,13 @@ import '../core/tr_text.dart';
 
 import 'about_screen.dart';
 import 'login_screen.dart';
+import 'sync_screen.dart';
 
 import '../data/account.dart';
 import '../data/entitlement.dart';
 import '../data/purchase.dart';
 import '../embed.dart';
+import '../services/content_sync.dart';
 import '../services/ko_reading.dart';
 import '../services/learner_prefs.dart';
 
@@ -119,7 +121,7 @@ class ProfileScreen extends StatelessWidget {
           const SizedBox(height: 18),
           _SectionTitle(tr('설정')),
           const SizedBox(height: 8),
-          ValueListenableBuilder<bool>(valueListenable: KoReadingPrefs.show, builder: (context, on, _) => _SettingsGroup(
+          ListenableBuilder(listenable: Listenable.merge([KoReadingPrefs.show, ContentSync.instance.progress]), builder: (context, _) { final on = KoReadingPrefs.show.value; return _SettingsGroup(
             items: [
               // 통합 앱(Talkverse)에서만: 다른 언어로(2026-11-09)
               if (switchLanguage != null)
@@ -136,8 +138,17 @@ class ProfileScreen extends StatelessWidget {
                 subtitle: on ? tr('표시 — 탭하면 숨김') : tr('미표시 — 탭하면 표시'),
                 onTap: () => KoReadingPrefs.toggleWithHint(context),
               ),
+              // 첫 화면에서 「나중에」를 골랐거나 받다 멈춘 그림을 이어 받는 곳(2026-12-25)
+              _SettingItem(
+                icon: Icons.download_outlined,
+                title: tr('그림 내려받기'),
+                subtitle: ContentSync.instance.summary,
+                onTap: ContentSync.instance.listed && ContentSync.instance.missing == 0
+                    ? null
+                    : () => Navigator.of(context, rootNavigator: true).push(MaterialPageRoute<void>(builder: (_) => const SyncScreen())),
+              ),
             ],
-          )),
+          ); }),
           const SizedBox(height: 16),
           _SectionTitle(tr('정보')),
           const SizedBox(height: 8),
