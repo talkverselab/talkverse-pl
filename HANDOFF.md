@@ -1,7 +1,8 @@
 ## ★ 지금 상태 (2026-12-25, world 계정)
-- **최종 빌드 26**(Android) https://apps.talkverse.uk/PIaqQ/1531 — 커밋 fe944d6, 서버 원고 rev 38. PC 백업은 아직(PC 재개 뒤). 다음 번호 27.
+- **최종 빌드 26**(Android) https://apps.talkverse.uk/PIaqQ/1531 — 커밋 fe944d6, 서버 원고 rev 39(tv_01 전화번호 여덟 자리에서 끊기게, 8·9·10줄). PC 백업은 아직(PC 재개 뒤). 다음 번호 27.
 - 끝난 일: 조연 이름 rev 36 · 문화 점검 `~/talkverse/READY/culture/pl.md`(상 2편은 고침 rev 37, 중·하는 목록만) · release.yml · 안드로이드 구독 바꾸기(fca2312, 스토어 실구매 확인은 안 함) · tv_01·02 고친 판 rev 38.
-- 기다리는 일(둘 다 uk 가 알림): 아이폰 TestFlight(안드로이드 전부 끝난 뒤, build_turn.sh 로) · 다시 녹음 11줄 `~/talkverse/READY/rerecord/pl.tsv`(PC 차례).
+- 아이폰 TestFlight: 커밋 fe944d6 을 따로 꺼낸 폴더(git worktree, 스크래치 ios26)에서 build_turn.sh 로 줄 섬(12-25 17:38). 끝나면 `git worktree remove`.
+- 기다리는 일(uk 가 알림): 다시 녹음 14줄 `~/talkverse/READY/rerecord/pl.tsv`(PC 차례).
 
 # HANDOFF — talkverse-pl (폴란드어유니버스)
 
