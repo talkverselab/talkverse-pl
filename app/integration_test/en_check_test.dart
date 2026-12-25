@@ -103,7 +103,7 @@ void main() {
     final newFree = svc.all.where((d) => RegExp(r'_n\d+$').hasMatch(d.id) && !Entitlement.dialogueLocked(d.id, d.region, d.free)).firstOrNull; // 열려 있는 새 회화(대사 화면)
     final locked = svc.all.firstWhere((d) => Entitlement.dialogueLocked(d.id, d.region, d.free));
 
-    await t.pumpWidget(const PolishUniverseApp());
+    await t.pumpWidget(const PolishUniverseApp(startup: AlwaysStoppedAnimation(false)));
     await wait(t, 3000);
     await UiLang.set('en');
     await wait(t, 2000);

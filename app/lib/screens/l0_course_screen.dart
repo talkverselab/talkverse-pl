@@ -59,6 +59,7 @@ class L0Data {
       if (bundles.isNotEmpty) {
         try {
           await L0Progress.migrate(file, bundles);
+          await L0Progress.migrateIds(bundles);
         } catch (_) {}
       }
       _cacheFemale = female;
@@ -125,7 +126,7 @@ class L0Bundle {
 /// 기록 — 말할 수 있다고 체크한 문장, 새 문장을 본 날, 가장 높았던 달성률.
 class L0Progress {
   // 본 묶음: v2 = 묶음 차례(12-13 상황 묶음), 옛 v1 = 20문장씩 일차 — [migrate] 가 한 번 옮긴다.
-  static const _kKnown = 'l0_known_v1', _kDays = 'l0_days_v2', _kOldDays = 'l0_days_v1', _kMigrated = 'l0_bundles_migrated_v1', _kBest = 'l0_best_v1', _kRuns = 'l0_runs_v1';
+  static const _kKnown = 'l0_known_v1', _kDays = 'l0_days_v2', _kSeen = 'l0_seen_bundles_v1', _kOldDays = 'l0_days_v1', _kMigrated = 'l0_bundles_migrated_v1', _kBest = 'l0_best_v1', _kRuns = 'l0_runs_v1';
 
   /// 옛 일차 기록 → 묶음 기록(한 번만). [fileOrder] = 문장 파일 차례(옛 N일차 = 20개씩 N번째). 묶음의 문장이 모두 옛날에 본 일차 안이면 「본 묶음」.
   static Future<void> migrate(List<L0Item> fileOrder, List<L0Bundle> table, {int oldPerDay = 20}) async {
@@ -145,13 +146,27 @@ class L0Progress {
   }
 
   static Future<Set<String>> known() async => ((await Prefs.getInstance()).getStringList(_kKnown) ?? const []).toSet();
-  static Future<Set<int>> seenDays() async =>
-      ((await Prefs.getInstance()).getStringList(_kDays) ?? const []).map(int.parse).toSet();
+
+  /// 본 묶음을 차례(v2) 대신 묶음 id 로 — 서버에서 묶음이 끼워지거나 순서가 바뀌어도 다른 묶음에 붙지 않게(한 번만, 2026-12-26).
+  static Future<void> migrateIds(List<L0Bundle> table) async {
+    final p = await Prefs.getInstance();
+    if (p.containsKey(_kSeen)) return;
+    final old = (p.getStringList(_kDays) ?? const []).map(int.tryParse).toSet();
+    await p.setStringList(_kSeen, [for (final (i, b) in table.indexed) if (old.contains(i + 1)) b.id]);
+  }
+
+  static Future<Set<int>> seenDays() async {
+    final p = await Prefs.getInstance();
+    if (L0Data.bundles.isEmpty) return (p.getStringList(_kDays) ?? const []).map(int.parse).toSet();
+    final seen = (p.getStringList(_kSeen) ?? const []).toSet();
+    return {for (final (i, b) in L0Data.bundles.indexed) if (seen.contains(b.id)) i + 1};
+  }
 
   static Future<void> markDay(int day) async {
     final p = await Prefs.getInstance();
-    final s = (p.getStringList(_kDays) ?? <String>[]).toSet()..add('$day');
-    await p.setStringList(_kDays, s.toList());
+    final id = L0Data.bundleOf(day)?.id;
+    final key = id == null ? _kDays : _kSeen;
+    await p.setStringList(key, {...?p.getStringList(key), id ?? '$day'}.toList());
   }
 
   /// 복습 한 번을 적고 칭찬 줄을 돌려준다. [reviewed] 가운데 [checked] 만 「말할 수 있는 문장」으로 남긴다.

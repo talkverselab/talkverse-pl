@@ -38,7 +38,7 @@ void main() {
     await UiLang.set('ko'); // 화면 언어 고르기 화면을 건너뛴다
     await LearnerPrefs.load();
     await AchievementService.instance.load();
-    await t.pumpWidget(const PolishUniverseApp());
+    await t.pumpWidget(const PolishUniverseApp(startup: AlwaysStoppedAnimation(false)));
     await wait(t, 1500);
     await shot(t, '01_home_wide');
 

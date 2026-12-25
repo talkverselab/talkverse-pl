@@ -91,7 +91,8 @@ class UserMemos extends Table {
   UserMemos,
 ])
 class AppDatabase extends _$AppDatabase {
-  AppDatabase() : super(_openConnection());
+  /// [executor] 는 시험에서만 준다(메모리 DB 등).
+  AppDatabase([QueryExecutor? executor]) : super(executor ?? _openConnection());
 
   @override
   int get schemaVersion => 2;
