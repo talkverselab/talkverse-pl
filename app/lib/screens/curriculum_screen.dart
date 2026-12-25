@@ -37,6 +37,7 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
   @override
   void initState() {
     super.initState();
+    DialogueService.instance.revision.addListener(_onRevision);
     _svc.ensureLoaded().then((_) {
       if (!mounted) return;
       setState(() {
@@ -47,6 +48,15 @@ class _CurriculumScreenState extends State<CurriculumScreen> {
       });
     });
   }
+
+  @override
+  void dispose() {
+    DialogueService.instance.revision.removeListener(_onRevision);
+    super.dispose();
+  }
+
+  /// 서버 원고가 늦게 와서 편 목록을 다시 읽었다 — 고르던 편 가운데 없어진 것은 뺀다.
+  void _onRevision() => setState(() => _picked.removeWhere((id) => DialogueService.instance.byId(id) == null));
 
   bool _stageLocked(String lv) => _svc.stageMode && Entitlement.stageLocked(int.tryParse(lv) ?? 1);
 

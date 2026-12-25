@@ -277,6 +277,7 @@ class DialogueService {
     ScriptSync.instance.refresh().then((changed) async {
       if (!changed && ScriptSync.instance.rev == before) return; // 읽는 사이에 받기가 끝났을 수도 있다
       await _readAll();
+      await UiLang.reload(); // 새 대사의 번역까지 읽은 뒤 화면에 알린다
       revision.value++;
     });
   }
