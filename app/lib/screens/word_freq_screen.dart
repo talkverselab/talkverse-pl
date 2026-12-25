@@ -201,8 +201,11 @@ class _ModeButton extends StatelessWidget {
 }
 
 /// 한 단원 = 20어. 머리줄(단원 번호·순위 범위·구간) + 네모 타일 격자.
-/// 12+ 기준(_uk_common 10번)으로 화면에서 빼는 낱말 — 취함·클럽·성적 낱말·비속어·마약.
-const _kHidden = {'pijany', 'klub', 'seks', 'seksowny', 'cholera', 'narkotyk', 'tyłek'};
+/// 12+ 기준(_uk_common 10번)으로 화면에서 빼는 낱말 — 취함·클럽·성적 낱말·비속어·마약, 거친 말·사람을 깎아내리는 말(12-26).
+const _kHidden = {
+  'pijany', 'klub', 'seks', 'seksowny', 'seksualny', 'cholera', 'narkotyk', 'tyłek', //
+  'kurde', 'cholernie', 'szlag', 'idiota', 'palant', 'frajer', 'wariat', 'baba',
+};
 
 class _UnitBlock extends StatelessWidget {
   final int index, cols;

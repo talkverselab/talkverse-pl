@@ -101,7 +101,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 100,razem,adv,,함께·합계,,,Top500,A1
 101,czas,n,,시간,,,Top500,A1
 102,dzień,n,,날·낮,,,Top500,A1
-103,godzina,n,,시,,,Top500,A1
+103,godzina,n,,시 / 시간(60분),,,Top500,A1
 104,dom,n,,집,,,Top500,A1
 105,praca,n,,일,,,Top500,A1
 106,szkoła,n,,학교,,,Top500,A1

@@ -32,4 +32,11 @@ void main() {
     final words = File('assets/data/freq/cliff_words_pl.csv').readAsLinesSync().skip(1).map((l) => l.split(',')).where((c) => c.length > 1).map((c) => c[1]);
     expect({for (final x in words) if (x.isNotEmpty && x[0] != x[0].toLowerCase()) x}, ok);
   });
+
+  test('낱말표: 자막 조각·영어 낱말이 없고, 같은 낱말이 두 번 나오지 않는다', () {
+    final words = File('assets/data/freq/cliff_words_pl.csv').readAsLinesSync().skip(1).map((l) => l.split(',')).where((c) => c.length > 1).map((c) => c[1]).toList();
+    expect(words.toSet().length, words.length);
+    expect(words.toSet().intersection({'the', 'it', 'of', 'in', 'you', 'and', 'sir', 's', 'd', 't', 'owi', 'cie', 'musze', 'prosze'}), isEmpty);
+    expect(words, containsAll(['cię', 'muszę', 'proszę', 'z dala', 'wynoś się', 'dowiedzieć się']));
+  });
 }

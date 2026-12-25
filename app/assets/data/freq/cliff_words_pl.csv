@@ -158,13 +158,13 @@ rank,word,ko,region
 164,tata,아빠,R2
 165,zły,나쁜,R2
 167,pójść,가다,R2
-168,droga,길/비싼,R2
+168,droga,길,R2
 169,wielki,큰,R2
 170,świat,세계,R2
 171,kilka,몇몇,R2
 172,niech,~하게 하라,R2
 173,pamiętać,기억하다,R2
-174,wziąć,가지다/받다,R2
+174,wziąć,잡다 / 가져가다,R2
 175,słuchać,듣다,R2
 176,ostatni,마지막의,R2
 177,oczywiście,물론,R2
@@ -183,7 +183,7 @@ rank,word,ko,region
 192,jasny,밝은 / 분명한,R2
 193,wtedy,그때,R2
 194,przestać,그만두다,R2
-195,godzina,시,R2
+195,godzina,시 / 시간(60분),R2
 196,cholera,젠장,R2
 197,pracować,일하다,R2
 198,drugi,두 번째의/다른,R2
@@ -301,7 +301,6 @@ rank,word,ko,region
 314,drzwi,문,R3
 315,dokładnie,정확히,R3
 316,mężczyzna,남자,R3
-317,oh,오,R3
 318,mieszkać,살다(거주),R3
 319,zaczynać,시작하다,R3
 320,ziemia,땅/지구,R3
@@ -342,10 +341,9 @@ rank,word,ko,region
 357,środek,가운데 / 수단,R3
 358,miło,반갑게 · 기쁘게(miło mi 반갑습니다),R3
 359,potrafić,~할 수 있다,R3
-360,sir,선생님,R3
 361,jakby,마치 ~처럼,R3
 362,prawie,거의,R3
-363,dowiedzieć,알게 되다,R3
+363,dowiedzieć się,알게 되다,R3
 364,twarz,얼굴,R3
 365,patrzeć,보다 / 바라보다,R3
 366,jesteście,(너희는) ~이다,R3
@@ -363,7 +361,6 @@ rank,word,ko,region
 379,przecież,어쨌든/그야,R3
 380,brać,가지다/받다,R3
 381,ciągle,계속,R3
-382,c,(알파벳) c,R3
 383,zgadzać się,동의하다,R3
 384,wystarczyć,충분하다,R3
 385,prowadzić,운전하다/이끌다,R3
@@ -416,7 +413,6 @@ rank,word,ko,region
 435,szpital,병원,R3
 436,szczęśliwy,행복한,R3
 437,zamknij,닫아라/닥쳐라,R3
-438,the,(영어) 그,R3
 439,siła,힘,R3
 440,bać się,무서워하다,R3
 441,możliwy,가능한,R3
@@ -426,7 +422,7 @@ rank,word,ko,region
 445,spróbować,시도하다,R3
 447,oto,여기 ~이 있다,R3
 448,walczyć,싸우다,R3
-449,nazwisko,성/이름,R3
+449,nazwisko,성씨,R3
 450,dopóki,~하는 동안,R3
 451,wolny,자유로운/느린,R3
 452,blisko,가까이,R3
@@ -492,9 +488,8 @@ rank,word,ko,region
 515,obchodzić,상관있다 / 기념하다,R3
 516,podać,건네다 · (음식을) 내다,R3
 517,dolar,달러,R3
-518,raczej,오히려,R3
+518,raczej,아마 (~인 편) / ~라기보다,R3
 519,wygrać,이기다,R3
-520,s,(약어) s,R3
 521,wcale,전혀,R3
 522,błąd,실수/오류,R3
 523,napisać,쓰다,R3
@@ -580,7 +575,6 @@ rank,word,ko,region
 613,impreza,파티,R4
 614,uczucie,감정,R4
 615,lecz,그러나,R4
-616,d,(약어) d,R4
 617,karta,카드,R4
 618,pasować,어울리다 / 맞다,R4
 619,sklep,가게,R4
@@ -662,7 +656,6 @@ rank,word,ko,region
 705,wyjaśnić,설명하다,R4
 706,główny,주요한 · 중앙의,R4
 707,kazać,시키다 / 명령하다,R4
-708,you,(영어) 너,R4
 709,kończyć,끝내다,R4
 710,okej,좋아,R4
 711,umowa,계약,R4
@@ -675,7 +668,6 @@ rank,word,ko,region
 718,trudno,어렵게/힘들게,R4
 720,hotel,호텔,R4
 721,głupia,멍청한,R4
-722,t,(약어) t,R4
 723,okay,좋아,R4
 724,mowa,말 / 연설,R4
 725,zmieniać,바꾸다,R4
@@ -805,7 +797,6 @@ rank,word,ko,region
 865,znak,표지/신호,R4
 866,póki,~하는 동안,R4
 867,cicho,조용히,R4
-868,uh,어(감탄사),R4
 869,zastanawiać się,곰곰이 생각하다,R4
 870,jajo,알 / 달걀,R4
 871,pochodzić,출신이다,R4
@@ -941,10 +932,8 @@ rank,word,ko,region
 1012,zagrać,연주하다 / 경기하다,R4
 1013,dotykać,만지다,R4
 1015,tracić,잃다,R4
-1016,and,그리고(영어),R4
 1017,nos,코,R4
 1018,spytać,묻다,R4
-1019,hey,이봐,R4
 1020,zdawać,시험 보다 / 넘기다,R4
 1021,traktować,대하다 / 다루다,R4
 1022,para,쌍 / 커플,R4
@@ -1027,7 +1016,7 @@ rank,word,ko,region
 1112,obowiązek,의무,R4
 1113,stacja,역 / 방송국,R4
 1114,ach,아,R4
-1115,cie,너를(줄임),R4
+1115,cię,너를,R4
 1116,piłka,공,R4
 1117,stawać,서다 / 되다,R4
 1118,lód,얼음,R4
@@ -1121,7 +1110,6 @@ rank,word,ko,region
 1218,szybki,빠른,R4
 1219,kilometr,킬로미터,R4
 1220,ależ,하지만/아니,R4
-1222,yeah,응/그래,R4
 1223,forsa,돈(구어),R4
 1224,śmieć,감히 ~하다 / 쓰레기,R4
 1225,zbliżać się,다가가다,R4
@@ -1187,7 +1175,6 @@ rank,word,ko,region
 1295,niewiele,별로 없는/조금,R4
 1296,codziennie,매일,R4
 1298,zastrzelić,쏴 죽이다,R4
-1299,it,(영어) 그것,R4
 1300,znany,유명한,R4
 1301,zgłosić,신고하다,R4
 1302,napić się,마시다 / 한잔하다,R4
@@ -1217,7 +1204,6 @@ rank,word,ko,region
 1328,wina,잘못/죄,R4
 1332,szczery,솔직한,R4
 1333,podobno,~라고 한다,R4
-1335,me,나의,R4
 1336,obserwować,관찰하다,R4
 1338,tańczyć,춤추다,R4
 1339,znajdź,찾아,R4
@@ -1227,7 +1213,7 @@ rank,word,ko,region
 1344,wprowadzić,도입하다 / 들여보내다,R4
 1345,sprzedawać,팔다,R4
 1346,zostaniesz,(너는) 남을 것이다,R4
-1347,dala,멀리,R4
+1347,z dala,멀리서 / 떨어져서,R4
 1348,urodziny,생일,R4
 1349,położyć,놓다 / 눕히다,R4
 1350,przeczytać,읽다,R4
@@ -1280,11 +1266,9 @@ rank,word,ko,region
 1407,liczba,수 / 숫자,R4
 1409,wydostać,빠져나오다,R4
 1410,medyczny,의학의 / 의료의,R4
-1411,em,음,R4
 1412,poddać się,항복하다 / 포기하다,R4
 1413,dokonać,해내다 / 이루다,R4
 1414,oprócz,~외에,R4
-1415,of,(영어) ~의,R4
 1416,królowa,여왕,R4
 1417,wspomnienie,추억 / 기억,R4
 1418,biznes,사업,R4
@@ -1334,7 +1318,6 @@ rank,word,ko,region
 1467,doprowadzić,이끌다 / 초래하다,R4
 1468,dźwięk,소리,R4
 1469,piętro,층,R4
-1470,la,(외래어) 라,R4
 1471,niebezpieczeństwo,위험,R4
 1473,ucieczka,도망 / 탈출,R4
 1474,potwór,괴물,R4
@@ -1359,13 +1342,11 @@ rank,word,ko,region
 1497,wojsko,군대,R4
 1500,odwiedzić,방문하다,R4
 1501,przydać się,쓸모 있다,R4
-1502,e,(글자) 에,R4
 1503,wysoko,높이,R4
 1504,przyszły,미래의 / 다음의,R4
 1505,odejdź,떠나,R4
 1506,obrona,방어 / 변호,R4
 1507,stanowisko,직위 / 입장,R4
-1511,in,(영어) ~안에,R4
 1512,tłumaczyć,번역하다 / 설명하다,R4
 1513,cudownie,멋지게,R4
 1515,data,날짜,R4
@@ -1412,16 +1393,16 @@ rank,word,ko,region
 1567,zapach,냄새,R4
 1568,ustalić,정하다 / 밝혀내다,R4
 1569,publiczny,공공의,R4
-1570,wynoś,꺼져라,R4
+1570,wynoś się,꺼져라,R4
 1571,otrzymać,받다,R4
 1573,wiatr,바람,R4
 1574,warto,~할 만하다,R4
 1575,wydarzenie,사건 / 행사,R4
-1577,wiec,집회/그러므로,R4
+1577,wiec,집회,R4
 1578,wojskowy,군의 / 군인,R4
 1579,zamek,성 / 자물쇠,R4
 1580,zarzut,혐의 / 비난,R4
-1581,laska,지팡이 / 여자(속어),R4
+1581,laska,지팡이,R4
 1582,wątpić,의심하다,R4
 1583,ratować,구하다,R4
 1584,zimno,춥다/차갑게,R4
@@ -1469,7 +1450,6 @@ rank,word,ko,region
 1634,zachód,서쪽 / 일몰,R4
 1635,faceta,녀석을/남자를,R4
 1637,sprzedaż,판매,R4
-1639,owi,(접미) 그,R4
 1640,zapewne,아마도,R4
 1641,ej,어이,R4
 1642,zeznanie,진술 / 증언,R4
@@ -1525,14 +1505,12 @@ rank,word,ko,region
 1701,francuski,프랑스의 / 프랑스어,R4
 1702,wprost,곧바로/직접,R4
 1704,zaufanie,신뢰,R4
-1705,um,음,R4
 1706,szeryf,보안관,R4
 1707,wujek,삼촌,R4
 1708,powiedzmy,이를테면,R4
 1709,lada,계산대 / 카운터,R4
 1710,żegnać,작별하다,R4
 1711,bój,전투,R4
-1712,b,비(알파벳 B),R4
 1713,przysłać,보내오다,R4
 1714,wraz,함께,R4
 1715,liceum,고등학교,R4
@@ -1541,7 +1519,7 @@ rank,word,ko,region
 1718,rzuć,던져라,R4
 1719,gliniarz,경찰(속어),R4
 1720,koszmar,악몽,R4
-1721,musze,(나는) 해야 한다,R4
+1721,muszę,(나는) 해야 한다,R4
 1722,osiągnąć,달성하다,R4
 1723,kierowca,운전사,R4
 1724,mapa,지도,R4
@@ -1549,7 +1527,6 @@ rank,word,ko,region
 1726,mleko,우유,R4
 1727,zakup,구입 / 쇼핑,R4
 1728,fan,팬,R4
-1729,f,에프(알파벳 F),R4
 1730,dwójka,둘 / 2,R4
 1731,jakikolwiek,어떤 ~든,R4
 1732,wydział,부서 / 학부,R4
@@ -1724,7 +1701,7 @@ rank,word,ko,region
 1935,opowieść,이야기,R4
 1936,pełnia,충만 / 보름달,R4
 1937,wybory,선거,R4
-1938,prosze,부탁합니다,R4
+1938,proszę,부탁합니다,R4
 1939,przynosić,가져오다,R4
 1940,wyobrazić,상상하다,R5
 1943,zazdrosny,질투하는,R5
@@ -2075,7 +2052,6 @@ rank,word,ko,region
 2413,odrzucić,거절하다,R5
 2414,uczciwy,정직한,R5
 2416,porażka,패배 / 실패,R5
-2417,dowiedzieć się,알아내다,R5
 2418,skazać,선고하다,R5
 2419,bawić się,놀다,R5
 2420,amen,아멘,R5

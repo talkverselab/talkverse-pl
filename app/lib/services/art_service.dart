@@ -119,6 +119,8 @@ class ArtService {
         final w = m['word'] as String?;
         if (w != null && w.isNotEmpty) _byWord[w] = key;
       }
+      // 낱말표에서 이름을 바로잡은 낱말(dala → z dala, 12-26) — 서버 그림은 옛 이름으로 있다.
+      if (_byWord['dala'] case final k?) _byWord.putIfAbsent('z dala', () => k);
       return _byWord.isNotEmpty;
     } catch (e) {
       debugPrint('ArtService: manifest 파싱 실패 $e');

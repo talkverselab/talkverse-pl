@@ -226,7 +226,7 @@ FREQ = [
     ("bardzo", "adv", "매우"), ("dobrze", "adv", "잘·좋아요"), ("też", "adv", "~도"), ("tylko", "adv", "~만"), ("już", "adv", "이미·벌써"), ("jeszcze", "adv", "아직·더"),
     ("teraz", "adv", "지금"), ("dzisiaj", "adv", "오늘"), ("jutro", "adv", "내일"), ("może", "adv", "아마 / ~어때?"), ("naprawdę", "adv", "정말"), ("na pewno", "adv", "꼭·분명히"),
     ("tutaj", "adv", "여기"), ("tam", "adv", "저기"), ("prosto", "adv", "곧장"), ("blisko", "adv", "가까이"), ("daleko", "adv", "멀리"), ("razem", "adv", "함께·합계"),
-    ("czas", "n", "시간"), ("dzień", "n", "날·낮"), ("godzina", "n", "시"), ("dom", "n", "집"), ("praca", "n", "일"), ("szkoła", "n", "학교"),
+    ("czas", "n", "시간"), ("dzień", "n", "날·낮"), ("godzina", "n", "시 / 시간(60분)"), ("dom", "n", "집"), ("praca", "n", "일"), ("szkoła", "n", "학교"),
     ("człowiek", "n", "사람"), ("przyjaciel", "n", "친구"), ("rodzina", "n", "가족"), ("mama", "n", "엄마"), ("woda", "n", "물"), ("kawa", "n", "커피"),
     ("jedzenie", "n", "음식"), ("pieniądze", "n", "돈"), ("miasto", "n", "도시"), ("ulica", "n", "거리"), ("sklep", "n", "가게"), ("film", "n", "영화"),
     ("jeden", "num", "1"), ("dwa", "num", "2"), ("trzy", "num", "3"), ("cztery", "num", "4"), ("pięć", "num", "5"), ("dziesięć", "num", "10"), ("sto", "num", "100"),
