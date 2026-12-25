@@ -42,7 +42,6 @@
  "series": "토크버스 필수 회화",
  "free": true,
  "by": "fable 2026-12-21",
- "draft": true,
  "why": "한국어 화자는 존댓말을 어미로 만드는 데 익숙해서, 폴란드어 존대가 「pan/pani + 3인칭 동사」라는 데서 꼭 걸린다(masz → ma pan). 어른에게 ty 로 말하면 실례라서 생존에 직결되고, 말을 놓자는 제안은 윗사람이 먼저 한다는 관행도 같이 익힌다.",
  "turns": [
   {
@@ -75,7 +74,7 @@
    "num": 3,
    "speaker": "B",
    "es": "Psst! Nie ty. Do pana Jerzego mówisz: pan.",
-   "rd": "프스트! 니에 티. 도 파나 예제고 무비슈: 판.",
+   "rd": "프스트! 니에 티. 도 파나 예제고 무비슈, 판.",
    "ko": "쉿! 「ty」 아니야. 예지 아저씨한테는 「pan」이라고 해.",
    "note": "어른·처음 보는 사람에게는 pan(남) / pani(여)",
    "tags": [],
@@ -218,7 +217,7 @@
    "num": 14,
    "speaker": "C",
    "es": "Ty, Kasiu, dalej mów: pan.",
-   "rd": "티, 카시우, 달레이 무프: 판.",
+   "rd": "티, 카시우, 달레이 무프, 판.",
    "ko": "너는, 카시아야, 계속 「pan」이라고 해.",
    "note": "dalej = 계속",
    "tags": [],
@@ -230,9 +229,9 @@
   {
    "num": 15,
    "speaker": "B",
-   "es": "Dlaczego?",
-   "rd": "들라체고?",
-   "ko": "왜요?",
+   "es": "Ale dlaczego?",
+   "rd": "알레 드와체고?",
+   "ko": "근데 왜요?",
    "note": "dlaczego? = 왜?",
    "tags": [],
    "twist": false,

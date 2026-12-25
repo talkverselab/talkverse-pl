@@ -1,0 +1,132 @@
+당신은 폴란드 표준어(język polski ogólny) 원어민 편집자입니다. 아래는 외국인(한국인) 초급(A1) 학습 앱의 짧은 회화 5편 초안이며, 배경은 크라쿠프입니다. 각 편은 한 가지 기초(숫자·시간·요일·돈·큰 숫자)를 웃기는 장면 하나로 외우게 하는 것이 목적이고, 끝부분에 반전이 있습니다. 「나(학습자)」는 학습자 본인입니다. 괄호 안은 한국어 뜻이고, [여성 학습자판]은 학습자가 여성일 때 바뀌는 문장입니다.
+
+이 5편은 이미 그림이 완성되어 있습니다. 장면·등장인물·줄 수·줄 순서·각 줄을 말하는 사람은 바꾸지 말고, 대사만 고쳐 주세요. 현실과 안 맞는 점이 있어도 장면을 새로 짜지 말고 대사 안에서 풀 수 있는 고침을 주세요. 각 편의 「목표」에 적힌 표현은 가르치려는 핵심이니, 틀린 것이 아니라면 남겨 주세요.
+
+검수해 주세요:
+1. 각 줄이 실제 폴란드인이 그 상황에서 쓰는 자연스러운 말인지. 격·성·수·동사의 상(완료/불완료)도 함께 봐 주세요. 어색하거나 틀린 줄은 편·줄 번호와 함께 고친 문장을 주고, 이유를 한국어로 한 줄 적어 주세요.
+2. 폴란드 현실과 안 맞는 것(가격·관행·호칭·말장난)이 있으면 지적해 주세요. 특히 다음이 자연스러운지 하나씩 확인해 주세요(이 항목들은 문제가 없어도 「괜찮음」이라고 짧게 답해 주세요).
+   - 1편 4~8줄: 번호가 012 345 678입니다. 0~8을 차례로 가르치려고 일부러 만든 가상 번호인데, 실제 휴대폰 번호는 0으로 시작하지 않으니 폴란드인에게 많이 거슬리는지. 세 자리씩 한 숫자씩 끊어 부르는 방식이 자연스러운지.
+   - 1편 9~10줄: 「A dziewięć?」 「Nie ma. To już koniec.」 농담이 통하는지.
+   - 1편 13줄: 친구를 부를 때 호격 Kubo 대신 주격 「Kuba, to ja dzwonię!」라고 해도 되는지(3편 1줄 「Kuba, kiedy…」도 같음).
+   - 1편 14~15줄: 「Mam ten numer pod "Ja"!」와 「Sam to wpisałem. "Ja" to ja!」가 자연스러운지. 쿠바가 학습자의 휴대폰에 자기 번호를 「Ja」라는 이름으로 넣어 두었다는 뜻이 바로 전해지는지. 음성으로만 들어도 이해되도록 따옴표 없이 쓰는 더 좋은 문장이 있는지.
+   - 2편 2줄: 「Spotkajmy się wpół do ósmej.」에 o를 넣어 「o wpół do ósmej」로 해야 하는지, o를 빼도 구어에서 자연스러운지.
+   - 2편 1·2·14줄: 영화 시각을 친구끼리 o ósmej, o dziewiątej로 말하는 것이 자연스러운지, 24시간제(o dwudziestej)가 더 흔한지.
+   - 2편 3·4·9줄: ósma trzydzieści, siódma trzydzieści라는 말투와, wpół do ósmej를 여덟 시 반으로 오해하는 장면이 자연스러운지.
+   - 2편 12줄: 「Jeszcze pięć minut, serio.」가 자연스러운지.
+   - 2편 14~16줄: 카시아가 늘 늦어서 영화 시각을 일부러 한 시간 이르게 알려 줬다는 반전이 「Bo zawsze się spóźniam.」만으로 분명하게 전해지는지.
+   - 3편 4줄: 화요일에 「jem obiad u mamy」라고 하는 것이 자연스러운지, obiad를 한국어 「점심」으로 옮겨도 되는지.
+   - 3편 8줄: 동사 없이 「W czwartek pizza, w piątek kebab.」이라고 해도 되는지.
+   - 3편 14줄: 「Sklepy są zamknięte.」가 지금의 일요일 영업 제한에 맞는지. 작은 가게나 편의점은 여는 경우가 있으니 이렇게 잘라 말해도 되는지.
+   - 3편 16줄: 처음의 월요일로 되돌아가는 「Może w poniedziałek?」가 끝줄로 자연스러운지.
+   - 4편 2·4줄: 크라쿠프 오브바자네크 수레의 요즘 가격으로 4즈워티, 치즈 얹은 것 5즈워티가 맞는지. 고친다면 złote/złotych 대비와 12줄의 거스름돈 계산도 맞게 고쳐 주세요.
+   - 4편 5줄: 「Poproszę jeden z serem.」이 수레에서 주문하는 말로 자연스러운지.
+   - 4편 8·14줄: 「Nie ma pan/pani drobnych?」, 「Teraz ma pan/pani drobne!」의 격과 말투가 맞는지.
+   - 4편 9~10줄: 「dwa złote i pięćdziesiąt groszy」와 「Dwa pięćdziesiąt? To za mało.」가 자연스러운지.
+   - 4편 12~14줄: 「wydam resztę」가 맞는지. 95즈워티를 전부 동전으로 거슬러 주는 것이 과장된 농담으로 통하는지, 「same monety」가 자연스러운지.
+   - 5편 2줄: 크라쿠프 집 한 채 값으로 「milion」이 현실적인지.
+   - 5편 4줄: 광고를 보여 주며 「To kosztuje pięć tysięcy.」라고 하는 것이 자연스러운지.
+   - 5편 6줄: 「Trzy tysiące za miesiąc.」에서 za miesiąc가 「한 달에」로 읽히는지, 「한 달 뒤에」로 오해되는지. miesięcznie나 na miesiąc가 더 나은지.
+   - 5편 4·6·8줄: 월세 5000, 3000, 그리고 czynsz(관리비)와 prąd(전기)를 더해 4000즈워티가 크라쿠프 시세와 관행에 맞는지.
+   - 5편 11줄: 집을 두고 「Biorę!」라고 하는 것이 자연스러운지.
+   - 5편 12~14줄: 「Piętnaście metrów, duże drzwi.」가 광고를 읽는 말로 자연스러운지. 차고의 문은 보통 brama라고 하는데 duże drzwi로 해야 반전이 사는지, 시내 차고 월 1000즈워티가 말이 되는지.
+3. 초급(A1) 학습자에게 너무 어려운 낱말이나 문법이 있으면 쉬운 대안을 주세요.
+4. 각 편의 반전(끝부분)이 폴란드인에게도 웃긴지 편마다 한두 줄로 평가해 주세요. 약하다면 같은 장면·같은 인물·같은 줄 수 안에서 대사만 바꾼 대안을 하나 주세요.
+
+2번의 「특히」 항목 말고는, 고칠 것이 없는 줄은 적지 마세요. 설명은 한국어로 적어 주세요.
+
+마지막에 5편 전체를 고친 판으로 한 번 더 적어 주세요. 고치지 않은 줄도 빠짐없이 넣고, 폴란드어만 적고(한국어 뜻 없이), 편 번호·줄 번호·말하는 사람을 그대로 유지해 주세요. [여성 학습자판]이 있는 줄은 그것도 같은 줄에 함께 적어 주세요.
+
+## 1편 숫자 필수 회화 · 그건 누구 번호야
+장면: 크라쿠프 카지미에시의 카페. 카시아가 A(학습자)의 새 폴란드 번호를 묻는데, A는 번호를 못 외워 휴대폰 연락처를 보고 세 자리씩 불러 준다. 옆에는 쿠바가 앉아 있다
+목표: 숫자 0~9: zero · jeden · dwa · trzy · cztery · pięć · sześć · siedem · osiem · dziewięć — 전화번호는 세 자리씩 끊어 부른다
+1. Kasia: Daj mi swój numer telefonu. (네 전화번호 좀 줘.)
+2. 나(학습자): Jasne. Ale nie pamiętam numeru. (그럼. 근데 번호가 기억 안 나.)
+3. Kasia: Nic nie szkodzi. Zobacz w telefonie. (괜찮아. 휴대폰에서 봐.)
+4. 나(학습자): Mam! Zero, jeden, dwa. (찾았다! 영, 일, 이.)
+5. Kasia: Zero, jeden, dwa. Dalej? (영, 일, 이. 다음은?)
+6. 나(학습자): Trzy, cztery, pięć. (삼, 사, 오.)
+7. Kasia: Trzy, cztery, pięć. I co dalej? (삼, 사, 오. 그리고 그다음은?)
+8. 나(학습자): Sześć, siedem, osiem. (육, 칠, 팔.)
+9. Kasia: Sześć, siedem, osiem. A dziewięć? (육, 칠, 팔. 구는?)
+10. 나(학습자): Dziewięć? Nie ma. To już koniec. (구? 없어. 이게 끝이야.)
+11. Kasia: Dobrze, dzwonię do ciebie. (좋아, 너한테 전화 건다.)
+12. Kuba: O, ktoś do mnie dzwoni. (어, 누가 나한테 전화하네.)
+13. Kasia: Kuba, to ja dzwonię! (쿠바, 전화 거는 건 나야!)
+14. 나(학습자): Jak to? Mam ten numer pod "Ja"! (어떻게 된 거야? 이 번호 「나(Ja)」로 저장돼 있는데!)
+15. Kuba: Spoko. Sam to wpisałem. "Ja" to ja! (괜찮아. 내가 직접 넣었거든. 「나」는 나야!)
+
+## 2편 시간 필수 회화 · 여덟 시 반이 아니야
+장면: 카시아와 영화를 보기로 한 저녁. 약속은 「wpół do ósmej」. A(학습자)는 극장 앞에서 기다리며 계속 전화를 건다
+목표: 시간: Która godzina? · Jest ósma · o ósmej(여덟 시에) · wpół do ósmej = 7시 30분(여덟 시를 향한 반) · za piętnaście ósma = 7시 45분 · za pięć minut
+1. 나(학습자): Kasia, o której jest film? (카시아, 영화 몇 시야?)
+2. Kasia: O ósmej. Spotkajmy się wpół do ósmej. (여덟 시. 일곱 시 반에 만나자.)
+3. 나(학습자): Wpół do ósmej? Czyli ósma trzydzieści? (「프푸우 도 우스메이」? 그러니까 여덟 시 삼십 분?)
+4. Kasia: Nie! Wpół do ósmej to siódma trzydzieści. (아니! 그건 일곱 시 삼십 분이야.)
+5. 나(학습자): Aha. Siódma trzydzieści, pod kinem. (아하. 일곱 시 삼십 분, 극장 앞.)
+6. Kasia: Tak. Tylko się nie spóźnij! (응. 늦지나 마!)
+7. 나(학습자): Halo, Kasia? Gdzie jesteś? (여보세요, 카시아? 어디야?)
+8. Kasia: W domu. A która godzina? (집. 근데 몇 시야?)
+9. 나(학습자): Jest siódma trzydzieści! (일곱 시 삼십 분이야!)
+10. Kasia: Ojej! Będę za pięć minut. (어머! 오 분 뒤에 갈게.)
+11. 나(학습자): Kasia, jest za piętnaście ósma! (카시아, 여덟 시 십오 분 전이야!)
+12. Kasia: Jeszcze pięć minut, serio. (오 분만 더, 진짜야.)
+13. 나(학습자): Jest ósma! Film się zaczyna. (여덟 시야! 영화 시작해.)
+14. Kasia: Spokojnie. Film jest o dziewiątej. (진정해. 영화는 아홉 시야.)
+15. 나(학습자): Co? Mówiłaś, że o ósmej! (뭐? 여덟 시라고 했잖아!)
+16. Kasia: Tak. Bo zawsze się spóźniam. (응. 내가 늘 늦으니까.)
+
+## 3편 요일 필수 회화 · 그럼 언제 만들어
+장면: 같이 사는 쿠바와 피에로기 만들 날을 잡는다. 쿠바는 요일마다 사정이 있는데, 그게 전부 먹는 일이다
+목표: 요일 7개와 「~요일에」: w poniedziałek · we wtorek · w środę · w czwartek · w piątek · w sobotę · w niedzielę
+1. 나(학습자): Kuba, kiedy robimy pierogi? (쿠바, 우리 피에로기 언제 만들어?)
+2. Kuba: Nie w poniedziałek. W poniedziałek pracuję. (월요일은 안 돼. 월요일엔 일해.)
+3. 나(학습자): A we wtorek? (그럼 화요일은?)
+4. Kuba: We wtorek jem obiad u mamy. (화요일엔 엄마 집에서 점심 먹어.)
+5. 나(학습자): A środa? Może w środę? (수요일은? 수요일에 어때?)
+6. Kuba: W środę jem u babci. (수요일엔 할머니 집에서 먹어.)
+7. 나(학습자): A w czwartek? W piątek? (목요일은? 금요일은?)
+8. Kuba: W czwartek pizza, w piątek kebab. (목요일엔 피자, 금요일엔 케밥.)
+9. 나(학습자): No dobra. To w sobotę? (그래 알았어. 그럼 토요일?)
+10. Kuba: W sobotę śpię. Cały dzień. (토요일엔 자. 하루 종일.)
+11. 나(학습자): Została tylko niedziela! (일요일밖에 안 남았어!)
+12. Kuba: Super! W niedzielę mam czas. (좋아! 일요일엔 시간 있어.)
+13. 나(학습자): Świetnie. W niedzielę rano kupię mąkę. (잘됐다. 일요일 아침에 밀가루 살게.)
+14. Kuba: W niedzielę? Sklepy są zamknięte. (일요일에? 가게들 문 닫아.)
+15. 나(학습자): No nie! To kiedy? (아 진짜! 그럼 언제?)
+16. Kuba: Spoko. Może w poniedziałek? (괜찮아. 월요일은 어때?)
+
+## 4편 돈 필수 회화 · 잔돈 없으세요
+장면: 크라쿠프 중앙 광장의 파란 오브바자네크(고리 빵) 수레. 5즈워티짜리 빵 하나를 사려는데 A(학습자)의 지갑에는 100즈워티 지폐뿐이다
+목표: 돈: Ile kosztuje? · 2~4 złote / 5 이상 złotych · grosz(1즈워티 = 100 groszy) · drobne(잔돈) · reszta(거스름돈)
+1. 나(학습자): Dzień dobry. Ile kosztuje obwarzanek? (안녕하세요. 오브바자네크 얼마예요?)
+2. Sprzedawczyni: Dzień dobry. Cztery złote. (안녕하세요. 4즈워티예요.)
+3. 나(학습자): A obwarzanek z serem? (치즈 얹은 건요?)
+4. Sprzedawczyni: Z serem pięć złotych. (치즈 얹은 건 5즈워티요.)
+5. 나(학습자): Poproszę jeden z serem. (치즈 얹은 거 하나 주세요.)
+6. Sprzedawczyni: Proszę bardzo. Pięć złotych. (여기요. 5즈워티입니다.)
+7. 나(학습자): Proszę. Mam sto złotych. (여기요. 100즈워티짜리예요.)
+8. Sprzedawczyni: Sto złotych? Nie ma pan drobnych? (100즈워티요? 잔돈 없으세요?) [여성 학습자판: Sto złotych? Nie ma pani drobnych?]
+9. 나(학습자): Mam dwa złote i pięćdziesiąt groszy. (2즈워티 50그로시 있어요.)
+10. Sprzedawczyni: Dwa pięćdziesiąt? To za mało. (2.50요? 그건 모자라요.)
+11. 나(학습자): Przepraszam. To co robimy? (죄송해요. 그럼 어떡하죠?)
+12. Sprzedawczyni: Dobrze, wydam resztę. Dziewięćdziesiąt pięć złotych. (좋아요, 거슬러 드릴게요. 95즈워티.)
+13. 나(학습자): Dziękuję. Ojej, same monety? (감사합니다. 어머, 전부 동전이에요?)
+14. Sprzedawczyni: Tak. Teraz ma pan drobne! (네. 이제 잔돈 있으시네요!) [여성 학습자판: Tak. Teraz ma pani drobne!]
+
+## 5편 큰 숫자 필수 회화 · 천 즈워티짜리 집
+장면: 크라쿠프에서 살 집을 구하는 A(학습자). 올라가 휴대폰으로 월세 광고를 하나씩 읽어 준다
+목표: 큰 숫자: tysiąc(1,000) · 2~4 tysiące · 5 이상 tysięcy · milion(백만) — 월세 묻기 za miesiąc · za drogo
+1. 나(학습자): Ola, szukam mieszkania w Krakowie. (올라, 나 크라쿠프에서 집 구하고 있어.)
+2. Ola: Kupić? Mieszkanie kosztuje milion! (사려고? 집 한 채가 백만이야!)
+3. 나(학습자): Nie kupić, wynająć! Nie mam miliona. (사는 게 아니라 빌리는 거야! 백만은 없어.)
+4. Ola: Dobra. To kosztuje pięć tysięcy. (알았어. 이건 오천이야.)
+5. 나(학습자): Pięć tysięcy? Za drogo! (오천? 너무 비싸!)
+6. Ola: A to? Trzy tysiące za miesiąc. (그럼 이건? 한 달에 삼천.)
+7. 나(학습자): Trzy tysiące złotych? Lepiej. (삼천 즈워티? 좀 낫네.)
+8. Ola: Plus czynsz i prąd. Razem cztery tysiące. (관리비랑 전기는 따로야. 다 해서 사천.)
+9. 나(학습자): Cztery tysiące? Też za drogo! (사천? 그것도 너무 비싸!)
+10. Ola: Czekaj. Tu jest za tysiąc! (잠깐. 여기 천짜리가 있어!)
+11. 나(학습자): Tysiąc złotych? Biorę! Gdzie to jest? (천 즈워티? 할래! 어디야?)
+12. Ola: W centrum. Piętnaście metrów, duże drzwi. (시내야. 15제곱미터에 큰 문.)
+13. 나(학습자): Duże drzwi? Dlaczego duże? (큰 문? 왜 커?)
+14. Ola: Bo to jest garaż. (차고거든.)

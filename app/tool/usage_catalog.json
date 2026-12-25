@@ -1026,6 +1026,31 @@
    "title": "큰 숫자 필수 회화 · 천 즈워티짜리 집"
   },
   {
+   "page": "tv_06",
+   "tier": "free",
+   "title": "이름 필수 회화 · 다섯 번째 이름"
+  },
+  {
+   "page": "tv_07",
+   "tier": "free",
+   "title": "호칭 필수 회화 · 케이크를 준 사람만"
+  },
+  {
+   "page": "tv_08",
+   "tier": "free",
+   "title": "나이 필수 회화 · 할머니는 열여덟 살"
+  },
+  {
+   "page": "tv_09",
+   "tier": "free",
+   "title": "과거형 필수 회화 · 나도 「비왐」"
+  },
+  {
+   "page": "tv_10",
+   "tier": "free",
+   "title": "없다 필수 회화 · 쿠바가 다녀갔다"
+  },
+  {
    "page": "sense/L1-talk",
    "tier": "free",
    "title": "S1 파티 장보기"

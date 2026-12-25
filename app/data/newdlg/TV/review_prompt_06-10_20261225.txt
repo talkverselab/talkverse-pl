@@ -1,0 +1,112 @@
+당신은 폴란드 표준어(język polski ogólny) 원어민 편집자입니다. 아래는 외국인(한국인) 초급(A1) 학습 앱의 짧은 회화 5편 초안이고, 배경은 크라쿠프입니다. 각 편은 한 가지 기초(이름과 호격·ty와 pan/pani·나이 rok/lata/lat·과거형의 성·nie ma + 생격)를 웃기는 장면 하나로 외우게 하는 것이 목적이며, 마지막 줄에 반전이 있습니다. 「나(학습자)」는 학습자 본인입니다. 괄호 안은 한국어 뜻이고, [여성 학습자판: …]은 학습자가 여성일 때 대신 쓰는 문장입니다.
+
+다음 줄에는 학습자가 일부러 틀리거나 헷갈려 하는 말이 들어 있습니다: 1편 3·6·12·14번, 2편 2·6번, 3편 2·8번, 4편 5번. 이 실수 자체는 바로잡지 말고, 외국인이 실제로 할 법한 실수인지와 나머지 부분이 자연스러운지만 봐 주세요.
+
+검수해 주세요:
+1. 각 줄이 실제 폴란드인이 그 상황에서 쓰는 자연스러운 말인지. 어색하거나 틀린 줄은 편·줄 번호와 함께 고친 문장을 주고, 이유를 한국어로 한 줄 적어 주세요. 여성 학습자판도 똑같이 봐 주세요.
+2. 폴란드 현실과 안 맞는 것(호칭·예절·관행·말장난)이 있으면 지적해 주세요. 특히 아래가 자연스러운지 하나씩 확인해 주세요.
+   - 1편: 4번 「kiedy mnie wołasz, mówisz: Kasiu!」와 9번 「Mów do mnie po prostu: Kasiu」(「Mów mi Kasia」 쪽이 자연스러운지), 11·13번 할머니가 화났을 때 「Katarzyno!」라고 부르는 것, 14번 친구 할머니를 「babciu」라고 부르는 것(일부러 넣은 실수이자 반전의 재료인데, 할머니가 웃으며 받아 줄 만한지), 15번 「No proszę, mam nowego wnuka! / nową wnuczkę!」
+   - 2편: 6·7번 렌치를 그냥 「klucz」라고 하는 것, 8번 「Chce pan herbaty?」(「Napije się pan herbaty?」가 더 흔한지, chcesz → chce pan 대비를 보이려고 그대로 둬도 되는지), 10번 나이 많은 집주인이 첫 만남에 「I mówmy sobie na ty. Jurek jestem!」이라고 하는 것, 11번 곧바로 「Jurku」라고 부르는 것, 13번 「Panie Jerzy」와 「Znam pana od dziecka!」, 14번 「Ty, Kasiu, dalej mów: pan.」, 16번 끝줄의 어순
+   - 3편: 9번 「Kot babci ma rok.」(jeden을 뺀 꼴), 10번 할머니께 「A pani? Ile pani ma lat?」라고 나이를 되묻는 것이 실례가 아닌지, 13번 「Od dawna.」 농담, 14번 「Ale na torcie jest siedemdziesiąt pięć świeczek!」, 15번 끝줄 「Bo lubię dużo światła.」
+   - 4편: 1번 부르는 말 「Kuba」(호격 「Kubo」가 아니어도 되는지), 5·6번 남녀 꼴을 바꿔 말하는 실수와 고쳐 주는 말(남녀판 모두), 12번 「Dlaczego nie dzwoniłaś?」(「nie zadzwoniłaś」가 나은지, 13번 「Dzwoniłam! Pięć razy.」와 이어지는지), 15번 피에로기를 받아 「Zjadłam wszystko.」라고 하는 것(「wszystkie」가 나은지)
+   - 5편: 1·15번 부르는 말 「Marek」(1편에서 호격을 가르쳤으니 「Marku」로 바꾸는 것이 나은지), 8·9번 「Nic nie ma」와 「Jak to nic nie ma?」, 10번 「Bo rano był tu Kuba.」만으로 쿠바가 다 먹었다는 뜻이 전해지는지, 13번 친구인 점원에게 「Poproszę kawę z mlekiem.」이라고 하는 것, 14번 「Mleka nie ma.」의 어순, 15번 끝줄 「jest jeszcze sernik?」
+3. 초급(A1) 학습자에게 너무 어려운 낱말이나 문장이 있으면 쉬운 대안을 주세요.
+4. 각 편의 반전(끝줄)이 폴란드인에게도 웃긴지 편마다 짧게 평가하고, 약하면 더 나은 끝줄을 하나 제안해 주세요.
+
+설명은 한국어로 적어 주세요. 고칠 것이 없는 줄은 적지 마세요. 단, 2번에서 「특히」로 짚은 곳은 문제가 없으면 「괜찮음」이라고만 짧게 적어 주세요. 마지막에 5편 전체를 고친 판으로 한 번 더 적어 주세요(폴란드어만, 화자 이름과 줄 번호 유지, 고치지 않은 줄도 빠짐없이, 여성 학습자판이 있는 줄은 그것도 함께).
+
+## 1편 이름 필수 회화 · 다섯 번째 이름
+장면: 카시아의 할머니 집. 부엌에서 조피아 할머니가 케이크를 차려 놓고 카시아를 부르는데, 부를 때마다 이름이 달라진다. 학습자는 그게 다 다른 이름인 줄 안다.
+목표: 이름과 부르는 꼴(호격): Katarzyna(정식 이름) → Kasia(평소 이름) → Kasiu!(부를 때) · Kasieńko!(더 다정하게) · Katarzyno!(화났을 때) · babcia → babciu!
+1. Babcia Zofia: Kasiu, chodź! Ciasto jest gotowe. (카시아야, 이리 와! 케이크 다 됐다.)
+2. Kasia: Już idę, babciu! (지금 가요, 할머니!)
+3. 나(학습자): Kasiu? Masz na imię Kasia czy Kasiu? (카시우? 네 이름이 카시아야, 카시우야?)
+4. Kasia: Kasia. Ale kiedy mnie wołasz, mówisz: Kasiu! (카시아. 근데 나를 부를 때는 「카시우!」라고 해.)
+5. Babcia Zofia: Kasieńko, ciasto stygnie! (우리 카시아, 케이크 식는다!)
+6. 나(학습자): Kasieńko? To już trzecie imię! (카시엔코? 벌써 세 번째 이름이야!)
+7. Kasia: Czwarte. Naprawdę mam na imię Katarzyna. (네 번째야. 진짜 이름은 카타지나거든.)
+8. 나(학습자): Katarzyna, Kasia, Kasiu, Kasieńko… Za dużo! (카타지나, 카시아, 카시우, 카시엔코… 너무 많아!)
+9. Kasia: Spokojnie. Mów do mnie po prostu: Kasiu. (진정해. 나한테는 그냥 「카시우」라고 해.)
+10. 나(학습자): Dobrze. Kasiu, idziemy na ciasto? (알았어. 카시아야, 케이크 먹으러 갈까?)
+11. Babcia Zofia: Katarzyno! Wołam ostatni raz! (카타지나! 마지막으로 부른다!)
+12. 나(학습자): Katarzyno? To piąte imię? (카타지노? 다섯 번째 이름이야?)
+13. Kasia: Nie. Katarzyno znaczy, że babcia jest zła. Chodź! (아니. 「카타지노」는 할머니가 화났다는 뜻이야. 가자!)
+14. 나(학습자): Przepraszam, babciu! Już jesteśmy. (죄송해요, 할머니! 저희 왔어요.)
+15. Babcia Zofia: Babciu? No proszę, mam nowego wnuka! (할머니라고? 어머나, 손주가 하나 더 생겼네!) [여성 학습자판: Babciu? No proszę, mam nową wnuczkę!]
+
+## 2편 호칭 필수 회화 · 케이크를 준 사람만
+장면: 학습자의 셋집 부엌. 수도꼭지가 새는데 옆집 사는 집주인 예지 아저씨가 인사하러 온다. 학습자는 친구에게 하듯 말을 걸고, 옆에서 카시아가 고쳐 준다.
+목표: ty 와 pan/pani: 친구에게는 masz · chcesz, 어른·처음 보는 사람에게는 ma pan · chce pan(동사는 3인칭) — 말 놓기는 mówmy sobie na ty
+1. pan Jerzy: Dzień dobry! Jestem Jerzy, mieszkam obok. (안녕하세요! 예지라고 해요, 옆집에 살아요.)
+2. 나(학습자): Cześć! Masz chwilę? Mój kran cieknie. (안녕! 잠깐 시간 있어? 우리 집 수도꼭지가 새.)
+3. Kasia: Psst! Nie ty. Do pana Jerzego mówisz: pan. (쉿! 「ty」 아니야. 예지 아저씨한테는 「pan」이라고 해.)
+4. 나(학습자): Przepraszam! Dzień dobry. Ma pan chwilę? (죄송합니다! 안녕하세요. 잠깐 시간 있으세요?)
+5. pan Jerzy: Mam. Co się stało? (있지요. 무슨 일이에요?)
+6. 나(학습자): Kran cieknie. Masz… to znaczy, ma pan klucz? (수도꼭지가 새요. 렌치 있… 아니, 있으세요?)
+7. pan Jerzy: Mam klucz. Zawsze mam. Już naprawiam. (렌치 있지요. 늘 가지고 다녀요. 바로 고칠게요.)
+8. 나(학습자): Dziękuję! Chce pan herbaty? (감사합니다! 차 드시겠어요?)
+9. Kasia: Brawo! Chce pan, nie chcesz. (잘했어! 「chcesz」가 아니라 「chce pan」.)
+10. pan Jerzy: Chętnie. I mówmy sobie na ty. Jurek jestem! (좋지요. 그리고 우리 말 놓자. 난 유레크야!)
+11. 나(학습자): Naprawdę? To… Jurku, chcesz też ciasto? (정말요? 그럼… 유레크, 케이크도 먹을래?)
+12. pan Jerzy: Chcę! No, kran gotowy. (먹을래! 자, 수도꼭지 다 됐다.)
+13. Kasia: Panie Jerzy, a ja? Znam pana od dziecka! (예지 아저씨, 저는요? 저는 아저씨를 어릴 때부터 알았잖아요!)
+14. pan Jerzy: Ty, Kasiu, dalej mów: pan. (너는, 카시아야, 계속 「pan」이라고 해.)
+15. Kasia: Dlaczego? (왜요?)
+16. pan Jerzy: Bo od ciebie nigdy nie dostałem ciasta. (너한테서는 케이크를 한 번도 못 받았으니까.)
+
+## 3편 나이 필수 회화 · 할머니는 열여덟 살
+장면: 조피아 할머니의 생일 저녁. 촛불을 가득 꽂은 케이크 앞에서 할머니가 학습자에게 나이를 묻고, 학습자는 「살」이 rok·lata·lat 세 가지라는 데 놀란다.
+목표: 나이 말하기: Ile masz lat? · Mam … lat — 1 rok / 2·3·4 lata(22·23·24 도) / 5 이상 lat — 어른께는 Ile pani ma lat?
+1. Babcia Zofia: Ile masz lat, kochanie? (몇 살이니, 얘야?)
+2. 나(학습자): Mam dwadzieścia pięć… lata? (스물다섯… 「라타」인가요?)
+3. Kasia: Lat! Pięć lat, dwadzieścia pięć lat. (「라트」! 다섯 살도 스물다섯 살도 lat.)
+4. 나(학습자): Aha. A ty, Kasiu? Ile masz lat? (아하. 카시아야, 너는? 몇 살이야?)
+5. Kasia: Dwadzieścia dwa lata. (스물두 살.)
+6. 나(학습자): Dwa lata, ale pięć lat? Dlaczego? (둘은 lata 인데 다섯은 lat? 왜?)
+7. Kasia: Tak już jest. Dwa, trzy, cztery lata. Pięć, sześć, siedem lat. (원래 그래. 둘, 셋, 넷은 lata. 다섯, 여섯, 일곱은 lat.)
+8. 나(학습자): A jeden? Jeden lat? (그럼 하나는? 「예덴 라트」?)
+9. Kasia: Nie! Jeden rok. Kot babci ma rok. (아니! 한 살은 rok. 할머니 고양이가 한 살이야.)
+10. 나(학습자): Rok, lata, lat… A pani? Ile pani ma lat? (rok, lata, lat… 할머니는요? 연세가 어떻게 되세요?)
+11. Babcia Zofia: Ja? Mam osiemnaście lat. (나? 열여덟 살이지.)
+12. 나(학습자): Osiemnaście lat? Naprawdę? (열여덟 살요? 정말요?)
+13. Kasia: Tak. Babcia ma osiemnaście lat. Od dawna. (응. 할머니는 열여덟 살이셔. 꽤 오래전부터.)
+14. 나(학습자): Ale na torcie jest siedemdziesiąt pięć świeczek! (그런데 케이크에 초가 일흔다섯 개인데요!)
+15. Babcia Zofia: Bo lubię dużo światła. (내가 밝은 걸 좋아해서 그래.)
+
+## 4편 과거형 필수 회화 · 나도 「비왐」
+장면: 월요일, 마레크의 카페 구석 자리. 카시아와 쿠바가 주말에 뭐 했는지 묻고 답하고, 학습자는 들은 대로 따라 말하다가 남녀 꼴을 바꿔 말해 버린다.
+목표: 과거형은 말하는 사람의 성에 따라 다르다: 남 byłem · spałem · jadłem / 여 byłam · spałam · jadłam — 「너」도 byłeś / byłaś
+1. Kasia: Kuba, gdzie byłeś w sobotę? (쿠바, 토요일에 어디 있었어?)
+2. Kuba: Byłem w domu. Spałem cały dzień. A ty, gdzie byłaś? (집에 있었어. 하루 종일 잤어. 너는 어디 있었어?)
+3. Kasia: Byłam w kinie. A potem jadłam ciasto u babci. (영화관에 있었어. 그러고 나서 할머니 집에서 케이크 먹었어.)
+4. Kuba: A ty? Też byłeś w kinie? (너는? 너도 영화관에 있었어?) [여성 학습자판: A ty? Też byłaś w kinie?]
+5. 나(학습자): Tak, ja też byłam w kinie. (응, 나도 영화관에 있었어.) [여성 학습자판: Tak, ja też byłem w kinie.]
+6. Kuba: Byłam? Nie! Kasia mówi: byłam. Ty mówisz: byłem. (어? 아니지! 그건 네가 쓰는 꼴이 아니야. 꼴을 바꿔서 말해.) [여성 학습자판: Byłem? Nie! Ja mówię: byłem. Ty mówisz: byłam.]
+7. 나(학습자): Aha! Byłem w kinie. I jadłem popcorn. (아하! 영화관에 있었어. 그리고 팝콘 먹었어.) [여성 학습자판: Aha! Byłam w kinie. I jadłam popcorn.]
+8. Kasia: Brawo! A co robiłeś w niedzielę? (잘했어! 일요일에는 뭐 했어?) [여성 학습자판: Brawo! A co robiłaś w niedzielę?]
+9. 나(학습자): W niedzielę spałem. Jak Kuba. (일요일에는 잤어. 쿠바처럼.) [여성 학습자판: W niedzielę spałam. Jak Kuba.]
+10. Kuba: Spałeś? Super. Ja też spałem. (잤어? 좋네. 나도 잤어.) [여성 학습자판: Spałaś? Super. Ja też spałem.]
+11. Kasia: A ja nie spałam. Robiłam pierogi. (나는 안 잤어. 피에로기 만들었어.)
+12. Kuba: Pierogi? Sama? Dlaczego nie dzwoniłaś? (피에로기? 혼자서? 왜 전화 안 했어?)
+13. Kasia: Dzwoniłam! Pięć razy. Spałeś. (했어! 다섯 번이나. 너 자고 있었잖아.)
+14. Kuba: Ojej. A są jeszcze pierogi? (이런. 피에로기 아직 있어?)
+15. Kasia: Nie ma. Zjadłam wszystko. Sama. (없어. 내가 다 먹었어. 혼자서.)
+
+## 5편 없다 필수 회화 · 쿠바가 다녀갔다
+장면: 오후, 마레크가 일하는 카페. 학습자가 진열장을 보며 이것저것 달라고 하는데 마레크의 대답은 번번이 「nie ma」다.
+목표: 있다 / 없다: Jest sernik? → Nie ma sernika · Są pączki? → Nie ma pączków — nie ma 뒤에서는 낱말 끝이 바뀐다(생격): kanapka → kanapki · ciasto → ciasta · kawa → kawy · mleko → mleka
+1. 나(학습자): Cześć, Marek! Jest sernik? (안녕, 마레크! 치즈케이크 있어?)
+2. Marek: Cześć! Niestety, nie ma sernika. (안녕! 아쉽지만 치즈케이크는 없어.)
+3. 나(학습자): Szkoda. A pączki? Są pączki? (아쉽네. 도넛은? 도넛 있어?)
+4. Marek: Nie ma pączków. (도넛 없어.)
+5. 나(학습자): A kanapka? Jest kanapka z serem? (샌드위치는? 치즈 샌드위치 있어?)
+6. Marek: Nie ma kanapki. I nie ma sera. (샌드위치 없어. 치즈도 없어.)
+7. 나(학습자): A ciasto? Jest jakieś ciasto? (케이크는? 케이크 아무거나 있어?)
+8. Marek: Nie ma ciasta. Nic nie ma. (케이크 없어. 아무것도 없어.)
+9. 나(학습자): Jak to nic nie ma? Dlaczego? (아무것도 없다니? 왜?)
+10. Marek: Bo rano był tu Kuba. (아침에 쿠바가 왔다 갔거든.)
+11. 나(학습자): Aha… A kawa? Jest kawa? (아하… 커피는? 커피 있어?)
+12. Marek: Kawa jest! Kuba nie pije kawy. (커피는 있어! 쿠바는 커피를 안 마시거든.)
+13. 나(학습자): Super. Poproszę kawę z mlekiem. (좋아. 우유 넣은 커피 줘.)
+14. Marek: Kawa jest. Mleka nie ma. (커피는 있어. 우유는 없어.)
+15. Kuba: Cześć! Marek, jest jeszcze sernik? (안녕! 마레크, 치즈케이크 더 있어?)

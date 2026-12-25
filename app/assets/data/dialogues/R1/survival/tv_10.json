@@ -17,7 +17,7 @@
   "daily"
  ],
  "domain": [
-  "survival"
+  "life"
  ],
  "goal": "있다 / 없다: Jest sernik? → Nie ma sernika · Są pączki? → Nie ma pączków — nie ma 뒤에서는 낱말 끝이 바뀐다(생격): kanapka → kanapki · ciasto → ciasta · kawa → kawy · mleko → mleka",
  "expressions": [
@@ -47,16 +47,15 @@
  "series": "토크버스 필수 회화",
  "free": true,
  "by": "fable 2026-12-21",
- "draft": true,
  "why": "폴란드어의 일곱 격 가운데 학습자가 맨 먼저, 가장 자주 부딪히는 것이 「없다·안 ~하다」 뒤의 생격이다(jest kawa ↔ nie ma kawy). 한국어는 「커피 있어요 / 커피 없어요」로 낱말이 그대로라서 꼭 틀리고, 가게·식당에서 날마다 듣는 말이다.",
  "turns": [
   {
    "num": 1,
    "speaker": "A",
-   "es": "Cześć, Marek! Jest sernik?",
-   "rd": "체시치, 마레크! 예스트 세르니크?",
+   "es": "Cześć, Marku! Jest sernik?",
+   "rd": "체시치, 마르쿠! 예스트 세르니크?",
    "ko": "안녕, 마레크! 치즈케이크 있어?",
-   "note": "jest …? = … 있어? · sernik = 폴란드식 치즈케이크",
+   "note": "Marek → 부를 때 Marku · jest …? = … 있어? · sernik = 폴란드식 치즈케이크",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -235,8 +234,8 @@
   {
    "num": 15,
    "speaker": "C",
-   "es": "Cześć! Marek, jest jeszcze sernik?",
-   "rd": "체시치! 마레크, 예스트 예슈체 세르니크?",
+   "es": "Cześć! Marku, jest jeszcze sernik?",
+   "rd": "체시치! 마르쿠, 예스트 예슈체 세르니크?",
    "ko": "안녕! 마레크, 치즈케이크 더 있어?",
    "note": "jeszcze = 더, 아직",
    "tags": [],

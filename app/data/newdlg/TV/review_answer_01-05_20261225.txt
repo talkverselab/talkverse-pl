@@ -1,0 +1,134 @@
+폴란드 표준어(język polski ogólny) 원어민 시각에서 5편 전체를 꼼꼼히 검수했습니다. 전반적으로 문법이 매우 탄탄하고 학습 목표가 명확한 훌륭한 초안입니다. 어색하거나 다듬으면 훨씬 자연스러워질 부분과 요청하신 세부 확인 사항을 정리했습니다.
+1. 어색하거나 틀린 줄 교정
+1편 14줄: Jak to? Mam ten numer pod "Ja"! → Jak to? Mam ten numer zapisany jako „Ja”!
+이유: 폴란드어에서 휴대폰 연락처에 어떤 이름으로 저장되어 있다고 할 때는 pod "Ja"보다 zapisany jako ...가 훨씬 자연스럽습니다. (또한 폴란드어 인용부호는 „ ”입니다.)
+1편 15줄: Spoko. Sam to wpisałem. "Ja" to ja! → Spoko. Sam to wpisałem. To mój numer! (또는 반전 강조 시 Spoko. Sam go wpisałem. „Ja” to ja!)
+이유: 지시하는 대상이 앞의 numer(남성명사)이므로 to 대신 go를 쓰는 것이 문법적으로 더 매끄럽습니다.
+2편 2줄: O ósmej. Spotkajmy się wpół do ósmej. → O ósmej. Spotkajmy się o wpół do ósmej.
+이유: 구어에서 o를 생략하기도 하지만, 표준어 및 초급(A1) 학습에서는 전치사 o를 넣는 것이 원칙이고 명확합니다.
+3편 11줄: Została tylko niedziela! → Została nam tylko niedziela! (선택 사항)
+이유: 원문도 문법적으로 맞지만, nam(우리에게)을 넣으면 "우리에게 남은 건 일요일뿐"이라는 뉘앙스가 더 자연스럽게 삽니다.
+4편 12줄: Dobrze, wydam resztę. Dziewięćdziesiąt pięć złotych. → Dobrze, już wydaję. Dziewięćdziesiąt pięć złotych. (또는 목표 표현 유지 시 Dobrze, wydam resztę. 그대로 사용해도 무방합니다.)
+이유: wydam resztę는 문법적으로 완벽하나, 실제 현장에서는 "지금 거슬러 드릴게요"라는 뜻의 불완료 현재형 już wydaję를 더 흔히 씁니다. 다만 목표 어휘(reszta)가 있으므로 원문을 유지하셔도 좋습니다.
+5편 2줄: Kupić? Mieszkanie kosztuje milion! → Na kupno? Mieszkanie kosztuje milion! (또는 원문 Kupić?도 구어로 괜찮습니다.)
+이유: "사려고?"라는 의도를 물을 때는 Chcesz kupić?가 가장 자연스럽고, 짧게 줄이면 Kupić?도 통합니다.
+5편 4줄: Dobra. To kosztuje pięć tysięcy. → Dobra. Ten ma cenę pięć tysięcy. 또는 Dobra. Ten jest za pięć tysięcy.
+이유: 광고를 가리키며 월세를 말할 때 kosztuje는 보통 매매가나 물건값에 씁니다. 월세(wynajem)에는 jest za pięć tysięcy가 훨씬 자연스럽습니다.
+5편 6줄: A to? Trzy tysiące za miesiąc. → A to? Trzy tysiące miesięcznie. (목표 표현 za miesiąc 유지 시 A to? Trzy tysiące za miesiąc.도 이해는 되지만 아래 2번 항목 참고)
+이유: za miesiąc는 폴란드어에서 주로 "한 달 뒤에"라는 시간 표현으로 쓰입니다. "한 달에"는 miesięcznie 또는 na miesiąc가 정확합니다.
+2. 현실성·관행·호칭·말장난 확인
+1편 4~8줄 (012 345 678 / 세 자리 끊어 읽기): 교육용으로 괜찮음. 실제 폴란드 휴대폰 번호는 9자리이며 보통 5, 6, 7, 8 등으로 시작해 0으로 시작하지 않습니다. 하지만 학습용 가상 번호임이 명백하므로 크게 거슬리지 않으며, 9자리를 세 자리씩(XXX XXX XXX) 끊어 읽는 방식은 폴란드 실제 관행과 완벽히 일치합니다.
+1편 9~10줄 (A dziewięć? / Nie ma. To już koniec.): 괜찮음. 번호가 0~8까지 순서대로 가니 자연스럽게 "9는?" 하고 묻는 귀여운 농담으로 잘 통합니다.
+1편 13줄, 3편 1줄 (호격 Kubo 대신 주격 Kuba): 괜찮음. 표준 문법에서는 호격 Kubo가 원칙이지만, 현대 폴란드 구어(특히 젊은 세대 친구 사이)에서는 주격 Kuba로 부르는 경우가 매우 흔합니다.
+1편 14~15줄 (Mam ten numer pod "Ja"! / Sam to wpisałem. "Ja" to ja!): 따옴표 없이 음성으로만 들어도 이해되게 하려면 Mam ten numer zapisany jako „Ja”! / Sam go wpisałem. No bo ja to ja! (또는 Spoko, sam go wpisałem. „Ja” to ja!)처럼 억양과 맥락으로 풀어야 합니다. 쿠바가 학습자 폰에 장난으로 자기 번호를 '나(Ja)'라고 저장해 두었다는 상황은 원어민에게도 즉시 이해됩니다.
+2편 2줄 (wpół do ósmej vs o wpół do ósmej): 표준어 및 A1 학습에는 o wpół do ósmej처럼 전치사 o를 넣는 것이 맞습니다. 구어에서 간혹 빼기도 하지만 가르치는 텍스트에는 넣는 것을 권장합니다.
+2편 1·2·14줄 (o ósmej, o dziewiątej vs 24시간제): 괜찮음. 영화표 예매 화면이나 공식 안내에는 24시간제(o dwudziestej)를 쓰지만, 친구끼리 대화할 때는 12시간제(o ósmej, o dziewiątej)가 훨씬 자연스럽고 흔합니다.
+2편 3·4·9줄 (ósma trzydzieści, siódma trzydzieści 및 오해 장면): 괜찮음. 외국인이 wpół do ósmej를 '8시 30분'으로 착각하는 것은 폴란드어 학습에서 가장 유명한 실수 중 하나여서 매우 자연스럽습니다.
+2편 12줄 (Jeszcze pięć minut, serio.): 괜찮음. 지각 상습범이 쓰는 아주 리얼한 폴란드 구어 표현입니다.
+2편 14~16줄 (Bo zawsze się spóźniam.): 괜찮음. "내가 늘 늦으니까 (일부러 한 시간 일찍 알려 줬지)"라는 반전이 문맥상 아주 명확하게 전해집니다.
+3편 4줄 (jem obiad u mamy, obiad = 점심?): 폴란드 obiad는 보통 오후 2시~5시 사이에 먹는 하루 중 가장 큰 식사(점심 겸 이른 저녁)입니다. 초급 단계에서는 한국어 '점심'으로 번역해도 무방하지만, 문화 팁으로 "폴란드의 obiad는 보통 오후에 먹는 든든한 메인 식사"라고 한 줄 덧붙이면 좋습니다.
+3편 8줄 (W czwartek pizza, w piątek kebab.): 괜찮음. 구어에서 동사(jem)를 생략하고 이렇게 리듬감 있게 말하는 것은 아주 자연스럽습니다.
+3편 14줄 (Sklepy są zamknięte.): 괜찮음. 폴란드에는 일요일 영업 제한법(zakaz handlu w niedziele)이 있어 대형 마트와 일반 슈퍼마켓은 대부분 닫습니다. 편의점(Żabka 등)이나 작은 가게는 열기도 하지만, 일반적인 대화에서 "일요일에 가게들 문 닫아"라고 잘라 말하는 것은 현실과 잘 맞습니다.
+3편 16줄 (Może w poniedziałek?): 괜찮음. 2줄에서 월요일엔 일해서 안 된다고 해놓고 일주일 빙 돌아 다시 월요일을 제안하는 수미상관 개그가 잘 살아 있습니다.
+4편 2·4줄 (오브바자네크 가격 4/5즈워티): 대체로 괜찮음. 크라쿠프 중앙 광장 수레의 오브바자네크는 최근 물가 기준 보통 4~5즈워티 선입니다. 4즈워티(cztery złote)와 5즈워티(pięć złotych)의 격 변화 대비가 교육적으로도 아주 좋습니다.
+4편 5줄 (Poproszę jeden z serem.): 괜찮음. obwarzanek이 남성명사이므로 jeden z serem은 완벽한 주문 표현입니다.
+4편 8·14줄 (Nie ma pan/pani drobnych? / Teraz ma pan/pani drobne!): 괜찮음. 부정문에서는 생격(drobnych), 긍정문에서는 대격(drobne)을 정확하게 썼고, 점원-손님 간 존칭(pan/pani)도 자연스럽습니다.
+4편 9~10줄 (dwa złote i pięćdziesiąt groszy / Dwa pięćdziesiąt? To za mało.): 괜찮음. 정식 발음과 구어 축약형(dwa pięćdziesiąt) 대비가 아주 좋습니다.
+4편 12~14줄 (wydam resztę / 95즈워티를 전부 동전으로 / same monety): 괜찮음. 5즈워티짜리 사면서 100즈워티를 내밀어 판매원이 잔돈을 동전으로 다 털어주는 상황은 폴란드에서도 공감하는 과장된 유머로 통합니다. same monety도 완벽합니다.
+5편 2줄 (크라쿠프 집값 milion): 괜찮음. 크라쿠프 시내에서 괜찮은 아파트(mieszkanie)를 사려면 100만 즈워티(약 3억 5천만 원 이상)는 매우 현실적인 시세입니다.
+5편 4줄 (To kosztuje pięć tysięcy.): 위 1번 항목에서 지적한 대로, 월세 광고라면 Ten jest za pięć tysięcy.가 더 자연스럽습니다.
+5편 6줄 (Trzy tysiące za miesiąc.): 폴란드어에서 za miesiąc는 "한 달 뒤에"라는 뜻으로 오해되기 쉽습니다. "한 달에"는 miesięcznie 또는 na miesiąc가 맞습니다.
+5편 4·6·8줄 (월세 5000 / 3000 / 관리비+전기 포함 4000): 괜찮음. 크라쿠프 시내 1~2룸 아파트 기준 월세 3,000즈워티 + czynsz(관리비) 및 prąd(전기) 약 1,000즈워티 = 총 4,000즈워티는 현재 시세와 매우 잘 맞습니다.
+5편 11줄 (Biorę!): 괜찮음. "계약할래! / 잡을래!"라는 구어 표현으로 아주 자연스럽습니다.
+5편 12~14줄 (Piętnaście metrów, duże drzwi. / brama 대신 duże drzwi / 차고 월세 1000즈워티): 차고 문은 보통 brama garażowa라고 하지만, 미리 brama라고 하면 반전이 바로 들통나므로 duże drzwi로 표현한 것은 반전 유지를 위해 매우 영리한 선택입니다. 크라쿠프 시내(centrum) 주차난을 생각하면 차고 월세 1,000즈워티는 꽤 비싼 편이지만 농담이 성립하는 범위입니다.
+3. A1 학습자에게 어려운 부분 및 쉬운 대안
+1편 14~15줄: wpisałem(직접 입력했다)의 과거형과 완료상이 A1 초반에는 다소 낯설 수 있으나, 덩어리 표현(청크)으로 외우기엔 짧고 유용하므로 그대로 두어도 됩니다.
+4편 8·14줄: drobnych(생격) vs drobne(대격)의 변화는 A1에서 가장 많이 헷갈리는 포인트입니다. 해설에서 "없다(nie ma) 뒤에는 항상 -ych 형태가 온다"고만 간단히 짚어주면 학습 효과가 큽니다.
+5편 8줄: czynsz(관리비)는 A1 어휘는 아니지만 폴란드에서 집을 구할 때 필수 생존 단어이므로 목표와 잘 맞습니다.
+4. 각 편 반전(끝부분) 평가
+1편 (「Ja」로 저장된 번호): 가벼운 장난으로 귀엽고 미소 짓게 만드는 반전입니다. (통과)
+2편 (늘 늦어서 한 시간 일찍 알려 줌): 폴란드 친구들 사이에서도 실제로 쓰이는 클래식한 에피소드라 공감대가 높고 웃깁니다. (통과)
+3편 (일요일에 가게 문 닫음 → 다시 월요일 제안): 요일별 핑계와 폴란드 특유의 일요일 휴업법이 맞물려 수미상관 개그가 잘 살아 있습니다. (통과)
+4편 (95즈워티를 전부 동전으로 거슬러 줌): 크라쿠프 현금 문화와 잔돈 스트레스("Nie ma pan drobnych?")를 유쾌하게 비튼 최고의 반전입니다. (통과)
+5편 (1000즈워티짜리 집 = 차고): 최근 치솟은 크라쿠프 월세 시세를 풍자하는 시의적절하고 위트 있는 반전입니다. (통과)
+5편 전체 수정판 (폴란드어 전용)
+1편
+Kasia: Daj mi swój numer telefonu.
+나(학습자): Jasne. Ale nie pamiętam numeru.
+Kasia: Nic nie szkodzi. Zobacz w telefonie.
+나(학습자): Mam! Zero, jeden, dwa.
+Kasia: Zero, jeden, dwa. Dalej?
+나(학습자): Trzy, cztery, pięć.
+Kasia: Trzy, cztery, pięć. I co dalej?
+나(학습자): Sześć, siedem, osiem.
+Kasia: Sześć, siedem, osiem. A dziewięć?
+나(학습자): Dziewięć? Nie ma. To już koniec.
+Kasia: Dobrze, dzwonię do ciebie.
+Kuba: O, ktoś do mnie dzwoni.
+Kasia: Kuba, to ja dzwonię!
+나(학습자): Jak to? Mam ten numer zapisany jako „Ja”!
+Kuba: Spoko. Sam go wpisałem. „Ja” to ja!
+2편
+나(학습자): Kasia, o której jest film?
+Kasia: O ósmej. Spotkajmy się o wpół do ósmej.
+나(학습자): Wpół do ósmej? Czyli ósma trzydzieści?
+Kasia: Nie! Wpół do ósmej to siódma trzydzieści.
+나(학습자): Aha. Siódma trzydzieści, pod kinem.
+Kasia: Tak. Tylko się nie spóźnij!
+나(학습자): Halo, Kasia? Gdzie jesteś?
+Kasia: W domu. A która godzina?
+나(학습자): Jest siódma trzydzieści!
+Kasia: Ojej! Będę za pięć minut.
+나(학습자): Kasia, jest za piętnaście ósma!
+Kasia: Jeszcze pięć minut, serio.
+나(학습자): Jest ósma! Film się zaczyna.
+Kasia: Spokojnie. Film jest o dziewiątej.
+나(학습자): Co? Mówiłaś, że o ósmej!
+Kasia: Tak. Bo zawsze się spóźniam.
+3편
+나(학습자): Kuba, kiedy robimy pierogi?
+Kuba: Nie w poniedziałek. W poniedziałek pracuję.
+나(학습자): A we wtorek?
+Kuba: We wtorek jem obiad u mamy.
+나(학습자): A środa? Może w środę?
+Kuba: W środę jem u babci.
+나(학습자): A w czwartek? W piątek?
+Kuba: W czwartek pizza, w piątek kebab.
+나(학습자): No dobra. To w sobotę?
+Kuba: W sobotę śpię. Cały dzień.
+나(학습자): Została nam tylko niedziela!
+Kuba: Super! W niedzielę mam czas.
+나(학습자): Świetnie. W niedzielę rano kupię mąkę.
+Kuba: W niedzielę? Sklepy są zamknięte.
+나(학습자): No nie! To kiedy?
+Kuba: Spoko. Może w poniedziałek?
+4편
+나(학습자): Dzień dobry. Ile kosztuje obwarzanek?
+Sprzedawczyni: Dzień dobry. Cztery złote.
+나(학습자): A obwarzanek z serem?
+Sprzedawczyni: Z serem pięć złotych.
+나(학습자): Poproszę jeden z serem.
+Sprzedawczyni: Proszę bardzo. Pięć złotych.
+나(학습자): Proszę. Mam sto złotych.
+Sprzedawczyni: Sto złotych? Nie ma pan drobnych? [여성 학습자판: Sto złotych? Nie ma pani drobnych?]
+나(학습자): Mam dwa złote i pięćdziesiąt groszy.
+Sprzedawczyni: Dwa pięćdziesiąt? To za mało.
+나(학습자): Przepraszam. To co robimy?
+Sprzedawczyni: Dobrze, wydam resztę. Dziewięćdziesiąt pięć złotych.
+나(학습자): Dziękuję. Ojej, same monety?
+Sprzedawczyni: Tak. Teraz ma pan drobne! [여성 학습자판: Tak. Teraz ma pani drobne!]
+5편
+나(학습자): Ola, szukam mieszkania w Krakowie.
+Ola: Kupić? Mieszkanie kosztuje milion!
+나(학습자): Nie kupić, wynająć! Nie mam miliona.
+Ola: Dobra. Ten jest za pięć tysięcy.
+나(학습자): Pięć tysięcy? Za drogo!
+Ola: A to? Trzy tysiące miesięcznie.
+나(학습자): Trzy tysiące złotych? Lepiej.
+Ola: Plus czynsz i prąd. Razem cztery tysiące.
+나(학습자): Cztery tysiące? Też za drogo!
+Ola: Czekaj. Tu jest za tysiąc!
+나(학습자): Tysiąc złotych? Biorę! Gdzie to jest?
+Ola: W centrum. Piętnaście metrów, duże drzwi.
+나(학습자): Duże drzwi? Dlaczego duże?
+Ola: Bo to jest garaż.

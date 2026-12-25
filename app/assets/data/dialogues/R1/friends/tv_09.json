@@ -47,7 +47,6 @@
  "series": "토크버스 필수 회화",
  "free": true,
  "by": "fable 2026-12-21",
- "draft": true,
  "why": "한국어 과거형 「-었어」에는 성이 없어서, 한국어 화자는 들은 꼴을 그대로 따라 하다 남자가 byłam, 여자가 byłem 이라고 말하는 실수를 가장 오래 한다. 「어제 뭐 했어」는 날마다 하는 말이라 일찍 굳혀야 한다.",
  "turns": [
   {
@@ -127,7 +126,7 @@
    "num": 6,
    "speaker": "C",
    "es": "Byłam? Nie! Kasia mówi: byłam. Ty mówisz: byłem.",
-   "rd": "비왐? 니에! 카시아 무비: 비왐. 티 무비슈: 비웸.",
+   "rd": "비왐? 니에! 카시아 무비, 비왐. 티 무비슈, 비웸.",
    "ko": "어? 아니지! 그건 네가 쓰는 꼴이 아니야. 꼴을 바꿔서 말해.",
    "note": "남자가 말하면 -łem, 여자가 말하면 -łam",
    "tags": [
@@ -138,7 +137,7 @@
    "emotion": "amused",
    "lemmas": [],
    "es_f": "Byłem? Nie! Ja mówię: byłem. Ty mówisz: byłam.",
-   "rd_f": "비웸? 니에! 야 무비에: 비웸. 티 무비슈: 비왐."
+   "rd_f": "비웸? 니에! 야 무비에, 비웸. 티 무비슈, 비왐."
   },
   {
    "num": 7,
@@ -263,10 +262,10 @@
   {
    "num": 15,
    "speaker": "B",
-   "es": "Nie ma. Zjadłam wszystko. Sama.",
-   "rd": "니에 마. 즈야드왐 프슈스트코. 사마.",
+   "es": "Nie ma. Zjadłam wszystkie. Sama.",
+   "rd": "니에 마. 즈야드왐 프슈스트키에. 사마.",
    "ko": "없어. 내가 다 먹었어. 혼자서.",
-   "note": "zjadłam = 다 먹어 버렸어(jadłam 에 z- 가 붙으면 「끝까지」) · wszystko = 전부",
+   "note": "zjadłam = 다 먹어 버렸어(jadłam 에 z- 가 붙으면 「끝까지」) · wszystkie = (피에로기) 전부, 여러 개라서 wszystkie",
    "tags": [],
    "twist": true,
    "flags": [],

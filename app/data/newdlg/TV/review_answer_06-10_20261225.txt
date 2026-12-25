@@ -1,0 +1,124 @@
+1. 자연스러움 검수 (의도된 학습자 실수 제외)
+1편 1번 → Babciu Zosiu, chodź! Ciasto jest gotowe. (할머니를 부를 때도 호격 Babciu를 쓰는 편이 자연스럽고, 이름 Zofia를 붙일 거면 Babciu Zosiu가 맞음)
+1편 10번 → Dobrze. Kasiu, idziemy na ciasto? (앞에서 Mów do mnie po prostu: Kasiu라고 했으므로 학습자가 Kasiu로 부르는 건 맥락상 맞음; 다만 자연스러운 한국어·폴란드어 호응을 원하면 9번과 함께 조정 필요)
+2편 1번 → Dzień dobry! Jestem Jerzy, mieszkam tu obok. (옆집을 가리킬 때 tu obok가 더 자연스러움)
+2편 12번 → Chcę! No, kran gotowy. (남성 화자 pan Jerzy의 입맛/말투로는 Zjem!이나 Chętnie zjem!이 더 자연스럽고, Chcę!는 약간 무뚝뚝함)
+3편 11번 → Ja? Mam osiemnaście lat. (폴란드어에서는 Mam osiemnaście lat 대신 Mam naście lat 같은 농담을 쓰거나, 그대로 두려면 13번과 이어지는 설정으로 유지 가능; 문법 자체는 문제없음)
+4편 15번 → Nie ma. Zjadłam wszystkie. Sama. (피에로기(복수)를 가리키므로 wszystko보다 wszystkie가 자연스러움)
+5편 1번 → Cześć, Marku! Jest sernik? (호격 Marku가 자연스러움)
+5편 15번 → Cześć! Marek, jest jeszcze sernik? (Marku 호격 사용이 자연스러움)
+2. 폴란드 현실·예절·관행 및 「특히」 항목 확인
+1편 4번 → 괜찮음
+1편 9번 → Mów mi Kasia 쪽이 더 자연스러움(호격 Kasiu를 가르치는 맥락이라 초안도 이해는 되나, 실제 구어에서는 Mów mi Kasia나 Po prostu Kasia가 흔함)
+1편 11·13번 → 괜찮음
+1편 14번 → 괜찮음
+1편 15번 → 괜찮음
+2편 6·7번 → 괜찮음
+2편 8번 → 괜찮음
+2편 10번 → 괜찮음
+2편 11번 → 괜찮음
+2편 13번 → 괜찮음
+2편 14번 → 괜찮음
+2편 16번 → 괜찮음
+3편 9번 → 괜찮음
+3편 10번 → 괜찮음
+3편 13번 → 괜찮음
+3편 14번 → 괜찮음
+3편 15번 → 괜찮음
+4편 1번 → 괜찮음
+4편 5·6번 → 괜찮음
+4편 12번 → 괜찮음
+4편 15번 → 괜찮음
+5편 1·15번 → 괜찮음
+5편 8·9번 → 괜찮음
+5편 10번 → 괜찮음
+5편 13번 → 괜찮음
+5편 14번 → 괜찮음
+5편 15번 → 괜찮음
+3. A1 난이도 조정 제안
+2편 5번 (Co się stało?) → Co jest? 또는 Co się dzieje?
+3편 14번 (siedemdziesiąt pięć świeczek) → dużo świeczek 또는 숫자 유지하되 앞뒤를 짧게
+5편 7번 (jakieś ciasto) → jakieś는 A1에 다소 이르므로 inne ciasto 또는 그대로 두고 뜻만 고정
+4. 편별 반전(끝줄) 평가 및 대안
+1편 → 괜찮음.
+2편 → 괜찮음.
+3편 → 괜찮음.
+4편 → 약간 약함(이미 11·13번에서 카시아가 다 먹은 뉘앙스가 나옴). 대안: Nie ma. Nawet pudełko zjadłam.
+5편 → 괜찮음.
+5. 5편 전체 수정본
+Babcia Zofia: Babciu Zosiu, chodź! Ciasto jest gotowe.
+Kasia: Już idę, babciu!
+나(학습자): Kasiu? Masz na imię Kasia czy Kasiu?
+Kasia: Kasia. Ale kiedy mnie wołasz, mówisz: Kasiu!
+Babcia Zofia: Kasieńko, ciasto stygnie!
+나(학습자): Kasieńko? To już trzecie imię!
+Kasia: Czwarte. Naprawdę mam na imię Katarzyna.
+나(학습자): Katarzyna, Kasia, Kasiu, Kasieńko… Za dużo!
+Kasia: Spokojnie. Mów mi po prostu Kasia.
+나(학습자): Dobrze. Kasiu, idziemy na ciasto?
+Babcia Zofia: Katarzyno! Wołam ostatni raz!
+나(학습자): Katarzyno? To piąte imię?
+Kasia: Nie. Katarzyno znaczy, że babcia jest zła. Chodź!
+나(학습자): Przepraszam, babciu! Już jesteśmy.
+Babcia Zofia: Babciu? No proszę, mam nowego wnuka! [여성 학습자판: Babciu? No proszę, mam nową wnuczkę!]
+pan Jerzy: Dzień dobry! Jestem Jerzy, mieszkam tu obok.
+나(학습자): Cześć! Masz chwilę? Mój kran cieknie.
+Kasia: Psst! Nie ty. Do pana Jerzego mówisz: pan.
+나(학습자): Przepraszam! Dzień dobry. Ma pan chwilę?
+pan Jerzy: Mam. Co się stało?
+나(학습자): Kran cieknie. Masz… to znaczy, ma pan klucz?
+pan Jerzy: Mam klucz. Zawsze mam. Już naprawiam.
+나(학습자): Dziękuję! Chce pan herbaty?
+Kasia: Brawo! Chce pan, nie chcesz.
+pan Jerzy: Chętnie. I mówmy sobie na ty. Jurek jestem!
+나(학습자): Naprawdę? To… Jurku, chcesz też ciasto?
+pan Jerzy: Chętnie zjem! No, kran gotowy.
+Kasia: Panie Jerzy, a ja? Znam pana od dziecka!
+pan Jerzy: Ty, Kasiu, dalej mów: pan.
+Kasia: Dlaczego?
+pan Jerzy: Bo od ciebie nigdy nie dostałem ciasta.
+Babcia Zofia: Ile masz lat, kochanie?
+나(학습자): Mam dwadzieścia pięć… lata?
+Kasia: Lat! Pięć lat, dwadzieścia pięć lat.
+나(학습자): Aha. A ty, Kasiu? Ile masz lat?
+Kasia: Dwadzieścia dwa lata.
+나(학습자): Dwa lata, ale pięć lat? Dlaczego?
+Kasia: Tak już jest. Dwa, trzy, cztery lata. Pięć, sześć, siedem lat.
+나(학습자): A jeden? Jeden lat?
+Kasia: Nie! Jeden rok. Kot babci ma rok.
+나(학습자): Rok, lata, lat… A pani? Ile pani ma lat?
+Babcia Zofia: Ja? Mam osiemnaście lat.
+나(학습자): Osiemnaście lat? Naprawdę?
+Kasia: Tak. Babcia ma osiemnaście lat. Od dawna.
+나(학습자): Ale na torcie jest siedemdziesiąt pięć świeczek!
+Babcia Zofia: Bo lubię dużo światła.
+Kasia: Kuba, gdzie byłeś w sobotę?
+Kuba: Byłem w domu. Spałem cały dzień. A ty, gdzie byłaś?
+Kasia: Byłam w kinie. A potem jadłam ciasto u babci.
+Kuba: A ty? Też byłeś w kinie? [여성 학습자판: A ty? Też byłaś w kinie?]
+나(학습자): Tak, ja też byłam w kinie. [여성 학습자판: Tak, ja też byłem w kinie.]
+Kuba: Byłam? Nie! Kasia mówi: byłam. Ty mówisz: byłem. [여성 학습자판: Byłem? Nie! Ja mówię: byłem. Ty mówisz: byłam.]
+나(학습자): Aha! Byłem w kinie. I jadłem popcorn. [여성 학습자판: Aha! Byłam w kinie. I jadłam popcorn.]
+Kasia: Brawo! A co robiłeś w niedzielę? [여성 학습자판: Brawo! A co robiłaś w niedzielę?]
+나(학습자): W niedzielę spałem. Jak Kuba. [여성 학습자판: W niedzielę spałam. Jak Kuba.]
+Kuba: Spałeś? Super. Ja też spałem. [여성 학습자판: Spałaś? Super. Ja też spałem.]
+Kasia: A ja nie spałam. Robiłam pierogi.
+Kuba: Pierogi? Sama? Dlaczego nie dzwoniłaś?
+Kasia: Dzwoniłam! Pięć razy. Spałeś.
+Kuba: Ojej. A są jeszcze pierogi?
+Kasia: Nie ma. Zjadłam wszystkie. Sama.
+나(학습자): Cześć, Marku! Jest sernik?
+Marek: Cześć! Niestety, nie ma sernika.
+나(학습자): Szkoda. A pączki? Są pączki?
+Marek: Nie ma pączków.
+나(학습자): A kanapka? Jest kanapka z serem?
+Marek: Nie ma kanapki. I nie ma sera.
+나(학습자): A ciasto? Jest jakieś ciasto?
+Marek: Nie ma ciasta. Nic nie ma.
+나(학습자): Jak to nic nie ma? Dlaczego?
+Marek: Bo rano był tu Kuba.
+나(학습자): Aha… A kawa? Jest kawa?
+Marek: Kawa jest! Kuba nie pije kawy.
+나(학습자): Super. Poproszę kawę z mlekiem.
+Marek: Kawa jest. Mleka nie ma.
+Kuba: Cześć! Marku, jest jeszcze sernik?

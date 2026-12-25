@@ -1,0 +1,177 @@
+{
+ "edits": {
+  "edits": [
+   {
+    "id": "tv_01",
+    "num": 14,
+    "es": "Jak to? Mam ten numer zapisany jako „Ja”!",
+    "rd": "야크 토? 맘 텐 누메르 자피사니 야코 야!",
+    "note": "ja = 나 · zapisany jako „Ja” = 「나」로 저장된",
+    "why": "연락처에 어떤 이름으로 저장돼 있다는 말은 zapisany jako가 더 자연스럽고, 소리로만 들어도 뜻이 분명함"
+   },
+   {
+    "id": "tv_01",
+    "num": 15,
+    "es": "Spoko. Sam go wpisałem. „Ja” to ja!",
+    "rd": "스포코. 삼 고 프피사웸. 야 토 야!",
+    "note": "sam go wpisałem = 내가 직접 입력했어(쿠바 본인 과거형) · go = 그것을(numer)",
+    "why": "앞 줄의 남성명사 numer를 받으므로 go가 더 정확하고, 반전 대사는 그대로 살아 있음"
+   },
+   {
+    "id": "tv_02",
+    "num": 2,
+    "es": "O ósmej. Spotkajmy się o wpół do ósmej.",
+    "rd": "오 우스메이. 스포트카이미 시엥 오 프푸우 도 우스메이.",
+    "note": "o ósmej = 8시에 · o wpół do ósmej = 7시 반에",
+    "why": "'~시에'를 배우는 편이므로 전치사 o를 넣은 표준형이 맞고, o ósmej와 짝도 맞음"
+   },
+   {
+    "id": "tv_03",
+    "num": 4,
+    "es": "We wtorek jem obiad u mamy.",
+    "rd": "베 프토레크 옘 오비아트 우 마미.",
+    "note": "u mamy = 엄마 집에서 · obiad = 보통 오후에 먹는 하루의 주된 식사",
+    "why": "대사는 그대로 두고, 한국어 '점심'과 다른 obiad의 뜻을 메모에 보탬"
+   },
+   {
+    "id": "tv_04",
+    "num": 8,
+    "es": "Sto złotych? Nie ma pan drobnych?",
+    "rd": "스토 즈워티흐? 니에 마 판 드로브니흐?",
+    "es_f": "Sto złotych? Nie ma pani drobnych?",
+    "rd_f": "스토 즈워티흐? 니에 마 파니 드로브니흐?",
+    "note": "가게에서 정말 자주 듣는 말 · drobne(잔돈) → nie ma 뒤에서는 생격 drobnych",
+    "why": "대사는 그대로 두고, 14줄 drobne와 꼴이 다른 까닭을 메모에 보탬"
+   },
+   {
+    "id": "tv_05",
+    "num": 6,
+    "es": "A to? Trzy tysiące za miesiąc.",
+    "rd": "아 토? 트시 티시옹체 자 미에숑츠.",
+    "note": "2·3·4 뒤에는 tysiące · 값 + za miesiąc = 한 달에(때를 말할 때는 '한 달 뒤에')",
+    "why": "대사는 그대로 두고, za miesiąc의 두 가지 뜻을 메모로 구별해 줌"
+   }
+  ],
+  "inflect": [],
+  "rejected": [
+   {
+    "id": "tv_01",
+    "num": 15,
+    "why": "To mój numer!로 바꾸는 안은 「Ja」 말장난 반전을 죽이므로 받지 않음(go만 받음)"
+   },
+   {
+    "id": "tv_03",
+    "num": 11,
+    "why": "nam을 넣는 것은 선택 사항이고, 원문이 맞고 더 짧음"
+   },
+   {
+    "id": "tv_04",
+    "num": 12,
+    "why": "원문이 맞는 문장이고, już wydaję로 바꾸면 학습 목표인 reszta가 사라짐"
+   },
+   {
+    "id": "tv_05",
+    "num": 2,
+    "why": "Kupić?는 구어로 자연스럽고, 3줄 Nie kupić, wynająć!와 바로 이어짐"
+   },
+   {
+    "id": "tv_05",
+    "num": 4,
+    "why": "kosztuje는 월세에도 쓰는 맞는 말이고, 제안한 Ten은 중성명사 mieszkanie와 성이 맞지 않음"
+   },
+   {
+    "id": "tv_05",
+    "num": 6,
+    "why": "za miesiąc는 값과 함께 쓰면 '한 달에'라는 맞는 표현이고 학습 목표에 적힌 꼴이라 대사는 유지하고 메모만 보탬"
+   }
+  ],
+  "rewrite": [],
+  "summary": "대사를 고친 줄은 셋입니다(tv_01 14·15줄, tv_02 2줄). tv_03 4줄, tv_04 8줄, tv_05 6줄은 대사를 그대로 두고 메모만 보탰습니다. 학습 목표를 지우거나 취향 차이인 제안은 받지 않았고, inflect를 고치거나 새로 써야 할 편은 없습니다."
+ },
+ "edits_06_10": {
+  "edits": [
+   {
+    "id": "tv_06",
+    "num": 9,
+    "es": "Spokojnie. Mów mi po prostu Kasia.",
+    "rd": "스포코이니에. 무프 미 포 프로스투 카시아.",
+    "ko": "진정해. 나는 그냥 「카시아」라고 불러.",
+    "note": "mów mi + 이름 = 나를 …라고 불러(이름은 원래 꼴 Kasia 그대로) · 직접 부를 때만 Kasiu! · po prostu = 그냥",
+    "why": "이름을 알려 주며 이렇게 불러 달라고 할 때는 Mów mi Kasia 가 자연스럽다. 다음 줄에서 A가 스스로 Kasiu 로 바꿔 부르게 되어 학습 목표도 더 잘 산다."
+   },
+   {
+    "id": "tv_09",
+    "num": 15,
+    "es": "Nie ma. Zjadłam wszystkie. Sama.",
+    "rd": "니에 마. 즈야드왐 프슈스트키에. 사마.",
+    "note": "zjadłam = 다 먹어 버렸어(jadłam 에 z- 가 붙으면 「끝까지」) · wszystkie = (피에로기) 전부, 여러 개라서 wszystkie",
+    "why": "wszystko 도 틀리지는 않지만, 바로 앞에서 물은 복수 pierogi 를 받으므로 wszystkie 가 더 정확하다."
+   },
+   {
+    "id": "tv_10",
+    "num": 1,
+    "es": "Cześć, Marku! Jest sernik?",
+    "rd": "체시치, 마르쿠! 예스트 세르니크?",
+    "note": "Marek → 부를 때 Marku · jest …? = … 있어? · sernik = 폴란드식 치즈케이크",
+    "why": "구어에서는 Marek 으로도 부르지만, tv_06·07 에서 호격(Kasiu·Jurku)을 가르쳤으므로 Marku 로 맞춘다."
+   },
+   {
+    "id": "tv_10",
+    "num": 15,
+    "es": "Cześć! Marku, jest jeszcze sernik?",
+    "rd": "체시치! 마르쿠, 예스트 예슈체 세르니크?",
+    "why": "1번 줄과 같은 까닭으로 호격 Marku 로 통일한다."
+   }
+  ],
+  "inflect": [],
+  "rejected": [
+   {
+    "id": "tv_06",
+    "num": 1,
+    "why": "말하는 사람이 할머니이고 손녀 카시아를 부르는 줄이다. Babciu Zosiu 로 바꾸면 할머니가 자기를 부르게 되므로 화자를 잘못 읽은 지적이다."
+   },
+   {
+    "id": "tv_06",
+    "num": 10,
+    "why": "검수자도 맞다고 본 줄이다. 9번을 고치면 A가 스스로 호격을 쓰는 줄이 되므로 그대로 둔다."
+   },
+   {
+    "id": "tv_07",
+    "num": 1,
+    "why": "mieszkam obok 도 자연스럽고 더 짧다. tu 를 넣는 것은 취향 차이다."
+   },
+   {
+    "id": "tv_07",
+    "num": 12,
+    "why": "앞줄 chcesz 에 chcę 로 답해야 학습 목표인 chcieć 의 꼴이 이어진다. 말을 놓은 직후라 무뚝뚝하지도 않다."
+   },
+   {
+    "id": "tv_07",
+    "num": 5,
+    "why": "Co się stało? 는 통째로 외우는 기본 표현이고 존대 장면에 맞다. Co jest? 는 처음 보는 사이에 너무 허물없다."
+   },
+   {
+    "id": "tv_08",
+    "num": 11,
+    "why": "문법에 문제가 없고, 열여덟 살이라는 숫자가 제목·13번·반전을 받치므로 naście 농담으로 바꾸지 않는다."
+   },
+   {
+    "id": "tv_08",
+    "num": 14,
+    "why": "75라는 숫자가 할머니의 진짜 나이를 드러내는 핵심이다. dużo świeczek 로 바꾸면 반전이 죽는다."
+   },
+   {
+    "id": "tv_09",
+    "num": 15,
+    "why": "대안 Nawet pudełko zjadłam(상자까지 먹었다)은 뜬금없고, 12번의 Sama? 를 Sama. 로 되받는 웃음이 사라진다. wszystkie 지적만 받았다."
+   },
+   {
+    "id": "tv_10",
+    "num": 7,
+    "why": "inne ciasto 는 「다른 케이크」로 뜻이 달라진다. jakieś 는 자주 쓰는 말이고 note 에 뜻풀이가 있다."
+   }
+  ],
+  "rewrite": [],
+  "summary": "네 줄만 고쳤습니다. tv_06 9번은 Mów mi po prostu Kasia 로, tv_09 15번은 wszystkie 로, tv_10 1·15번은 호격 Marku 로 바꿨습니다.\n화자를 잘못 읽은 지적(tv_06 1번)과 학습 목표나 반전을 해치는 제안, 취향 차이는 받지 않았습니다.\ninflect 에 적힌 꼴은 모두 대사에 남아 있고, 새로 써야 할 편은 없습니다."
+ }
+}

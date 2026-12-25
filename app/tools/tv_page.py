@@ -5,13 +5,20 @@
 import json, html, pathlib
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+# tv_01·02 는 검수로 대사가 바뀌었지만 음성이 옛 대사라 앱·서버에는 옛 판 — 이 페이지는 검수 판을 보인다
 OLD = {
-    'tv_01': 'assets/data/dialogues/R1/friends/tv_01.json',
-    'tv_02': 'assets/data/dialogues/R1/friends/tv_02.json',
+    'tv_01': 'data/newdlg/TV/reviewed/tv_01.json',
+    'tv_02': 'data/newdlg/TV/reviewed/tv_02.json',
     'tv_03': 'assets/data/dialogues/R1/life/tv_03.json',
     'tv_04': 'assets/data/dialogues/R1/survival/tv_04.json',
     'tv_05': 'assets/data/dialogues/R1/life/tv_05.json',
+    'tv_06': 'assets/data/dialogues/R1/friends/tv_06.json',
+    'tv_07': 'assets/data/dialogues/R1/life/tv_07.json',
+    'tv_08': 'assets/data/dialogues/R1/life/tv_08.json',
+    'tv_09': 'assets/data/dialogues/R1/friends/tv_09.json',
+    'tv_10': 'assets/data/dialogues/R1/survival/tv_10.json',
 }
+FIRST = {'tv_01', 'tv_02', 'tv_03', 'tv_04', 'tv_05'}  # 12-19 에 먼저 나온 편
 # 있던 5편은 원고에 why 가 없어 여기에 둔다.
 WHY_OLD = {
     'tv_01': '전화번호·주소·방 번호처럼 숫자를 한 자리씩 듣고 말하는 일이 첫날부터 생긴다.',
@@ -26,14 +33,14 @@ def load():
     eps = []
     for i in range(1, 11):
         eid = 'tv_%02d' % i
-        p = ROOT / OLD[eid] if eid in OLD else ROOT / 'data/newdlg/TV' / (eid + '.json')
+        p = ROOT / OLD[eid]
         if not p.exists():
             continue
         j = json.loads(p.read_text())
         title = j.get('title', '')
         topic, _, sub = title.partition('·')
         eps.append({
-            'id': eid, 'n': i, 'new': eid not in OLD,
+            'id': eid, 'n': i, 'new': eid not in FIRST,
             'topic': topic.replace('필수 회화', '').strip(), 'sub': sub.strip(),
             'scene': j.get('scene', ''), 'goal': j.get('goal', ''),
             'why': j.get('why') or WHY_OLD.get(eid, ''),

@@ -47,7 +47,6 @@
  "series": "토크버스 필수 회화",
  "free": true,
  "by": "fable 2026-12-21",
- "draft": true,
  "why": "폴란드 사람은 서류 이름(Katarzyna)·평소 이름(Kasia)·부를 때 꼴(Kasiu)이 다 달라서, 한국어 화자는 첫날부터 「이 사람 이름이 대체 뭐지」에 걸린다. 한국어 「카시아야!」의 「야」가 폴란드어에서는 이름 끝이 바뀌는 것(호격)임을 한 장면으로 익힌다.",
  "turns": [
   {
@@ -93,7 +92,7 @@
    "num": 4,
    "speaker": "B",
    "es": "Kasia. Ale kiedy mnie wołasz, mówisz: Kasiu!",
-   "rd": "카시아. 알레 키에디 므니에 보와슈, 무비슈: 카시우!",
+   "rd": "카시아. 알레 키에디 므니에 보와슈, 무비슈, 카시우!",
    "ko": "카시아. 근데 나를 부를 때는 「카시우!」라고 해.",
    "note": "wołać = 부르다 · 이름 끝 -a 가 -u/-o 로 바뀐다(호격)",
    "tags": [],
@@ -157,10 +156,10 @@
   {
    "num": 9,
    "speaker": "B",
-   "es": "Spokojnie. Mów do mnie po prostu: Kasiu.",
-   "rd": "스포코이니에. 무프 도 므니에 포 프로스투: 카시우.",
-   "ko": "진정해. 나한테는 그냥 「카시우」라고 해.",
-   "note": "mów do mnie = 나한테 말해 · po prostu = 그냥",
+   "es": "Spokojnie. Mów mi po prostu Kasia.",
+   "rd": "스포코이니에. 무프 미 포 프로스투 카시아.",
+   "ko": "진정해. 나는 그냥 「카시아」라고 불러.",
+   "note": "mów mi + 이름 = 나를 …라고 불러(이름은 원래 꼴 Kasia 그대로) · 직접 부를 때만 Kasiu! · po prostu = 그냥",
    "tags": [],
    "twist": false,
    "flags": [],
