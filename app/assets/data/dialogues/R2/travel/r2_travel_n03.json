@@ -23,7 +23,7 @@
   "jak poszło?",
   "fatalnie",
   "każdemu się zdarza",
-  "zabieram cię na..."
+  "idziemy na ciastko"
  ],
  "inflect": [],
  "turns": [
@@ -171,7 +171,7 @@
    "es": "To chodź. Idziemy na ciastko.",
    "rd": "토 호치. 이지에미 나 치아스트코.",
    "ko": "그럼 가자. 케이크 먹으러 가자.",
-   "note": "Zabieram cię na... = ~ 먹으러/하러 데려갈게(기분 풀어 주려고 데려갈 때)",
+   "note": "Idziemy na ciastko = 케이크 먹으러 가자",
    "tags": [],
    "twist": false,
    "flags": [],

@@ -18,7 +18,8 @@ class IndexedSentence {
 class ChunkHit {
   final String chunk;
   final List<IndexedSentence> sentences;
-  const ChunkHit(this.chunk, this.sentences);
+  final bool byMeaning; // 뜻으로 찾은 묶음 — chunk 가 대상어가 아니라 검색어다
+  const ChunkHit(this.chunk, this.sentences, {this.byMeaning = false});
 }
 
 /// 전 문장 청크 역인덱스 (언어 중립 — 띄어쓰기 단위).
@@ -45,7 +46,7 @@ class ChunkIndexService {
         t.es,
         t.rd ?? '',
         t.ko ?? '',
-        trf('회화 · {0}', [titles['${t.level}/${t.episodeId}'] ?? t.level]),
+        trf('회화 · {0}', [tr(titles['${t.level}/${t.episodeId}'] ?? t.level)]),
         EpisodeCatalog.instance.speaker(t.level, t.speaker).gender,
       ));
     }
@@ -55,7 +56,7 @@ class ChunkIndexService {
           final tl = '${ex['tl'] ?? ''}';
           if (tl.isEmpty) continue;
           _add(IndexedSentence(tl, '${ex['rd'] ?? ''}', '${ex['ko'] ?? ''}',
-              trf('문법 · {0}', [l.title]), 'female'));
+              trf('문법 · {0}', [tr(l.title)]), 'female'));
         }
       }
     }
@@ -106,10 +107,13 @@ class ChunkIndexService {
         for (final s in _all)
           if (s.ko.contains(q) || s.rd.contains(q)) s,
       ];
-      return hits.isEmpty ? const [] : [ChunkHit(q, hits)];
+      return hits.isEmpty ? const [] : [ChunkHit(q, hits, byMeaning: true)];
     }
     final nq = _norm(q);
-    if (nq.isEmpty) return const [];
+    // 한국어 밖의 화면 언어는 화면에 보이는 뜻(번역)에서도 찾는다(12-26)
+    final found = byMeaning(_all, q);
+    final meaning = [if (found.isNotEmpty) ChunkHit(q, found, byMeaning: true)];
+    if (nq.isEmpty) return meaning;
     final keys = _index.keys.where((k) => k.contains(nq)).toList()
       ..sort((a, b) {
         final ea = a == nq ? 0 : (a.startsWith(nq) ? 1 : 2);
@@ -118,9 +122,21 @@ class ChunkIndexService {
         final c = _index[b]!.length.compareTo(_index[a]!.length);
         return c != 0 ? c : a.length.compareTo(b.length);
       });
-    return [
+    final chunks = [
       for (final k in keys.take(40))
         ChunkHit(_display(k), [for (final i in _index[k]!) _all[i]]),
+    ];
+    // 폴란드어로 똑같이 있는 말이면 그것을 먼저, 아니면 뜻으로 찾은 것을 먼저
+    return _index.containsKey(nq) ? [chunks.first, ...meaning, ...chunks.skip(1)] : [...meaning, ...chunks];
+  }
+
+  /// 고른 화면 언어로 옮긴 뜻에 [query] 가 든 문장. 라틴 글자 한 자는 거의 모든 문장에 걸리므로 찾지 않는다.
+  static List<IndexedSentence> byMeaning(List<IndexedSentence> all, String query) {
+    final q = query.trim().toLowerCase();
+    if (UiLang.code == 'ko' || q.isEmpty || RegExp(r'^[\x00-\u024F]$').hasMatch(q)) return const [];
+    return [
+      for (final s in all)
+        if (UiLang.tr(s.ko).toLowerCase().contains(q)) s,
     ];
   }
 }

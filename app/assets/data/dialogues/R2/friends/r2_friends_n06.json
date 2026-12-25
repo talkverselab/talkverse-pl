@@ -23,7 +23,7 @@
   "nie odzywać się",
   "co się z tobą działo?",
   "im dłużej, tym trudniej",
-  "to co, ...?"
+  "to jak, ...?"
  ],
  "inflect": [],
  "turns": [
@@ -199,7 +199,7 @@
    "es": "To jak, idziemy na kawę w tym tygodniu?",
    "rd": "토 약, 이지에미 나 카베 프 팀 티고드니우?",
    "ko": "그럼, 이번 주에 커피 어때?",
-   "note": "To co, ...? = 그럼, ~ 어때?(다음 할 일을 제안할 때)",
+   "note": "To jak, ...? = 그럼, ~ 어때?(다음 할 일을 제안할 때)",
    "tags": [],
    "twist": false,
    "flags": [],

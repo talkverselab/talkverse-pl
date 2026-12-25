@@ -54,7 +54,7 @@ class UiLang {
   static Map<String, String> _s = const {};
   static List<(RegExp, String)> _t = const [];
   static Map<String, String> _c = const {}; // 화면 문구와 한국어가 겹치는 낱말 뜻(「나」= Me / I, 「금」= Fri / gold)
-  static final _lead = RegExp(r'^([^\p{L}\p{N}]+)(\p{L}[\s\S]*)$', unicode: true);
+  static final _lead = RegExp(r'^([^\p{L}\p{N}]+)([\p{L}\p{N}][\s\S]*)$', unicode: true);
   static final Map<String, String> _memo = {};
   static final _hangul = RegExp('[가-힣]');
 

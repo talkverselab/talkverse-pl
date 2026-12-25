@@ -58,7 +58,7 @@ class WordAnatomySheet extends StatelessWidget {
               Container(
                 padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
                 decoration: BoxDecoration(color: AppColors.washi, border: Border.all(color: AppColors.line), borderRadius: BorderRadius.circular(18)),
-                child: Text('$pl · $ko $josa', style: const TextStyle(fontSize: 12, color: AppColors.sumi)),
+                child: Text('$pl · ${tr(ko)} ${tr(josa)}', style: const TextStyle(fontSize: 12, color: AppColors.sumi)),
               ),
           ]),
           const SizedBox(height: 14),

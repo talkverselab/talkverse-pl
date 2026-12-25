@@ -22,7 +22,7 @@
  "expressions": [
   "właśnie wszedłem",
   "miło, że dzwonisz",
-  "dobrze się bawiłem",
+  "super się bawiłem",
   "następnym razem"
  ],
  "inflect": [],
@@ -97,7 +97,7 @@
    "es": "Super się dziś bawiłem.",
    "rd": "수페르 시엥 지시 바비웸.",
    "ko": "오늘 정말 즐거웠어.",
-   "note": "Dobrze się bawiłem = 즐거웠어(만남이 좋았다고 할 때)",
+   "note": "Super się bawiłem = 정말 즐거웠어(만남이 좋았다고 할 때)",
    "tags": [
     "gender_m"
    ],

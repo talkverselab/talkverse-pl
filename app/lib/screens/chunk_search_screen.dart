@@ -171,10 +171,11 @@ class _HitCardState extends State<_HitCard> {
             trailing: Row(
               mainAxisSize: MainAxisSize.min,
               children: [
-                IconButton(
-                  icon: const Icon(Icons.volume_up, color: AppColors.rojo),
-                  onPressed: () => TtsService.instance.speak(h.chunk),
-                ),
+                if (!h.byMeaning) // 검색어는 폴란드어가 아니라 읽지 않는다
+                  IconButton(
+                    icon: const Icon(Icons.volume_up, color: AppColors.rojo),
+                    onPressed: () => TtsService.instance.speak(h.chunk),
+                  ),
                 Icon(_open ? Icons.expand_less : Icons.expand_more),
               ],
             ),

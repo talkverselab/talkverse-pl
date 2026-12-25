@@ -3,6 +3,7 @@ import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:polish_universe/core/l10n.dart';
+import 'package:polish_universe/services/chunk_index_service.dart';
 import 'package:polish_universe/data/db/app_database.dart';
 import 'package:polish_universe/services/word_lookup.dart';
 
@@ -65,5 +66,20 @@ void main() {
     }
     UiLang.apply('de', [ui('en'), content(en)]); // 고른 언어 묶음이 아직 없으면 영어
     expect(UiLang.tr(en.keys.first.replaceAll('{name}', 'Minsu')), en.values.first.replaceAll('{name}', 'Minsu'));
+  });
+
+  test('앞에 그림 글자를 붙인 메모: 숫자로 시작해도 옮긴다', () {
+    UiLang.apply('de', const ['{"s":{"5부터는 lat":"ab 5: lat","그래":"ja"},"t":[]}']);
+    expect(UiLang.tr('💡 5부터는 lat'), '💡 ab 5: lat');
+    expect(UiLang.tr('✎ 그래'), '✎ ja');
+  });
+
+  test('뜻으로 찾기: 고른 화면 언어의 뜻에서도 찾는다', () {
+    const all = [IndexedSentence('Masz chwilę?', '', '시간 있어?', '', 'female'), IndexedSentence('Dobranoc!', '', '잘 자!', '', 'female')];
+    UiLang.apply('de', const ['{"s":{"시간 있어?":"Hast du Zeit?","잘 자!":"Gute Nacht!"},"t":[]}']);
+    expect(ChunkIndexService.byMeaning(all, 'nacht').map((s) => s.tl), ['Dobranoc!']);
+    expect(ChunkIndexService.byMeaning(all, 'a'), isEmpty);
+    UiLang.apply('th', const ['{"s":{"잘 자!":"ราตรีสวัสดิ์"},"t":[]}']);
+    expect(ChunkIndexService.byMeaning(all, 'ราตรี').map((s) => s.tl), ['Dobranoc!']);
   });
 }

@@ -19,6 +19,10 @@ HAN = re.compile('[가-힣ㄱ-ㅎㅏ-ㅣ]')
 PH = re.compile(r'\{[^{}]*\}')
 
 
+# lib/widgets/word_anatomy_sheet.dart 의 cases 와 같아야 한다
+CASES = re.findall(r"\('(\w+)', '([^']+)', '([^']+)'\),", (ROOT / 'lib/widgets/word_anatomy_sheet.dart').read_text(encoding='utf-8'))
+
+
 def ph_key(x):
     # {낱말|번호} 색칠 표시는 안의 낱말이 번역되므로 번호만 견준다
     return '|' + x.rsplit('|', 1)[1] if '|' in x else x
@@ -29,6 +33,13 @@ def main():
     import csv
     words = {r[2] for r in csv.reader((ROOT / 'assets/data/freq/cliff_words_pl.csv').open(encoding='utf-8')) if len(r) > 2}
     words |= {w.get('ko', '') for w in json.loads((ROOT / 'assets/data/freq/conv_words_pl.json').read_text(encoding='utf-8'))['words']}
+    # 숫자로 시작하는 회화 메모·제목(앞에 붙는 글자, 글)
+    lead = set()
+    for p in (ROOT / 'assets/data/dialogues').rglob('*.json'):
+        ep = json.loads(p.read_text(encoding='utf-8'))
+        if not isinstance(ep.get('turns'), list): continue
+        if ep['title'][:1].isdigit(): lead.add((ep['emoji'], ep['title']))
+        lead |= {(pre, t['note']) for t in ep['turns'] if (t.get('note') or '')[:1].isdigit() for pre in '💡✎'}
     # 뜻이 화면에 나오는 낱말 전부 (낱말, 한국어 뜻) — 회화 칩·주제별 단어·퀴즈·카드가 쓰는 표까지(12-26)
     pairs = {(r[1], r[2]) for r in list(csv.reader((ROOT / 'assets/data/freq/cliff_words_pl.csv').open(encoding='utf-8')))[1:] if len(r) > 2}
     pairs |= {(r[1], r[4]) for r in list(csv.reader((ROOT / 'assets/data/freq/lang_es_top.csv').open(encoding='utf-8')))[1:] if len(r) > 4}
@@ -66,6 +77,12 @@ def main():
                     t.append([ko.replace('{name}', '{0}'), tr.replace('{name}', '{0}')])
                 else:
                     s[ko] = tr
+        # 깔린 앱(빌드 26까지)은 앞에 그림 글자를 붙인 글이 숫자로 시작하거나 여러 조각을 이으면 못 옮긴다 — 화면에 그리는 꼴 그대로도 싣는다(12-26)
+        uitr = json.loads((ROOT / f'assets/data/i18n/{d.name}.json').read_text(encoding='utf-8'))['s']
+        for pre, ko in lead:
+            if ko in s: s[f'{pre} {ko}'] = f'{pre} {s[ko]}'
+        for pl, a, b in CASES:
+            s[f'{pl} · {a} {b}'] = f'{pl} · {uitr[a]} {uitr[b]}'
         for k, v in word_fix.items():
             if v.get(d.name): c[k] = v[d.name]
         # 낱말 뜻 자리에 화면 문구(회사 = Office)나 영어가 나오지 않는지 — 앱의 trWord 와 같은 차례로 찾아 원고와 견준다
