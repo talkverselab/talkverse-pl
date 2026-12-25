@@ -28,6 +28,7 @@ class L0Data {
   static const perDay = 20;
   static List<L0Item>? _cache;
   static bool? _cacheFemale;
+  static int _cacheRev = -1; // 서버 원고 판이 바뀌면 다시 읽는다
 
   /// 묶음 JSON → 문장 목록. [female] 이면 여성 화자판이 있는 문장은 그 판으로.
   static List<L0Item> parse(String raw, {bool female = false}) => [
@@ -46,7 +47,9 @@ class L0Data {
 
   static Future<List<L0Item>> load() async {
     final female = LearnerPrefs.isFemale;
-    if (_cache == null || _cacheFemale != female) {
+    await ScriptSync.instance.init();
+    final rev = ScriptSync.instance.shownRev;
+    if (_cache == null || _cacheFemale != female || _cacheRev != rev) {
       final file = parse(await ScriptSync.instance.load('sentences/pl_l0_sentences.json'), female: female);
       var table = const <L0Bundle>[];
       try {
@@ -59,6 +62,7 @@ class L0Data {
         } catch (_) {}
       }
       _cacheFemale = female;
+      _cacheRev = rev;
     }
     return _cache!;
   }

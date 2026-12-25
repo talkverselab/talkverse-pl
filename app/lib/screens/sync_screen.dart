@@ -152,8 +152,17 @@ class _SyncScreenState extends State<SyncScreen> {
     ];
   }
 
+  /// 뒤로 가기 — 화면이 사라지는 움직임이 끝나길 기다리지 않고 바로 멈춘다(그사이 다시 열어 받기 시작한 것을 끊지 않게).
+  void _popped(bool did, Object? _) {
+    if (!did || _left) return;
+    _left = true;
+    if (_started) _sync.cancel();
+  }
+
   @override
-  Widget build(BuildContext context) => Scaffold(
+  Widget build(BuildContext context) => PopScope<Object?>(onPopInvokedWithResult: _popped, child: _page(context));
+
+  Widget _page(BuildContext context) => Scaffold(
         backgroundColor: AppColors.washi,
         body: SafeArea(
           child: Center(

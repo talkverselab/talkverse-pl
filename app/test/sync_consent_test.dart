@@ -92,17 +92,51 @@ void main() {
     expect(images, 6); // 한 번에 여섯 장
     await t.runAsync(() => t.tap(find.text('닫기')));
     await settle();
+    // 앞 받기가 아직 멈추는 중일 때 다시 받기 → 또 멈춤: 마지막에 누른 대로 멈춰 있어야 한다
+    unawaited(nav.currentState!.push(MaterialPageRoute<void>(builder: (_) => const SyncScreen())));
+    await settle();
+    await t.runAsync(() => t.tap(find.text('지금 받기')));
+    await settle();
+    nav.currentState!.pop(); // 뒤로 가기도 멈춤
+    await settle();
     gate.complete();
     await settle(600);
     expect(find.text('SET'), findsOneWidget);
     expect(images, 6, reason: '그만두면 더 받지 않는다');
     expect(sync.missing, total - 6);
 
+    // 멈추는 중에 다시 열어 받으면 「받지 못했습니다」 없이 이어진다
+    gate = Completer<void>();
+    unawaited(nav.currentState!.push(MaterialPageRoute<void>(builder: (_) => const SyncScreen())));
+    await settle();
+    await t.runAsync(() => t.tap(find.text('지금 받기')));
+    await settle();
+    expect(images, 12);
+    nav.currentState!.pop();
+    unawaited(nav.currentState!.push(MaterialPageRoute<void>(builder: (_) => const SyncScreen())));
+    await t.pump();
+    await t.pump(const Duration(milliseconds: 100)); // 앞 화면이 아직 사라지는 중
+    await t.runAsync(() => t.tap(find.text('지금 받기').last));
+    await settle();
+    final rest = Completer<void>();
+    final first = gate;
+    gate = rest;
+    first.complete();
+    await settle(600);
+    expect(images, 18, reason: '새로 받기가 이어진다');
+    expect(find.textContaining('받지 못했어요'), findsNothing);
+    await t.runAsync(() => t.tap(find.text('닫기')));
+    await settle();
+    rest.complete();
+    await settle(600);
+    expect(images, 18);
+    expect(sync.missing, total - 18);
+
     // 이어 받으면 나머지만 받고 저절로 닫힌다
     gate = Completer<void>()..complete();
     unawaited(nav.currentState!.push(MaterialPageRoute<void>(builder: (_) => const SyncScreen())));
     await settle();
-    expect(find.textContaining('그림 34장'), findsOneWidget);
+    expect(find.textContaining('그림 22장'), findsOneWidget);
     await t.runAsync(() => t.tap(find.text('지금 받기')));
     for (var i = 0; i < 20 && sync.missing > 0; i++) {
       await settle(200);

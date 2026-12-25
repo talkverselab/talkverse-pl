@@ -157,7 +157,9 @@ class ContentSync {
     final r = _running;
     if (r != null) {
       if (!_cancel) return r;
+      final at = _stops;
       await r; // 멈추는 중이면 다 멈춘 뒤 새로 시작한다
+      if (at != _stops) return; // 기다리는 사이에 또 멈췄다 — 시작하지 않는다
     }
     await (_running ??= _download().whenComplete(() => _running = null));
   }
@@ -193,7 +195,11 @@ class ContentSync {
     progress.value = SyncProgress(left == 0 ? 'done' : 'download', _wanted.length - left, _wanted.length, false);
   }
 
-  void cancel() => _cancel = true;
+  int _stops = 0; // 멈춘 횟수 — 받기·멈춤을 빨리 번갈아 눌러도 마지막에 누른 대로
+  void cancel() {
+    _cancel = true;
+    _stops++;
+  }
 
   /// 기기에 받아 둔 파일 키 목록(확인용).
   List<String> localFiles() => _index.keys.toList();
@@ -261,10 +267,11 @@ class ContentSync {
   }
 
   /// 앞으로 받을 그림 수·대략 크기(MB, 적어도 1) — 받기 전에 묻는 화면용.
+  /// 장당 KB 는 서버 파일을 모두 잰 평균(2026-12-26): 낱말 822장 17.8 · 장면 컷 폰 35.2 · 태블릿 92.6. 그림이 크게 바뀌면 다시 잴 것.
   (int, int) get estimate {
     final keys = [for (final e in _wanted.entries) if (_index[e.key] != e.value) e.key];
     final cuts = keys.where((k) => k.startsWith('scene/')).length;
-    final mb = (cuts * (_large ? 120 : 44) + (keys.length - cuts) * 27) / 1024;
+    final mb = (cuts * (_large ? 93 : 35) + (keys.length - cuts) * 18) / 1024;
     return (keys.length, keys.isEmpty ? 0 : mb.round().clamp(1, 9999));
   }
 }

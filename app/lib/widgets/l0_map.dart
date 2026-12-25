@@ -21,8 +21,16 @@ class L0Place {
       ];
 
   static Future<List<L0Place>>? _f;
+  static int _rev = -1; // 서버 원고 판이 바뀌면 다시 읽는다
   static void clear() => _f = null;
-  static Future<List<L0Place>> load() => _f ??= ScriptSync.instance.load('map_places.json').then(parse).catchError((Object _) => const <L0Place>[]);
+  static Future<List<L0Place>> load() {
+    final rev = ScriptSync.instance.shownRev;
+    if (rev != _rev) {
+      _rev = rev;
+      _f = null;
+    }
+    return _f ??= ScriptSync.instance.load('map_places.json').then(parse).catchError((Object _) => const <L0Place>[]);
+  }
 }
 
 /// 지도 비율 3:2.
