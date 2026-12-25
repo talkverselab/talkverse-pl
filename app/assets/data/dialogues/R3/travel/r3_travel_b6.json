@@ -35,8 +35,7 @@
   [
    "bursztyn",
    "bursztyn",
-   "bursztynu",
-   "bursztynem"
+   "bursztynu"
   ],
   [
    "mucha",
@@ -331,9 +330,9 @@
   {
    "num": 12,
    "speaker": "C",
-   "es": "Kolega? Ten pan był wczoraj z dwiema dziewczynami. One też chciały spróbować.",
-   "rd": "콜레가? 텐 판 비우 프초라이 즈 드비에마 지에프치나미. 오네 테슈 흐치아위 스프루보바치.",
-   "ko": "친구요? 저분 어제도 여자 둘이랑 왔어요. 그들도 맛보겠다고 했죠.",
+   "es": "Kolega? Ten pan był wczoraj z dwoma turystami. Oni też chcieli spróbować.",
+   "rd": "콜레가? 텐 판 비우 프초라이 즈 드보마 투리스타미. 오니 테슈 흐치엘리 스프루보바치.",
+   "ko": "친구요? 저분 어제도 관광객 두 분이랑 왔어요. 그분들도 맛보겠다고 했죠.",
    "note": "",
    "tags": [
     "gender_none"
@@ -353,6 +352,16 @@
      ""
     ],
     [
+     "turystami",
+     "turysta",
+     ""
+    ],
+    [
+     "chcieli",
+     "chcieć",
+     ""
+    ],
+    [
      "spróbować",
      "spróbować",
      ""
@@ -362,9 +371,9 @@
   {
    "num": 13,
    "speaker": "B",
-   "es": "Ja tylko uczę języka. Polskiego i tego drugiego.",
-   "rd": "야 틸코 우체 옝지카. 폴스키에고 이 테고 드루기에고.",
-   "ko": "난 그냥 언어를 가르치는 거야. 폴란드어랑 그 다른 거.",
+   "es": "Ja tylko uczę polskiego. Słowa bursztyn nikt nie zapomni.",
+   "rd": "야 틸코 우체 폴스키에고. 스워바 부르슈틴 닉트 니에 자포므니.",
+   "ko": "난 그냥 폴란드어를 가르치는 거야. 이러면 '호박'이란 단어는 아무도 안 잊어버리거든.",
    "note": "język = 언어 / 혀",
    "tags": [],
    "twist": false,
@@ -377,8 +386,18 @@
      ""
     ],
     [
-     "języka",
-     "język",
+     "polskiego",
+     "polski",
+     ""
+    ],
+    [
+     "Słowa",
+     "słowo",
+     ""
+    ],
+    [
+     "zapomni",
+     "zapomnieć",
      ""
     ]
    ]
@@ -458,10 +477,10 @@
   {
    "num": 16,
    "speaker": "B",
-   "es": "Za sto? To jutro przyprowadzę kolejnych uczniów. Z bursztynem w ustach.",
-   "rd": "자 스토? 토 유트로 프시프로바제 콜레이니흐 우치니우프. 즈 부르슈티넴 브 우스타흐.",
-   "ko": "100이라고? 그럼 내일 다음 학생들 데려올게. 입에 호박 물고.",
-   "note": "bursztynem = 호박으로",
+   "es": "Za sto? To jutro przyprowadzę kolejnych uczniów. Obiecuję, spróbują tylko oczami.",
+   "rd": "자 스토? 토 유트로 프시프로바제 콜레이니흐 우치니우프. 오비에추예, 스프루부용 틸코 오차미.",
+   "ko": "100이라고? 그럼 내일 다음 학생들 데려올게. 약속해, 맛은 눈으로만 볼 거야.",
+   "note": "spróbują = 맛볼 것이다(3인칭 복수)",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -493,8 +512,18 @@
      ""
     ],
     [
-     "ustach",
-     "usta",
+     "Obiecuję",
+     "obiecywać",
+     ""
+    ],
+    [
+     "spróbują",
+     "spróbować",
+     ""
+    ],
+    [
+     "oczami",
+     "oko",
      ""
     ]
    ]

@@ -3,7 +3,7 @@
  "level": "R3",
  "island": "survival",
  "kind": "long",
- "title": "얼마예요, 당신",
+ "title": "반은 존댓말, 반은 반말",
  "emoji": "☕",
  "scene": "단골 카페. 어제 같이 카드놀이한 바리스타 마레크가 오늘따라 A 에게 존댓말을 쓴다. 뒤에 사장님이 서 있다",
  "speakers": {
@@ -229,22 +229,42 @@
   {
    "num": 8,
    "speaker": "A",
-   "es": "Tak. A ile pan bierze?",
-   "rd": "탁. 아 일레 판 비에제?",
-   "ko": "네. 당신은 얼마예요?",
-   "note": "",
+   "es": "Tak. Czy pan chcesz jutro znowu zagrać w karty?",
+   "rd": "탁. 치 판 흐체슈 유트로 즈노부 자그라치 프 카르티?",
+   "ko": "네. 마레크 씨, 내일 또 카드 하실래?",
+   "note": "pan chcesz(틀림) → pan chce(존댓말) / ty chcesz(반말)",
    "tags": [
     "gender_m"
    ],
    "twist": true,
    "flags": [],
-   "es_f": "Tak. A ile pan bierze?",
+   "es_f": "Tak. Czy pan chcesz jutro znowu zagrać w karty?",
    "emotion": "polite",
-   "rd_f": "탁. 아 일레 판 비에제?",
+   "rd_f": "탁. 치 판 흐체슈 유트로 즈노부 자그라치 프 카르티?",
    "lemmas": [
     [
-     "bierze",
-     "brać",
+     "chcesz",
+     "chcieć",
+     ""
+    ],
+    [
+     "jutro",
+     "jutro",
+     ""
+    ],
+    [
+     "znowu",
+     "znowu",
+     ""
+    ],
+    [
+     "zagrać",
+     "zagrać",
+     ""
+    ],
+    [
+     "karty",
+     "karta",
      ""
     ]
    ]
@@ -265,33 +285,33 @@
   {
    "num": 10,
    "speaker": "C",
-   "es": "Marek nie jest na sprzedaż. Sernik kosztuje dwanaście złotych.",
-   "rd": "마렉 니에 예스트 나 스프셰다슈. 세르닉 코슈투예 드바나시치에 즈워티흐.",
-   "ko": "마레크는 파는 거 아니에요. 치즈케이크는 12즐로티예요.",
-   "note": "",
+   "es": "Pan chcesz? Mówimy pan chce albo ty chcesz.",
+   "rd": "판 흐체슈? 무비미 판 흐체 알보 티 흐체슈.",
+   "ko": "'하실래'요? '하시겠어요'나 '할래'라고 해야죠.",
+   "note": "mówimy = 우리는 말한다 / pan chce = 존댓말, ty chcesz = 반말",
    "tags": [],
    "twist": false,
    "flags": [],
    "emotion": "amused",
    "lemmas": [
     [
-     "Marek",
-     "marka",
+     "chcesz",
+     "chcieć",
      ""
     ],
     [
-     "sprzedaż",
-     "sprzedaż",
+     "Mówimy",
+     "mówić",
      ""
     ],
     [
-     "kosztuje",
-     "kosztować",
+     "chce",
+     "chcieć",
      ""
     ],
     [
-     "złotych",
-     "złoty",
+     "albo",
+     "albo",
      ""
     ]
    ]
@@ -327,9 +347,9 @@
   {
    "num": 12,
    "speaker": "C",
-   "es": "Szkoda. Dużo klientek o to samo pyta.",
-   "rd": "슈코다. 두조 클리엔텍 오 토 사모 피타.",
-   "ko": "아쉽네요. 똑같은 걸 물어보는 여자 손님이 많아요.",
+   "es": "Sernik kosztuje dwanaście złotych. A kto wczoraj wygrał w karty?",
+   "rd": "세르닉 코슈투예 드바나시치에 즈워티흐. 아 크토 프초라이 비그라우 프 카르티?",
+   "ko": "치즈케이크는 12즐로티예요. 그런데 어제 카드는 누가 이겼어요?",
    "note": "",
    "tags": [],
    "twist": false,
@@ -337,13 +357,28 @@
    "emotion": "teasing",
    "lemmas": [
     [
-     "Szkoda",
-     "szkoda",
+     "kosztuje",
+     "kosztować",
      ""
     ],
     [
-     "pyta",
-     "pytać",
+     "złotych",
+     "złoty",
+     ""
+    ],
+    [
+     "wczoraj",
+     "wczoraj",
+     ""
+    ],
+    [
+     "wygrał",
+     "wygrać",
+     ""
+    ],
+    [
+     "karty",
+     "karta",
      ""
     ]
    ]
@@ -364,9 +399,9 @@
   {
    "num": 14,
    "speaker": "C",
-   "es": "Dobra Marek, do kolegi możesz mówić po imieniu. Tylko nie sprzedawaj się tanio.",
-   "rd": "도브라 마렉, 도 콜레기 모제슈 무비치 포 이미에니우. 틸코 니에 스프셰다바이 시엥 타니오.",
-   "ko": "됐어 마레크, 친구한테는 이름 불러도 돼. 대신 너무 싸게 팔리지는 마.",
+   "es": "Dobra Marek, do kolegi możesz mówić po imieniu. Ale jutro gram z wami.",
+   "rd": "도브라 마렉, 도 콜레기 모제슈 무비치 포 이미에니우. 알레 유트로 그람 즈 바미.",
+   "ko": "됐어 마레크, 친구한테는 이름 불러도 돼. 대신 내일은 나도 같이 할 거야.",
    "note": "",
    "tags": [
     "gender_m"
@@ -374,8 +409,8 @@
    "twist": false,
    "flags": [],
    "emotion": "cheerful",
-   "es_f": "Dobra Marek, do koleżanki możesz mówić po imieniu. Tylko nie sprzedawaj się tanio.",
-   "rd_f": "도브라 마렉, 도 콜레잔키 모제슈 무비치 포 이미에니우. 틸코 니에 스프셰다바이 시엥 타니오.",
+   "es_f": "Dobra Marek, do koleżanki możesz mówić po imieniu. Ale jutro gram z wami.",
+   "rd_f": "도브라 마렉, 도 콜레잔키 모제슈 무비치 포 이미에니우. 알레 유트로 그람 즈 바미.",
    "lemmas": [
     [
      "Marek",
@@ -393,8 +428,13 @@
      ""
     ],
     [
-     "sprzedawaj",
-     "sprzedawać",
+     "jutro",
+     "jutro",
+     ""
+    ],
+    [
+     "gram",
+     "grać",
      ""
     ]
    ]
@@ -402,10 +442,10 @@
   {
    "num": 15,
    "speaker": "A",
-   "es": "Słyszysz? Jesteś drogi.",
-   "rd": "스위시슈? 예스테시 드로기.",
-   "ko": "들었지? 너 비싸네.",
-   "note": "",
+   "es": "Słyszysz? Jutro gramy we trójkę!",
+   "rd": "스위시슈? 유트로 그라미 베 트루이케!",
+   "ko": "들었지? 내일은 셋이서 하는 거야!",
+   "note": "we trójkę = 셋이서",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -414,6 +454,21 @@
     [
      "Słyszysz",
      "słyszeć",
+     ""
+    ],
+    [
+     "Jutro",
+     "jutro",
+     ""
+    ],
+    [
+     "gramy",
+     "grać",
+     ""
+    ],
+    [
+     "trójkę",
+     "trójka",
      ""
     ]
    ]
