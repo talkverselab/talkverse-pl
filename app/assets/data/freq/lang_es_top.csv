@@ -70,7 +70,7 @@ rank,word,pos,gender,ko,freq,cum_pct,region,cefr
 69,przepraszam,v,,죄송합니다 / 실례합니다,,,Top500,A1
 70,poproszę,v,,~주세요(주문),,,Top500,A1
 71,dobry,adj,,좋은,,,Top500,A1
-72,zły,adj,,나쁜,,,Top500,A1
+72,zły,adj,,나쁜 / 화난,,,Top500,A1
 73,duży,adj,,큰,,,Top500,A1
 74,mały,adj,,작은,,,Top500,A1
 75,nowy,adj,,새로운,,,Top500,A1

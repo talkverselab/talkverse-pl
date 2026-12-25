@@ -29,6 +29,13 @@ def main():
     import csv
     words = {r[2] for r in csv.reader((ROOT / 'assets/data/freq/cliff_words_pl.csv').open(encoding='utf-8')) if len(r) > 2}
     words |= {w.get('ko', '') for w in json.loads((ROOT / 'assets/data/freq/conv_words_pl.json').read_text(encoding='utf-8'))['words']}
+    # 뜻이 화면에 나오는 낱말 전부 (낱말, 한국어 뜻) — 회화 칩·주제별 단어·퀴즈·카드가 쓰는 표까지(12-26)
+    pairs = {(r[1], r[2]) for r in list(csv.reader((ROOT / 'assets/data/freq/cliff_words_pl.csv').open(encoding='utf-8')))[1:] if len(r) > 2}
+    pairs |= {(r[1], r[4]) for r in list(csv.reader((ROOT / 'assets/data/freq/lang_es_top.csv').open(encoding='utf-8')))[1:] if len(r) > 4}
+    pairs |= {(w['word'], w.get('ko', '')) for w in json.loads((ROOT / 'assets/data/freq/conv_words_pl.json').read_text(encoding='utf-8'))['words']}
+    pairs |= {(w['tx'], w['ko']) for th in json.loads((ROOT / 'assets/data/vocab/travel_words.json').read_text(encoding='utf-8'))['themes'] for sec in th['sections'] for w in sec['words']}
+    pairs = {(w, k) for w, k in pairs if HAN.search(k)}
+    words |= {k for _, k in pairs}
     # 한국어 뜻이 같은 다른 낱말(동음이의어)은 「낱말|뜻」 열쇠로 따로 싣는다 — {"낱말|뜻": {코드: 번역}}
     fix_p = ROOT / 'data/i18n/word_fix.json'
     word_fix = json.loads(fix_p.read_text(encoding='utf-8')) if fix_p.exists() else {}
@@ -61,6 +68,15 @@ def main():
                     s[ko] = tr
         for k, v in word_fix.items():
             if v.get(d.name): c[k] = v[d.name]
+        # 낱말 뜻 자리에 화면 문구(회사 = Office)나 영어가 나오지 않는지 — 앱의 trWord 와 같은 차례로 찾아 원고와 견준다
+        src = {}
+        for p in sorted(d.glob('*.json')): src.update(json.loads(p.read_text(encoding='utf-8')))
+        bad = []
+        for w, k in sorted(pairs):
+            want = word_fix.get(f'{w}|{k}', {}).get(d.name) or src.get(k)
+            got = c.get(f'{w}|{k}') or c.get(k) or s.get(k)
+            if not got or got != want: bad.append((w, k, got, want))
+        if bad: sys.exit(f'{d.name}: 낱말 뜻이 화면에 다르게 나옴 {len(bad)}개 {bad[:20]}')
         f = out_dir / f'{d.name}.json'
         f.write_text(json.dumps({'s': s, 't': t, 'c': c}, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
         print(f'{d.name}: 문장 {len(s)} · 겹친 낱말 뜻 {len(c)} · 이름 틀 {len(t)} · 빈 값 {empty} · 한글 남아 뺌 {han} · 자리표 달라 뺌 {ph} · {f.stat().st_size // 1024}KB')

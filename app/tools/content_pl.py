@@ -221,7 +221,7 @@ FREQ = [
     ("pić", "v", "마시다"), ("kupić", "v", "사다"), ("płacić", "v", "지불하다"), ("lubić", "v", "좋아하다"), ("kochać", "v", "사랑하다"), ("mieszkać", "v", "살다(거주)"),
     ("pracować", "v", "일하다"), ("uczyć się", "v", "배우다"), ("rozumieć", "v", "이해하다"), ("widzieć", "v", "보다"), ("czekać", "v", "기다리다"), ("pamiętać", "v", "기억하다"),
     ("proszę", "v", "주세요 / 여기요"), ("dziękuję", "v", "감사합니다"), ("przepraszam", "v", "죄송합니다 / 실례합니다"), ("poproszę", "v", "~주세요(주문)"),
-    ("dobry", "adj", "좋은"), ("zły", "adj", "나쁜"), ("duży", "adj", "큰"), ("mały", "adj", "작은"), ("nowy", "adj", "새로운"), ("stary", "adj", "오래된·늙은"),
+    ("dobry", "adj", "좋은"), ("zły", "adj", "나쁜 / 화난"), ("duży", "adj", "큰"), ("mały", "adj", "작은"), ("nowy", "adj", "새로운"), ("stary", "adj", "오래된·늙은"),
     ("piękny", "adj", "아름다운"), ("drogi", "adj", "비싼·소중한"), ("tani", "adj", "싼"), ("polski", "adj", "폴란드의"), ("koreański", "adj", "한국의"), ("ulubiony", "adj", "가장 좋아하는"),
     ("bardzo", "adv", "매우"), ("dobrze", "adv", "잘·좋아요"), ("też", "adv", "~도"), ("tylko", "adv", "~만"), ("już", "adv", "이미·벌써"), ("jeszcze", "adv", "아직·더"),
     ("teraz", "adv", "지금"), ("dzisiaj", "adv", "오늘"), ("jutro", "adv", "내일"), ("może", "adv", "아마 / ~어때?"), ("naprawdę", "adv", "정말"), ("na pewno", "adv", "꼭·분명히"),

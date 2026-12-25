@@ -156,7 +156,7 @@ rank,word,ko,region
 160,przyjaciel,친구,R2
 161,noc,밤,R2
 164,tata,아빠,R2
-165,zły,나쁜,R2
+165,zły,나쁜 / 화난,R2
 167,pójść,가다,R2
 168,droga,길,R2
 169,wielki,큰,R2
@@ -412,7 +412,7 @@ rank,word,ko,region
 434,biuro,사무실,R3
 435,szpital,병원,R3
 436,szczęśliwy,행복한,R3
-437,zamknij,닫아라/닥쳐라,R3
+437,zamknij,닫아라,R3
 439,siła,힘,R3
 440,bać się,무서워하다,R3
 441,możliwy,가능한,R3

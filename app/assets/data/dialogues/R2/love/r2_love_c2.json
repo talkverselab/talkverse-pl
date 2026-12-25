@@ -232,7 +232,7 @@
    "es": "Za późno. Powiedz mi jutro.",
    "rd": "자 푸즈노. 포비에츠 미 유트라.",
    "ko": "늦었어. 내일 나한테 말해.",
-   "note": "jutra = jutro 의 생격",
+   "note": "jutro = 내일",
    "tags": [],
    "twist": false,
    "flags": [],
@@ -241,7 +241,7 @@
    "at": "22:13",
    "lemmas": [
     [
-     "jutra",
+     "jutro",
      "jutro",
      ""
     ]
