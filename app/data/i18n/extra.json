@@ -1918,7 +1918,8 @@
   "de": "Talkverse-Pflichtdialoge",
   "fr": "Dialogues essentiels Talkverse",
   "it": "Dialoghi essenziali Talkverse",
-  "nl": "Talkverse essentiële dialogen"
+  "nl": "Talkverse essentiële dialogen",
+  "vi": "Hội thoại thiết yếu Talkverse"
  },
  "★ 필수": {
   "en": "★ Essential",
@@ -1940,6 +1941,7 @@
   "de": "★ Pflicht",
   "fr": "★ Essentiel",
   "it": "★ Essenziale",
-  "nl": "★ Essentieel"
+  "nl": "★ Essentieel",
+  "vi": "★ Thiết yếu"
  }
 }
