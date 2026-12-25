@@ -4,6 +4,9 @@ _전체 다시 씀 2026-11-03, 상태 표 2026-11-06 갱신. 공통 절차 = `~/
 
 
 ## ★ 필수 회화 10편 검수·번역 (2026-12-25, 번역 정지 풀림·검수 지시 — uk)
+
+> **12-25 덧붙임**: uk 지시로 tv_01·02 고친 판도 앱 자산·서버에 올림(rev 38) — 고친 세 줄은 녹음 전까지 기기 음성. 다시 녹음할 줄 전체(이 세 줄 + 문화 점검 상 2편 8줄)는 `~/talkverse/READY/rerecord/pl.tsv`, PC 차례는 uk 가 알림. 녹음 뒤 「reviewed 를 assets 로 옮기기」 단계는 이미 끝남.
+
 - **검수 끝**: 01~05·06~10 두 건(M6 크롬 9226 `READY/gemini_turn.py`, 프롬프트·답 읽기 Opus 5.6 = `claude -p --model claude-opus-5-6`). 프롬프트·답·판단 `app/data/newdlg/TV/review_*`. 커밋 0c40e1e.
 - **6~10편 앱 자산으로**: `R1/friends/tv_06·09`, `life/tv_07·08`, `survival/tv_10`(무료, `usage_test` 71 → 76). 새로 쓸 편 없음.
 - **⚠ 다시 녹음할 세 줄(음성 = PC 작업, uk 가 사용자에게 묻는 중 — 그 전에는 녹음 걸지 말 것)**: 고친 판은 `app/data/newdlg/TV/reviewed/tv_01·02.json`, 앱·서버는 옛 판 그대로.
