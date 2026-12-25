@@ -77,10 +77,12 @@ class ContentSync {
 
   Future<bool> _fetchManifests(Prefs prefs) async {
     try {
+      // 둘을 함께 받는다(차례로 받으면 그만큼 시작이 늦다)
+      final scene = _get(sceneManifestUrl).then<String?>((v) => v, onError: (Object _) => null);
       final w = await _get(wordsManifestUrl);
       if (w == null) return false;
       // 장면 컷이 아직 없거나(폴란드어 0장) 장면 매니페스트만 실패하면 단어 그림만으로 진행
-      final s = await _get(sceneManifestUrl).catchError((_) => null) ?? '{"items":[]}';
+      final s = await scene ?? '{"items":[]}';
       _wanted.clear();
       final wj = json.decode(w) as Map<String, dynamic>;
       _base = (wj['base'] as String? ?? _base).replaceAll(RegExp(r'/$'), '');

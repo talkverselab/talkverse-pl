@@ -78,6 +78,9 @@ class UiLang {
     notifier.value = '$code|$chosen';
   }
 
+  /// 서버 원고를 새로 받은 뒤 번역 묶음만 다시 읽는다(다음에 그리는 화면부터).
+  static Future<void> reload() => _load(fetch: false);
+
   /// 기기 언어에서 짐작한 첫 제안.
   static String guess() {
     final l = PlatformDispatcher.instance.locale;
@@ -140,14 +143,18 @@ class UiLang {
   }
 
   static Future<void> _load({bool fetch = true}) async {
-    _memo.clear();
-    _s = const {};
-    _t = const [];
-    _c = const {};
-    if (code == 'ko') return;
+    final want = code;
+    if (want == 'ko') {
+      _memo.clear();
+      _s = const {};
+      _t = const [];
+      _c = const {};
+      return;
+    }
+    // 읽는 동안에는 지금 표를 그대로 둔다 — 화면이 떠 있을 때 다시 읽어도 한국어로 깜빡이지 않게
     final texts = <String>[];
     // 영어를 밑에 깔고 고른 언어를 얹는다 — 고른 언어에 아직 없는 문장(뜻풀이 번역 전)은 영어로 나온다
-    for (final c in {'en', code}) {
+    for (final c in {'en', want}) {
       try {
         texts.add(await ScriptSync.instance.load('i18n/$c.json'));
       } catch (_) {}
@@ -156,7 +163,8 @@ class UiLang {
         if (f.existsSync()) texts.add(await f.readAsString());
       } catch (_) {}
     }
-    apply(code, texts);
+    if (code != want) return; // 읽는 사이에 다른 언어를 골랐다
+    apply(want, texts);
     if (fetch) {
       _fetchContent(code).ignore();
       if (code != 'en') _fetchContent('en').ignore();

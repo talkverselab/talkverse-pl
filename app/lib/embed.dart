@@ -1,4 +1,5 @@
 import 'core/display_feature_inset.dart';
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'services/curriculum_catalog.dart';
 
@@ -29,12 +30,14 @@ export 'core/embed_env.dart' show embedded;
 
 late final AppDatabase appDb;
 bool _inited = false;
-bool _syncFirst = false;
+
+/// 시작 일의 결과 — null 이면 아직 하는 중(시작 화면), 끝나면 그림 내려받기 화면을 먼저 띄울지.
+final ValueNotifier<bool?> _startup = ValueNotifier(null);
 
 /// 「다른 언어 배우기」 — 통합 앱이 넘긴 콜백(없으면 메뉴를 안 보인다).
 VoidCallback? switchLanguage;
 
-/// 초기화 전부(화면 방향·runApp 제외). 여러 번 불러도 한 번만 한다.
+/// 초기화(화면 방향·runApp 제외). 여러 번 불러도 한 번만 한다. 기기 안 설정만 읽고 돌아오며, 오래 걸리는 일은 뒤에서 돈다.
 Future<void> embedInit({bool standalone = false}) async {
   if (_inited) return;
   _inited = true;
@@ -42,9 +45,8 @@ Future<void> embedInit({bool standalone = false}) async {
 
   WidgetsFlutterBinding.ensureInitialized();
   appDb = AppDatabase();
-  await SeedLoader(appDb).seedIfNeeded();
   await KoReadingPrefs.load();
-  await UiLang.init(); // 화면 언어(22개) — 번역 묶음은 앱 안 것부터, 서버 판은 아래 ScriptSync 뒤 다시 읽는다
+  await UiLang.init(); // 화면 언어(22개) — 번역 묶음은 앱 안 것부터, 서버 판은 _startupWork 의 ScriptSync 뒤 다시 읽는다
   await LearnerPrefs.load();
   await AchievementService.instance.load();
   Purchase.ownStream = standalone; // 통합 앱이면 공용 결제가 구매 스트림을 넘겨준다
@@ -60,35 +62,60 @@ Future<void> embedInit({bool standalone = false}) async {
     Plan('all_1y', 12, 79000, listKrw: 112900, bundle: true),
     Plan('all_life', 0, 329000, listKrw: 469000, bundle: true),
   ]);
-  // 회화 원고 서버 판 확인 — 켤 때마다 무조건, 그림·음성 내려받기와 따로(일본어앱 빌드 114, 사용자 지시 2026-11-17·18).
-  // 15초까지만 기다리고, 넘으면 앱을 열고 뒤에서 마저 받는다. 실패·오프라인이면 앱 안 원고.
-  try {
-    await ScriptSync.instance.refresh().timeout(ScriptSync.startupWait);
-  } catch (_) {}
-  await UiLang.init(); // 서버 판 번역 묶음이 왔으면 그것으로
-  // 그림(단어 그림·장면 컷) 기기 내려받기: 버전이 다르면 로딩 화면에서 받고 시작(사용자 지시 2026-11-04 공통)
-  final v = WidgetsBinding.instance.platformDispatcher.views.first;
-  final wide = v.physicalSize.shortestSide / v.devicePixelRatio >= 600;
-  // 그림 목록 확인은 10초까지만(외부 리뷰 12-13 — 느린 망·오류에서 시작 화면에 멈추지 않게). 넘거나 실패하면 그냥 연다.
-  try {
-    _syncFirst = await ContentSync.instance.init(large: wide).timeout(const Duration(seconds: 10));
-  } catch (_) {
-    _syncFirst = false;
-  }
   await RecordedAudio.instance.init(); // 서버 녹음 목록(저장분 먼저, 새 목록은 뒤에서) — 없는 문장은 기기 음성
+  _startupWork().then((v) => _startup.value = v); // 기다리지 않는다 — 첫 화면을 먼저 그린다(12-25)
+}
+
+/// 시간이 걸리는 시작 일 — 시작 화면이 떠 있는 동안 셋을 함께 한다. 하나가 실패해도 앱은 열린다.
+/// 돌려주는 값 = 그림 내려받기 화면을 먼저 띄울지.
+Future<bool> _startupWork() async {
+  Future<void> seed() async {
+    try {
+      await SeedLoader(appDb).seedIfNeeded();
+    } catch (e) {
+      debugPrint('SeedLoader: $e');
+    }
+  }
+
+  // 회화 원고 서버 판 확인 — 켤 때마다 무조건, 그림·음성 내려받기와 따로(일본어앱 빌드 114, 사용자 지시 2026-11-17·18).
+  // startupWait 까지만 기다리고, 넘으면 앱을 열고 뒤에서 마저 받는다. 실패·오프라인이면 앱 안 원고.
+  Future<void> script() async {
+    final got = ScriptSync.instance.refresh().then((changed) async {
+      if (changed) await UiLang.reload(); // 서버 판 번역 묶음이 왔으면 그것으로(늦게 와도)
+    });
+    try {
+      await got.timeout(ScriptSync.startupWait);
+    } catch (_) {}
+  }
+
+  // 그림(단어 그림·장면 컷) 기기 내려받기: 버전이 다르면 로딩 화면에서 받고 시작(사용자 지시 2026-11-04 공통)
+  // 그림 목록 확인은 10초까지만(외부 리뷰 12-13 — 느린 망·오류에서 멈추지 않게). 넘거나 실패하면 그냥 연다.
+  Future<bool> art() async {
+    final v = WidgetsBinding.instance.platformDispatcher.views.first;
+    final wide = v.physicalSize.shortestSide / v.devicePixelRatio >= 600;
+    try {
+      return await ContentSync.instance.init(large: wide).timeout(const Duration(seconds: 10));
+    } catch (_) {
+      return false;
+    }
+  }
+
+  final (_, _, syncFirst) = await (seed(), script(), art()).wait;
+  return syncFirst;
 }
 
 /// runApp 에 넘기는 위젯. [onSwitchLanguage] 가 있으면 설정 맨 위에 「다른 언어 배우기」.
 /// [onOrientation] = 단독 앱이 화면 방향을 다시 계산할 때(통합 앱은 넘기지 않는다).
 Widget embedApp({VoidCallback? onSwitchLanguage, void Function(double shortest)? onOrientation}) {
   switchLanguage = onSwitchLanguage;
-  return PolishUniverseApp(syncFirst: _syncFirst, onOrientation: onOrientation);
+  return PolishUniverseApp(startup: _startup, onOrientation: onOrientation);
 }
 
 class PolishUniverseApp extends StatelessWidget {
-  final bool syncFirst;
+  /// 시작 일의 결과(null = 하는 중 → 시작 화면).
+  final ValueListenable<bool?> startup;
   final void Function(double shortest)? onOrientation;
-  const PolishUniverseApp({super.key, this.syncFirst = false, this.onOrientation});
+  const PolishUniverseApp({super.key, required this.startup, this.onOrientation});
 
   @override
   Widget build(BuildContext context) {
@@ -115,12 +142,36 @@ class PolishUniverseApp extends StatelessWidget {
           );
         },
         // 첫 실행 = 내려받기 → 화면 언어 → 홈(공통 12-08). 언어를 고르면 notifier 가 바뀌어 여기로 다시 온다
-        home: syncFirst && !SyncScreen.passed
-            ? const SyncScreen(next: _AfterSync())
-            : const _AfterSync(),
+        home: ValueListenableBuilder<bool?>(
+          valueListenable: startup,
+          builder: (_, sync, _) => switch (sync) {
+            null => const BootScreen(),
+            true when !SyncScreen.passed => const SyncScreen(next: _AfterSync()),
+            _ => const _AfterSync(),
+          },
+        ),
       ),
     );
   }
+}
+
+/// 시작 일을 하는 동안 바로 보이는 화면. 아무 준비(설정·번역) 없이도 그려진다 — 글자는 언어 이름만.
+class BootScreen extends StatelessWidget {
+  const BootScreen({super.key});
+  @override
+  Widget build(BuildContext context) => const Directionality(
+        textDirection: TextDirection.ltr,
+        child: ColoredBox(
+          color: AppColors.washi,
+          child: Center(
+            child: Column(mainAxisSize: MainAxisSize.min, children: [
+              Text('Polski', style: TextStyle(inherit: false, fontSize: 40, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+              SizedBox(height: 24),
+              SizedBox(width: 28, height: 28, child: CircularProgressIndicator(strokeWidth: 3, color: AppColors.beni)),
+            ]),
+          ),
+        ),
+      );
 }
 
 /// 내려받기 다음 화면 — 화면 언어를 아직 안 골랐으면 고르기, 골랐으면 홈.
