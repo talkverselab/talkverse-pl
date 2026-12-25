@@ -107,6 +107,7 @@ class UiLang {
     final cw = <String, String>{};
     final t = <(RegExp, String)>[];
     for (final text in texts) {
+      final own = <(RegExp, String)>[];
       try {
         final j = json.decode(text) as Map<String, dynamic>;
         (j['s'] as Map<String, dynamic>? ?? const {}).forEach((k, v) {
@@ -131,11 +132,12 @@ class UiLang {
           for (var i = 0; i < order.length; i++) {
             out = out.replaceAll('{${order[i]}}', '\u0001$i\u0002');
           }
-          t.add((re, out));
+          own.add((re, out));
         }
       } catch (_) {
         /* 묶음이 없으면 한국어 그대로 */
       }
+      t.insertAll(0, own); // 틀은 먼저 맞는 것을 쓴다 — 나중에 얹은 묶음(고른 언어)이 밑에 깐 영어를 이기게(12-26)
     }
     _s = s;
     _t = t;

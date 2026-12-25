@@ -1,3 +1,6 @@
+import 'dart:convert';
+import 'dart:io';
+
 import 'package:flutter_test/flutter_test.dart';
 import 'package:polish_universe/core/l10n.dart';
 import 'package:polish_universe/data/db/app_database.dart';
@@ -38,5 +41,29 @@ void main() {
     expect(WordLookup.shortGloss(row('muszę', '(나는) 해야 한다')), isNotEmpty);
     expect(WordLookup.shortGloss(row('iść', '걷다 / 가다')), 'gehen');
     expect(WordLookup.gloss(null), isNull);
+  });
+
+  test('이름이 든 문장: 영어를 밑에 깔아도 21개 언어 모두 고른 언어로 나온다', () {
+    // 앱과 같은 차례(영어 화면 문구·영어 뜻풀이·고른 언어 화면 문구·고른 언어 뜻풀이)
+    Map<String, String> named(String c) => {
+          for (final f in Directory('data/i18n/content_tr/$c').listSync().whereType<File>().where((f) => f.path.endsWith('.json')))
+            for (final e in (json.decode(f.readAsStringSync()) as Map<String, dynamic>).entries)
+              if (e.key.contains('{name}') && '${e.value}'.isNotEmpty) e.key: '${e.value}',
+        };
+    String content(Map<String, String> m) =>
+        json.encode({'s': <String, String>{}, 't': [for (final e in m.entries) [e.key.replaceAll('{name}', '{0}'), e.value.replaceAll('{name}', '{0}')]]});
+    String ui(String c) => File('assets/data/i18n/$c.json').readAsStringSync();
+    final en = named('en');
+    expect(en.length, greaterThan(60));
+    for (final c in UiLang.langs.map((l) => l.$1).where((c) => c != 'ko')) {
+      final own = named(c);
+      expect(own.keys.toSet(), en.keys.toSet(), reason: c);
+      UiLang.apply(c, [ui('en'), content(en), if (c != 'en') ...[ui(c), content(own)]]);
+      for (final e in own.entries) {
+        expect(UiLang.tr(e.key.replaceAll('{name}', 'Minsu')), e.value.replaceAll('{name}', 'Minsu'), reason: c);
+      }
+    }
+    UiLang.apply('de', [ui('en'), content(en)]); // 고른 언어 묶음이 아직 없으면 영어
+    expect(UiLang.tr(en.keys.first.replaceAll('{name}', 'Minsu')), en.values.first.replaceAll('{name}', 'Minsu'));
   });
 }
