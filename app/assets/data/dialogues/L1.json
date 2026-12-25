@@ -16,18 +16,18 @@
  },
  "characters": {
   "A": {
-   "name": "민수",
+   "name": "Minsu",
    "role": "한국인 학습자(남)",
    "gender": "male"
   },
   "B": {
-   "name": "카시아",
+   "name": "Kasia",
    "role": "폴란드 현지인(여) · 언어교환 친구",
    "gender": "female"
   },
   "C": {
-   "name": "현지인",
-   "role": "가게·카페·식당 직원, 행인(장면마다 다름)",
+   "name": "Ania",
+   "role": "가게·카페·식당 직원, 행인(장면마다 다름) — 이름표는 Ania(12-25, 이름 없는 조연 규칙)",
    "gender": "any"
   }
  },

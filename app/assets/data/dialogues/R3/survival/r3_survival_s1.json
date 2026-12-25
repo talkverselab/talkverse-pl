@@ -8,7 +8,7 @@
  "scene": "빵집 계산대. 커피 한 잔만 사려다 직원 질문에 자꾸 반사적으로 'tak'이 나온다",
  "speakers": {
   "A": "{name}",
-  "C": "Sprzedawczyni"
+  "C": "Wiktoria"
  },
  "register": "존칭(가게)",
  "twist_type": "chaos",

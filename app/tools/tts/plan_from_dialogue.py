@@ -11,6 +11,9 @@ CAST = {'Kasia': 'kasia', 'Ola': 'ola', 'Kuba': 'kuba', 'Marek': 'marek', 'Babci
 # 12-13 새 회화 50편(r?_*_n??)의 B 이름표 45개(VoxCPM2 준비 때 보충) — 모두 20대 또래: 여자 kasia·ola·woman_y, 남자 kuba·marek·man_y 를 편 순서대로 돌려 씀
 CAST.update({'Zuza': 'kasia', 'Natalia': 'ola', 'Maja': 'woman_y', 'Hania': 'kasia', 'Filip': 'kuba', 'Karolina': 'ola', 'Lena': 'woman_y', 'Kamil': 'marek', 'Agata': 'kasia', 'Zosia': 'ola', 'Marta': 'woman_y', 'Julia': 'kasia', 'Ewa': 'ola', 'Iga': 'woman_y', 'Dawid': 'man_y', 'Weronika': 'kasia', 'Tomek': 'kuba', 'Ania': 'ola', 'Daria': 'woman_y', 'Sylwia': 'kasia', 'Paulina': 'ola', 'Igor': 'marek', 'Gosia': 'woman_y', 'Monika': 'kasia', 'Dominika': 'ola', 'Adam': 'man_y', 'Nikola': 'woman_y', 'Emilia': 'kasia', 'Iza': 'ola', 'Ela': 'woman_y', 'Krzysiek': 'kuba', 'Hanna': 'kasia', 'Milena': 'ola', 'Kinga': 'woman_y', 'Mateusz': 'marek', 'Ada': 'kasia', 'Bartek': 'man_y', 'Justyna': 'ola', 'Patrycja': 'woman_y', 'Marcelina': 'kasia', 'Oliwia': 'ola', 'Szymon': 'kuba', 'Klaudia': 'woman_y', 'Beata': 'kasia', 'Robert': 'marek'})
 
+# 12-25 역할 이름표 → 흔한 이름(사용자 「조연 이름 규칙」) — 목소리는 옛 이름표 때 계획 그대로
+CAST.update({"Bożena": "woman_m", "Urszula": "woman_m", "Paweł": "man_m", "Klara": "woman_y", "Teresa": "woman_m", "Renata": "woman_m", "Joanna": "woman_m", "Józef": "man_o", "Aleksandra": "woman_y", "Andrzej": "man_m", "Elżbieta": "woman_m", "Wiktoria": "woman_m", "Lucyna": "woman_m", "Grażyna": "woman_o", "Pani Jadwiga": "babcia", "Iwona": "woman_m", "Dorota": "woman_o", "Grzegorz": "man_m", "Kamila": "woman_y", "Babcia Zofia": "babcia", "Antek": "man_y", "Pani Małgorzata": "woman_m"})
+
 
 def cast(d):
     c = {}

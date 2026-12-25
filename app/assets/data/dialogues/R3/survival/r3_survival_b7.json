@@ -8,7 +8,7 @@
  "scene": "동네 미용실. 처음 온 A가 옆에서 카시아가 파티 얘기하는 사이 드라이어 소리에 묻힌 질문에 그냥 tak이라고 답한다",
  "speakers": {
   "A": "{name}",
-  "B": "Fryzjerka",
+  "B": "Kamila",
   "C": "Kasia"
  },
  "register": "섞임(친구·미용실)",

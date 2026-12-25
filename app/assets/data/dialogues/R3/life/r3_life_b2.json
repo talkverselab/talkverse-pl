@@ -8,7 +8,7 @@
  "scene": "동네 진료소. 쿠바와 같이 간 A가 기침(kaszel) 대신 ‘고양이(kot)’라고 말해 버린다",
  "speakers": {
   "A": "{name}",
-  "B": "Lekarka",
+  "B": "Urszula",
   "C": "Kuba"
  },
  "register": "섞임(친구·의사)",

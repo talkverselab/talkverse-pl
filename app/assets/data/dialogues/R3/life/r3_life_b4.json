@@ -9,8 +9,8 @@
  "speakers": {
   "A": "{name}",
   "B": "Jerzy",
-  "C": "Policjant",
-  "D": "Pani z psem"
+  "C": "Paweł",
+  "D": "Klara"
  },
  "register": "섞임(이웃·경찰·행인)",
  "twist_type": "chaos",

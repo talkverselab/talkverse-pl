@@ -8,9 +8,9 @@
  "scene": "바르 믈레치니. 쿠바와 줄 서서 주문하는데 A가 남의 쟁반을 한번 집어 음식이 섞인다",
  "speakers": {
   "A": "{name}",
-  "B": "Kasjerka",
+  "B": "Grażyna",
   "C": "Kuba",
-  "D": "Starsza pani"
+  "D": "Pani Jadwiga"
  },
  "register": "섞임(친구·식당)",
  "twist_type": "chaos",

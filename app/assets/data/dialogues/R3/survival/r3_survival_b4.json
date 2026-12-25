@@ -8,7 +8,7 @@
  "scene": "동네 약국. 같이 사는 쿠바와 감기약을 사러 왔는데 약사가 A 의 밤 생활을 다 알고 있다",
  "speakers": {
   "A": "{name}",
-  "B": "Farmaceutka",
+  "B": "Lucyna",
   "C": "Kuba"
  },
  "register": "섞임(친구·약국)",
