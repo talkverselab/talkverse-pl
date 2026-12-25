@@ -30,10 +30,10 @@ class LemmaChips extends StatelessWidget {
           for (final l in lemmas)
             _Chip(
               label: l.base,
-              gloss: found[l.base]?.meaningKo,
+              gloss: WordLookup.shortGloss(found[l.base.toLowerCase()]),
               compact: compact,
-              on: found[l.base] != null,
-              onTap: () => WordAnatomySheet.show(context, l.surface.toLowerCase(), lemma: l.base, meaning: found[l.base]?.meaningKo),
+              on: found[l.base.toLowerCase()] != null,
+              onTap: () => WordAnatomySheet.show(context, l.surface.toLowerCase(), lemma: l.base, meaning: WordLookup.gloss(found[l.base.toLowerCase()])),
             ),
           if (snap.connectionState == ConnectionState.done && found.isEmpty)
             Padding(padding: const EdgeInsets.only(top: 2), child: Text(tr('단어장에 없는 말'), style: const TextStyle(fontSize: 10, color: AppColors.muted))),
@@ -66,7 +66,7 @@ class _Chip extends StatelessWidget {
               const SizedBox(width: 5),
               ConstrainedBox(
                 constraints: const BoxConstraints(maxWidth: 120),
-                child: Text(gloss!.split(RegExp(r'[,;·/(]')).first.trim(), maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: compact ? 10 : 11, color: AppColors.sumiLight)),
+                child: Text(gloss!, maxLines: 1, overflow: TextOverflow.ellipsis, style: TextStyle(fontSize: compact ? 10 : 11, color: AppColors.sumiLight)),
               ),
             ],
           ]),

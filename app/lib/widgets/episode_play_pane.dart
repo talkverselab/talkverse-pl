@@ -656,7 +656,7 @@ class _TappableWords extends StatelessWidget {
                 final base = turn?.lemmaOf(p)?.base;
                 final row = base == null ? null : found[base.toLowerCase()];
                 return InkWell(
-                  onTap: () => WordAnatomySheet.show(context, p.toLowerCase(), lemma: base, meaning: row?.meaningKo),
+                  onTap: () => WordAnatomySheet.show(context, p.toLowerCase(), lemma: base, meaning: WordLookup.gloss(row)),
                   child: Text(p, style: style.copyWith(
                     decoration: TextDecoration.underline,
                     decorationColor: row != null ? AppColors.ai : AppColors.line,

@@ -1,5 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:polish_universe/core/l10n.dart';
+import 'package:polish_universe/data/db/app_database.dart';
+import 'package:polish_universe/services/word_lookup.dart';
 
 void main() {
   tearDown(() => UiLang.apply('ko', const []));
@@ -26,5 +28,15 @@ void main() {
     expect(UiLang.langs.length, 22);
     expect(UiLang.langs.map((l) => l.$1).toSet().length, 22);
     expect(UiLang.langs.first.$1, 'ko');
+  });
+
+  test('회화 낱말 칩: 한국어 뜻이 같은 다른 낱말의 번역을 가져오지 않는다', () {
+    WordRow row(String w, String ko) => WordRow(rank: 1, word: w, meaningKo: ko);
+    UiLang.apply('de', const ['{"s":{"배":"Schiff","(나는) 해야 한다":"(ich) muss","걷다 / 가다":"gehen / laufen"},"c":{"brzuch|배":"Bauch"}}']);
+    expect(WordLookup.gloss(row('brzuch', '배')), 'Bauch');
+    expect(WordLookup.gloss(row('statek', '배')), 'Schiff');
+    expect(WordLookup.shortGloss(row('muszę', '(나는) 해야 한다')), isNotEmpty);
+    expect(WordLookup.shortGloss(row('iść', '걷다 / 가다')), 'gehen');
+    expect(WordLookup.gloss(null), isNull);
   });
 }

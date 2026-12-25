@@ -25,7 +25,7 @@ class EpisodeWordIntro extends StatefulWidget {
     final bases = [for (final t in d.turns) for (final l in t.lemmas) if (seen.add(l.base.toLowerCase())) l.base.toLowerCase()];
     if (bases.isEmpty) return const [];
     final found = await WordLookup.byLemmas(bases);
-    return [for (final b in bases) if ((found[b]?.meaningKo ?? '').isNotEmpty) (b, found[b]!.meaningKo!)];
+    return [for (final b in bases) if (WordLookup.gloss(found[b]) case final g?) (b, g)];
   }
 
   @override
