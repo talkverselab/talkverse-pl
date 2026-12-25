@@ -1,3 +1,8 @@
+## ★ 지금 상태 (2026-12-25, world 계정)
+- **최종 빌드 26**(Android) https://apps.talkverse.uk/PIaqQ/1531 — 커밋 fe944d6, 서버 원고 rev 38. PC 백업은 아직(PC 재개 뒤). 다음 번호 27.
+- 끝난 일: 조연 이름 rev 36 · 문화 점검 `~/talkverse/READY/culture/pl.md`(상 2편은 고침 rev 37, 중·하는 목록만) · release.yml · 안드로이드 구독 바꾸기(fca2312, 스토어 실구매 확인은 안 함) · tv_01·02 고친 판 rev 38.
+- 기다리는 일(둘 다 uk 가 알림): 아이폰 TestFlight(안드로이드 전부 끝난 뒤, build_turn.sh 로) · 다시 녹음 11줄 `~/talkverse/READY/rerecord/pl.tsv`(PC 차례).
+
 # HANDOFF — talkverse-pl (폴란드어유니버스)
 
 _전체 다시 씀 2026-11-03, 상태 표 2026-11-06 갱신. 공통 절차 = `~/talkverse/LANG_APP_REPLICATE_PROMPT.md`(①캐릭터 → ②UX/UI → ③아이패드 빌드 → ④회화는 사용자 지시 뒤). 앱 규칙 = `app/CLAUDE.md`._
