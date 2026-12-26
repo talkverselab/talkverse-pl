@@ -202,13 +202,19 @@ class _ModeButton extends StatelessWidget {
 
 /// 한 단원 = 20어. 머리줄(단원 번호·순위 범위·구간) + 네모 타일 격자.
 /// 12+ 기준(_uk_common 10번)으로 화면에서 빼는 낱말 — 취함·클럽·성적 낱말·비속어·마약, 거친 말·사람을 깎아내리는 말(12-26).
-/// 뒤쪽 두 줄 = 기본형 카드가 따로 있는 활용형과 같은 낱말의 다른 철자(사용자 「모두 고치기」 12-26). 회화에서 눌렀을 때의 뜻은 그대로 나온다.
+/// 「zostaw」부터 = 기본형 카드가 따로 있는 활용형과 같은 낱말의 다른 철자(사용자 「모두 고치기」 12-26). 회화에서 눌렀을 때의 뜻은 그대로 나온다.
 @visibleForTesting
 const kHiddenWords = {
   'pijany', 'klub', 'seks', 'seksowny', 'seksualny', 'cholera', 'narkotyk', 'tyłek', //
   'kurde', 'cholernie', 'szlag', 'idiota', 'palant', 'frajer', 'wariat', 'baba',
   'zostaw', 'idziesz', 'skarbie', 'chcecie', 'gdybyś', 'znalazłem', 'jezu', //
-  'głupia', 'okay', 'pomóż', 'pokaż', 'zapomnij', 'słyszysz',
+  'głupia', 'okay', 'pomóż', 'pokaż', 'zapomnij', 'słyszysz', //
+  'spójrz', 'jesteście', 'zamknij', 'gdybym', 'spróbuj', 'poszło', 'uspokój', 'puść', //
+  'dostaniesz', 'pójdziesz', 'pracujesz', 'wejdź', 'znajdziesz', 'boisz', 'znajdź', 'zostaniesz', //
+  'niezła', 'chłopcze', 'ojcze', 'matko', 'zróbmy', 'chciałbyś', 'odejdź', 'idźcie', //
+  'spójrzcie', 'najlepszą', 'wyjdź', 'zaufaj', 'przestańcie', 'przyszedłeś', 'myślicie', 'muszę', //
+  'siostrę', 'żyję', 'przejmuj', 'jedziesz', 'zabij', 'opowiedz', 'obudź', 'były', //
+  'szefie', 'siostro', 'faceta', 'rzuć', 'mil', 'beze', //
 };
 
 class _UnitBlock extends StatelessWidget {

@@ -1369,7 +1369,7 @@ rank,word,ko,region
 1537,radio,라디오,R4
 1538,oficer,장교,R4
 1539,książę,왕자 / 공작,R4
-1540,najlepsza,최고의(여성형),R4
+1540,najlepszy,가장 좋은 / 최고의,R4
 1541,włączyć,켜다 / 포함시키다,R4
 1543,rzeczywiście,정말로/실제로,R4
 1544,oczekiwać,기대하다 / 기다리다,R4
@@ -1416,7 +1416,7 @@ rank,word,ko,region
 1594,doczekać,기다려 맞이하다,R4
 1596,zaufaj,믿어라,R4
 1597,zamykać,닫다,R4
-1598,lata,해들/여름,R4
+1598,lata,해들(rok 의 여럿),R4
 1599,artykuł,기사 / 조항,R4
 1600,uznać,인정하다 / 여기다,R4
 1601,przestańcie,(너희) 그만해라,R4
@@ -1462,7 +1462,7 @@ rank,word,ko,region
 1651,absolutnie,절대적으로,R4
 1652,indziej,다른 곳에,R4
 1656,skontaktować się,연락하다,R4
-1657,odłóż,내려놓아라,R4
+1657,odłożyć,내려놓다 / 미루다,R4
 1658,denerwować,짜증나게 하다,R4
 1660,umieścić,두다 / 배치하다,R4
 1662,kradzież,절도,R4
@@ -2227,7 +2227,7 @@ rank,word,ko,region
 2632,wyraźnie,분명히,R5
 2633,termin,기한 / 용어,R5
 2635,obrzydliwy,역겨운,R5
-2637,koleżanka,여자 친구(동료),R5
+2637,koleżanka,동료 / 친구(여),R5
 2638,przerwać,중단하다,R5
 2639,zorganizować,조직하다 / 준비하다,R5
 2640,finansowy,재정의,R5

@@ -45,13 +45,19 @@ void main() {
     final ko = {for (final c in File('assets/data/freq/cliff_words_pl.csv').readAsLinesSync().skip(1).map((l) => l.split(',')).where((c) => c.length > 2)) c[1]: c[2]};
     const base = {
       'zostaw': 'zostawić', 'idziesz': 'iść', 'skarbie': 'skarb', 'chcecie': 'chcieć', 'gdybyś': 'gdyby', 'znalazłem': 'znaleźć', 'jezu': 'Jezus', //
-      'głupia': 'głupi', 'okay': 'okej', 'pomóż': 'pomóc', 'pokaż': 'pokazać', 'zapomnij': 'zapomnieć', 'słyszysz': 'słyszeć',
+      'głupia': 'głupi', 'okay': 'okej', 'pomóż': 'pomóc', 'pokaż': 'pokazać', 'zapomnij': 'zapomnieć', 'słyszysz': 'słyszeć', //
+      'spójrz': 'spojrzeć', 'jesteście': 'być', 'zamknij': 'zamknąć', 'gdybym': 'gdyby', 'spróbuj': 'spróbować', 'poszło': 'pójść', 'uspokój': 'uspokoić', 'puść': 'puścić', //
+      'dostaniesz': 'dostać', 'pójdziesz': 'pójść', 'pracujesz': 'pracować', 'wejdź': 'wejść', 'znajdziesz': 'znaleźć', 'boisz': 'bać się', 'znajdź': 'znaleźć', 'zostaniesz': 'zostać', //
+      'niezła': 'niezły', 'chłopcze': 'chłopiec', 'ojcze': 'ojciec', 'matko': 'matka', 'zróbmy': 'zrobić', 'chciałbyś': 'chcieć', 'odejdź': 'odejść', 'idźcie': 'iść', //
+      'spójrzcie': 'spojrzeć', 'najlepszą': 'najlepszy', 'wyjdź': 'wyjść', 'zaufaj': 'zaufać', 'przestańcie': 'przestać', 'przyszedłeś': 'przyjść', 'myślicie': 'myśleć', 'muszę': 'musieć', //
+      'siostrę': 'siostra', 'żyję': 'żyć', 'przejmuj': 'przejmować się', 'jedziesz': 'jechać', 'zabij': 'zabić', 'opowiedz': 'opowiedzieć', 'obudź': 'obudzić', 'były': 'być', //
+      'szefie': 'szef', 'siostro': 'siostra', 'faceta': 'facet', 'rzuć': 'rzucić', 'mil': 'mila', 'beze': 'bez', //
     };
     for (final e in base.entries) {
       expect(kHiddenWords, contains(e.key));
       expect(kHiddenWords, isNot(contains(e.value)));
       expect(ko.keys, containsAll([e.key, e.value]));
     }
-    expect([ko['wysoki'], ko['długi'], ko['przyjaciółka'], ko['do widzenia']], ['높은 / 키 큰', '긴', '친구(여)', '안녕히 가세요']);
+    expect([ko['wysoki'], ko['długi'], ko['przyjaciółka'], ko['do widzenia'], ko['koleżanka'], ko['najlepszy'], ko['odłożyć']], ['높은 / 키 큰', '긴', '친구(여)', '안녕히 가세요', '동료 / 친구(여)', '가장 좋은 / 최고의', '내려놓다 / 미루다']);
   });
 }
