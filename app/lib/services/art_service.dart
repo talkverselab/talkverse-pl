@@ -52,19 +52,23 @@ class ArtService {
     return MapEntry(best, _base.endsWith('/') ? '$_base$key' : '$_base/$key');
   }
 
-  /// 편의 장면 컷 URL(턴 번호 1부터 → 컷 (num+1)~/2). 시작 때 받은 장면 매니페스트 색인(ContentSync)에서 찾는다 — 없으면 null.
+  /// 줄(1부터)·전체 줄 수·컷 수 → 컷 번호. 대사를 컷 수로 고르게 나눈다(모든 앱 공통 규칙 2026-12-26): floor((줄-1)×컷/전체)+1.
+  /// 12줄·4컷 = 3·3·3·3. 컷이 줄 수의 반이면 옛 「두 줄에 한 컷」과 같다.
+  static int cutNo(int turnNum, int total, int cuts) => total <= 0 || cuts <= 0 ? 1 : ((turnNum - 1) * cuts ~/ total + 1).clamp(1, cuts);
+
+  /// 편의 장면 컷 URL(턴 번호 1부터, [total] = 그 편의 전체 줄 수). 컷 수 = 그 편(여자판은 여자판)의 가장 큰 컷 번호, 빠진 컷은 가장 가까운 컷. 시작 때 받은 장면 매니페스트 색인(ContentSync)에서 찾는다 — 없으면 null.
   /// 학습자가 여자면 `<편id>_f` 컷을 먼저(없으면 기본 컷) — 일본어앱과 같음(2026-11-04 공통).
-  String? sceneCut(String episodeId, int turnNum) {
-    final n = (turnNum + 1) ~/ 2;
+  String? sceneCut(String episodeId, int turnNum, {required int total}) {
     final sync = ContentSync.instance;
     String? at(Map<int, String>? cuts) {
       if (cuts == null || cuts.isEmpty) return null;
+      final n = cutNo(turnNum, total, cuts.keys.reduce((a, b) => a > b ? a : b));
       final k = cuts[n] ?? cuts[cuts.keys.reduce((a, b) => (a - n).abs() <= (b - n).abs() ? a : b)];
       return k == null ? null : '${sync.base}/$k';
     }
     if (LearnerPrefs.isFemale) {
-      final f = sync.sceneIndex['${episodeId}_f'];
-      if (f != null && f[n] != null) return '${sync.base}/${f[n]}';
+      final f = at(sync.sceneIndex['${episodeId}_f']);
+      if (f != null) return f;
     }
     return at(sync.sceneIndex[episodeId]);
   }

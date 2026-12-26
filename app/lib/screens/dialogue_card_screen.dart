@@ -120,7 +120,7 @@ class _CardArt extends StatelessWidget {
 
   Future<String?> _url() async {
     if (t.art != null) return t.art;
-    final cut = ArtService.instance.sceneCut(d.id, t.num);
+    final cut = ArtService.instance.sceneCut(d.id, t.num, total: d.turns.length);
     if (cut != null) return cut;
     for (final w in t.pictureWords) {
       final u = await ArtService.instance.urlFor(w);
