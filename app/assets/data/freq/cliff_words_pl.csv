@@ -478,7 +478,7 @@ rank,word,ko,region
 505,pomyśleć,생각해 보다,R3
 506,czarny,검은,R3
 507,dopiero,이제 막/겨우,R3
-508,wysoki,키 큰,R3
+508,wysoki,높은 / 키 큰,R3
 509,diabeł,악마,R3
 510,dół,아래/구덩이,R3
 511,jeść,먹다,R3
@@ -676,7 +676,7 @@ rank,word,ko,region
 728,klasa,학급 / 등급,R4
 729,rana,상처,R4
 730,dawno,오래전에,R4
-732,przyjaciółka,여자 친구/여사친,R4
+732,przyjaciółka,친구(여),R4
 733,prezent,선물,R4
 735,fakt,사실,R4
 736,ponad,~이상/위에,R4
@@ -693,7 +693,7 @@ rank,word,ko,region
 747,zapomnieć,잊다,R4
 748,ślub,결혼식,R4
 749,pa,안녕 (헤어질 때),R4
-750,długi,긴/빚,R4
+750,długi,긴,R4
 751,wystarczająco,충분히,R4
 752,pacjent,환자,R4
 753,zeszły,지난,R4
@@ -733,7 +733,7 @@ rank,word,ko,region
 792,całkowicie,완전히,R4
 793,tył,뒤 / 뒤쪽,R4
 794,piosenka,노래,R4
-795,widzenie,봄(do widzenia 안녕히 가세요),R4
+795,do widzenia,안녕히 가세요,R4
 796,brakować,부족하다,R4
 797,zdobyć,얻다,R4
 799,tajemnica,비밀,R4
@@ -1799,7 +1799,7 @@ rank,word,ko,region
 2062,uczeń,학생 / 제자,R5
 2063,obietnica,약속,R5
 2064,winda,엘리베이터,R5
-2065,skarb,보물,R5
+2065,skarb,보물 / 자기야,R5
 2066,basen,수영장,R5
 2067,mieszkaniec,주민,R5
 2069,gruby,뚱뚱한 / 두꺼운,R5
