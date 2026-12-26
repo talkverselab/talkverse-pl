@@ -1253,7 +1253,7 @@ rank,word,ko,region
 1392,domowy,집의 / 가정의,R4
 1393,dziwnie,이상하게,R4
 1394,słychać,들린다,R4
-1395,kupa,더미 / 똥,R4
+1395,kupa,더미 / 많이,R4
 1396,pistolet,권총,R4
 1397,sukces,성공,R4
 1398,wśród,~사이에,R4
@@ -1646,7 +1646,7 @@ rank,word,ko,region
 1866,nastrój,기분 / 분위기,R4
 1867,kotek,새끼 고양이,R4
 1869,brzuch,배,R4
-1870,zamian,교환(대신),R4
+1870,w zamian,그 대신 / 보답으로,R4
 1871,wytłumaczyć,설명하다,R4
 1872,idiota,바보 / 멍청이,R4
 1873,matko,어머니(호칭),R4
@@ -1768,7 +1768,7 @@ rank,word,ko,region
 2020,pożyczyć,빌리다 / 빌려주다,R5
 2021,wyzwanie,도전,R5
 2024,lina,밧줄,R5
-2026,pojawiać,나타나다,R5
+2026,pojawiać się,나타나다,R5
 2027,bywać,자주 있다 / 들르다,R5
 2028,śliczny,예쁜,R5
 2029,obszar,지역 / 영역,R5
@@ -1861,7 +1861,7 @@ rank,word,ko,region
 2146,zwłoki,시신,R5
 2147,anioł,천사,R5
 2148,mur,벽 / 담,R5
-2149,szczur,쥐,R5
+2149,szczur,시궁쥐,R5
 2152,rozmiar,크기 / 사이즈,R5
 2153,czoło,이마,R5
 2155,księga,책 / 장부,R5
@@ -2453,7 +2453,7 @@ rank,word,ko,region
 2968,dym,연기,R5
 2969,zupa,수프,R5
 2972,jednakże,그러나,R5
-2975,przespać się,자다 / 잠자리하다,R5
+2975,przespać się,자다 / 한숨 자다,R5
 2977,oszustwo,사기,R5
 2978,wschodni,동쪽의,R5
 2979,słuszny,옳은,R5

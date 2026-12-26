@@ -60,4 +60,10 @@ void main() {
     }
     expect([ko['wysoki'], ko['długi'], ko['przyjaciółka'], ko['do widzenia'], ko['koleżanka'], ko['najlepszy'], ko['odłożyć']], ['높은 / 키 큰', '긴', '친구(여)', '안녕히 가세요', '동료 / 친구(여)', '가장 좋은 / 최고의', '내려놓다 / 미루다']);
   });
+
+  test('낱말표: 성·배설 뜻풀이가 없고, 자살은 카드에서 뺀다', () {
+    final ko = {for (final c in File('assets/data/freq/cliff_words_pl.csv').readAsLinesSync().skip(1).map((l) => l.split(',')).where((c) => c.length > 2)) c[1]: c[2]};
+    expect(ko.entries.where((e) => !kHiddenWords.contains(e.key) && RegExp('똥|잠자리|자살|성관계|젠장').hasMatch(e.value)).map((e) => e.key), isEmpty);
+    expect(ko.keys, containsAll(['w zamian', 'pojawiać się']));
+  });
 }
