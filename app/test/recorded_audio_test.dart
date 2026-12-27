@@ -12,6 +12,7 @@ void main() {
     expect(a.count, 2);
     expect(a.find('dzień dobry', voice: 'm')?.$1, 'https://x/art/audio/pl/l0_d01/01_m.mp4?v=1');
     expect(a.find('Dzień dobry!', voice: 'f'), isNull);
+    expect(a.find('Dzień dobry!', voice: 'f', learner: false)?.$1, endsWith('01_m.mp4?v=1')); // 상대역 줄은 그 글이 있는 판을 쓴다
     expect(a.find('Dzień dobry.')?.$2, 900);
     expect(a.find('Dobry wieczór.'), isNull);
     expect(a.apply('깨진 목록'), false);

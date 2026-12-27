@@ -141,7 +141,7 @@ class ProfileScreen extends StatelessWidget {
               // 첫 화면에서 「나중에」를 골랐거나 받다 멈춘 그림을 이어 받는 곳(2026-12-25)
               _SettingItem(
                 icon: Icons.download_outlined,
-                title: tr('그림 내려받기'),
+                title: tr('그림과 소리 내려받기'),
                 subtitle: ContentSync.instance.summary,
                 onTap: ContentSync.instance.listed && ContentSync.instance.missing == 0
                     ? null

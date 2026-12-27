@@ -7,7 +7,7 @@ import '../services/content_sync.dart';
 import '../widgets/polish_decor.dart';
 
 /// 그림(장면 컷·단어 그림) 내려받기 — 먼저 개수·크기를 보여 주고 「지금 받기 / 나중에」를 묻는다. 누르기 전에는 받지 않는다(사용자 지시 2026-12-25).
-/// 「나중에」·「그만 받고 앱 열기」 = 정말 멈춘다. 이어 받기는 프로필 → 설정 → 「그림 내려받기」(그때는 [next] 없이 열고 닫는다).
+/// 「나중에」·「그만 받고 앱 열기」 = 정말 멈춘다. 이어 받기는 프로필 → 설정 → 「그림과 소리 내려받기」(그때는 [next] 없이 열고 닫는다).
 class SyncScreen extends StatefulWidget {
   final Widget? next;
   const SyncScreen({super.key, this.next});
@@ -25,7 +25,7 @@ class _SyncScreenState extends State<SyncScreen> {
   bool _started = false;
   bool _listing = false; // 설정에서 열었을 때 그림 목록을 받는 중
   int _failed = 0;
-  late (int, int) _size = _sync.estimate; // 받는 동안 줄어들지 않게 시작할 때 값
+  late (int, int, int) _size = _sync.estimate; // 받는 동안 줄어들지 않게 시작할 때 값
 
   bool get _settings => widget.next == null;
 
@@ -104,7 +104,7 @@ class _SyncScreenState extends State<SyncScreen> {
       );
 
   List<Widget> _ask() {
-    final (n, mb) = _size;
+    final (n, sounds, mb) = _size;
     if (_listing) return const [Center(child: CircularProgressIndicator(color: AppColors.beni))];
     if (!_sync.listed) {
       return [
@@ -116,14 +116,14 @@ class _SyncScreenState extends State<SyncScreen> {
       ];
     }
     return [
-      Text(tr('처음 한 번만 그림을 내려받습니다. 다음부터는 바로 열립니다.'), textAlign: TextAlign.center, style: _body),
+      Text(tr('미리 받아 두면 그림과 소리가 기다림 없이 바로 나와요.'), textAlign: TextAlign.center, style: _body),
       const SizedBox(height: 14),
-      Text(trf('그림 {0}장 · 약 {1}MB', [n, mb]), textAlign: TextAlign.center, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+      Text(trf('그림 {0}장 · 소리 {1}개 · 약 {2}MB', [n, sounds, mb]), textAlign: TextAlign.center, style: const TextStyle(fontSize: 15, fontWeight: FontWeight.w800, color: AppColors.sumi)),
       const SizedBox(height: 6),
-      Text(tr('와이파이에서 받기를 권해요. 「나중에」를 고르면 받지 않고 앱을 엽니다.'), textAlign: TextAlign.center, style: _body),
+      Text(tr('와이파이에서 받기를 권해요.'), textAlign: TextAlign.center, style: _body),
       if (!_settings) ...[
         const SizedBox(height: 6),
-        Text(tr('나중에 프로필의 「그림 내려받기」에서 이어 받을 수 있어요.'), textAlign: TextAlign.center, style: _body),
+        Text(tr('「나중에」를 고르면 받지 않고 앱을 엽니다. 프로필의 설정에서 언제든 받을 수 있어요.'), textAlign: TextAlign.center, style: _body),
       ],
       const SizedBox(height: 22),
       _primary(tr('지금 받기'), _start),
@@ -133,17 +133,17 @@ class _SyncScreenState extends State<SyncScreen> {
   }
 
   List<Widget> _progress(SyncProgress p) {
-    final (n, mb) = _size;
+    final (n, sounds, mb) = _size;
     return [
       ClipRRect(
         borderRadius: BorderRadius.circular(8),
         child: LinearProgressIndicator(value: p.total == 0 ? null : p.ratio, minHeight: 10, backgroundColor: AppColors.washiDeep, color: AppColors.beni),
       ),
       const SizedBox(height: 10),
-      Text('${p.done} / ${p.total}   ·   ${trf('그림 {0}장 · 약 {1}MB', [n, mb])}', textAlign: TextAlign.center, style: const TextStyle(fontSize: 12, color: AppColors.muted)),
+      Text('${p.done} / ${p.total}   ·   ${trf('그림 {0}장 · 소리 {1}개 · 약 {2}MB', [n, sounds, mb])}', textAlign: TextAlign.center, style: const TextStyle(fontSize: 12, color: AppColors.muted)),
       const SizedBox(height: 28),
       if (_failed > 0) ...[
-        Text(trf('그림 {0}장을 받지 못했어요.', [_failed]), textAlign: TextAlign.center, style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: AppColors.beni)),
+        Text(trf('{0}개를 받지 못했어요.', [_failed]), textAlign: TextAlign.center, style: const TextStyle(fontSize: 13, fontWeight: FontWeight.w700, color: AppColors.beni)),
         const SizedBox(height: 10),
         _primary(tr('다시 받기'), _start),
         const SizedBox(height: 8),
@@ -175,7 +175,7 @@ class _SyncScreenState extends State<SyncScreen> {
                   builder: (context, p, _) => Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.stretch, children: [
                     Center(child: GradText(tr('폴란드어유니버스'), style: const TextStyle(fontSize: 26, fontWeight: FontWeight.w900))),
                     const SizedBox(height: 28),
-                    Text(tr(_started && _failed == 0 ? '그림을 내려받는 중' : '그림 내려받기'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: AppColors.sumi)),
+                    Text(tr(_started && _failed == 0 ? '그림과 소리를 받는 중' : '그림과 소리 내려받기'), textAlign: TextAlign.center, style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w800, color: AppColors.sumi)),
                     const SizedBox(height: 14),
                     ...(_started ? _progress(p) : _ask()),
                   ]),

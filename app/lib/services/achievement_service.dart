@@ -2,6 +2,7 @@ import 'dart:convert';
 
 import 'package:flutter/foundation.dart';
 import '../core/prefs.dart';
+import 'achievements.dart';
 
 import 'dialogue_service.dart';
 
@@ -59,6 +60,7 @@ class AchievementService {
       _bump('episodes');
       await _save();
     }
+    Achieve.touch(); // 공부한 날(달성률 연속 일수)
     return first;
   }
 
@@ -68,7 +70,11 @@ class AchievementService {
     _cards[episodeId] = [right, total];
     _bump('cards', right);
     await _save();
+    Achieve.touch();
   }
+
+  /// 편을 처음 완주했거나 그림 카드를 한 날.
+  Iterable<String> get activeDays => _daily.keys;
 
   bool isDone(String id) => _episodes.containsKey(id);
   int get episodesDone => _episodes.length;

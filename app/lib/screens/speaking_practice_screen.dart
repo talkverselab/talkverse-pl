@@ -9,6 +9,7 @@ import '../core/theme.dart';
 import '../data/db/app_database.dart';
 import '../data/db/seed_loader.dart';
 import '../embed.dart';
+import '../services/achievements.dart';
 import '../services/ko_reading.dart';
 import '../services/speak_match.dart';
 import '../services/speech_service.dart';
@@ -320,6 +321,7 @@ class _SpeakingTestScreenState extends State<SpeakingTestScreen> {
       if ((prefs.getInt(key) ?? 0) < widget.stage) {
         await prefs.setInt(key, widget.stage);
       }
+      Achieve.touch(); // 달성률(말하기 배지·연속 일수)
     }
     _results.add(_Result(turn, pass, _heard));
     if (_disposed) return;

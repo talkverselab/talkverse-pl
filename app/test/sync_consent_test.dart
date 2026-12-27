@@ -43,15 +43,17 @@ void main() {
     TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
         .setMockMethodCallHandler(const MethodChannel('plugins.flutter.io/path_provider'), (_) async => dir.path);
 
-    const total = 40;
+    const total = 40; // 그림 38 · 소리 2(학습자 성별판만)
     var images = 0;
     var gate = Completer<void>();
     final server = (await t.runAsync(() => HttpServer.bind('127.0.0.1', 0)))!;
     await t.runAsync(() async => server.listen((r) async {
       if (r.uri.path.endsWith('/scene/manifest')) {
         r.response.write('{"items":[]}');
+      } else if (r.uri.path.endsWith('/audio/manifest')) {
+        r.response.write(json.encode({'items': [for (final v in ['m', 'f']) for (var i = 0; i < 2; i++) {'key': 'audio/pl/e/${i}_$v.mp4?v=a', 'voice': v, 'episode': 'e', 'turn': i, 'ms': 1, 'text': 't$i'}]}));
       } else if (r.uri.path.endsWith('/manifest')) {
-        r.response.write(json.encode({'items': [for (var i = 0; i < total; i++) {'key_512': 'words/$i.jpg?v=a'}]}));
+        r.response.write(json.encode({'items': [for (var i = 0; i < total - 2; i++) {'key_512': 'words/$i.jpg?v=a'}]}));
       } else {
         images++;
         await gate.future;
@@ -76,8 +78,8 @@ void main() {
     final sync = ContentSync.instance;
     expect(await t.runAsync(sync.init), isTrue); // 처음 = 물어야 한다
     await t.pumpWidget(const MaterialApp(home: SyncScreen(next: Text('HOME'))));
-    await settle(300, () => find.text('그림 40장 · 약 1MB').evaluate().isNotEmpty && images == 0);
-    expect(find.text('그림 40장 · 약 1MB'), findsOneWidget);
+    await settle(300, () => find.text('그림 38장 · 소리 2개 · 약 1MB').evaluate().isNotEmpty && images == 0);
+    expect(find.text('그림 38장 · 소리 2개 · 약 1MB'), findsOneWidget);
     expect(images, 0, reason: '누르기 전에는 받지 않는다');
 
     await t.runAsync(() => t.tap(find.text('나중에')));
@@ -139,8 +141,8 @@ void main() {
     // 이어 받으면 나머지만 받고 저절로 닫힌다
     gate = Completer<void>()..complete();
     unawaited(nav.currentState!.push(MaterialPageRoute<void>(builder: (_) => const SyncScreen())));
-    await settle(300, () => find.textContaining('그림 22장').evaluate().isNotEmpty);
-    expect(find.textContaining('그림 22장'), findsOneWidget);
+    await settle(300, () => find.textContaining('그림 20장 · 소리 2개').evaluate().isNotEmpty);
+    expect(find.textContaining('그림 20장 · 소리 2개'), findsOneWidget);
     await t.runAsync(() => t.tap(find.text('지금 받기')));
     for (var i = 0; i < 20 && sync.missing > 0; i++) {
       await settle(200);
@@ -154,7 +156,7 @@ void main() {
 
   test('새 문구는 화면 언어 21개에 모두 있다', () {
     final src = File('lib/screens/sync_screen.dart').readAsStringSync();
-    const extra = ['그림 {0}장 · 약 {1}MB', '그림 {0}장을 받지 못했어요.', '그림 내려받기', '그림을 내려받는 중', '닫기', '앱 열기', '그만 받고 앱 열기'];
+    const extra = ['그림 {0}장 · 소리 {1}개 · 약 {2}MB', '{0}개를 받지 못했어요.', '그림과 소리 내려받기', '그림과 소리를 받는 중', '닫기', '앱 열기', '그만 받고 앱 열기'];
     final keys = {...extra, for (final m in RegExp(r"tr\('([^']+)'\)").allMatches(src)) m[1]!};
     final files = Directory('assets/data/i18n').listSync().whereType<File>().where((f) => f.path.endsWith('.json')).toList();
     expect(files.length, 21);

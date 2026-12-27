@@ -80,19 +80,19 @@ class TtsService {
   }
 
   /// 서버 녹음이 있으면 그것으로(없거나 실패하면 false → 기기 음성). 속도는 기기 음성 기본 0.45 를 1배로 본다.
-  Future<bool> _recorded(String text, String? voice, double? rate) async {
-    if (RecordedAudio.instance.find(text, voice: voice) == null) return false;
+  Future<bool> _recorded(String text, String? voice, double? rate, {bool learner = true}) async {
+    if (RecordedAudio.instance.find(text, voice: voice, learner: learner) == null) return false;
     await _tts.stop();
     _speaking = text;
-    final ok = await RecordedAudio.instance.play(text, voice: voice, rate: ((rate ?? 0.45) / 0.45).clamp(0.5, 2.0));
+    final ok = await RecordedAudio.instance.play(text, voice: voice, learner: learner, rate: ((rate ?? 0.45) / 0.45).clamp(0.5, 2.0));
     if (_speaking == text) _speaking = null;
     return ok;
   }
 
   /// 화자 성별에 맞춰 읽기. gender: 'male' | 'female'
   /// rate: 말 속도(기본 0.45) — 회화 재생 패널의 속도 칩이 바꾼다.
-  Future<void> speakAs(String text, {required String gender, double? rate}) async {
-    if (await _recorded(text, gender == 'male' ? 'm' : 'f', rate)) return;
+  Future<void> speakAs(String text, {required String gender, bool learner = true, double? rate}) async {
+    if (await _recorded(text, gender == 'male' ? 'm' : 'f', rate, learner: learner)) return;
     await _scanVoices();
     final male = gender == 'male';
     final voice = male ? _maleVoice : _femaleVoice;

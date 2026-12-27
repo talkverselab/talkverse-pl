@@ -18,7 +18,7 @@
 | 개인정보처리방침 URL | 폴란드어앱 방침 페이지(talkverse.uk 세션에 요청 — 2026-11-02 `https://talkverse.uk/pl/privacy/` 없음) |
 
 - 1.1 에서 진도 동기화(`/v1/pl/…`)를 넣으면 **사용자 콘텐츠 → 기타(학습 진도)** 추가.
-- Privacy Manifest: `NSPrivacyTracking=false`, 수집 유형 EmailAddress·Name·UserID·PurchaseHistory(linked, AppFunctionality). 한자앱도 아직 `PrivacyInfo.xcprivacy` 파일이 없음 — 넣을 때 같이.
+- Privacy Manifest: `NSPrivacyTracking=false`, 수집 유형 EmailAddress·Name·UserID·PurchaseHistory(linked, AppFunctionality). 2026-12-27 `ios/Runner/PrivacyInfo.xcprivacy` 로 넣음(ProductInteraction 포함).
 
 ## Google Play — 데이터 보안(Data safety)
 

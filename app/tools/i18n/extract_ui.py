@@ -78,7 +78,7 @@ def literals(src):
 def main():
     S, T = {}, {}
     for p in sorted(glob.glob(str(ROOT / 'lib/**/*.dart'), recursive=True)):
-        if p.endswith('gender_form.dart'): continue   # 한글 독음 바꾸기 규칙 — 화면 문구가 아니다
+        if p.endswith(('gender_form.dart', 'ko_particle.dart')): continue   # 한글 독음 바꾸기 규칙 — 화면 문구가 아니다
         phon = p.endswith('pl_phonetics.dart')         # 한글 독음을 만드는 자료(낱자·소리 조각)와 소리 설명이 같이 있다 — 설명 문장만 뽑는다
         if p.endswith('l10n_dict.dart'): continue   # 12개 앱 공용 옛 사전 — 다른 언어앱 문구가 섞여 있다. 쓰는 문구는 화면 코드에서 뽑힌다
         for g in literals(Path(p).read_text(encoding='utf-8')):
@@ -96,6 +96,10 @@ def main():
                 if HAN.search(re.sub(r'\{\d+\}', '', tpl)): T.setdefault(tpl, Path(p).name)
     out = ROOT / 'data/i18n/ui_src.json'
     out.parent.mkdir(parents=True, exist_ok=True)
+    # 깔린 앱은 서버의 번역 묶음을 받아 쓴다 — 코드에서 없어진 옛 문구도 원본에 남겨 둔다(빼면 옛 앱에서 그 문구가 한국어로 나온다)
+    old = json.loads(out.read_text(encoding='utf-8')) if out.exists() else {'s': [], 't': []}
+    S = {**dict.fromkeys(old['s']), **S}
+    T = {**dict.fromkeys(old['t']), **T}
     out.write_text(json.dumps({'s': sorted(S), 't': sorted(T)}, ensure_ascii=False, indent=0) + '\n', encoding='utf-8')
     print('문장', len(S), '틀', len(T), '글자', sum(map(len, S)) + sum(map(len, T)), '→', out.relative_to(ROOT))
 

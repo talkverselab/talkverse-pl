@@ -5,6 +5,7 @@ import 'dart:io';
 import 'package:crypto/crypto.dart';
 import 'package:flutter/widgets.dart';
 import '../core/prefs.dart';
+import 'learner_prefs.dart';
 import '../core/embed_env.dart';
 
 /// 그림(장면 컷·단어 그림) 기기 내려받기 + 버전 관리 — 사용자 지시 2026-11-04
@@ -31,6 +32,7 @@ class ContentSync {
 
   static const wordsManifestUrl = 'https://auth.talkverse.uk/art/pl/manifest';
   static const sceneManifestUrl = 'https://auth.talkverse.uk/art/pl/scene/manifest';
+  static const audioManifestUrl = 'https://auth.talkverse.uk/art/pl/audio/manifest';
   static const _prefVersion = 'art_version_v1';
   static const _prefLater = 'art_later_v1'; // 「나중에」를 고른 그림 버전 — 같은 버전이면 켤 때 다시 묻지 않는다
   static const _prefScene = 'art_scene_manifest_v1';
@@ -43,13 +45,15 @@ class ContentSync {
   String _base = 'https://auth.talkverse.uk/art';
   String? _wantedVersion;
   bool _large = false;
+  bool _female = false; // 소리는 학습자 성별판만 미리 받는다(다른 판은 들을 때 주소로)
   bool _cancel = false;
   Map<String, Map<int, String>> sceneIndex = {}; // 편id → {컷 → 키(?v 포함)} — ArtService 가 네트워크 전에 본다
   String get base => _base;
 
   /// 시작 때 한 번. 색인을 읽고 매니페스트를 받아 "받을 게 있는지"를 돌려준다(오프라인이면 false).
-  Future<bool> init({bool large = false}) async {
+  Future<bool> init({bool large = false, bool female = false}) async {
     _large = large;
+    _female = female;
     try {
       _dir = Directory('${await dataDir()}/art');
       if (!await _dir!.exists()) await _dir!.create(recursive: true);
@@ -87,7 +91,7 @@ class ContentSync {
 
   /// 설정에서 열었는데 켤 때 목록을 못 받았으면 다시 받는다. 받았으면 true.
   Future<bool> ensureListed() async {
-    if (!listed) await init(large: _large);
+    if (!listed) await init(large: _large, female: LearnerPrefs.isFemale);
     return listed;
   }
 
@@ -102,10 +106,12 @@ class ContentSync {
     try {
       // 둘을 함께 받는다(차례로 받으면 그만큼 시작이 늦다)
       final scene = _get(sceneManifestUrl).then<String?>((v) => v, onError: (Object _) => null);
+      final audio = _get(audioManifestUrl).then<String?>((v) => v, onError: (Object _) => null);
       final w = await _get(wordsManifestUrl);
       if (w == null) return false;
       // 장면 컷이 아직 없거나(폴란드어 0장) 장면 매니페스트만 실패하면 단어 그림만으로 진행
       final s = await scene ?? '{"items":[]}';
+      final a = await audio; // 소리 목록만 실패해도 그림은 받는다
       _wanted.clear();
       final wj = json.decode(w) as Map<String, dynamic>;
       _base = (wj['base'] as String? ?? _base).replaceAll(RegExp(r'/$'), '');
@@ -115,6 +121,7 @@ class ContentSync {
       }
       _applyScene(s);
       await prefs.setString(_prefScene, s);
+      if (a != null) _applyAudio(a);
       final keys = _wanted.entries.map((e) => '${e.key}@${e.value}').toList()..sort();
       _wantedVersion = sha1.convert(utf8.encode(keys.join('\n'))).toString().substring(0, 16);
       return true;
@@ -141,6 +148,18 @@ class ContentSync {
       sceneIndex = idx;
     } catch (e) {
       debugPrint('ContentSync: 장면 매니페스트 해석 실패 $e');
+    }
+  }
+
+  /// 녹음 목록 → 미리 받을 소리(학습자 성별판).
+  void _applyAudio(String body) {
+    try {
+      for (final it in ((json.decode(body) as Map<String, dynamic>)['items'] as List? ?? const [])) {
+        final k = (it as Map)['key'];
+        if (k is String && it['voice'] == (_female ? 'f' : 'm')) _put(k);
+      }
+    } catch (e) {
+      debugPrint('ContentSync: 소리 매니페스트 해석 실패 $e');
     }
   }
 
@@ -266,13 +285,14 @@ class ContentSync {
     }
   }
 
-  /// 앞으로 받을 그림 수·대략 크기(MB, 적어도 1) — 받기 전에 묻는 화면용.
-  /// 장당 KB 는 서버 파일을 모두 잰 평균(2026-12-26): 낱말 822장 17.8 · 장면 컷 폰 35.2 · 태블릿 92.6. 그림이 크게 바뀌면 다시 잴 것.
-  (int, int) get estimate {
+  /// 앞으로 받을 그림 수·소리 수·대략 크기(MB, 적어도 1) — 받기 전에 묻는 화면용.
+  /// 장당 KB 는 서버 파일을 모두 잰 평균(2026-12-26): 낱말 822장 17.8 · 장면 컷 폰 35.2 · 태블릿 92.6. 소리는 40개를 재어 한 개 26(2026-12-27). 크게 바뀌면 다시 잴 것.
+  (int, int, int) get estimate {
     final keys = [for (final e in _wanted.entries) if (_index[e.key] != e.value) e.key];
     final cuts = keys.where((k) => k.startsWith('scene/')).length;
-    final mb = (cuts * (_large ? 93 : 35) + (keys.length - cuts) * 18) / 1024;
-    return (keys.length, keys.isEmpty ? 0 : mb.round().clamp(1, 9999));
+    final sounds = keys.where((k) => k.startsWith('audio/')).length;
+    final mb = (cuts * (_large ? 93 : 35) + (keys.length - cuts - sounds) * 18 + sounds * 26) / 1024;
+    return (keys.length - sounds, sounds, keys.isEmpty ? 0 : mb.round().clamp(1, 9999));
   }
 }
 

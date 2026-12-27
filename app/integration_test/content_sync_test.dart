@@ -10,8 +10,8 @@ void main() {
     await t.runAsync(() async {
       final s = ContentSync.instance;
       final need = await s.init(large: true);
-      final (n, mb) = s.estimate;
-      print('SYNC need=$need files=$n mb=$mb base=${s.base} phase=${s.progress.value.phase}');
+      final (n, sounds, mb) = s.estimate;
+      print('SYNC need=$need files=$n sounds=$sounds mb=$mb base=${s.base} phase=${s.progress.value.phase}');
       expect(n, greaterThan(500)); // 단어 항목 1,500여 개가 그림 560여 장을 함께 쓴다
       final run = s.download();
       while (s.progress.value.done < 30 && s.progress.value.running) {

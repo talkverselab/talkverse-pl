@@ -8,7 +8,7 @@
 - **자체 release 키**(2026-11-02 새로 만듦): `android/app/signing-key.jks`(alias `polish`) + `android/key.properties` — 둘 다 gitignore, **커밋 금지**. 키 비밀번호 = 스토어 비밀번호(PKCS12).
 - 인증서 SHA-1 `1D:3C:DB:8C:E6:ED:D4:AA:46:A4:84:1F:FA:4F:08:83:7F:0C:D1:0E`, SHA-256 `1E:DF:F5:E4:…:7E:8F:91:8D`.
 - 백업 = Doppler `keys/prd` 의 `SIGNKEY_TALKVERSE_PL_ANDROID_APP_SIGNING_KEY_JKS`·`SIGNKEY_TALKVERSE_PL_ANDROID_KEY_PROPERTIES`(base64, `SIGNKEY_INDEX` 에 경로) + PC `D:\keys\talkverse-pl\`. 다른 맥에서는 이 둘을 복원해 같은 경로에 둔다.
-- `build.gradle.kts` 는 `key.properties` 가 있을 때만 release 를 서명한다(없으면 debug 키 → 폰에 덮어 설치 안 됨).
+- `build.gradle.kts` 는 `key.properties` 가 없으면 release 빌드를 멈춘다(2026-12-27, 디버그 키로 만들지 않음).
 - **새 키스토어를 만들지 말 것.** 서명이 바뀌면 폰에서 앱을 지워야 하고 학습 기록이 사라진다. `~/.android/debug.keystore` 를 쓰는 다른 언어앱 안내를 이 앱에 따라 하지 말 것.
 - CI(`.github/workflows/release.yml`)는 리포 시크릿 `KEYSTORE_BASE64`·`KEYSTORE_PASSWORD`·`KEY_PASSWORD`·`KEY_ALIAS`(=`polish`)로 같은 키를 복원한다 — 저장소를 만들면 사용자가 등록(값은 Doppler 에서).
 - 설치 실패 `INSTALL_FAILED_UPDATE_INCOMPATIBLE` → 앱을 지우지 말고 `apksigner verify --print-certs <apk> | grep SHA-1` 로 서명부터 확인(`1d3cdb8ce6edd4aa46a4841ffa4f08837f0cd10e` 여야 한다).

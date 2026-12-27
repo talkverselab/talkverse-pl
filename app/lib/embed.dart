@@ -94,7 +94,7 @@ Future<bool> _startupWork() async {
     final v = WidgetsBinding.instance.platformDispatcher.views.first;
     final wide = v.physicalSize.shortestSide / v.devicePixelRatio >= 600;
     try {
-      return await ContentSync.instance.init(large: wide).timeout(const Duration(seconds: 10));
+      return await ContentSync.instance.init(large: wide, female: LearnerPrefs.isFemale).timeout(const Duration(seconds: 10));
     } catch (_) {
       return false;
     }

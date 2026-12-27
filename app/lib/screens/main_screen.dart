@@ -1,4 +1,3 @@
-import '../services/curriculum_service.dart';
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
 
@@ -8,6 +7,7 @@ import '../core/theme.dart';
 import '../embed.dart';
 import '../widgets/spanish_decor.dart';
 import 'about_screen.dart';
+import 'achievement_screen.dart';
 import 'alphabet_screen.dart';
 import 'l0_course_screen.dart';
 import 'chunk_search_screen.dart';
@@ -31,12 +31,33 @@ import '../core/l10n.dart';
 class MainScreen extends StatefulWidget {
   const MainScreen({super.key});
 
+  /// 고른 탭 — 홈의 달성률 띠가 탭을 바꾼다.
+  static final ValueNotifier<int> tab = ValueNotifier<int>(0);
+  static const achTab = 2;
+
   @override
   State<MainScreen> createState() => _MainScreenState();
 }
 
 class _MainScreenState extends State<MainScreen> {
-  int _index = 0;
+  int get _index => MainScreen.tab.value;
+  set _index(int i) => MainScreen.tab.value = i;
+
+  @override
+  void initState() {
+    super.initState();
+    MainScreen.tab.addListener(_onTab);
+  }
+
+  @override
+  void dispose() {
+    MainScreen.tab.removeListener(_onTab);
+    super.dispose();
+  }
+
+  void _onTab() {
+    if (mounted) setState(() {});
+  }
 
   static const List<Widget> _screens = [
     HomeScreen(),
@@ -48,7 +69,7 @@ class _MainScreenState extends State<MainScreen> {
   static List<NavigationDestination> get _tabs => [
     NavigationDestination(icon: Icon(Icons.home_outlined), selectedIcon: Icon(Icons.home), label: tr('홈')),
     NavigationDestination(icon: Icon(Icons.menu_book_outlined), selectedIcon: Icon(Icons.menu_book), label: tr('학습')),
-    NavigationDestination(icon: Icon(Icons.bar_chart_outlined), selectedIcon: Icon(Icons.bar_chart), label: tr('진행')),
+    NavigationDestination(icon: Icon(Icons.emoji_events_outlined), selectedIcon: Icon(Icons.emoji_events), label: tr('달성률')),
     NavigationDestination(icon: Icon(Icons.person_outline), selectedIcon: Icon(Icons.person), label: tr('프로필')),
   ];
 
@@ -209,14 +230,10 @@ class HomeScreen extends StatelessWidget {
                       ),
                     ),
                     // 연속 학습 칩 — 늘 1 이던 것을 실제 연속 일수로, 0 이면 숨김(외부 리뷰 12-13)
-                    FutureBuilder<void>(
-                      future: CurriculumService.instance.ensureLoaded(),
-                      builder: (c, _) {
-                        final svc = CurriculumService.instance;
-                        final n = svc.state.streakShown(svc.today);
-                        return n > 0 ? StreakChip(days: n) : const SizedBox.shrink();
-                      },
-                    ),
+                    AchBuilder(builder: (context, s) {
+                      final n = s?.streak ?? 0;
+                      return n > 0 ? StreakChip(days: n) : const SizedBox.shrink();
+                    }),
                     const SizedBox(width: 8),
                     Container(
                       width: 36,
@@ -230,7 +247,10 @@ class HomeScreen extends StatelessWidget {
                     ),
                   ],
                 ),
-                const SizedBox(height: 18),
+                const SizedBox(height: 14),
+                // 달성률 요약(VI_STANDARD 2-8) — 누르면 달성률 탭
+                AchSummaryCard(onTap: () => MainScreen.tab.value = MainScreen.achTab),
+                const SizedBox(height: 14),
                 Text(
                   tr('오늘의 학습'),
                   style: TextStyle(
@@ -408,15 +428,15 @@ class _MenuGrid extends StatelessWidget {
     final groups = <(String, List<_MenuItem>)>[
       (tr('기초'), [
         _MenuItem(label: tr('L0 자주 쓰는 문장'), sub: tr('하루 20문장 · 누적 복습'), badge: 'L0', color: AppColors.beni,
-          builder: (_) => const L0CourseScreen()),
+          builder: (_) => const L0CourseScreen(), ach: 'l0'),
         _MenuItem(label: tr('문자와 발음'), sub: tr('탭하면 발음·IPA 상세'), badge: 'Ł', color: AppColors.er,
-          builder: (_) => const AlphabetScreen()),
+          builder: (_) => const AlphabetScreen(), ach: 'alpha'),
       ]),
       (tr('문법'), [
         _MenuItem(label: tr('문법'), sub: tr('표현'), badge: 'G', color: AppColors.rojoDeep,
           builder: (_) => const GrammarHubScreen()),
         _MenuItem(label: tr('언어감각 익히기'), sub: tr('S1~S10 · 대화 통째로 외우기'), badge: '感', color: AppColors.ai,
-          builder: (_) => const SenseCourseScreen()),
+          builder: (_) => const SenseCourseScreen(), ach: 'sense'),
       ]),
       (tr('회화'), [
         _MenuItem(label: tr('회화'), sub: tr('회화 장면'), badge: 'Ch', color: AppColors.rojo,
@@ -482,12 +502,14 @@ class _MenuItem {
   final String badge;
   final Color color;
   final WidgetBuilder builder;
+  final String? ach; // 달성률 갈래 — 칸 귀퉁이에 동그라미
   _MenuItem({
     required this.label,
     required this.sub,
     required this.badge,
     required this.color,
     required this.builder,
+    this.ach,
   });
 }
 
@@ -510,15 +532,18 @@ class _MenuTile extends StatelessWidget {
             BoxShadow(color: Color(0x14000000), blurRadius: 3, offset: Offset(0, 1), spreadRadius: -1),
           ],
         ),
-        child: Padding(
+        child: Stack(children: [
+          Positioned.fill(child: Padding(
           padding: const EdgeInsets.all(10),
-          child: Column(
-            mainAxisAlignment: MainAxisAlignment.center,
+          // 좁은 화면·긴 번역에서 칸 높이를 넘치지 않게 줄여 그린다
+          child: LayoutBuilder(builder: (context, box) => Center(child: FittedBox(fit: BoxFit.scaleDown, child: ConstrainedBox(constraints: BoxConstraints(maxWidth: box.maxWidth), child: Column(
+            mainAxisSize: MainAxisSize.min,
             children: [
               TileBadge(text: item.badge, size: 44, color: item.color),
               const SizedBox(height: 8),
               Text(
                 item.label,
+                textAlign: TextAlign.center,
                 style: const TextStyle(
                   fontSize: 13,
                   fontWeight: FontWeight.w600,
@@ -535,7 +560,9 @@ class _MenuTile extends StatelessWidget {
               ),
             ],
           ),
-        ),
+          )))))),
+          if (item.ach != null) Positioned(top: 6, right: 6, child: AchBuilder(builder: (context, s) => AchRing(s?.area(item.ach!), size: 24))),
+        ]),
       ),
     );
   }

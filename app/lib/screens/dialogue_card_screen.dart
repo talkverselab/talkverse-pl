@@ -104,7 +104,7 @@ class _DialogueCardScreenState extends State<DialogueCardScreen> {
           padding: EdgeInsets.fromLTRB(16, 6, 16, 20 + bottomInset(context)),
           child: Row(mainAxisAlignment: MainAxisAlignment.spaceEvenly, children: [
             _Btn(icon: Icons.close, label: tr('틀렸어요'), color: AppColors.beni, onTap: () => _mark(false)),
-            _Btn(icon: Icons.volume_up, label: tr('듣기'), color: AppColors.ai, onTap: () => TtsService.instance.speakAs(t.tl.replaceAll(RegExp(r'\([^)]*\)'), '').replaceAll(RegExp(r'\{[a-z_]+\}'), ''), gender: d.voiceGender(t.speaker))),
+            _Btn(icon: Icons.volume_up, label: tr('듣기'), color: AppColors.ai, onTap: () => TtsService.instance.speakAs(t.tl.replaceAll(RegExp(r'\([^)]*\)'), '').replaceAll(RegExp(r'\{[a-z_]+\}'), ''), gender: d.voiceGender(t.speaker), learner: t.speaker == 'A')),
             _Btn(icon: Icons.check, label: tr('맞았어요'), color: AppColors.matcha, onTap: () => _mark(true)),
           ]),
         ),

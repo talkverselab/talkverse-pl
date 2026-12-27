@@ -786,7 +786,7 @@ class _CurriculumHomeCardState extends State<CurriculumHomeCard> {
 /// 줄 하나 읽기 — 폴란드어앱은 녹음 음성이 없어 기기 TTS(11-22 전 언어 지시). 끝날 때까지 기다림(최대 20초).
 Future<void> _speakTurn(Dialogue d, DialogueTurn t) async {
   final text = LearnerPrefs.fill(t.textFor(LearnerPrefs.isFemale)).replaceAll('○○', '');
-  await TtsService.instance.speakAs(text, gender: d.voiceGender(t.speaker));
+  await TtsService.instance.speakAs(text, gender: d.voiceGender(t.speaker), learner: t.speaker == 'A');
   for (var i = 0; i < 100 && TtsService.instance.isSpeaking(text); i++) {
     await Future.delayed(const Duration(milliseconds: 200));
   }

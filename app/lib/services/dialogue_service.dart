@@ -7,6 +7,7 @@ import '../core/embed_env.dart';
 import '../core/prefs.dart';
 import '../core/ui_lang.dart';
 import 'gender_form.dart';
+import 'ko_particle.dart';
 import 'learner_prefs.dart';
 import 'script_sync.dart';
 
@@ -152,7 +153,7 @@ class Dialogue {
   });
 
   /// 남자 이름·남자 직업(그 밖은 여자 목소리).
-  static const _male = {'kuba', 'krzysztof', 'wojtek', 'jerzy', 'tomasz', 'marek', 'zbigniew', 'chłopiec', 'policjant', 'kontroler', 'gospodarz', 'dziadek', 'tata', 'pan'};
+  static const _male = {'kuba', 'krzysztof', 'wojtek', 'jerzy', 'tomasz', 'tomek', 'dawid', 'filip', 'kamil', 'paweł', 'marek', 'zbigniew', 'chłopiec', 'policjant', 'kontroler', 'gospodarz', 'dziadek', 'tata', 'pan'};
 
   factory Dialogue.fromJson(Map<String, dynamic> j) {
     final sp = ((j['speakers'] as Map?) ?? const {}).map((k, v) => MapEntry('$k', '$v'));
@@ -190,15 +191,7 @@ class Dialogue {
       final r = t.replaceAll('{name}', who);
       return t.startsWith('{name}') && who.isNotEmpty ? '${who[0].toUpperCase()}${who.substring(1)}${r.substring(who.length)}' : r;
     }
-    return scene.replaceAllMapped(RegExp(r'(?<![A-Za-z])A(?![A-Za-z]) ?(가|의)?(?=[가-힣])'), (m) {
-      final p = m[1] ?? '';
-      if (named) return '${speakerName('A')}$p';
-      return p == '가' ? '내가' : p == '의' ? '내' : '나';
-    }).replaceAllMapped(RegExp(r'\{name\}(가|의)?'), (m) {
-      final p = m[1] ?? '';
-      if (named) return '${LearnerPrefs.name.value}$p';
-      return p == '가' ? '내가' : p == '의' ? '내' : '나';
-    });
+    return fillKoName(scene, named ? LearnerPrefs.name.value : '나'); // 조사(을/를·은/는·이/가·과/와)는 이름 받침에 맞춘다
   }
 
   /// 편 순서 키: survival → a → b → c, 번호 순.

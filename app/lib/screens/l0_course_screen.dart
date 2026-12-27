@@ -8,6 +8,7 @@ import '../core/pane.dart';
 import '../core/platform.dart';
 import '../core/prefs.dart';
 import '../core/theme.dart';
+import '../services/achievements.dart';
 import '../services/ko_reading.dart';
 import '../services/learner_prefs.dart';
 import '../services/script_sync.dart';
@@ -167,6 +168,7 @@ class L0Progress {
     final id = L0Data.bundleOf(day)?.id;
     final key = id == null ? _kDays : _kSeen;
     await p.setStringList(key, {...?p.getStringList(key), id ?? '$day'}.toList());
+    Achieve.touch(); // 공부한 날(달성률)
   }
 
   /// 복습 한 번을 적고 칭찬 줄을 돌려준다. [reviewed] 가운데 [checked] 만 「말할 수 있는 문장」으로 남긴다.
@@ -180,6 +182,7 @@ class L0Progress {
     final best = p.getInt(_kBest) ?? 0, runs = p.getInt(_kRuns) ?? 0;
     await p.setInt(_kRuns, runs + 1);
     if (pct > best) await p.setInt(_kBest, pct);
+    Achieve.touch();
     return cheer(pct, best, runs);
   }
 

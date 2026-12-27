@@ -82,7 +82,7 @@ class _EpisodePlayPaneState extends State<EpisodePlayPane> {
     while (mounted && my == _session && _i < d.turns.length) {
       final t = d.turns[_i];
       _scrollTo(_i);
-      await TtsService.instance.speakAs(_ttsText(t), gender: _gender(t.speaker), rate: _rate * 0.45);
+      await TtsService.instance.speakAs(_ttsText(t), gender: _gender(t), learner: t.speaker == 'A', rate: _rate * 0.45);
       if (!mounted || my != _session) return;
       await Future.delayed(Duration(milliseconds: (650 / _rate).round())); // 턴 사이 숨
       if (!mounted || my != _session) return;
@@ -115,7 +115,7 @@ class _EpisodePlayPaneState extends State<EpisodePlayPane> {
     if (play) _play();
   }
 
-  void _speakOne(DialogueTurn t) => TtsService.instance.speakAs(_ttsText(t), gender: _gender(t.speaker), rate: _rate * 0.45);
+  void _speakOne(DialogueTurn t) => TtsService.instance.speakAs(_ttsText(t), gender: _gender(t), learner: t.speaker == 'A', rate: _rate * 0.45);
 
   void _scrollTo(int i) {
     final ctx = _keys[i].currentContext;
@@ -127,7 +127,8 @@ class _EpisodePlayPaneState extends State<EpisodePlayPane> {
     return t.textFor(_female(t)).replaceAll(RegExp(r'\([^)]*\)'), '').replaceAll(RegExp(r'\{[a-z_]+\}'), '').trim();
   }
 
-  String _gender(String sp) => d.voiceGender(sp); // 지금 회화는 화자 성별이 데이터에 정해져 있다(A Mark 남 · B Sari 여)
+  /// 성별 칩으로 판을 바꿔 본 학습자 줄은 그 판의 목소리로, 그 밖은 화자 성별대로.
+  String _gender(DialogueTurn t) => t.speaker == 'A' && GenderForm.applies(t.tags) ? (_female(t) ? 'female' : 'male') : d.voiceGender(t.speaker);
 
   @override
   Widget build(BuildContext context) => ValueListenableBuilder<bool>(

@@ -4,6 +4,7 @@ import '../core/tr_text.dart';
 import '../core/l10n.dart';
 import '../core/platform.dart';
 import '../core/theme.dart';
+import '../services/achievements.dart';
 import '../services/pl_phonetics.dart';
 import '../services/tts_service.dart';
 import '../widgets/letter_sound_sheet.dart';
@@ -119,7 +120,10 @@ class _Cell extends StatelessWidget {
   Widget build(BuildContext context) {
     final upper = sound.letter[0].toUpperCase() + sound.letter.substring(1);
     return InkWell(
-      onTap: () => showLetterSoundSheet(context, sound: sound, color: color),
+      onTap: () {
+        Achieve.mark('alpha', sound.letter); // 열어 본 칸 — 달성률
+        showLetterSoundSheet(context, sound: sound, color: color);
+      },
       borderRadius: BorderRadius.circular(10),
       child: Container(
         decoration: BoxDecoration(

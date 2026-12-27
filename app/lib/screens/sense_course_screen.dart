@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'package:flutter/material.dart' hide Text;
 import '../core/tr_text.dart';
 import '../data/entitlement.dart';
+import '../services/achievements.dart';
 import '../services/grammar_content.dart';
 import '../services/script_sync.dart';
 import 'package:video_player/video_player.dart';
@@ -44,6 +45,7 @@ class SenseCourse {
     final p = await Prefs.getInstance();
     final s = (p.getStringList(_kDoneKey) ?? <String>[]).toSet()..add(id);
     await p.setStringList(_kDoneKey, s.toList());
+    Achieve.touch(); // 공부한 날(달성률)
   }
 
   /// 모든 회차를 순서대로 (레벨, 회차) 쌍으로.

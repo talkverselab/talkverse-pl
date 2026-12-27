@@ -6,6 +6,7 @@ import 'package:flutter/foundation.dart' show debugPrint, visibleForTesting;
 import 'package:http/http.dart' as http;
 
 import '../core/prefs.dart';
+import 'content_sync.dart';
 import 'learner_prefs.dart';
 
 /// 서버에 올린 녹음(생성 음성 mp4) — 목록 `/art/pl/audio/manifest` 를 받아 **글자로** 찾는다.
@@ -73,16 +74,17 @@ class RecordedAudio {
 
   /// 이 글의 녹음(주소, 길이). [voice] = 'm'·'f' — 그 판이 없으면 녹음이 없는 것으로 본다(목소리 성별이 바뀌면 안 된다).
   /// [voice] 가 없으면 학습자 성별 판 → 아무 판.
-  (String, int)? find(String text, {String? voice}) {
+  /// [learner] 가 false(상대역)면 녹음의 두 판은 목소리가 아니라 학습자 성별에 따른 글의 판이다 — 그 글이 있는 판을 그대로 쓴다.
+  (String, int)? find(String text, {String? voice, bool learner = true}) {
     final v = _byText[norm(text)];
     if (v == null) return null;
-    if (voice != null) return v[voice];
+    if (voice != null) return v[voice] ?? (learner ? null : v.values.first);
     return v[LearnerPrefs.isFemale ? 'f' : 'm'] ?? v.values.first;
   }
 
   /// 끝까지 재생한다. 녹음이 없거나 실패하면 false.
-  Future<bool> play(String text, {String? voice, double rate = 1.0}) async {
-    final hit = find(text, voice: voice);
+  Future<bool> play(String text, {String? voice, bool learner = true, double rate = 1.0}) async {
+    final hit = find(text, voice: voice, learner: learner);
     if (hit == null) return false;
     final my = ++_gen;
     try {
@@ -96,7 +98,8 @@ class RecordedAudio {
       });
       try {
         await p.setPlaybackRate(rate);
-        await p.play(UrlSource(hit.$1)).timeout(const Duration(seconds: 8));
+        final f = ContentSync.instance.localFile(hit.$1); // 미리 받아 둔 소리가 있으면 파일로(인터넷 없이도)
+        await p.play(f != null ? DeviceFileSource(f.path) : UrlSource(hit.$1)).timeout(const Duration(seconds: 8));
         if (my != _gen) return true;
         await p.setPlaybackRate(rate); // 일부 기기는 재생을 시작한 뒤에야 속도가 먹는다
         await done.future.timeout(Duration(milliseconds: (hit.$2 / rate).round() + 5000), onTimeout: () {});
