@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import 'account.dart';
 import 'purchase.dart';
 import '../services/curriculum_catalog.dart';
+import '../services/dialogue_service.dart';
 import '../screens/paywall_screen.dart';
 
 /// 무료/유료 구분 — PAYWALL_SPEC(uk 11-23, 사용자 「1 2 모두 진행」).
@@ -24,6 +25,12 @@ class Entitlement {
 
   /// 회화 편 — 편 파일의 free 표시가 있으면 그대로(12-03: L0 전부 · L1 절반 · L2~L4 다섯 편씩), 없으면 L0(R0)만 무료.
   static bool dialogueLocked(String id, String region, [bool? free]) => _lock && !(free ?? region == 'R0');
+
+  /// 회화 첫 화면 카드의 편 — 마지막으로 연 편이 지금 잠겨 있으면(이용권이 끝남 등) 첫 대사·그림이 보이지 않게 열린 편으로 바꾼다(12-29).
+  static Dialogue? cardDialogue(String? lastId, List<Dialogue> all) {
+    final open = all.where((d) => !dialogueLocked(d.id, d.region, d.free));
+    return open.where((d) => d.id == lastId).firstOrNull ?? open.firstOrNull;
+  }
 
   /// 커리큘럼 단계(n) — 단계 JSON 의 free.
   static bool stageLocked(int n) {
